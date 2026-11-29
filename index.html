@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2d">
+<html lang="fr" data-version="1.0-e2e">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -466,6 +466,264 @@ p { margin: 0; }
 .chapitre-ligne { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; border-top: 1px solid var(--trait); }
 .chapitre-nom { font-size: 14px; line-height: 20px; }
 
+/* =====================================================================================
+   Étape 7 (1.0-e2e) : écrans E1 à E9 d'après les maquettes de la toile (ETAT_design.md).
+   Règles ajoutées en fin de feuille (P27) ; couleurs et tailles reprises des jetons.
+   ===================================================================================== */
+.petit-2 { font-size: 13px; line-height: 18px; color: var(--texte-2); }
+.centre { text-align: center; }
+.insecable { white-space: nowrap; }
+.libelle-fort { font-size: 16px; line-height: 22px; font-weight: 600; }
+.rubrique {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 24px;
+  font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--texte-2);
+}
+.rubrique-mini { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--texte-2); }
+.pile-petite { display: flex; flex-direction: column; gap: 10px; }
+.point { width: 10px; height: 10px; border-radius: 5px; background: var(--app); flex: none; display: inline-block; }
+.nom-approche { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; min-width: 0; }
+.nom-approche .discret { font-size: 14px; }
+.btn-grand { min-height: 52px; border-radius: var(--r-bloc); font-size: 16px; }
+.btn-petit {
+  min-height: 40px; padding: 0 12px; border-radius: var(--r-petit); border: 1.5px solid var(--trait);
+  background: var(--surface); color: var(--texte); font-size: 14px; font-weight: 600; flex: none;
+}
+.btn-plein-petit {
+  min-height: 40px; min-width: 44px; padding: 0 14px; border: 0; border-radius: 12px;
+  background: var(--btn-fond); color: var(--btn-texte); font-size: 14px; font-weight: 600; flex: none;
+}
+.lien-fort {
+  min-height: 36px; padding: 0 4px; border: 0; background: transparent; color: var(--texte);
+  font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; letter-spacing: 0; text-transform: none;
+}
+.barre-etats.fine { height: 6px; border-radius: 3px; }
+.bandeau-clair { background: var(--surface-2); color: var(--texte); }
+.bandeau-clair button { color: var(--texte); }
+
+/* ---------- E1-A · Accueil ---------- */
+.ecran-accueil { gap: 18px; }
+.accueil-corps { display: flex; flex-direction: column; gap: 18px; }
+.accueil-compte { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
+.accueil-compte > .petit-2 { padding-bottom: 6px; text-align: right; }
+.accueil-compte-g { display: flex; flex-direction: column; gap: 2px; }
+.chiffre-cle { font-size: var(--t-cle); line-height: var(--l-cle); font-weight: 700; letter-spacing: -0.02em; }
+.btn-reviser {
+  min-height: 64px; border: 0; border-radius: 18px; background: var(--btn-fond); color: var(--btn-texte);
+  font-size: 18px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; gap: 10px;
+}
+.btn-reviser-n { display: flex; align-items: center; gap: 10px; }
+.accueil-sous { display: flex; flex-direction: column; gap: 8px; margin-top: -8px; }
+.accueil-cochees { padding-left: 4px; }
+.hors-selection {
+  display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 14px;
+  border-radius: 14px; border: 1.5px dashed var(--trait); font-size: 14px;
+}
+.hors-selection .points { display: flex; gap: 4px; flex: none; }
+.hors-textes { flex: 1; display: flex; flex-direction: column; gap: 2px; line-height: 19px; min-width: 0; }
+.hors-detail { font-size: 13px; line-height: 17px; color: var(--texte-2); }
+.tuiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tuile { padding: 10px 12px; border-radius: 14px; background: var(--surface); border: 1px solid var(--trait); display: flex; flex-direction: column; gap: 2px; }
+.tuile .petit-2 { font-size: 12px; line-height: 16px; }
+.tuile-val { font-size: 18px; line-height: 24px; font-weight: 700; }
+.bloc-approches { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--trait); border-radius: 18px; padding: 6px 16px; }
+.bloc-approches:empty { display: none; }
+.ligne-approche { display: flex; flex-direction: column; gap: 7px; padding: 10px 0; border-bottom: 1px solid var(--trait); }
+.ligne-approche:last-child { border-bottom: 0; }
+.ligne-approche-tete { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 14px; }
+.ligne-approche .barre-etats { height: 8px; border-radius: 4px; }
+.accueil-pied { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: auto; }
+
+/* ---------- E1a · Lancement ---------- */
+.ecran-lancement { gap: 18px; }
+.pastilles-choix { display: grid; gap: 6px; }
+.pastille-choix {
+  position: relative; min-height: 68px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  border-radius: 14px; background: transparent; border: 1.5px dashed var(--trait); color: var(--texte-2); padding: 4px 2px;
+}
+.pastille-choix.cochee { background: var(--surface); border: 2px solid var(--app); color: var(--texte); }
+.pastille-choix-tete { display: flex; align-items: center; gap: 5px; font-size: 14px; }
+.pastille-choix .rond { width: 10px; height: 10px; border-radius: 5px; border: 2px solid var(--app); background: transparent; }
+.pastille-choix.cochee .rond { background: var(--app); }
+.pastille-choix .coche { position: absolute; top: 4px; right: 5px; display: flex; color: var(--texte); }
+.ligne-type {
+  width: 100%; min-height: 52px; display: flex; align-items: center; gap: 14px; padding: 10px 16px; text-align: left;
+  border-radius: var(--r-bloc); background: var(--surface); border: 1.5px solid var(--trait); color: var(--texte);
+}
+.ligne-type.cochee { border: 2px solid var(--texte); }
+.ligne-type .case {
+  width: 22px; height: 22px; flex: none; border-radius: 6px; border: 2px solid var(--texte-2);
+  display: flex; align-items: center; justify-content: center;
+}
+.ligne-type.cochee .case { background: var(--btn-fond); border-color: var(--btn-fond); color: var(--btn-texte); }
+.ligne-type-nom { flex: 1; font-size: 16px; line-height: 22px; font-weight: 500; }
+.bloc-minuteur { padding: 4px 16px; }
+.choix-explicite { border: 2px solid var(--app); }
+.pied-fixe {
+  position: sticky; bottom: 0; margin-top: auto; padding: 10px 0 calc(4px + env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, var(--fond) 18px);
+}
+.btn-commencer { justify-content: space-between; padding: 0 22px; border-radius: 18px; }
+.btn-commencer-n { font-weight: 500; opacity: .85; }
+
+/* ---------- E1b · S'entraîner ---------- */
+.ligne-choix {
+  width: 100%; min-height: 56px; border-radius: var(--r-bloc); border: 1.5px solid var(--trait); background: var(--surface);
+  color: var(--texte); display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 16px; text-align: left;
+}
+.ligne-approche-fermee { flex-direction: column; align-items: stretch; justify-content: center; gap: 8px; min-height: 64px; padding: 12px 16px; }
+.bloc-ouvert { background: var(--surface); border: 2px solid var(--app); border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; }
+.bloc-ouvert-tete { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ligne-chapitre {
+  width: 100%; text-align: left; min-height: 56px; border: 0; border-top: 1px solid var(--trait); background: transparent;
+  color: var(--texte); padding: 10px 0 0; display: flex; flex-direction: column; gap: 7px;
+}
+.ligne-chapitre-tete { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; }
+.ligne-chapitre-nom { font-size: 15px; line-height: 21px; font-weight: 500; }
+.avec-icone { display: inline-flex; align-items: center; gap: 6px; flex: none; }
+
+/* ---------- E2 à E5 · Session ---------- */
+.zone-question { flex: 1; display: flex; flex-direction: column; }
+.pile-question { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.carte-q {
+  background: var(--surface); border: var(--contour-carte) solid var(--app); border-radius: var(--r-carte);
+  padding: 20px; display: flex; flex-direction: column; gap: 14px;
+}
+.propositions { display: flex; flex-direction: column; gap: 8px; }
+.proposition {
+  width: 100%; min-height: 48px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; text-align: left;
+  padding: 10px 14px; border-radius: var(--r-bouton); border: 1.5px solid var(--trait); background: var(--surface);
+  color: var(--texte); font-size: 16px; line-height: 22px;
+}
+.proposition .lettre { font-weight: 700; width: 16px; flex: none; color: var(--texte-2); }
+.proposition-texte { flex: 1; min-width: 60%; }
+.proposition.choisie { border: 2px solid var(--texte); font-weight: 500; }
+.proposition.juste { border: 2px solid var(--juste); background: var(--juste-fond); }
+.proposition.faux { border: 2px solid var(--faux); background: var(--faux-fond); }
+.proposition:disabled { cursor: default; color: var(--texte); }
+.marque-prop { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; margin-left: 28px; }
+.proposition.juste .marque-prop svg { color: var(--juste-icone); }
+.proposition.faux .marque-prop svg { color: var(--faux-icone); }
+.resultat { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 15px; line-height: 22px; }
+.resultat svg { flex: none; margin-right: 2px; }
+.resultat-connu svg { color: var(--juste-icone); }
+.resultat-rate svg { color: var(--faux-icone); }
+.resultat-moitie svg { color: var(--texte-2); }
+.explication, .encadre-gris, .encadre-modele { display: flex; flex-direction: column; gap: 6px; }
+.encadre-gris { padding: 12px 14px; border-radius: var(--r-bouton); background: var(--surface-2); }
+.encadre-modele { padding: 12px 14px; border-radius: var(--r-bouton); border: 1.5px solid var(--trait); }
+.texte-saisi { white-space: pre-wrap; }
+.zone-ecrire {
+  width: 100%; min-height: 150px; resize: vertical; border: 1.5px solid var(--trait); border-radius: var(--r-bouton);
+  background: var(--fond); padding: 12px; font-size: var(--t-corps); line-height: var(--l-corps);
+}
+.zone-ecrire:focus { outline: none; border-color: var(--texte); }
+.liste-criteres { display: flex; flex-direction: column; gap: 8px; }
+.score-ouverte { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-size: 15px; }
+.pile-flash .pile-cartes { min-height: 400px; }
+
+/* ---------- E6 · Fin de session ---------- */
+.ecran-bilan { gap: 18px; }
+.bilan-titre { display: flex; flex-direction: column; gap: 4px; padding-top: 12px; }
+.titre-grand { margin: 0; font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.01em; }
+.bilan-cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.bilan-case { padding: 12px; border-radius: var(--r-bloc); border: 2px solid; display: flex; flex-direction: column; gap: 2px; }
+.bilan-case.connu { background: var(--juste-fond); border-color: var(--juste); }
+.bilan-case.moitie { background: var(--surface-2); border-color: color-mix(in srgb, var(--texte-2) 35%, var(--surface)); }
+.bilan-case.rate { background: var(--faux-fond); border-color: var(--faux); }
+.bilan-case.connu svg { color: var(--juste-icone); }
+.bilan-case.rate svg { color: var(--faux-icone); }
+.bilan-case.moitie svg { color: var(--texte-2); }
+.bilan-case-nom { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
+.bilan-case-n { font-size: 26px; line-height: 32px; font-weight: 700; }
+.bilan-types { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; padding: 0 4px; font-size: 14px; color: var(--texte-2); }
+.bilan-types b { color: var(--texte); }
+.bloc-liste { background: var(--surface); border: 1px solid var(--trait); border-radius: 18px; padding: 2px 14px; display: flex; flex-direction: column; }
+.ligne-ratee {
+  width: 100%; min-height: 56px; display: flex; align-items: center; gap: 10px; text-align: left;
+  border: 0; border-bottom: 1px solid var(--trait); background: transparent; color: var(--texte); padding: 0;
+}
+.ligne-ratee:last-child { border-bottom: 0; }
+.ligne-ratee:disabled { cursor: default; }
+.ligne-ratee-code { font-size: 13px; font-weight: 700; width: 34px; flex: none; }
+.ligne-ratee-texte { flex: 1; font-size: 15px; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pied-actions { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
+
+/* ---------- E7 · Fiche notion ---------- */
+.surligne { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--app) 26%, transparent) 62%); }
+.encadre-definition { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border-radius: var(--r-bloc); border: 2px solid var(--app); background: var(--surface); }
+.bloc-rubriques { padding: 4px 16px; }
+.rubrique-notion { display: flex; flex-direction: column; gap: 4px; padding: 12px 0; border-bottom: 1px solid var(--trait); }
+.rubrique-notion:last-child { border-bottom: 0; }
+.rubrique-notion ul { margin: 0; padding-left: 20px; }
+.puces { display: flex; flex-wrap: wrap; gap: 8px; }
+.puce-notion {
+  min-height: 40px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px;
+  border: 1.5px solid var(--app); background: var(--surface); color: var(--texte); font-size: 14px; font-weight: 500; text-align: left;
+}
+.puce-notion:disabled { border-style: dashed; color: var(--texte-2); cursor: default; }
+
+/* ---------- E9 · Étudier ---------- */
+.reprendre-lecture {
+  width: 100%; display: flex; align-items: center; gap: 12px; padding: 14px 16px; text-align: left;
+  border-radius: 18px; border: 2px solid var(--app); background: var(--surface); color: var(--texte);
+}
+.reprendre-textes { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.groupe > summary > b { font-size: 16px; }
+.groupe > summary > .groupe-titres { font-size: 14px; }
+.ecran-lecture { padding: 0; gap: 0; }
+.lecture-entete { padding: calc(12px + env(safe-area-inset-top)) var(--marge-ecran) 12px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--trait); }
+.ariane { display: flex; flex-direction: column; min-width: 0; }
+.ariane-app { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--texte-2); }
+.ariane-app .point { width: 8px; height: 8px; }
+.ariane-chap { font-size: 17px; line-height: 24px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lecture-progression { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--texte-2); }
+.lecture-barres { flex: 1; display: flex; gap: 3px; }
+.lecture-barres > span { flex: 1; height: 4px; border-radius: 2px; background: var(--trait); }
+.lecture-barres > span.faite { background: var(--app); }
+.lecture-corps { flex: 1; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+.lecture-titre { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; }
+.texte-cours { font-family: var(--police-lecture); font-size: var(--t-lecture); line-height: var(--l-lecture); display: flex; flex-direction: column; gap: 14px; }
+.texte-cours p, .texte-cours ul, .texte-cours ol, .texte-cours h3, .texte-cours h4 { margin: 0; }
+.texte-cours ul, .texte-cours ol { padding-left: 22px; }
+.texte-cours h3, .texte-cours h4 { font-family: var(--police); font-size: 17px; line-height: 24px; font-weight: 600; }
+.texte-cours h4 { font-size: 16px; }
+.texte-cours blockquote { margin: 0; padding: 4px 0 4px 14px; border-left: 3px solid var(--app); color: var(--texte-2); display: flex; flex-direction: column; gap: 10px; }
+.tableau-defile { overflow-x: auto; }
+.texte-cours table { border-collapse: collapse; font-size: 15px; line-height: 22px; min-width: 100%; }
+.texte-cours th, .texte-cours td { border: 1px solid var(--trait); padding: 6px 10px; text-align: left; vertical-align: top; }
+.texte-cours th { font-family: var(--police); font-weight: 600; background: var(--surface-2); }
+.lecture-pied {
+  position: sticky; bottom: 0; display: flex; gap: 8px; background: var(--fond);
+  padding: 12px var(--marge-ecran) calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--trait);
+}
+.btn-carre {
+  width: 52px; height: 56px; flex: none; border-radius: var(--r-bloc); border: 1.5px solid var(--trait);
+  background: var(--surface); color: var(--texte); display: flex; align-items: center; justify-content: center; padding: 0;
+}
+.btn-carre:disabled { opacity: .4; cursor: default; }
+.btn-entrainer { flex: 1; min-height: 56px; border-radius: var(--r-bloc); font-size: 16px; }
+
+/* ---------- E8 · Réglages ---------- */
+.champ-date {
+  min-height: var(--toucher-min); border: 1.5px solid var(--trait); border-radius: var(--r-petit);
+  background: var(--surface); padding: 0 10px; font-size: 15px;
+}
+.pas { display: inline-flex; align-items: center; gap: 8px; }
+.btn-pas {
+  width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid var(--trait); background: var(--surface);
+  color: var(--texte); font-size: 20px; line-height: 1; padding: 0;
+}
+.btn-pas:disabled { opacity: .4; }
+.pas-valeur { min-width: 36px; text-align: center; font-size: 15px; font-weight: 600; }
+.ligne-chapitre-tete > .petit-2, .ligne-approche-tete > .petit-2 { white-space: nowrap; flex: none; }
+.btn-entrainer { padding: 0 10px; font-size: 15px; }
+.pastille-choix { padding-top: 12px; }
+/* Le message en bas d'écran ne doit pas bloquer les boutons du dessous (S'entraîner, Étudier, Commencer) :
+   seule la bande elle-même reçoit les touchers, et le message seul (« Appuie encore… ») aucun. */
+.toast { pointer-events: none; }
+.toast .bandeau { pointer-events: auto; }
+.toast .bandeau-seul { pointer-events: none; }
+
 </style>
 </head>
 <body>
@@ -532,6 +790,10 @@ p { margin: 0; }
     await ouvrir();
     return transaction(magasin, "readwrite", (s, mem) => mem ? void mem.set(cle, valeur) : s.put(valeur, cle));
   }
+  async function supprimer(magasin, cle) {
+    await ouvrir();
+    return transaction(magasin, "readwrite", (s, mem) => mem ? void mem.delete(cle) : s.delete(cle));
+  }
   async function tout(magasin) {
     await ouvrir();
     if (enMemoire) return [...enMemoire.get(magasin).entries()];
@@ -555,7 +817,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2d";
+  var VERSION = "1.0-e2e";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -649,8 +911,12 @@ p { margin: 0; }
     // date d'examen provisoire (D51), à corriger dès que la vraie est connue
     nouvellesParJour: 20,
     // D20
-    approches: null
+    approches: null,
     // approches travaillées (D52) : null = toutes ; sinon ['TRV', 'PTR', …]
+    types: ["flash", "qcm", "ouverte"],
+    // types cochés dans E1a (D37), retenus pour la fois suivante
+    pomodoro: false
+    // interrupteur Pomodoro de E1a (D36) : le minuteur arrive à l'étape 8
   });
   var valeurs = { ...DEFAUTS };
   var ecouteurs = /* @__PURE__ */ new Set();
@@ -755,6 +1021,10 @@ p { margin: 0; }
       s.append(c);
     }
     return s;
+  }
+  function remplir(parent, ...enfants) {
+    parent.replaceChildren();
+    return ajouter(parent, enfants);
   }
 
   // src/app/navigation.js
@@ -898,7 +1168,7 @@ p { margin: 0; }
     while (pile.length > Math.max(n, 1)) {
       const e = pile.pop();
       try {
-        if (!demande && e.vue.quandRetour) demande = e.vue.quandRetour();
+        if (!demande && e.vue.quandRetour) demande = e.vue.quandRetour({ dessous: haut() && haut().nom });
         e.vue.quandQuitte && e.vue.quandQuitte();
       } catch (err) {
         journal.erreur(`Retour depuis ${e.nom}`, err);
@@ -1039,7 +1309,7 @@ p { margin: 0; }
   // src/app/messages.js
   var zoneToast = null;
   var minuterieToast = null;
-  function toast(texte2, action, duree = 6e3) {
+  function toast(texte2, action, duree2 = 6e3) {
     if (!zoneToast) {
       zoneToast = el("div", { class: "toast", role: "status", "aria-live": "polite" });
       document.body.append(zoneToast);
@@ -1052,7 +1322,7 @@ p { margin: 0; }
     zoneToast.replaceChildren(el("div", { class: seul ? "bandeau bandeau-seul" : "bandeau" }, el("span", null, texte2), bouton));
     zoneToast.hidden = false;
     clearTimeout(minuterieToast);
-    minuterieToast = setTimeout(cacher, duree);
+    minuterieToast = setTimeout(cacher, duree2);
   }
   function cacher() {
     if (zoneToast) zoneToast.hidden = true;
@@ -1092,6 +1362,7 @@ p { margin: 0; }
   // src/logique/jour.js
   var HEURE_BASCULE = 4;
   var MOTIF = /^(\d{4})-(\d{2})-(\d{2})$/;
+  var MS_JOUR = 864e5;
   var deux = (n) => String(n).padStart(2, "0");
   function jourDe(instant = /* @__PURE__ */ new Date()) {
     const d = new Date(instant);
@@ -1104,6 +1375,21 @@ p { margin: 0; }
     const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
     return d.getUTCFullYear() === +m[1] && d.getUTCMonth() === +m[2] - 1 && d.getUTCDate() === +m[3];
   }
+  function numero(j) {
+    if (!estJour(j)) throw new Error(`Jour invalide : « ${j} » (attendu AAAA-MM-JJ)`);
+    const [a, m, d] = j.split("-").map(Number);
+    return Date.UTC(a, m - 1, d) / MS_JOUR;
+  }
+  function depuisNumero(n) {
+    const d = new Date(n * MS_JOUR);
+    return `${d.getUTCFullYear()}-${deux(d.getUTCMonth() + 1)}-${deux(d.getUTCDate())}`;
+  }
+  function ajouterJours(j, n) {
+    return depuisNumero(numero(j) + n);
+  }
+  function ecartJours(a, b) {
+    return numero(b) - numero(a);
+  }
 
   // src/logique/contenu.js
   var FORMAT = 1;
@@ -1111,7 +1397,7 @@ p { margin: 0; }
   var TYPES = ["qcm", "ouverte", "flash"];
   var ORIGINES = ["generee", "examen", "fiche"];
   var texte = (v) => typeof v === "string" && v.trim() !== "";
-  var numero = (id, lettre) => Number((new RegExp(`-${lettre}(\\d+)$`).exec(id) || [])[1]);
+  var numero2 = (id, lettre) => Number((new RegExp(`-${lettre}(\\d+)$`).exec(id) || [])[1]);
   function verifierChapitre(donnees, { nomFichier } = {}) {
     const erreurs = [];
     const err = (m) => erreurs.push(m);
@@ -1144,7 +1430,7 @@ p { margin: 0; }
       }
       if (!new RegExp(`^${prefixe}-N\\d{2,}$`).test(n.id || "")) err(`${ou} : identifiant attendu « ${prefixe}-N01 », « ${prefixe}-N02 »…`);
       else if (notions.has(n.id)) err(`${ou} : identifiant en double.`);
-      else if (numero(n.id, "N") > dernier.notion) err(`${ou} : numéro plus grand que dernier_id.notion (${dernier.notion}).`);
+      else if (numero2(n.id, "N") > dernier.notion) err(`${ou} : numéro plus grand que dernier_id.notion (${dernier.notion}).`);
       notions.add(n.id);
       if (!texte(n.titre)) err(`${ou} : « titre » manquant.`);
       if (!texte(n.definition)) err(`${ou} : « definition » manquante.`);
@@ -1159,7 +1445,7 @@ p { margin: 0; }
       }
       if (!new RegExp(`^${prefixe}-Q\\d{3,}$`).test(q.id || "")) err(`${ou} : identifiant attendu « ${prefixe}-Q001 », « ${prefixe}-Q002 »…`);
       else if (vues.has(q.id)) err(`${ou} : identifiant en double.`);
-      else if (numero(q.id, "Q") > dernier.question) err(`${ou} : numéro plus grand que dernier_id.question (${dernier.question}).`);
+      else if (numero2(q.id, "Q") > dernier.question) err(`${ou} : numéro plus grand que dernier_id.question (${dernier.question}).`);
       vues.add(q.id);
       if (!notions.has(q.notion)) err(`${ou} : notion rattachée ${JSON.stringify(q.notion)} introuvable dans ce chapitre.`);
       if (!TYPES.includes(q.type)) {
@@ -1241,12 +1527,15 @@ p { margin: 0; }
     total.texte = `${pl(total.ajoutees, "ajoutée", "ajoutées")}, ${pl(total.misesAJour, "mise à jour", "mises à jour")}, ${pl(total.erreurs, "erreur", "erreurs")}`;
     return { total, lignes: lignes2 };
   }
-  function aTelecharger(liste, empreintes2 = {}) {
-    return (Array.isArray(liste) ? liste : []).filter((f) => f && f.type === "file" && /\.json$/i.test(f.name) && f.sha && empreintes2[f.name] !== f.sha);
+  function aTelecharger(liste2, empreintes2 = {}) {
+    return (Array.isArray(liste2) ? liste2 : []).filter((f) => f && f.type === "file" && /\.json$/i.test(f.name) && f.sha && empreintes2[f.name] !== f.sha);
   }
 
   // src/logique/revision.js
   var INTERVALLES = Object.freeze([1, 3, 7, 14, 21]);
+  var BOITE_MAX = 5;
+  var PART_PLAFOND = 0.25;
+  var PLAFOND_MIN = 2;
   var EVALUATIONS = Object.freeze(["rate", "moitie", "connu"]);
   var LIBELLE_EVALUATION = Object.freeze({ rate: "Raté", moitie: "À moitié", connu: "Connu" });
   var ETATS = Object.freeze(["nouvelle", "en-cours", "connue", "maitrisee"]);
@@ -1256,6 +1545,92 @@ p { margin: 0; }
     if (fiche2.boite <= 2) return "en-cours";
     if (fiche2.boite <= 4) return "connue";
     return "maitrisee";
+  }
+  function examenValide(examen2) {
+    if (examen2 === null || examen2 === void 0 || examen2 === "") return null;
+    if (!estJour(examen2)) throw new Error(`Date d’examen invalide : « ${examen2} »`);
+    return examen2;
+  }
+  function intervalle(boite, aujourdhui2, examen2) {
+    if (!Number.isInteger(boite) || boite < 1 || boite > BOITE_MAX) throw new Error(`Boîte invalide : ${boite}`);
+    const base2 = INTERVALLES[boite - 1];
+    const ex = examenValide(examen2);
+    if (!ex) return base2;
+    const restants = ecartJours(aujourdhui2, ex);
+    if (restants <= 1) return base2;
+    if (boite === 1) return 1;
+    const plafond = Math.max(PLAFOND_MIN, Math.round(restants * PART_PLAFOND));
+    return Math.min(base2, plafond, restants - 1);
+  }
+  function prochaineDate(boite, aujourdhui2, examen2) {
+    return ajouterJours(aujourdhui2, intervalle(boite, aujourdhui2, examen2));
+  }
+  function dateDue(fiche2, aujourdhui2, examen2) {
+    if (!fiche2 || !fiche2.prochaine) return null;
+    const ex = examenValide(examen2);
+    if (ex) {
+      const veille = ajouterJours(ex, -1);
+      const avantVeille = ajouterJours(ex, -2);
+      if (ecartJours(veille, fiche2.prochaine) > 0 && ecartJours(aujourdhui2, avantVeille) >= 0) return avantVeille;
+    }
+    return fiche2.prochaine;
+  }
+  function situation(fiche2, aujourdhui2, examen2) {
+    if (!fiche2 || !fiche2.boite) return "nouvelle";
+    const e = ecartJours(aujourdhui2, dateDue(fiche2, aujourdhui2, examen2));
+    if (e < 0) return "retard";
+    if (e === 0) return "jour";
+    return "plus-tard";
+  }
+  function estDue(fiche2, aujourdhui2, examen2) {
+    const s = situation(fiche2, aujourdhui2, examen2);
+    return s === "retard" || s === "jour";
+  }
+  function repondueLe(fiche2, jour) {
+    return Boolean(fiche2 && fiche2.historique && fiche2.historique.some((h) => h.jour === jour));
+  }
+  function appliquer(fiche2, reponse, contexte) {
+    const { evaluation } = reponse || {};
+    if (!EVALUATIONS.includes(evaluation)) throw new Error(`Évaluation invalide : « ${evaluation} »`);
+    const { aujourdhui: aujourdhui2, examen: examen2 = null } = contexte || {};
+    if (!estJour(aujourdhui2)) throw new Error(`Jour invalide : « ${aujourdhui2} »`);
+    const avant = fiche2 && fiche2.boite ? fiche2 : null;
+    let effet;
+    let boite;
+    let prochaine;
+    if (!avant) {
+      effet = "premiere";
+      boite = evaluation === "connu" ? 2 : 1;
+    } else if (repondueLe(avant, aujourdhui2)) {
+      effet = "deja-compte";
+    } else if (estDue(avant, aujourdhui2, examen2)) {
+      effet = "revision";
+      boite = evaluation === "connu" ? Math.min(BOITE_MAX, avant.boite + 1) : evaluation === "moitie" ? avant.boite : 1;
+    } else if (evaluation === "rate") {
+      effet = "libre-rate";
+      boite = 1;
+    } else {
+      effet = "libre";
+    }
+    if (boite !== void 0) prochaine = prochaineDate(boite, aujourdhui2, examen2);
+    const entree = {
+      jour: aujourdhui2,
+      moment: reponse.moment || (/* @__PURE__ */ new Date()).toISOString(),
+      resultat: evaluation,
+      compte: effet !== "deja-compte",
+      effet
+    };
+    for (const cle of ["type", "confiance", "surMaisFaux", "score"]) {
+      if (reponse[cle] !== void 0 && reponse[cle] !== null) entree[cle] = reponse[cle];
+    }
+    const nouvelle = {
+      id: avant && avant.id || fiche2 && fiche2.id || contexte.id,
+      boite: boite !== void 0 ? boite : avant.boite,
+      prochaine: prochaine || avant.prochaine,
+      premierJour: avant ? avant.premierJour : aujourdhui2,
+      historique: [...fiche2 && fiche2.historique || [], entree]
+    };
+    return { fiche: nouvelle, effet };
   }
 
   // src/logique/questions.js
@@ -1300,6 +1675,20 @@ p { margin: 0; }
     }
     return res;
   }
+  function reussite7Jours(questions, progression2, aujourdhui2) {
+    const debut = ajouterJours(aujourdhui2, -6);
+    const res = Object.fromEntries(TYPES2.map((t) => [t, { connu: 0, moitie: 0, rate: 0, total: 0 }]));
+    for (const q of questions) {
+      const f = fiche(progression2, q.id);
+      if (!f || !f.historique || !res[q.type]) continue;
+      for (const h of f.historique) {
+        if (!h.compte || ecartJours(debut, h.jour) < 0 || ecartJours(h.jour, aujourdhui2) < 0) continue;
+        res[q.type][h.resultat] += 1;
+        res[q.type].total += 1;
+      }
+    }
+    return res;
+  }
 
   // src/app/donnees.js
   var DEPOT = "Sohteaz-prog/revisea";
@@ -1313,6 +1702,7 @@ p { margin: 0; }
   var dernierRapport = null;
   var annonce = null;
   var indexCache = null;
+  var lecture = { derniere: null, lues: {} };
   var ecouteurs3 = /* @__PURE__ */ new Set();
   function changer(quoi) {
     indexCache = null;
@@ -1333,6 +1723,8 @@ p { margin: 0; }
     for (const [id, f] of await tout("progression")) progression.set(id, f);
     empreintes = await lire("etat", "empreintes") || {};
     dernierRapport = await lire("etat", "rapport") || null;
+    const l = await lire("etat", "lecture");
+    if (l && typeof l === "object") lecture = { derniere: l.derniere || null, lues: l.lues || {} };
     surReglage((cle) => {
       if (cle === "contenuExemple") changer("contenu");
     });
@@ -1351,6 +1743,29 @@ p { margin: 0; }
   function lireRapport() {
     return dernierRapport;
   }
+  function chapitre(code) {
+    const e = chapitres.get(code);
+    return e ? e.chapitre : null;
+  }
+  function notion(id) {
+    const code = String(id).split("-").slice(0, 2).join("-");
+    const c = chapitre(code);
+    const n = c && (c.notions || []).find((x) => x.id === id);
+    return n ? { notion: n, chapitre: c } : null;
+  }
+  function lireLecture() {
+    return lecture;
+  }
+  async function noterLecture(code, section) {
+    const lues2 = new Set(lecture.lues[code] || []);
+    lues2.add(section);
+    lecture = { derniere: { chapitre: code, section }, lues: { ...lecture.lues, [code]: [...lues2].sort((a, b) => a - b) } };
+    try {
+      await ecrire("etat", "lecture", lecture);
+    } catch (e) {
+      journal.alerte("Position de lecture non enregistrée", e);
+    }
+  }
   function lireAnnonce() {
     return annonce;
   }
@@ -1358,6 +1773,20 @@ p { margin: 0; }
     annonce = null;
     changer("annonce");
   }
+  async function enregistrerFiche(id, fiche2) {
+    if (fiche2) progression.set(id, fiche2);
+    else progression.delete(id);
+    try {
+      if (fiche2) await ecrire("progression", id, fiche2);
+      else await supprimer("progression", id);
+    } catch (e) {
+      journal.erreur("Enregistrement de la progression", e);
+      throw e;
+    }
+    changer("progression");
+  }
+  var lireSeance = () => lire("etat", "seance");
+  var enregistrerSeance = (s) => ecrire("etat", "seance", s || null);
   async function integrer({ nom, texte: texte2, source, sha }) {
     const r = lireChapitre(texte2, { nomFichier: nom });
     if (!r.ok) {
@@ -1414,20 +1843,20 @@ p { margin: 0; }
   }
   async function verifierEnLigne({ fetchFn = fetch } = {}) {
     if (typeof navigator !== "undefined" && navigator.onLine === false) return { etat: "hors-ligne" };
-    let liste;
+    let liste2;
     try {
       const r2 = await fetchFn(URL_LISTE, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
       if (r2.status === 404) return await dossierAbsent(fetchFn);
       if (!r2.ok) {
         const restant = r2.headers && r2.headers.get && r2.headers.get("x-ratelimit-remaining");
         throw new Error(`API de GitHub : HTTP ${r2.status}${restant === "0" ? " (limite d’appels atteinte, réessai au prochain démarrage)" : ""}`);
-      } else liste = await r2.json();
+      } else liste2 = await r2.json();
     } catch (e) {
       journal.alerte("Contenu en ligne : liste impossible à lire, on garde le contenu actuel", e);
       return { etat: navigator.onLine === false ? "hors-ligne" : "erreur", message: e.message };
     }
-    const nouveaux = aTelecharger(liste, empreintes);
-    if (!nouveaux.length && !(Array.isArray(liste) && liste.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
+    const nouveaux = aTelecharger(liste2, empreintes);
+    if (!nouveaux.length && !(Array.isArray(liste2) && liste2.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
     if (!nouveaux.length) return { etat: "a-jour" };
     const resultats = [];
     for (const f of nouveaux) {
@@ -1450,6 +1879,403 @@ p { margin: 0; }
     return { etat: "charge", rapport: r };
   }
 
+  // src/logique/seance.js
+  var PASSAGES_MAX = 3;
+  var ECART_REPRISE = 4;
+  var FORMAT_SEANCE = 1;
+  function creerSeance({ ids, jour, mode = "jour", filtre = null, debut = (/* @__PURE__ */ new Date()).toISOString() }) {
+    const vus = /* @__PURE__ */ new Set();
+    const file = [];
+    for (const id of ids) if (!vus.has(id)) {
+      vus.add(id);
+      file.push({ id, passage: 1 });
+    }
+    return { format: FORMAT_SEANCE, jour, mode, filtre, debut, file, position: 0, reponses: [] };
+  }
+  function courante(s) {
+    return s.file[s.position] || null;
+  }
+  function estFinie(s) {
+    return s.position >= s.file.length;
+  }
+  function peutReprendre(s, aujourdhui2) {
+    return Boolean(s && s.format === FORMAT_SEANCE && s.jour === aujourdhui2 && !estFinie(s));
+  }
+  function restantes(s) {
+    return s.file.length - s.position;
+  }
+  function avancer(s, evaluation, extra = {}) {
+    const c = courante(s);
+    if (!c) throw new Error("La séance est terminée");
+    const file = s.file.slice();
+    let reprise = false;
+    if (evaluation !== "connu" && c.passage < PASSAGES_MAX) {
+      const ou = Math.min(s.position + 1 + ECART_REPRISE, file.length);
+      file.splice(ou, 0, { id: c.id, passage: c.passage + 1 });
+      reprise = true;
+    }
+    return {
+      ...s,
+      file,
+      position: s.position + 1,
+      reponses: [...s.reponses, { id: c.id, passage: c.passage, evaluation, reprise, ...extra }]
+    };
+  }
+  function repondre({ seance: seance2, fiche: fiche2, reponse, aujourdhui: aujourdhui2, examen: examen2 = null }) {
+    const c = courante(seance2);
+    if (!c) throw new Error("La séance est terminée");
+    if (fiche2 && fiche2.id && fiche2.id !== c.id) throw new Error(`Fiche ${fiche2.id} ≠ question ${c.id}`);
+    const r = appliquer(fiche2, reponse, { aujourdhui: aujourdhui2, examen: examen2, id: c.id });
+    return {
+      seance: avancer(seance2, reponse.evaluation, { effet: r.effet }),
+      fiche: r.fiche,
+      effet: r.effet,
+      annulation: { seance: seance2, fiche: fiche2 }
+    };
+  }
+  function bilan(s, parId) {
+    const res = { questions: 0, connu: 0, moitie: 0, rate: 0, parType: {}, ratees: [], reprises: 0 };
+    for (const r of s.reponses) {
+      if (r.passage > 1) {
+        res.reprises += 1;
+        continue;
+      }
+      res.questions += 1;
+      res[r.evaluation] += 1;
+      const type = parId && parId.get(r.id) && parId.get(r.id).type || "inconnu";
+      res.parType[type] = res.parType[type] || { connu: 0, moitie: 0, rate: 0 };
+      res.parType[type][r.evaluation] += 1;
+      if (r.evaluation === "rate") res.ratees.push(r.id);
+    }
+    return res;
+  }
+
+  // src/app/seances.js
+  var seance = null;
+  var annulation = null;
+  var ecouteurs4 = /* @__PURE__ */ new Set();
+  var prevenir2 = () => {
+    for (const f of ecouteurs4) {
+      try {
+        f();
+      } catch (e) {
+        journal.erreur("Écouteur de séance", e);
+      }
+    }
+  };
+  function surSeance(fn) {
+    ecouteurs4.add(fn);
+    return () => ecouteurs4.delete(fn);
+  }
+  var aujourdhui = () => jourDe(/* @__PURE__ */ new Date());
+  function examen() {
+    const e = reglage("examen");
+    return estJour(e) ? e : null;
+  }
+  async function chargerSeance() {
+    try {
+      seance = await lireSeance() || null;
+    } catch (e) {
+      journal.alerte("Séance enregistrée illisible", e);
+      seance = null;
+    }
+    if (seance && !peutReprendre(seance, aujourdhui())) seance = null;
+  }
+  function seanceActuelle() {
+    return seance;
+  }
+  function seanceAReprendre() {
+    return seance && peutReprendre(seance, aujourdhui()) ? seance : null;
+  }
+  async function demarrerSeance({ ids, mode = "jour", filtre = null, titre = "" }) {
+    seance = { ...creerSeance({ ids, jour: aujourdhui(), mode, filtre }), titre };
+    annulation = null;
+    await enregistrerSeance(seance);
+    journal.info("Séance commencée", { mode, filtre, questions: ids.length });
+    prevenir2();
+    return seance;
+  }
+  async function repondreSeance(reponse) {
+    const c = courante(seance);
+    if (!c) throw new Error("La séance est terminée");
+    const avant = lireProgression().get(c.id);
+    const r = repondre({ seance, fiche: avant, reponse, aujourdhui: aujourdhui(), examen: examen() });
+    await enregistrerFiche(c.id, r.fiche);
+    annulation = { id: c.id, seance, fiche: avant };
+    seance = r.seance;
+    try {
+      await enregistrerSeance(seance);
+    } catch (e) {
+      journal.alerte("Séance non enregistrée (la réponse est gardée)", e);
+    }
+    const derniere = seance.reponses[seance.reponses.length - 1];
+    journal.info("Réponse", { id: c.id, passage: c.passage, evaluation: reponse.evaluation, effet: r.effet });
+    prevenir2();
+    return { effet: r.effet, fiche: r.fiche, reprise: derniere.reprise };
+  }
+  async function annulerDerniere() {
+    if (!annulation) return null;
+    const a = annulation;
+    annulation = null;
+    await enregistrerFiche(a.id, a.fiche);
+    seance = a.seance;
+    await enregistrerSeance(seance);
+    journal.info("Réponse annulée", { id: a.id });
+    prevenir2();
+    return a.id;
+  }
+  function oublierAnnulation() {
+    annulation = null;
+  }
+  async function cloreSiFinie() {
+    if (seance && estFinie(seance)) {
+      try {
+        await enregistrerSeance(null);
+      } catch (e) {
+        journal.alerte("Séance finie non effacée", e);
+      }
+      journal.info("Séance terminée", { reponses: seance.reponses.length });
+    }
+  }
+
+  // src/logique/liste.js
+  var NOUVELLES_PAR_JOUR = 20;
+  function hacher(texte2) {
+    let h = 2166136261;
+    for (let i = 0; i < texte2.length; i++) {
+      h ^= texte2.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+  function alea(graine) {
+    let a = hacher(String(graine));
+    return () => {
+      a = a + 1831565813 >>> 0;
+      let t = a;
+      t = Math.imul(t ^ t >>> 15, t | 1);
+      t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function melanger(tableau, graine) {
+    const r = alea(graine);
+    const t = tableau.slice();
+    for (let i = t.length - 1; i > 0; i--) {
+      const j = Math.floor(r() * (i + 1));
+      [t[i], t[j]] = [t[j], t[i]];
+    }
+    return t;
+  }
+  function nouvellesVuesLe(questions, progression2, jour) {
+    let n = 0;
+    for (const q of questions) {
+      const f = fiche(progression2, q.id);
+      if (f && f.premierJour === jour) n += 1;
+    }
+    return n;
+  }
+  function dansApproches(q, approches) {
+    return !approches || approches.includes(q.approche);
+  }
+  function listeDuJour({ questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2 = null, nouvellesParJour = NOUVELLES_PAR_JOUR, approches = null }) {
+    const retard = [];
+    const jour = [];
+    const nouvellesToutes = [];
+    const duesParApproche = {};
+    let duesHorsApproches = 0;
+    for (const q of questions) {
+      const f = fiche(progression2, q.id);
+      const s = situation(f, aujourdhui2, examen2);
+      const dedans = dansApproches(q, approches);
+      if (s === "nouvelle") {
+        if (dedans) nouvellesToutes.push(q.id);
+        continue;
+      }
+      if (repondueLe(f, aujourdhui2) || s !== "retard" && s !== "jour") continue;
+      duesParApproche[q.approche] = (duesParApproche[q.approche] || 0) + 1;
+      if (!dedans) {
+        duesHorsApproches += 1;
+        continue;
+      }
+      (s === "retard" ? retard : jour).push(q.id);
+    }
+    const nouvellesVues = nouvellesVuesLe(questions, progression2, aujourdhui2);
+    const nouvellesRestantes = Math.max(0, nouvellesParJour - nouvellesVues);
+    const groupes = {
+      retard: melanger(retard, `${aujourdhui2}|retard`),
+      jour: melanger(jour, `${aujourdhui2}|jour`),
+      nouvelles: melanger(nouvellesToutes.slice(0, nouvellesRestantes), `${aujourdhui2}|nouvelles`)
+    };
+    const ids = [...groupes.retard, ...groupes.jour, ...groupes.nouvelles];
+    const ordre = [...APPROCHES, "EXE"];
+    const horsSelection = Object.entries(duesParApproche).filter(([code]) => approches && !approches.includes(code)).sort((a, b) => ordre.indexOf(a[0]) - ordre.indexOf(b[0]));
+    const approcheDe = new Map(questions.map((q) => [q.id, q.approche]));
+    const parApproche = {};
+    for (const id of ids) parApproche[approcheDe.get(id)] = (parApproche[approcheDe.get(id)] || 0) + 1;
+    return {
+      ...groupes,
+      ids,
+      nouvellesVues,
+      nouvellesRestantes,
+      nouvellesDisponibles: nouvellesToutes.length,
+      parApproche,
+      duesParApproche,
+      duesHorsApproches,
+      horsSelection
+    };
+  }
+  function cochees(selection, disponibles) {
+    return selection ? disponibles.filter((c) => selection.includes(c)) : disponibles.slice();
+  }
+  var ranger = (codes, disponibles) => codes.length === disponibles.length ? null : codes;
+  function basculerApproche(selection, code, disponibles) {
+    const avant = cochees(selection, disponibles);
+    if (!disponibles.includes(code)) return { approches: selection, refuse: true };
+    if (avant.includes(code)) {
+      if (avant.length <= 1) return { approches: selection, refuse: true };
+      return { approches: ranger(avant.filter((c) => c !== code), disponibles), refuse: false };
+    }
+    return { approches: ranger(disponibles.filter((c) => avant.includes(c) || c === code), disponibles), refuse: false };
+  }
+  function cocherToutes() {
+    return null;
+  }
+  function nbCochees(selection, disponibles) {
+    return cochees(selection, disponibles).length;
+  }
+  function ajouterHorsSelection(selection, liste2, disponibles) {
+    const avant = cochees(selection, disponibles);
+    const ajout = liste2.horsSelection.map(([code]) => code);
+    return ranger(disponibles.filter((c) => avant.includes(c) || ajout.includes(c)), disponibles);
+  }
+  function listeLibre({ questions, filtre = {}, graine, approches = null }) {
+    const explicite = Boolean(filtre.approche || filtre.chapitre);
+    const ids = questions.filter((q) => (!filtre.approche || q.approche === filtre.approche) && (!filtre.chapitre || q.chapitre === filtre.chapitre)).filter((q) => explicite || dansApproches(q, approches)).map((q) => q.id);
+    return melanger(ids, graine ?? JSON.stringify(filtre));
+  }
+  function filtrerTypes(ids, parId, types) {
+    const ok = new Set(types);
+    return ids.filter((id) => parId.get(id) && ok.has(parId.get(id).type));
+  }
+  function compterTypes(ids, parId) {
+    const n = { flash: 0, qcm: 0, ouverte: 0 };
+    for (const id of ids) {
+      const q = parId.get(id);
+      if (q && q.type in n) n[q.type] += 1;
+    }
+    return n;
+  }
+
+  // src/logique/tableau.js
+  function approchesDisponibles(contenuExemple) {
+    return contenuExemple ? [...APPROCHES, APPROCHE_TEST] : [...APPROCHES];
+  }
+  var codeCourt = (chapitre2) => String(chapitre2).split("-")[1] || String(chapitre2);
+  var numeroChapitre = (chapitre2) => Number(codeCourt(chapitre2).slice(1)) || 0;
+  function pourcentConnu(r) {
+    return r && r.total ? Math.round(r.connu / r.total * 100) : null;
+  }
+  function dansJours(n) {
+    if (n === 0) return "aujourd’hui";
+    if (n === 1) return "demain";
+    if (n > 1) return `dans ${n} jours`;
+    if (n === -1) return "hier";
+    return `il y a ${-n} jours`;
+  }
+  function connuesDe(n) {
+    return (n.connue || 0) + (n.maitrisee || 0);
+  }
+  function tableauDeBord({ index: index2, progression: progression2, aujourdhui: aujourdhui2, examen: examen2 = null, nouvellesParJour, approches = null, contenuExemple = false }) {
+    const disponibles = approchesDisponibles(contenuExemple);
+    const liste2 = listeDuJour({ questions: index2.questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2, nouvellesParJour, approches });
+    const etats = etatsPar(index2.questions, progression2, "approche");
+    const r7 = reussite7Jours(index2.questions, progression2, aujourdhui2);
+    const cochees2 = approches ? disponibles.filter((c) => approches.includes(c)) : disponibles;
+    return {
+      joursAvantExamen: examen2 ? ecartJours(aujourdhui2, examen2) : null,
+      liste: liste2,
+      aReviser: liste2.ids.length,
+      cochees: cochees2,
+      toutes: nbCochees(approches, disponibles) === disponibles.length,
+      horsSelection: liste2.horsSelection,
+      nbHorsSelection: liste2.horsSelection.reduce((s, [, n]) => s + n, 0),
+      nouvellesDisponibles: liste2.nouvellesDisponibles,
+      reussite: Object.fromEntries(TYPES2.map((t) => [t, pourcentConnu(r7[t])])),
+      approches: disponibles.filter((c) => etats[c]).map((code) => ({
+        code,
+        nom: NOM_APPROCHE[code],
+        total: etats[code].total,
+        connues: connuesDe(etats[code]),
+        etats: etats[code]
+      })),
+      vide: index2.questions.length === 0
+    };
+  }
+  function choixLancement({
+    index: index2,
+    progression: progression2,
+    aujourdhui: aujourdhui2,
+    examen: examen2 = null,
+    nouvellesParJour,
+    approches = null,
+    types = TYPES2,
+    mode = "jour",
+    filtre = null,
+    graine,
+    contenuExemple = false
+  }) {
+    const disponibles = approchesDisponibles(contenuExemple);
+    const explicite = Boolean(filtre && (filtre.approche || filtre.chapitre));
+    let base2;
+    let pastilles = null;
+    if (mode === "jour") {
+      const liste2 = listeDuJour({ questions: index2.questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2, nouvellesParJour, approches });
+      base2 = liste2.ids;
+      pastilles = Object.fromEntries(disponibles.map((c) => [
+        c,
+        !approches || approches.includes(c) ? liste2.parApproche[c] || 0 : liste2.duesParApproche[c] || 0
+      ]));
+    } else {
+      base2 = listeLibre({ questions: index2.questions, filtre: filtre || {}, graine, approches });
+      if (!explicite) {
+        pastilles = Object.fromEntries(disponibles.map((c) => [c, index2.questions.filter((q) => q.approche === c).length]));
+      }
+    }
+    return { ids: filtrerTypes(base2, index2.parId, types), parType: compterTypes(base2, index2.parId), pastilles, explicite };
+  }
+  function nouvellesSuivantes({ index: index2, progression: progression2, approches = null, types = TYPES2, n = 10, sauf = [] }) {
+    const exclues = new Set(sauf);
+    const ok = new Set(types);
+    return index2.questions.filter((q) => !fiche(progression2, q.id) && !exclues.has(q.id) && ok.has(q.type) && (!approches || approches.includes(q.approche))).slice(0, n).map((q) => q.id);
+  }
+  function sommaireEntrainement({ index: index2, progression: progression2, contenuExemple = false }) {
+    const parChap = etatsPar(index2.questions, progression2, "chapitre");
+    const parApp = etatsPar(index2.questions, progression2, "approche");
+    return approchesDisponibles(contenuExemple).filter((code) => index2.chapitres.some((c) => c.approche === code)).map((code) => ({
+      code,
+      nom: NOM_APPROCHE[code],
+      etats: parApp[code] || { total: 0 },
+      connues: connuesDe(parApp[code] || {}),
+      chapitres: index2.chapitres.filter((c) => c.approche === code).map((c) => {
+        const e = parChap[c.chapitre] || { total: 0 };
+        return { ...c, etats: e, connues: connuesDe(e), toutNouveau: e.total > 0 && e.nouvelle === e.total };
+      })
+    }));
+  }
+  function etatNotion({ questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2 = null }) {
+    if (!questions.length) return { etat: null, prochaine: null, nb: 0 };
+    let rang = ETATS.length;
+    let prochaine = null;
+    for (const q of questions) {
+      const f = fiche(progression2, q.id);
+      rang = Math.min(rang, ETATS.indexOf(etatDe(f)));
+      const d = dateDue(f, aujourdhui2, examen2);
+      if (d && (!prochaine || ecartJours(d, prochaine) > 0)) prochaine = d;
+    }
+    return { etat: ETATS[rang], prochaine, nb: questions.length };
+  }
+
   // src/ecrans/composants/logo.js
   var BOULES = [
     [6.5, "--trv"],
@@ -1469,15 +2295,40 @@ p { margin: 0; }
     return el("div", { class: "marque-bloc" }, el("div", { class: "marque" }, "Revisea"), rangee);
   }
 
-  // src/ecrans/pile-essai.js
-  function enteteRetour(titre) {
+  // src/ecrans/composants/communs.js
+  function enteteRetour(titre, ...apres) {
     return el(
       "header",
       { class: "entete" },
       el("button", { class: "btn-icone entete-retour", "aria-label": "Retour", onclick: retour }, icone("retour", 22, 2)),
-      el("h1", { class: "titre-ecran" }, titre)
+      el("h1", { class: "titre-ecran" }, titre),
+      apres
     );
   }
+  var rubrique = (texte2, ...apres) => el("div", { class: "rubrique" }, el("span", null, texte2), apres);
+  function barreEtats(n, classe = "") {
+    const total = n && n.total || 0;
+    const part = (k) => total ? n[k] / total * 100 : 0;
+    const b = el("div", {
+      class: `barre-etats ${classe}`,
+      role: "img",
+      "aria-label": total ? `${n.nouvelle} nouvelles, ${n["en-cours"]} en cours, ${n.connue} connues, ${n.maitrisee} maîtrisées` : "aucune question"
+    });
+    for (const [k, c] of [["nouvelle", "n0"], ["en-cours", "n1"], ["connue", "n2"], ["maitrisee", "n3"]]) {
+      const s = el("span", { class: c });
+      s.style.width = `${part(k)}%`;
+      b.append(s);
+    }
+    return b;
+  }
+  var point = (code) => el("span", { class: `point app-${code}`, "aria-hidden": "true" });
+  var libelleChapitre = (q) => `${q.approche} · Chapitre ${numeroChapitre(q.chapitre)}`;
+  var nomApproche = (code) => NOM_APPROCHE[code] || code;
+  var LIBELLE_TYPE = Object.freeze({ flash: "Flashcard", qcm: "QCM", ouverte: "Ouverte" });
+  var LIBELLE_TYPES = Object.freeze({ flash: "Flashcards", qcm: "QCM", ouverte: "Questions ouvertes" });
+  var pluriel = (n, mot, motPluriel = `${mot}s`) => `${n} ${n > 1 ? motPluriel : mot}`;
+
+  // src/ecrans/pile-essai.js
   var ecranPileEssai = {
     creer({ n = 1, auto = false } = {}) {
       const pile2 = el("p", { class: "petit discret chiffres" });
@@ -1556,7 +2407,7 @@ p { margin: 0; }
       ) };
     }
   };
-  function barreEtats(n) {
+  function barreEtats2(n) {
     const part = (k) => `${n.total ? n[k] / n.total * 100 : 0}%`;
     return el(
       "div",
@@ -1587,7 +2438,7 @@ p { margin: 0; }
             "div",
             { class: "chapitre-ligne", "data-chapitre": c.chapitre },
             el("div", { class: "chapitre-nom" }, el("strong", null, c.chapitre), ` · ${c.titre}`, el("span", { class: "discret chiffres" }, ` · ${c.nb}`)),
-            barreEtats(etats[c.chapitre] || { total: 0 })
+            barreEtats2(etats[c.chapitre] || { total: 0 })
           ))
         ));
         const caches2 = chapitresCharges().length - chapitres2.length;
@@ -1687,11 +2538,117 @@ p { margin: 0; }
   }
 
   // src/ecrans/accueil.js
+  function compteARebours(t) {
+    const n = t.joursAvantExamen;
+    let gros;
+    let petit = "Examen dans";
+    if (n === null) {
+      petit = "Date d’examen";
+      gros = "à régler";
+    } else if (n > 1) gros = `${n} jours`;
+    else if (n === 1) gros = "demain";
+    else if (n === 0) {
+      petit = "Examen";
+      gros = "aujourd’hui";
+    } else {
+      petit = "Examen";
+      gros = "passé";
+    }
+    return el(
+      "div",
+      { class: "accueil-compte" },
+      el("div", { class: "accueil-compte-g" }, el("span", { class: "petit-2" }, petit), el("span", { class: "chiffre-cle chiffres", "data-test": "compte-examen" }, gros)),
+      el("span", { class: "petit-2", "data-test": "nouvelles-dispo" }, `${pluriel(t.nouvellesDisponibles, "nouvelle")} disponible${t.nouvellesDisponibles > 1 ? "s" : ""}`)
+    );
+  }
   var ecranAccueil = {
     creer() {
+      const corps = el("div", { class: "accueil-corps" });
+      function rendre() {
+        const idx = index();
+        const contenuExemple = Boolean(reglage("contenuExemple"));
+        const t = tableauDeBord({
+          index: idx,
+          progression: lireProgression(),
+          aujourdhui: aujourdhui(),
+          examen: examen(),
+          nouvellesParJour: reglage("nouvellesParJour"),
+          approches: reglage("approches"),
+          contenuExemple
+        });
+        const enCours = seanceAReprendre();
+        const morceaux = [];
+        if (enCours) {
+          morceaux.push(el(
+            "div",
+            { class: "bandeau bandeau-clair", "data-test": "bandeau-reprise" },
+            el("span", null, `Séance en cours · ${pluriel(restantes(enCours), "question restante", "questions restantes")}`),
+            el("button", { type: "button", onclick: () => ouvrir2("session") }, "Reprendre")
+          ));
+        }
+        if (t.vide) {
+          const caches2 = chapitresCharges().length;
+          morceaux.push(compteARebours(t), el(
+            "section",
+            { class: "bloc", "data-test": "accueil-vide" },
+            el("p", { class: "libelle" }, "Aucune question pour l’instant"),
+            el("p", { class: "discret" }, caches2 ? "Seuls des chapitres d’exemple sont chargés (cachés). Les vrais chapitres arriveront dans le dossier contenu/ du dépôt." : "Les chapitres déposés dans le dossier contenu/ du dépôt sont chargés à l’ouverture. Tu peux aussi importer un fichier dans Réglages > Contenu."),
+            el("button", { type: "button", class: "btn btn-secondaire", onclick: () => ouvrir2("reglages") }, "Réglages > Contenu")
+          ));
+          if (MODE_TEST) morceaux.push(el("p", { class: "petit discret" }, "Version test : active « Contenu d’exemple » dans le menu de test (Réglages, 5 touchers sur la version) pour essayer les séances."));
+          remplir(corps, ...morceaux);
+          return;
+        }
+        morceaux.push(compteARebours(t));
+        morceaux.push(el(
+          "button",
+          { type: "button", class: "btn-reviser", "data-test": "a-reviser", onclick: () => ouvrir2("lancement", { mode: "jour" }) },
+          el("span", null, "À réviser aujourd’hui"),
+          el("span", { class: "btn-reviser-n chiffres" }, String(t.aReviser), icone("chevronDroite", 20, 2.2))
+        ));
+        const sous = [el("span", { class: "petit-2 accueil-cochees" }, `Approches cochées : ${t.toutes ? "toutes" : t.cochees.join(" · ")}`)];
+        if (t.nbHorsSelection > 0) {
+          sous.push(el(
+            "div",
+            { class: "hors-selection", "data-test": "hors-selection" },
+            el("span", { class: "points" }, t.horsSelection.map(([c]) => point(c))),
+            el(
+              "span",
+              { class: "hors-textes" },
+              el("span", null, el("b", null, `${t.nbHorsSelection} en retard`), " hors sélection"),
+              el("span", { class: "hors-detail" }, t.horsSelection.flatMap(([c, n], i) => [i ? " · " : null, el("span", { class: "insecable" }, `${c} ${n}`)]))
+            ),
+            el("button", {
+              type: "button",
+              class: "btn-petit",
+              onclick: () => changerReglage("approches", ajouterHorsSelection(reglage("approches"), t.liste, approchesDisponibles(contenuExemple)))
+            }, "Ajouter")
+          ));
+        }
+        morceaux.push(el("div", { class: "accueil-sous" }, sous));
+        const tuiles = [["flash", "Flashcards"], ["qcm", "QCM"], ["ouverte", "Ouvertes"]].map(([k, nom]) => el(
+          "div",
+          { class: "tuile" },
+          el("span", { class: "petit-2" }, nom),
+          el("span", { class: "tuile-val chiffres", "data-test": `reussite-${k}` }, t.reussite[k] === null ? "—" : `${t.reussite[k]} %`)
+        ));
+        morceaux.push(el("div", { class: "pile-petite" }, rubrique("Réussite · 7 derniers jours"), el("div", { class: "tuiles" }, tuiles)));
+        morceaux.push(el("div", { class: "bloc-approches" }, t.approches.map((a) => el(
+          "div",
+          { class: `ligne-approche app-${a.code}`, "data-approche": a.code },
+          el(
+            "div",
+            { class: "ligne-approche-tete" },
+            el("span", { class: "nom-approche" }, point(a.code), el("b", null, a.code), el("span", { class: "discret" }, a.nom)),
+            el("span", { class: "petit-2 chiffres" }, `${a.connues} / ${a.total} connues`)
+          ),
+          barreEtats(a.etats)
+        ))));
+        remplir(corps, ...morceaux);
+      }
       const noeud = el(
         "main",
-        { class: "ecran" },
+        { class: "ecran ecran-accueil" },
         el(
           "header",
           { class: "accueil-entete" },
@@ -1700,380 +2657,26 @@ p { margin: 0; }
         ),
         bandeauMaj(),
         bandeauContenu(),
-        el(
-          "section",
-          { class: "bloc" },
-          el("p", { class: "libelle" }, "Coquille de test · essai 2"),
-          MODE_TEST ? el(
-            "p",
-            { class: "petit discret" },
-            "Version test : aperçu dans claude.ai. Le bouton retour du téléphone, l’installation, le hors ligne et la mise à jour ne s’essaient que sur l’appli publiée."
-          ) : null,
-          el(
-            "p",
-            { class: "discret" },
-            "Cette version sert à vérifier l’installation, le hors ligne, la mise à jour et le bouton retour. ",
-            "Le moteur et le chargement du contenu sont en place (Réglages > Contenu) ; les écrans de révision arrivent à l’étape suivante."
-          )
-        ),
-        el(
-          "button",
-          { class: "btn btn-principal btn-bloc", onclick: () => ouvrir2("prototype-glissement") },
-          "Essayer le glissement des flashcards"
-        ),
-        el(
-          "button",
-          { class: "btn btn-secondaire btn-bloc", onclick: () => ouvrir2("pile-essai", { n: 1 }) },
-          "Essai du bouton retour"
-        ),
-        el("p", { class: "petit discret pied-version chiffres" }, `version ${VERSION}${MODE_TEST ? " · version test" : ""}`)
-      );
-      return { noeud };
-    }
-  };
-
-  // src/ecrans/reglages.js
-  function groupe(titre, resume, ouvert, ...corps) {
-    const resumeEl = el("span", { class: "groupe-resume" }, resume);
-    const d = el(
-      "details",
-      { class: "groupe", open: ouvert },
-      el(
-        "summary",
-        null,
-        el("span", { class: "groupe-titres" }, el("span", { class: "groupe-titre" }, titre), resumeEl),
-        el("span", { class: "chevron" }, icone("chevronBas", 18, 2))
-      ),
-      el("div", { class: "groupe-corps" }, corps)
-    );
-    d.majResume = (t) => {
-      resumeEl.textContent = t;
-    };
-    return d;
-  }
-  function segments(options, valeur, quandChoisi) {
-    const boutons = options.map(([v, texte2], i) => el("button", {
-      type: "button",
-      "aria-pressed": String(v === valeur),
-      onclick: () => {
-        boutons.forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
-        quandChoisi(v);
-      }
-    }, texte2));
-    return el("div", { class: "segments", role: "group" }, boutons);
-  }
-  var THEMES = [["auto", "Auto"], ["clair", "Clair"], ["sombre", "Sombre"]];
-  var ecranReglages = {
-    creer() {
-      const nomTheme = (v) => THEMES.find((t) => t[0] === v)[1];
-      const gApparence = groupe(
-        "Apparence",
-        nomTheme(reglage("theme")),
-        true,
-        segments(THEMES, reglage("theme"), (v) => {
-          changerReglage("theme", v);
-          gApparence.majResume(nomTheme(v));
-        })
-      );
-      const etatStockage = el("span", { class: "rangee-val" }, "…");
-      const boutonPersist = el("button", {
-        class: "btn btn-secondaire",
-        hidden: true,
-        onclick: async () => {
-          const ok = await demanderPersistance();
-          majStockage();
-          toast(ok ? "Le stockage est maintenant protégé." : "Chrome n’a pas accordé la protection. Elle vient souvent après l’installation de l’appli.");
-        }
-      }, "Protéger le stockage");
-      async function majStockage() {
-        if (estEnMemoire()) {
-          etatStockage.textContent = "en mémoire seulement (rien n’est gardé)";
-          return;
-        }
-        const p = await estPersistant();
-        etatStockage.textContent = p === null ? "non pris en charge" : p ? "protégé" : "non protégé";
-        boutonPersist.hidden = p !== false;
-      }
-      const gContenu = groupe("Contenu", resumeContenu(), false, corpsContenu(() => gContenu.majResume(resumeContenu())));
-      const gSauvegarde = groupe(
-        "Sauvegarde",
-        "Sauvegarder / Restaurer : à l’étape 8",
-        false,
-        el("div", { class: "rangee" }, el("span", { class: "rangee-nom" }, "Stockage"), etatStockage),
-        boutonPersist
-      );
-      let touchers = [];
-      const version = el("button", {
-        type: "button",
-        class: "btn-discret petit discret chiffres",
-        style: { border: 0, background: "none", minHeight: "44px", padding: "0 4px", textDecoration: "none" },
-        onclick: () => {
-          const t = Date.now();
-          touchers = touchers.filter((x) => t - x < 3e3).concat(t);
-          if (touchers.length >= 5) {
-            touchers = [];
-            ouvrir2("test");
-          }
-        }
-      }, `Revisea · version ${VERSION}`);
-      const boutonMaj = el("button", { class: "btn btn-secondaire", style: { minHeight: "44px", fontSize: "14px" } });
-      let verif = false;
-      function majBouton() {
-        boutonMaj.textContent = verif ? "Vérification…" : etatMaj.etat === "disponible" ? `Installer ${etatMaj.distante}` : "Mettre à jour";
-      }
-      boutonMaj.addEventListener("click", async () => {
-        if (etatMaj.etat === "disponible") {
-          boutonMaj.textContent = "Installation…";
-          try {
-            await installer();
-          } catch (e) {
-            toast(e.message);
-            majBouton();
-          }
-          return;
-        }
-        verif = true;
-        majBouton();
-        const r = await verifier();
-        verif = false;
-        majBouton();
-        if (r.etat === "a-jour") toast("Revisea est à jour.");
-        else if (r.etat === "hors-ligne") toast("Hors ligne : impossible de vérifier pour l’instant.");
-        else if (r.etat === "erreur") toast("La vérification a échoué. Le détail est dans le journal.");
-      });
-      surChangementMaj(majBouton);
-      majBouton();
-      const noeud = el(
-        "main",
-        { class: "ecran" },
-        enteteRetour("Réglages"),
-        bandeauMaj(),
-        gApparence,
-        gContenu,
-        gSauvegarde,
+        corps,
         el(
           "div",
-          { style: { marginTop: "auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" } },
-          version,
-          boutonMaj
-        )
+          { class: "accueil-pied" },
+          el("button", { type: "button", class: "btn btn-secondaire btn-grand", onclick: () => ouvrir2("entrainer") }, "S’entraîner"),
+          el("button", { type: "button", class: "btn btn-secondaire btn-grand", onclick: () => ouvrir2("etudier") }, "Étudier")
+        ),
+        MODE_TEST ? el("p", { class: "petit discret centre" }, `version ${VERSION} · version test (aperçu dans claude.ai : ni retour du téléphone, ni installation)`) : null
       );
-      return { noeud, quandAffiche: () => {
-        majStockage();
-        gContenu.majResume(resumeContenu());
-      } };
-    }
-  };
-
-  // src/donnees/EXE-C99.json
-  var EXE_C99_default = {
-    format: 1,
-    approche: "EXE",
-    chapitre: "EXE-C99",
-    ordre: 99,
-    titre: "Fichier volontairement faux (doit être refusé)",
-    mise_a_jour: "2026-11-28",
-    dernier_id: { notion: 1, question: 6 },
-    cours: [],
-    notions: [
-      { id: "EXE-C99-N01", titre: "Notion", definition: "Inventée.", idee_cle: "…", sources: ["exemple inventé"] }
-    ],
-    questions: [
-      { id: "EXE-C99-Q001", notion: "EXE-C99-N01", type: "qcm", enonce: "QCM à trois propositions", choix: ["a", "b", "c"], bonne: 0, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "qcm", enonce: "Bonne réponse hors des propositions", choix: ["a", "b", "c", "d"], bonne: 4, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "flash", enonce: "Identifiant en double", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q004", notion: "EXE-C99-N07", type: "flash", enonce: "Notion introuvable", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "PTR-C01-Q005", notion: "EXE-C99-N01", type: "flash", enonce: "Préfixe d'un autre chapitre", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q006", notion: "EXE-C99-N01", type: "ouverte", enonce: "Ouverte sans critères", reponse_modele: "…", explication: "…", difficulte: 2, source: "exemple inventé", origine: "generee" }
-    ]
-  };
-
-  // src/ecrans/test.js
-  function rangeeBouton(nom, val, faire) {
-    return el(
-      "button",
-      { type: "button", class: "rangee", onclick: faire },
-      el("span", { class: "rangee-nom" }, nom),
-      val ? el("span", { class: "rangee-val" }, val) : null,
-      el("span", { class: "discret" }, icone("chevronDroite", 16, 2))
-    );
-  }
-  function boutonConfirme(texte2, texteConfirmer, faire, classe = "btn btn-secondaire btn-bloc") {
-    let arme = false;
-    let minuterie;
-    const b = el("button", {
-      type: "button",
-      class: classe,
-      onclick: () => {
-        if (!arme) {
-          arme = true;
-          b.textContent = texteConfirmer;
-          minuterie = setTimeout(() => {
-            arme = false;
-            b.textContent = texte2;
-          }, 4e3);
-          return;
-        }
-        clearTimeout(minuterie);
-        arme = false;
-        b.textContent = texte2;
-        faire();
-      }
-    }, texte2);
-    return b;
-  }
-  var ecranTest = {
-    creer() {
-      const noeud = el(
-        "main",
-        { class: "ecran" },
-        enteteRetour("Menu de test"),
-        el(
-          "section",
-          { class: "bloc" },
-          rangeeBouton("Journal de diagnostic", `${journal.lignes().length} lignes`, () => ouvrir2("journal")),
-          rangeeBouton("Nuancier des approches", "clair et sombre", () => ouvrir2("nuancier")),
-          rangeeBouton("Contenu chargé", "rangé par approche", () => ouvrir2("contenu-charge")),
-          el(
-            "div",
-            { class: "rangee", "data-test": "jour-revision" },
-            el(
-              "span",
-              { class: "rangee-nom" },
-              "Jour de révision",
-              el("br"),
-              el("span", { class: "petit discret" }, `change à ${HEURE_BASCULE} h, heure du téléphone`)
-            ),
-            el("span", { class: "rangee-val" }, jourDe(/* @__PURE__ */ new Date()))
-          ),
-          el(
-            "div",
-            { class: "ligne-interrupteur", style: { borderTop: "1px solid var(--trait)" } },
-            el("span", null, "Contenu d’exemple (EXE)", el("br"), el("span", { class: "petit discret" }, "Faux chapitres de test EXE-C01 et EXE-C02")),
-            el("button", {
-              type: "button",
-              class: "interrupteur",
-              role: "switch",
-              "aria-checked": String(reglage("contenuExemple")),
-              "aria-label": "Contenu d’exemple",
-              onclick: (ev) => {
-                const v = !reglage("contenuExemple");
-                changerReglage("contenuExemple", v);
-                ev.currentTarget.setAttribute("aria-checked", String(v));
-              }
-            })
-          )
-        ),
-        el("button", {
-          type: "button",
-          class: "btn btn-secondaire btn-bloc",
-          onclick: async () => {
-            const r = await importerFichiers([{ nom: "EXE-C99.json", texte: JSON.stringify(EXE_C99_default) }]);
-            toast(`Import : ${r.total.texte}.`, { texte: "Voir", faire: () => ouvrir2("rapport") });
-          }
-        }, "Importer un fichier volontairement faux (EXE-C99)"),
-        el("button", {
-          type: "button",
-          class: "btn btn-secondaire btn-bloc",
-          onclick: () => setTimeout(() => {
-            throw new Error("Erreur d’essai volontaire (menu de test)");
-          }, 0)
-        }, "Provoquer une erreur (essai du message)"),
-        boutonConfirme("Forcer la mise à jour", "Toucher encore pour confirmer", forcerMaj),
-        el("p", { class: "petit discret" }, "Forcer la mise à jour vide le cache de l’appli et recharge depuis Internet. Ta progression n’est pas touchée.")
-      );
-      return { noeud };
-    }
-  };
-  var ecranJournal = {
-    creer() {
-      const texte2 = el("pre", { class: "journal-texte" });
-      const maj = () => {
-        texte2.textContent = journal.texte();
-      };
-      const noeud = el(
-        "main",
-        { class: "ecran" },
-        enteteRetour("Journal"),
-        el(
-          "div",
-          { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" } },
-          el("button", {
-            type: "button",
-            class: "btn btn-principal",
-            style: { minHeight: "48px", fontSize: "15px" },
-            onclick: async () => {
-              try {
-                await navigator.clipboard.writeText(journal.texte());
-                toast("Journal copié.");
-              } catch {
-                toast("Copie impossible : sélectionne le texte à la main.");
-              }
-            }
-          }, "Copier"),
-          navigator.share ? el("button", { type: "button", class: "btn btn-secondaire", onclick: () => navigator.share({ title: "Journal Revisea", text: journal.texte() }).catch(() => {
-          }) }, "Partager") : boutonConfirme("Vider", "Confirmer", async () => {
-            await journal.vider();
-            maj();
-          }, "btn btn-secondaire")
-        ),
-        texte2,
-        navigator.share ? boutonConfirme("Vider le journal", "Toucher encore pour vider", async () => {
-          await journal.vider();
-          maj();
-        }, "btn btn-discret") : null
-      );
-      return { noeud, quandAffiche: maj };
-    }
-  };
-  var NOMS = { TRV: "Transversale", LIF: "Lifespan", PTR: "Psychotraumatique", INT: "Intégrative", REL: "Relationnelle", EXE: "Exemple (tests)" };
-  var ecranNuancier = {
-    creer() {
-      const lignes2 = Object.entries(NOMS).map(([code, nom]) => el(
-        "div",
-        { class: `nuancier-ligne app-${code}` },
-        el(
-          "div",
-          { class: "carte-tete" },
-          el("span", { class: "pastille" }, `${code} · ${nom}`),
-          el("span", { class: "etiquette" }, "Flashcard")
-        ),
-        el(
-          "div",
-          { class: "barre-etats", "aria-hidden": "true" },
-          el("span", { class: "n0", style: { width: "25%" } }),
-          el("span", { class: "n1", style: { width: "25%" } }),
-          el("span", { class: "n2", style: { width: "25%" } }),
-          el("span", { class: "n3", style: { width: "25%" } })
-        ),
-        el(
-          "div",
-          { class: "petit discret", style: { display: "grid", gridTemplateColumns: "repeat(4, 1fr)" } },
-          el("span", null, "Nouvelle"),
-          el("span", null, "En cours"),
-          el("span", null, "Connue"),
-          el("span", null, "Maîtrisée")
-        )
-      ));
-      const noeud = el(
-        "main",
-        { class: "ecran" },
-        enteteRetour("Nuancier"),
-        segments(
-          [["clair", "Clair"], ["sombre", "Sombre"]],
-          document.documentElement.dataset.theme,
-          (v) => changerReglage("theme", v)
-        ),
-        lignes2,
-        el(
-          "div",
-          { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" } },
-          el("div", { class: "eval eval-connu" }, icone("coche", 22, 2.6), "Juste"),
-          el("div", { class: "eval eval-rate" }, icone("croix", 22, 2.6), "Faux")
-        ),
-        el("p", { class: "petit discret" }, "Le thème choisi ici reste en place : remets « Auto » dans les réglages si tu veux (Auto suit le réglage du téléphone).")
-      );
-      return { noeud };
+      rendre();
+      const arrets = [
+        surDonnees((q) => {
+          if (q !== "annonce") rendre();
+        }),
+        surReglage((cle) => {
+          if (["approches", "contenuExemple", "examen", "nouvellesParJour"].includes(cle)) rendre();
+        }),
+        surSeance(rendre)
+      ];
+      return { noeud, quandAffiche: rendre, quandQuitte: () => arrets.forEach((f) => f()) };
     }
   };
 
@@ -2270,6 +2873,445 @@ p { margin: 0; }
       estOccupee: () => occupee
     };
   }
+
+  // src/ecrans/reglages.js
+  function groupe(titre, resume, ouvert, ...corps) {
+    const resumeEl = el("span", { class: "groupe-resume" }, resume);
+    const d = el(
+      "details",
+      { class: "groupe", open: ouvert },
+      el(
+        "summary",
+        null,
+        el("span", { class: "groupe-titres" }, el("span", { class: "groupe-titre" }, titre), resumeEl),
+        el("span", { class: "chevron" }, icone("chevronBas", 18, 2))
+      ),
+      el("div", { class: "groupe-corps" }, corps)
+    );
+    d.majResume = (t) => {
+      resumeEl.textContent = t;
+    };
+    return d;
+  }
+  function segments(options, valeur, quandChoisi) {
+    const boutons = options.map(([v, texte2], i) => el("button", {
+      type: "button",
+      "aria-pressed": String(v === valeur),
+      onclick: () => {
+        boutons.forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
+        quandChoisi(v);
+      }
+    }, texte2));
+    return el("div", { class: "segments", role: "group" }, boutons);
+  }
+  var THEMES = [["auto", "Auto"], ["clair", "Clair"], ["sombre", "Sombre"]];
+  var GESTES = [["souple", "Souple"], ["normal", "Normal"], ["ferme", "Ferme"]];
+  var nomDe = (liste2, v) => (liste2.find((t) => t[0] === v) || liste2[0])[1];
+  function dateLisible(j) {
+    if (!estJour(j)) return "à régler";
+    const [a, m, d] = j.split("-").map(Number);
+    return new Date(a, m - 1, d).toLocaleDateString("fr-BE", { day: "numeric", month: "short", year: "numeric" });
+  }
+  function pas(valeur, min, max, quandChange, suffixe = "") {
+    const v = el("span", { class: "pas-valeur chiffres" });
+    let n = valeur;
+    const maj = () => {
+      v.textContent = `${n}${suffixe}`;
+      moins.disabled = n <= min;
+      plus.disabled = n >= max;
+    };
+    const moins = el("button", { type: "button", class: "btn-pas", "aria-label": "Moins", onclick: () => {
+      n = Math.max(min, n - 1);
+      maj();
+      quandChange(n);
+    } }, "−");
+    const plus = el("button", { type: "button", class: "btn-pas", "aria-label": "Plus", onclick: () => {
+      n = Math.min(max, n + 1);
+      maj();
+      quandChange(n);
+    } }, "+");
+    maj();
+    return el("span", { class: "pas" }, moins, v, plus);
+  }
+  var ecranReglages = {
+    creer() {
+      const resumeRevision = () => `Examen ${estJour(reglage("examen")) ? `le ${dateLisible(reglage("examen"))}` : "à régler"} · ${reglage("nouvellesParJour")} nouvelles par jour`;
+      const champDate = el("input", {
+        type: "date",
+        class: "champ-date",
+        "aria-label": "Date de l’examen",
+        "data-test": "date-examen",
+        value: estJour(reglage("examen")) ? reglage("examen") : "",
+        onchange: () => {
+          const v = champDate.value;
+          changerReglage("examen", estJour(v) ? v : null);
+          gRevision.majResume(resumeRevision());
+          journal.info("Date d’examen changée", { examen: v || null });
+        }
+      });
+      const gRevision = groupe(
+        "Révision",
+        resumeRevision(),
+        true,
+        el("div", { class: "rangee" }, el("span", { class: "rangee-nom" }, "Date de l’examen", el("br"), el("span", { class: "petit-2" }, "Provisoire : 4 janvier 2027")), champDate),
+        el(
+          "div",
+          { class: "rangee" },
+          el("span", { class: "rangee-nom" }, "Nouvelles par jour"),
+          pas(reglage("nouvellesParJour"), 1, 50, (n) => {
+            changerReglage("nouvellesParJour", n);
+            gRevision.majResume(resumeRevision());
+          })
+        )
+      );
+      const gMinuteur = groupe(
+        "Minuteur",
+        "Classique 25/5 · à l’étape 8",
+        false,
+        el("p", { class: "petit-2" }, "Le minuteur Pomodoro (préréglages Court, Classique, Long) arrive à l’étape 8. Pour l’instant, une session s’arrête à la fin de la liste.")
+      );
+      const resumeApparence = () => `${nomDe(THEMES, reglage("theme"))} · geste ${nomDe(GESTES, reglage("geste")).toLowerCase()}`;
+      const interVibration = el("button", {
+        type: "button",
+        class: "interrupteur",
+        role: "switch",
+        "aria-checked": String(reglage("vibration")),
+        "aria-label": "Vibration au seuil",
+        onclick: () => {
+          const v = !reglage("vibration");
+          changerReglage("vibration", v);
+          interVibration.setAttribute("aria-checked", String(v));
+        }
+      });
+      const gApparence = groupe(
+        "Apparence",
+        resumeApparence(),
+        false,
+        el("span", { class: "libelle" }, "Thème"),
+        segments(THEMES, reglage("theme"), (v) => {
+          changerReglage("theme", v);
+          gApparence.majResume(resumeApparence());
+        }),
+        el("span", { class: "libelle" }, "Sensibilité du geste (flashcards)"),
+        segments(GESTES, reglage("geste"), (v) => {
+          changerReglage("geste", v);
+          gApparence.majResume(resumeApparence());
+        }),
+        el("div", { class: "ligne-interrupteur" }, el("span", null, "Petite vibration quand le seuil du geste est franchi"), interVibration),
+        el("button", {
+          type: "button",
+          class: "btn btn-secondaire",
+          onclick: () => {
+            const ok = vibrer((m, d) => journal.alerte(m, d));
+            toast(ok ? "Vibration envoyée. Rien senti ? Le mode « Ne pas déranger » ou silencieux du téléphone peut la bloquer." : "Chrome a refusé la vibration (détail dans le journal).");
+          }
+        }, "Tester la vibration")
+      );
+      const etatStockage = el("span", { class: "rangee-val" }, "…");
+      const boutonPersist = el("button", {
+        class: "btn btn-secondaire",
+        hidden: true,
+        onclick: async () => {
+          const ok = await demanderPersistance();
+          majStockage();
+          toast(ok ? "Le stockage est maintenant protégé." : "Chrome n’a pas accordé la protection. Elle vient souvent après l’installation de l’appli.");
+        }
+      }, "Protéger le stockage");
+      async function majStockage() {
+        if (estEnMemoire()) {
+          etatStockage.textContent = "en mémoire seulement (rien n’est gardé)";
+          return;
+        }
+        const p = await estPersistant();
+        etatStockage.textContent = p === null ? "non pris en charge" : p ? "protégé" : "non protégé";
+        boutonPersist.hidden = p !== false;
+      }
+      const gContenu = groupe("Contenu", resumeContenu(), false, corpsContenu(() => gContenu.majResume(resumeContenu())));
+      const gSauvegarde = groupe(
+        "Sauvegarde",
+        "Sauvegarder / Restaurer : à l’étape 8",
+        false,
+        el("div", { class: "rangee" }, el("span", { class: "rangee-nom" }, "Stockage"), etatStockage),
+        boutonPersist
+      );
+      let touchers = [];
+      const version = el("button", {
+        type: "button",
+        class: "btn-discret petit discret chiffres",
+        style: { border: 0, background: "none", minHeight: "44px", padding: "0 4px", textDecoration: "none" },
+        onclick: () => {
+          const t = Date.now();
+          touchers = touchers.filter((x) => t - x < 3e3).concat(t);
+          if (touchers.length >= 5) {
+            touchers = [];
+            ouvrir2("test");
+          }
+        }
+      }, `Revisea · version ${VERSION}`);
+      const boutonMaj = el("button", { class: "btn btn-secondaire", style: { minHeight: "44px", fontSize: "14px" } });
+      let verif = false;
+      function majBouton() {
+        boutonMaj.textContent = verif ? "Vérification…" : etatMaj.etat === "disponible" ? `Installer ${etatMaj.distante}` : "Mettre à jour";
+      }
+      boutonMaj.addEventListener("click", async () => {
+        if (etatMaj.etat === "disponible") {
+          boutonMaj.textContent = "Installation…";
+          try {
+            await installer();
+          } catch (e) {
+            toast(e.message);
+            majBouton();
+          }
+          return;
+        }
+        verif = true;
+        majBouton();
+        const r = await verifier();
+        verif = false;
+        majBouton();
+        if (r.etat === "a-jour") toast("Revisea est à jour.");
+        else if (r.etat === "hors-ligne") toast("Hors ligne : impossible de vérifier pour l’instant.");
+        else if (r.etat === "erreur") toast("La vérification a échoué. Le détail est dans le journal.");
+      });
+      surChangementMaj(majBouton);
+      majBouton();
+      const noeud = el(
+        "main",
+        { class: "ecran" },
+        enteteRetour("Réglages"),
+        bandeauMaj(),
+        gRevision,
+        gMinuteur,
+        gApparence,
+        gContenu,
+        gSauvegarde,
+        el(
+          "div",
+          { style: { marginTop: "auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" } },
+          version,
+          boutonMaj
+        )
+      );
+      return { noeud, quandAffiche: () => {
+        majStockage();
+        gContenu.majResume(resumeContenu());
+      } };
+    }
+  };
+
+  // src/donnees/EXE-C99.json
+  var EXE_C99_default = {
+    format: 1,
+    approche: "EXE",
+    chapitre: "EXE-C99",
+    ordre: 99,
+    titre: "Fichier volontairement faux (doit être refusé)",
+    mise_a_jour: "2026-11-28",
+    dernier_id: { notion: 1, question: 6 },
+    cours: [],
+    notions: [
+      { id: "EXE-C99-N01", titre: "Notion", definition: "Inventée.", idee_cle: "…", sources: ["exemple inventé"] }
+    ],
+    questions: [
+      { id: "EXE-C99-Q001", notion: "EXE-C99-N01", type: "qcm", enonce: "QCM à trois propositions", choix: ["a", "b", "c"], bonne: 0, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "qcm", enonce: "Bonne réponse hors des propositions", choix: ["a", "b", "c", "d"], bonne: 4, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "flash", enonce: "Identifiant en double", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q004", notion: "EXE-C99-N07", type: "flash", enonce: "Notion introuvable", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "PTR-C01-Q005", notion: "EXE-C99-N01", type: "flash", enonce: "Préfixe d'un autre chapitre", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q006", notion: "EXE-C99-N01", type: "ouverte", enonce: "Ouverte sans critères", reponse_modele: "…", explication: "…", difficulte: 2, source: "exemple inventé", origine: "generee" }
+    ]
+  };
+
+  // src/ecrans/test.js
+  function rangeeBouton(nom, val, faire) {
+    return el(
+      "button",
+      { type: "button", class: "rangee", onclick: faire },
+      el("span", { class: "rangee-nom" }, nom),
+      val ? el("span", { class: "rangee-val" }, val) : null,
+      el("span", { class: "discret" }, icone("chevronDroite", 16, 2))
+    );
+  }
+  function boutonConfirme(texte2, texteConfirmer, faire, classe = "btn btn-secondaire btn-bloc") {
+    let arme = false;
+    let minuterie;
+    const b = el("button", {
+      type: "button",
+      class: classe,
+      onclick: () => {
+        if (!arme) {
+          arme = true;
+          b.textContent = texteConfirmer;
+          minuterie = setTimeout(() => {
+            arme = false;
+            b.textContent = texte2;
+          }, 4e3);
+          return;
+        }
+        clearTimeout(minuterie);
+        arme = false;
+        b.textContent = texte2;
+        faire();
+      }
+    }, texte2);
+    return b;
+  }
+  var ecranTest = {
+    creer() {
+      const noeud = el(
+        "main",
+        { class: "ecran" },
+        enteteRetour("Menu de test"),
+        el(
+          "section",
+          { class: "bloc" },
+          rangeeBouton("Journal de diagnostic", `${journal.lignes().length} lignes`, () => ouvrir2("journal")),
+          rangeeBouton("Nuancier des approches", "clair et sombre", () => ouvrir2("nuancier")),
+          rangeeBouton("Contenu chargé", "rangé par approche", () => ouvrir2("contenu-charge")),
+          rangeeBouton("Essai du bouton retour", "pile", () => ouvrir2("pile-essai", { n: 1 })),
+          rangeeBouton("Prototype du glissement", "cartes inventées", () => ouvrir2("prototype-glissement")),
+          el(
+            "div",
+            { class: "rangee", "data-test": "jour-revision" },
+            el(
+              "span",
+              { class: "rangee-nom" },
+              "Jour de révision",
+              el("br"),
+              el("span", { class: "petit discret" }, `change à ${HEURE_BASCULE} h, heure du téléphone`)
+            ),
+            el("span", { class: "rangee-val" }, jourDe(/* @__PURE__ */ new Date()))
+          ),
+          el(
+            "div",
+            { class: "ligne-interrupteur", style: { borderTop: "1px solid var(--trait)" } },
+            el("span", null, "Contenu d’exemple (EXE)", el("br"), el("span", { class: "petit discret" }, "Faux chapitres de test EXE-C01 et EXE-C02")),
+            el("button", {
+              type: "button",
+              class: "interrupteur",
+              role: "switch",
+              "aria-checked": String(reglage("contenuExemple")),
+              "aria-label": "Contenu d’exemple",
+              onclick: (ev) => {
+                const v = !reglage("contenuExemple");
+                changerReglage("contenuExemple", v);
+                ev.currentTarget.setAttribute("aria-checked", String(v));
+              }
+            })
+          )
+        ),
+        el("button", {
+          type: "button",
+          class: "btn btn-secondaire btn-bloc",
+          onclick: async () => {
+            const r = await importerFichiers([{ nom: "EXE-C99.json", texte: JSON.stringify(EXE_C99_default) }]);
+            toast(`Import : ${r.total.texte}.`, { texte: "Voir", faire: () => ouvrir2("rapport") });
+          }
+        }, "Importer un fichier volontairement faux (EXE-C99)"),
+        el("button", {
+          type: "button",
+          class: "btn btn-secondaire btn-bloc",
+          onclick: () => setTimeout(() => {
+            throw new Error("Erreur d’essai volontaire (menu de test)");
+          }, 0)
+        }, "Provoquer une erreur (essai du message)"),
+        boutonConfirme("Forcer la mise à jour", "Toucher encore pour confirmer", forcerMaj),
+        el("p", { class: "petit discret" }, "Forcer la mise à jour vide le cache de l’appli et recharge depuis Internet. Ta progression n’est pas touchée.")
+      );
+      return { noeud };
+    }
+  };
+  var ecranJournal = {
+    creer() {
+      const texte2 = el("pre", { class: "journal-texte" });
+      const maj = () => {
+        texte2.textContent = journal.texte();
+      };
+      const noeud = el(
+        "main",
+        { class: "ecran" },
+        enteteRetour("Journal"),
+        el(
+          "div",
+          { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" } },
+          el("button", {
+            type: "button",
+            class: "btn btn-principal",
+            style: { minHeight: "48px", fontSize: "15px" },
+            onclick: async () => {
+              try {
+                await navigator.clipboard.writeText(journal.texte());
+                toast("Journal copié.");
+              } catch {
+                toast("Copie impossible : sélectionne le texte à la main.");
+              }
+            }
+          }, "Copier"),
+          navigator.share ? el("button", { type: "button", class: "btn btn-secondaire", onclick: () => navigator.share({ title: "Journal Revisea", text: journal.texte() }).catch(() => {
+          }) }, "Partager") : boutonConfirme("Vider", "Confirmer", async () => {
+            await journal.vider();
+            maj();
+          }, "btn btn-secondaire")
+        ),
+        texte2,
+        navigator.share ? boutonConfirme("Vider le journal", "Toucher encore pour vider", async () => {
+          await journal.vider();
+          maj();
+        }, "btn btn-discret") : null
+      );
+      return { noeud, quandAffiche: maj };
+    }
+  };
+  var NOMS = { TRV: "Transversale", LIF: "Lifespan", PTR: "Psychotraumatique", INT: "Intégrative", REL: "Relationnelle", EXE: "Exemple (tests)" };
+  var ecranNuancier = {
+    creer() {
+      const lignes2 = Object.entries(NOMS).map(([code, nom]) => el(
+        "div",
+        { class: `nuancier-ligne app-${code}` },
+        el(
+          "div",
+          { class: "carte-tete" },
+          el("span", { class: "pastille" }, `${code} · ${nom}`),
+          el("span", { class: "etiquette" }, "Flashcard")
+        ),
+        el(
+          "div",
+          { class: "barre-etats", "aria-hidden": "true" },
+          el("span", { class: "n0", style: { width: "25%" } }),
+          el("span", { class: "n1", style: { width: "25%" } }),
+          el("span", { class: "n2", style: { width: "25%" } }),
+          el("span", { class: "n3", style: { width: "25%" } })
+        ),
+        el(
+          "div",
+          { class: "petit discret", style: { display: "grid", gridTemplateColumns: "repeat(4, 1fr)" } },
+          el("span", null, "Nouvelle"),
+          el("span", null, "En cours"),
+          el("span", null, "Connue"),
+          el("span", null, "Maîtrisée")
+        )
+      ));
+      const noeud = el(
+        "main",
+        { class: "ecran" },
+        enteteRetour("Nuancier"),
+        segments(
+          [["clair", "Clair"], ["sombre", "Sombre"]],
+          document.documentElement.dataset.theme,
+          (v) => changerReglage("theme", v)
+        ),
+        lignes2,
+        el(
+          "div",
+          { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" } },
+          el("div", { class: "eval eval-connu" }, icone("coche", 22, 2.6), "Juste"),
+          el("div", { class: "eval eval-rate" }, icone("croix", 22, 2.6), "Faux")
+        ),
+        el("p", { class: "petit discret" }, "Le thème choisi ici reste en place : remets « Auto » dans les réglages si tu veux (Auto suit le réglage du téléphone).")
+      );
+      return { noeud };
+    }
+  };
 
   // src/ecrans/prototype-glissement.js
   var CARTES = [
@@ -2562,6 +3604,1210 @@ p { margin: 0; }
     }
   };
 
+  // src/ecrans/lancement.js
+  function titreDe({ mode, filtre }) {
+    if (mode === "jour") return "Nouvelle session";
+    if (filtre && filtre.chapitre) return `S’entraîner · ${filtre.chapitre.split("-")[0]} ${codeCourt(filtre.chapitre)}`;
+    if (filtre && filtre.approche) return `S’entraîner · ${filtre.approche}`;
+    return "Tout le cours mélangé";
+  }
+  var ecranLancement = {
+    creer(params = {}) {
+      const mode = params.mode === "libre" ? "libre" : "jour";
+      const filtre = params.filtre || null;
+      const explicite = Boolean(filtre && (filtre.approche || filtre.chapitre));
+      const titre = titreDe({ mode, filtre });
+      const graine = `${aujourdhui()}|${Date.now()}`;
+      const zoneApproches = el("div");
+      const zoneTypes = el("div", { class: "pile-petite" });
+      const commencer = el("button", { type: "button", class: "btn btn-principal btn-bloc btn-commencer", "data-test": "commencer" });
+      let calcul = null;
+      function disponibles() {
+        return approchesDisponibles(Boolean(reglage("contenuExemple")));
+      }
+      function typesCoches() {
+        const t = reglage("types");
+        return Array.isArray(t) && t.length ? TYPES2.filter((x) => t.includes(x)) : [...TYPES2];
+      }
+      function calculer() {
+        calcul = choixLancement({
+          index: index(),
+          progression: lireProgression(),
+          aujourdhui: aujourdhui(),
+          examen: examen(),
+          nouvellesParJour: reglage("nouvellesParJour"),
+          approches: reglage("approches"),
+          types: typesCoches(),
+          mode,
+          filtre,
+          graine,
+          contenuExemple: Boolean(reglage("contenuExemple"))
+        });
+        return calcul;
+      }
+      function rendreApproches() {
+        if (explicite) {
+          const code = filtre.chapitre ? filtre.chapitre.split("-")[0] : filtre.approche;
+          const c = filtre.chapitre ? chapitre(filtre.chapitre) : null;
+          remplir(zoneApproches, el(
+            "div",
+            { class: `bloc choix-explicite app-${code}` },
+            el("span", { class: "nom-approche" }, point(code), el("b", null, code), el("span", { class: "discret" }, nomApproche(code))),
+            c ? el("span", { class: "libelle" }, `${codeCourt(c.chapitre)} · ${c.titre}`) : null,
+            el("span", { class: "petit-2" }, "Choisi ici : possible même si l’approche n’est pas cochée.")
+          ));
+          return;
+        }
+        const dispo = disponibles();
+        const sel = reglage("approches");
+        const n = nbCochees(sel, dispo);
+        const pastilles = dispo.map((code) => {
+          const on = !sel || sel.includes(code);
+          return el(
+            "button",
+            {
+              type: "button",
+              class: `pastille-choix app-${code}${on ? " cochee" : ""}`,
+              "aria-pressed": String(on),
+              "aria-label": `${code} ${nomApproche(code)}`,
+              "data-approche": code,
+              onclick: () => {
+                const r = basculerApproche(reglage("approches"), code, dispo);
+                if (r.refuse) {
+                  toast("Au moins une approche\nreste cochée", "aucune", 2200);
+                  return;
+                }
+                changerReglage("approches", r.approches);
+                tout2();
+              }
+            },
+            on ? el("span", { class: "coche" }, icone("coche", 14, 3)) : null,
+            el("span", { class: "pastille-choix-tete" }, el("span", { class: "rond" }), el("b", null, code)),
+            el("span", { class: "petit-2 chiffres" }, String(calcul.pastilles[code] || 0))
+          );
+        });
+        remplir(zoneApproches, el(
+          "div",
+          { class: "pile-petite" },
+          rubrique(
+            `Approches · ${n} sur ${dispo.length}`,
+            el("button", { type: "button", class: "lien-fort", onclick: () => {
+              changerReglage("approches", cocherToutes());
+              tout2();
+            } }, "Toutes")
+          ),
+          el("div", { class: "pastilles-choix", style: { gridTemplateColumns: `repeat(${dispo.length}, minmax(0, 1fr))` } }, pastilles),
+          el("span", { class: "petit-2" }, mode === "jour" ? "Touche une approche pour l’ajouter ou la retirer. Le chiffre : questions à réviser aujourd’hui." : "Touche une approche pour l’ajouter ou la retirer. Le chiffre : questions de l’approche.")
+        ));
+      }
+      function rendreTypes() {
+        const coches = typesCoches();
+        remplir(zoneTypes, rubrique("Types de questions"), TYPES2.map((t) => {
+          const on = coches.includes(t);
+          return el(
+            "button",
+            {
+              type: "button",
+              class: `ligne-type${on ? " cochee" : ""}`,
+              role: "checkbox",
+              "aria-checked": String(on),
+              "data-type": t,
+              onclick: () => {
+                const actuels = typesCoches();
+                const suivants = on ? actuels.filter((x) => x !== t) : TYPES2.filter((x) => actuels.includes(x) || x === t);
+                if (!suivants.length) {
+                  toast("Au moins un type\nreste coché", "aucune", 2200);
+                  return;
+                }
+                changerReglage("types", suivants);
+                tout2();
+              }
+            },
+            el("span", { class: "case" }, on ? icone("coche", 16, 3) : null),
+            el("span", { class: "ligne-type-nom" }, LIBELLE_TYPES[t]),
+            el("span", { class: "petit-2 chiffres" }, String(calcul.parType[t]))
+          );
+        }));
+      }
+      function rendreCommencer() {
+        const n = calcul.ids.length;
+        commencer.disabled = n === 0;
+        remplir(commencer, el("span", null, n ? "Commencer" : "Rien à réviser ici"), n ? el("span", { class: "btn-commencer-n chiffres" }, pluriel(n, "question")) : null);
+      }
+      function tout2() {
+        calculer();
+        rendreApproches();
+        rendreTypes();
+        rendreCommencer();
+      }
+      commencer.addEventListener("click", async () => {
+        calculer();
+        if (!calcul.ids.length) return;
+        commencer.disabled = true;
+        try {
+          await demarrerSeance({ ids: calcul.ids, mode, filtre, titre });
+          ouvrir2("session");
+        } catch (e) {
+          toast(`La séance n’a pas pu commencer (${e.message}).`);
+        } finally {
+          commencer.disabled = false;
+        }
+      });
+      const minuteur = el(
+        "div",
+        { class: "pile-petite" },
+        rubrique("Minuteur"),
+        el(
+          "div",
+          { class: "bloc bloc-minuteur" },
+          el(
+            "div",
+            { class: "ligne-interrupteur" },
+            el(
+              "span",
+              { class: "ligne-type-nom" },
+              el("span", { class: "groupe-titre" }, "Pomodoro"),
+              el("br"),
+              el("span", { class: "petit-2" }, "Arrive à l’étape 8. Pour l’instant, la session s’arrête à la fin de la liste.")
+            ),
+            el("button", { type: "button", class: "interrupteur", role: "switch", "aria-checked": "false", "aria-label": "Pomodoro", disabled: true })
+          )
+        )
+      );
+      tout2();
+      const arret = surDonnees((q) => {
+        if (q !== "annonce") tout2();
+      });
+      const noeud = el(
+        "main",
+        { class: "ecran ecran-lancement" },
+        enteteRetour(titre),
+        el("p", { class: "discret" }, "Tes choix sont retenus pour la prochaine fois."),
+        zoneApproches,
+        zoneTypes,
+        minuteur,
+        el("div", { class: "pied-fixe" }, commencer)
+      );
+      return { noeud, quandAffiche: tout2, quandQuitte: arret };
+    }
+  };
+
+  // src/ecrans/entrainer.js
+  var ecranEntrainer = {
+    creer() {
+      let ouverte = null;
+      const zone = el("div", { class: "pile-blocs" });
+      function rendre() {
+        const idx = index();
+        const contenuExemple = Boolean(reglage("contenuExemple"));
+        const apps = sommaireEntrainement({ index: idx, progression: lireProgression(), contenuExemple });
+        if (!apps.length) {
+          remplir(zone, el("p", { class: "discret" }, "Aucun chapitre chargé pour l’instant (Réglages > Contenu)."));
+          return;
+        }
+        if (!ouverte || !apps.some((a) => a.code === ouverte)) ouverte = apps[0].code;
+        const nbMelange = listeLibre({ questions: idx.questions, approches: reglage("approches"), graine: "compte" }).length;
+        remplir(
+          zone,
+          el("button", {
+            type: "button",
+            class: "ligne-choix",
+            "data-test": "tout-melange",
+            onclick: () => ouvrir2("lancement", { mode: "libre", filtre: null })
+          }, el("span", { class: "libelle-fort" }, "Tout le cours mélangé"), el("span", { class: "petit-2 chiffres" }, pluriel(nbMelange, "question"))),
+          ...apps.map((a) => a.code === ouverte ? blocOuvert(a) : blocFerme(a))
+        );
+      }
+      function blocOuvert(a) {
+        return el(
+          "section",
+          { class: `bloc-ouvert app-${a.code}`, "data-approche": a.code },
+          el(
+            "div",
+            { class: "bloc-ouvert-tete" },
+            el("span", { class: "nom-approche" }, point(a.code), el("b", null, a.code), el("span", { class: "discret" }, a.nom)),
+            el("button", { type: "button", class: "btn-plein-petit", onclick: () => ouvrir2("lancement", { mode: "libre", filtre: { approche: a.code } }) }, `Tout ${a.code}`)
+          ),
+          a.chapitres.map((c) => el(
+            "button",
+            {
+              type: "button",
+              class: "ligne-chapitre",
+              "data-chapitre": c.chapitre,
+              onclick: () => ouvrir2("lancement", { mode: "libre", filtre: { chapitre: c.chapitre } })
+            },
+            el(
+              "span",
+              { class: "ligne-chapitre-tete" },
+              el("span", { class: "ligne-chapitre-nom" }, `${codeCourt(c.chapitre)} · ${c.titre}`),
+              el("span", { class: "petit-2 chiffres" }, c.toutNouveau ? `0 / ${c.etats.total} · nouveau` : `${c.connues} / ${c.etats.total} connues`)
+            ),
+            barreEtats(c.etats, "fine")
+          ))
+        );
+      }
+      function blocFerme(a) {
+        return el(
+          "button",
+          {
+            type: "button",
+            class: `ligne-choix ligne-approche-fermee app-${a.code}`,
+            "data-approche": a.code,
+            onclick: () => {
+              ouverte = a.code;
+              rendre();
+            }
+          },
+          el(
+            "span",
+            { class: "ligne-chapitre-tete" },
+            el("span", { class: "nom-approche" }, point(a.code), el("b", null, a.code), el("span", { class: "discret" }, a.nom)),
+            el("span", { class: "petit-2 avec-icone" }, `${a.chapitres.length} chap.`, icone("chevronBas", 18, 2))
+          ),
+          barreEtats(a.etats, "fine")
+        );
+      }
+      rendre();
+      const arret = surDonnees((q) => {
+        if (q !== "annonce") rendre();
+      });
+      return { noeud: el("main", { class: "ecran" }, enteteRetour("S’entraîner"), zone), quandAffiche: rendre, quandQuitte: arret };
+    }
+  };
+
+  // src/logique/classement.js
+  var SEUIL_CONNU = 80;
+  var SEUIL_MOITIE = 40;
+  function classerQcm({ choix, bonne, confiance }) {
+    if (!Number.isInteger(choix) || !Number.isInteger(bonne)) throw new Error("QCM : choix et bonne réponse attendus");
+    if (confiance !== "sur" && confiance !== "pas-sur") throw new Error("QCM : indiquer Sûr ou Pas sûr avant de valider");
+    const juste = choix === bonne;
+    if (juste) return { evaluation: confiance === "sur" ? "connu" : "moitie", juste, surMaisFaux: false, confiance };
+    return { evaluation: "rate", juste, surMaisFaux: confiance === "sur", confiance };
+  }
+  function classerOuverte({ criteres, coches = [] }) {
+    if (!Array.isArray(criteres) || criteres.length === 0) throw new Error("Question ouverte sans critères");
+    const total = criteres.reduce((s, c) => s + (Number(c.points) || 0), 0);
+    const vus = new Set(coches);
+    const score = criteres.reduce((s, c, i) => s + (vus.has(i) ? Number(c.points) || 0 : 0), 0);
+    if (total <= 0) throw new Error("Question ouverte : critères sans points");
+    const evaluation = score * 100 >= SEUIL_CONNU * total ? "connu" : score * 100 >= SEUIL_MOITIE * total ? "moitie" : "rate";
+    return { evaluation, score, total, pourcentage: Math.round(score / total * 100) };
+  }
+  function ordreAffichage(n, alea2 = Math.random) {
+    const ordre = Array.from({ length: n }, (_, i) => i);
+    for (let i = n - 1; i > 0; i--) {
+      const j = Math.floor(alea2() * (i + 1));
+      [ordre[i], ordre[j]] = [ordre[j], ordre[i]];
+    }
+    return ordre;
+  }
+
+  // src/ecrans/session.js
+  var DIRECTION_DE2 = { connu: "droite", rate: "gauche", moitie: "haut" };
+  var LETTRES = "ABCDE";
+  var DUREE_ANNULER = 6e3;
+  function tampon2(cls, ic, texte2) {
+    return el("div", { class: `tampon ${cls}`, "aria-hidden": "true" }, icone(ic, 20, 2.6), texte2);
+  }
+  function teteCarte(q, etiquette) {
+    return el(
+      "div",
+      { class: "carte-tete" },
+      el("span", { class: "pastille" }, libelleChapitre(q)),
+      el("span", { class: "etiquette" }, etiquette)
+    );
+  }
+  function piedSource(q) {
+    return el(
+      "div",
+      { class: "carte-pied" },
+      el("span", { class: "discret" }, q.source ? `Source : ${q.source}` : ""),
+      q.notion ? el("button", { type: "button", class: "lien", onclick: (ev) => {
+        ev.stopPropagation();
+        ouvrir2("notion", { id: q.notion });
+      } }, "Voir la notion") : null
+    );
+  }
+  function ligneResultat(evaluation, { surMaisFaux, reprise, detail } = {}) {
+    const ic = evaluation === "connu" ? "coche" : evaluation === "rate" ? "croix" : "moitie";
+    return el(
+      "div",
+      { class: `resultat resultat-${evaluation}`, "data-test": "resultat" },
+      icone(ic, 18, 2.6),
+      el("b", null, LIBELLE_EVALUATION[evaluation]),
+      detail ? el("span", null, ` · ${detail}`) : null,
+      surMaisFaux ? el("span", null, " · réponse « Sûr »") : null,
+      reprise ? el("span", null, " · revient plus loin dans la séance") : null
+    );
+  }
+  var ecranSession = {
+    creer() {
+      const compteur = el("span", { class: "compteur" });
+      const barre = el("div");
+      const zoneBandeau = el("div", { class: "zone-bandeau", "aria-live": "polite" });
+      const zone = el("div", { class: "zone-question" });
+      const saisies = /* @__PURE__ */ new Map();
+      let minuterieBandeau = null;
+      let occupe = false;
+      let parti = false;
+      let derniereSaisie = null;
+      let derniereDirection = "droite";
+      const s0 = seanceActuelle();
+      if (!s0 || estFinie(s0)) {
+        return { noeud: el(
+          "main",
+          { class: "ecran" },
+          el("h1", { class: "titre-ecran" }, "Aucune séance en cours"),
+          el("button", { type: "button", class: "btn btn-principal", onclick: retour }, "Retour")
+        ) };
+      }
+      function majEntete() {
+        const s = seanceActuelle();
+        const total = s.file.length;
+        compteur.textContent = `${Math.min(s.position + 1, total)} / ${total}`;
+        barre.style.width = `${Math.min(s.position, total) / total * 100}%`;
+      }
+      function cacherBandeau() {
+        clearTimeout(minuterieBandeau);
+        remplir(zoneBandeau);
+      }
+      function montrerAnnuler(evaluation) {
+        cacherBandeau();
+        remplir(zoneBandeau, el(
+          "div",
+          { class: "bandeau" },
+          el("span", null, `Carte précédente : ${LIBELLE[evaluation]}`),
+          el("button", { type: "button", onclick: annuler }, "Annuler")
+        ));
+        minuterieBandeau = setTimeout(() => {
+          remplir(zoneBandeau);
+          oublierAnnulation();
+        }, DUREE_ANNULER);
+      }
+      async function annuler() {
+        cacherBandeau();
+        if (occupe) return;
+        occupe = true;
+        try {
+          const id = await annulerDerniere();
+          if (id) {
+            if (derniereSaisie && derniereSaisie.id === id) saisies.set(id, derniereSaisie.saisie);
+            afficher2({ annulee: true });
+          }
+        } catch (e) {
+          toast(`Annulation impossible (${e.message}).`);
+        } finally {
+          occupe = false;
+        }
+      }
+      async function enregistrer(reponse) {
+        if (occupe) return null;
+        occupe = true;
+        try {
+          return await repondreSeance(reponse);
+        } catch (e) {
+          journal.erreur("Réponse non enregistrée", e);
+          toast(`La réponse n’a pas pu être enregistrée (${e.message}). Réessaie.`);
+          return null;
+        } finally {
+          occupe = false;
+        }
+      }
+      function suite() {
+        const s = seanceActuelle();
+        if (estFinie(s)) {
+          parti = true;
+          cloreSiFinie().finally(() => remplacer("bilan"));
+          return;
+        }
+        afficher2();
+      }
+      function afficher2({ annulee = false } = {}) {
+        const s = seanceActuelle();
+        majEntete();
+        const c = courante(s);
+        const q = c && index().parId.get(c.id);
+        if (!q) {
+          journal.alerte("Question introuvable dans le contenu, sautée", { id: c && c.id });
+          s.position += 1;
+          suite();
+          return;
+        }
+        const vue = q.type === "qcm" ? vueQcm(q) : q.type === "ouverte" ? vueOuverte(q) : vueFlash(q, s, annulee);
+        remplir(zone, vue);
+        window.scrollTo(0, 0);
+      }
+      function vueQcm(q) {
+        const ordre = ordreAffichage(q.choix.length);
+        let choix = null;
+        let confiance = null;
+        const boutons = ordre.map((pos, i) => el("button", {
+          type: "button",
+          class: "proposition",
+          "data-position": String(pos),
+          onclick: () => {
+            if (valide) return;
+            choix = pos;
+            boutons.forEach((b) => b.classList.toggle("choisie", b === boutons[i]));
+            majValider();
+          }
+        }, el("span", { class: "lettre" }, LETTRES[i]), el("span", { class: "proposition-texte" }, q.choix[pos])));
+        const conf = segments([["sur", "Sûr"], ["pas-sur", "Pas sûr"]], null, (v) => {
+          confiance = v;
+          majValider();
+        });
+        const valider = el("button", { type: "button", class: "btn btn-principal btn-bloc", disabled: true }, "Valider");
+        const aide = el("p", { class: "petit-2 centre" }, "Choisis une réponse, puis indique si tu es sûr.");
+        let valide = false;
+        function majValider() {
+          valider.disabled = choix === null || !confiance;
+          aide.hidden = !valider.disabled;
+        }
+        const carte = el(
+          "section",
+          { class: `carte-q app-${q.approche}`, "data-type": "qcm", "data-id": q.id },
+          teteCarte(q, "QCM"),
+          el("p", { class: "enonce" }, q.enonce),
+          el("div", { class: "propositions" }, boutons)
+        );
+        const bas = el("div", { class: "pile-petite" }, conf, aide, valider);
+        valider.addEventListener("click", async () => {
+          if (valide || choix === null || !confiance) return;
+          const cl = classerQcm({ choix, bonne: q.bonne, confiance });
+          const r = await enregistrer({ evaluation: cl.evaluation, type: "qcm", confiance, surMaisFaux: cl.surMaisFaux });
+          if (!r) return;
+          valide = true;
+          oublierAnnulation();
+          cacherBandeau();
+          boutons.forEach((b) => {
+            const pos = Number(b.dataset.position);
+            b.disabled = true;
+            if (pos === q.bonne) {
+              b.classList.add("juste");
+              b.append(el("span", { class: "marque-prop" }, icone("coche", 16, 3), "réponse correcte"));
+            } else if (pos === choix) {
+              b.classList.add("faux");
+              b.append(el("span", { class: "marque-prop" }, icone("croix", 16, 3), "ton choix"));
+            }
+          });
+          carte.append(
+            ligneResultat(cl.evaluation, { surMaisFaux: cl.surMaisFaux, reprise: r.reprise }),
+            q.explication ? el("div", { class: "explication" }, el("span", { class: "rubrique-mini" }, "Explication"), el("p", null, q.explication)) : null,
+            piedSource(q)
+          );
+          remplir(bas, el("button", { type: "button", class: "btn btn-principal btn-bloc", "data-test": "continuer", onclick: suite }, "Continuer"));
+        });
+        return el("div", { class: "pile-question" }, carte, bas);
+      }
+      function vueOuverte(q) {
+        const texte2 = el("textarea", { class: "zone-ecrire", rows: 7, placeholder: q.longueur ? `Écris ta réponse (${q.longueur})…` : "Écris ta réponse…", "aria-label": "Ta réponse" });
+        const voir = el("button", { type: "button", class: "btn btn-principal btn-bloc", disabled: true }, "Voir la correction");
+        texte2.addEventListener("input", () => {
+          voir.disabled = !texte2.value.trim();
+        });
+        const carte = el(
+          "section",
+          { class: `carte-q app-${q.approche}`, "data-type": "ouverte", "data-id": q.id },
+          teteCarte(q, "Ouverte"),
+          el("p", { class: "enonce" }, q.enonce),
+          texte2
+        );
+        const bas = el("div", { class: "pile-petite" }, voir);
+        voir.addEventListener("click", () => {
+          if (!texte2.value.trim()) return;
+          const coches = /* @__PURE__ */ new Set();
+          const score = el("div", { class: "score-ouverte", "data-test": "score" });
+          function majScore() {
+            const cl = classerOuverte({ criteres: q.criteres, coches: [...coches] });
+            remplir(score, el("span", { class: "chiffres" }, `${coches.size} / ${q.criteres.length} critères · ${cl.pourcentage} %`), ligneResultat(cl.evaluation));
+            return cl;
+          }
+          const criteres = q.criteres.map((c, i) => el(
+            "button",
+            {
+              type: "button",
+              class: "ligne-type",
+              role: "checkbox",
+              "aria-checked": "false",
+              "data-critere": String(i),
+              onclick: (ev) => {
+                const b = ev.currentTarget;
+                if (coches.has(i)) coches.delete(i);
+                else coches.add(i);
+                const on = coches.has(i);
+                b.setAttribute("aria-checked", String(on));
+                b.classList.toggle("cochee", on);
+                b.querySelector(".case").replaceChildren(...on ? [icone("coche", 16, 3)] : []);
+                majScore();
+              }
+            },
+            el("span", { class: "case" }),
+            el("span", { class: "ligne-type-nom" }, c.texte),
+            el("span", { class: "petit-2 chiffres" }, pluriel(Number(c.points) || 0, "pt"))
+          ));
+          remplir(
+            carte,
+            teteCarte(q, "Ouverte"),
+            el("p", { class: "enonce" }, q.enonce),
+            el("div", { class: "encadre-gris" }, el("span", { class: "rubrique-mini" }, "Ta réponse"), el("p", { class: "texte-saisi" }, texte2.value.trim())),
+            el("div", { class: "encadre-modele" }, el("span", { class: "rubrique-mini" }, "Réponse modèle"), el("p", null, q.reponse_modele)),
+            piedSource(q)
+          );
+          majScore();
+          const continuer = el("button", {
+            type: "button",
+            class: "btn btn-principal btn-bloc",
+            "data-test": "continuer",
+            onclick: async () => {
+              const cl = classerOuverte({ criteres: q.criteres, coches: [...coches] });
+              const r = await enregistrer({ evaluation: cl.evaluation, type: "ouverte", score: cl.pourcentage });
+              if (!r) return;
+              oublierAnnulation();
+              cacherBandeau();
+              suite();
+            }
+          }, "Continuer");
+          remplir(bas, el("p", { class: "libelle" }, "Coche ce que ta réponse contient"), el("div", { class: "liste-criteres" }, criteres), score, continuer);
+        });
+        return el("div", { class: "pile-question" }, carte, bas);
+      }
+      function vueFlash(q, s, annulee) {
+        const saisie = saisies.get(q.id) || { texte: "", voix: false };
+        saisies.set(q.id, saisie);
+        const pileCartes = el("div", { class: "pile-cartes" });
+        const aide = el("p", { class: "aide-geste" });
+        const boutons = {
+          rate: el("button", { type: "button", class: "eval eval-rate", onclick: () => evaluer("rate") }, icone("croix", 22, 2.6), "Raté"),
+          moitie: el("button", { type: "button", class: "eval eval-moitie", onclick: () => evaluer("moitie") }, icone("moitie", 22, 2.2), "À moitié"),
+          connu: el("button", { type: "button", class: "eval eval-connu", onclick: () => evaluer("connu") }, icone("coche", 22, 2.6), "Connu")
+        };
+        function activerBoutons(oui) {
+          for (const b of Object.values(boutons)) b.disabled = !oui;
+          aide.textContent = oui ? "Glisse la carte ou touche un bouton" : "Réponds, puis touche la carte pour la retourner";
+        }
+        const zoneTexte = el("textarea", {
+          placeholder: "Écris ta réponse…",
+          "aria-label": "Ta réponse",
+          oninput: () => {
+            saisie.texte = zoneTexte.value;
+            indice.textContent = saisie.texte.trim() ? "Touche la carte pour la retourner" : "";
+          }
+        });
+        zoneTexte.value = saisie.texte;
+        const indice = el("p", { class: "carte-indice" });
+        const tampons = {
+          droite: tampon2("tampon-connu", "coche", "Connu"),
+          gauche: tampon2("tampon-rate", "croix", "Raté"),
+          haut: tampon2("tampon-moitie", "moitie", "À moitié")
+        };
+        const maReponse = el("p", { class: "carte-ma-reponse", onclick: (ev) => {
+          ev.stopPropagation();
+          maReponse.classList.toggle("deplie");
+        } });
+        const verso = el(
+          "div",
+          { class: "face verso" },
+          teteCarte(q, "Flashcard · verso"),
+          el("p", { class: "carte-rappel" }, q.enonce),
+          el("div", { class: "carte-sep" }),
+          maReponse,
+          el("p", { class: "enonce carte-reponse" }, q.reponse),
+          piedSource(q)
+        );
+        const recto = el(
+          "div",
+          { class: "face recto" },
+          teteCarte(q, "Flashcard"),
+          el("p", { class: "enonce" }, q.enonce),
+          zoneTexte,
+          el("button", { type: "button", class: "btn btn-secondaire", onclick: (ev) => {
+            ev.stopPropagation();
+            saisie.voix = true;
+            retourner();
+          } }, "Répondu à voix haute"),
+          indice
+        );
+        const carte = el(
+          "div",
+          { class: `carte app-${q.approche}`, "data-type": "flash", "data-id": q.id },
+          el("div", { class: "carte-interieur" }, recto, verso),
+          tampons.droite,
+          tampons.gauche,
+          tampons.haut
+        );
+        function retourner() {
+          if (carte.classList.contains("retournee")) return;
+          zoneTexte.blur();
+          remplir(maReponse);
+          if (saisie.texte.trim()) maReponse.append(el("strong", null, "Ta réponse : "), saisie.texte.trim());
+          maReponse.hidden = !saisie.texte.trim();
+          carte.classList.add("retournee", "peut-glisser");
+          activerBoutons(true);
+        }
+        carte.addEventListener("click", (ev) => {
+          if (carte.classList.contains("retournee")) return;
+          if (ev.target.closest("textarea, button")) return;
+          if (saisie.texte.trim() || saisie.voix) {
+            retourner();
+            return;
+          }
+          indice.textContent = "Écris ta réponse ou touche « Répondu à voix haute »";
+          carte.classList.remove("secoue");
+          void carte.offsetWidth;
+          carte.classList.add("secoue");
+        });
+        const ctrl = activerGlissement(carte, {
+          peutGlisser: () => carte.classList.contains("retournee") && !occupe,
+          preset: () => PRESETS[reglage("geste")] || PRESETS.souple,
+          vibration: () => reglage("vibration"),
+          tampons,
+          quandValide: (dir) => valider(EVALUATION[dir], dir),
+          journal: (m, d) => journal.info(m, d)
+        });
+        function evaluer(evaluation) {
+          if (!ctrl.estOccupee() && !occupe) ctrl.lancer(DIRECTION_DE2[evaluation]);
+        }
+        async function valider(evaluation, dir) {
+          const r = await enregistrer({ evaluation, type: "flash" });
+          if (!r) {
+            ctrl.entrer(dir);
+            return;
+          }
+          derniereDirection = dir;
+          saisies.delete(q.id);
+          derniereSaisie = { id: q.id, saisie };
+          const fini = estFinie(seanceActuelle());
+          if (!fini) montrerAnnuler(evaluation);
+          suite();
+        }
+        const suivante = s.file[s.position + 1];
+        const qs = suivante && index().parId.get(suivante.id);
+        const dessous = qs ? el("div", { class: `carte-dessous app-${qs.approche}`, "aria-hidden": "true" }) : el("div", { class: "carte-dessous carte-dessous-vide", "aria-hidden": "true" });
+        remplir(pileCartes, dessous, carte);
+        if (annulee) {
+          const interieur = carte.querySelector(".carte-interieur");
+          interieur.style.transition = "none";
+          retourner();
+          requestAnimationFrame(() => {
+            interieur.style.transition = "";
+          });
+          requestAnimationFrame(() => ctrl.entrer(derniereDirection));
+        } else activerBoutons(false);
+        return el("div", { class: "pile-question pile-flash" }, pileCartes, aide, el("div", { class: "evals" }, boutons.rate, boutons.moitie, boutons.connu));
+      }
+      const noeud = el(
+        "main",
+        { class: "ecran ecran-session" },
+        el(
+          "header",
+          { class: "session-entete" },
+          el("button", { type: "button", class: "btn-quitter", onclick: retour }, icone("croix", 20, 2.2), "Quitter"),
+          el("span", { class: "milieu" }, "Sans minuteur"),
+          compteur
+        ),
+        el("div", { class: "progression" }, barre),
+        zoneBandeau,
+        zone
+      );
+      afficher2();
+      return {
+        noeud,
+        quandRetour: ({ dessous } = {}) => {
+          const s = seanceActuelle();
+          if (!parti && s && s.reponses.length && dessous && dessous !== "accueil") return { nom: "bilan" };
+          return void 0;
+        },
+        quandQuitte: () => {
+          clearTimeout(minuterieBandeau);
+          oublierAnnulation();
+        }
+      };
+    }
+  };
+
+  // src/ecrans/bilan.js
+  var NOMS2 = { flash: "Flashcards", qcm: "QCM", ouverte: "Ouvertes" };
+  function duree(debut) {
+    const min = Math.max(1, Math.round((Date.now() - new Date(debut).getTime()) / 6e4));
+    if (min < 60) return `${min} min`;
+    return `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, "0")}`;
+  }
+  var ecranBilan = {
+    creer() {
+      const s = seanceActuelle();
+      if (!s) return { noeud: el("main", { class: "ecran" }, el("h1", { class: "titre-ecran" }, "Aucune séance"), el("button", { type: "button", class: "btn btn-principal", onclick: revenirAccueil }, "Retour à l’accueil")) };
+      const idx = index();
+      const b = bilan(s, idx.parId);
+      const finie = estFinie(s);
+      const chiffre = (cls, ic, nom, n, test) => el(
+        "div",
+        { class: `bilan-case ${cls}`, "data-test": test },
+        el("span", { class: "bilan-case-nom" }, icone(ic, 16, 2.6), nom),
+        el("span", { class: "bilan-case-n chiffres" }, String(n))
+      );
+      const parType = el("div", { class: "bilan-types chiffres" }, TYPES2.map((t) => {
+        const x = b.parType[t];
+        if (!x) return el("span", null, `${NOMS2[t]} · aucune`);
+        return el("span", null, `${NOMS2[t]} `, el("b", null, `${x.connu}/${x.connu + x.moitie + x.rate}`));
+      }));
+      const ratees = b.ratees.map((id, i) => {
+        const q = idx.parId.get(id);
+        const n = q && q.notion ? notion(q.notion) : null;
+        return el(
+          "button",
+          {
+            type: "button",
+            class: "ligne-ratee",
+            "data-id": id,
+            disabled: !n,
+            onclick: () => n && ouvrir2("notion", { id: q.notion })
+          },
+          q ? point(q.approche) : null,
+          el("span", { class: "ligne-ratee-code" }, q ? q.approche : ""),
+          el("span", { class: "ligne-ratee-texte" }, n ? n.notion.titre : q ? q.enonce : id),
+          el("span", { class: "petit-2" }, q ? q.type === "flash" ? "Flash" : LIBELLE_TYPE[q.type] : ""),
+          n ? icone("chevronDroite", 16, 2) : null
+        );
+      });
+      const actions = [el("button", { type: "button", class: "btn btn-principal btn-bloc", onclick: revenirAccueil }, "Retour à l’accueil")];
+      if (!finie) {
+        actions.push(el(
+          "button",
+          { type: "button", class: "btn btn-secondaire btn-bloc btn-grand", "data-test": "reprendre", onclick: () => ouvrir2("session") },
+          `Reprendre · ${pluriel(restantes(s), "question restante", "questions restantes")}`
+        ));
+      } else {
+        const types = Array.isArray(reglage("types")) && reglage("types").length ? reglage("types") : TYPES2;
+        const nouvelles = nouvellesSuivantes({ index: idx, progression: lireProgression(), approches: reglage("approches"), types, n: 10 });
+        if (nouvelles.length) {
+          actions.push(el("button", {
+            type: "button",
+            class: "btn btn-secondaire btn-bloc btn-grand",
+            "data-test": "ajouter-nouvelles",
+            onclick: async () => {
+              try {
+                await demarrerSeance({ ids: nouvelles, mode: "libre", titre: `${nouvelles.length} nouvelles questions` });
+                ouvrir2("session");
+              } catch (e) {
+                toast(`La séance n’a pas pu commencer (${e.message}).`);
+              }
+            }
+          }, `Ajouter ${pluriel(nouvelles.length, "nouvelle question", "nouvelles questions")}`));
+        }
+      }
+      const noeud = el(
+        "main",
+        { class: "ecran ecran-bilan" },
+        el(
+          "div",
+          { class: "bilan-titre" },
+          el("h1", { class: "titre-grand" }, finie ? "Session terminée" : "Session arrêtée"),
+          el("span", { class: "discret chiffres" }, [pluriel(b.questions, "question"), duree(s.debut), b.reprises ? pluriel(b.reprises, "reprise") : null].filter(Boolean).join(" · "))
+        ),
+        el(
+          "div",
+          { class: "bilan-cases" },
+          chiffre("connu", "coche", "Connu", b.connu, "bilan-connu"),
+          chiffre("moitie", "moitie", "À moitié", b.moitie, "bilan-moitie"),
+          chiffre("rate", "croix", "Raté", b.rate, "bilan-rate")
+        ),
+        parType,
+        ratees.length ? el("div", { class: "pile-petite" }, rubrique("Ratées · à revoir dans les notions"), el("div", { class: "bloc-liste" }, ratees)) : null,
+        el("div", { class: "pied-actions" }, actions)
+      );
+      return { noeud };
+    }
+  };
+
+  // src/ecrans/notion.js
+  var liste = (v) => Array.isArray(v) ? v : v ? [v] : [];
+  var ecranNotion = {
+    creer({ id } = {}) {
+      const trouve = notion(id);
+      if (!trouve) {
+        return { noeud: el(
+          "main",
+          { class: "ecran" },
+          enteteRetour("Notion"),
+          el("p", { class: "discret" }, `La notion ${id || ""} n’est pas dans le contenu chargé.`)
+        ) };
+      }
+      const { notion: n, chapitre: c } = trouve;
+      const etatTexte = el("span", { class: "petit-2", "data-test": "etat-notion" });
+      function majEtat() {
+        const qs = index().questions.filter((q) => q.notion === n.id);
+        const e = etatNotion({ questions: qs, progression: lireProgression(), aujourdhui: aujourdhui(), examen: examen() });
+        if (!e.etat) {
+          etatTexte.textContent = "Aucune question rattachée";
+          return;
+        }
+        let t = LIBELLE_ETAT[e.etat];
+        if (e.prochaine) {
+          const d = ecartJours(aujourdhui(), e.prochaine);
+          t += d <= 0 ? " · à revoir aujourd’hui" : ` · revient ${dansJours(d)}`;
+        }
+        etatTexte.textContent = `${t} · ${e.nb} question${e.nb > 1 ? "s" : ""}`;
+      }
+      majEtat();
+      const rubriques = [
+        ["Idée clé", n.idee_cle],
+        ["Auteurs", liste(n.auteurs).join(" · ")],
+        ["Exemple", n.exemple],
+        ["Pièges", liste(n.pieges)]
+      ].filter(([, v]) => Array.isArray(v) ? v.length : v);
+      const liees = liste(n.liens).map((lid) => {
+        const l = notion(lid);
+        const code = String(lid).split("-")[0];
+        return el("button", {
+          type: "button",
+          class: `puce-notion app-${code}`,
+          disabled: !l,
+          "data-notion": lid,
+          onclick: () => l && ouvrir2("notion", { id: lid })
+        }, l ? l.notion.titre : `${lid} (pas encore chargée)`);
+      });
+      const section = (c.cours || []).findIndex((s) => liste(s.notions).includes(n.id));
+      const noeud = el(
+        "main",
+        { class: `ecran ecran-notion app-${c.approche}` },
+        enteteRetour(""),
+        el(
+          "div",
+          { class: "pile-petite" },
+          el("span", { class: "pastille" }, `${c.approche} · Chapitre ${numeroChapitre(c.chapitre)} · notion`),
+          el("h1", { class: "titre-ecran" }, el("span", { class: "surligne" }, n.titre)),
+          etatTexte
+        ),
+        el("div", { class: "encadre-definition" }, el("span", { class: "rubrique-mini" }, "Définition"), el("p", null, n.definition)),
+        rubriques.length ? el("div", { class: "bloc-liste bloc-rubriques" }, rubriques.map(([titre, v]) => el(
+          "div",
+          { class: "rubrique-notion" },
+          el("span", { class: "rubrique-mini" }, titre),
+          Array.isArray(v) ? el("ul", null, v.map((x) => el("li", null, x))) : el("p", null, v)
+        ))) : null,
+        liees.length ? el("div", { class: "pile-petite" }, rubrique("Notions liées"), el("div", { class: "puces" }, liees)) : null,
+        liste(n.sources).length ? el("p", { class: "petit-2" }, `Sources : ${liste(n.sources).join(" · ")}`) : null,
+        el("button", {
+          type: "button",
+          class: "btn btn-secondaire btn-bloc btn-grand",
+          "data-test": "voir-cours",
+          onclick: () => ouvrir2("lecture", { chapitre: c.chapitre, section: Math.max(0, section) })
+        }, "Voir dans le cours")
+      );
+      return { noeud, quandAffiche: majEtat };
+    }
+  };
+
+  // src/logique/markdown.js
+  var RE_TITRE = /^(#{3,4})\s+(.+?)\s*#*\s*$/;
+  var RE_PUCE = /^\s*[-*]\s+(.*)$/;
+  var RE_NUM = /^\s*\d+[.)]\s+(.*)$/;
+  var RE_CITATION = /^\s*>\s?(.*)$/;
+  var RE_SEPARATEUR = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$/;
+  function enLigne(texte2) {
+    return lireLigne(String(texte2 ?? ""), 0);
+  }
+  function lireLigne(s, profondeur) {
+    const res = [];
+    let tampon3 = "";
+    let i = 0;
+    const vider = () => {
+      if (tampon3) {
+        res.push({ t: "texte", v: tampon3 });
+        tampon3 = "";
+      }
+    };
+    while (i < s.length) {
+      if (profondeur < 2 && s.startsWith("**", i)) {
+        const fin = s.indexOf("**", i + 2);
+        if (fin > i + 2) {
+          vider();
+          res.push({ t: "gras", c: lireLigne(s.slice(i + 2, fin), profondeur + 1) });
+          i = fin + 2;
+          continue;
+        }
+      } else if (profondeur < 2 && s[i] === "*" && s[i + 1] !== " " && s[i + 1] !== "*") {
+        const fin = chercherEtoileSeule(s, i + 1);
+        if (fin > i + 1) {
+          vider();
+          res.push({ t: "italique", c: lireLigne(s.slice(i + 1, fin), profondeur + 1) });
+          i = fin + 1;
+          continue;
+        }
+      }
+      tampon3 += s[i];
+      i += 1;
+    }
+    vider();
+    return res;
+  }
+  function chercherEtoileSeule(s, depuis) {
+    for (let j = depuis; j < s.length; j++) {
+      if (s[j] !== "*") continue;
+      if (s[j + 1] === "*") {
+        j += 1;
+        continue;
+      }
+      if (s[j - 1] === " ") continue;
+      return j;
+    }
+    return -1;
+  }
+  function cellules(ligne2) {
+    let l = ligne2.trim();
+    if (l.startsWith("|")) l = l.slice(1);
+    if (l.endsWith("|")) l = l.slice(0, -1);
+    return l.split("|").map((c) => enLigne(c.trim()));
+  }
+  function lireMarkdown(texte2) {
+    const lignes2 = String(texte2 ?? "").replace(/\r\n?/g, "\n").split("\n");
+    const blocs = [];
+    let i = 0;
+    while (i < lignes2.length) {
+      const l = lignes2[i];
+      if (!l.trim()) {
+        i += 1;
+        continue;
+      }
+      const t = RE_TITRE.exec(l);
+      if (t) {
+        blocs.push({ type: "titre", niveau: t[1].length, contenu: enLigne(t[2]) });
+        i += 1;
+        continue;
+      }
+      if (RE_CITATION.test(l)) {
+        const dedans = [];
+        while (i < lignes2.length && RE_CITATION.test(lignes2[i])) {
+          dedans.push(RE_CITATION.exec(lignes2[i])[1]);
+          i += 1;
+        }
+        blocs.push({ type: "citation", blocs: lireMarkdown(dedans.join("\n")) });
+        continue;
+      }
+      if (l.includes("|") && i + 1 < lignes2.length && RE_SEPARATEUR.test(lignes2[i + 1]) && lignes2[i + 1].includes("-")) {
+        const entete = cellules(l);
+        i += 2;
+        const rangs = [];
+        while (i < lignes2.length && lignes2[i].trim() && lignes2[i].includes("|")) {
+          rangs.push(cellules(lignes2[i]));
+          i += 1;
+        }
+        blocs.push({ type: "tableau", entete, lignes: rangs });
+        continue;
+      }
+      const puce = RE_PUCE.test(l);
+      if (puce || RE_NUM.test(l)) {
+        const motif = puce ? RE_PUCE : RE_NUM;
+        const items = [];
+        while (i < lignes2.length && motif.test(lignes2[i])) {
+          let item = motif.exec(lignes2[i])[1];
+          i += 1;
+          while (i < lignes2.length && /^\s{2,}\S/.test(lignes2[i]) && !RE_PUCE.test(lignes2[i]) && !RE_NUM.test(lignes2[i])) {
+            item += ` ${lignes2[i].trim()}`;
+            i += 1;
+          }
+          items.push(enLigne(item));
+        }
+        blocs.push({ type: "liste", ordonnee: !puce, items });
+        continue;
+      }
+      const para = [];
+      while (i < lignes2.length && lignes2[i].trim() && !RE_TITRE.test(lignes2[i]) && !RE_PUCE.test(lignes2[i]) && !RE_NUM.test(lignes2[i]) && !RE_CITATION.test(lignes2[i]) && !(lignes2[i].includes("|") && i + 1 < lignes2.length && RE_SEPARATEUR.test(lignes2[i + 1]))) {
+        para.push(lignes2[i].trim());
+        i += 1;
+      }
+      blocs.push({ type: "para", contenu: enLigne(para.join(" ")) });
+    }
+    return blocs;
+  }
+
+  // src/ecrans/composants/markdown.js
+  function ligne(contenu) {
+    return contenu.map((x) => x.t === "texte" ? x.v : el(x.t === "gras" ? "strong" : "em", null, ligne(x.c)));
+  }
+  function bloc(b) {
+    switch (b.type) {
+      case "titre":
+        return el(b.niveau === 3 ? "h3" : "h4", null, ligne(b.contenu));
+      case "liste":
+        return el(b.ordonnee ? "ol" : "ul", null, b.items.map((i) => el("li", null, ligne(i))));
+      case "citation":
+        return el("blockquote", null, b.blocs.map(bloc));
+      case "tableau":
+        return el("div", { class: "tableau-defile" }, el(
+          "table",
+          null,
+          el("thead", null, el("tr", null, b.entete.map((c) => el("th", null, ligne(c))))),
+          el("tbody", null, b.lignes.map((r) => el("tr", null, r.map((c) => el("td", null, ligne(c))))))
+        ));
+      default:
+        return el("p", null, ligne(b.contenu));
+    }
+  }
+  function texteCours(texte2) {
+    return el("div", { class: "texte-cours" }, lireMarkdown(texte2).map(bloc));
+  }
+
+  // src/ecrans/etudier.js
+  var lues = (code, n) => {
+    const l = (lireLecture().lues[code] || []).filter((i) => i < n).length;
+    if (!n) return "pas de texte";
+    if (!l) return "non lu";
+    return l >= n ? "lu" : `${l} / ${n} lues`;
+  };
+  var ecranEtudier = {
+    creer() {
+      const zone = el("div", { class: "pile-blocs" });
+      let ouverte = null;
+      function rendre() {
+        const { chapitres: chapitres2 } = index();
+        const lecture2 = lireLecture();
+        const morceaux = [];
+        const d = lecture2.derniere;
+        const cd = d && chapitres2.some((c) => c.chapitre === d.chapitre) ? chapitre(d.chapitre) : null;
+        if (cd) {
+          const n = (cd.cours || []).length;
+          morceaux.push(el(
+            "button",
+            {
+              type: "button",
+              class: `reprendre-lecture app-${cd.approche}`,
+              "data-test": "reprendre-lecture",
+              onclick: () => ouvrir2("lecture", { chapitre: cd.chapitre, section: d.section })
+            },
+            el(
+              "span",
+              { class: "reprendre-textes" },
+              el("span", { class: "petit-2" }, "Reprendre la lecture"),
+              el("span", { class: "libelle-fort" }, `${cd.approche} · ${codeCourt(cd.chapitre)} · section ${Math.min(d.section + 1, n)} / ${n}`)
+            ),
+            icone("chevronDroite", 20, 2)
+          ));
+        }
+        const ordre = [...APPROCHES, APPROCHE_TEST].filter((a) => chapitres2.some((c) => c.approche === a));
+        if (!ordre.length) {
+          remplir(zone, el("p", { class: "discret" }, "Aucun chapitre chargé pour l’instant (Réglages > Contenu)."));
+          return;
+        }
+        if (!ouverte) ouverte = cd && cd.approche || ordre[0];
+        morceaux.push(rubrique("Sommaire du cours"));
+        for (const a of ordre) {
+          const chs = chapitres2.filter((c) => c.approche === a);
+          const det = el(
+            "details",
+            { class: "groupe", open: a === ouverte, "data-approche": a },
+            el(
+              "summary",
+              null,
+              point(a),
+              el("b", null, a),
+              el("span", { class: "discret groupe-titres" }, nomApproche(a)),
+              el("span", { class: "petit-2" }, `${chs.length} chap.`),
+              el("span", { class: "chevron" }, icone("chevronBas", 18, 2))
+            ),
+            chs.map((c) => {
+              const fichier = chapitre(c.chapitre);
+              const n = (fichier && fichier.cours || []).length;
+              return el("button", {
+                type: "button",
+                class: "rangee",
+                "data-chapitre": c.chapitre,
+                onclick: () => ouvrir2("lecture", { chapitre: c.chapitre, section: 0 })
+              }, el("span", { class: "rangee-nom" }, `${codeCourt(c.chapitre)} · ${c.titre}`), el("span", { class: "rangee-val" }, lues(c.chapitre, n)));
+            })
+          );
+          det.addEventListener("toggle", () => {
+            if (det.open) ouverte = a;
+          });
+          morceaux.push(det);
+        }
+        remplir(zone, ...morceaux);
+      }
+      rendre();
+      const arret = surDonnees((q) => {
+        if (q !== "annonce") rendre();
+      });
+      return { noeud: el("main", { class: "ecran" }, enteteRetour("Étudier"), zone), quandAffiche: rendre, quandQuitte: arret };
+    }
+  };
+  var ecranLecture = {
+    creer({ chapitre: code, section = 0 } = {}) {
+      const c = chapitre(code);
+      if (!c) return { noeud: el("main", { class: "ecran" }, enteteRetour("Étudier"), el("p", { class: "discret" }, `Le chapitre ${code} n’est pas chargé.`)) };
+      const sections = c.cours || [];
+      let i = Math.max(0, Math.min(section, sections.length - 1));
+      const progression2 = el("div", { class: "lecture-progression" });
+      const corps = el("article", { class: "lecture-corps" });
+      const prec = el("button", { type: "button", class: "btn-carre", "aria-label": "Section précédente", onclick: () => aller(i - 1) }, icone("retour", 22, 2));
+      const suiv = el("button", { type: "button", class: "btn-carre", "aria-label": "Section suivante", onclick: () => aller(i + 1) }, icone("chevronDroite", 22, 2));
+      function rendre() {
+        const s = sections[i];
+        prec.disabled = i <= 0;
+        suiv.disabled = i >= sections.length - 1;
+        const barres = el("span", { class: "lecture-barres" }, sections.map((_, k) => el("span", { class: k <= i ? "faite" : "" })));
+        remplir(progression2, el("span", { class: "chiffres", "data-test": "section" }, `Section ${sections.length ? i + 1 : 0} / ${sections.length}`), barres);
+        if (!s) {
+          remplir(corps, el("p", { class: "discret" }, "Ce chapitre n’a pas encore de texte de cours."));
+          return;
+        }
+        const notions = (s.notions || []).map((id) => {
+          const t = notion(id);
+          return el("button", { type: "button", class: `puce-notion app-${c.approche}`, disabled: !t, "data-notion": id, onclick: () => t && ouvrir2("notion", { id }) }, t ? t.notion.titre : id);
+        });
+        remplir(
+          corps,
+          el("h2", { class: "lecture-titre" }, el("span", { class: "surligne" }, s.titre)),
+          texteCours(s.texte),
+          notions.length ? el("div", { class: "pile-petite" }, rubrique("Notions de cette section"), el("div", { class: "puces" }, notions)) : null,
+          (s.sources || []).length ? el("p", { class: "petit-2" }, `Sources : ${s.sources.join(" · ")}`) : null
+        );
+        noterLecture(code, i);
+      }
+      function aller(k) {
+        if (k < 0 || k >= sections.length) return;
+        i = k;
+        rendre();
+        window.scrollTo(0, 0);
+      }
+      const noeud = el(
+        "main",
+        { class: `ecran ecran-lecture app-${c.approche}` },
+        el(
+          "header",
+          { class: "lecture-entete" },
+          el(
+            "div",
+            { class: "entete" },
+            el("button", { class: "btn-icone entete-retour", "aria-label": "Retour", onclick: retour }, icone("retour", 22, 2)),
+            el(
+              "span",
+              { class: "ariane" },
+              el("span", { class: "ariane-app" }, point(c.approche), `${c.approche} · ${nomApproche(c.approche)}`),
+              el("span", { class: "ariane-chap" }, `${codeCourt(c.chapitre)} · ${c.titre}`)
+            )
+          ),
+          progression2
+        ),
+        corps,
+        el(
+          "div",
+          { class: "lecture-pied" },
+          prec,
+          el("button", {
+            type: "button",
+            class: "btn btn-principal btn-entrainer",
+            "data-test": "entrainer-chapitre",
+            onclick: () => ouvrir2("lancement", { mode: "libre", filtre: { chapitre: c.chapitre } })
+          }, "S’entraîner sur ce chapitre"),
+          suiv
+        )
+      );
+      rendre();
+      return { noeud };
+    }
+  };
+
   // src/app/demarrage.js
   async function demarrer() {
     const stockage = await ouvrir();
@@ -2572,6 +4818,7 @@ p { margin: 0; }
     });
     await chargerReglages();
     await chargerDonnees();
+    await chargerSeance();
     enregistrerEcran("accueil", ecranAccueil);
     enregistrerEcran("reglages", ecranReglages);
     enregistrerEcran("test", ecranTest);
@@ -2581,6 +4828,13 @@ p { margin: 0; }
     enregistrerEcran("prototype-glissement", ecranPrototypeGlissement);
     enregistrerEcran("rapport", ecranRapport);
     enregistrerEcran("contenu-charge", ecranContenuCharge);
+    enregistrerEcran("lancement", ecranLancement);
+    enregistrerEcran("entrainer", ecranEntrainer);
+    enregistrerEcran("session", ecranSession);
+    enregistrerEcran("bilan", ecranBilan);
+    enregistrerEcran("notion", ecranNotion);
+    enregistrerEcran("etudier", ecranEtudier);
+    enregistrerEcran("lecture", ecranLecture);
     journal.surErreur((message) => {
       toast(`Un problème est survenu (${message}).`, { texte: "Journal", faire: () => ouvrir2("journal") });
     });
