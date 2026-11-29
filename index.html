@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2c">
+<html lang="fr" data-version="1.0-e2d">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -555,7 +555,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2c";
+  var VERSION = "1.0-e2d";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -1304,6 +1304,8 @@ p { margin: 0; }
   // src/app/donnees.js
   var DEPOT = "Sohteaz-prog/revisea";
   var URL_LISTE = `https://api.github.com/repos/${DEPOT}/contents/contenu`;
+  var URL_RACINE = `https://api.github.com/repos/${DEPOT}/contents`;
+  var MOTIF_CHAPITRE = /^(TRV|LIF|PTR|INT|REL|EXE)-C\d{2}\.json$/i;
   var urlBlob = (sha) => `https://api.github.com/repos/${DEPOT}/git/blobs/${sha}`;
   var chapitres = /* @__PURE__ */ new Map();
   var progression = /* @__PURE__ */ new Map();
@@ -1370,9 +1372,9 @@ p { margin: 0; }
     chapitres.set(code, entree);
     return { nom, ok: true, ajoutees: f.ajoutees, misesAJour: f.misesAJour, conservees: f.conservees };
   }
-  async function conclure(resultats, voie) {
+  async function conclure(resultats, voie, titre) {
     const r = rapport(resultats);
-    dernierRapport = { ...r, voie, date: (/* @__PURE__ */ new Date()).toISOString() };
+    dernierRapport = { ...r, voie, date: (/* @__PURE__ */ new Date()).toISOString(), ...titre ? { titre } : {} };
     try {
       await ecrire("etat", "rapport", dernierRapport);
     } catch (e) {
@@ -1393,13 +1395,30 @@ p { margin: 0; }
     if (!r.ok) throw new Error(`${f.name} : HTTP ${r.status}`);
     return r.text();
   }
+  async function dossierAbsent(fetchFn) {
+    let racine2 = [];
+    try {
+      const r2 = await fetchFn(URL_RACINE, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
+      if (r2.ok) racine2 = await r2.json();
+    } catch (e) {
+      journal.alerte("Contenu en ligne : racine du dépôt illisible", e);
+    }
+    const egares = (Array.isArray(racine2) ? racine2 : []).filter((f) => f && f.type === "file" && MOTIF_CHAPITRE.test(f.name)).map((f) => f.name);
+    journal.alerte("Contenu en ligne : pas de dossier contenu/ dans le dépôt", { horsDossier: egares });
+    if (!egares.length) return { etat: "pas-de-dossier" };
+    const resultats = egares.map((nom) => ({ nom, ok: false, erreurs: [`Ce fichier est à la racine du dépôt : l’appli ne lit que le dossier contenu/. Sur GitHub, ouvre ${nom}, touche le crayon (modifier), écris « contenu/ » devant le nom du fichier, puis « Commit changes ».`] }));
+    const r = await conclure(resultats, "github", `${egares.length} chapitre${egares.length > 1 ? "s" : ""} hors du dossier contenu/`);
+    annonce = r;
+    changer("annonce");
+    return { etat: "mal-place", rapport: r, egares };
+  }
   async function verifierEnLigne({ fetchFn = fetch } = {}) {
     if (typeof navigator !== "undefined" && navigator.onLine === false) return { etat: "hors-ligne" };
     let liste;
     try {
       const r2 = await fetchFn(URL_LISTE, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
-      if (r2.status === 404) liste = [];
-      else if (!r2.ok) {
+      if (r2.status === 404) return await dossierAbsent(fetchFn);
+      if (!r2.ok) {
         const restant = r2.headers && r2.headers.get && r2.headers.get("x-ratelimit-remaining");
         throw new Error(`API de GitHub : HTTP ${r2.status}${restant === "0" ? " (limite d’appels atteinte, réessai au prochain démarrage)" : ""}`);
       } else liste = await r2.json();
@@ -1408,6 +1427,7 @@ p { margin: 0; }
       return { etat: navigator.onLine === false ? "hors-ligne" : "erreur", message: e.message };
     }
     const nouveaux = aTelecharger(liste, empreintes);
+    if (!nouveaux.length && !(Array.isArray(liste) && liste.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
     if (!nouveaux.length) return { etat: "a-jour" };
     const resultats = [];
     for (const f of nouveaux) {
@@ -1526,7 +1546,12 @@ p { margin: 0; }
         { class: "ecran" },
         enteteRetour("Rapport du contenu"),
         el("p", { class: "petit discret" }, `${VOIE[r.voie] || r.voie} · ${dateCourte(r.date)}`),
-        el("section", { class: "bloc" }, el("p", { class: "libelle chiffres", "data-test": "rapport-total" }, r.total.texte)),
+        el(
+          "section",
+          { class: "bloc" },
+          r.titre ? el("p", { class: "libelle" }, r.titre) : null,
+          el("p", { class: r.titre ? "petit discret chiffres" : "libelle chiffres", "data-test": "rapport-total" }, r.total.texte)
+        ),
         lignes2
       ) };
     }
@@ -1613,6 +1638,11 @@ p { margin: 0; }
           annonceVue();
           toast(`Contenu en ligne : ${r.rapport.total.texte}.`, voir);
         } else if (r.etat === "a-jour") toast("Le contenu est à jour.");
+        else if (r.etat === "mal-place") {
+          annonceVue();
+          toast(`${r.rapport.titre} : ils sont à la racine du dépôt.`, voir);
+        } else if (r.etat === "pas-de-dossier") toast("Le dépôt n’a pas encore de dossier contenu/ : aucun chapitre en ligne.");
+        else if (r.etat === "vide") toast("Le dossier contenu/ ne contient aucun chapitre.");
         else if (r.etat === "hors-ligne") toast("Hors ligne : le contenu actuel reste disponible.");
         else toast(`Le dossier en ligne n’a pas pu être lu. Le contenu actuel reste disponible. (${r.message || "détail dans le journal"})`);
       }
@@ -1642,7 +1672,7 @@ p { margin: 0; }
       zone.replaceChildren(el(
         "div",
         { class: "bandeau", "data-test": "bandeau-contenu" },
-        el("span", null, `Nouveau contenu · ${a.total.texte}`),
+        el("span", null, a.titre || `Nouveau contenu · ${a.total.texte}`),
         el("button", { type: "button", onclick: () => {
           annonceVue();
           ouvrir2("rapport");
@@ -1835,6 +1865,29 @@ p { margin: 0; }
     }
   };
 
+  // src/donnees/EXE-C99.json
+  var EXE_C99_default = {
+    format: 1,
+    approche: "EXE",
+    chapitre: "EXE-C99",
+    ordre: 99,
+    titre: "Fichier volontairement faux (doit être refusé)",
+    mise_a_jour: "2026-11-28",
+    dernier_id: { notion: 1, question: 6 },
+    cours: [],
+    notions: [
+      { id: "EXE-C99-N01", titre: "Notion", definition: "Inventée.", idee_cle: "…", sources: ["exemple inventé"] }
+    ],
+    questions: [
+      { id: "EXE-C99-Q001", notion: "EXE-C99-N01", type: "qcm", enonce: "QCM à trois propositions", choix: ["a", "b", "c"], bonne: 0, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "qcm", enonce: "Bonne réponse hors des propositions", choix: ["a", "b", "c", "d"], bonne: 4, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "flash", enonce: "Identifiant en double", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q004", notion: "EXE-C99-N07", type: "flash", enonce: "Notion introuvable", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "PTR-C01-Q005", notion: "EXE-C99-N01", type: "flash", enonce: "Préfixe d'un autre chapitre", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
+      { id: "EXE-C99-Q006", notion: "EXE-C99-N01", type: "ouverte", enonce: "Ouverte sans critères", reponse_modele: "…", explication: "…", difficulte: 2, source: "exemple inventé", origine: "generee" }
+    ]
+  };
+
   // src/ecrans/test.js
   function rangeeBouton(nom, val, faire) {
     return el(
@@ -1911,6 +1964,14 @@ p { margin: 0; }
             })
           )
         ),
+        el("button", {
+          type: "button",
+          class: "btn btn-secondaire btn-bloc",
+          onclick: async () => {
+            const r = await importerFichiers([{ nom: "EXE-C99.json", texte: JSON.stringify(EXE_C99_default) }]);
+            toast(`Import : ${r.total.texte}.`, { texte: "Voir", faire: () => ouvrir2("rapport") });
+          }
+        }, "Importer un fichier volontairement faux (EXE-C99)"),
         el("button", {
           type: "button",
           class: "btn btn-secondaire btn-bloc",
