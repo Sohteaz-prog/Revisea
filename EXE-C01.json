@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "approche": "EXE",
+  "chapitre": "EXE-C01",
+  "ordre": 1,
+  "titre": "Exemple · Apprendre et retenir",
+  "mise_a_jour": "2026-11-28",
+  "dernier_id": { "notion": 3, "question": 8 },
+  "cours": [
+    {
+      "titre": "1. Se tester plutôt que relire",
+      "texte": "Chapitre **inventé** pour essayer l'appli : rien ne vient du cours.\n\nSe tester sur une matière la fait mieux retenir que la relire. C'est l'*effet de test*.\n\n- On répond **avant** de voir la correction.\n- On compare ensuite sa réponse à la correction.",
+      "notions": ["EXE-C01-N01"],
+      "sources": ["exemple inventé"]
+    },
+    {
+      "titre": "2. Espacer les révisions",
+      "texte": "Revoir une matière en plusieurs fois, avec des intervalles qui s'allongent, vaut mieux qu'une seule longue séance.\n\n| Boîte | Revient après |\n|---|---|\n| 1 | 1 jour |\n| 2 | 3 jours |\n| 3 | 7 jours |\n\n> Une carte ratée retourne dans la première boîte.",
+      "notions": ["EXE-C01-N02", "EXE-C01-N03"],
+      "sources": ["exemple inventé"]
+    }
+  ],
+  "notions": [
+    {
+      "id": "EXE-C01-N01",
+      "titre": "Effet de test",
+      "definition": "Se tester sur une matière la fait mieux retenir que la relire, même sans correction.",
+      "idee_cle": "Répondre d'abord, vérifier ensuite.",
+      "exemple": "Écrire la réponse d'une flashcard avant de la retourner.",
+      "pieges": ["Confondre « je reconnais la réponse » et « je sais la retrouver »."],
+      "sources": ["exemple inventé"]
+    },
+    {
+      "id": "EXE-C01-N02",
+      "titre": "Révision espacée",
+      "definition": "Revoir une matière en plusieurs fois, avec des intervalles qui s'allongent.",
+      "idee_cle": "Plusieurs courtes révisions espacées valent mieux qu'une longue.",
+      "liens": ["EXE-C01-N03"],
+      "sources": ["exemple inventé"]
+    },
+    {
+      "id": "EXE-C01-N03",
+      "titre": "Boîtes de Leitner",
+      "definition": "Une carte réussie monte d'une boîte et revient plus tard ; une carte ratée retourne dans la première boîte.",
+      "idee_cle": "La boîte dit quand la carte revient.",
+      "auteurs": ["Sebastian Leitner"],
+      "sources": ["exemple inventé"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "EXE-C01-Q001", "notion": "EXE-C01-N01", "type": "flash",
+      "enonce": "Qu'appelle-t-on l'effet de test ?",
+      "reponse": "Se tester sur une matière la fait mieux retenir que la relire.",
+      "explication": "Chercher la réponse renforce le souvenir plus que la relecture.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q002", "notion": "EXE-C01-N01", "type": "qcm",
+      "enonce": "Quand faut-il écrire sa réponse ?",
+      "choix": ["Avant de voir la correction", "Après avoir vu la correction", "Jamais, il suffit d'y penser", "Seulement la veille de l'examen"],
+      "bonne": 0,
+      "explication": "Écrire avant de voir la correction évite de croire qu'on savait (P14).",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q003", "notion": "EXE-C01-N01", "type": "ouverte",
+      "enonce": "Explique pourquoi se tester aide à retenir, et donne un exemple.",
+      "reponse_modele": "Chercher une réponse en mémoire renforce le souvenir plus que relire. Exemple : écrire la réponse d'une flashcard avant de la retourner, puis comparer.",
+      "criteres": [
+        { "texte": "Dit que chercher en mémoire renforce le souvenir", "points": 2 },
+        { "texte": "Compare avec la simple relecture", "points": 1 },
+        { "texte": "Donne un exemple concret", "points": 1 }
+      ],
+      "longueur": "3 à 5 lignes",
+      "explication": "Les trois critères valent 4 points : 80 % = Connu, 40 % = À moitié.",
+      "difficulte": 2, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q004", "notion": "EXE-C01-N02", "type": "flash",
+      "enonce": "Que désigne la révision espacée ?",
+      "reponse": "Revoir une matière en plusieurs fois, avec des intervalles qui s'allongent.",
+      "explication": "Les intervalles s'allongent quand la réponse est réussie.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q005", "notion": "EXE-C01-N03", "type": "qcm",
+      "enonce": "Dans les boîtes de Leitner, que devient une carte ratée ?",
+      "choix": ["Elle monte d'une boîte", "Elle reste dans sa boîte", "Elle retourne dans la première boîte", "Elle est retirée du paquet", "Elle passe directement à la dernière boîte"],
+      "bonne": 2,
+      "explication": "Un oubli est un vrai signal : la carte recommence au début.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q006", "notion": "EXE-C01-N03", "type": "flash",
+      "enonce": "Cas limite : un énoncé très long, pour vérifier que la carte reste lisible quand la question prend plusieurs lignes. Dans une révision espacée à cinq boîtes (1, 3, 7, 14 et 21 jours), après combien de jours revient une carte qui vient d'entrer dans la troisième boîte, si aucune date d'examen n'est réglée ?",
+      "reponse": "Après 7 jours.",
+      "explication": "Sans date d'examen, seules les boîtes s'appliquent : la boîte 3 revient après 7 jours.",
+      "difficulte": 2, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q007", "notion": "EXE-C01-N02", "type": "qcm",
+      "enonce": "Cas limite : guillemets « français », apostrophe ’ et caractères accentués (é, è, à, ç, œ). Laquelle de ces phrases est juste ?",
+      "choix": ["Une révision espacée se fait en une seule fois", "Les intervalles s'allongent quand on réussit", "Les intervalles raccourcissent quand on réussit", "L'espacement n'a aucun effet"],
+      "bonne": 1,
+      "explication": "Chaque réussite justifie un intervalle plus long.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C01-Q008", "notion": "EXE-C01-N02", "type": "ouverte",
+      "enonce": "Décris en deux phrases comment fonctionne une révision espacée.",
+      "reponse_modele": "On revoit la matière plusieurs fois. Les intervalles s'allongent après chaque réussite et se raccourcissent après un oubli.",
+      "criteres": [
+        { "texte": "Plusieurs révisions", "points": 1 },
+        { "texte": "Intervalles qui s'allongent après une réussite", "points": 1 },
+        { "texte": "Retour au début après un oubli", "points": 1 }
+      ],
+      "explication": "Exemple de question ouverte à trois critères d'un point.",
+      "difficulte": 2, "source": "exemple inventé", "origine": "generee"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "approche": "EXE",
+  "chapitre": "EXE-C02",
+  "ordre": 2,
+  "titre": "Exemple · Organiser son travail",
+  "mise_a_jour": "2026-11-28",
+  "dernier_id": { "notion": 2, "question": 9 },
+  "cours": [
+    {
+      "titre": "1. Travailler par blocs",
+      "texte": "Chapitre **inventé** pour essayer l'appli : rien ne vient du cours.\n\n#### La méthode Pomodoro\n\nDes blocs de travail fixes (25 min) séparés de pauses courtes (5 min), et une pause plus longue après 4 blocs.",
+      "notions": ["EXE-C02-N01"],
+      "sources": ["exemple inventé"]
+    },
+    {
+      "titre": "2. Réussir avant de quitter",
+      "texte": "Une question ratée revient plus loin dans la même séance, jusqu'à une réussite : c'est le *réapprentissage successif*.",
+      "notions": ["EXE-C02-N02"],
+      "sources": ["exemple inventé"]
+    }
+  ],
+  "notions": [
+    {
+      "id": "EXE-C02-N01",
+      "titre": "Méthode Pomodoro",
+      "definition": "Des blocs de travail fixes séparés de pauses courtes, avec une pause plus longue après quelques blocs.",
+      "idee_cle": "Un cadre fixe aide à démarrer et à tenir la concentration.",
+      "sources": ["exemple inventé"]
+    },
+    {
+      "id": "EXE-C02-N02",
+      "titre": "Réapprentissage successif",
+      "definition": "Réussir une question une fois dans la séance, puis la revoir lors de plusieurs séances espacées.",
+      "idee_cle": "Réussir une fois, puis espacer.",
+      "liens": ["EXE-C01-N02"],
+      "sources": ["exemple inventé"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "EXE-C02-Q001", "notion": "EXE-C02-N01", "type": "flash",
+      "enonce": "Que propose la méthode Pomodoro ?",
+      "reponse": "Des blocs de travail fixes (25 min) séparés de pauses courtes (5 min), et une pause plus longue après 4 blocs.",
+      "explication": "C'est le réglage Classique de l'appli.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C02-Q002", "notion": "EXE-C02-N01", "type": "qcm",
+      "enonce": "Combien dure une pause courte dans le réglage Classique ?",
+      "choix": ["3 minutes", "5 minutes", "10 minutes", "20 minutes"],
+      "bonne": 1,
+      "explication": "Classique : 25 min de travail, 5 min de pause.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C02-Q003", "notion": "EXE-C02-N01", "type": "qcm",
+      "enonce": "Après combien de blocs vient la pause longue, par défaut ?",
+      "choix": ["2", "3", "4", "5", "6"],
+      "bonne": 2,
+      "explication": "Par défaut, une pause longue de 20 min après 4 blocs.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C02-Q004", "notion": "EXE-C02-N02", "type": "flash",
+      "enonce": "Qu'est-ce que le réapprentissage successif ?",
+      "reponse": "Réussir une question une fois dans la séance, puis la revoir lors de plusieurs séances espacées.",
+      "explication": "C'est la règle des reprises dans la séance.",
+      "difficulte": 2, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C02-Q005", "notion": "EXE-C02-N02", "type": "ouverte",
+      "enonce": "Pourquoi une question ratée revient-elle plus loin dans la même séance ?",
+      "reponse_modele": "Pour la réussir au moins une fois avant de quitter la séance, ce qui aide à la retenir ; elle revient au plus deux fois.",
+      "criteres": [
+        { "texte": "Pour la réussir une fois dans la séance", "points": 3 },
+        { "texte": "Mentionne la limite de passages", "points": 1 },
+        { "texte": "Mentionne l'espacement ensuite", "points": 1 }
+      ],
+      "explication": "Critères de poids inégaux : 3 + 1 + 1 points.",
+      "difficulte": 3, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C02-Q006", "notion": "EXE-C02-N02", "type": "flash",
+      "enonce": "Combien de passages au plus dans une séance ?",
+      "reponse": "3 : la première fois et 2 reprises.",
+      "explication": "Après le 3e passage sans réussite, la question attend le lendemain.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee"
+    },
+    {
+      "id": "EXE-C02-Q007", "notion": "EXE-C02-N01", "type": "flash",
+      "enonce": "Cas limite : question retirée (elle ne doit jamais apparaître).",
+      "reponse": "Si tu vois cette carte, c'est un bug.",
+      "explication": "« retiree » : true.",
+      "difficulte": 1, "source": "exemple inventé", "origine": "generee", "retiree": true
+    },
+    {
+      "id": "EXE-C02-Q009", "notion": "EXE-C02-N01", "type": "qcm",
+      "enonce": "Cas limite : numéro sauté (pas de Q008). Que fait le minuteur quand un bloc se termine pendant une question ?",
+      "choix": ["Il coupe la question", "Il attend la fin de la question", "Il ignore la pause", "Il recommence le bloc"],
+      "bonne": 1,
+      "explication": "On ne coupe pas un élan au milieu d'une question.",
+      "difficulte": 2, "source": "exemple inventé", "origine": "examen"
+    }
+  ]
+}
