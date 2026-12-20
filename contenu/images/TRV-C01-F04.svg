@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" width="440" height="360" role="img" aria-label="De la consommation fonctionnelle à la dépendance">
+<title>De la consommation fonctionnelle à la dépendance</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="360" fill="#FFFFFF"/>
+<rect x="100" y="10" width="240" height="58" rx="6" fill="#DCEBC2" stroke="#6C8E3A" stroke-width="1.6"/>
+<text x="220" y="34.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Consommation d'alcool</text>
+<text x="220" y="53.6" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« fonctionnelle »</text>
+<rect x="6" y="130" width="206" height="86" rx="6" fill="#DCEBC2" stroke="#6C8E3A" stroke-width="1.6"/>
+<text x="109" y="160.4" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Augmentation</text>
+<text x="109" y="177.9" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">des contextes entraînant</text>
+<text x="109" y="195.4" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la consommation</text>
+<rect x="228" y="120" width="206" height="106" rx="6" fill="#F8DDB6" stroke="#C2843A" stroke-width="1.6"/>
+<text x="331" y="145.1" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Affaiblissement</text>
+<text x="331" y="161.3" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">des ressources pour</text>
+<text x="331" y="177.6" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">contrôler la consommation</text>
+<text x="331" y="193.8" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(support social,</text>
+<text x="331" y="210.1" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">fonctions exécutives)</text>
+<line x1="180" y1="68" x2="120" y2="128" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<line x1="260" y1="68" x2="320" y2="118" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="100" y="284" width="240" height="58" rx="6" fill="#DCEBC2" stroke="#6C8E3A" stroke-width="1.6"/>
+<text x="220" y="308.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Accumulation de</text>
+<text x="220" y="327.6" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">conséquences négatives</text>
+<line x1="120" y1="216" x2="180" y2="282" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<line x1="320" y1="226" x2="262" y2="282" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+</svg>

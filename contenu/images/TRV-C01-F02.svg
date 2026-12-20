@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 510" width="440" height="510" role="img" aria-label="Modèle de Kinderman">
+<title>Modèle de Kinderman</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="510" fill="#FFFFFF"/>
+<text x="220" y="21.2" font-size="15" font-weight="700" fill="#0A87A3" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Causes distales</text>
+<rect x="4" y="32" width="120" height="82" rx="4" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<rect x="160" y="32" width="120" height="82" rx="4" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<rect x="316" y="32" width="120" height="82" rx="4" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="64" y="69.2" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs</text>
+<text x="64" y="86.7" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">biologiques</text>
+<text x="220" y="69.2" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs</text>
+<text x="220" y="86.7" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sociaux</text>
+<text x="376" y="53.2" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs</text>
+<text x="376" y="69.4" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">circonstanciels</text>
+<text x="376" y="85.7" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et événements</text>
+<text x="376" y="101.9" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de vie</text>
+<line x1="127" y1="73" x2="157" y2="73" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)" marker-start="url(#f)"/>
+<line x1="283" y1="73" x2="313" y2="73" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)" marker-start="url(#f)"/>
+<line x1="4" y1="130" x2="436" y2="130" stroke="#777" stroke-width="1.3" stroke-dasharray="6 5"/>
+<text x="220" y="153.2" font-size="15" font-weight="700" fill="#0A87A3" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Causes proximales</text>
+<rect x="36" y="164" width="368" height="148" rx="2" fill="#F4FAFB" stroke="#555" stroke-width="1.2"/>
+<ellipse cx="140" cy="240" rx="98" ry="50" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<ellipse cx="300" cy="240" rx="98" ry="50" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="128" y="227.8" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Processus</text>
+<text x="128" y="244.7" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychologiques</text>
+<text x="128" y="261.6" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">intra-individuels</text>
+<text x="312" y="227.8" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Processus</text>
+<text x="312" y="244.7" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">interpersonnels</text>
+<text x="312" y="261.6" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">relationnels</text>
+<path d="M188,190 C200,166 240,166 252,188" fill="none" stroke="#1A1C20" stroke-width="3" marker-end="url(#g)"/>
+<path d="M252,290 C240,314 200,314 188,292" fill="none" stroke="#1A1C20" stroke-width="3" marker-end="url(#g)"/>
+<line x1="64" y1="114" x2="110" y2="192" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<line x1="220" y1="114" x2="220" y2="162" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<line x1="376" y1="114" x2="330" y2="192" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="150" y="138" width="140" height="21" rx="10" fill="#FFFFFF"/>
+<text x="220" y="153.2" font-size="15" font-weight="700" fill="#0A87A3" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Causes proximales</text>
+<line x1="4" y1="330" x2="436" y2="330" stroke="#777" stroke-width="1.3" stroke-dasharray="6 5"/>
+<line x1="220" y1="312" x2="220" y2="346" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="100" y="348" width="240" height="78" rx="4" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="220" y="366.4" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Problèmes psychologiques</text>
+<text x="220" y="383.3" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">—</text>
+<text x="220" y="400.2" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phénomènes psychologiques</text>
+<text x="220" y="417.0" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">perturbés</text>
+<line x1="220" y1="426" x2="220" y2="454" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="130" y="456" width="180" height="44" rx="4" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="220" y="482.9" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Problèmes secondaires</text>
+</svg>
