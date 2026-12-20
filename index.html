@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2e">
+<html lang="fr" data-version="1.0-e2f">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -401,6 +401,26 @@ p { margin: 0; }
 }
 .carte textarea:focus { outline: none; border-color: var(--texte); }
 .carte-indice { font-size: 13px; line-height: 18px; color: var(--texte-2); text-align: center; min-height: 18px; }
+/* Textes longs (1.0-e2f) : la question (recto) ou la réponse (verso) défile dans la carte ;
+   zone de réponse, « Répondu à voix haute », source et « Voir la notion » restent visibles. */
+.face > * { flex: none; }
+.face > .zone-defile {
+  flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+  margin-right: -8px; padding-right: 8px;
+}
+.face.verso > .zone-defile { flex: 1 1 auto; display: flex; flex-direction: column; gap: 14px; }
+.face.verso > .zone-defile > * { flex: none; }
+/* La zone est un conteneur de défilement : le « touch-action: none » de la carte ne s'y applique plus,
+   il faut le redire, sinon le navigateur prend le glissement pour lui. Seulement si le texte déborde,
+   on lui laisse le défilement vertical (le glissement vers le haut se fait alors hors du texte ou par le bouton). */
+.carte.peut-glisser .zone-defile { touch-action: none; }
+.carte.peut-glisser .zone-defile.deborde { touch-action: pan-y; }
+.zone-defile.deborde {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+}
+.zone-defile.deborde.au-bout { -webkit-mask-image: none; mask-image: none; }
+.face.recto > textarea { flex: 1 1 88px; min-height: 88px; }
 .carte.secoue .carte-interieur { animation: secoue 320ms; }
 @keyframes secoue { 20%,60% { transform: translateX(-6px); } 40%,80% { transform: translateX(6px); } }
 
@@ -817,7 +837,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2e";
+  var VERSION = "1.0-e2f";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -4038,6 +4058,19 @@ p { margin: 0; }
         remplir(zone, vue);
         window.scrollTo(0, 0);
       }
+      function zoneDefilante(classe, ...enfants) {
+        const zone2 = el("div", { class: `zone-defile ${classe}`, "data-test": classe }, ...enfants);
+        const maj = () => {
+          zone2.classList.toggle("deborde", zone2.scrollHeight > zone2.clientHeight + 1);
+          zone2.classList.toggle("au-bout", zone2.scrollTop + zone2.clientHeight >= zone2.scrollHeight - 2);
+        };
+        zone2.addEventListener("scroll", maj, { passive: true });
+        if (typeof ResizeObserver === "function") {
+          const ro = new ResizeObserver(maj);
+          for (const n of [zone2, ...zone2.children]) ro.observe(n);
+        }
+        return zone2;
+      }
       function vueQcm(q) {
         const ordre = ordreAffichage(q.choix.length);
         let choix = null;
@@ -4058,11 +4091,9 @@ p { margin: 0; }
           majValider();
         });
         const valider = el("button", { type: "button", class: "btn btn-principal btn-bloc", disabled: true }, "Valider");
-        const aide = el("p", { class: "petit-2 centre" }, "Choisis une réponse, puis indique si tu es sûr.");
         let valide = false;
         function majValider() {
           valider.disabled = choix === null || !confiance;
-          aide.hidden = !valider.disabled;
         }
         const carte = el(
           "section",
@@ -4071,7 +4102,7 @@ p { margin: 0; }
           el("p", { class: "enonce" }, q.enonce),
           el("div", { class: "propositions" }, boutons)
         );
-        const bas = el("div", { class: "pile-petite" }, conf, aide, valider);
+        const bas = el("div", { class: "pile-petite" }, conf, valider);
         valider.addEventListener("click", async () => {
           if (valide || choix === null || !confiance) return;
           const cl = classerQcm({ choix, bonne: q.bonne, confiance });
@@ -4209,17 +4240,21 @@ p { margin: 0; }
           "div",
           { class: "face verso" },
           teteCarte(q, "Flashcard · verso"),
-          el("p", { class: "carte-rappel" }, q.enonce),
-          el("div", { class: "carte-sep" }),
-          maReponse,
-          el("p", { class: "enonce carte-reponse" }, q.reponse),
+          zoneDefilante(
+            "verso-corps",
+            el("p", { class: "carte-rappel" }, q.enonce),
+            el("div", { class: "carte-sep" }),
+            maReponse,
+            el("p", { class: "enonce carte-reponse" }, q.reponse)
+          ),
           piedSource(q)
         );
+        const zoneEnonce = zoneDefilante("recto-enonce", el("p", { class: "enonce" }, q.enonce));
         const recto = el(
           "div",
           { class: "face recto" },
           teteCarte(q, "Flashcard"),
-          el("p", { class: "enonce" }, q.enonce),
+          zoneEnonce,
           zoneTexte,
           el("button", { type: "button", class: "btn btn-secondaire", onclick: (ev) => {
             ev.stopPropagation();
