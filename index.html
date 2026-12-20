@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2g">
+<html lang="fr" data-version="1.0-e2h">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -854,7 +854,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2g";
+  var VERSION = "1.0-e2h";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -3068,7 +3068,7 @@ p { margin: 0; }
         "Révision",
         resumeRevision(),
         true,
-        el("div", { class: "rangee" }, el("span", { class: "rangee-nom" }, "Date de l’examen", el("br"), el("span", { class: "petit-2" }, "Provisoire : 4 janvier 2027")), champDate),
+        el("div", { class: "rangee" }, el("span", { class: "rangee-nom" }, "Date de l’examen"), champDate),
         el(
           "div",
           { class: "rangee" },
@@ -4368,7 +4368,6 @@ p { margin: 0; }
 
   // src/ecrans/session.js
   var DIRECTION_DE2 = { connu: "droite", rate: "gauche", moitie: "haut" };
-  var LETTRES = "ABCDEFG";
   var DUREE_ANNULER = 6e3;
   function tampon2(cls, ic, texte2) {
     return el("div", { class: `tampon ${cls}`, "aria-hidden": "true" }, icone(ic, 20, 2.6), texte2);
@@ -4529,7 +4528,7 @@ p { margin: 0; }
             boutons.forEach((b) => b.classList.toggle("choisie", b === boutons[i]));
             majValider();
           }
-        }, el("span", { class: "lettre" }, LETTRES[i]), el("span", { class: "proposition-texte" }, q.choix[pos])));
+        }, el("span", { class: "lettre" }, String(i + 1)), el("span", { class: "proposition-texte" }, q.choix[pos])));
         const conf = segments([["sur", "Sûr"], ["pas-sur", "Pas sûr"]], null, (v) => {
           confiance = v;
           majValider();
