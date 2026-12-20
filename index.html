@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2f">
+<html lang="fr" data-version="1.0-e2g">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -331,6 +331,23 @@ p { margin: 0; }
   font: 12px/16px ui-monospace, "SFMono-Regular", Menlo, monospace;
   white-space: pre-wrap; word-break: break-word; max-height: 60dvh; overflow: auto;
 }
+
+/* ---------- Bloc « Articles cités · N » (1.0-e2g, D60 option C) ---------- */
+.articles { background: var(--surface); border: 1px solid var(--trait); border-radius: var(--r-bloc); padding: 0 14px; flex: none; }
+.articles > summary {
+  list-style: none; min-height: 48px; display: flex; align-items: center; gap: 10px; cursor: pointer;
+}
+.articles > summary::-webkit-details-marker { display: none; }
+.articles-icone { color: var(--texte-2); display: inline-flex; flex: none; }
+.articles-titre { flex: 1; font-size: 15px; font-weight: 600; color: var(--texte); }
+.articles .chevron { color: var(--texte-2); flex: none; display: inline-flex; transition: transform var(--duree-rapide); }
+.articles[open] .chevron { transform: rotate(180deg); }
+.articles-corps { display: flex; flex-direction: column; padding-bottom: 4px; }
+.article { display: flex; flex-direction: column; gap: 6px; padding: 12px 0; border-top: 1px solid var(--trait); text-align: left; }
+.article-citation { font-size: 14px; line-height: 20px; color: var(--texte); margin: 0; overflow-wrap: anywhere; }
+.article-note { font-size: 12px; line-height: 16px; color: var(--texte-2); margin: 0; }
+.article-sans-lien { font-size: 13px; line-height: 18px; color: var(--texte-2); margin: 0; }
+.article-ouvrir { min-height: 40px; align-self: flex-start; padding: 0 14px; font-size: 14px; text-decoration: none; }
 
 /* ---------- Accueil provisoire (coquille) ---------- */
 .accueil-entete { display: flex; align-items: center; justify-content: space-between; min-height: var(--toucher-min); }
@@ -837,7 +854,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2f";
+  var VERSION = "1.0-e2g";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -927,8 +944,8 @@ p { margin: 0; }
     contenuExemple: false,
     // faux chapitres EXE (menu de test, essai 2)
     // Révision (format-contenu.md section 6), réglables dans E8 / E1a quand ces écrans arriveront
-    examen: "2027-01-04",
-    // date d'examen provisoire (D51), à corriger dès que la vraie est connue
+    examen: "2027-01-06",
+    // examen de Psychopathologie, 6 janvier 2027 (D56, D67)
     nouvellesParJour: 20,
     // D20
     approches: null,
@@ -938,12 +955,18 @@ p { margin: 0; }
     pomodoro: false
     // interrupteur Pomodoro de E1a (D36) : le minuteur arrive à l'étape 8
   });
+  var DATE_PROVISOIRE = "2027-01-04";
   var valeurs = { ...DEFAUTS };
   var ecouteurs = /* @__PURE__ */ new Set();
   async function chargerReglages() {
     try {
       const r = await lire("reglages", "r");
       if (r && typeof r === "object") valeurs = { ...DEFAUTS, ...r };
+      if (valeurs.examen === DATE_PROVISOIRE) {
+        valeurs = { ...valeurs, examen: DEFAUTS.examen };
+        journal.info(`Date d'examen ${DATE_PROVISOIRE} remplacée par ${DEFAUTS.examen}`);
+        await ecrire("reglages", "r", valeurs);
+      }
     } catch (e) {
       journal.erreur("Lecture des réglages", e);
     }
@@ -1019,6 +1042,7 @@ p { margin: 0; }
     retour: [["path", { d: "M15 6l-6 6 6 6" }]],
     chevronBas: [["path", { d: "M6 9l6 6 6-6" }]],
     chevronDroite: [["path", { d: "M9 6l6 6-6 6" }]],
+    document: [["path", { d: "M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" }], ["path", { d: "M14 3v5h5M9 13h6M9 17h6" }]],
     reglages: [
       ["circle", { cx: 12, cy: 12, r: 3 }],
       ["path", { d: "M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" }]
@@ -1411,11 +1435,41 @@ p { margin: 0; }
     return numero(b) - numero(a);
   }
 
+  // src/logique/references.js
+  function referencesDe(chapitre2, refs) {
+    if (!chapitre2 || !Array.isArray(chapitre2.references) || !Array.isArray(refs)) return [];
+    const parId = new Map(chapitre2.references.map((r) => [r.id, r]));
+    const vus = /* @__PURE__ */ new Set();
+    const res = [];
+    for (const id of refs) {
+      if (vus.has(id) || !parId.has(id)) continue;
+      vus.add(id);
+      res.push(parId.get(id));
+    }
+    return res;
+  }
+  function lireCitation(citation) {
+    const s = String(citation ?? "");
+    const morceaux = [];
+    const re = /\*([^*\n]+)\*/g;
+    let fin = 0;
+    let m;
+    while (m = re.exec(s)) {
+      if (m.index > fin) morceaux.push({ italique: false, texte: s.slice(fin, m.index) });
+      morceaux.push({ italique: true, texte: m[1] });
+      fin = m.index + m[0].length;
+    }
+    if (fin < s.length) morceaux.push({ italique: false, texte: s.slice(fin) });
+    return morceaux;
+  }
+  var lienValide = (lien) => typeof lien === "string" && /^https:\/\/[^\s/$.?#][^\s]*$/i.test(lien.trim());
+
   // src/logique/contenu.js
   var FORMAT = 1;
   var CODES = Object.freeze(["TRV", "LIF", "PTR", "INT", "REL", "EXE"]);
   var TYPES = ["qcm", "ouverte", "flash"];
   var ORIGINES = ["generee", "examen", "fiche"];
+  var GROUPES_PSY = ["TRV", "LIF", "PTR", "INT", "REL"];
   var texte = (v) => typeof v === "string" && v.trim() !== "";
   var numero2 = (id, lettre) => Number((new RegExp(`-${lettre}(\\d+)$`).exec(id) || [])[1]);
   function verifierChapitre(donnees, { nomFichier } = {}) {
@@ -1438,9 +1492,40 @@ p { margin: 0; }
     if (!estJour(c.mise_a_jour)) err(`« mise_a_jour » ${JSON.stringify(c.mise_a_jour)} : date attendue AAAA-MM-JJ.`);
     const dernier = c.dernier_id || {};
     if (!Number.isInteger(dernier.notion) || !Number.isInteger(dernier.question)) err('« dernier_id » doit donner { "notion": n, "question": n }.');
+    if (dernier.reference !== void 0 && !Number.isInteger(dernier.reference)) err("« dernier_id.reference » doit être un nombre entier.");
     for (const champ of ["cours", "notions", "questions"]) if (!Array.isArray(c[champ])) err(`« ${champ} » doit être une liste.`);
+    if (c.matiere !== void 0) {
+      const m = c.matiere;
+      if (!m || typeof m !== "object" || !/^[A-Z]{3}$/.test(m.code || "") || !texte(m.titre)) err('« matiere » doit donner { "code": "PSY", "titre": "…" } (ou être absente).');
+      else if (GROUPES_PSY.includes(c.approche) && m.code !== "PSY") err(`L’approche ${c.approche} est du cours PSY, pas ${m.code}.`);
+    }
+    if (c.references !== void 0 && !Array.isArray(c.references)) err("« references » doit être une liste (ou être absente).");
     if (erreurs.length) return { ok: false, erreurs, chapitre: null };
     const prefixe = c.chapitre;
+    const references = /* @__PURE__ */ new Set();
+    (c.references || []).forEach((r, i) => {
+      const ou = `Référence ${r && r.id ? r.id : `n° ${i + 1}`}`;
+      if (!r || typeof r !== "object") {
+        err(`Référence n° ${i + 1} : objet attendu.`);
+        return;
+      }
+      if (!new RegExp(`^${prefixe}-R\\d{2,}$`).test(r.id || "")) err(`${ou} : identifiant attendu « ${prefixe}-R01 », « ${prefixe}-R02 »…`);
+      else if (references.has(r.id)) err(`${ou} : identifiant en double.`);
+      else if (!Number.isInteger(dernier.reference)) err(`${ou} : « dernier_id.reference » manquant.`);
+      else if (numero2(r.id, "R") > dernier.reference) err(`${ou} : numéro plus grand que dernier_id.reference (${dernier.reference}).`);
+      references.add(r.id);
+      if (!texte(r.citation)) err(`${ou} : « citation » manquante.`);
+      if (r.lien !== void 0 && r.lien !== null && r.lien !== "" && !lienValide(r.lien)) err(`${ou} : le lien doit commencer par https:// (${JSON.stringify(r.lien)}).`);
+      if (r.note !== void 0 && typeof r.note !== "string") err(`${ou} : « note » doit être un texte.`);
+    });
+    const verifierRefs = (ou, refs) => {
+      if (refs === void 0) return;
+      if (!Array.isArray(refs)) {
+        err(`${ou} : « refs » doit être une liste.`);
+        return;
+      }
+      for (const id of refs) if (!references.has(id)) err(`${ou} : référence ${JSON.stringify(id)} introuvable dans ce chapitre.`);
+    };
     const notions = /* @__PURE__ */ new Set();
     c.notions.forEach((n, i) => {
       const ou = `Notion ${n && n.id ? n.id : `n° ${i + 1}`}`;
@@ -1455,6 +1540,7 @@ p { margin: 0; }
       if (!texte(n.titre)) err(`${ou} : « titre » manquant.`);
       if (!texte(n.definition)) err(`${ou} : « definition » manquante.`);
       if (!Array.isArray(n.sources) || !n.sources.length) err(`${ou} : « sources » manquantes (P9).`);
+      verifierRefs(ou, n.refs);
     });
     const vues = /* @__PURE__ */ new Set();
     c.questions.forEach((q, i) => {
@@ -1476,11 +1562,15 @@ p { margin: 0; }
       if (!texte(q.source)) err(`${ou} : « source » manquante (P9).`);
       if (q.origine !== void 0 && !ORIGINES.includes(q.origine)) err(`${ou} : origine ${JSON.stringify(q.origine)} inconnue (generee, examen ou fiche).`);
       if (q.difficulte !== void 0 && ![1, 2, 3].includes(q.difficulte)) err(`${ou} : difficulte doit valoir 1, 2 ou 3.`);
+      verifierRefs(ou, q.refs);
       if (q.type === "qcm") {
-        if (!Array.isArray(q.choix) || q.choix.length !== 4 && q.choix.length !== 5) err(`${ou} : un QCM a 4 ou 5 propositions (${Array.isArray(q.choix) ? q.choix.length : 0} ici).`);
+        if (!Array.isArray(q.choix) || q.choix.length < 2 || q.choix.length > 7) err(`${ou} : un QCM a de 2 à 7 propositions (${Array.isArray(q.choix) ? q.choix.length : 0} ici).`);
         else {
           if (!q.choix.every(texte)) err(`${ou} : une proposition est vide.`);
           if (!Number.isInteger(q.bonne) || q.bonne < 0 || q.bonne >= q.choix.length) err(`${ou} : « bonne » doit être la position de la bonne réponse, de 0 à ${q.choix.length - 1}.`);
+          if (q.fin_fixe !== void 0 && (![0, 1, 2].includes(q.fin_fixe) || q.fin_fixe >= q.choix.length)) {
+            err(`${ou} : « fin_fixe » doit valoir 0, 1 ou 2, et moins que le nombre de propositions (${JSON.stringify(q.fin_fixe)} ici).`);
+          }
         }
       } else if (q.type === "ouverte") {
         if (!texte(q.reponse_modele)) err(`${ou} : « reponse_modele » manquante.`);
@@ -1495,6 +1585,7 @@ p { margin: 0; }
         return;
       }
       for (const n of s.notions || []) if (!notions.has(n)) err(`${ou} : notion ${n} introuvable dans ce chapitre.`);
+      verifierRefs(ou, s.refs);
     });
     return erreurs.length ? { ok: false, erreurs, chapitre: null } : { ok: true, erreurs: [], chapitre: c };
   }
@@ -1523,8 +1614,12 @@ p { margin: 0; }
     const gardees = ancien.questions.filter((q) => !dansNouveau.has(q.id));
     const idsNotions = new Set(nouveau.notions.map((n) => n.id));
     const notionsGardees = ancien.notions.filter((n) => !idsNotions.has(n.id));
+    const refsNouveau = nouveau.references || [];
+    const idsRefs = new Set(refsNouveau.map((r) => r.id));
+    const refsGardees = (ancien.references || []).filter((r) => !idsRefs.has(r.id));
+    const references = refsNouveau.length || refsGardees.length ? { references: [...refsNouveau, ...refsGardees] } : {};
     return {
-      chapitre: { ...nouveau, notions: [...nouveau.notions, ...notionsGardees], questions: [...nouveau.questions, ...gardees] },
+      chapitre: { ...nouveau, ...references, notions: [...nouveau.notions, ...notionsGardees], questions: [...nouveau.questions, ...gardees] },
       ajoutees,
       misesAJour,
       inchangees,
@@ -2986,9 +3081,9 @@ p { margin: 0; }
       );
       const gMinuteur = groupe(
         "Minuteur",
-        "Classique 25/5 · à l’étape 8",
+        "Après l’examen",
         false,
-        el("p", { class: "petit-2" }, "Le minuteur Pomodoro (préréglages Court, Classique, Long) arrive à l’étape 8. Pour l’instant, une session s’arrête à la fin de la liste.")
+        el("p", { class: "petit-2" }, "Le minuteur Pomodoro arrivera après l’examen (D63). Une session s’arrête à la fin de la liste.")
       );
       const resumeApparence = () => `${nomDe(THEMES, reglage("theme"))} · geste ${nomDe(GESTES, reglage("geste")).toLowerCase()}`;
       const interVibration = el("button", {
@@ -3049,7 +3144,7 @@ p { margin: 0; }
       const gContenu = groupe("Contenu", resumeContenu(), false, corpsContenu(() => gContenu.majResume(resumeContenu())));
       const gSauvegarde = groupe(
         "Sauvegarde",
-        "Sauvegarder / Restaurer : à l’étape 8",
+        "Sauvegarder / Restaurer : après l’examen",
         false,
         el("div", { class: "rangee" }, el("span", { class: "rangee-nom" }, "Stockage"), etatStockage),
         boutonPersist
@@ -3127,18 +3222,315 @@ p { margin: 0; }
     ordre: 99,
     titre: "Fichier volontairement faux (doit être refusé)",
     mise_a_jour: "2026-11-28",
-    dernier_id: { notion: 1, question: 6 },
+    dernier_id: {
+      notion: 1,
+      question: 6
+    },
     cours: [],
     notions: [
-      { id: "EXE-C99-N01", titre: "Notion", definition: "Inventée.", idee_cle: "…", sources: ["exemple inventé"] }
+      {
+        id: "EXE-C99-N01",
+        titre: "Notion",
+        definition: "Inventée.",
+        idee_cle: "…",
+        sources: [
+          "exemple inventé"
+        ]
+      }
     ],
     questions: [
-      { id: "EXE-C99-Q001", notion: "EXE-C99-N01", type: "qcm", enonce: "QCM à trois propositions", choix: ["a", "b", "c"], bonne: 0, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "qcm", enonce: "Bonne réponse hors des propositions", choix: ["a", "b", "c", "d"], bonne: 4, explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q002", notion: "EXE-C99-N01", type: "flash", enonce: "Identifiant en double", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q004", notion: "EXE-C99-N07", type: "flash", enonce: "Notion introuvable", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "PTR-C01-Q005", notion: "EXE-C99-N01", type: "flash", enonce: "Préfixe d'un autre chapitre", reponse: "…", explication: "…", difficulte: 1, source: "exemple inventé", origine: "generee" },
-      { id: "EXE-C99-Q006", notion: "EXE-C99-N01", type: "ouverte", enonce: "Ouverte sans critères", reponse_modele: "…", explication: "…", difficulte: 2, source: "exemple inventé", origine: "generee" }
+      {
+        id: "EXE-C99-Q001",
+        notion: "EXE-C99-N01",
+        type: "qcm",
+        enonce: "QCM à trois propositions",
+        choix: [
+          "a",
+          "b",
+          "c",
+          "Proposition en trop 1",
+          "Proposition en trop 2",
+          "Proposition en trop 3",
+          "Proposition en trop 4",
+          "Proposition en trop 5"
+        ],
+        bonne: 0,
+        explication: "…",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "EXE-C99-Q002",
+        notion: "EXE-C99-N01",
+        type: "qcm",
+        enonce: "Bonne réponse hors des propositions",
+        choix: [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        bonne: 4,
+        explication: "…",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "EXE-C99-Q002",
+        notion: "EXE-C99-N01",
+        type: "flash",
+        enonce: "Identifiant en double",
+        reponse: "…",
+        explication: "…",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "EXE-C99-Q004",
+        notion: "EXE-C99-N07",
+        type: "flash",
+        enonce: "Notion introuvable",
+        reponse: "…",
+        explication: "…",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "PTR-C01-Q005",
+        notion: "EXE-C99-N01",
+        type: "flash",
+        enonce: "Préfixe d'un autre chapitre",
+        reponse: "…",
+        explication: "…",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "EXE-C99-Q006",
+        notion: "EXE-C99-N01",
+        type: "ouverte",
+        enonce: "Ouverte sans critères",
+        reponse_modele: "…",
+        explication: "…",
+        difficulte: 2,
+        source: "exemple inventé",
+        origine: "generee"
+      }
+    ]
+  };
+
+  // src/donnees/EXE-C03.json
+  var EXE_C03_default = {
+    format: 1,
+    approche: "EXE",
+    chapitre: "EXE-C03",
+    ordre: 3,
+    titre: "Exemple · Articles cités",
+    mise_a_jour: "2026-12-20",
+    dernier_id: {
+      notion: 2,
+      question: 7,
+      reference: 3
+    },
+    cours: [
+      {
+        titre: "1. Espacer les révisions",
+        texte: "Chapitre **inventé** pour essayer les références : rien ne vient du cours, et les articles cités sont **fictifs**.\n\nComme les vrais chapitres, ce fichier n'a pas de champ « matiere ».\n\n#### L'espacement\n\nRevoir une question à intervalles croissants aide à la retenir (Exemple, 2024).",
+        notions: [
+          "EXE-C03-N01"
+        ],
+        sources: [
+          "exemple inventé"
+        ],
+        refs: [
+          "EXE-C03-R01",
+          "EXE-C03-R02"
+        ]
+      },
+      {
+        titre: "2. Se tester",
+        texte: "Se tester vaut mieux que relire (Essai & Modèle, 2023).",
+        notions: [
+          "EXE-C03-N02"
+        ],
+        sources: [
+          "exemple inventé"
+        ],
+        refs: [
+          "EXE-C03-R03"
+        ]
+      }
+    ],
+    references: [
+      {
+        id: "EXE-C03-R01",
+        citation: "Exemple, A. (2024). Un article fictif sur l'espacement. *Revue d'essai*, 1(1), 1-10.",
+        lien: "https://example.org/article-fictif-1",
+        note: "Article fictif : le lien ouvre une page d'exemple"
+      },
+      {
+        id: "EXE-C03-R02",
+        citation: "Exemple, A. & Test, B. (2022). *Un ouvrage fictif sans lien*. Éditions de test."
+      },
+      {
+        id: "EXE-C03-R03",
+        citation: "Essai, C. & Modèle, D. (2023). Se tester plutôt que relire. *Cahiers fictifs*, 4, 12-20.",
+        lien: "https://example.org/article-fictif-3"
+      }
+    ],
+    notions: [
+      {
+        id: "EXE-C03-N01",
+        titre: "Espacement des révisions",
+        definition: "Revoir une même question à des intervalles de plus en plus longs.",
+        idee_cle: "L'intervalle utile dépend du délai avant l'examen.",
+        sources: [
+          "exemple inventé"
+        ],
+        refs: [
+          "EXE-C03-R01",
+          "EXE-C03-R02"
+        ]
+      },
+      {
+        id: "EXE-C03-N02",
+        titre: "Effet du test",
+        definition: "Se tester aide plus à retenir que relire le même temps.",
+        idee_cle: "Récupérer une information la renforce.",
+        sources: [
+          "exemple inventé"
+        ],
+        refs: [
+          "EXE-C03-R03"
+        ]
+      }
+    ],
+    questions: [
+      {
+        id: "EXE-C03-Q001",
+        notion: "EXE-C03-N01",
+        type: "flash",
+        enonce: "Que veut dire « espacer les révisions » ?",
+        reponse: "Revoir une même question à des intervalles de plus en plus longs.",
+        explication: "Notion d'exemple.",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee",
+        refs: [
+          "EXE-C03-R01"
+        ]
+      },
+      {
+        id: "EXE-C03-Q002",
+        notion: "EXE-C03-N01",
+        type: "flash",
+        enonce: "Question volontairement très longue, pour essayer l'affichage des textes longs sur une flashcard : en reprenant l'idée de l'espacement des révisions, explique pourquoi l'intervalle entre deux révisions devrait dépendre du délai qui reste avant l'examen, donne un exemple chiffré pour un examen dans six semaines, puis précise ce qui change pendant la dernière semaine, en particulier la veille de l'examen, et ce que l'appli fait d'une question ratée dans la séance.",
+        reponse: "Réponse volontairement longue, pour essayer le défilement au verso. L'intervalle utile grandit avec le délai avant l'examen : environ un cinquième de ce délai pour un examen à quelques semaines. Pour un examen dans six semaines, les plus longs intervalles tournent autour de 7 à 10 jours. Pendant la dernière semaine, le plafond resserre tout : 25 % des jours restants, deux jours au minimum. La veille, les boîtes seules s'appliquent. Une question ratée revient environ quatre questions plus loin, trois passages au plus, puis attend le lendemain. Fais défiler jusqu'ici : « Voir la notion » et les articles cités restent accessibles sous ce texte.",
+        explication: "Question d'essai des textes longs.",
+        difficulte: 2,
+        source: "exemple inventé",
+        origine: "generee",
+        refs: [
+          "EXE-C03-R01",
+          "EXE-C03-R02"
+        ]
+      },
+      {
+        id: "EXE-C03-Q003",
+        notion: "EXE-C03-N02",
+        type: "qcm",
+        enonce: "Qu'est-ce qui aide le plus à retenir, à temps égal ?",
+        choix: [
+          "Relire le chapitre",
+          "Se tester sur le chapitre",
+          "Surligner le chapitre",
+          "Recopier le chapitre"
+        ],
+        bonne: 1,
+        explication: "Se tester oblige à récupérer l'information.",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee",
+        refs: [
+          "EXE-C03-R03"
+        ]
+      },
+      {
+        id: "EXE-C03-Q004",
+        notion: "EXE-C03-N02",
+        type: "ouverte",
+        enonce: "Pourquoi se tester aide-t-il à retenir ?",
+        reponse_modele: "Récupérer une information en mémoire la renforce davantage que la relire.",
+        criteres: [
+          {
+            texte: "Parle de récupération en mémoire",
+            points: 2
+          },
+          {
+            texte: "Compare avec la relecture",
+            points: 1
+          }
+        ],
+        explication: "Question d'exemple.",
+        difficulte: 2,
+        source: "exemple inventé",
+        origine: "generee",
+        refs: [
+          "EXE-C03-R03"
+        ]
+      },
+      {
+        id: "EXE-C03-Q005",
+        notion: "EXE-C03-N02",
+        type: "flash",
+        enonce: "Une question sans référence : le bloc « Articles cités » est absent.",
+        reponse: "Pas de bloc ici.",
+        explication: "Question d'exemple.",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "EXE-C03-Q006",
+        notion: "EXE-C03-N02",
+        type: "qcm",
+        enonce: "QCM à 2 propositions : se tester aide-t-il à retenir ?",
+        choix: [
+          "Oui, plus que relire",
+          "Non, relire suffit"
+        ],
+        bonne: 0,
+        explication: "Exemple de QCM à deux propositions (D75).",
+        difficulte: 1,
+        source: "exemple inventé",
+        origine: "generee"
+      },
+      {
+        id: "EXE-C03-Q007",
+        notion: "EXE-C03-N01",
+        type: "qcm",
+        enonce: "QCM à 7 propositions, les deux dernières fixes : laquelle de ces affirmations sur l'espacement des révisions est correcte ?",
+        choix: [
+          "L'intervalle entre deux révisions doit rester le même du début à la fin, quel que soit le délai qui reste avant l'examen",
+          "Une question ratée attend toujours une semaine avant de revenir, pour laisser le temps de l'oublier complètement",
+          "Les révisions de la veille de l'examen suffisent, à condition d'y passer la journée entière sans pause",
+          "Revoir une question plusieurs fois le même jour compte comme autant de révisions espacées",
+          "Plus l'examen approche, plus les intervalles s'allongent",
+          "Toutes ces réponses sont correctes",
+          "Aucune de ces réponses n'est correcte"
+        ],
+        bonne: 6,
+        fin_fixe: 2,
+        explication: "Les cinq premières affirmations sont fausses, donc « Toutes » aussi : la bonne réponse est « Aucune ». Les deux dernières propositions restent toujours en bas.",
+        difficulte: 2,
+        source: "exemple inventé",
+        origine: "generee"
+      }
     ]
   };
 
@@ -3205,7 +3597,7 @@ p { margin: 0; }
           el(
             "div",
             { class: "ligne-interrupteur", style: { borderTop: "1px solid var(--trait)" } },
-            el("span", null, "Contenu d’exemple (EXE)", el("br"), el("span", { class: "petit discret" }, "Faux chapitres de test EXE-C01 et EXE-C02")),
+            el("span", null, "Contenu d’exemple (EXE)", el("br"), el("span", { class: "petit discret" }, "Faux chapitres de test EXE-C01, EXE-C02 (et EXE-C03 s’il est importé)")),
             el("button", {
               type: "button",
               class: "interrupteur",
@@ -3228,6 +3620,15 @@ p { margin: 0; }
             toast(`Import : ${r.total.texte}.`, { texte: "Voir", faire: () => ouvrir2("rapport") });
           }
         }, "Importer un fichier volontairement faux (EXE-C99)"),
+        el("button", {
+          type: "button",
+          class: "btn btn-secondaire btn-bloc",
+          "data-test": "importer-exe-c03",
+          onclick: async () => {
+            const r = await importerFichiers([{ nom: "EXE-C03.json", texte: JSON.stringify(EXE_C03_default) }]);
+            toast(`Import : ${r.total.texte}. Visible avec « Contenu d’exemple ».`, { texte: "Voir", faire: () => ouvrir2("rapport") });
+          }
+        }, "Importer un chapitre d’exemple avec articles cités (EXE-C03)"),
         el("button", {
           type: "button",
           class: "btn btn-secondaire btn-bloc",
@@ -3788,7 +4189,7 @@ p { margin: 0; }
               { class: "ligne-type-nom" },
               el("span", { class: "groupe-titre" }, "Pomodoro"),
               el("br"),
-              el("span", { class: "petit-2" }, "Arrive à l’étape 8. Pour l’instant, la session s’arrête à la fin de la liste.")
+              el("span", { class: "petit-2" }, "Après l’examen. La session s’arrête à la fin de la liste.")
             ),
             el("button", { type: "button", class: "interrupteur", role: "switch", "aria-checked": "false", "aria-label": "Pomodoro", disabled: true })
           )
@@ -3895,6 +4296,47 @@ p { margin: 0; }
     }
   };
 
+  // src/ecrans/composants/articles.js
+  function blocArticles(references) {
+    if (!Array.isArray(references) || !references.length) return null;
+    const rangees = references.map((r) => {
+      const citation = el(
+        "p",
+        { class: "article-citation" },
+        lireCitation(r.citation).map((m) => m.italique ? el("em", null, m.texte) : m.texte)
+      );
+      const note = r.note ? el("p", { class: "article-note" }, r.note) : null;
+      const lien = lienValide(r.lien) ? r.lien.trim() : null;
+      const action = lien ? el("a", {
+        class: "btn btn-secondaire article-ouvrir",
+        href: lien,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        onclick: (ev) => {
+          ev.stopPropagation();
+          if (navigator.onLine === false) {
+            ev.preventDefault();
+            toast("Hors ligne", "aucune", 2200);
+          }
+        }
+      }, "Ouvrir l’article ↗") : el("p", { class: "article-sans-lien" }, "Pas de lien en ligne");
+      return el("div", { class: "article", "data-ref": r.id }, citation, note, action);
+    });
+    const bloc2 = el(
+      "details",
+      { class: "articles", "data-test": "articles" },
+      el(
+        "summary",
+        { onclick: (ev) => ev.stopPropagation() },
+        el("span", { class: "articles-icone" }, icone("document", 18, 1.8)),
+        el("span", { class: "articles-titre" }, `Articles cités · ${references.length}`),
+        el("span", { class: "chevron" }, icone("chevronBas", 18, 2))
+      ),
+      el("div", { class: "articles-corps" }, rangees)
+    );
+    return bloc2;
+  }
+
   // src/logique/classement.js
   var SEUIL_CONNU = 80;
   var SEUIL_MOITIE = 40;
@@ -3914,9 +4356,10 @@ p { margin: 0; }
     const evaluation = score * 100 >= SEUIL_CONNU * total ? "connu" : score * 100 >= SEUIL_MOITIE * total ? "moitie" : "rate";
     return { evaluation, score, total, pourcentage: Math.round(score / total * 100) };
   }
-  function ordreAffichage(n, alea2 = Math.random) {
+  function ordreAffichage(n, alea2 = Math.random, finFixe = 0) {
+    const fixe = Number.isInteger(finFixe) && finFixe > 0 && finFixe < n ? finFixe : 0;
     const ordre = Array.from({ length: n }, (_, i) => i);
-    for (let i = n - 1; i > 0; i--) {
+    for (let i = n - fixe - 1; i > 0; i--) {
       const j = Math.floor(alea2() * (i + 1));
       [ordre[i], ordre[j]] = [ordre[j], ordre[i]];
     }
@@ -3925,7 +4368,7 @@ p { margin: 0; }
 
   // src/ecrans/session.js
   var DIRECTION_DE2 = { connu: "droite", rate: "gauche", moitie: "haut" };
-  var LETTRES = "ABCDE";
+  var LETTRES = "ABCDEFG";
   var DUREE_ANNULER = 6e3;
   function tampon2(cls, ic, texte2) {
     return el("div", { class: `tampon ${cls}`, "aria-hidden": "true" }, icone(ic, 20, 2.6), texte2);
@@ -3949,6 +4392,7 @@ p { margin: 0; }
       } }, "Voir la notion") : null
     );
   }
+  var articlesDe = (q) => blocArticles(referencesDe(chapitre(q.chapitre), q.refs));
   function ligneResultat(evaluation, { surMaisFaux, reprise, detail } = {}) {
     const ic = evaluation === "connu" ? "coche" : evaluation === "rate" ? "croix" : "moitie";
     return el(
@@ -4072,7 +4516,7 @@ p { margin: 0; }
         return zone2;
       }
       function vueQcm(q) {
-        const ordre = ordreAffichage(q.choix.length);
+        const ordre = ordreAffichage(q.choix.length, Math.random, q.fin_fixe ?? 0);
         let choix = null;
         let confiance = null;
         const boutons = ordre.map((pos, i) => el("button", {
@@ -4122,11 +4566,12 @@ p { margin: 0; }
               b.append(el("span", { class: "marque-prop" }, icone("croix", 16, 3), "ton choix"));
             }
           });
-          carte.append(
+          carte.append(...[
             ligneResultat(cl.evaluation, { surMaisFaux: cl.surMaisFaux, reprise: r.reprise }),
             q.explication ? el("div", { class: "explication" }, el("span", { class: "rubrique-mini" }, "Explication"), el("p", null, q.explication)) : null,
-            piedSource(q)
-          );
+            piedSource(q),
+            articlesDe(q)
+          ].filter(Boolean));
           remplir(bas, el("button", { type: "button", class: "btn btn-principal btn-bloc", "data-test": "continuer", onclick: suite }, "Continuer"));
         });
         return el("div", { class: "pile-question" }, carte, bas);
@@ -4183,7 +4628,8 @@ p { margin: 0; }
             el("p", { class: "enonce" }, q.enonce),
             el("div", { class: "encadre-gris" }, el("span", { class: "rubrique-mini" }, "Ta réponse"), el("p", { class: "texte-saisi" }, texte2.value.trim())),
             el("div", { class: "encadre-modele" }, el("span", { class: "rubrique-mini" }, "Réponse modèle"), el("p", null, q.reponse_modele)),
-            piedSource(q)
+            piedSource(q),
+            articlesDe(q)
           );
           majScore();
           const continuer = el("button", {
@@ -4245,7 +4691,8 @@ p { margin: 0; }
             el("p", { class: "carte-rappel" }, q.enonce),
             el("div", { class: "carte-sep" }),
             maReponse,
-            el("p", { class: "enonce carte-reponse" }, q.reponse)
+            el("p", { class: "enonce carte-reponse" }, q.reponse),
+            articlesDe(q)
           ),
           piedSource(q)
         );
@@ -4523,6 +4970,7 @@ p { margin: 0; }
         ))) : null,
         liees.length ? el("div", { class: "pile-petite" }, rubrique("Notions liées"), el("div", { class: "puces" }, liees)) : null,
         liste(n.sources).length ? el("p", { class: "petit-2" }, `Sources : ${liste(n.sources).join(" · ")}`) : null,
+        blocArticles(referencesDe(c, n.refs)),
         el("button", {
           type: "button",
           class: "btn btn-secondaire btn-bloc btn-grand",
@@ -4795,7 +5243,8 @@ p { margin: 0; }
           el("h2", { class: "lecture-titre" }, el("span", { class: "surligne" }, s.titre)),
           texteCours(s.texte),
           notions.length ? el("div", { class: "pile-petite" }, rubrique("Notions de cette section"), el("div", { class: "puces" }, notions)) : null,
-          (s.sources || []).length ? el("p", { class: "petit-2" }, `Sources : ${s.sources.join(" · ")}`) : null
+          (s.sources || []).length ? el("p", { class: "petit-2" }, `Sources : ${s.sources.join(" · ")}`) : null,
+          blocArticles(referencesDe(c, s.refs))
         );
         noterLecture(code, i);
       }
