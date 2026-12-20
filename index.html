@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2h">
+<html lang="fr" data-version="1.0-e2i">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -761,6 +761,40 @@ p { margin: 0; }
 .toast .bandeau { pointer-events: auto; }
 .toast .bandeau-seul { pointer-events: none; }
 
+/* =====================================================================================
+   Images du cours (D86, 1.0-e2i) : dans Étudier, pleine largeur, fond clair dans les deux
+   thèmes, légende dessous ; plein écran avec zoom.
+   ===================================================================================== */
+.cours-image { margin: 8px 0 14px; display: flex; flex-direction: column; gap: 8px; }
+.cours-image .image-bouton {
+  display: block; width: 100%; padding: 10px; margin: 0; border: 1px solid var(--trait); border-radius: var(--r-bloc);
+  background: #ffffff; cursor: zoom-in; -webkit-tap-highlight-color: transparent;
+}
+.cours-image img { display: block; width: 100%; height: auto; max-height: 70vh; object-fit: contain; background: #ffffff; }
+.cours-image figcaption { font-family: var(--police); font-size: 13px; line-height: 18px; color: var(--texte-2); text-align: center; }
+.cours-image.absente .image-absente {
+  border: 1.5px dashed var(--trait); border-radius: var(--r-bloc); padding: 14px; text-align: center;
+  font-size: 13px; color: var(--texte-2); font-family: var(--police);
+}
+
+.ecran-image {
+  position: fixed; inset: 0; z-index: 50; background: #111214; color: #f2f3f5;
+  display: flex; flex-direction: column; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+.image-entete { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 0 8px; flex: none; }
+.image-fermer { color: #f2f3f5; }
+.image-aide { font-size: 13px; color: #a9adb5; }
+.zoom-zone {
+  flex: 1; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center;
+  touch-action: none; padding: 8px; user-select: none; -webkit-user-select: none;
+}
+.zoom-img {
+  max-width: 100%; max-height: 100%; background: #ffffff; border-radius: 6px; padding: 8px;
+  transform-origin: center center; will-change: transform; pointer-events: none;
+}
+.zoom-absente { color: #a9adb5; }
+.image-legende { flex: none; margin: 0; padding: 10px 16px 16px; font-size: 14px; line-height: 20px; color: #d6d9de; text-align: center; }
+
 </style>
 </head>
 <body>
@@ -770,8 +804,8 @@ p { margin: 0; }
 (() => {
   // src/app/stockage.js
   var NOM_BASE = "revisea";
-  var VERSION_BASE = 1;
-  var MAGASINS = ["chapitres", "progression", "reglages", "etat", "journal"];
+  var VERSION_BASE = 2;
+  var MAGASINS = ["chapitres", "progression", "reglages", "etat", "journal", "images"];
   var base = null;
   var enMemoire = null;
   var ouverture = null;
@@ -801,8 +835,9 @@ p { margin: 0; }
   }
   function migrer(db, ancienne) {
     if (ancienne < 1) {
-      for (const m of MAGASINS) if (!db.objectStoreNames.contains(m)) db.createObjectStore(m);
+      for (const m of ["chapitres", "progression", "reglages", "etat", "journal"]) if (!db.objectStoreNames.contains(m)) db.createObjectStore(m);
     }
+    if (ancienne < 2 && !db.objectStoreNames.contains("images")) db.createObjectStore("images");
   }
   function transaction(magasin, mode, action) {
     if (enMemoire) return Promise.resolve(action(null, enMemoire.get(magasin)));
@@ -854,7 +889,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2h";
+  var VERSION = "1.0-e2i";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -1464,10 +1499,66 @@ p { margin: 0; }
   }
   var lienValide = (lien) => typeof lien === "string" && /^https:\/\/[^\s/$.?#][^\s]*$/i.test(lien.trim());
 
+  // src/logique/images.js
+  var TAILLE_MAX_IMAGE = 400 * 1024;
+  var TYPES = { svg: "image/svg+xml", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp" };
+  var RE_LIGNE_IMAGE = /^\s*!\[([^\]\n]*)\]\(([^()\s]+)\)\s*$/;
+  function typeImage(nom) {
+    const m = /^[A-Za-z0-9][A-Za-z0-9._-]*\.([A-Za-z]+)$/.exec(String(nom || ""));
+    return m ? TYPES[m[1].toLowerCase()] || null : null;
+  }
+  function lireChemin(chemin) {
+    const m = /^images\/([^/]+)$/.exec(String(chemin || ""));
+    if (!m) return { nom: null, erreur: `chemin « ${chemin} » : une image s’écrit images/NOM (fichier du dossier contenu/images/)` };
+    if (!typeImage(m[1])) return { nom: m[1], erreur: `image « ${m[1]} » : format non permis (SVG, PNG, JPEG ou WebP)` };
+    return { nom: m[1], erreur: null };
+  }
+  function imagesCitees(chapitre2) {
+    const res = [];
+    (Array.isArray(chapitre2 && chapitre2.cours) ? chapitre2.cours : []).forEach((s, i) => {
+      for (const ligne2 of String(s && s.texte || "").split(/\r?\n/)) {
+        const m = RE_LIGNE_IMAGE.exec(ligne2);
+        if (!m) continue;
+        const { nom, erreur } = lireChemin(m[2]);
+        res.push({ nom, legende: m[1].trim(), section: i, chemin: m[2], erreur });
+      }
+    });
+    return res;
+  }
+  function nomsCites(chapitres2) {
+    const noms = /* @__PURE__ */ new Set();
+    for (const c of chapitres2) for (const im of imagesCitees(c)) if (im.nom && !im.erreur) noms.add(im.nom);
+    return [...noms];
+  }
+  function typeReel(octets) {
+    const b = octets instanceof Uint8Array ? octets : new Uint8Array(octets || []);
+    const a = (i, ...v) => v.every((x, k) => b[i + k] === x);
+    if (a(0, 137, 80, 78, 71, 13, 10, 26, 10)) return "image/png";
+    if (a(0, 255, 216, 255)) return "image/jpeg";
+    if (a(0, 82, 73, 70, 70) && a(8, 87, 69, 66, 80)) return "image/webp";
+    const debut = new TextDecoder("utf-8", { fatal: false }).decode(b.subarray(0, 4096)).replace(/^\uFEFF/, "");
+    if (/^\s*(<\?xml[\s\S]*?\?>\s*)?(<!--[\s\S]*?-->\s*|<!DOCTYPE[^>]*>\s*)*<svg[\s>]/i.test(debut)) return "image/svg+xml";
+    return null;
+  }
+  function verifierFichierImage(nom, octets) {
+    const erreurs = [];
+    const attendu = typeImage(nom);
+    const taille = octets ? octets.byteLength : 0;
+    if (!attendu) erreurs.push(`images/${nom} : format non permis (SVG, PNG, JPEG ou WebP).`);
+    if (taille > TAILLE_MAX_IMAGE) erreurs.push(`images/${nom} : ${Math.ceil(taille / 1024)} Ko, plus que les 400 Ko permis.`);
+    if (!taille) erreurs.push(`images/${nom} : fichier vide.`);
+    else if (attendu) {
+      const reel = typeReel(octets instanceof Uint8Array ? octets : new Uint8Array(octets));
+      if (reel !== attendu) erreurs.push(`images/${nom} : le contenu n’est pas ${NOM_TYPE[attendu]}${reel ? ` (c’est ${NOM_TYPE[reel]})` : ""}.`);
+    }
+    return erreurs;
+  }
+  var NOM_TYPE = { "image/svg+xml": "un SVG", "image/png": "un PNG", "image/jpeg": "un JPEG", "image/webp": "un WebP" };
+
   // src/logique/contenu.js
   var FORMAT = 1;
   var CODES = Object.freeze(["TRV", "LIF", "PTR", "INT", "REL", "EXE"]);
-  var TYPES = ["qcm", "ouverte", "flash"];
+  var TYPES2 = ["qcm", "ouverte", "flash"];
   var ORIGINES = ["generee", "examen", "fiche"];
   var GROUPES_PSY = ["TRV", "LIF", "PTR", "INT", "REL"];
   var texte = (v) => typeof v === "string" && v.trim() !== "";
@@ -1554,7 +1645,7 @@ p { margin: 0; }
       else if (numero2(q.id, "Q") > dernier.question) err(`${ou} : numéro plus grand que dernier_id.question (${dernier.question}).`);
       vues.add(q.id);
       if (!notions.has(q.notion)) err(`${ou} : notion rattachée ${JSON.stringify(q.notion)} introuvable dans ce chapitre.`);
-      if (!TYPES.includes(q.type)) {
+      if (!TYPES2.includes(q.type)) {
         err(`${ou} : type ${JSON.stringify(q.type)} inconnu (qcm, ouverte ou flash).`);
         return;
       }
@@ -1587,6 +1678,7 @@ p { margin: 0; }
       for (const n of s.notions || []) if (!notions.has(n)) err(`${ou} : notion ${n} introuvable dans ce chapitre.`);
       verifierRefs(ou, s.refs);
     });
+    for (const im of imagesCitees(c)) if (im.erreur) err(`Cours, section ${im.section + 1} : ${im.erreur}.`);
     return erreurs.length ? { ok: false, erreurs, chapitre: null } : { ok: true, erreurs: [], chapitre: c };
   }
   function lireChapitre(textebrut, options) {
@@ -1627,7 +1719,7 @@ p { margin: 0; }
     };
   }
   function rapport(resultats) {
-    const total = { ajoutees: 0, misesAJour: 0, erreurs: 0, fichiers: resultats.length };
+    const total = { ajoutees: 0, misesAJour: 0, erreurs: 0, avertissements: 0, fichiers: resultats.length };
     const lignes2 = resultats.map((r) => {
       if (!r.ok) {
         total.erreurs += r.erreurs.length;
@@ -1635,11 +1727,13 @@ p { margin: 0; }
       }
       total.ajoutees += r.ajoutees;
       total.misesAJour += r.misesAJour;
+      const avert = r.avertissements || [];
+      total.avertissements += avert.length;
       const plus = r.conservees ? `, ${r.conservees} conservée${r.conservees > 1 ? "s" : ""}` : "";
-      return { nom: r.nom, ok: true, texte: `${r.nom} : ${r.ajoutees} ajoutée${r.ajoutees > 1 ? "s" : ""}, ${r.misesAJour} mise${r.misesAJour > 1 ? "s" : ""} à jour${plus}`, erreurs: [] };
+      return { nom: r.nom, ok: true, texte: `${r.nom} : ${r.ajoutees} ajoutée${r.ajoutees > 1 ? "s" : ""}, ${r.misesAJour} mise${r.misesAJour > 1 ? "s" : ""} à jour${plus}`, erreurs: [], avertissements: avert };
     });
     const pl = (n, s, p) => `${n} ${n > 1 ? p : s}`;
-    total.texte = `${pl(total.ajoutees, "ajoutée", "ajoutées")}, ${pl(total.misesAJour, "mise à jour", "mises à jour")}, ${pl(total.erreurs, "erreur", "erreurs")}`;
+    total.texte = `${pl(total.ajoutees, "ajoutée", "ajoutées")}, ${pl(total.misesAJour, "mise à jour", "mises à jour")}, ${pl(total.erreurs, "erreur", "erreurs")}` + (total.avertissements ? `, ${pl(total.avertissements, "avertissement", "avertissements")}` : "");
     return { total, lignes: lignes2 };
   }
   function aTelecharger(liste2, empreintes2 = {}) {
@@ -1759,7 +1853,7 @@ p { margin: 0; }
     REL: "Relationnelle",
     EXE: "Exemple (tests)"
   });
-  var TYPES2 = Object.freeze(["flash", "qcm", "ouverte"]);
+  var TYPES3 = Object.freeze(["flash", "qcm", "ouverte"]);
   var numeroQuestion = (id) => Number((/-Q(\d+)$/.exec(id) || [])[1]) || 0;
   function fiche(progression2, id) {
     if (!progression2) return void 0;
@@ -1792,7 +1886,7 @@ p { margin: 0; }
   }
   function reussite7Jours(questions, progression2, aujourdhui2) {
     const debut = ajouterJours(aujourdhui2, -6);
-    const res = Object.fromEntries(TYPES2.map((t) => [t, { connu: 0, moitie: 0, rate: 0, total: 0 }]));
+    const res = Object.fromEntries(TYPES3.map((t) => [t, { connu: 0, moitie: 0, rate: 0, total: 0 }]));
     for (const q of questions) {
       const f = fiche(progression2, q.id);
       if (!f || !f.historique || !res[q.type]) continue;
@@ -1806,8 +1900,9 @@ p { margin: 0; }
   }
 
   // src/app/donnees.js
-  var DEPOT = "Sohteaz-prog/revisea";
+  var DEPOT = "Sohteaz-prog/Revisea";
   var URL_LISTE = `https://api.github.com/repos/${DEPOT}/contents/contenu`;
+  var URL_IMAGES = `${URL_LISTE}/images`;
   var URL_RACINE = `https://api.github.com/repos/${DEPOT}/contents`;
   var MOTIF_CHAPITRE = /^(TRV|LIF|PTR|INT|REL|EXE)-C\d{2}\.json$/i;
   var urlBlob = (sha) => `https://api.github.com/repos/${DEPOT}/git/blobs/${sha}`;
@@ -1817,6 +1912,10 @@ p { margin: 0; }
   var dernierRapport = null;
   var annonce = null;
   var indexCache = null;
+  var images = /* @__PURE__ */ new Map();
+  var urlsImages = /* @__PURE__ */ new Map();
+  var shaDossierImages = null;
+  var imagesRefusees = {};
   var lecture = { derniere: null, lues: {} };
   var ecouteurs3 = /* @__PURE__ */ new Set();
   function changer(quoi) {
@@ -1836,6 +1935,9 @@ p { margin: 0; }
   async function chargerDonnees() {
     for (const [code, entree] of await tout("chapitres")) if (entree && entree.chapitre) chapitres.set(code, entree);
     for (const [id, f] of await tout("progression")) progression.set(id, f);
+    for (const [nom, im] of await tout("images")) if (im && im.octets) images.set(nom, im);
+    shaDossierImages = await lire("etat", "images-dossier") || null;
+    imagesRefusees = await lire("etat", "images-refusees") || {};
     empreintes = await lire("etat", "empreintes") || {};
     dernierRapport = await lire("etat", "rapport") || null;
     const l = await lire("etat", "lecture");
@@ -1902,8 +2004,40 @@ p { margin: 0; }
   }
   var lireSeance = () => lire("etat", "seance");
   var enregistrerSeance = (s) => ecrire("etat", "seance", s || null);
-  async function integrer({ nom, texte: texte2, source, sha }) {
+  function urlImage(nom) {
+    const im = images.get(nom);
+    if (!im) return null;
+    let u = urlsImages.get(nom);
+    if (!u) {
+      u = URL.createObjectURL(new Blob([im.octets], { type: im.type }));
+      urlsImages.set(nom, u);
+    }
+    return u;
+  }
+  async function enregistrerImage(nom, octets, sha = null) {
+    const erreurs = verifierFichierImage(nom, new Uint8Array(octets));
+    if (erreurs.length) return erreurs;
+    const im = { type: typeImage(nom), octets, sha, taille: octets.byteLength };
+    await ecrire("images", nom, im);
+    images.set(nom, im);
+    const u = urlsImages.get(nom);
+    if (u) {
+      URL.revokeObjectURL(u);
+      urlsImages.delete(nom);
+    }
+    return [];
+  }
+  async function integrer({ nom, texte: texte2, source, sha, controleImages }) {
     const r = lireChapitre(texte2, { nomFichier: nom });
+    let avertissements = [];
+    if (r.ok) {
+      const c = controleImages ? await controleImages(r.chapitre) : controleImport(r.chapitre);
+      if (c.erreurs.length) {
+        r.ok = false;
+        r.erreurs = c.erreurs;
+      }
+      avertissements = c.avertissements;
+    }
     if (!r.ok) {
       journal.alerte(`Fichier refusé : ${nom}`, { erreurs: r.erreurs.slice(0, 5) });
       return { nom, ok: false, erreurs: r.erreurs };
@@ -1914,7 +2048,11 @@ p { margin: 0; }
     const entree = { chapitre: f.chapitre, nom, source, sha: sha || null, charge: (/* @__PURE__ */ new Date()).toISOString() };
     await ecrire("chapitres", code, entree);
     chapitres.set(code, entree);
-    return { nom, ok: true, ajoutees: f.ajoutees, misesAJour: f.misesAJour, conservees: f.conservees };
+    return { nom, ok: true, ajoutees: f.ajoutees, misesAJour: f.misesAJour, conservees: f.conservees, avertissements };
+  }
+  function controleImport(chapitre2) {
+    const absentes = [...new Set(imagesCitees(chapitre2).filter((im) => im.nom && !im.erreur && !images.has(im.nom)).map((im) => im.nom))];
+    return { erreurs: [], avertissements: absentes.map((n) => `Image images/${n} absente de l’appli : sa légende s’affiche à la place (elle arrivera avec le chargement en ligne).`) };
   }
   async function conclure(resultats, voie, titre) {
     const r = rapport(resultats);
@@ -1932,6 +2070,12 @@ p { margin: 0; }
     const resultats = [];
     for (const f of fichiers) resultats.push(await integrer({ ...f, source: "import" }));
     return conclure(resultats, "import");
+  }
+  async function telechargerOctets(f, fetchFn) {
+    let r = await fetchFn(urlBlob(f.sha), { headers: { Accept: "application/vnd.github.raw+json" }, cache: "no-store" });
+    if (!r.ok && f.download_url) r = await fetchFn(f.download_url, { cache: "no-store" });
+    if (!r.ok) throw new Error(`images/${f.name} : HTTP ${r.status}`);
+    return r.arrayBuffer();
   }
   async function telecharger(f, fetchFn) {
     let r = await fetchFn(urlBlob(f.sha), { headers: { Accept: "application/vnd.github.raw+json" }, cache: "no-store" });
@@ -1971,27 +2115,117 @@ p { margin: 0; }
       return { etat: navigator.onLine === false ? "hors-ligne" : "erreur", message: e.message };
     }
     const nouveaux = aTelecharger(liste2, empreintes);
-    if (!nouveaux.length && !(Array.isArray(liste2) && liste2.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
-    if (!nouveaux.length) return { etat: "a-jour" };
+    const dossier = (Array.isArray(liste2) ? liste2 : []).find((f) => f && f.type === "dir" && f.name === "images") || null;
+    let listeImages = null;
+    const lireImages = async () => {
+      if (listeImages) return listeImages;
+      if (!dossier) {
+        listeImages = /* @__PURE__ */ new Map();
+        return listeImages;
+      }
+      const r2 = await fetchFn(URL_IMAGES, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
+      if (!r2.ok) throw new Error(`liste des images : HTTP ${r2.status}`);
+      const l = await r2.json();
+      listeImages = new Map((Array.isArray(l) ? l : []).filter((f) => f && f.type === "file").map((f) => [f.name, f]));
+      return listeImages;
+    };
+    const controleImages = async (chapitre2) => {
+      const cites = imagesCitees(chapitre2).filter((im) => im.nom && !im.erreur);
+      if (!cites.length) return { erreurs: [], avertissements: [] };
+      const li = await lireImages();
+      const erreurs = [];
+      for (const n of new Set(cites.map((im) => im.nom))) {
+        const f = li.get(n);
+        if (!f) erreurs.push(`Image citée absente du dépôt : images/${n}. Dépose-la dans contenu/images/ (avant le chapitre), puis vérifie le contenu en ligne.`);
+        else if (f.size > TAILLE_MAX_IMAGE) erreurs.push(`images/${n} : ${Math.ceil(f.size / 1024)} Ko, plus que les 400 Ko permis.`);
+      }
+      return { erreurs, avertissements: [] };
+    };
     const resultats = [];
     for (const f of nouveaux) {
       try {
-        resultats.push(await integrer({ nom: f.name, texte: await telecharger(f, fetchFn), source: "github", sha: f.sha }));
+        resultats.push(await integrer({ nom: f.name, texte: await telecharger(f, fetchFn), source: "github", sha: f.sha, controleImages }));
         empreintes = { ...empreintes, [f.name]: f.sha };
       } catch (e) {
         journal.alerte(`Contenu en ligne : ${f.name} non téléchargé`, e);
         resultats.push({ nom: f.name, ok: false, erreurs: [`Téléchargement impossible (${e.message}). Nouvel essai au prochain démarrage.`] });
       }
     }
-    try {
-      await ecrire("etat", "empreintes", empreintes);
-    } catch (e) {
-      journal.alerte("Empreintes non enregistrées", e);
+    if (nouveaux.length) {
+      try {
+        await ecrire("etat", "empreintes", empreintes);
+      } catch (e) {
+        journal.alerte("Empreintes non enregistrées", e);
+      }
+    }
+    const nbImages = await chargerImagesCitees({ dossier, lireImages, fetchFn, resultats });
+    if (!resultats.length) {
+      if (nbImages) changer("contenu");
+      if (!nouveaux.length && !(Array.isArray(liste2) && liste2.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
+      return { etat: "a-jour", images: nbImages };
     }
     const r = await conclure(resultats, "github");
+    if (nbImages && !resultats.some((x) => x.ok)) changer("contenu");
     annonce = r;
     changer("annonce");
-    return { etat: "charge", rapport: r };
+    return { etat: "charge", rapport: r, images: nbImages };
+  }
+  async function chargerImagesCitees({ dossier, lireImages, fetchFn, resultats }) {
+    if (!dossier) return 0;
+    const cites = nomsCites([...chapitres.values()].map((e) => e.chapitre));
+    const connue = (n) => images.has(n) || n in imagesRefusees;
+    if (dossier.sha === shaDossierImages && cites.every(connue)) return 0;
+    let li;
+    try {
+      li = await lireImages();
+    } catch (e) {
+      journal.alerte("Contenu en ligne : liste des images illisible, nouvel essai au prochain démarrage", e);
+      return 0;
+    }
+    let nb = 0;
+    let complet = true;
+    for (const n of cites) {
+      const f = li.get(n);
+      if (!f) {
+        complet = false;
+        journal.alerte(`Image citée absente du dépôt : images/${n}`);
+        continue;
+      }
+      if (images.has(n) && images.get(n).sha === f.sha) continue;
+      if (imagesRefusees[n] === f.sha) continue;
+      try {
+        if (f.size > TAILLE_MAX_IMAGE) throw Object.assign(new Error("taille"), { erreurs: [`images/${n} : ${Math.ceil(f.size / 1024)} Ko, plus que les 400 Ko permis.`] });
+        const erreurs = await enregistrerImage(n, await telechargerOctets(f, fetchFn), f.sha);
+        if (erreurs.length) throw Object.assign(new Error("refusée"), { erreurs });
+        nb += 1;
+        if (n in imagesRefusees) {
+          const { [n]: _, ...reste } = imagesRefusees;
+          imagesRefusees = reste;
+          await ecrire("etat", "images-refusees", imagesRefusees);
+        }
+      } catch (e) {
+        if (e.erreurs) {
+          imagesRefusees = { ...imagesRefusees, [n]: f.sha };
+          try {
+            await ecrire("etat", "images-refusees", imagesRefusees);
+          } catch (err) {
+            journal.alerte("Images refusées non enregistrées", err);
+          }
+        } else complet = false;
+        journal.alerte(`Image images/${n} non chargée`, e);
+        resultats.push({ nom: `images/${n}`, ok: false, erreurs: e.erreurs || [`Téléchargement impossible (${e.message}). Nouvel essai au prochain démarrage.`] });
+      }
+    }
+    if (complet && dossier.sha !== shaDossierImages) {
+      shaDossierImages = dossier.sha;
+      try {
+        await ecrire("etat", "images-dossier", shaDossierImages);
+      } catch (e) {
+        journal.alerte("Empreinte des images non enregistrée", e);
+      }
+    }
+    if (nb) journal.info(`Images du cours : ${nb} chargée${nb > 1 ? "s" : ""}`);
+    return nb;
   }
 
   // src/logique/seance.js
@@ -2316,7 +2550,7 @@ p { margin: 0; }
       horsSelection: liste2.horsSelection,
       nbHorsSelection: liste2.horsSelection.reduce((s, [, n]) => s + n, 0),
       nouvellesDisponibles: liste2.nouvellesDisponibles,
-      reussite: Object.fromEntries(TYPES2.map((t) => [t, pourcentConnu(r7[t])])),
+      reussite: Object.fromEntries(TYPES3.map((t) => [t, pourcentConnu(r7[t])])),
       approches: disponibles.filter((c) => etats[c]).map((code) => ({
         code,
         nom: NOM_APPROCHE[code],
@@ -2334,7 +2568,7 @@ p { margin: 0; }
     examen: examen2 = null,
     nouvellesParJour,
     approches = null,
-    types = TYPES2,
+    types = TYPES3,
     mode = "jour",
     filtre = null,
     graine,
@@ -2359,7 +2593,7 @@ p { margin: 0; }
     }
     return { ids: filtrerTypes(base2, index2.parId, types), parType: compterTypes(base2, index2.parId), pastilles, explicite };
   }
-  function nouvellesSuivantes({ index: index2, progression: progression2, approches = null, types = TYPES2, n = 10, sauf = [] }) {
+  function nouvellesSuivantes({ index: index2, progression: progression2, approches = null, types = TYPES3, n = 10, sauf = [] }) {
     const exclues = new Set(sauf);
     const ok = new Set(types);
     return index2.questions.filter((q) => !fiche(progression2, q.id) && !exclues.has(q.id) && ok.has(q.type) && (!approches || approches.includes(q.approche))).slice(0, n).map((q) => q.id);
@@ -2505,7 +2739,12 @@ p { margin: 0; }
         "div",
         { class: `rapport-ligne ${l.ok ? "ok" : "refuse"}` },
         el("div", { class: "rapport-titre" }, icone(l.ok ? "coche" : "croix", 18, 2.6), el("span", null, l.texte)),
-        l.erreurs.length ? el("ul", { class: "rapport-erreurs" }, l.erreurs.map((e) => el("li", null, e))) : null
+        l.erreurs.length ? el("ul", { class: "rapport-erreurs" }, l.erreurs.map((e) => el("li", null, e))) : null,
+        (l.avertissements || []).length ? el(
+          "ul",
+          { class: "rapport-erreurs rapport-avert", "data-test": "avertissements" },
+          l.avertissements.map((e) => el("li", null, e))
+        ) : null
       ));
       return { noeud: el(
         "main",
@@ -3340,7 +3579,7 @@ p { margin: 0; }
     cours: [
       {
         titre: "1. Espacer les révisions",
-        texte: "Chapitre **inventé** pour essayer les références : rien ne vient du cours, et les articles cités sont **fictifs**.\n\nComme les vrais chapitres, ce fichier n'a pas de champ « matiere ».\n\n#### L'espacement\n\nRevoir une question à intervalles croissants aide à la retenir (Exemple, 2024).",
+        texte: "Chapitre **inventé** pour essayer les références : rien ne vient du cours, et les articles cités sont **fictifs**.\n\nComme les vrais chapitres, ce fichier n'a pas de champ « matiere ».\n\n#### L'espacement\n\nRevoir une question à intervalles croissants aide à la retenir (Exemple, 2024).\n\nLe schéma ci-dessous résume le cycle (dessin inventé, en SVG) : on apprend, on se teste, on oublie un peu, on revoit, puis on retient.\n\n![Schéma d'exemple : apprendre, se tester, oublier un peu, revoir, retenir (dessin inventé, SVG)](images/EXE-C03-F01.svg)\n\nToucher l'image l'ouvre en plein écran ; deux doigts pour zoomer, le retour referme.",
         notions: [
           "EXE-C03-N01"
         ],
@@ -3354,7 +3593,7 @@ p { margin: 0; }
       },
       {
         titre: "2. Se tester",
-        texte: "Se tester vaut mieux que relire (Essai & Modèle, 2023).",
+        texte: "Se tester vaut mieux que relire (Essai & Modèle, 2023).\n\nUne capture recadrée d'une dia (inventée, en WebP) :\n\n![Capture d'exemple : courbe d'oubli inventée, d'après une dia fictive](images/EXE-C03-F02.webp)\n\nEt une image citée mais absente de l'appli, remplacée par sa légende :\n\n![Image d'exemple jamais déposée : sa légende s'affiche à la place](images/EXE-C03-F09.png)",
         notions: [
           "EXE-C03-N02"
         ],
@@ -3534,6 +3773,42 @@ p { margin: 0; }
     ]
   };
 
+  // src/donnees/EXE-C03-F01.svg
+  var EXE_C03_F01_default = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Inter, Arial, sans-serif">
+  <title>Schéma d'exemple (fictif) : réviser, oublier, revoir</title>
+  <rect width="640" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1A1C20"/>
+    </marker>
+  </defs>
+  <g stroke="#1A1C20" stroke-width="2.5" fill="#F4F2EC">
+    <rect x="40" y="140" width="160" height="80" rx="14"/>
+    <rect x="240" y="40" width="160" height="80" rx="14"/>
+    <rect x="240" y="240" width="160" height="80" rx="14"/>
+    <rect x="440" y="140" width="160" height="80" rx="14"/>
+  </g>
+  <g font-size="20" font-weight="600" fill="#1A1C20" text-anchor="middle">
+    <text x="120" y="187">Apprendre</text>
+    <text x="320" y="87">Se tester</text>
+    <text x="320" y="287">Oublier un peu</text>
+    <text x="520" y="187">Retenir</text>
+  </g>
+  <g stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)">
+    <path d="M200 160 L240 100"/>
+    <path d="M400 100 L440 160"/>
+    <path d="M200 200 L240 260"/>
+    <path d="M400 260 L440 200"/>
+    <path d="M320 240 L320 120" stroke-dasharray="6 6"/>
+  </g>
+  <text x="332" y="185" font-size="15" fill="#5B5F68">revoir</text>
+  <text x="320" y="345" font-size="13" fill="#5B5F68" text-anchor="middle">Schéma inventé pour l’essai des images (EXE-C03)</text>
+</svg>
+`;
+
+  // src/donnees/EXE-C03-F02.webp.txt
+  var EXE_C03_F02_webp_default = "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\n";
+
   // src/ecrans/test.js
   function rangeeBouton(nom, val, faire) {
     return el(
@@ -3625,10 +3900,12 @@ p { margin: 0; }
           class: "btn btn-secondaire btn-bloc",
           "data-test": "importer-exe-c03",
           onclick: async () => {
+            await enregistrerImage("EXE-C03-F01.svg", new TextEncoder().encode(EXE_C03_F01_default).buffer);
+            await enregistrerImage("EXE-C03-F02.webp", Uint8Array.from(atob(EXE_C03_F02_webp_default.trim()), (ch) => ch.charCodeAt(0)).buffer);
             const r = await importerFichiers([{ nom: "EXE-C03.json", texte: JSON.stringify(EXE_C03_default) }]);
             toast(`Import : ${r.total.texte}. Visible avec « Contenu d’exemple ».`, { texte: "Voir", faire: () => ouvrir2("rapport") });
           }
-        }, "Importer un chapitre d’exemple avec articles cités (EXE-C03)"),
+        }, "Importer un chapitre d’exemple avec articles et images (EXE-C03)"),
         el("button", {
           type: "button",
           class: "btn btn-secondaire btn-bloc",
@@ -4048,7 +4325,7 @@ p { margin: 0; }
       }
       function typesCoches() {
         const t = reglage("types");
-        return Array.isArray(t) && t.length ? TYPES2.filter((x) => t.includes(x)) : [...TYPES2];
+        return Array.isArray(t) && t.length ? TYPES3.filter((x) => t.includes(x)) : [...TYPES3];
       }
       function calculer() {
         calcul = choixLancement({
@@ -4123,7 +4400,7 @@ p { margin: 0; }
       }
       function rendreTypes() {
         const coches = typesCoches();
-        remplir(zoneTypes, rubrique("Types de questions"), TYPES2.map((t) => {
+        remplir(zoneTypes, rubrique("Types de questions"), TYPES3.map((t) => {
           const on = coches.includes(t);
           return el(
             "button",
@@ -4135,7 +4412,7 @@ p { margin: 0; }
               "data-type": t,
               onclick: () => {
                 const actuels = typesCoches();
-                const suivants = on ? actuels.filter((x) => x !== t) : TYPES2.filter((x) => actuels.includes(x) || x === t);
+                const suivants = on ? actuels.filter((x) => x !== t) : TYPES3.filter((x) => actuels.includes(x) || x === t);
                 if (!suivants.length) {
                   toast("Au moins un type\nreste coché", "aucune", 2200);
                   return;
@@ -4827,7 +5104,7 @@ p { margin: 0; }
         el("span", { class: "bilan-case-nom" }, icone(ic, 16, 2.6), nom),
         el("span", { class: "bilan-case-n chiffres" }, String(n))
       );
-      const parType = el("div", { class: "bilan-types chiffres" }, TYPES2.map((t) => {
+      const parType = el("div", { class: "bilan-types chiffres" }, TYPES3.map((t) => {
         const x = b.parType[t];
         if (!x) return el("span", null, `${NOMS2[t]} · aucune`);
         return el("span", null, `${NOMS2[t]} `, el("b", null, `${x.connu}/${x.connu + x.moitie + x.rate}`));
@@ -4859,7 +5136,7 @@ p { margin: 0; }
           `Reprendre · ${pluriel(restantes(s), "question restante", "questions restantes")}`
         ));
       } else {
-        const types = Array.isArray(reglage("types")) && reglage("types").length ? reglage("types") : TYPES2;
+        const types = Array.isArray(reglage("types")) && reglage("types").length ? reglage("types") : TYPES3;
         const nouvelles = nouvellesSuivantes({ index: idx, progression: lireProgression(), approches: reglage("approches"), types, n: 10 });
         if (nouvelles.length) {
           actions.push(el("button", {
@@ -5052,6 +5329,12 @@ p { margin: 0; }
         i += 1;
         continue;
       }
+      const im = RE_LIGNE_IMAGE.exec(l);
+      if (im) {
+        blocs.push({ type: "image", legende: im[1].trim(), chemin: im[2] });
+        i += 1;
+        continue;
+      }
       const t = RE_TITRE.exec(l);
       if (t) {
         blocs.push({ type: "titre", niveau: t[1].length, contenu: enLigne(t[2]) });
@@ -5095,7 +5378,7 @@ p { margin: 0; }
         continue;
       }
       const para = [];
-      while (i < lignes2.length && lignes2[i].trim() && !RE_TITRE.test(lignes2[i]) && !RE_PUCE.test(lignes2[i]) && !RE_NUM.test(lignes2[i]) && !RE_CITATION.test(lignes2[i]) && !(lignes2[i].includes("|") && i + 1 < lignes2.length && RE_SEPARATEUR.test(lignes2[i + 1]))) {
+      while (i < lignes2.length && lignes2[i].trim() && !RE_TITRE.test(lignes2[i]) && !RE_PUCE.test(lignes2[i]) && !RE_LIGNE_IMAGE.test(lignes2[i]) && !RE_NUM.test(lignes2[i]) && !RE_CITATION.test(lignes2[i]) && !(lignes2[i].includes("|") && i + 1 < lignes2.length && RE_SEPARATEUR.test(lignes2[i + 1]))) {
         para.push(lignes2[i].trim());
         i += 1;
       }
@@ -5105,11 +5388,37 @@ p { margin: 0; }
   }
 
   // src/ecrans/composants/markdown.js
+  function image(b) {
+    const { nom, erreur } = lireChemin(b.chemin);
+    const url = !erreur && urlImage(nom);
+    const legende = b.legende ? el("figcaption", null, b.legende) : null;
+    if (!url) {
+      return el(
+        "figure",
+        { class: "cours-image absente", "data-image": nom || b.chemin },
+        el("div", { class: "image-absente" }, "Image pas encore chargée"),
+        legende
+      );
+    }
+    return el(
+      "figure",
+      { class: "cours-image", "data-image": nom },
+      el("button", {
+        type: "button",
+        class: "image-bouton",
+        "aria-label": `Agrandir l’image${b.legende ? ` : ${b.legende}` : ""}`,
+        onclick: () => ouvrir2("image", { nom, legende: b.legende })
+      }, el("img", { src: url, alt: b.legende || "", decoding: "async", draggable: "false" })),
+      legende
+    );
+  }
   function ligne(contenu) {
     return contenu.map((x) => x.t === "texte" ? x.v : el(x.t === "gras" ? "strong" : "em", null, ligne(x.c)));
   }
   function bloc(b) {
     switch (b.type) {
+      case "image":
+        return image(b);
       case "titre":
         return el(b.niveau === 3 ? "h3" : "h4", null, ligne(b.contenu));
       case "liste":
@@ -5291,6 +5600,138 @@ p { margin: 0; }
     }
   };
 
+  // src/ecrans/image.js
+  var ZOOM_MAX = 6;
+  var ZOOM_DOUBLE = 2.5;
+  var ecranImage = {
+    creer({ nom, legende } = {}) {
+      const url = urlImage(nom);
+      const img = url ? el("img", { class: "zoom-img", src: url, alt: legende || "", draggable: "false", "data-test": "zoom-img" }) : null;
+      const zone = el(
+        "div",
+        { class: "zoom-zone", "data-test": "zoom-zone" },
+        img || el("p", { class: "zoom-absente" }, "Image pas encore chargée")
+      );
+      const noeud = el(
+        "main",
+        { class: "ecran-image" },
+        el(
+          "header",
+          { class: "image-entete" },
+          el("button", { type: "button", class: "btn-icone image-fermer", "aria-label": "Fermer", onclick: retour }, icone("croix", 22, 2.2)),
+          el("span", { class: "image-aide" }, "Deux doigts pour zoomer")
+        ),
+        zone,
+        legende ? el("p", { class: "image-legende" }, legende) : null
+      );
+      let s = 1;
+      let x = 0;
+      let y = 0;
+      const doigts = /* @__PURE__ */ new Map();
+      let geste = null;
+      let dernierToucher = { t: 0, x: 0, y: 0 };
+      const centre = () => {
+        const r = zone.getBoundingClientRect();
+        return { cx: r.left + r.width / 2, cy: r.top + r.height / 2, w: r.width, h: r.height };
+      };
+      function borner() {
+        if (s <= 1.001) {
+          s = 1;
+          x = 0;
+          y = 0;
+          return;
+        }
+        const { w, h } = centre();
+        const iw = img ? img.offsetWidth : w;
+        const ih = img ? img.offsetHeight : h;
+        const mx = Math.max(0, (iw * s - w) / 2);
+        const my = Math.max(0, (ih * s - h) / 2);
+        x = Math.min(mx, Math.max(-mx, x));
+        y = Math.min(my, Math.max(-my, y));
+      }
+      function appliquer2() {
+        if (!img) return;
+        img.style.transform = `translate(${x}px, ${y}px) scale(${s})`;
+        noeud.dataset.zoom = s.toFixed(2);
+      }
+      function zoomerVers(nouveau, px, py) {
+        const { cx, cy } = centre();
+        const k = nouveau / s;
+        x = px - cx - k * (px - cx - x);
+        y = py - cy - k * (py - cy - y);
+        s = nouveau;
+        borner();
+        appliquer2();
+      }
+      function depart() {
+        const p = [...doigts.values()];
+        if (p.length >= 2) {
+          const [a, b] = p;
+          geste = { type: "pince", d: Math.hypot(a.x - b.x, a.y - b.y) || 1, s, x, y, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2 };
+        } else if (p.length === 1) {
+          geste = { type: "glisse", px: p[0].x, py: p[0].y, x, y, bouge: false };
+        } else geste = null;
+      }
+      zone.addEventListener("pointerdown", (ev) => {
+        try {
+          zone.setPointerCapture(ev.pointerId);
+        } catch {
+        }
+        doigts.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+        depart();
+      });
+      zone.addEventListener("pointermove", (ev) => {
+        if (!doigts.has(ev.pointerId) || !geste) return;
+        doigts.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+        const p = [...doigts.values()];
+        if (geste.type === "pince" && p.length >= 2) {
+          const [a, b] = p;
+          const d = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+          const nouveau = Math.min(ZOOM_MAX, Math.max(1, geste.s * (d / geste.d)));
+          const { cx, cy } = centre();
+          const k = nouveau / geste.s;
+          const mx = (a.x + b.x) / 2;
+          const my = (a.y + b.y) / 2;
+          x = mx - cx - k * (geste.mx - cx - geste.x);
+          y = my - cy - k * (geste.my - cy - geste.y);
+          s = nouveau;
+          borner();
+          appliquer2();
+        } else if (geste.type === "glisse" && p.length === 1) {
+          const dx = p[0].x - geste.px;
+          const dy = p[0].y - geste.py;
+          if (Math.abs(dx) + Math.abs(dy) > 6) geste.bouge = true;
+          if (s > 1) {
+            x = geste.x + dx;
+            y = geste.y + dy;
+            borner();
+            appliquer2();
+          }
+        }
+      });
+      const fin = (ev) => {
+        if (!doigts.has(ev.pointerId)) return;
+        const etaitSimple = geste && geste.type === "glisse" && !geste.bouge && doigts.size === 1;
+        doigts.delete(ev.pointerId);
+        if (etaitSimple && ev.type === "pointerup") {
+          const t = Date.now();
+          const proche = Math.hypot(ev.clientX - dernierToucher.x, ev.clientY - dernierToucher.y) < 40;
+          if (t - dernierToucher.t < 320 && proche) {
+            zoomerVers(s > 1.05 ? 1 : ZOOM_DOUBLE, ev.clientX, ev.clientY);
+            dernierToucher = { t: 0, x: 0, y: 0 };
+          } else dernierToucher = { t, x: ev.clientX, y: ev.clientY };
+        }
+        borner();
+        appliquer2();
+        depart();
+      };
+      zone.addEventListener("pointerup", fin);
+      zone.addEventListener("pointercancel", fin);
+      appliquer2();
+      return { noeud };
+    }
+  };
+
   // src/app/demarrage.js
   async function demarrer() {
     const stockage = await ouvrir();
@@ -5310,6 +5751,7 @@ p { margin: 0; }
     enregistrerEcran("pile-essai", ecranPileEssai);
     enregistrerEcran("prototype-glissement", ecranPrototypeGlissement);
     enregistrerEcran("rapport", ecranRapport);
+    enregistrerEcran("image", ecranImage);
     enregistrerEcran("contenu-charge", ecranContenuCharge);
     enregistrerEcran("lancement", ecranLancement);
     enregistrerEcran("entrainer", ecranEntrainer);
