@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2i">
+<html lang="fr" data-version="1.0-e2j">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -795,6 +795,36 @@ p { margin: 0; }
 .zoom-absente { color: #a9adb5; }
 .image-legende { flex: none; margin: 0; padding: 10px 16px 16px; font-size: 14px; line-height: 20px; color: #d6d9de; text-align: center; }
 
+/* =====================================================================================
+   E10 · Notions (D90, 1.0-e2j) : champ de recherche, liste par approche puis par chapitre.
+   Composants existants (rangée, rubrique, point d'approche) ; couleur d'approche en
+   encadrement seulement (D35).
+   ===================================================================================== */
+.champ-recherche {
+  display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 6px 0 14px; width: 100%;
+  background: var(--surface); border: 1px solid var(--trait); border-radius: var(--r-bouton); color: var(--texte);
+}
+.champ-recherche:focus-within { border-color: var(--texte-2); }
+.champ-recherche-icone { color: var(--texte-2); display: inline-flex; flex: none; }
+.champ-recherche-saisie {
+  flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--texte);
+  font: inherit; font-size: 16px; padding: 12px 0; text-align: left;
+}
+.champ-recherche-saisie::-webkit-search-cancel-button { display: none; }
+.champ-recherche-acces { cursor: text; font: inherit; }
+.champ-recherche-effacer { color: var(--texte-2); flex: none; }
+.lien-notions {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 2px;
+  background: none; border: 0; color: var(--texte); font: inherit; font-size: 15px; font-weight: 600;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.bloc-notions { background: var(--surface); border: 2px solid var(--app); border-radius: var(--r-bloc); padding: 12px 14px 6px; display: flex; flex-direction: column; gap: 10px; }
+.bloc-notions-tete { display: flex; align-items: center; gap: 8px; }
+.bloc-notions-tete b { font-size: 16px; }
+.bloc-notions-chapitre { display: flex; flex-direction: column; }
+.bloc-notions-chapitre .rangee { text-align: left; }
+.champ-recherche-effacer[hidden] { display: none; }
+
 </style>
 </head>
 <body>
@@ -889,7 +919,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2i";
+  var VERSION = "1.0-e2j";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -1076,6 +1106,7 @@ p { margin: 0; }
     moitie: [["circle", { cx: 12, cy: 12, r: 8 }], ["path", { d: "M12 4a8 8 0 0 1 0 16z", fill: "currentColor" }]],
     retour: [["path", { d: "M15 6l-6 6 6 6" }]],
     chevronBas: [["path", { d: "M6 9l6 6 6-6" }]],
+    loupe: [["circle", { cx: 11, cy: 11, r: 7 }], ["path", { d: "M20 20l-4-4" }]],
     chevronDroite: [["path", { d: "M9 6l6 6-6 6" }]],
     document: [["path", { d: "M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" }], ["path", { d: "M14 3v5h5M9 13h6M9 17h6" }]],
     reglages: [
@@ -1736,8 +1767,8 @@ p { margin: 0; }
     total.texte = `${pl(total.ajoutees, "ajoutée", "ajoutées")}, ${pl(total.misesAJour, "mise à jour", "mises à jour")}, ${pl(total.erreurs, "erreur", "erreurs")}` + (total.avertissements ? `, ${pl(total.avertissements, "avertissement", "avertissements")}` : "");
     return { total, lignes: lignes2 };
   }
-  function aTelecharger(liste2, empreintes2 = {}) {
-    return (Array.isArray(liste2) ? liste2 : []).filter((f) => f && f.type === "file" && /\.json$/i.test(f.name) && f.sha && empreintes2[f.name] !== f.sha);
+  function aTelecharger(liste3, empreintes2 = {}) {
+    return (Array.isArray(liste3) ? liste3 : []).filter((f) => f && f.type === "file" && /\.json$/i.test(f.name) && f.sha && empreintes2[f.name] !== f.sha);
   }
 
   // src/logique/revision.js
@@ -2102,20 +2133,20 @@ p { margin: 0; }
   }
   async function verifierEnLigne({ fetchFn = fetch } = {}) {
     if (typeof navigator !== "undefined" && navigator.onLine === false) return { etat: "hors-ligne" };
-    let liste2;
+    let liste3;
     try {
       const r2 = await fetchFn(URL_LISTE, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
       if (r2.status === 404) return await dossierAbsent(fetchFn);
       if (!r2.ok) {
         const restant = r2.headers && r2.headers.get && r2.headers.get("x-ratelimit-remaining");
         throw new Error(`API de GitHub : HTTP ${r2.status}${restant === "0" ? " (limite d’appels atteinte, réessai au prochain démarrage)" : ""}`);
-      } else liste2 = await r2.json();
+      } else liste3 = await r2.json();
     } catch (e) {
       journal.alerte("Contenu en ligne : liste impossible à lire, on garde le contenu actuel", e);
       return { etat: navigator.onLine === false ? "hors-ligne" : "erreur", message: e.message };
     }
-    const nouveaux = aTelecharger(liste2, empreintes);
-    const dossier = (Array.isArray(liste2) ? liste2 : []).find((f) => f && f.type === "dir" && f.name === "images") || null;
+    const nouveaux = aTelecharger(liste3, empreintes);
+    const dossier = (Array.isArray(liste3) ? liste3 : []).find((f) => f && f.type === "dir" && f.name === "images") || null;
     let listeImages = null;
     const lireImages = async () => {
       if (listeImages) return listeImages;
@@ -2161,7 +2192,7 @@ p { margin: 0; }
     const nbImages = await chargerImagesCitees({ dossier, lireImages, fetchFn, resultats });
     if (!resultats.length) {
       if (nbImages) changer("contenu");
-      if (!nouveaux.length && !(Array.isArray(liste2) && liste2.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
+      if (!nouveaux.length && !(Array.isArray(liste3) && liste3.some((f) => f && /\.json$/i.test(f.name)))) return { etat: "vide" };
       return { etat: "a-jour", images: nbImages };
     }
     const r = await conclure(resultats, "github");
@@ -2493,9 +2524,9 @@ p { margin: 0; }
   function nbCochees(selection, disponibles) {
     return cochees(selection, disponibles).length;
   }
-  function ajouterHorsSelection(selection, liste2, disponibles) {
+  function ajouterHorsSelection(selection, liste3, disponibles) {
     const avant = cochees(selection, disponibles);
-    const ajout = liste2.horsSelection.map(([code]) => code);
+    const ajout = liste3.horsSelection.map(([code]) => code);
     return ranger(disponibles.filter((c) => avant.includes(c) || ajout.includes(c)), disponibles);
   }
   function listeLibre({ questions, filtre = {}, graine, approches = null }) {
@@ -2537,19 +2568,19 @@ p { margin: 0; }
   }
   function tableauDeBord({ index: index2, progression: progression2, aujourdhui: aujourdhui2, examen: examen2 = null, nouvellesParJour, approches = null, contenuExemple = false }) {
     const disponibles = approchesDisponibles(contenuExemple);
-    const liste2 = listeDuJour({ questions: index2.questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2, nouvellesParJour, approches });
+    const liste3 = listeDuJour({ questions: index2.questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2, nouvellesParJour, approches });
     const etats = etatsPar(index2.questions, progression2, "approche");
     const r7 = reussite7Jours(index2.questions, progression2, aujourdhui2);
     const cochees2 = approches ? disponibles.filter((c) => approches.includes(c)) : disponibles;
     return {
       joursAvantExamen: examen2 ? ecartJours(aujourdhui2, examen2) : null,
-      liste: liste2,
-      aReviser: liste2.ids.length,
+      liste: liste3,
+      aReviser: liste3.ids.length,
       cochees: cochees2,
       toutes: nbCochees(approches, disponibles) === disponibles.length,
-      horsSelection: liste2.horsSelection,
-      nbHorsSelection: liste2.horsSelection.reduce((s, [, n]) => s + n, 0),
-      nouvellesDisponibles: liste2.nouvellesDisponibles,
+      horsSelection: liste3.horsSelection,
+      nbHorsSelection: liste3.horsSelection.reduce((s, [, n]) => s + n, 0),
+      nouvellesDisponibles: liste3.nouvellesDisponibles,
       reussite: Object.fromEntries(TYPES3.map((t) => [t, pourcentConnu(r7[t])])),
       approches: disponibles.filter((c) => etats[c]).map((code) => ({
         code,
@@ -2579,11 +2610,11 @@ p { margin: 0; }
     let base2;
     let pastilles = null;
     if (mode === "jour") {
-      const liste2 = listeDuJour({ questions: index2.questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2, nouvellesParJour, approches });
-      base2 = liste2.ids;
+      const liste3 = listeDuJour({ questions: index2.questions, progression: progression2, aujourdhui: aujourdhui2, examen: examen2, nouvellesParJour, approches });
+      base2 = liste3.ids;
       pastilles = Object.fromEntries(disponibles.map((c) => [
         c,
-        !approches || approches.includes(c) ? liste2.parApproche[c] || 0 : liste2.duesParApproche[c] || 0
+        !approches || approches.includes(c) ? liste3.parApproche[c] || 0 : liste3.duesParApproche[c] || 0
       ]));
     } else {
       base2 = listeLibre({ questions: index2.questions, filtre: filtre || {}, graine, approches });
@@ -3260,7 +3291,7 @@ p { margin: 0; }
   }
   var THEMES = [["auto", "Auto"], ["clair", "Clair"], ["sombre", "Sombre"]];
   var GESTES = [["souple", "Souple"], ["normal", "Normal"], ["ferme", "Ferme"]];
-  var nomDe = (liste2, v) => (liste2.find((t) => t[0] === v) || liste2[0])[1];
+  var nomDe = (liste3, v) => (liste3.find((t) => t[0] === v) || liste3[0])[1];
   function dateLisible(j) {
     if (!estJour(j)) return "à régler";
     const [a, m, d] = j.split("-").map(Number);
@@ -5455,6 +5486,20 @@ p { margin: 0; }
         const { chapitres: chapitres2 } = index();
         const lecture2 = lireLecture();
         const morceaux = [];
+        morceaux.push(
+          el("button", {
+            type: "button",
+            class: "champ-recherche champ-recherche-acces",
+            "data-test": "acces-recherche",
+            onclick: () => ouvrir2("notions", { focus: true })
+          }, el("span", { class: "champ-recherche-icone" }, icone("loupe", 18, 2)), el("span", { class: "champ-recherche-saisie discret" }, "Rechercher une notion")),
+          el(
+            "button",
+            { type: "button", class: "lien-notions", "data-test": "toutes-les-notions", onclick: () => ouvrir2("notions") },
+            "Toutes les notions",
+            icone("chevronDroite", 16, 2)
+          )
+        );
         const d = lecture2.derniere;
         const cd = d && chapitres2.some((c) => c.chapitre === d.chapitre) ? chapitre(d.chapitre) : null;
         if (cd) {
@@ -5732,6 +5777,170 @@ p { margin: 0; }
     }
   };
 
+  // src/logique/notions.js
+  function normaliser(texte2) {
+    return String(texte2 ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/\s+/g, " ").trim();
+  }
+  var numero3 = (id) => Number((/-N(\d+)$/.exec(String(id)) || [])[1] || 0);
+  var liste2 = (v) => Array.isArray(v) ? v : v ? [v] : [];
+  function listeNotions(chapitres2, lire2) {
+    const res = [];
+    for (const c of chapitres2 || []) {
+      const f = lire2(c.chapitre);
+      const ns = (f && f.notions || []).slice().sort((a, b) => numero3(a.id) - numero3(b.id));
+      for (const n of ns) {
+        res.push({
+          id: n.id,
+          titre: n.titre,
+          approche: c.approche,
+          chapitre: c.chapitre,
+          titreChapitre: c.titre,
+          cle: normaliser([n.titre, n.definition, n.idee_cle, ...liste2(n.auteurs)].join(" \n "))
+        });
+      }
+    }
+    return res;
+  }
+  function chercherNotions(notions, requete) {
+    const q = normaliser(requete);
+    if (!q) return notions.slice();
+    const mots = q.split(" ");
+    return notions.filter((n) => mots.every((m) => n.cle.includes(m)));
+  }
+  function grouperNotions(notions) {
+    const groupes = [];
+    for (const n of notions) {
+      let g = groupes.find((x) => x.approche === n.approche);
+      if (!g) {
+        g = { approche: n.approche, chapitres: [] };
+        groupes.push(g);
+      }
+      let c = g.chapitres.find((x) => x.chapitre === n.chapitre);
+      if (!c) {
+        c = { chapitre: n.chapitre, titre: n.titreChapitre, notions: [] };
+        g.chapitres.push(c);
+      }
+      c.notions.push(n);
+    }
+    return groupes;
+  }
+
+  // src/ecrans/notions.js
+  var pluriel2 = (n) => `${n} notion${n > 1 ? "s" : ""}`;
+  var ecranNotions = {
+    creer({ focus = false } = {}) {
+      let toutes = [];
+      let parNotion = /* @__PURE__ */ new Map();
+      const champ = el("input", {
+        type: "search",
+        class: "champ-recherche-saisie",
+        placeholder: "Rechercher une notion",
+        "aria-label": "Rechercher une notion",
+        autocomplete: "off",
+        autocapitalize: "off",
+        spellcheck: "false",
+        enterkeyhint: "search",
+        "data-test": "recherche-notions",
+        oninput: () => rendre(),
+        onkeydown: (ev) => {
+          if (ev.key === "Enter") champ.blur();
+        }
+        // ferme le clavier pour voir la liste
+      });
+      const effacer = el("button", {
+        type: "button",
+        class: "btn-icone champ-recherche-effacer",
+        "aria-label": "Effacer la recherche",
+        hidden: true,
+        onclick: () => {
+          champ.value = "";
+          rendre();
+          champ.focus();
+        }
+      }, icone("croix", 18, 2.2));
+      const compte = el("p", { class: "petit-2", "data-test": "compte-notions", "aria-live": "polite" });
+      const zone = el("div", { class: "pile-blocs", "data-test": "liste-notions" });
+      function charger() {
+        const ix = index();
+        toutes = listeNotions(ix.chapitres, chapitre);
+        parNotion = /* @__PURE__ */ new Map();
+        for (const q of ix.questions) {
+          if (!parNotion.has(q.notion)) parNotion.set(q.notion, []);
+          parNotion.get(q.notion).push(q);
+        }
+      }
+      function etatDe2(id) {
+        const e = etatNotion({ questions: parNotion.get(id) || [], progression: lireProgression(), aujourdhui: aujourdhui(), examen: examen() });
+        return e.etat ? LIBELLE_ETAT[e.etat] : "Sans question";
+      }
+      function rendre() {
+        const requete = champ.value;
+        effacer.hidden = !requete;
+        if (!toutes.length) {
+          compte.textContent = "";
+          remplir(zone, el("p", { class: "discret" }, "Aucune notion chargée pour l’instant (Réglages > Contenu)."));
+          return;
+        }
+        const trouvees = chercherNotions(toutes, requete);
+        compte.textContent = requete.trim() ? trouvees.length ? `${pluriel2(trouvees.length)} trouvée${trouvees.length > 1 ? "s" : ""}` : "" : `${pluriel2(toutes.length)}`;
+        if (!trouvees.length) {
+          remplir(zone, el(
+            "section",
+            { class: "bloc", "data-test": "aucune-notion" },
+            el("p", { class: "libelle" }, "Aucune notion trouvée"),
+            el("p", { class: "discret" }, "Essaie un autre mot, un auteur ou le début d’un terme.")
+          ));
+          return;
+        }
+        remplir(zone, grouperNotions(trouvees).map((g) => el(
+          "section",
+          { class: `bloc-notions app-${g.approche}`, "data-approche": g.approche },
+          el("div", { class: "bloc-notions-tete" }, point(g.approche), el("b", null, g.approche), el("span", { class: "discret" }, nomApproche(g.approche))),
+          g.chapitres.map((c) => el(
+            "div",
+            { class: "bloc-notions-chapitre", "data-chapitre": c.chapitre },
+            el("p", { class: "rubrique-mini" }, `${codeCourt(c.chapitre)} · ${c.titre}`),
+            c.notions.map((n) => el("button", {
+              type: "button",
+              class: "rangee",
+              "data-notion": n.id,
+              onclick: () => ouvrir2("notion", { id: n.id })
+            }, el("span", { class: "rangee-nom" }, n.titre), el("span", { class: "rangee-val" }, etatDe2(n.id))))
+          ))
+        )));
+      }
+      charger();
+      rendre();
+      let premiere = true;
+      const arret = surDonnees((q) => {
+        if (q !== "annonce") {
+          charger();
+          rendre();
+        }
+      });
+      return {
+        noeud: el(
+          "main",
+          { class: "ecran" },
+          enteteRetour("Notions"),
+          el("div", { class: "champ-recherche" }, el("span", { class: "champ-recherche-icone" }, icone("loupe", 18, 2)), champ, effacer),
+          compte,
+          zone
+        ),
+        // au retour depuis E7 : même texte, même position ; seuls les états sont remis à jour
+        quandAffiche: () => {
+          if (premiere) {
+            premiere = false;
+            if (focus) champ.focus();
+            return;
+          }
+          rendre();
+        },
+        quandQuitte: arret
+      };
+    }
+  };
+
   // src/app/demarrage.js
   async function demarrer() {
     const stockage = await ouvrir();
@@ -5752,6 +5961,7 @@ p { margin: 0; }
     enregistrerEcran("prototype-glissement", ecranPrototypeGlissement);
     enregistrerEcran("rapport", ecranRapport);
     enregistrerEcran("image", ecranImage);
+    enregistrerEcran("notions", ecranNotions);
     enregistrerEcran("contenu-charge", ecranContenuCharge);
     enregistrerEcran("lancement", ecranLancement);
     enregistrerEcran("entrainer", ecranEntrainer);
