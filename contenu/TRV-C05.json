@@ -1,0 +1,1368 @@
+{
+ "format": 1,
+ "approche": "TRV",
+ "chapitre": "TRV-C05",
+ "ordre": 5,
+ "titre": "Les modèles d'intégration",
+ "mise_a_jour": "2026-12-21",
+ "dernier_id": {
+  "notion": 26,
+  "question": 33,
+  "reference": 16
+ },
+ "cours": [
+  {
+   "titre": "1. Intégrer : définition et objectif",
+   "texte": "**L'intégration** désigne l'assemblage de divers éléments, **théoriques ou pratiques**, pour former un tout **original et pragmatique**. Elle vise une pratique d'évaluation et de thérapie **plus efficiente pour le patient**.\n\n**Son objectif** : dépasser la mise en œuvre d'une seule pratique, quand celle-ci ne permet pas, ou seulement en partie, d'atteindre le but fixé (ici, comprendre et traiter le patient) (Bachelart, 2017).\n\nL'intégration peut aussi être vue comme une tentative de **voir au-delà des limites** de chaque approche et d'**apprendre d'autres perspectives** (Stricker, 1994).\n\n#### Une image : sortir du cadre (*thinking outside the box*)\n\nConsigne : relier les neuf points d'un carré avec quatre traits. On n'y arrive qu'en faisant **sortir les traits du carré**, donc en quittant sa façon habituelle de résoudre un problème.\n\n#### Et dans le cours ?\n\nL'introduction ouvre le cours. Les approches intégrative, psychotraumatique, relationnelle et lifespan se suivent en se chevauchant, avec des **éléments de transversalité** en parallèle. Des séances d'exercices sur des cas cliniques ferment le parcours.",
+   "notions": [
+    "TRV-C05-N01"
+   ],
+   "sources": [
+    "Introduction dias 37-39"
+   ],
+   "refs": [
+    "TRV-C05-R02",
+    "TRV-C05-R12",
+    "TRV-C05-R16"
+   ]
+  },
+  {
+   "titre": "2. Cinq constats qui favorisent une approche transversale",
+   "texte": "1. Il existe une **pluralité d'approches théoriques** en psychopathologie.\n2. Les **comparaisons entre psychothérapies** montrent deux choses : **aucune suprématie** d'une thérapie n'est démontrée, et il existe des **facteurs communs**, qui permettent le dialogue entre praticiens.\n3. Les **thérapeutes se définissent comme éclectiques**, dans des proportions qui varient selon les études : 55 % (Goldfried, 1980), 87 % (Hollander et McLeod, 1999), de 21,7 % à 98,9 % (Řiháček et Roubal, 2017).\n4. Les **patients demandent des informations** sur leur prise en charge.\n5. Les **cas cliniques sont variés et complexes** : un seul type de prise en charge ne fonctionne pas pour tous les patients (Petot, 2002).\n\n> **Complément (Řiháček et Roubal, 2017, résumé)** : l'écart de 21,7 % à 98,9 % vient d'une seule enquête, menée auprès de 373 praticiens tchèques. Le résultat change selon le critère choisi pour dire qu'un thérapeute est « intégratif ».",
+   "notions": [
+    "TRV-C05-N02"
+   ],
+   "sources": [
+    "Introduction dia 40"
+   ],
+   "refs": [
+    "TRV-C05-R06",
+    "TRV-C05-R10",
+    "TRV-C05-R11",
+    "TRV-C05-R13"
+   ]
+  },
+  {
+   "titre": "3. Pourquoi intégrer ?",
+   "texte": "Le cours donne **cinq raisons** (Bachelart, 2017 ; la cinquième dia ne cite pas d'auteur) :\n\n| Raison | Ce que cela veut dire |\n|---|---|\n| **1. Se centrer sur des principes généraux** | Ils sont présents dans toutes les pratiques psychologiques |\n| **2. Raisons personnelles, logiques ou éthiques** | L'intégration aide à surmonter la complexité et la nature déroutante du changement ; s'ouvrir à d'autres manières de penser pour rencontrer chaque patient |\n| **3. Augmenter l'efficacité thérapeutique** | Être le plus utile possible, comprendre mieux grâce au savoir disponible ; répondre à la demande unique de chaque patient |\n| **4. Mieux comprendre la rencontre** | Chercher les facteurs qui expliquent un effet thérapeutique |\n| **5. Interroger la pratique de la thérapie** | Partir de la clinique pour questionner les théories |\n\nLa séance sur les modèles d'intégration les résume en quatre points : principes généraux, efficacité, théories qui **émergent de la pratique**, et **humilité** du thérapeute envers sa propre approche, avec de la **curiosité** pour les autres.\n\n#### Raison 1 : un même principe, plusieurs chemins\n\nToutes les approches cherchent à **augmenter la conscience** du patient, chacune à sa façon :\n\n| Courant | Moyen |\n|---|---|\n| Psychodynamique | Élargir le champ de la conscience par la **confrontation**, la **clarification** et l'**interprétation** |\n| Approche centrée sur la personne | Le **reflet** |\n| Thérapie cognitive et comportementale | L'**auto-observation** |\n\n#### Raison 3 : l'efficacité est difficile à évaluer\n\nDeux problèmes se posent :\n1. Quels **critères diagnostiques** utiliser ?\n2. Quels critères pour **objectiver l'efficacité**, si toutes les thérapies ne visent pas les mêmes changements ? Ne plus avoir de symptômes n'est pas le but de toutes les thérapies.\n\n#### Raison 4 : ce qui joue dans la rencontre\n\n| Du côté du patient | Du côté du thérapeute |\n|---|---|\n| Espoir, capacité à faire confiance, niveau d'hostilité, participation à la thérapie, souplesse d'esprit, nature et qualité des relations passées | Peu d'hostilité, bon support social perçu, confort avec la proximité, capacité à établir une relation confortable, compétences, respect, fiabilité, flexibilité, bien-être émotionnel, congruence |\n\n*La dia encadre ces deux listes de part et d'autre d'un dessin, sans titre : l'attribution au patient et au thérapeute se déduit de leur contenu.*\n\n#### Raison 5 : la clinique d'abord\n\n- Faire **émerger les hypothèses et les théories de la pratique clinique**, au lieu de coller la théorie à sa pratique.\n- **Interroger les théories** à travers l'intégration : en pratique, les séparations entre approches sont parfois arbitraires.\n- **Humilité** du psychologue.\n\n#### L'image de la cuisine\n\nLe thérapeute dispose d'**ingrédients** ; il en fait un **mélange unique** pour un patient. L'intégration de nouvelles connaissances reste une compétence utile pendant tout le parcours professionnel.",
+   "notions": [
+    "TRV-C05-N03",
+    "TRV-C05-N04",
+    "TRV-C05-N05",
+    "TRV-C05-N06"
+   ],
+   "sources": [
+    "Introduction dias 41-46",
+    "Modèles d'intégration dias 2-3 et commentaires, 43"
+   ],
+   "refs": [
+    "TRV-C05-R02"
+   ]
+  },
+  {
+   "titre": "4. L'intégration en chiffres",
+   "texte": "| Où et quand | Résultat | Source |\n|---|---|---|\n| **USA, 1980** | **55 à 58 %** des thérapeutes se définissent comme éclectiques | Goldfried, 1980 |\n| **Belgique, 2005** | **93,9 %** ne s'identifient **pas** en premier lieu comme intégratifs, mais **43,1 %** ont une attitude favorable à l'intégration | Le Polain de Waroux et al., 2005 |\n| **France, Québec, Vietnam, 2013** | **62 %** déclarent un modèle théorique de référence, mais utilisent des référentiels variés | Castro et Le Rohellec, 2013 |\n\n#### Belgique : quels courants sont combinés ?\n\n**Tous les courants peuvent être combinés.** Le courant **systémique** est le plus souvent choisi comme **additif** au courant principal. Le tableau se lit en ligne : parmi les thérapeutes d'un courant principal, combien le combinent avec tel autre courant.\n\n| Courant principal | + Systémique | + Psychodyn. | + Expérientiel | + Cognitif | + Comport. | Moyenne |\n|---|---|---|---|---|---|---|\n| Psychodynamique | **51,6 %** | – | 34,5 % | 17,9 % | 8,7 % | 28,2 % |\n| Comportemental | **51,1 %** | 17 % | 31,9 % | (vide) | – | 33,3 % |\n| Cognitif | **37 %** | 19,6 % | 19,6 % | – | (vide) | 25,4 % |\n| Expérientiel | 43,6 % | **46,3 %** | – | 34,6 % | 34,6 % | 39,8 % |\n| Systémique | – | **43,4 %** | 42 % | 36,5 % | 42 % | 41 % |\n| **Moyenne** | **45,8 %** | 31,6 % | 32 % | 29,7 % | 28,4 % | |\n\n**Ce qu'il faut en retenir** : en moyenne, le systémique est ajouté par 45,8 % des thérapeutes des autres courants, devant tous les autres. Ces données datent de 2005 : une évolution est probable.\n\n> **Complément (Le Polain de Waroux et al., 2005, p. 378-385)** : enquête de 2001-2002, 955 réponses. Les 43,1 % réunissent « intégratif » (36,8 %) et « sûrement intégratif » (6,3 %) ; l'attitude moyenne est **neutre à légèrement favorable**. Les courants cognitivo-comportemental et psychodynamique sont ceux qui se combinent le moins entre eux. Dans leur pratique, les thérapeutes empruntent pourtant beaucoup aux autres courants : les auteurs y voient un **éclectisme technique**.\n\n> **Complément (Bachelart et al., 2011, p. 485)** : les 55 à 58 % rapportés par Goldfried en 1980 viennent de deux études de la fin des années 1970.\n\n#### Étude internationale : quelles associations ?\n\n| Pays | Associations majoritaires |\n|---|---|\n| Québec | TCC et systémique |\n| France | Psychanalyse-psychodynamique et TCC |\n| Vietnam | Psychanalyse-psychodynamique, TCC et systémique |\n\n> **Complément (Castro et Le Rohellec, 2013, p. 22-24)** : 1 398 répondants, dont 1 003 au Québec et seulement 74 au Vietnam ; les auteurs disent eux-mêmes que ce déséquilibre rend la comparaison entre pays difficile.",
+   "notions": [
+    "TRV-C05-N07",
+    "TRV-C05-N08"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 4-6"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R05",
+    "TRV-C05-R06",
+    "TRV-C05-R07"
+   ]
+  },
+  {
+   "titre": "5. Un objectif commun à tous les modèles",
+   "texte": "Les modèles d'intégration sont présentés d'après Bachelart et al. (2011). Ils partagent un objectif : **dépasser l'utilisation d'une approche théorique unique** pour appréhender la **complexité** d'une situation clinique.\n\nDeux idées l'appuient :\n- Face à la réalité, les psychothérapeutes tiennent compte de la complexité et de la singularité humaines, et **ajustent leur pratique aux besoins du patient** (Castro et Le Rohellec, 2013).\n- Ce sont peut-être les **patients** qui entraînent leur thérapeute à devenir éclectique (Behan, 2022).\n\n> **Complément (Behan, 2022, résumé)** : étude qualitative auprès de six cliniciens expérimentés. Ils ont commencé dans une orientation classique, puis ont glissé sans le prévoir vers un éclectisme appuyé sur les facteurs communs, au contact de leurs patients.",
+   "notions": [
+    "TRV-C05-N09"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 7-8"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R07",
+    "TRV-C05-R08"
+   ]
+  },
+  {
+   "titre": "6. Les facteurs communs",
+   "texte": "**L'idée d'intégrer les psychothérapies est partie d'un constat** : des orientations différentes partagent des **facteurs communs** (Bachelart et al., 2011). Les premières études sur ces facteurs mettent en avant l'importance de la **relation thérapeutique**.\n\n![Facteurs communs : trois approches se recoupent, et leur zone commune contient les facteurs communs. Redessiné d'après la dia 14 du cours sur les modèles d'intégration.](images/TRV-C05-F01.svg)\n\n**Composantes du schéma** : trois approches (A, B, C) en cercles qui se recoupent. **Lien** : les facteurs communs sont dans la zone que les trois partagent.\n\n#### Quels facteurs communs expliquent l'efficacité ?\n\n1. La **qualité de l'alliance thérapeutique**\n2. L'**empathie** du thérapeute\n3. La **considération positive inconditionnelle** du thérapeute\n4. La **congruence** du thérapeute\n\nLe cours présente ces quatre facteurs comme les **conditions nécessaires et suffisantes pour le changement du patient**. C'est la version à donner à l'examen.\n\n> **Écart avec la source (Jaeken et al., 2015, p. 240)** : l'article réserve cette expression à l'empathie, à la considération positive inconditionnelle et à la congruence, décrites par l'approche centrée sur la personne. L'alliance y est un facteur commun à part, le plus souvent cité.\n\n#### Que propose ce modèle ?\n\n**Se centrer sur les facteurs communs pour les optimiser.** Il part de **deux constats** :\n- l'**efficacité des psychothérapies est assez constante** d'une approche à l'autre ;\n- les **facteurs communs comptent plus** dans le changement du patient que les techniques spécifiques.\n\n**Attention : c'est un constat, pas un modèle en soi.** Il donne un argument en faveur de l'intégration.\n\n> **Complément (Jaeken et al., 2015, p. 238-239)** : ce premier constat s'appelle l'**effet Dodo** (« tout le monde a gagné »), d'après *Alice au pays des merveilles*. Il vaut pour les adultes. Chez l'enfant, les interventions empiriquement validées donnent des résultats un peu meilleurs.\n\n#### La relation et la technique vont ensemble\n\nLa relation thérapeutique comprend des **éléments relationnels**, en interrelation avec des **éléments techniques** portés vers un but. Les aspects théoriques nourrissent donc l'efficacité, par un **ajustement entre facteurs techniques et relationnels**. Un praticien sans bagage théorique ni technique ne se sentirait sans doute pas légitime dans la relation.\n\n> **Écart avec la source (Bachelart, 2017, revue *Psychothérapies*, p. 177)** : la dia 10 dit cela de la **relation** thérapeutique. L'auteur le dit de l'**alliance** thérapeutique, et précise qu'elle ne se réduit pas à la relation affective : elle mêle des éléments cognitifs, techniques et affectifs.\n\n> **Complément (Jaeken et al., 2015, p. 240-241)** : apprendre des techniques spécifiques reste utile, mais leur succès dépend aussi de l'alliance. Le thérapeute efficace combine compétences communes et techniques spécifiques, en s'adaptant au patient.\n\n#### Trois accords théoriques communs à toutes les psychothérapies\n\n- l'attention aux **motivations et attentes** du patient (la **demande**) ;\n- l'attention à l'**utilité du symptôme** ;\n- l'augmentation de la **conscience** du sujet.\n\n**Point d'attention** : il faut tenir compte **en parallèle des facteurs spécifiques**, non communs, d'une problématique. Exemple : les spécificités de la prise en charge de la personne âgée.\n\n> **Écart avec la source (Bachelart, 2017, revue *Psychothérapies*, p. 174-175)** : la dia 13 cite Jaeken et al. (2015), mais les trois idées viennent de Bachelart, qui les présente séparément. Il parle d'un « accord entre toutes les psychothérapies » pour l'**utilité du symptôme** seulement : aucune ne vise uniquement à l'éradiquer. Il range les motivations et les attentes parmi les facteurs communs. Il reprend à Goldfried l'augmentation de la conscience, pour trois approches (psychodynamique, expérientielle, comportementale). À l'examen, donne les trois accords, comme au cours.",
+   "notions": [
+    "TRV-C05-N10",
+    "TRV-C05-N11",
+    "TRV-C05-N12",
+    "TRV-C05-N13"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 9-11 et commentaires, 13-15"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R04",
+    "TRV-C05-R16"
+   ]
+  },
+  {
+   "titre": "7. Les ingrédients de la réussite d'une thérapie",
+   "texte": "Lambert et Barley (2002) répartissent ce qui fait la réussite d'une thérapie en quatre parts :\n\n| Ingrédient | Part |\n|---|---|\n| **Facteurs extra-thérapeutiques** | **40 %** |\n| **Techniques non spécifiques = facteurs communs** | **30 %** |\n| **Techniques spécifiques** (propres à une approche) | **15 %** |\n| **Attentes du patient** | **15 %** |\n\n**Les facteurs communs à toutes les approches** : écoute, empathie, alliance thérapeutique, et techniques d'entretien (reformulation, reflets de sentiment, questions ouvertes et fermées…). Ce sont les compétences entraînées en BAC3 par les jeux de rôle.\n\n**Ce qu'il faut en retenir** : la plus grande part vient de **ce qui se passe hors de la thérapie** (40 %). Parmi ce que la thérapie apporte, les **facteurs communs (30 %) comptent deux fois plus que les techniques spécifiques (15 %)**.\n\n> **Complément (Bachelart et al., 2011, p. 486)** : pour la même répartition, attribuée à Lambert, les 40 % sont appelés « rémissions spontanées ».\n\n> **Complément (Lambert et Barley, 2001, p. 357-358)** : les facteurs extra-thérapeutiques réunissent la rémission spontanée, les événements fortuits et le soutien social ; les attentes comprennent l'effet placebo. Ces parts sont une **estimation**, une moyenne tirée de plus de 100 études, et non le résultat d'une méta-analyse.",
+   "notions": [
+    "TRV-C05-N14"
+   ],
+   "sources": [
+    "Modèles d'intégration dia 12 et commentaire"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R03"
+   ]
+  },
+  {
+   "titre": "8. Les psychothérapies humanistes",
+   "texte": "Elles illustrent la place centrale de la relation (Veilleux et Joanne, 2022).\n\n| Concept clé | Ce que cela veut dire |\n|---|---|\n| **Approche phénoménologique** | La **réalité subjective** prime sur toute interprétation ou conceptualisation objective |\n| **Autodétermination** | L'individu est **libre et responsable** de ses choix |\n| **Vision holistique** | L'être humain est un tout qui dépasse la somme de ses parties ; on ne le comprend que dans sa **relation à son environnement** |\n| **Centrée sur le patient** | Il est l'**expert de sa réalité**, capable de trouver des solutions ; approche individualisée, **peu « manuélisée »** |\n\n**La relation thérapeutique est le terreau du changement**, grâce à une attitude **authentique**, **empathique** et à la **considération positive inconditionnelle**. Ces thérapies ont fait l'objet d'une validation empirique depuis les 30 dernières années.\n\n> **À part, d'après tes notes de cours (hors examen)** : dans l'approche de Rogers, on dit « **client** » plutôt que « **patient** ». Le mot souligne que la personne est **active** : elle choisit la démarche et y participe, au lieu de recevoir un soin passivement. En anglais, c'est bien *client* (la personne qu'un professionnel accompagne) et non *customer* (l'acheteur).\n\n> **Complément (Jaeken et al., 2015, p. 237)** : les auteurs font le même choix de mot, pour souligner la démarche active et volontaire de la personne.",
+   "notions": [
+    "TRV-C05-N15"
+   ],
+   "sources": [
+    "Modèles d'intégration dia 16",
+    "Notes de cours de l'étudiant (client et patient)"
+   ],
+   "refs": [
+    "TRV-C05-R09",
+    "TRV-C05-R04"
+   ]
+  },
+  {
+   "titre": "9. L'intégration théorique",
+   "texte": "**Définition** : créer un **cadre conceptuel et métathéorique commun et unique**, qui englobe des théories issues d'approches différentes.\n\n![Intégration théorique : les théories A et B sont englobées dans une méta-théorie. Redessiné d'après la dia 18 du cours sur les modèles d'intégration.](images/TRV-C05-F02.svg)\n\n**Composantes** : théorie A, théorie B, « méta-théorie ». **Lien** : A et B → méta-théorie ; on construit une nouvelle théorie qui les englobe.\n\n#### Points d'attention\n\n- Les **fondements épistémologiques** des approches sont parfois **incompatibles**.\n- Se focaliser sur l'assemblage des théories peut **réduire l'attention** du thérapeute à ses **incompréhensions cliniques** et sa **curiosité** pour d'autres approches.\n\n> **Complément (Bachelart et al., 2011, p. 487)** : le modèle trans-théorique du changement est l'un des exemples les plus connus en France. Autre exemple : Wachtel, qui réunit psychanalyse et comportementalisme dans un cadre interpersonnel.",
+   "notions": [
+    "TRV-C05-N16"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 17-18"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "titre": "10. L'intégration assimilative",
+   "texte": "**Définition** : incorporer **au fur et à mesure** des éléments d'autres approches dans une **orientation théorique principale**, la « **théorie d'accueil** ». La théorie de départ se transforme **petit à petit** en un nouveau modèle.\n\n![Intégration assimilative : des éléments des théories B et C entrent dans l'orientation principale, la théorie A. Redessiné d'après la dia 20 du cours sur les modèles d'intégration.](images/TRV-C05-F03.svg)\n\n**Composantes** : une orientation principale (théorie A), des théories B et C. **Liens** : B → A et C → A ; des éléments importés s'installent dans la théorie d'accueil, qui reste la base.\n\n**Point d'attention** : tenir compte du **contexte** et des **croyances préexistantes**, qui influencent le **sens** des techniques et interventions assimilées.\n\n> **Complément (Bachelart et al., 2011, p. 487)** : l'approche est proposée par Messer. La transformation va dans les deux sens : la technique importée et la théorie d'accueil se modifient l'une l'autre.\n\n> **Complément (Jaeken et al., 2015, p. 241)** : la même idée, reprise de Boswell et al. (2010). La conceptualisation du cas reste ancrée dans la théorie à laquelle le thérapeute a été formé ; il y incorpore des techniques d'autres orientations pour en dépasser les limites.",
+   "notions": [
+    "TRV-C05-N17"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 19-20"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R04"
+   ]
+  },
+  {
+   "titre": "11. L'éclectisme technique",
+   "texte": "**Définition** : **combiner des méthodes ou techniques** de différentes approches qui se sont **révélées efficaces**, **sans chercher à créer un cadre métathéorique commun**.\n\n**Sa question** : « Quel traitement est le plus efficace pour cette personne, avec ce problème spécifique et sous quelles conditions ? » Le cours y associe la **pratique fondée sur les preuves** (*evidence-based practice*).\n\n![Éclectisme technique : les techniques A, B et C, venues d'approches différentes, servent comme les outils d'une boîte à outils. Redessiné d'après la dia 22 du cours sur les modèles d'intégration.](images/TRV-C05-F04.svg)\n\n**Composantes** : des techniques A, B, C, séparées, et une boîte à outils. **Lien** : aucun lien théorique entre les techniques ; on prend l'outil utile à la situation.\n\n#### Points d'attention\n\n- Il peut faire croire que **l'outil seul suffirait** face à des problématiques parfois complexes.\n- On ne peut souvent pas éviter une **réflexion sur les enjeux des symptômes** : pourquoi sont-ils là, pourquoi persistent-ils, pourquoi disparaissent-ils soudain ?\n\n> **Complément (Bachelart et al., 2011, p. 486-487)** : l'exemple type est la thérapie multimodale de Lazarus. Les auteurs craignent un effet « pot-pourri » au lieu du « sur mesure » attendu. La question « quel traitement pour cette personne… ? » est de Gordon Paul.",
+   "notions": [
+    "TRV-C05-N18"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 21-22"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "titre": "12. Le pluralisme",
+   "texte": "**Définition** : utiliser **différentes théories sans besoin de les concilier** ni de les réduire à un modèle unifié. **Chaque théorie est valable** et offre sa propre contribution.\n\nC'est une approche courante chez les thérapeutes qui essaient de gérer la **tension** née de l'application de plusieurs paradigmes.\n\n![Pluralisme : le thérapeute pense avec les approches A, B et C, placées côte à côte. Redessiné d'après la dia 24 du cours sur les modèles d'intégration.](images/TRV-C05-F05.svg)\n\n**Composantes** : un thérapeute et, dans sa pensée, les approches A, B et C. **Lien** : elles sont côte à côte ; il les utilise toutes pour comprendre la situation, sans les fusionner.\n\n**Limite** : l'approche est **moins intégrative**, parce qu'elle maintient une **multiplicité de modèles d'explication**. Le commentaire de la dia va plus loin : ce n'est pas en soi une approche intégrative.",
+   "notions": [
+    "TRV-C05-N19"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 23-24 et commentaires"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "titre": "13. Comparer les modèles",
+   "texte": "| Modèle | Ce qu'on assemble | Cadre commun ? |\n|---|---|---|\n| **Facteurs communs** | Ce que toutes les approches partagent déjà | Un constat, pas un modèle en soi |\n| **Intégration théorique** | Des **théories** | **Oui**, une méta-théorie nouvelle |\n| **Intégration assimilative** | Des éléments d'ailleurs, dans une **théorie principale** | La théorie d'accueil, peu à peu transformée |\n| **Éclectisme technique** | Des **techniques** efficaces | **Non** |\n| **Pluralisme** | Des **théories** côte à côte | **Non**, et sans besoin d'en créer un |\n\n| Modèle | Limite ou point d'attention | Exemple du cours |\n|---|---|---|\n| **Facteurs communs** | Tenir compte aussi des facteurs spécifiques | – |\n| **Intégration théorique** | Fondements parfois incompatibles ; moins d'attention à la clinique | Thérapie des schémas ; modèle trans-théorique |\n| **Intégration assimilative** | Contexte et croyances changent le sens des techniques | Mme H (TCC et Watzlawick) |\n| **Éclectisme technique** | Croire que l'outil suffit | Groupe « stress » ; Mme V |\n| **Pluralisme** | Moins intégratif, plusieurs modèles d'explication | Ce cours |\n\n#### Trois questions pour trouver le bon modèle\n\n1. Assemble-t-on des **théories** ou des **techniques** ? Techniques sans cadre commun → **éclectisme technique**.\n2. Si ce sont des théories, les **fusionne**-t-on ? Oui, en une nouvelle → **intégration théorique**. Non, côte à côte → **pluralisme**.\n3. Y a-t-il **une orientation principale** qui accueille des éléments d'ailleurs ? → **intégration assimilative**.\n\n*Ces trois questions sont une mise en ordre des définitions du cours, pas une dia.*\n\n> **Complément (Norcross, 2005, cité par Bachelart, 2017, p. 172)** : une image de cuisine pour ne plus les confondre. L'**éclectisme technique** compose un **menu** avec des plats existants ; l'**intégration théorique** invente un **nouveau plat** avec différents ingrédients.",
+   "notions": [
+    "TRV-C05-N16",
+    "TRV-C05-N17",
+    "TRV-C05-N18",
+    "TRV-C05-N19",
+    "TRV-C05-N20"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 9-39"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R16"
+   ]
+  },
+  {
+   "titre": "14. Quand l'intégration apparaît-elle ?",
+   "texte": "Deux modalités d'émergence, avec des **allers-retours** entre elles :\n\n#### L'intégration pré-clinique\n\nLes modèles sont **transmis au thérapeute pendant sa formation**. Exemples :\n- un **programme** pour comprendre une pathologie précise ou destiné à une certaine population ;\n- la tendance du thérapeute à une **réflexion multi-référencée** (par l'intégration assimilative, l'intégration théorique ou le pluralisme).\n\n#### L'intégration en situation clinique\n\n1. **Comprendre et évaluer** : émettre **plusieurs hypothèses** et non une seule, voire des hypothèses de différents champs théoriques (par exemple par le **pluralisme**).\n2. **Intervenir** : positionnements, stratégies ou outils thérapeutiques pour atteindre un but (par exemple par l'**éclectisme technique** ou la **psychothérapie empiriquement fondée**, citée ici sans être présentée comme un modèle à part).\n\nIci aussi, on fait des allers-retours entre comprendre et intervenir.\n\n> **Complément (Bachelart et al., 2011, p. 488)** : leur tableau place l'intégration assimilative, l'intégration théorique et le pluralisme avant la clinique, et l'éclectisme technique après (« post-clinique »).",
+   "notions": [
+    "TRV-C05-N21"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 25-26",
+    "Séance du 18 décembre dia 2"
+   ],
+   "refs": [
+    "TRV-C05-R01",
+    "TRV-C05-R16"
+   ]
+  },
+  {
+   "titre": "15. Quel modèle ? Les exemples du cours",
+   "texte": "Pour chaque exemple, le cours demande trois choses : le **modèle** d'intégration, la **modalité d'émergence** (pré-clinique ou clinique), et une **justification**. Les dias ne donnent que le modèle et sa justification.\n\n#### 1. Le groupe « Mon stress et moi » (Kreusch et Kremeer) → éclectisme technique\n\nQuatre séances pour des personnes stressées :\n- **psychoéducation** sur le stress et son utilité, issue de modèles physiologiques, de la TCC et de l'ACT (thérapie d'acceptation et d'engagement) ;\n- **relaxation** à chaque séance : respiration abdominale, imagerie mentale, pleine conscience ;\n- **auto-observation** pendant une situation stressante, entre les séances ;\n- attention à une **dynamique de groupe** bienveillante, que les psychologues analysent ensemble en fin de séance.\n\n**Pourquoi** : diverses techniques sont proposées pour mieux gérer les symptômes de stress.\n\n#### 2. La thérapie des schémas (Jeffrey Young) → intégration théorique\n\n**Deux objectifs** : explorer la présence de **schémas dysfonctionnels** formés dans l'enfance, et agir pour les modifier. Un schéma dysfonctionnel est une **croyance extrême, négative, globale et rigide**.\n\n**Théories intégrées** : attachement, trauma, psychanalyse, TCC, gestalt-thérapie.\n\n| Méthodes | But |\n|---|---|\n| Cognitives | Identifier, comprendre, questionner le schéma |\n| Émotionnelles | Se réguler, se connecter au vécu passé par l'imagerie |\n| Comportementales | Mettre en place des réponses plus fonctionnelles |\n| Interpersonnelles | Utiliser la relation face au schéma : imperfection → compassion ; abandon → se montrer stable et fiable |\n\n**Pourquoi** : des concepts de plusieurs théories forment un « **méta-modèle** », avec des techniques variées. L'éclectisme n'est ici qu'une **conséquence** de la combinaison de théories.\n\n#### 3. Mme H, en thérapie avec une psychologue TCC → intégration assimilative\n\nMme H a du mal à s'affirmer, surtout au travail. La psychologue utilise **surtout des techniques de TCC** (jeux de rôle, psychoéducation). En cours de suivi, elle dessine un schéma tiré de la **théorie de la communication de Watzlawick**, pour montrer la dynamique du couple et aider Mme H à en parler avec son conjoint.\n\n![Boucle relationnelle dans le couple de Mme H : le comportement visible de chacun agit sur le vécu intérieur de l'autre. Redessiné à la verticale d'après la dia 32 du cours sur les modèles d'intégration ; les noms « Conjoint » et « Mme H » sont déduits du texte.](images/TRV-C05-F06.svg)\n\n**Le schéma, dans l'ordre** : le conjoint émet des demandes (extérieur) → Mme H a envie de dire non, mais craint de décevoir (intérieur) → elle ne dit rien et accepte (extérieur) → le conjoint pense que tout est OK (intérieur). Puis la boucle s'emballe : elle explose, il ne comprend pas et s'énerve.\n\n**Pourquoi** : la conceptualisation et les interventions restent de type **TCC** ; une théorie **systémique** y est intégrée pour apporter un autre regard.\n\n#### 4. Le modèle trans-théorique du changement (Prochaska et Di Clemente) → intégration théorique\n\nCinq stades du changement, tirés de l'analyse des approches réputées efficaces (détails au chapitre 2, « La motivation »). Chaque approche se centre sur **ce qui peut être changé** (un comportement relationnel en systémique, une régulation des émotions en TCC), mais le **processus est le même**.\n\n**Pourquoi** : chaque étape est associée à des processus issus de théories différentes.\n\n#### 5. Mme V et le miroir → éclectisme technique\n\nMme V se sent mal dans sa peau, n'aime pas son image et se juge souvent.\n\n| Technique | Pour quoi faire | D'où elle vient |\n|---|---|---|\n| Schéma **SORC** (situation, organisme, réponse, conséquences) | Comprendre la situation la plus douloureuse : se voir dans le miroir (honte, culpabilité, dégoût) | TCC |\n| **Imagerie mentale** | Chercher l'origine de ces émotions : pensées autocritiques, lien avec les propos de son père | TCC et hypnose |\n| **Défusion cognitive** | Prendre de la distance avec ses pensées | ACT |\n| **Cohérence cardiaque** | Faire face à l'anxiété | Relaxation, yoga |\n| **Croyances familiales et génogramme** | Explorer le rapport de la famille au poids et à l'alimentation | Systémique |\n\n**Pourquoi** : des techniques de différentes approches servent à comprendre l'origine de la souffrance et à gérer les symptômes.\n\n> **Attention à la synthèse d'Amel (l'an dernier)** : elle classe ce cas en « psychothérapie empiriquement fondée ». Cette année, la réponse du cours est **éclectisme technique**.\n\n#### 6. Les cours de psychopathologie → pluralisme\n\nVoir la section suivante.\n\n> **Astuce** : Mme H et Mme V reçoivent toutes deux un outil systémique. La différence : chez Mme H, une **orientation principale** (TCC) accueille cet outil ; chez Mme V, les techniques sont **mises côte à côte**, sans théorie d'accueil annoncée.",
+   "notions": [
+    "TRV-C05-N22",
+    "TRV-C05-N23",
+    "TRV-C05-N24"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 27-37 et commentaires"
+   ],
+   "refs": [
+    "TRV-C05-R14",
+    "TRV-C05-R15"
+   ]
+  },
+  {
+   "titre": "16. La transversalité du cours : un pluralisme",
+   "texte": "Le cours de psychopathologie propose **différentes approches** (systémique et relationnelle, intégrative, vieillissement, psychotraumatismes). Il aide à comprendre les **processus dysfonctionnels** impliqués dans le développement ou le maintien des psychopathologies.\n\n**Pourquoi c'est du pluralisme** : les étudiants apprennent des théories de diverses approches et s'entraînent à les utiliser, **sans besoin de les concilier**.\n\n| | Intégration pré-clinique | Intégration en situation clinique |\n|---|---|---|\n| **Cours** | Approches théoriques (PSYC5911, Master 1) | Cas cliniques (PSYC5912, Master 2) |\n| **Ce qu'on y fait** | Matière vue **en silo** : chaque approche propose ses processus. Une même psychopathologie, la **dépression**, est vue sous plusieurs approches | Appréhender un cas complexe selon différentes approches ; émettre **plusieurs hypothèses** issues d'approches différentes |\n\nOn parle d'intégration **clinique** à partir du moment où il faut intégrer les approches pour mieux comprendre un cas issu de sa pratique en stage.",
+   "notions": [
+    "TRV-C05-N25"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 38-40 et commentaire",
+    "Séance du 18 décembre dia 3"
+   ]
+  },
+  {
+   "titre": "17. Avantages et inconvénients de l'intégration",
+   "texte": "| Avantages | Inconvénients |\n|---|---|\n| Faire du **sur mesure** pour le patient | Peut être **déroutant** pour le patient et le psychologue |\n| **Plus d'approches et de techniques** disponibles | Le psychologue est surtout entraîné à **un seul modèle** : difficile d'aborder les autres de la même façon |\n| Adapté à de nombreux **troubles et types de demandes** | **Perte de profondeur**, à cause des références multiples |\n| S'intéresser aux **processus** plutôt qu'aux symptômes | **Plus d'informations**, donc des choix plus complexes |\n| Augmente la **remise en question** du psychologue | Augmente le besoin de **formation** |\n| Augmente la perception **holistique** du patient | |\n| **Discussion** avec des professionnels d'autres approches | |\n\nDeux questions de réflexion étaient posées au cours : quels sont, selon vous, les avantages et les inconvénients de l'intégration ? Comment envisagez-vous de l'appliquer dans votre future pratique ?",
+   "notions": [
+    "TRV-C05-N26"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 41-42"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "TRV-C05-R01",
+   "citation": "Bachelart, M., Bioy, A. & Bénony, H. (2011). Les courants intégratifs en psychothérapie. *Annales Médico-Psychologiques*, 169(8), 485-489.",
+   "lien": "https://doi.org/10.1016/j.amp.2010.11.018",
+   "note": "Article fourni avec le cours"
+  },
+  {
+   "id": "TRV-C05-R02",
+   "citation": "Bachelart, M. (2017). *L'approche intégrative en psychothérapie : anti-manuel à l'usage des thérapeutes*. ESF Sciences humaines.",
+   "note": "Livre"
+  },
+  {
+   "id": "TRV-C05-R03",
+   "citation": "Lambert, M. J. & Barley, D. E. (2002). Research summary on the therapeutic relationship and psychotherapy outcome. Dans J. C. Norcross (dir.), *Psychotherapy relationships that work* (chap. 2). Oxford University Press.",
+   "lien": "https://doi.org/10.1037/0033-3204.38.4.357",
+   "note": "Le lien ouvre l'article de 2001 (Psychotherapy, 38(4), 357-361), adapté de ce chapitre"
+  },
+  {
+   "id": "TRV-C05-R04",
+   "citation": "Jaeken, M., Verhofstadt, L. L. & Van Broeck, N. (2015). Qu'est-ce qui détermine l'efficacité d'une psychothérapie ? Brève mise à jour scientifique. *Bulletin de psychologie*, 537(3), 237-242.",
+   "lien": "https://doi.org/10.3917/bupsy.537.0237",
+   "note": "Accès par la bibliothèque de l'ULiège"
+  },
+  {
+   "id": "TRV-C05-R05",
+   "citation": "Le Polain de Waroux, G., Baruffol, É., Van Broeck, N., Lietaer, G. & Dekeyser, M. (2005). Orientations et intégration des psychothérapies en Belgique. *Bulletin de psychologie*, 58(3), n° 477, 377-386.",
+   "lien": "https://doi.org/10.3917/bupsy.477.0377"
+  },
+  {
+   "id": "TRV-C05-R06",
+   "citation": "Goldfried, M. R. (1980). Toward the delineation of therapeutic change principles. *American Psychologist*, 35, 991-999."
+  },
+  {
+   "id": "TRV-C05-R07",
+   "citation": "Castro, D. & Le Rohellec, J. (2013). Facteurs aidants dans la pratique de la psychothérapie : une enquête internationale. *Le Journal des psychologues*, 310, 20-24.",
+   "lien": "https://doi.org/10.3917/jdp.310.0020"
+  },
+  {
+   "id": "TRV-C05-R08",
+   "citation": "Behan, D. (2022). Do clients train therapists to become eclectic and use the common factors? A qualitative study listening to experienced psychotherapists. *BMC Psychology*, 10.",
+   "lien": "https://doi.org/10.1186/s40359-022-00886-6",
+   "note": "Accès libre"
+  },
+  {
+   "id": "TRV-C05-R09",
+   "citation": "Veilleux, M., sous la supervision de J. Cyr (2022). *Les thérapies humanistes et existentielles : un mini-guide de pratique*. Psychopap.",
+   "lien": "https://www.psychopap.com/wp-content/uploads/2022/01/therapieshumanistesexistentiellesmep2022f.pdf",
+   "note": "Accès libre. Cité « Veilleux et Joanne » au cours : Joanne est le prénom de J. Cyr"
+  },
+  {
+   "id": "TRV-C05-R10",
+   "citation": "Řiháček, T. & Roubal, J. (2017). The proportion of integrationists among Czech psychotherapists and counselors: A comparison of multiple criteria. *Journal of Psychotherapy Integration*, 27(1), 13-22.",
+   "lien": "https://doi.org/10.1037/int0000069"
+  },
+  {
+   "id": "TRV-C05-R11",
+   "citation": "Hollanders, H. & McLeod, J. (1999). Theoretical orientation and reported practice: A survey of eclecticism among counsellors in Britain. *British Journal of Guidance & Counselling*, 27, 405-414.",
+   "lien": "https://doi.org/10.1080/03069889908256280"
+  },
+  {
+   "id": "TRV-C05-R12",
+   "citation": "Stricker, G. (1994). Reflections on psychotherapy integration. *Clinical Psychology: Science and Practice*, 1, 3-12."
+  },
+  {
+   "id": "TRV-C05-R13",
+   "citation": "Petot, J.-M. (2002). Les différentes méthodes de psychothérapie sont-elles également efficaces quelles que soient les différences entre patients ? *Cahiers de psychologie clinique*, 18, 191-205."
+  },
+  {
+   "id": "TRV-C05-R14",
+   "citation": "Foisy, 2011"
+  },
+  {
+   "id": "TRV-C05-R15",
+   "citation": "Prochaska, J. O. & Di Clemente, C. C. (1982). Transtheoretical therapy: Toward a more integrative model of change. *Psychotherapy: Theory, Research & Practice*, 19(3), 276-288.",
+   "lien": "https://doi.org/10.1037/h0088437",
+   "note": "Accès par la bibliothèque de l'ULiège"
+  },
+  {
+   "id": "TRV-C05-R16",
+   "citation": "Bachelart, M. (2017). L'approche intégrative en psychothérapie : entre tentative de déradicalisation des thérapeutes et invitation à la rencontre. *Psychothérapies*, 37(3), 171-181.",
+   "lien": "https://doi.org/10.3917/psys.173.0171",
+   "note": "Accès par la bibliothèque de l'ULiège"
+  }
+ ],
+ "notions": [
+  {
+   "id": "TRV-C05-N01",
+   "titre": "L'intégration",
+   "definition": "Assemblage de divers éléments, théoriques ou pratiques, pour former un tout original et pragmatique, au service d'une pratique plus efficiente pour le patient.",
+   "idee_cle": "Dépasser une seule pratique quand elle ne suffit pas à atteindre le but.",
+   "auteurs": [
+    "Bachelart (2017)",
+    "Stricker (1994)"
+   ],
+   "sources": [
+    "Introduction dia 39"
+   ],
+   "refs": [
+    "TRV-C05-R02",
+    "TRV-C05-R12",
+    "TRV-C05-R16"
+   ]
+  },
+  {
+   "id": "TRV-C05-N02",
+   "titre": "Les cinq constats en faveur d'une approche transversale",
+   "definition": "Pluralité des approches ; aucune thérapie supérieure et des facteurs communs ; thérapeutes souvent éclectiques ; patients demandeurs d'information ; cas variés et complexes.",
+   "idee_cle": "Aucune approche ne suffit pour tous les patients, et aucune n'est démontrée supérieure.",
+   "auteurs": [
+    "Goldfried (1980)",
+    "Řiháček et Roubal (2017)",
+    "Petot (2002)"
+   ],
+   "sources": [
+    "Introduction dia 40"
+   ],
+   "refs": [
+    "TRV-C05-R06",
+    "TRV-C05-R10",
+    "TRV-C05-R11",
+    "TRV-C05-R13"
+   ]
+  },
+  {
+   "id": "TRV-C05-N03",
+   "titre": "Les raisons d'intégrer",
+   "definition": "Principes généraux ; raisons personnelles, logiques ou éthiques ; efficacité thérapeutique ; mieux comprendre la rencontre ; interroger la pratique.",
+   "idee_cle": "On intègre pour mieux répondre au patient et pour questionner les théories.",
+   "auteurs": [
+    "Bachelart (2017)"
+   ],
+   "pieges": [
+    "À l'examen, « Aucune » ou « Toutes » peut être la bonne réponse : les cinq raisons sont toutes justes."
+   ],
+   "sources": [
+    "Introduction dias 41-45",
+    "Modèles d'intégration dia 2"
+   ],
+   "refs": [
+    "TRV-C05-R02"
+   ]
+  },
+  {
+   "id": "TRV-C05-N04",
+   "titre": "Augmenter la conscience, selon chaque courant",
+   "definition": "Un principe commun réalisé par des moyens différents : confrontation, clarification et interprétation (psychodynamique), reflet (centrée sur la personne), auto-observation (TCC).",
+   "idee_cle": "Même but, moyens différents.",
+   "auteurs": [
+    "Bachelart (2017)"
+   ],
+   "sources": [
+    "Introduction dia 41"
+   ],
+   "refs": [
+    "TRV-C05-R02"
+   ]
+  },
+  {
+   "id": "TRV-C05-N05",
+   "titre": "Évaluer l'efficacité des thérapies : deux problèmes",
+   "definition": "Quels critères diagnostiques utiliser ? Et comment objectiver l'efficacité si toutes les thérapies ne visent pas les mêmes changements ?",
+   "idee_cle": "Ne plus avoir de symptômes n'est pas le but de toutes les thérapies.",
+   "auteurs": [
+    "Bachelart (2017)"
+   ],
+   "sources": [
+    "Introduction dia 43"
+   ],
+   "refs": [
+    "TRV-C05-R02"
+   ]
+  },
+  {
+   "id": "TRV-C05-N06",
+   "titre": "Ce qui joue dans la rencontre",
+   "definition": "Des caractéristiques du patient (espoir, confiance, participation…) et du thérapeute (respect, flexibilité, congruence…) expliquent une part de l'effet thérapeutique.",
+   "idee_cle": "L'effet dépend aussi des deux personnes, pas seulement de la technique.",
+   "auteurs": [
+    "Bachelart (2017)"
+   ],
+   "sources": [
+    "Introduction dia 44"
+   ],
+   "refs": [
+    "TRV-C05-R02"
+   ]
+  },
+  {
+   "id": "TRV-C05-N07",
+   "titre": "L'intégration aux USA et en Belgique",
+   "definition": "USA (1980) : 55 à 58 % de thérapeutes éclectiques. Belgique (2005) : 93,9 % ne se disent pas d'abord intégratifs, mais 43,1 % sont favorables à l'intégration.",
+   "idee_cle": "Le courant systémique est le plus souvent ajouté au courant principal.",
+   "auteurs": [
+    "Goldfried (1980)",
+    "Le Polain de Waroux et al. (2005)"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 4-5"
+   ],
+   "refs": [
+    "TRV-C05-R05",
+    "TRV-C05-R06"
+   ]
+  },
+  {
+   "id": "TRV-C05-N08",
+   "titre": "L'enquête internationale de 2013",
+   "definition": "62 % des thérapeutes (France, Québec, Vietnam) ont un modèle de référence mais utilisent des référentiels variés.",
+   "idee_cle": "Dans la pratique, les thérapeutes ajustent leur modèle aux besoins du patient.",
+   "auteurs": [
+    "Castro et Le Rohellec (2013)"
+   ],
+   "sources": [
+    "Modèles d'intégration dia 6"
+   ],
+   "refs": [
+    "TRV-C05-R07"
+   ]
+  },
+  {
+   "id": "TRV-C05-N09",
+   "titre": "L'objectif commun à tous les modèles",
+   "definition": "Dépasser l'utilisation d'une approche théorique unique pour appréhender la complexité d'une situation clinique.",
+   "idee_cle": "La complexité du patient passe avant la pureté du modèle.",
+   "auteurs": [
+    "Castro et Le Rohellec (2013)",
+    "Behan (2022)"
+   ],
+   "sources": [
+    "Modèles d'intégration dia 8"
+   ],
+   "refs": [
+    "TRV-C05-R07",
+    "TRV-C05-R08"
+   ]
+  },
+  {
+   "id": "TRV-C05-N10",
+   "titre": "Les quatre facteurs communs",
+   "definition": "Qualité de l'alliance thérapeutique, empathie, considération positive inconditionnelle et congruence du thérapeute.",
+   "idee_cle": "Le cours les présente comme les conditions nécessaires et suffisantes du changement.",
+   "auteurs": [
+    "Jaeken, Verhofstadt et Van Broeck (2015)"
+   ],
+   "liens": [
+    "TRV-C02-N16",
+    "TRV-C02-N17"
+   ],
+   "sources": [
+    "Modèles d'intégration dia 10"
+   ],
+   "refs": [
+    "TRV-C05-R04"
+   ]
+  },
+  {
+   "id": "TRV-C05-N11",
+   "titre": "Le modèle des facteurs communs",
+   "definition": "Propose de centrer l'attention sur les facteurs communs pour les optimiser, à partir de deux constats : efficacité assez constante des thérapies, et facteurs communs plus importants que les techniques spécifiques.",
+   "idee_cle": "Un constat, pas un modèle en soi.",
+   "auteurs": [
+    "Bachelart et al. (2011)"
+   ],
+   "pieges": [
+    "Il ouvre la voie à l'intégration, mais le cours ne le tient pas pour un modèle à part entière."
+   ],
+   "sources": [
+    "Modèles d'intégration dias 9, 11, 14-15"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "id": "TRV-C05-N12",
+   "titre": "Relation et technique",
+   "definition": "La relation thérapeutique mêle éléments relationnels et éléments techniques portés vers un but.",
+   "idee_cle": "L'efficacité vient de l'ajustement entre facteurs techniques et relationnels.",
+   "auteurs": [
+    "Jaeken, Verhofstadt et Van Broeck (2015)"
+   ],
+   "sources": [
+    "Modèles d'intégration dia 10 et commentaire"
+   ],
+   "refs": [
+    "TRV-C05-R04"
+   ]
+  },
+  {
+   "id": "TRV-C05-N13",
+   "titre": "Les trois accords théoriques communs",
+   "definition": "Attention à la demande (motivations et attentes), à l'utilité du symptôme, et augmentation de la conscience du sujet.",
+   "idee_cle": "Il faut aussi tenir compte des facteurs spécifiques de chaque problématique.",
+   "exemple": "Facteurs spécifiques : la prise en charge de la personne âgée.",
+   "sources": [
+    "Modèles d'intégration dia 13"
+   ],
+   "refs": [
+    "TRV-C05-R16"
+   ]
+  },
+  {
+   "id": "TRV-C05-N14",
+   "titre": "Les ingrédients de la réussite d'une thérapie",
+   "definition": "Facteurs extra-thérapeutiques 40 %, facteurs communs 30 %, techniques spécifiques 15 %, attentes du patient 15 %.",
+   "idee_cle": "Les facteurs communs comptent deux fois plus que les techniques spécifiques.",
+   "auteurs": [
+    "Lambert et Barley (2002)"
+   ],
+   "pieges": [
+    "La plus grande part (40 %) est extérieure à la thérapie, pas aux facteurs communs.",
+    "« Techniques non spécifiques » = facteurs communs."
+   ],
+   "sources": [
+    "Modèles d'intégration dia 12"
+   ],
+   "refs": [
+    "TRV-C05-R03"
+   ]
+  },
+  {
+   "id": "TRV-C05-N15",
+   "titre": "Les psychothérapies humanistes",
+   "definition": "Approche phénoménologique, autodétermination, vision holistique, centration sur le patient ; la relation est le terreau du changement.",
+   "idee_cle": "Le patient est l'expert de sa réalité.",
+   "auteurs": [
+    "Veilleux et Joanne (2022)"
+   ],
+   "pieges": [
+    "Elles sont peu manuélisées."
+   ],
+   "sources": [
+    "Modèles d'intégration dia 16"
+   ],
+   "refs": [
+    "TRV-C05-R09"
+   ]
+  },
+  {
+   "id": "TRV-C05-N16",
+   "titre": "L'intégration théorique",
+   "definition": "Créer un cadre conceptuel et métathéorique commun et unique, qui englobe des théories d'approches différentes.",
+   "idee_cle": "Plusieurs théories → une méta-théorie.",
+   "auteurs": [
+    "Bachelart et al. (2011)"
+   ],
+   "exemple": "Thérapie des schémas ; modèle trans-théorique du changement.",
+   "pieges": [
+    "À ne pas confondre avec l'intégration assimilative, où une théorie principale reste la base."
+   ],
+   "sources": [
+    "Modèles d'intégration dias 17-18"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "id": "TRV-C05-N17",
+   "titre": "L'intégration assimilative",
+   "definition": "Incorporer au fur et à mesure des éléments d'autres approches dans une orientation théorique principale, la « théorie d'accueil ».",
+   "idee_cle": "Une base reste, et se transforme petit à petit.",
+   "auteurs": [
+    "Bachelart et al. (2011)"
+   ],
+   "exemple": "Mme H : TCC, avec un schéma tiré de la théorie de Watzlawick.",
+   "sources": [
+    "Modèles d'intégration dias 19-20"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "id": "TRV-C05-N18",
+   "titre": "L'éclectisme technique",
+   "definition": "Combiner des techniques de différentes approches qui se sont révélées efficaces, sans créer de cadre métathéorique commun.",
+   "idee_cle": "Une boîte à outils : l'outil efficace pour cette personne et ce problème.",
+   "auteurs": [
+    "Bachelart et al. (2011)"
+   ],
+   "exemple": "Groupe « Mon stress et moi » ; Mme V.",
+   "pieges": [
+    "Il combine des techniques ; le pluralisme, des théories."
+   ],
+   "sources": [
+    "Modèles d'intégration dias 21-22"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "id": "TRV-C05-N19",
+   "titre": "Le pluralisme",
+   "definition": "Utiliser différentes théories sans besoin de les concilier ni de les réduire à un modèle unifié : chacune est valable.",
+   "idee_cle": "Des théories côte à côte ; moins intégratif que les autres modèles.",
+   "auteurs": [
+    "Bachelart et al. (2011)"
+   ],
+   "exemple": "Le cours de psychopathologie.",
+   "sources": [
+    "Modèles d'intégration dias 23-24"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "id": "TRV-C05-N20",
+   "titre": "Distinguer les modèles d'intégration",
+   "definition": "Théories fusionnées : intégration théorique. Une base qui accueille : assimilative. Techniques sans cadre : éclectisme. Théories côte à côte : pluralisme.",
+   "idee_cle": "Demander : théories ou techniques ? fusionnées ou non ? une orientation principale ?",
+   "auteurs": [
+    "Bachelart et al. (2011)"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 17-24"
+   ],
+   "refs": [
+    "TRV-C05-R01"
+   ]
+  },
+  {
+   "id": "TRV-C05-N21",
+   "titre": "Intégration pré-clinique et en situation clinique",
+   "definition": "Pré-clinique : modèles transmis pendant la formation. En situation clinique : plusieurs hypothèses pour comprendre, puis des outils pour intervenir.",
+   "idee_cle": "Des allers-retours entre les deux.",
+   "sources": [
+    "Modèles d'intégration dia 26",
+    "Séance du 18 décembre dia 2"
+   ]
+  },
+  {
+   "id": "TRV-C05-N22",
+   "titre": "La thérapie des schémas",
+   "definition": "Explorer les schémas dysfonctionnels nés dans l'enfance (croyances extrêmes, négatives, globales et rigides) et les modifier.",
+   "idee_cle": "Un méta-modèle : attachement, trauma, psychanalyse, TCC et gestalt.",
+   "auteurs": [
+    "Jeffrey Young"
+   ],
+   "pieges": [
+    "Intégration théorique d'après le cours, même si des étudiants ont répondu « assimilative »."
+   ],
+   "sources": [
+    "Modèles d'intégration dias 30-31"
+   ]
+  },
+  {
+   "id": "TRV-C05-N23",
+   "titre": "Le modèle trans-théorique comme intégration théorique",
+   "definition": "Des stades de changement associés à des processus issus de théories différentes.",
+   "idee_cle": "Ce qui change varie selon l'approche, le processus est le même.",
+   "auteurs": [
+    "Prochaska et Di Clemente (1982)"
+   ],
+   "liens": [
+    "TRV-C02-N01"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 34-35 et commentaire"
+   ],
+   "refs": [
+    "TRV-C05-R14",
+    "TRV-C05-R15"
+   ]
+  },
+  {
+   "id": "TRV-C05-N24",
+   "titre": "Reconnaître un modèle dans une vignette",
+   "definition": "Groupe « stress » et Mme V : éclectisme technique. Mme H : intégration assimilative. Cours : pluralisme.",
+   "idee_cle": "Chercher s'il y a une orientation principale.",
+   "pieges": [
+    "Un génogramme ou un schéma systémique ne décide pas du modèle : c'est la présence d'une orientation principale."
+   ],
+   "sources": [
+    "Modèles d'intégration dias 27-37"
+   ]
+  },
+  {
+   "id": "TRV-C05-N25",
+   "titre": "Le cours de psychopathologie est pluraliste",
+   "definition": "Il présente des théories de diverses approches et entraîne à les utiliser sans devoir les concilier.",
+   "idee_cle": "Matière vue en silo = pluralisme, en intégration pré-clinique.",
+   "liens": [
+    "TRV-C01-N19"
+   ],
+   "sources": [
+    "Modèles d'intégration dias 38-40",
+    "Séance du 18 décembre dia 3"
+   ]
+  },
+  {
+   "id": "TRV-C05-N26",
+   "titre": "Avantages et inconvénients de l'intégration",
+   "definition": "Pour : sur mesure, plus de techniques, processus, vision holistique… Contre : confusion, perte de profondeur, choix complexes, formation…",
+   "idee_cle": "Plus souple, mais plus exigeant.",
+   "sources": [
+    "Modèles d'intégration dia 42"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "TRV-C05-Q001",
+   "notion": "TRV-C05-N16",
+   "type": "flash",
+   "enonce": "Qu'est-ce que l'intégration théorique ?",
+   "reponse": "Créer un cadre conceptuel et métathéorique commun et unique, qui englobe des théories issues d'approches différentes.",
+   "explication": "Schéma : théorie A + théorie B → « méta-théorie ». Exemples du cours : thérapie des schémas, modèle trans-théorique du changement.",
+   "difficulte": 1,
+   "source": "Modèles d'intégration dias 17-18",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q002",
+   "notion": "TRV-C05-N17",
+   "type": "flash",
+   "enonce": "Qu'est-ce que l'intégration assimilative ?",
+   "reponse": "Incorporer au fur et à mesure des éléments d'autres approches dans une orientation théorique principale (la « théorie d'accueil »), qui se transforme petit à petit.",
+   "explication": "Exemple du cours : Mme H, suivie en TCC, avec un schéma tiré de la théorie de la communication de Watzlawick.",
+   "difficulte": 1,
+   "source": "Modèles d'intégration dias 19-20",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q003",
+   "notion": "TRV-C05-N18",
+   "type": "flash",
+   "enonce": "Qu'est-ce que l'éclectisme technique ?",
+   "reponse": "Combiner des techniques de différentes approches qui se sont révélées efficaces, sans chercher à créer un cadre métathéorique commun.",
+   "explication": "Image : la boîte à outils. Sa question : quel traitement est le plus efficace pour cette personne, avec ce problème, sous quelles conditions ?",
+   "difficulte": 1,
+   "source": "Modèles d'intégration dias 21-22",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q004",
+   "notion": "TRV-C05-N19",
+   "type": "flash",
+   "enonce": "Qu'est-ce que le pluralisme, et quelle est sa limite ?",
+   "reponse": "Utiliser différentes théories sans besoin de les concilier : chacune est valable. Limite : moins intégratif, car il maintient une multiplicité de modèles d'explication.",
+   "explication": "Le commentaire de la dia précise que ce n'est pas en soi une approche intégrative. Exemple : le cours de psychopathologie.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dias 23-24",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q005",
+   "notion": "TRV-C05-N18",
+   "type": "ouverte",
+   "enonce": "Qu'est-ce que l'éclectisme technique ? Définissez-le, expliquez ses limites et donnez un exemple.",
+   "reponse_modele": "L'éclectisme technique est un modèle d'intégration qui combine des méthodes ou des techniques issues de différentes approches, parce qu'elles se sont révélées efficaces. Il ne cherche pas à créer un cadre métathéorique commun : on peut le comparer à une boîte à outils. Sa question est : quel traitement est le plus efficace pour cette personne, avec ce problème spécifique et sous quelles conditions ?\n\nLimites. D'abord, il peut faire croire que l'outil seul suffirait pour des problématiques parfois complexes. Ensuite, on ne peut souvent pas éviter une réflexion sur les enjeux des symptômes : leur présence, leur persistance ou leur disparition soudaine.\n\nExemple. Dans le groupe « Mon stress et moi », les psychologues proposent aux participants de la psychoéducation (modèles physiologiques, TCC, ACT), de la relaxation (respiration abdominale, imagerie mentale, pleine conscience) et de l'auto-observation, pour mieux gérer le stress. Les techniques viennent d'approches différentes, sans théorie commune qui les réunisse.",
+   "criteres": [
+    {
+     "texte": "Définit : combine des techniques de différentes approches qui se sont révélées efficaces",
+     "points": 2
+    },
+    {
+     "texte": "Précise qu'il ne crée pas de cadre métathéorique commun",
+     "points": 2
+    },
+    {
+     "texte": "Limite 1 : croire que l'outil seul suffit face à la complexité",
+     "points": 2
+    },
+    {
+     "texte": "Limite 2 : la réflexion sur les enjeux des symptômes reste nécessaire",
+     "points": 2
+    },
+    {
+     "texte": "Donne un exemple avec au moins deux techniques d'approches différentes",
+     "points": 2
+    }
+   ],
+   "longueur": "10 à 15 lignes",
+   "explication": "Question tombée en janvier 2025. Tout est dans le cours : une définition, deux points d'attention, deux exemples.",
+   "difficulte": 2,
+   "source": "BDQ janvier 2025, Q1 ; Modèles d'intégration dias 21-22, 28-29 et 36-37",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q006",
+   "notion": "TRV-C05-N25",
+   "type": "ouverte",
+   "enonce": "Quel modèle d'intégration le cours de psychopathologie représente-t-il ? Nommez-le, définissez-le, expliquez pourquoi et donnez sa limite.",
+   "reponse_modele": "Le cours représente le pluralisme.\n\nLe pluralisme consiste à utiliser différentes théories sans besoin de les concilier ni de les réduire à un modèle unifié. Chaque théorie est considérée comme valable et offre sa propre contribution.\n\nLe cours correspond à cette définition : il présente en silo plusieurs approches (relationnelle, intégrative, lifespan, psychotraumatique), avec les processus psychopathologiques propres à chacune. Une même psychopathologie, comme la dépression, y est vue sous plusieurs regards. Les étudiants apprennent à les utiliser, sans devoir les concilier. Il s'agit d'une intégration pré-clinique, puisque les modèles sont transmis pendant la formation.\n\nLimite : le pluralisme est moins intégratif que les autres modèles, parce qu'il maintient une multiplicité de modèles d'explication.",
+   "criteres": [
+    {
+     "texte": "Nomme le pluralisme",
+     "points": 2
+    },
+    {
+     "texte": "Le définit : plusieurs théories, sans les concilier ni les unifier, chacune valable",
+     "points": 3
+    },
+    {
+     "texte": "Justifie : approches vues en silo, utilisées sans devoir être conciliées",
+     "points": 2
+    },
+    {
+     "texte": "Donne la limite : moins intégratif, multiplicité de modèles d'explication",
+     "points": 2
+    },
+    {
+     "texte": "Situe l'intégration comme pré-clinique",
+     "points": 1
+    }
+   ],
+   "longueur": "10 à 15 lignes",
+   "explication": "Question tombée en janvier 2026. Le cours donne lui-même la réponse : « Modèle du pluralisme ».",
+   "difficulte": 2,
+   "source": "BDQ janvier 2026, question ouverte 1 ; Modèles d'intégration dias 23-24 et 38-40",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q007",
+   "notion": "TRV-C05-N24",
+   "type": "ouverte",
+   "enonce": "Mme H a du mal à s'affirmer. Sa psychologue utilise surtout des techniques de TCC (jeux de rôle, psychoéducation). En cours de suivi, elle dessine un schéma tiré de la théorie de la communication de Watzlawick pour montrer la dynamique du couple. Quel modèle d'intégration est à l'œuvre ? Définissez-le et justifiez.",
+   "reponse_modele": "Il s'agit de l'intégration assimilative.\n\nCe modèle consiste à incorporer, au fur et à mesure, des éléments d'approches différentes dans une orientation théorique principale, la « théorie d'accueil », qui se transforme petit à petit.\n\nIci, l'orientation principale est la TCC : la conceptualisation et les interventions restent de ce type (jeux de rôle, psychoéducation). La théorie de la communication de Watzlawick vient de l'approche systémique. Elle est intégrée dans ce cadre pour apporter un autre regard, celui de la dynamique du couple.\n\nCe n'est pas une intégration théorique, car aucune méta-théorie n'est créée. Ce n'est pas non plus un éclectisme technique, car il y a une théorie d'accueil, et non des techniques mises côte à côte.\n\nPoint d'attention : le contexte et les croyances préexistantes influencent le sens des techniques importées.",
+   "criteres": [
+    {
+     "texte": "Nomme l'intégration assimilative",
+     "points": 2
+    },
+    {
+     "texte": "La définit : éléments d'autres approches incorporés dans une orientation principale, qui se transforme peu à peu",
+     "points": 3
+    },
+    {
+     "texte": "Justifie : TCC comme théorie d'accueil, schéma de Watzlawick comme apport systémique",
+     "points": 2
+    },
+    {
+     "texte": "La distingue d'un autre modèle (éclectisme technique ou intégration théorique)",
+     "points": 2
+    },
+    {
+     "texte": "Donne le point d'attention",
+     "points": 1
+    }
+   ],
+   "longueur": "10 à 15 lignes",
+   "explication": "Exemple du cours, avec sa réponse. Une question construite de la même façon est tombée en août 2026 (étudiant stressé, TCC, puis génogramme), mais son corrigé n'est pas connu. À l'examen, c'est la justification qui compte : dis s'il y a une orientation principale.",
+   "difficulte": 3,
+   "source": "Modèles d'intégration dias 19-20 et 32-33",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q008",
+   "notion": "TRV-C05-N22",
+   "type": "qcm",
+   "enonce": "La thérapie des schémas intègre des concepts issus de l'attachement, du trauma, de la psychanalyse, de la TCC et de la gestalt. De quel modèle d'intégration s'agit-il ?",
+   "choix": [
+    "Le pluralisme",
+    "L'intégration assimilative",
+    "L'intégration théorique",
+    "L'éclectisme technique"
+   ],
+   "bonne": 2,
+   "explication": "Le cours la classe en intégration théorique : les concepts de plusieurs théories forment un « méta-modèle ». Piège : beaucoup d'étudiants ont choisi l'intégration assimilative, en pensant à la TCC comme base. L'éclectisme n'est ici qu'une conséquence de la combinaison des théories.",
+   "difficulte": 2,
+   "source": "BDQ août 2026, QCM 6 ; Modèles d'intégration dias 30-31",
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q009",
+   "notion": "TRV-C05-N03",
+   "type": "qcm",
+   "enonce": "Quelles sont les raisons d'intégrer ?",
+   "choix": [
+    "Des raisons éthiques",
+    "Appréhender la complexité",
+    "Augmenter l'efficacité thérapeutique",
+    "Toutes ces réponses sont correctes",
+    "Aucune de ces réponses n'est correcte"
+   ],
+   "bonne": 3,
+   "fin_fixe": 2,
+   "explication": "Les trois sont au cours : raisons personnelles, logiques ou éthiques ; surmonter la complexité ; augmenter l'efficacité thérapeutique.",
+   "difficulte": 1,
+   "source": "BDQ janvier 2026, QCM 1 ; Introduction dias 41-45 et Modèles d'intégration dias 2 et 8",
+   "refs": [
+    "TRV-C05-R02"
+   ],
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q010",
+   "notion": "TRV-C05-N03",
+   "type": "qcm",
+   "enonce": "Pourquoi intégrer différentes pratiques ? Laquelle de ces raisons est fausse ?",
+   "choix": [
+    "Pour des raisons personnelles, logiques ou éthiques",
+    "Pour se centrer sur des principes généraux",
+    "Pour augmenter l'efficacité thérapeutique",
+    "Pour mieux comprendre la rencontre",
+    "Pour interroger la pratique de la thérapie",
+    "Aucune : elles sont toutes vraies"
+   ],
+   "bonne": 5,
+   "fin_fixe": 1,
+   "explication": "Ce sont les cinq raisons du cours, aucune n'est fausse. La cinquième passe facilement inaperçue : faire émerger les hypothèses de la clinique, au lieu de coller la théorie à sa pratique.",
+   "difficulte": 2,
+   "source": "BDQ août 2026, QCM 13 ; Introduction dias 41-45",
+   "refs": [
+    "TRV-C05-R02"
+   ],
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q011",
+   "notion": "TRV-C05-N14",
+   "type": "qcm",
+   "enonce": "Selon Lambert et Barley (2002), qu'est-ce qui explique la plus grande part de la réussite d'une thérapie ?",
+   "choix": [
+    "Les facteurs communs",
+    "Les facteurs extra-thérapeutiques",
+    "Les attentes du patient",
+    "Les techniques spécifiques d'une approche",
+    "Aucune de ces réponses n'est correcte"
+   ],
+   "bonne": 1,
+   "fin_fixe": 1,
+   "explication": "Facteurs extra-thérapeutiques : 40 %. Piège : les facteurs communs (30 %) ne viennent qu'en deuxième, mais ils sont la première part de ce que la thérapie apporte. Attentes et techniques spécifiques : 15 % chacune. À l'examen, les attentes étaient appelées « effet placebo ».",
+   "difficulte": 2,
+   "source": "BDQ août 2026, QCM 43 ; Modèles d'intégration dia 12",
+   "refs": [
+    "TRV-C05-R03"
+   ],
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q012",
+   "notion": "TRV-C05-N26",
+   "type": "flash",
+   "enonce": "Cite deux avantages et un inconvénient de l'intégration de techniques ou de théories.",
+   "reponse": "Avantages : sur mesure pour le patient, plus de techniques disponibles, attention aux processus plutôt qu'aux symptômes, vision holistique… Inconvénients : déroutant, perte de profondeur, choix plus complexes, plus de formation.",
+   "explication": "Autres avantages : de nombreux troubles et demandes, remise en question du psychologue, discussion avec d'autres professionnels. Autre inconvénient : on est surtout entraîné à un seul modèle.",
+   "difficulte": 1,
+   "source": "BDQ janvier 2026, question ouverte 2 ; Modèles d'intégration dia 42",
+   "origine": "examen"
+  },
+  {
+   "id": "TRV-C05-Q013",
+   "notion": "TRV-C05-N14",
+   "type": "flash",
+   "enonce": "Quels sont les quatre ingrédients de la réussite d'une thérapie, et leur part (Lambert et Barley, 2002) ?",
+   "reponse": "Facteurs extra-thérapeutiques 40 %, facteurs communs (techniques non spécifiques) 30 %, techniques spécifiques 15 %, attentes du patient 15 %.",
+   "explication": "Les facteurs communs comptent deux fois plus que les techniques spécifiques.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dia 12",
+   "refs": [
+    "TRV-C05-R03"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q014",
+   "notion": "TRV-C05-N10",
+   "type": "flash",
+   "enonce": "Quels sont les quatre facteurs communs qui expliquent l'efficacité d'une thérapie ?",
+   "reponse": "La qualité de l'alliance thérapeutique, et trois attitudes du thérapeute : empathie, considération positive inconditionnelle, congruence.",
+   "explication": "Le cours les présente comme les conditions nécessaires et suffisantes pour le changement du patient. L'article cité (Jaeken et al., 2015, p. 240) met l'alliance à part : à l'examen, garde la version du cours.",
+   "difficulte": 1,
+   "source": "Modèles d'intégration dia 10",
+   "refs": [
+    "TRV-C05-R04"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q015",
+   "notion": "TRV-C05-N11",
+   "type": "flash",
+   "enonce": "Que propose le modèle des facteurs communs, et sur quels deux constats se base-t-il ?",
+   "reponse": "Se centrer sur les facteurs communs pour les optimiser. Constats : l'efficacité des thérapies est assez constante ; les facteurs communs comptent plus que les techniques spécifiques.",
+   "explication": "C'est un constat plus qu'un modèle en soi : il donne un argument en faveur de l'intégration.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dia 11",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q016",
+   "notion": "TRV-C05-N11",
+   "type": "qcm",
+   "enonce": "Lequel est, d'après le cours, un constat plutôt qu'un modèle d'intégration en soi ?",
+   "choix": [
+    "L'intégration assimilative",
+    "L'éclectisme technique",
+    "Les facteurs communs",
+    "L'intégration théorique"
+   ],
+   "bonne": 2,
+   "explication": "La dia 15 l'écrit sur le schéma des facteurs communs. Ils ont lancé l'idée d'intégrer et en restent un argument. Les trois autres sont des modèles d'intégration.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dias 14-15",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q017",
+   "notion": "TRV-C05-N20",
+   "type": "flash",
+   "enonce": "Quelle est la différence entre intégration théorique et intégration assimilative ?",
+   "reponse": "Théorique : plusieurs théories forment une méta-théorie nouvelle. Assimilative : une théorie principale reste la base et accueille peu à peu des éléments d'ailleurs.",
+   "explication": "Pour trancher une vignette : y a-t-il une orientation principale annoncée ? Si oui, assimilative.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dias 17-20",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q018",
+   "notion": "TRV-C05-N20",
+   "type": "flash",
+   "enonce": "Quelle est la différence entre éclectisme technique et pluralisme ?",
+   "reponse": "L'éclectisme combine des techniques efficaces pour intervenir. Le pluralisme utilise des théories, côte à côte, pour comprendre.",
+   "explication": "Point commun : aucun des deux ne crée de cadre commun. Le cours cite le pluralisme pour la compréhension du cas et l'éclectisme pour l'intervention.",
+   "difficulte": 3,
+   "source": "Modèles d'intégration dias 21-24 et 26",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q019",
+   "notion": "TRV-C05-N16",
+   "type": "flash",
+   "enonce": "Quels sont les deux points d'attention de l'intégration théorique ?",
+   "reponse": "Les fondements épistémologiques des approches sont parfois incompatibles ; se focaliser sur l'assemblage peut réduire l'attention à la clinique et la curiosité pour d'autres approches.",
+   "explication": "Le thérapeute risque de s'occuper de sa théorie plutôt que de ses incompréhensions cliniques.",
+   "difficulte": 3,
+   "source": "Modèles d'intégration dia 17",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q020",
+   "notion": "TRV-C05-N18",
+   "type": "flash",
+   "enonce": "Quels sont les deux points d'attention de l'éclectisme technique ?",
+   "reponse": "Il peut faire croire que l'outil seul suffit ; une réflexion sur les enjeux des symptômes (présence, persistance, disparition soudaine) reste nécessaire.",
+   "explication": "Ces limites étaient demandées à l'examen de janvier 2025.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dia 21",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q021",
+   "notion": "TRV-C05-N17",
+   "type": "qcm",
+   "enonce": "Quel point d'attention concerne l'intégration assimilative ?",
+   "choix": [
+    "Les fondements épistémologiques des théories sont parfois incompatibles",
+    "Le contexte et les croyances préexistantes influencent le sens des techniques importées",
+    "L'outil seul peut sembler suffire face à une problématique complexe",
+    "Une multiplicité de modèles d'explication est maintenue",
+    "Il faut tenir compte en parallèle des facteurs spécifiques"
+   ],
+   "bonne": 1,
+   "explication": "Dans l'ordre, les autres concernent l'intégration théorique, l'éclectisme technique, le pluralisme et les facteurs communs.",
+   "difficulte": 3,
+   "source": "Modèles d'intégration dias 13, 17, 19, 21 et 23",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q022",
+   "notion": "TRV-C05-N24",
+   "type": "qcm",
+   "enonce": "Quelle association entre un exemple du cours et un modèle est fausse ?",
+   "choix": [
+    "Le groupe « Mon stress et moi » : éclectisme technique",
+    "Le modèle trans-théorique du changement : intégration théorique",
+    "Mme H, suivie en TCC avec un schéma tiré de Watzlawick : pluralisme",
+    "Mme V (SORC, défusion, génogramme) : éclectisme technique",
+    "Le cours de psychopathologie : pluralisme"
+   ],
+   "bonne": 2,
+   "explication": "Mme H relève de l'intégration assimilative : la TCC est la théorie d'accueil. Dans le pluralisme, aucune théorie n'est principale. Mme V a un outil systémique elle aussi, mais ses techniques sont mises côte à côte.",
+   "difficulte": 3,
+   "source": "Modèles d'intégration dias 28-39",
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q023",
+   "notion": "TRV-C05-N19",
+   "type": "qcm",
+   "enonce": "Devant un cas complexe, une psychologue émet une hypothèse systémique, une hypothèse liée au trauma et une hypothèse développementale. Elle les garde toutes, sans chercher à les réunir. Quel modèle ?",
+   "choix": [
+    "L'intégration théorique",
+    "L'intégration assimilative",
+    "L'éclectisme technique",
+    "Le pluralisme",
+    "Aucune de ces réponses n'est correcte"
+   ],
+   "bonne": 3,
+   "fin_fixe": 1,
+   "explication": "Des théories utilisées sans les concilier : c'est le pluralisme. L'intégration théorique les fusionnerait ; l'éclectisme technique porterait sur des techniques.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dias 23-26",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q024",
+   "notion": "TRV-C05-N21",
+   "type": "flash",
+   "enonce": "Quelle est la différence entre intégration pré-clinique et intégration en situation clinique ?",
+   "reponse": "Pré-clinique : modèles transmis pendant la formation. En situation clinique : plusieurs hypothèses pour comprendre le cas, puis des outils pour intervenir.",
+   "explication": "Il y a des allers-retours entre les deux.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dia 26 ; séance du 18 décembre dia 2",
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q025",
+   "notion": "TRV-C05-N21",
+   "type": "qcm",
+   "enonce": "Qu'est-ce qui relève de l'intégration en situation clinique ?",
+   "choix": [
+    "Un programme de formation centré sur une pathologie précise",
+    "Les modèles transmis au thérapeute pendant ses études",
+    "Émettre plusieurs hypothèses, de champs théoriques différents, sur un patient",
+    "Une matière vue en silo, approche par approche"
+   ],
+   "bonne": 2,
+   "explication": "Comprendre et évaluer le cas avec plusieurs hypothèses, puis intervenir : c'est la situation clinique. Les trois autres relèvent de l'intégration pré-clinique.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dias 26 et 40",
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q026",
+   "notion": "TRV-C05-N01",
+   "type": "flash",
+   "enonce": "Qu'est-ce que l'intégration en psychothérapie, et quel est son objectif ?",
+   "reponse": "Assembler des éléments théoriques ou pratiques en un tout original et pragmatique, pour dépasser une seule pratique quand elle ne suffit pas à atteindre le but.",
+   "explication": "Pour Stricker (1994) : voir au-delà des limites de chaque approche et apprendre d'autres perspectives.",
+   "difficulte": 1,
+   "source": "Introduction dia 39",
+   "refs": [
+    "TRV-C05-R02",
+    "TRV-C05-R12"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q027",
+   "notion": "TRV-C05-N03",
+   "type": "flash",
+   "enonce": "Cite les cinq raisons d'intégrer différentes pratiques.",
+   "reponse": "Principes généraux ; raisons personnelles, logiques ou éthiques ; efficacité thérapeutique ; mieux comprendre la rencontre ; interroger la pratique.",
+   "explication": "La séance sur les modèles d'intégration y ajoute l'humilité du thérapeute et sa curiosité pour les autres approches.",
+   "difficulte": 2,
+   "source": "Introduction dias 41-45",
+   "refs": [
+    "TRV-C05-R02"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q028",
+   "notion": "TRV-C05-N02",
+   "type": "flash",
+   "enonce": "Quels constats favorisent une approche transversale ?",
+   "reponse": "Pluralité des approches ; aucune thérapie supérieure et des facteurs communs ; thérapeutes éclectiques ; patients demandeurs d'information ; cas variés et complexes.",
+   "explication": "Un seul type de prise en charge ne fonctionne pas pour tous les patients (Petot, 2002).",
+   "difficulte": 3,
+   "source": "Introduction dia 40",
+   "refs": [
+    "TRV-C05-R06",
+    "TRV-C05-R10",
+    "TRV-C05-R11",
+    "TRV-C05-R13"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q029",
+   "notion": "TRV-C05-N13",
+   "type": "flash",
+   "enonce": "Quels accords théoriques sont communs à toutes les psychothérapies ?",
+   "reponse": "L'attention à la demande (motivations et attentes), l'attention à l'utilité du symptôme, et l'augmentation de la conscience du sujet.",
+   "explication": "Point d'attention : tenir compte en parallèle des facteurs spécifiques, par exemple avec la personne âgée. La dia cite Jaeken et al. (2015), mais ces idées viennent de Bachelart (2017).",
+   "difficulte": 3,
+   "source": "Modèles d'intégration dia 13",
+   "refs": [
+    "TRV-C05-R16"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q030",
+   "notion": "TRV-C05-N04",
+   "type": "flash",
+   "enonce": "Comment chaque courant augmente-t-il la conscience du patient (psychodynamique, centré sur la personne, TCC) ?",
+   "reponse": "Psychodynamique : confrontation, clarification, interprétation. Centré sur la personne : reflet. TCC : auto-observation.",
+   "explication": "Un même principe général, réalisé par des moyens différents : c'est la première raison d'intégrer.",
+   "difficulte": 3,
+   "source": "Introduction dia 41",
+   "refs": [
+    "TRV-C05-R02"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q031",
+   "notion": "TRV-C05-N15",
+   "type": "qcm",
+   "enonce": "Lequel n'est pas un concept clé des psychothérapies humanistes ?",
+   "choix": [
+    "La réalité subjective prime sur la conceptualisation objective",
+    "L'individu est libre et responsable de ses choix",
+    "L'être humain est un tout, compris dans sa relation à son environnement",
+    "Le patient est l'expert de sa réalité",
+    "Le traitement suit un manuel précis, identique pour tous",
+    "La relation thérapeutique est le terreau du changement"
+   ],
+   "bonne": 4,
+   "explication": "L'approche est individualisée et peu « manuélisée ». Les autres propositions reprennent l'approche phénoménologique, l'autodétermination, la vision holistique, la centration sur le patient et la place de la relation.",
+   "difficulte": 1,
+   "source": "Modèles d'intégration dia 16",
+   "refs": [
+    "TRV-C05-R09"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q032",
+   "notion": "TRV-C05-N07",
+   "type": "qcm",
+   "enonce": "En Belgique (2005), la majorité des thérapeutes interrogés s'identifiaient en premier lieu comme intégratifs.",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bonne": 1,
+   "explication": "Faux : 93,9 % ne s'identifiaient pas en premier lieu comme intégratifs, même si 43,1 % étaient favorables à l'intégration. Aux USA, en 1980, 55 à 58 % se disaient éclectiques. En Belgique, le courant systémique est le plus souvent ajouté au courant principal.",
+   "difficulte": 1,
+   "source": "Modèles d'intégration dia 4",
+   "refs": [
+    "TRV-C05-R05",
+    "TRV-C05-R06"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "TRV-C05-Q033",
+   "notion": "TRV-C05-N24",
+   "type": "flash",
+   "enonce": "Mme V (image du corps) reçoit un schéma SORC, de l'imagerie mentale, de la défusion, de la cohérence cardiaque et un génogramme. Quel modèle, et pourquoi ?",
+   "reponse": "Éclectisme technique : des techniques de différentes approches sont combinées pour comprendre l'origine de la souffrance et gérer les symptômes, sans cadre théorique commun.",
+   "explication": "La synthèse d'Amel (an dernier) disait « psychothérapie empiriquement fondée » ; le cours de cette année dit éclectisme technique. Différence avec Mme H : aucune orientation principale n'est annoncée.",
+   "difficulte": 2,
+   "source": "Modèles d'intégration dias 36-37",
+   "refs": [
+    "TRV-C05-R01"
+   ],
+   "origine": "generee"
+  }
+ ]
+}
