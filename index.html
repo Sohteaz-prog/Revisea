@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2m">
+<html lang="fr" data-version="1.0-e2n">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -540,6 +540,14 @@ p { margin: 0; }
 /* ---------- E1-A · Accueil ---------- */
 .ecran-accueil { gap: 18px; }
 .accueil-corps { display: flex; flex-direction: column; gap: 18px; }
+/* 1.0-e2n (essai du 21 déc.) : l'entête (Réglages) reste en haut et S'entraîner · Étudier restent en
+   bas ; seul le milieu défile, et seulement s'il dépasse (plusieurs approches plus tard). */
+.ecran-accueil { height: 100dvh; min-height: 0; overflow: hidden; }
+.ecran-accueil > * { flex: none; }
+.ecran-accueil > .accueil-corps {
+  flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  margin: -4px calc(-1 * var(--marge-ecran)); padding: 4px var(--marge-ecran);
+}
 .accueil-compte { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
 .accueil-compte > .petit-2 { padding-bottom: 6px; text-align: right; }
 .accueil-compte-g { display: flex; flex-direction: column; gap: 2px; }
@@ -850,6 +858,15 @@ p { margin: 0; }
    rangée, image du cours) ; lien « Schémas » à côté de « Toutes les notions ».
    ===================================================================================== */
 .liens-etudier { display: flex; flex-wrap: wrap; column-gap: 20px; }
+/* 1.0-e2n · piste B (canevas « accès Notions et Schémas ») : deux tuiles sous la recherche du cours */
+.tuiles-etudier { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tuile-etudier {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: 104px; padding: 14px;
+  background: var(--surface); border: 1px solid var(--trait); border-radius: var(--r-bloc); color: var(--texte); text-align: left;
+}
+.tuile-etudier-nom { font-size: 17px; line-height: 22px; font-weight: 700; }
+.resultat-cours { text-align: left; }
+.resultat-cours .rangee-nom { display: flex; flex-direction: column; gap: 3px; }
 .rangee-schema { text-align: left; gap: 10px; }
 .rangee-schema .rangee-nom { display: flex; flex-direction: column; gap: 2px; }
 .rangee-schema > svg { flex: none; color: var(--texte-2); }
@@ -954,7 +971,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2m";
+  var VERSION = "1.0-e2n";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -1143,6 +1160,8 @@ p { margin: 0; }
     chevronBas: [["path", { d: "M6 9l6 6 6-6" }]],
     loupe: [["circle", { cx: 11, cy: 11, r: 7 }], ["path", { d: "M20 20l-4-4" }]],
     chevronDroite: [["path", { d: "M9 6l6 6-6 6" }]],
+    liste: [["path", { d: "M8 6h12M8 12h12M8 18h12" }], ["circle", { cx: 4, cy: 6, r: 1 }], ["circle", { cx: 4, cy: 12, r: 1 }], ["circle", { cx: 4, cy: 18, r: 1 }]],
+    schema: [["rect", { x: 3, y: 4, width: 7, height: 6, rx: 1.5 }], ["rect", { x: 14, y: 14, width: 7, height: 6, rx: 1.5 }], ["path", { d: "M10 7h4a3 3 0 0 1 3 3v4" }]],
     document: [["path", { d: "M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" }], ["path", { d: "M14 3v5h5M9 13h6M9 17h6" }]],
     reglages: [
       ["circle", { cx: 12, cy: 12, r: 3 }],
@@ -1970,9 +1989,57 @@ p { margin: 0; }
     return res;
   }
 
+  // src/logique/notions.js
+  function normaliser(texte3) {
+    return String(texte3 ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/\s+/g, " ").trim();
+  }
+  var numero3 = (id) => Number((/-N(\d+)$/.exec(String(id)) || [])[1] || 0);
+  var liste = (v) => Array.isArray(v) ? v : v ? [v] : [];
+  function listeNotions(chapitres2, lire2) {
+    const res = [];
+    for (const c of chapitres2 || []) {
+      const f = lire2(c.chapitre);
+      const ns = (f && f.notions || []).slice().sort((a, b) => numero3(a.id) - numero3(b.id));
+      for (const n of ns) {
+        res.push({
+          id: n.id,
+          titre: n.titre,
+          approche: c.approche,
+          chapitre: c.chapitre,
+          titreChapitre: c.titre,
+          cle: normaliser([n.titre, n.definition, n.idee_cle, ...liste(n.auteurs)].join(" \n "))
+        });
+      }
+    }
+    return res;
+  }
+  function chercherNotions(notions, requete) {
+    const q = normaliser(requete);
+    if (!q) return notions.slice();
+    const mots = q.split(" ");
+    return notions.filter((n) => mots.every((m) => n.cle.includes(m)));
+  }
+  function grouperNotions(notions) {
+    const groupes = [];
+    for (const n of notions) {
+      let g = groupes.find((x) => x.approche === n.approche);
+      if (!g) {
+        g = { approche: n.approche, chapitres: [] };
+        groupes.push(g);
+      }
+      let c = g.chapitres.find((x) => x.chapitre === n.chapitre);
+      if (!c) {
+        c = { chapitre: n.chapitre, titre: n.titreChapitre, notions: [] };
+        g.chapitres.push(c);
+      }
+      c.notions.push(n);
+    }
+    return groupes;
+  }
+
   // src/logique/schemas.js
   var texte2 = (v) => typeof v === "string" && v.trim().length > 0;
-  var numero3 = (id) => Number((/-S(\d+)$/.exec(String(id)) || [])[1] || 0);
+  var numero4 = (id) => Number((/-S(\d+)$/.exec(String(id)) || [])[1] || 0);
   var estFichierSchemas = (o) => Boolean(o && typeof o === "object" && Array.isArray(o.schemas) && !Array.isArray(o.questions));
   function verifierSchemas(o, { nomFichier } = {}) {
     const erreurs = [];
@@ -2015,16 +2082,16 @@ p { margin: 0; }
     }
     return [...noms];
   }
-  function grouperSchemas(fichiers, chapitres2, approchesVisibles = CODES) {
+  function grouperSchemas(fichiers, chapitres2, approchesVisibles2 = CODES) {
     const titres = new Map((chapitres2 || []).map((c) => [c.chapitre, c.titre]));
     const ordreChap = new Map((chapitres2 || []).map((c, i) => [c.chapitre, i]));
     const res = [];
     for (const code of CODES) {
-      if (!approchesVisibles.includes(code)) continue;
+      if (!approchesVisibles2.includes(code)) continue;
       const f = fichiers.find((x) => x.approche === code);
       if (!f || !f.schemas.length) continue;
       const groupes = /* @__PURE__ */ new Map();
-      for (const s of f.schemas.slice().sort((a, b) => numero3(a.id) - numero3(b.id))) {
+      for (const s of f.schemas.slice().sort((a, b) => numero4(a.id) - numero4(b.id))) {
         const cle = s.chapitre && titres.has(s.chapitre) ? s.chapitre : "";
         if (!groupes.has(cle)) groupes.set(cle, []);
         groupes.get(cle).push(s);
@@ -2033,6 +2100,16 @@ p { margin: 0; }
       res.push({ approche: code, chapitres: ch });
     }
     return res;
+  }
+  function filtrerSchemas(fichiers, requete) {
+    const q = normaliser(requete);
+    if (!q) return fichiers;
+    const mots = q.split(" ");
+    const trouve = (s) => {
+      const cle = normaliser([s.titre, s.auteurs, s.explication].join(" \n "));
+      return mots.every((m) => cle.includes(m));
+    };
+    return fichiers.map((f) => ({ ...f, schemas: (f.schemas || []).filter(trouve) }));
   }
 
   // src/app/donnees.js
@@ -5485,7 +5562,7 @@ p { margin: 0; }
   };
 
   // src/ecrans/notion.js
-  var liste = (v) => Array.isArray(v) ? v : v ? [v] : [];
+  var liste2 = (v) => Array.isArray(v) ? v : v ? [v] : [];
   var ecranNotion = {
     creer({ id } = {}) {
       const trouve = notion(id);
@@ -5516,11 +5593,11 @@ p { margin: 0; }
       majEtat();
       const rubriques = [
         ["Idée clé", n.idee_cle],
-        ["Auteurs", liste(n.auteurs).join(" · ")],
+        ["Auteurs", liste2(n.auteurs).join(" · ")],
         ["Exemple", n.exemple],
-        ["Pièges", liste(n.pieges)]
+        ["Pièges", liste2(n.pieges)]
       ].filter(([, v]) => Array.isArray(v) ? v.length : v);
-      const liees = liste(n.liens).map((lid) => {
+      const liees = liste2(n.liens).map((lid) => {
         const l = notion(lid);
         const code = String(lid).split("-")[0];
         return el("button", {
@@ -5531,7 +5608,7 @@ p { margin: 0; }
           onclick: () => l && ouvrir2("notion", { id: lid })
         }, l ? l.notion.titre : `${lid} (pas encore chargée)`);
       });
-      const section = (c.cours || []).findIndex((s) => liste(s.notions).includes(n.id));
+      const section = (c.cours || []).findIndex((s) => liste2(s.notions).includes(n.id));
       const noeud = el(
         "main",
         { class: `ecran ecran-notion app-${c.approche}` },
@@ -5551,7 +5628,7 @@ p { margin: 0; }
           Array.isArray(v) ? el("ul", null, v.map((x) => el("li", null, x))) : el("p", null, v)
         ))) : null,
         liees.length ? el("div", { class: "pile-petite" }, rubrique("Notions liées"), el("div", { class: "puces" }, liees)) : null,
-        liste(n.sources).length ? el("p", { class: "petit-2" }, `Sources : ${liste(n.sources).join(" · ")}`) : null,
+        liste2(n.sources).length ? el("p", { class: "petit-2" }, `Sources : ${liste2(n.sources).join(" · ")}`) : null,
         blocArticles(referencesDe(c, n.refs)),
         el("button", {
           type: "button",
@@ -5746,7 +5823,82 @@ p { margin: 0; }
     return el("div", { class: "texte-cours" }, lireMarkdown(texte3).map(bloc));
   }
 
+  // src/logique/recherche-cours.js
+  function texteBrut(md) {
+    return String(md ?? "").split("\n").filter((l) => !RE_LIGNE_IMAGE.test(l)).map((l) => l.replace(/^\s*(#{1,6}|>|[-*+]|\d+[.)])\s+/, "").replace(/^\s*\|?\s*:?-{2,}.*$/, "").replace(/\|/g, " ").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/(\*\*|__|\*|`)/g, "")).join(" ").replace(/\s+/g, " ").trim();
+  }
+  function sectionsCours(chapitres2, lire2) {
+    const res = [];
+    for (const c of chapitres2 || []) {
+      const f = lire2(c.chapitre);
+      (f && f.cours || []).forEach((s, i) => {
+        const texte3 = texteBrut(s.texte);
+        res.push({
+          chapitre: c.chapitre,
+          approche: c.approche,
+          titreChapitre: c.titre,
+          section: i,
+          titre: s.titre || `Section ${i + 1}`,
+          texte: texte3,
+          cle: normaliser(`${s.titre || ""} 
+ ${texte3}`)
+        });
+      });
+    }
+    return res;
+  }
+  function chercherCours(sections, requete) {
+    const q = normaliser(requete);
+    if (!q) return [];
+    const mots = q.split(" ");
+    return sections.filter((s) => mots.every((m) => s.cle.includes(m)));
+  }
+  function position(texte3, mot) {
+    let norme = "";
+    const origine = [];
+    for (let i = 0; i < texte3.length; i++) {
+      const n = normaliser(texte3[i]) || (texte3[i] === " " ? " " : "");
+      for (let k = 0; k < n.length; k++) origine.push(i);
+      norme += n;
+    }
+    const p = norme.indexOf(mot);
+    return p < 0 ? -1 : origine[p];
+  }
+  function extrait(texte3, requete, longueur = 140) {
+    const mots = normaliser(requete).split(" ").filter(Boolean);
+    let p = -1;
+    for (const m of mots) {
+      p = position(texte3, m);
+      if (p >= 0) break;
+    }
+    if (texte3.length <= longueur) return texte3;
+    let debut = p < 0 ? 0 : Math.max(0, p - Math.floor(longueur / 3));
+    if (debut > 0) {
+      const espace = texte3.indexOf(" ", debut);
+      if (espace >= 0 && espace < p) debut = espace + 1;
+    }
+    let fin = Math.min(texte3.length, debut + longueur);
+    if (fin < texte3.length) {
+      const espace = texte3.lastIndexOf(" ", fin);
+      if (espace > debut) fin = espace;
+    }
+    return `${debut > 0 ? "…" : ""}${texte3.slice(debut, fin)}${fin < texte3.length ? "…" : ""}`;
+  }
+  function grouperParChapitre(sections) {
+    const res = [];
+    for (const s of sections) {
+      let g = res.find((x) => x.chapitre === s.chapitre);
+      if (!g) {
+        g = { chapitre: s.chapitre, approche: s.approche, titre: s.titreChapitre, sections: [] };
+        res.push(g);
+      }
+      g.sections.push(s);
+    }
+    return res;
+  }
+
   // src/ecrans/etudier.js
+  var approchesVisibles = () => CODES.filter((c) => c !== "EXE" || reglage("contenuExemple"));
   var lues = (code, n) => {
     const l = (lireLecture().lues[code] || []).filter((i) => i < n).length;
     if (!n) return "pas de texte";
@@ -5757,36 +5909,105 @@ p { margin: 0; }
     creer() {
       const zone = el("div", { class: "pile-blocs" });
       let ouverte = null;
+      let sections = null;
+      const champ = el("input", {
+        type: "search",
+        class: "champ-recherche-saisie",
+        placeholder: "Rechercher dans le cours",
+        "aria-label": "Rechercher dans le cours",
+        autocomplete: "off",
+        autocapitalize: "off",
+        spellcheck: "false",
+        enterkeyhint: "search",
+        "data-test": "recherche-cours",
+        oninput: () => rendre(),
+        onkeydown: (ev) => {
+          if (ev.key === "Enter") champ.blur();
+        }
+      });
+      const effacer = el("button", {
+        type: "button",
+        class: "btn-icone champ-recherche-effacer",
+        "aria-label": "Effacer la recherche",
+        hidden: true,
+        onclick: () => {
+          champ.value = "";
+          rendre();
+          champ.focus();
+        }
+      }, icone("croix", 18, 2.2));
+      const barre = el("div", { class: "champ-recherche" }, el("span", { class: "champ-recherche-icone" }, icone("loupe", 18, 2)), champ, effacer);
+      const tuile = (test, ic, nom, sous, ecran) => el(
+        "button",
+        { type: "button", class: "tuile-etudier", "data-test": test, onclick: () => ouvrir2(ecran) },
+        icone(ic, 24, 1.9),
+        el("span", { class: "tuile-etudier-nom" }, nom),
+        el("span", { class: "petit-2" }, sous)
+      );
+      function resultats(chapitres2, requete) {
+        if (!sections) sections = sectionsCours(chapitres2, chapitre);
+        const trouvees = chercherCours(sections, requete);
+        const n = trouvees.length;
+        if (!n) {
+          return [el(
+            "section",
+            { class: "bloc", "data-test": "aucun-resultat-cours" },
+            el("p", { class: "libelle" }, "Rien trouvé dans le cours"),
+            el("p", { class: "discret" }, "Essaie un autre mot. Pour une définition, la recherche des Notions peut aussi aider.")
+          )];
+        }
+        const parApproche = [];
+        for (const g of grouperParChapitre(trouvees)) {
+          let a = parApproche.find((x) => x.approche === g.approche);
+          if (!a) {
+            a = { approche: g.approche, chapitres: [] };
+            parApproche.push(a);
+          }
+          a.chapitres.push(g);
+        }
+        return [
+          el("p", { class: "petit-2", "data-test": "compte-cours", "aria-live": "polite" }, `${n} section${n > 1 ? "s" : ""} trouvée${n > 1 ? "s" : ""}`),
+          ...parApproche.map((a) => el(
+            "section",
+            { class: `bloc-notions app-${a.approche}`, "data-approche": a.approche },
+            el("div", { class: "bloc-notions-tete" }, point(a.approche), el("b", null, a.approche), el("span", { class: "discret" }, nomApproche(a.approche))),
+            a.chapitres.map((c) => el(
+              "div",
+              { class: "bloc-notions-chapitre", "data-chapitre": c.chapitre },
+              el(
+                "p",
+                { class: "notions-chapitre-titre" },
+                el("span", { class: "notions-chapitre-code" }, codeCourt(c.chapitre)),
+                el("span", { class: "notions-chapitre-nom" }, c.titre),
+                el("span", { class: "notions-chapitre-nombre" }, `${c.sections.length} section${c.sections.length > 1 ? "s" : ""}`)
+              ),
+              c.sections.map((s) => el("button", {
+                type: "button",
+                class: "rangee resultat-cours",
+                "data-section": `${s.chapitre}-${s.section}`,
+                onclick: () => ouvrir2("lecture", { chapitre: s.chapitre, section: s.section })
+              }, el("span", { class: "rangee-nom" }, s.titre, el("span", { class: "rangee-sous" }, extrait(s.texte, requete)))))
+            ))
+          ))
+        ];
+      }
       function rendre() {
         const { chapitres: chapitres2 } = index();
+        const requete = champ.value;
+        effacer.hidden = !requete;
+        if (requete.trim()) {
+          remplir(zone, ...resultats(chapitres2, requete));
+          return;
+        }
         const lecture2 = lireLecture();
         const morceaux = [];
+        const nbNotions = listeNotions(chapitres2, chapitre).length;
+        const nbSchemas = grouperSchemas(fichiersSchemas(), chapitres2, approchesVisibles()).reduce((t, g) => t + g.chapitres.reduce((u, c) => u + c.schemas.length, 0), 0);
         morceaux.push(el(
           "div",
-          { class: "acces-notions" },
-          el("button", {
-            type: "button",
-            class: "champ-recherche champ-recherche-acces",
-            "data-test": "acces-recherche",
-            onclick: () => ouvrir2("notions", { focus: true })
-          }, el("span", { class: "champ-recherche-icone" }, icone("loupe", 18, 2)), el("span", { class: "champ-recherche-saisie discret" }, "Rechercher une notion")),
-          el(
-            "div",
-            { class: "liens-etudier" },
-            el(
-              "button",
-              { type: "button", class: "lien-notions", "data-test": "toutes-les-notions", onclick: () => ouvrir2("notions") },
-              "Toutes les notions",
-              icone("chevronDroite", 16, 2)
-            ),
-            // D96 : E11 · Schémas
-            el(
-              "button",
-              { type: "button", class: "lien-notions", "data-test": "schemas", onclick: () => ouvrir2("schemas") },
-              "Schémas",
-              icone("chevronDroite", 16, 2)
-            )
-          )
+          { class: "tuiles-etudier" },
+          tuile("toutes-les-notions", "liste", "Notions", nbNotions ? `${nbNotions} notion${nbNotions > 1 ? "s" : ""}` : "Pas encore", "notions"),
+          tuile("schemas", "schema", "Schémas", nbSchemas ? `${nbSchemas} schéma${nbSchemas > 1 ? "s" : ""}` : "Pas encore", "schemas")
         ));
         const d = lecture2.derniere;
         const cd = d && chapitres2.some((c) => c.chapitre === d.chapitre) ? chapitre(d.chapitre) : null;
@@ -5811,7 +6032,7 @@ p { margin: 0; }
         }
         const ordre = [...APPROCHES, APPROCHE_TEST].filter((a) => chapitres2.some((c) => c.approche === a));
         if (!ordre.length) {
-          remplir(zone, el("p", { class: "discret" }, "Aucun chapitre chargé pour l’instant (Réglages > Contenu)."));
+          remplir(zone, ...morceaux, el("p", { class: "discret" }, "Aucun chapitre chargé pour l’instant (Réglages > Contenu)."));
           return;
         }
         if (!ouverte) ouverte = cd && cd.approche || ordre[0];
@@ -5850,9 +6071,12 @@ p { margin: 0; }
       }
       rendre();
       const arret = surDonnees((q) => {
-        if (q !== "annonce") rendre();
+        if (q !== "annonce") {
+          sections = null;
+          rendre();
+        }
       });
-      return { noeud: el("main", { class: "ecran" }, enteteRetour("Étudier"), zone), quandAffiche: rendre, quandQuitte: arret };
+      return { noeud: el("main", { class: "ecran" }, enteteRetour("Étudier"), barre, zone), quandAffiche: rendre, quandQuitte: arret };
     }
   };
   var ecranLecture = {
@@ -6065,54 +6289,6 @@ p { margin: 0; }
     }
   };
 
-  // src/logique/notions.js
-  function normaliser(texte3) {
-    return String(texte3 ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘`´]/g, "'").replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/\s+/g, " ").trim();
-  }
-  var numero4 = (id) => Number((/-N(\d+)$/.exec(String(id)) || [])[1] || 0);
-  var liste2 = (v) => Array.isArray(v) ? v : v ? [v] : [];
-  function listeNotions(chapitres2, lire2) {
-    const res = [];
-    for (const c of chapitres2 || []) {
-      const f = lire2(c.chapitre);
-      const ns = (f && f.notions || []).slice().sort((a, b) => numero4(a.id) - numero4(b.id));
-      for (const n of ns) {
-        res.push({
-          id: n.id,
-          titre: n.titre,
-          approche: c.approche,
-          chapitre: c.chapitre,
-          titreChapitre: c.titre,
-          cle: normaliser([n.titre, n.definition, n.idee_cle, ...liste2(n.auteurs)].join(" \n "))
-        });
-      }
-    }
-    return res;
-  }
-  function chercherNotions(notions, requete) {
-    const q = normaliser(requete);
-    if (!q) return notions.slice();
-    const mots = q.split(" ");
-    return notions.filter((n) => mots.every((m) => n.cle.includes(m)));
-  }
-  function grouperNotions(notions) {
-    const groupes = [];
-    for (const n of notions) {
-      let g = groupes.find((x) => x.approche === n.approche);
-      if (!g) {
-        g = { approche: n.approche, chapitres: [] };
-        groupes.push(g);
-      }
-      let c = g.chapitres.find((x) => x.chapitre === n.chapitre);
-      if (!c) {
-        c = { chapitre: n.chapitre, titre: n.titreChapitre, notions: [] };
-        g.chapitres.push(c);
-      }
-      c.notions.push(n);
-    }
-    return groupes;
-  }
-
   // src/ecrans/notions.js
   var pluriel2 = (n) => `${n} notion${n > 1 ? "s" : ""}`;
   var ecranNotions = {
@@ -6241,12 +6417,51 @@ p { margin: 0; }
   var visibles = () => CODES.filter((c) => c !== "EXE" || reglage("contenuExemple"));
   var ecranSchemas = {
     creer() {
-      const compte = el("p", { class: "petit-2", "data-test": "compte-schemas" });
+      const compte = el("p", { class: "petit-2", "data-test": "compte-schemas", "aria-live": "polite" });
       const zone = el("div", { class: "pile-blocs", "data-test": "liste-schemas" });
+      const champ = el("input", {
+        type: "search",
+        class: "champ-recherche-saisie",
+        placeholder: "Rechercher un schéma",
+        "aria-label": "Rechercher un schéma",
+        autocomplete: "off",
+        autocapitalize: "off",
+        spellcheck: "false",
+        enterkeyhint: "search",
+        "data-test": "recherche-schemas",
+        oninput: () => rendre(),
+        onkeydown: (ev) => {
+          if (ev.key === "Enter") champ.blur();
+        }
+      });
+      const effacer = el("button", {
+        type: "button",
+        class: "btn-icone champ-recherche-effacer",
+        "aria-label": "Effacer la recherche",
+        hidden: true,
+        onclick: () => {
+          champ.value = "";
+          rendre();
+          champ.focus();
+        }
+      }, icone("croix", 18, 2.2));
+      const total = (gs) => gs.reduce((t, g) => t + g.chapitres.reduce((u, c) => u + c.schemas.length, 0), 0);
       function rendre() {
-        const groupes = grouperSchemas(fichiersSchemas(), index().chapitres, visibles());
-        const n = groupes.reduce((t, g) => t + g.chapitres.reduce((u, c) => u + c.schemas.length, 0), 0);
-        compte.textContent = n ? pluriel3(n) : "";
+        const requete = champ.value;
+        effacer.hidden = !requete;
+        const tous = total(grouperSchemas(fichiersSchemas(), index().chapitres, visibles()));
+        const groupes = grouperSchemas(filtrerSchemas(fichiersSchemas(), requete), index().chapitres, visibles());
+        const n = total(groupes);
+        compte.textContent = !tous ? "" : requete.trim() ? n ? `${pluriel3(n)} trouvé${n > 1 ? "s" : ""}` : "" : pluriel3(n);
+        if (tous && !n) {
+          remplir(zone, el(
+            "section",
+            { class: "bloc", "data-test": "aucun-schema-trouve" },
+            el("p", { class: "libelle" }, "Aucun schéma trouvé"),
+            el("p", { class: "discret" }, "Essaie un autre mot ou le nom d’un auteur.")
+          ));
+          return;
+        }
         if (!n) {
           remplir(zone, el(
             "section",
@@ -6295,7 +6510,14 @@ p { margin: 0; }
         if (q !== "annonce") rendre();
       });
       return {
-        noeud: el("main", { class: "ecran" }, enteteRetour("Schémas"), compte, zone),
+        noeud: el(
+          "main",
+          { class: "ecran" },
+          enteteRetour("Schémas"),
+          el("div", { class: "champ-recherche" }, el("span", { class: "champ-recherche-icone" }, icone("loupe", 18, 2)), champ, effacer),
+          compte,
+          zone
+        ),
         quandAffiche: () => {
           if (premiere) {
             premiere = false;
