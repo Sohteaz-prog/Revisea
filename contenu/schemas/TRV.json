@@ -1,0 +1,551 @@
+{
+  "format": 1,
+  "approche": "TRV",
+  "mise_a_jour": "2026-12-21",
+  "schemas": [
+    {
+      "id": "TRV-S01",
+      "titre": "Modèle bio-psycho-social",
+      "auteurs": "Issu du modèle médical",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 24",
+      "image": "images/TRV-S01.svg",
+      "explication": "Trois déterminants se recoupent : **biologique**, **psychologique** et **social**. Chacun explique une **part variable** de la psychopathologie. À leur rencontre : tempérament et QI (bio + psycho), effets des drogues (bio + social), relations familiales et trauma (psycho + social). Au centre, la **santé mentale**.",
+      "notions": [
+        "TRV-C01-N20"
+      ]
+    },
+    {
+      "id": "TRV-S02",
+      "titre": "Modèle de Kinderman",
+      "auteurs": "Kinderman et Tai, 2007 ; Nef, Philippot et Verhofstadt, 2012",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 25",
+      "image": "images/TRV-S02.svg",
+      "explication": "Les **causes distales** (biologiques, sociales, circonstancielles) s'influencent, puis agissent sur les **processus psychologiques**, causes **proximales**. Ces processus, intra-individuels et interpersonnels, s'influencent en boucle. Ils mènent aux **problèmes psychologiques**, puis aux **problèmes secondaires**. L'idée clé : les causes distales n'agissent pas directement, elles **passent par les processus**, sur lesquels on peut intervenir.",
+      "notions": [
+        "TRV-C01-N01",
+        "TRV-C01-N02"
+      ]
+    },
+    {
+      "id": "TRV-S03",
+      "titre": "Palette du peintre",
+      "auteurs": "Métaphore du cours",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 28",
+      "image": "images/TRV-S03.svg",
+      "explication": "Les quatre approches sont les couleurs d'une palette. Devant un cas, on se demande **quel(s) processus sont en jeu**, et on choisit les approches utiles. Il n'est **ni possible ni nécessaire** de les mobiliser toutes à chaque fois. Le but : mieux **comprendre la personne en souffrance**.",
+      "notions": [
+        "TRV-C01-N03",
+        "TRV-C01-N21"
+      ]
+    },
+    {
+      "id": "TRV-S04",
+      "titre": "Deux axes de réalité",
+      "auteurs": "Organisation du cours",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 36",
+      "image": "images/TRV-S04.svg",
+      "explication": "Le premier axe regroupe des **façons d'appréhender** la psychopathologie : relationnelle et intégrative. Le second regroupe des **situations et contextes** : un type de problématique (psychotraumatismes) ou de population (lifespan). Les deux axes **s'enrichissent** : une approche s'illustre par des situations, et une situation s'enseigne avec une vision théorique.",
+      "notions": [
+        "TRV-C01-N04",
+        "TRV-C01-N21"
+      ]
+    },
+    {
+      "id": "TRV-S05",
+      "titre": "Distribution normale",
+      "auteurs": "Critère d'intensité",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 55",
+      "image": "images/TRV-S05.svg",
+      "explication": "Un score est jugé « clinique » quand il dépasse le **percentile 95** (**Z = 1,65**) : on ne trouve plus que 5 % des scores au-delà. Avantage : un critère fondé sur l'**observation**, sans jugement de valeur. Limite : est-ce une **population distincte**, ou des **processus habituels poussés à l'extrême** ?",
+      "notions": [
+        "TRV-C01-N09"
+      ]
+    },
+    {
+      "id": "TRV-S06",
+      "titre": "Impulsivité, composante transdiagnostique",
+      "auteurs": "Billieux et al., 2018",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 57",
+      "image": "images/TRV-S06.svg",
+      "explication": "Chaque **facette** de l'impulsivité est liée à **son processus** ; toutes passent par la **prise de décision en contexte émotionnel**. Chaque case du bas s'étend sous les facettes concernées : les quatre pour les dépendances, l'urgence seule pour la personnalité borderline. Un même processus se retrouve donc dans **plusieurs troubles** : c'est le sens de « **transdiagnostique** ».",
+      "notions": [
+        "TRV-C01-N15",
+        "TRV-C01-N10"
+      ]
+    },
+    {
+      "id": "TRV-S07",
+      "titre": "De la consommation à la dépendance",
+      "auteurs": "Kreusch et Quertemont, 2011",
+      "chapitre": "TRV-C01",
+      "dias": "Introduction, dia 59",
+      "image": "images/TRV-S07.svg",
+      "explication": "Au départ, boire est souvent **adaptatif** : se sentir à l'aise, calmer l'anxiété. Puis deux choses évoluent **en parallèle** : les **contextes** qui déclenchent la consommation s'élargissent, et les **ressources** pour la contrôler s'affaiblissent. Ensemble, elles mènent à une **accumulation de conséquences négatives**. C'est l'exemple du cours d'un processus normal qui devient pathologique.",
+      "notions": [
+        "TRV-C01-N11"
+      ]
+    },
+    {
+      "id": "TRV-S08",
+      "titre": "Cercle des stades du changement",
+      "auteurs": "Prochaska et Di Clemente, 1982",
+      "chapitre": "TRV-C02",
+      "dias": "Motivation, dia 11",
+      "image": "images/TRV-S08.svg",
+      "explication": "La **précontemplation** est hors du cercle : la personne ne voit pas de problème. Elle y entre par la **contemplation**, puis passe à la **détermination**, à l'**action** et au **maintien**. Du maintien, deux issues : la **sortie définitive** ou la **rechute**. Ici, la rechute ramène à la **contemplation** : elle fait partie du processus.",
+      "notions": [
+        "TRV-C02-N01",
+        "TRV-C02-N07",
+        "TRV-C02-N35"
+      ]
+    },
+    {
+      "id": "TRV-S09",
+      "titre": "Étapes du changement, avec les phases",
+      "auteurs": "Prochaska et Di Clemente, 1982 ; Foisy, 2011",
+      "chapitre": "TRV-C02",
+      "dias": "Modèles d'intégration, dia 34",
+      "image": "images/TRV-S09.svg",
+      "explication": "Même modèle, avec les **phases** : phase 1 (précontemplation, contemplation), passage 1/2 (préparation), phase 2 (action, maintien). Différence avec le premier cercle : la rechute ramène ici à la **précontemplation**. Le cours explique les deux : si la personne **minimise**, elle retourne en précontemplation ; sinon, en contemplation.",
+      "notions": [
+        "TRV-C02-N01",
+        "TRV-C02-N07"
+      ]
+    },
+    {
+      "id": "TRV-S10",
+      "titre": "Spirale du changement",
+      "auteurs": "Modèle de Prochaska et Di Clemente",
+      "chapitre": "TRV-C02",
+      "dias": "Motivation, dia 11",
+      "image": "images/TRV-S10.svg",
+      "explication": "Le ruban monte en tournant : penser à arrêter, se préparer, passer à l'action, **rechuter**, puis recommencer **un étage plus haut**, jusqu'au non-fumeur. Dans le cercle, on tourne en boucle ; dans la spirale, on **progresse malgré la rechute**, parce qu'on garde l'expérience acquise. (Numéros ajoutés, libellés traduits.)",
+      "notions": [
+        "TRV-C02-N35",
+        "TRV-C02-N07"
+      ]
+    },
+    {
+      "id": "TRV-S11",
+      "titre": "Comprendre la rechute",
+      "auteurs": "Graphique du cours",
+      "chapitre": "TRV-C02",
+      "dias": "Motivation, dia 13",
+      "image": "images/TRV-S11.svg",
+      "explication": "Une **première prise**, une **seconde**, puis **toutes les autres**, de plus en plus serrées. D'où deux questions à séparer : comment se produit la **première prise** ? Comment **aboutit-elle à toutes les autres** ? On cherche le facteur déclenchant, la situation mal préparée, ou les décisions qui ont mené au risque.",
+      "notions": [
+        "TRV-C02-N09"
+      ]
+    },
+    {
+      "id": "TRV-S12",
+      "titre": "Ambivalence, une balance",
+      "auteurs": "Schéma du cours",
+      "chapitre": "TRV-C02",
+      "dias": "Motivation, dia 25",
+      "image": "images/TRV-S12.svg",
+      "explication": "Être ambivalent, c'est avoir **en même temps** des raisons de changer et de ne pas changer. Les plateaux sont à la même hauteur : aucun côté ne l'emporte. C'est **normal** et humain. En entretien motivationnel, c'est **le patient**, et non l'intervenant, qui résout son ambivalence.",
+      "notions": [
+        "TRV-C02-N21",
+        "TRV-C02-N22"
+      ]
+    },
+    {
+      "id": "TRV-S13",
+      "titre": "Processus de la crise suicidaire",
+      "auteurs": "Séguin et Terra, 2004",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dia 9",
+      "image": "images/TRV-S13.svg",
+      "explication": "Le suicide est un **processus**, rarement une décision soudaine. À chaque marche, l'intensité monte : l'idée de suicide prend plus de place et les **solutions** perçues diminuent. Quand il n'en reste plus, c'est l'**impasse**, puis le risque de passage à l'acte. Ensuite vient la **récupération**, où des solutions réapparaissent. On peut donc intervenir **à chaque étape**.",
+      "notions": [
+        "TRV-C03-N01",
+        "TRV-C03-N11"
+      ]
+    },
+    {
+      "id": "TRV-S14",
+      "titre": "Neuf marches de la crise",
+      "auteurs": "Source non indiquée au cours",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dia 9",
+      "image": "images/TRV-S14.svg",
+      "explication": "À lire de bas en haut. Trois marches par niveau : **moyen** (vulnérabilité, flashs, idéation), **élevé** (rumination, éléments qui se fixent, cristallisation), **extrême** (moins de 48 heures, imminent, en cours). Plus le scénario se précise, plus le risque est grand. D'où les trois questions du cours : **comment, où, quand ?**",
+      "notions": [
+        "TRV-C03-N12"
+      ]
+    },
+    {
+      "id": "TRV-S15",
+      "titre": "Trois conditions pour aborder le patient",
+      "auteurs": "Attitudes de Rogers",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dia 10 ; Culture (facultatif), dia 15",
+      "image": "images/TRV-S15.svg",
+      "explication": "**Authenticité** (être soi-même, sans façade), **empathie** (comprendre le monde de l'autre dans son cadre à lui) et **considération positive inconditionnelle** (l'accepter sans condition). Elles tournent ensemble, comme des **engrenages**. Ce sont les mêmes que dans l'**entretien motivationnel**, les **facteurs communs** et l'approche de la culture, où elles forment un triangle à doubles flèches.",
+      "notions": [
+        "TRV-C03-N13"
+      ]
+    },
+    {
+      "id": "TRV-S16",
+      "titre": "Mode suicidaire",
+      "auteurs": "Bryan et al., 2020",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dia 11",
+      "image": "images/TRV-S16.svg",
+      "explication": "État **temporaire** et activé par les circonstances. Des **déclencheurs** (rupture, conflit, dette) activent des **prédispositions** (trauma, impulsivité). Quatre domaines s'influencent alors mutuellement : **cognitions, émotions, physiologie, comportements**. Ils convergent vers les **idées suicidaires** et le potentiel de passage à l'acte. Image : vulnérabilités = combustible, déclencheur = étincelle, mode suicidaire = incendie.",
+      "notions": [
+        "TRV-C03-N14",
+        "TRV-C03-N15",
+        "TRV-C03-N16"
+      ]
+    },
+    {
+      "id": "TRV-S17",
+      "titre": "Entonnoir du RUD",
+      "auteurs": "Terra, Berthier, Chauvet et Boutaleb ; RUD : Séguin et Lafleur, 2008",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dias 12-13",
+      "image": "images/TRV-S17.svg",
+      "explication": "Trois questions, trois endroits. Le **risque** est sur les parois : facteurs de risque et de protection. L'**urgence** est la descente : idées, intention, programmation, mise en œuvre. La **dangerosité** est dans le goulot : la létalité du moyen, qui décide de l'issue. Les **pensées Velcro** (positives ou neutres) retardent ou bloquent la descente.",
+      "notions": [
+        "TRV-C03-N17",
+        "TRV-C03-N18",
+        "TRV-C03-N19"
+      ]
+    },
+    {
+      "id": "TRV-S18",
+      "titre": "Ce dont dépend le bonheur",
+      "auteurs": "Répartition 50/40/10",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 4",
+      "image": "images/TRV-S18.svg",
+      "explication": "La moitié viendrait de la **génétique**, 40 % de **nos pensées et de nos actions**, et 10 % seulement des **facteurs externes**. La psychologie positive agit sur les **40 %**. À ne pas confondre avec **PERMA** (Seligman), qui décrit les cinq composantes du bien-être. Hansenne (2021) critique cette répartition.",
+      "notions": [
+        "TRV-C04-N05"
+      ]
+    },
+    {
+      "id": "TRV-S19",
+      "titre": "Pourquoi parler de ressources ?",
+      "auteurs": "Kinderman et Tai, 2007 ; Nef, Philippot et Verhofstadt, 2012",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 6",
+      "image": "images/TRV-S19.svg",
+      "explication": "Le **même événement** mène à des trajectoires différentes. On reprend le modèle de Kinderman : les causes distales agissent sur les processus psychologiques et relationnels. En plus, les **ressources** agissent sur ces processus. Selon celles que la personne mobilise, elle va vers le **renouvellement** ou vers la **dépression**. Il faut donc évaluer aussi les ressources, pas seulement les symptômes.",
+      "notions": [
+        "TRV-C04-N11"
+      ]
+    },
+    {
+      "id": "TRV-S20",
+      "titre": "De la ressource au facteur de protection",
+      "auteurs": "Schéma du cours",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 7",
+      "image": "images/TRV-S20.svg",
+      "explication": "Une **ressource** est un moyen disponible, un **stock d'outils**. Un **facteur de protection** réduit l'impact d'un risque ou d'un stress : c'est un **amortisseur**. Le passage de l'un à l'autre se fait quand la personne **active l'outil face à une menace**. Exemple : Léa peint pour le plaisir ; après un licenciement, peindre l'aide à réguler son stress.",
+      "notions": [
+        "TRV-C04-N12"
+      ]
+    },
+    {
+      "id": "TRV-S21",
+      "titre": "Cercle de ressources",
+      "auteurs": "Shankland, Gayet et Richeux, 2021",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 8",
+      "image": "images/TRV-S21.svg",
+      "explication": "Trois cercles emboîtés. Au centre, les ressources **personnelles** : forces, qualités, activités pour prendre soin de soi. Autour, les ressources **sociales** : les personnes sur qui compter. À l'extérieur, les ressources **environnementales** : les lieux qui apaisent. C'est un outil à **remplir avec le patient** pour repérer ses appuis.",
+      "notions": [
+        "TRV-C04-N13"
+      ]
+    },
+    {
+      "id": "TRV-S22",
+      "titre": "24 forces de caractère (VIA)",
+      "auteurs": "Peterson et Seligman, 2004",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 11",
+      "image": "images/TRV-S22.svg",
+      "explication": "Un « **DSM des forces** » : **24 forces** réparties en **6 vertus**. On regarde ce qui fonctionne et ce qui est préservé, ce sur quoi la personne peut s'appuyer. C'est une **description large de la personne**, alors que HERO est compact et centré sur l'adaptation. (Sur la dia, c'est une roue ; « beauté » = reconnaissance de la beauté.)",
+      "notions": [
+        "TRV-C04-N15",
+        "TRV-C04-N16",
+        "TRV-C04-N17"
+      ]
+    },
+    {
+      "id": "TRV-S23",
+      "titre": "Capital psychologique (HERO)",
+      "auteurs": "Luthans et Youssef-Morgan, 2017",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 12",
+      "image": "images/TRV-S23.svg",
+      "explication": "Quatre ressources **modifiables** : espoir (**H**ope), sentiment d'efficacité (**E**fficacy), **R**ésilience, **O**ptimisme. Des **antécédents** mènent au capital psychologique, qui a des **impacts** sur les comportements, la santé, les relations et le bien-être. Les quatre sont en cercle : elles **se renforcent mutuellement**, donc mieux vaut travailler chacune.",
+      "notions": [
+        "TRV-C04-N18",
+        "TRV-C04-N19"
+      ]
+    },
+    {
+      "id": "TRV-S24",
+      "titre": "Élargissement et construction",
+      "auteurs": "Fredrickson, 1998, 2001",
+      "chapitre": "TRV-C04",
+      "dias": "Ressources, dia 16",
+      "image": "images/TRV-S24.svg",
+      "explication": "Les émotions positives **élargissent** notre façon de penser et notre répertoire d'actions, alors que les négatives le **resserrent**. On résout alors mieux les problèmes, et on **construit des ressources durables**. Ces ressources favorisent à leur tour des émotions positives : c'est la **spirale ascendante**.",
+      "notions": [
+        "TRV-C04-N23"
+      ]
+    },
+    {
+      "id": "TRV-S25",
+      "titre": "Facteurs communs",
+      "auteurs": "Bachelart et al., 2011",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 14",
+      "image": "images/TRV-S25.svg",
+      "explication": "Des approches différentes partagent des **facteurs communs** : alliance thérapeutique, empathie, considération positive inconditionnelle, congruence. L'efficacité varie peu d'une approche à l'autre, et ces facteurs comptent plus que les techniques. Attention : pour le cours, c'est **un constat, pas un modèle en soi**. Il plaide pour l'intégration.",
+      "notions": [
+        "TRV-C05-N10",
+        "TRV-C05-N11"
+      ]
+    },
+    {
+      "id": "TRV-S26",
+      "titre": "Ingrédients de la réussite",
+      "auteurs": "Lambert et Barley, 2002",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 12",
+      "image": "images/TRV-S26.svg",
+      "explication": "La plus grande part, **40 %**, vient de ce qui se passe **hors de la thérapie**. Viennent ensuite les **facteurs communs** (**30 %** : écoute, empathie, alliance), puis les **techniques spécifiques** (**15 %**) et les **attentes du patient** (**15 %**). Dans la thérapie elle-même, les facteurs communs comptent donc **deux fois plus** que les techniques propres à une approche.",
+      "notions": [
+        "TRV-C05-N14"
+      ]
+    },
+    {
+      "id": "TRV-S27",
+      "titre": "Intégration théorique",
+      "auteurs": "Bachelart et al., 2011",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 18",
+      "image": "images/TRV-S27.svg",
+      "explication": "On crée un **cadre conceptuel commun et unique**, une **méta-théorie**, qui englobe des théories d'approches différentes. Exemples du cours : la thérapie des schémas et le modèle trans-théorique du changement. Points d'attention : les fondements des théories sont parfois **incompatibles**, et l'assemblage peut **détourner l'attention** des incompréhensions cliniques.",
+      "notions": [
+        "TRV-C05-N16"
+      ]
+    },
+    {
+      "id": "TRV-S28",
+      "titre": "Intégration assimilative",
+      "auteurs": "Bachelart et al., 2011",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 20",
+      "image": "images/TRV-S28.svg",
+      "explication": "Le thérapeute garde une **orientation principale**, la **théorie d'accueil**. Il y incorpore **au fur et à mesure** des éléments d'autres approches, et la théorie de départ se transforme petit à petit. Différence avec l'intégration théorique : il n'y a pas de nouvelle théorie commune, **la base reste**. Point d'attention : le contexte et les croyances changent le **sens** des techniques importées.",
+      "notions": [
+        "TRV-C05-N17"
+      ]
+    },
+    {
+      "id": "TRV-S29",
+      "titre": "Éclectisme technique",
+      "auteurs": "Bachelart et al., 2011",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 22",
+      "image": "images/TRV-S29.svg",
+      "explication": "On **combine des techniques** efficaces d'approches différentes, **sans chercher de cadre théorique commun**. La question est : quel traitement est le plus efficace pour cette personne, avec ce problème ? Exemples : le groupe « Mon stress et moi », Mme V. Limites : croire que **l'outil seul suffit**, et oublier de réfléchir au **sens des symptômes**.",
+      "notions": [
+        "TRV-C05-N18"
+      ]
+    },
+    {
+      "id": "TRV-S30",
+      "titre": "Pluralisme",
+      "auteurs": "Bachelart et al., 2011",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 24",
+      "image": "images/TRV-S30.svg",
+      "explication": "Le thérapeute utilise **plusieurs théories sans les concilier** : chacune est valable et apporte sa contribution. C'est le modèle du **cours de psychopathologie** lui-même. Limite : c'est **moins intégratif**, puisqu'on garde une multiplicité d'explications. Ne pas confondre : l'éclectisme combine des **techniques**, le pluralisme des **théories**.",
+      "notions": [
+        "TRV-C05-N19",
+        "TRV-C05-N25"
+      ]
+    },
+    {
+      "id": "TRV-S31",
+      "titre": "Quand l'intégration apparaît-elle ?",
+      "auteurs": "Modalités d'émergence",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 26",
+      "image": "images/TRV-S31.svg",
+      "explication": "L'intégration est **pré-clinique** quand les modèles sont transmis pendant la **formation**. Elle est **clinique** quand elle se fait devant le patient : on émet **plusieurs hypothèses**, puis on choisit une **intervention**. Des **allers-retours** relient les deux modalités, et aussi la compréhension et l'intervention.",
+      "notions": [
+        "TRV-C05-N21"
+      ]
+    },
+    {
+      "id": "TRV-S32",
+      "titre": "Boucle relationnelle de Mme H",
+      "auteurs": "D'après la théorie de la communication de Watzlawick",
+      "chapitre": "TRV-C05",
+      "dias": "Modèles d'intégration, dia 32",
+      "image": "images/TRV-S32.svg",
+      "explication": "Le **comportement visible** de l'un agit sur le **vécu intérieur** de l'autre, en boucle. Le conjoint demande, Mme H n'ose pas refuser et accepte, il croit que tout va bien ; puis elle explose et il ne comprend pas. La thérapie reste **TCC**, un outil **systémique** s'y ajoute : c'est une **intégration assimilative**. (Noms déduits du texte de la dia.)",
+      "notions": [
+        "TRV-C05-N17",
+        "TRV-C05-N24"
+      ]
+    },
+    {
+      "id": "TRV-S33",
+      "titre": "Cadre socio-écologique",
+      "auteurs": "Cadre du podcast",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 4",
+      "image": "images/TRV-S33.svg",
+      "explication": "L'**écologie sociale** (l'environnement où l'on vit) façonne la **culture** et l'**esprit** ; la culture façonne à son tour l'esprit et le comportement. Les flèches fines montrent l'effet inverse, plus faible : les gens transforment aussi leur culture et leur environnement. On ne comprend donc pas une personne **hors de son contexte**.",
+      "notions": [
+        "TRV-C06-N03"
+      ]
+    },
+    {
+      "id": "TRV-S34",
+      "titre": "Carte culturelle du monde",
+      "auteurs": "Inglehart et Welzel, 2005 ; carte de 2022",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dias 10-12",
+      "image": "images/TRV-S34.svg",
+      "explication": "Deux axes : valeurs **traditionnelles** ou **séculières-rationnelles** ; valeurs de **survie** ou d'**expression de soi**. L'Europe protestante est en haut à droite, les pays africains et islamiques en bas à gauche. La **Belgique** est du côté de l'expression de soi, le **Maroc** de l'autre. (Zones simplifiées, positions approximatives.)",
+      "notions": [
+        "TRV-C06-N10"
+      ]
+    },
+    {
+      "id": "TRV-S35",
+      "titre": "Soi indépendant, soi interdépendant",
+      "auteurs": "Markus et Kitayama, 1991",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 16",
+      "image": "images/TRV-S35.svg",
+      "explication": "Soi **indépendant** : la frontière est fermée, et ce qui définit la personne est **en elle** (capacités, sentiments). Soi **interdépendant** : la frontière est ouverte, et ce qui la définit est **dans ses liens** avec ses proches (rôles, relations). Conséquence : pour l'un, l'estime de soi vient de l'expression de ses qualités ; pour l'autre, de l'**ajustement** et de l'**harmonie**.",
+      "notions": [
+        "TRV-C06-N12"
+      ]
+    },
+    {
+      "id": "TRV-S36",
+      "titre": "Solitude, dépression et suicide",
+      "auteurs": "McClelland et al., 2020 (revue citée par la dia)",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 61",
+      "image": "images/TRV-S36.svg",
+      "explication": "La solitude est un facteur de risque des **idées et conduites suicidaires**, directement et peut-être en passant par la **dépression** (le « ? » est sur la dia). D'où une idée tentante : les collectivistes, mieux entourés, seraient protégés. Le prof la teste et elle **ne tient pas** : l'individualisme ne change pas l'effet de la solitude sur la dépression (Beller et Wagner, 2020).",
+      "notions": [
+        "TRV-C06-N25"
+      ]
+    },
+    {
+      "id": "TRV-S37",
+      "titre": "Du stigmate au bien-être",
+      "auteurs": "Yu et al., 2021",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 76",
+      "image": "images/TRV-S37.svg",
+      "explication": "Les stigmates **vécu** et **perçu** vont ensemble. Tous deux nourrissent l'**auto-stigmatisation**, surtout le stigmate vécu (0,55 contre 0,12). C'est elle qui **dégrade le bien-être et le rétablissement**, en plus d'un effet direct des deux stigmates. La culture intervient au milieu : le passage vers l'auto-stigmatisation est **plus fort si la culture est collectiviste**.",
+      "notions": [
+        "TRV-C06-N30",
+        "TRV-C06-N29"
+      ]
+    },
+    {
+      "id": "TRV-S38",
+      "titre": "Honte, culpabilité et suppression",
+      "auteurs": "Liw et al., 2022",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 77",
+      "image": "images/TRV-S38.svg",
+      "explication": "Deux chemins. Les valeurs **asiatiques** vont avec la **honte**, qui augmente la **suppression** et les **symptômes** (0,48). Les valeurs **européennes-américaines** vont avec la **culpabilité**, qui les **diminue** (signe −). La honte agit surtout **directement** ; la suppression n'explique qu'une partie du lien. Ce n'est **pas une preuve de cause**.",
+      "notions": [
+        "TRV-C06-N32",
+        "TRV-C06-N26"
+      ]
+    },
+    {
+      "id": "TRV-S39",
+      "titre": "Se taire pour garder l'harmonie",
+      "auteurs": "Wei et al., 2013",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 79",
+      "image": "images/TRV-S39.svg",
+      "explication": "La **culture modère** le lien entre suppression et harmonie : il est **plus fort chez les Chinois** que chez les Américains d'origine européenne. Les deux groupes suppriment pourtant **autant** (3,29 et 3,30 en moyenne). La différence n'est donc pas de se taire plus, mais de se taire **pour autre chose** : préserver la relation.",
+      "notions": [
+        "TRV-C06-N31"
+      ]
+    },
+    {
+      "id": "TRV-S40",
+      "titre": "Rôle de l'identification à la culture",
+      "auteurs": "Chang et al., 2017",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dia 81",
+      "image": "images/TRV-S40.svg",
+      "explication": "Les symptômes corporels n'augmentent que chez les Chinois **très attachés aux valeurs collectivistes**. Chez ceux qui y adhèrent peu, l'écart avec les Australiens disparaît. L'**origine ne suffit pas** : c'est l'**identification à la norme culturelle** qui compte. C'est aussi ce qui protège de l'**erreur écologique**. (Points lus sur le graphique.)",
+      "notions": [
+        "TRV-C06-N34",
+        "TRV-C06-N28"
+      ]
+    },
+    {
+      "id": "TRV-S41",
+      "titre": "Raisonnement du podcast",
+      "auteurs": "Synthèse de Claude, d'après le podcast",
+      "chapitre": "TRV-C06",
+      "dias": "Podcast culture, dias 63-82",
+      "image": "images/TRV-S41.svg",
+      "explication": "Pourquoi moins de dépression dans les sociétés collectivistes ? Pas grâce au soutien social : la dépression y serait **moins déclarée et moins détectée**. La **honte**, l'**auto-stigmatisation** et la **somatisation** poussent à taire la détresse, pour garder l'**harmonie**. Or nos critères cherchent la tristesse et la culpabilité. Nuance : cela dépend de l'**identification** à la culture.",
+      "notions": [
+        "TRV-C06-N23",
+        "TRV-C06-N26",
+        "TRV-C06-N28",
+        "TRV-C06-N30",
+        "TRV-C06-N31"
+      ]
+    },
+    {
+      "id": "TRV-S42",
+      "titre": "Troubles mentaux : universels ou culturels ?",
+      "auteurs": "Cours facultatif",
+      "chapitre": "TRV-C06",
+      "dias": "Culture (facultatif), dia 4",
+      "image": "images/TRV-S42.svg",
+      "explication": "**Universalisme** : les troubles sont les mêmes partout. **Relativisme culturel** : on ne les comprend qu'à travers la culture. La **position intégrative** est entre les deux : des dimensions universelles, mais une interprétation et une prise en charge **façonnées par la culture**. Elle évite deux erreurs : **pathologiser** (sous-estimer la culture) et **exotiser** (tout expliquer par elle).",
+      "notions": [
+        "TRV-C06-N37"
+      ]
+    },
+    {
+      "id": "TRV-S43",
+      "titre": "Un symptôme, plusieurs interprétations",
+      "auteurs": "Cas d'Amina, cours facultatif",
+      "chapitre": "TRV-C06",
+      "dias": "Culture (facultatif), dia 10",
+      "image": "images/TRV-S43.svg",
+      "explication": "Amina entend la voix de sa grand-mère décédée. Le même symptôme a **quatre lectures** : biomédicale, liée au deuil, familiale, religieuse. Le psychologue n'est **pas obligé d'y adhérer**, mais il doit les **connaître** : elles orientent la façon dont la personne comprend sa souffrance. La culture éclaire le sens, sans remplacer le **raisonnement clinique**.",
+      "notions": [
+        "TRV-C06-N39",
+        "TRV-C06-N40"
+      ]
+    }
+  ]
+}
