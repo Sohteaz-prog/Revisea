@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 445" width="560" height="445" role="img" aria-label="Intégration assimilative : des éléments d'autres théories entrent dans une orientation principale">
+<title>Intégration assimilative : des éléments d'autres théories entrent dans une orientation principale</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="445" fill="#FFFFFF"/>
+<ellipse cx="280" cy="250" rx="205" ry="150" fill="#CFE3AE" fill-opacity="1" stroke="#6E9A2E" stroke-width="2"/>
+<ellipse cx="105" cy="85" rx="85" ry="58" fill="#F7DEB0" fill-opacity="1" stroke="#C98A1E" stroke-width="2"/>
+<ellipse cx="455" cy="85" rx="85" ry="58" fill="#BFD9D6" fill-opacity="1" stroke="#2F6E68" stroke-width="2"/>
+<text x="105" y="91" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Théorie B</text>
+<text x="455" y="91" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Théorie C</text>
+<text x="280" y="262.0" font-size="20" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Orientation principale</text>
+<text x="280" y="287.0" font-size="20" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(théorie A)</text>
+<text x="280" y="322" font-size="15" fill="#333" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« théorie d'accueil »</text>
+<path d="M 145 137 C 165 160 180 170 196 186" fill="none" stroke="#1A1C20" stroke-width="3.2" marker-end="url(#f)"/>
+<path d="M 415 137 C 395 160 380 170 364 186" fill="none" stroke="#1A1C20" stroke-width="3.2" marker-end="url(#f)"/>
+<circle cx="212" cy="203" r="15" fill="#F7DEB0" stroke="#C98A1E" stroke-width="2"/>
+<circle cx="348" cy="203" r="15" fill="#BFD9D6" stroke="#2F6E68" stroke-width="2"/>
+<text x="280" y="428" font-size="14" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Des éléments de B et de C entrent peu à peu dans A</text>
+</svg>

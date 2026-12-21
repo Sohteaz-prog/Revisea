@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 445" width="560" height="445" role="img" aria-label="Les facteurs communs à plusieurs approches">
+<title>Les facteurs communs à plusieurs approches</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="445" fill="#FFFFFF"/>
+<ellipse cx="210" cy="165" rx="135" ry="120" fill="#CFE3AE" fill-opacity="0.75" stroke="#6E9A2E" stroke-width="2"/>
+<ellipse cx="350" cy="165" rx="135" ry="120" fill="#F7DEB0" fill-opacity="0.75" stroke="#C98A1E" stroke-width="2"/>
+<ellipse cx="280" cy="275" rx="135" ry="120" fill="#BFD9D6" fill-opacity="0.75" stroke="#2F6E68" stroke-width="2"/>
+<text x="140" y="140" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche A</text>
+<text x="420" y="140" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche B</text>
+<text x="280" y="350" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche C</text>
+<text x="280" y="205.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs</text>
+<text x="280" y="227.5" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">communs</text>
+<text x="280" y="425" font-size="14" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Le centre : ce que toutes les approches partagent</text>
+</svg>

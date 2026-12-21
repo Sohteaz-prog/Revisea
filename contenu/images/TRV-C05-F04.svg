@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img" aria-label="Éclectisme technique : des techniques de différentes approches dans une boîte à outils">
+<title>Éclectisme technique : des techniques de différentes approches dans une boîte à outils</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="320" fill="#FFFFFF"/>
+<ellipse cx="100" cy="95" rx="78" ry="52" fill="#CFE3AE" fill-opacity="1" stroke="#6E9A2E" stroke-width="2"/>
+<ellipse cx="280" cy="75" rx="78" ry="52" fill="#F7DEB0" fill-opacity="1" stroke="#C98A1E" stroke-width="2"/>
+<ellipse cx="460" cy="95" rx="78" ry="52" fill="#BFD9D6" fill-opacity="1" stroke="#2F6E68" stroke-width="2"/>
+<text x="100" y="101" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Technique B</text>
+<text x="280" y="81" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Technique A</text>
+<text x="460" y="101" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Technique C</text>
+<rect x="130" y="172" width="300" height="96" rx="8" fill="#E9CDB2" stroke="#8A5A33" stroke-width="2.5"/>
+<text x="280" y="214" font-size="20" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Boîte à outils</text>
+<text x="280" y="242" font-size="14" fill="#333" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">choisie pour ce patient et ce problème</text>
+<text x="280" y="302" font-size="14" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Des techniques combinées, sans cadre théorique commun</text>
+</svg>
