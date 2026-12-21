@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2j">
+<html lang="fr" data-version="1.0-e2k">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -824,6 +824,17 @@ p { margin: 0; }
 .bloc-notions-chapitre { display: flex; flex-direction: column; }
 .bloc-notions-chapitre .rangee { text-align: left; }
 .champ-recherche-effacer[hidden] { display: none; }
+/* 1.0-e2k (essai de 1.0-e2j) : « Toutes les notions » serré sous le champ ; titres de chapitre plus
+   visibles dans E10, en bandeau qui reste en haut de l'écran pendant qu'on fait défiler ses notions */
+.acces-notions { display: flex; flex-direction: column; gap: 0; }
+.acces-notions .lien-notions { min-height: 40px; margin-top: 2px; }
+.notions-chapitre-titre {
+  position: sticky; top: 0; z-index: 1; margin: 6px -14px 0; padding: 9px 14px;
+  background: var(--surface-2); border-top: 1px solid var(--trait); border-bottom: 1px solid var(--trait);
+  font-size: 14px; line-height: 20px; font-weight: 600; color: var(--texte);
+}
+.notions-chapitre-titre b { font-weight: 700; }
+.bloc-notions-chapitre:first-child .notions-chapitre-titre { margin-top: 0; }
 
 </style>
 </head>
@@ -919,7 +930,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2j";
+  var VERSION = "1.0-e2k";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -5486,7 +5497,9 @@ p { margin: 0; }
         const { chapitres: chapitres2 } = index();
         const lecture2 = lireLecture();
         const morceaux = [];
-        morceaux.push(
+        morceaux.push(el(
+          "div",
+          { class: "acces-notions" },
           el("button", {
             type: "button",
             class: "champ-recherche champ-recherche-acces",
@@ -5499,7 +5512,7 @@ p { margin: 0; }
             "Toutes les notions",
             icone("chevronDroite", 16, 2)
           )
-        );
+        ));
         const d = lecture2.derniere;
         const cd = d && chapitres2.some((c) => c.chapitre === d.chapitre) ? chapitre(d.chapitre) : null;
         if (cd) {
@@ -5899,7 +5912,7 @@ p { margin: 0; }
           g.chapitres.map((c) => el(
             "div",
             { class: "bloc-notions-chapitre", "data-chapitre": c.chapitre },
-            el("p", { class: "rubrique-mini" }, `${codeCourt(c.chapitre)} · ${c.titre}`),
+            el("p", { class: "notions-chapitre-titre" }, el("b", null, codeCourt(c.chapitre)), ` · ${c.titre}`),
             c.notions.map((n) => el("button", {
               type: "button",
               class: "rangee",
