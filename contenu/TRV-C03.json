@@ -1,0 +1,1304 @@
+{
+  "format": 1,
+  "approche": "TRV",
+  "chapitre": "TRV-C03",
+  "ordre": 3,
+  "titre": "Le risque suicidaire",
+  "mise_a_jour": "2026-12-21",
+  "dernier_id": {
+    "notion": 30,
+    "question": 33,
+    "reference": 12
+  },
+  "cours": [
+    {
+      "titre": "1. Représentations du suicide",
+      "texte": "Le cours s'ouvre sur un avertissement : **prendre soin de soi** (*self-care*), car le sujet peut toucher personnellement. Il est illustré par un dessin humoristique : un chien rappelle à un chat prêt à sauter par la fenêtre qu'il lui faudrait sauter neuf fois.\n\nSept phrases courantes sur le suicide, présentées comme des **représentations** à questionner :\n\n- « C'est courageux de faire un tel geste ! » / « C'est lâche de faire ça ! »\n- « C'était son choix, sa décision… Rien n'aurait pu le faire changer d'avis. »\n- « Comment tu veux le prendre au sérieux… Il a pris 10 grammes de paracétamol. »\n- « Vu tout ce qui se passe dans le monde, c'est pas étonnant qu'il se soit suicidé ! »\n- « C'était pas un suicide, il a perdu le contrôle de sa voiture… »\n- « C'est pas le premier suicide dans cette famille. Ils sont bizarres… »\n- « C'est arrivé sur un coup de tête. Tout allait bien… »\n\nCe que le cours en dit :\n\n- **Coup de tête ?** 8 personnes sur 10 donnent des **signes précurseurs** de leur intention : le suicide est un **processus**, même si le **passage à l'acte peut être impulsif**.\n- **Choix ?** C'est plutôt un **manque de choix**, d'alternatives : le suicide devient le **seul recours**.\n- **Lâcheté ou courage ?** C'est un **jugement de valeur**. Il faut **éviter de faire la morale** (par exemple : « Tu as pensé à tes enfants ? »), mais **encourager l'expression** et **déterminer les besoins**.\n- L'intention suicidaire est **toujours à prendre au sérieux**.\n- L'**ambivalence** est **toujours présente**.",
+      "notions": [
+        "TRV-C03-N01",
+        "TRV-C03-N02"
+      ],
+      "sources": [
+        "Suicide dias 2-3 et commentaires",
+        "Amel p. 21"
+      ]
+    },
+    {
+      "titre": "2. Le tabou du suicide (Shea)",
+      "texte": "**Parler du suicide ne donne pas des idées au patient !**\n\n- Le suicide n'est **pas un secret** : tout le monde sait qu'il existe.\n- Il n'est **pas généré par une simple discussion**.\n- Face à la **réticence du patient** à en parler : **normaliser**.\n- Face à la **réticence du clinicien** : **conscientiser**, supervision, travail individuel.\n\nLe commentaire ajoute une mise en garde : attention dans le **trouble borderline**, où il peut y avoir une volonté de manipuler.\n\n#### Les peurs du patient\n\nLe patient peut taire ses idées suicidaires parce que :\n\n- il pense que le suicide est un **signe de faiblesse** et en éprouve de la **honte** ;\n- il pense que le suicide est **immoral** ou un **péché** ;\n- il pense que le suicide est un sujet **tabou** ;\n- il craint que l'investigateur le prenne pour un **fou** ;\n- il a peur d'être **enfermé** s'il reconnaît avoir des idées de suicide ;\n- il veut vraiment **mourir sans que personne ne le sache** ;\n- il ne croit pas que quelqu'un puisse l'**aider**.\n\n#### Les peurs du clinicien\n\nNos « monstres » : il faut **en prendre conscience**. Questions à se poser :\n\n- Est-ce que **je** pense que le suicide est un signe de faiblesse dont le patient devrait avoir honte ?\n- Est-ce que je pense que le suicide est immoral ou un péché ?\n- Est-ce que je pense que le suicide est un sujet tabou ?\n- Est-ce que je pense que le suicide est illogique et qu'il faut être fou pour l'envisager sérieusement ?\n- Est-ce que j'ai tendance à **trop réagir** face à des idéations suicidaires (par exemple, **hospitaliser trop rapidement**) ?\n\n> **Complément (Shea, 2009)** : la liste des raisons de se taire est plus longue. Le patient impulsif peut n'avoir eu presque aucune idée suicidaire avant son geste. Le patient décidé peut cacher son intention ou son moyen pour ne pas être empêché. D'autres craignent une rupture de la confidentialité, ou ont du mal à décrire leur douleur (alexithymie). Shea résume : **intention réelle = intention dite + intention reflétée (ce que trahissent les comportements) + intention cachée**. Plus la personne veut aller jusqu'au bout, plus elle cache son intention.\n\n> **Complément (Vandevoorde, 2013)** : avant un entretien de crise, il est conseillé au soignant de s'être interrogé sur ses propres représentations du suicide (Shea, 2008).",
+      "notions": [
+        "TRV-C03-N03",
+        "TRV-C03-N04",
+        "TRV-C03-N05"
+      ],
+      "sources": [
+        "Suicide dia 4 et commentaire",
+        "Amel p. 21",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R01",
+        "TRV-C03-R02",
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "titre": "3. Quelques chiffres",
+      "texte": "Taux de mortalité standardisé par suicide (pour 100 000 habitants), lu sur les deux graphiques du cours :\n\n| Année | Belgique | Hommes (Belgique) | Femmes (Belgique) | UE27 |\n|---|---|---|---|---|\n| 2003 | environ 21 | environ 33 | environ 11 | environ 14 |\n| 2010 | environ 19 | environ 28 | environ 10 | environ 12,5 |\n| 2015 | environ 17 | environ 25 | environ 10 | environ 11,5 |\n| 2021 | **14,4** | **21,3** | **8,1** | **10,2** |\n\nValeurs de 2021 données dans le commentaire : **14,4** suicides pour 100 000 habitants en Belgique, **10,2** dans l'UE27 ; **8,1** chez les femmes et **21,3** chez les hommes. La Belgique comptait 11,59 millions d'habitants en 2021, soit **1 668 suicides**.\n\n#### Ce qu'il faut en retenir\n\n- Le taux **baisse** depuis 2003, en Belgique comme dans l'UE.\n- La Belgique reste **au-dessus de la moyenne européenne**.\n- Les **hommes** se suicident environ **2,5 fois plus** que les femmes.\n\n#### Autres chiffres (source : *Le Spécialiste*)\n\n- Le suicide est la **première cause de décès chez les 15-44 ans** : **un quart** des décès.\n- Les **jeunes** ont du mal à parler de leur souffrance à leur entourage : ils ont peur qu'elle ne soit pas prise au sérieux, et craignent d'être un « poids » ou un « fardeau » pour leur famille et leurs amis.\n- Le taux est **élevé** aussi chez les **plus de 75 ans**.\n- Au cours d'une carrière, le risque de **perdre un patient par suicide** est de **20 %**.\n- Un suicide a des **répercussions sur au moins 6 personnes**.\n\nCes chiffres sont illustrés par l'affiche « Un pass dans l'impasse ».\n\n> **Complément (Bureau fédéral du Plan, indicators.be)** : le site donne aujourd'hui 14,3 pour 2021 (et non 14,4) et 15,4 pour 2022 (9,4 chez les femmes, 22 chez les hommes). La tendance de 2003 à 2022 reste à la baisse.\n\n> **Complément (Vandevoorde, 2013)** : 23 % des cliniciens auraient connu le décès par suicide d'au moins un patient (McAdams et Foster, 2000), un ordre de grandeur proche des 20 % du cours.\n\n> **Complément (Cerel et al., 2019)** : le chiffre de 6 proches vient d'une estimation ancienne de Shneidman, sans données. Selon cette enquête, chaque suicide expose environ **135 personnes** qui connaissaient le défunt.",
+      "notions": [
+        "TRV-C03-N06",
+        "TRV-C03-N07"
+      ],
+      "sources": [
+        "Suicide dias 5-6 et commentaires",
+        "Amel p. 21-22",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R03",
+        "TRV-C03-R10",
+        "TRV-C03-R12"
+      ]
+    },
+    {
+      "titre": "4. Facteurs de risque : suicide et tentative de suicide",
+      "texte": "Le cours reprend un tableau de Vandevoorde (2013, tableau 2.1). Les facteurs de risque ne pèsent pas de la même façon selon que le passage à l'acte suicidaire (**PAS**) est mortel ou non.\n\n| Suicide (abouti) | Tentative de suicide |\n|---|---|\n| Homme | Femme |\n| Âgé | Célibataire |\n| La répétition du PAS intervient plus tard | Niveau éducatif bas, chômage |\n| Milieu rural | Milieu urbain |\n| Mode opératoire plus dangereux | Mode opératoire moins dangereux |\n| Corrélation importante avec une affection psychiatrique | Corrélation moins importante avec une affection psychiatrique |\n| Diagnostic de psychose | Trouble anxieux |\n| | Socialement isolée |\n\nRéférences du tableau : Morasz et Danet, 2008 ; Nock et al., 2008 ; Wenzel et al., 2009 ; Kapur et al., 2006 ; Beautrais, 2001.\n\n> **Complément (Vandevoorde, 2013)** : la valeur de ces variables reste très relative. La plupart sont des caractéristiques sociodémographiques, donc des facteurs de risque **distaux** (éloignés du geste), par opposition aux facteurs **proximaux**. Le risque ne vient pas de l'addition des facteurs, mais de la combinaison de certains d'entre eux à des moments précis de la vie.",
+      "notions": [
+        "TRV-C03-N08"
+      ],
+      "sources": [
+        "Suicide dia 7",
+        "Amel p. 22"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "titre": "5. Peut-on prévenir le suicide ?",
+      "texte": "- Les facteurs de risque renseignent sur la **vulnérabilité**.\n- Ils **prédisent mal le passage à l'acte chez un individu** donné.\n- Facteurs de risque **⇏** tentative : la plupart des personnes qui présentent plusieurs facteurs de risque **ne feront jamais** de tentative.\n- Le risque suicidaire **fluctue**, parfois en **quelques heures** ou en **quelques jours**.\n- L'objectif n'est pas seulement d'identifier des facteurs de risque, mais de **comprendre la crise actuelle**.\n\nPendant longtemps, la suicidologie s'est focalisée sur l'identification des facteurs de risque. Aujourd'hui, on distingue **comprendre qui est vulnérable** et **prédire qui essayera réellement de mourir** dans les prochains jours.\n\n> **Complément (Bryan et al., 2020)** : la théorie de la vulnérabilité fluide (Rudd, 2006) distingue un risque **de base**, stable (génétique, trauma, antécédents de tentative), et un risque **aigu**, qui varie dans le temps (humeur, désespoir, consommation). Elle explique ces fluctuations.",
+      "notions": [
+        "TRV-C03-N09",
+        "TRV-C03-N10"
+      ],
+      "sources": [
+        "Suicide dia 8 et commentaire",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R07"
+      ]
+    },
+    {
+      "titre": "6. Le processus suicidaire",
+      "texte": "Le suicide est **généralement un processus**, et non une décision soudaine. Le cours le montre par deux schémas.\n\n![Processus de la crise suicidaire : l'intensité de la crise monte avec le temps, les solutions diminuent pendant que le suicide prend de plus en plus de place, jusqu'au passage à l'acte, puis la récupération. Figure inspirée de Séguin et Terra (2004), reprise du cours.](images/TRV-C03-F01.jpg)\n\n#### Processus de la crise suicidaire (Séguin et Terra, 2004) : composantes\n\n- **Axe horizontal** : le temps. **Axe vertical** : l'intensité de la crise.\n- **Sept étapes** : recherche active de solutions, flashs suicidaires, idéations suicidaires, ruminations suicidaires, cristallisation de l'idée suicidaire, passage à l'acte, récupération.\n- Dans chaque étape, deux mots de taille variable : « **solutions** » et « **suicide** ».\n- Au sommet : l'**impasse**, puis le **passage à l'acte**.\n\n#### Processus de la crise suicidaire : liens, dans l'ordre\n\n1. Au début, la personne est en **recherche active de solutions** : le mot « solutions » occupe toute la place.\n2. Le suicide apparaît sous forme de **flashs** quand les solutions ne marchent pas.\n3. À chaque marche, l'intensité monte, le mot « suicide » grandit et le mot « solutions » rapetisse : **idéations**, puis **ruminations**, puis **cristallisation** de l'idée (un plan s'élabore).\n4. Quand il ne reste plus de solution, la personne est dans l'**impasse** : le suicide prend toute la place et mène au **passage à l'acte**.\n5. Après le passage à l'acte, l'intensité redescend : c'est la **récupération**, où des solutions réapparaissent.\n\n![Étapes du processus de la crise suicidaire, en neuf marches : de « ne pense pas au suicide » à « tentative en cours », regroupées en risque moyen, élevé et extrême. Schéma repris du cours.](images/TRV-C03-F02.png)\n\n#### Les neuf marches de la crise suicidaire\n\n| Marche | Ce que vit la personne | Nom de l'étape | Niveau |\n|---|---|---|---|\n| 1 | Ne pense pas au suicide | Vulnérabilité | moyen |\n| 2 | A parfois des flashs d'idées suicidaires | Flashs | moyen |\n| 3 | Pense au suicide de plus en plus souvent | Idéation suicidaire | moyen |\n| 4 | Un plan commence à se préciser | Rumination | élevé |\n| 5 | Le plan apparaît comme une idée nécessaire | Des éléments se fixent | élevé |\n| 6 | Tous les éléments d'un scénario suicidaire sont fixés, mais l'acte n'est pas immédiat | Cristallisation | élevé |\n| 7 | Passage à l'acte dans moins de 48 heures | | extrême |\n| 8 | Passage à l'acte imminent | | extrême |\n| 9 | Tentative en cours | | extrême |\n\nSous les schémas, le cours pose trois questions : **Comment ? Où ? Quand ?**\n\n> **Complément (Vandevoorde, 2018)** : ces trois questions forment le « **COQ** » de Séguin (2001) : comment la personne pense-t-elle passer à l'acte, quand, où ? On vérifie aussi si elle a **accès au moyen**.\n\n> **Complément (Amel, synthèse 2025-2026)** : souvent, juste avant le passage à l'acte, la personne semble **beaucoup plus calme** : elle est résolue, elle a « trouvé sa solution ».\n\n> **Complément (Mammano, synthèse 2026-2027)** : en cas de décès, on prend en charge la famille ; sinon, on prend en charge la personne.",
+      "notions": [
+        "TRV-C03-N11",
+        "TRV-C03-N12"
+      ],
+      "sources": [
+        "Suicide dia 9",
+        "Amel p. 22",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R04",
+        "TRV-C03-R06"
+      ]
+    },
+    {
+      "titre": "7. Aborder le patient suicidaire : trois conditions",
+      "texte": "Trois conditions, présentées comme des engrenages qui tournent ensemble :\n\n- l'**empathie** ;\n- l'**authenticité** ;\n- la **considération positive inconditionnelle**.\n\nCe sont les attitudes de Carl Rogers, déjà vues dans l'entretien motivationnel (chapitre 2).\n\n> **Complément (Rogers, 1957)** : ce sont trois des six conditions du changement thérapeutique. L'**authenticité** (congruence) : le thérapeute est lui-même, sans façade. La **considération positive inconditionnelle** : il accepte la personne sans conditions. L'**empathie** : il perçoit le monde intérieur de la personne comme si c'était le sien, sans perdre ce « comme si ».\n\n> **Complément (Mammano, synthèse 2026-2027)** : l'authenticité suppose de connaître ses propres représentations du suicide. La considération positive inconditionnelle, c'est accueillir la personne comme digne, avec le droit de ressentir ce qu'elle ressent, même l'envie de mourir.",
+      "notions": [
+        "TRV-C03-N13"
+      ],
+      "sources": [
+        "Suicide dia 10",
+        "Amel p. 22",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R09"
+      ]
+    },
+    {
+      "titre": "8. Le mode suicidaire (Bryan et al., 2020)",
+      "texte": "**Définition** : un état psychologique **particulier**, **temporaire** et **activé par certaines circonstances**, dans lequel les pensées, émotions, sensations corporelles et comportements **convergent vers le suicide**, perçu comme **solution à la souffrance**.\n\n![Le mode suicidaire : les prédispositions, activées par des déclencheurs, entrent dans un système de quatre domaines (cognitions, émotions, physiologie, comportements) qui s'influencent mutuellement et aboutissent aux idées suicidaires et au potentiel de passage à l'acte. Redessiné d'après la dia 11 du cours.](images/TRV-C03-F03.svg)\n\n#### Composantes\n\n- **Prédispositions** : génétiques, dysrégulation hormonale (stress), impulsivité, biais attentionnel suicidaire, exposition au trauma.\n- **Déclencheurs** : problèmes relationnels, financiers, professionnels, légaux.\n- Quatre domaines :\n\n| Domaine | Exemples donnés au cours |\n|---|---|\n| Cognitions | désespoir, sentiment d'inutilité, perception d'être un fardeau, blâme de soi, problème de sentiment d'appartenance |\n| Émotions | dépression, culpabilité, honte, colère, embarras |\n| Physiologie | troubles du sommeil, agitation, douleur, difficultés de concentration, tension musculaire |\n| Comportements | consommation de substances, agression, automutilation non suicidaire, retrait social |\n\n- Aboutissement : **idées suicidaires et potentiel de passage à l'acte**.\n\n#### Liens, dans l'ordre\n\n1. Les **déclencheurs** activent les **prédispositions**.\n2. Les prédispositions activées entrent dans le système des **quatre domaines**.\n3. Les quatre domaines **s'influencent mutuellement** : chaque domaine est relié à ses deux voisins par une flèche à double sens, et une flèche centrale pointe dans les quatre directions.\n4. Ensemble, ils mènent aux **idées suicidaires et au potentiel de passage à l'acte**.\n\n#### Une image pour retenir\n\nLes **vulnérabilités** (dépression, trauma, isolement…) sont le **combustible**. Les **événements déclencheurs** (rupture, humiliation, conflit, échec…) sont l'**étincelle**. Le **mode suicidaire** est l'**incendie** qui se déclenche.\n\nQuand une personne arrive aux urgences après une tentative, on a tendance à lui demander pourquoi elle voulait mourir. Une question souvent plus utile : **« Que s'est-il passé dans les deux heures qui ont précédé ? »**\n\n> **Complément (Bryan et al., 2020)** : le mode suicidaire est un élément de la théorie de la vulnérabilité fluide (Rudd, 2006). Les prédispositions correspondent au risque de base, stable ; les quatre domaines, au risque aigu, qui varie. Un déclencheur agit comme une clé dans une serrure : seul un stress du « bon » type ouvre la vulnérabilité, et plus une personne a de prédispositions, plus il y a de stress qui peuvent la déclencher.",
+      "notions": [
+        "TRV-C03-N14",
+        "TRV-C03-N15",
+        "TRV-C03-N16"
+      ],
+      "sources": [
+        "Suicide dia 11 et commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R07"
+      ]
+    },
+    {
+      "titre": "9. Évaluer le risque suicidaire : le RUD",
+      "texte": "Le **RUD** (Risque, Urgence, Dangerosité) est un outil d'évaluation (Séguin et Lafleur, 2008). L'outil est présenté avec un dessin humoristique d'Andy Riley (*Le coup du lapin*).\n\nPendant le recueil de données, le clinicien évalue :\n\n1. le **risque** suicidaire, surtout les facteurs **proximaux** ;\n2. l'**urgence** du passage à l'acte : l'**imminence** de la conduite suicidaire ;\n3. la **dangerosité** du passage à l'acte décrit dans le scénario suicidaire : la **létalité du moyen**.\n\n![Schéma de la crise suicidaire en entonnoir : de la souffrance durable et insoutenable aux idées de suicide, à l'intention, à la programmation, puis à la mise en œuvre, la tentative de suicide ou le décès ; facteurs de risque et de protection sur les parois. Schéma de Terra et al. repris du cours.](images/TRV-C03-F04.jpg)\n\n#### L'entonnoir (Terra, Berthier, Chauvet, Boutaleb) : composantes\n\n- En haut : des **souffrances durables et insoutenables**.\n- Dans l'entonnoir, de haut en bas, l'**urgence** : idées de suicide, intention, programmation, mise en œuvre.\n- Sur les parois : des **facteurs de risque** (pointes rouges) et des **facteurs de protection** (flèches vertes). Ensemble, ils forment le **risque**.\n- À droite : les **pensées Velcro**, qui retardent ou bloquent la crise suicidaire.\n- En bas : le **moyen de suicide**, c'est-à-dire la **dangerosité**.\n- Deux issues dans le goulot : la **tentative de suicide**, puis le **décès**.\n\n#### L'entonnoir : liens, dans l'ordre\n\n1. La souffrance entre par le haut.\n2. Elle descend en se resserrant : idées, intention, programmation, mise en œuvre. Plus elle descend, plus l'urgence est grande.\n3. Les facteurs de risque la poussent vers le bas ; les facteurs de protection et les pensées Velcro la retiennent.\n4. Au moment de la mise en œuvre, le moyen choisi (sa dangerosité) décide de l'issue : tentative ou décès.\n\n**Pensées Velcro** : des pensées positives ou neutres qui détournent l'attention des pensées suicidaires, pour « accrocher l'esprit » à autre chose.\n\n> **Complément (Vandevoorde, 2018)** : on parle d'**urgence** suicidaire pour la probabilité qu'une personne se suicide dans les **48 heures**. Le **risque** suicidaire est un pronostic sur **2 ans**.",
+      "notions": [
+        "TRV-C03-N17",
+        "TRV-C03-N18",
+        "TRV-C03-N19"
+      ],
+      "sources": [
+        "Suicide dias 12-13 et commentaire",
+        "Amel p. 23",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R04",
+        "TRV-C03-R05",
+        "TRV-C03-R11"
+      ]
+    },
+    {
+      "titre": "10. Risque, urgence, dangerosité",
+      "texte": "#### Risque : trois familles de facteurs\n\n| Facteurs individuels | Facteurs familiaux | Facteurs psychosociaux |\n|---|---|---|\n| Antécédents suicidaires personnels | Violence, abus physiques, psychologiques ou sexuels dans la vie du sujet | Difficultés économiques persistantes |\n| Problèmes de santé mentale (troubles affectifs, abus et dépendance à l'alcool et aux drogues, troubles de la personnalité, etc.) | Relation conflictuelle entre les parents et le sujet | Isolement social et affectif |\n| Faible estime de soi, sentiment de désespoir ou d'impuissance | Pertes et abandons précoces | Séparation et perte récente de liens importants, deuil |\n| Tempérament impulsif, colérique, agressif | Problèmes de toxicomanie et d'alcoolisme chez les parents | Victimisation, intimidation |\n| Style cognitif rigide | Négligence de la part des parents | Difficultés scolaires ou professionnelles |\n| | Conflits familiaux et désorganisation familiale | Difficultés avec la loi |\n| | Problèmes de santé mentale d'un ou des parents | Problèmes d'intégration sociale |\n\n#### Urgence : probabilité et imminence du passage à l'acte\n\nLe moment du passage à l'acte est-il déterminé ? La personne envisage-t-elle de mettre son plan à exécution très bientôt ?\n\n| Urgence | Ce que vit la personne |\n|---|---|\n| Faible | Pense au suicide, pas de scénario précis, simples flashs |\n| Moyenne | Scénario envisagé, mais reporté |\n| Élevée | Planification claire, passage à l'acte prévu pour les jours à venir |\n\n#### Dangerosité\n\nLe **niveau d'élaboration du scénario suicidaire** et la **létalité du moyen prévu**. Les questions **Comment ? Quand ? Où ?** se posent **de façon directe**. On évalue aussi :\n\n- le **niveau de souffrance** : désarroi ou désespoir, repli sur soi, isolement relationnel, sentiment de dévalorisation ou d'impuissance, culpabilité ;\n- le **degré d'intentionnalité** : idées envahissantes, ruminations, recherche d'aide ou non, attitude face aux propositions de soins, dispositions envisagées ou prises (plan, scénario) ;\n- les **éléments d'impulsivité** : tension psychique, instabilité comportementale, agitation motrice, état de panique, antécédents de passage à l'acte, de fugue ou d'actes violents ;\n- l'**élément précipitant** : conflit, échec, rupture, perte, etc. ;\n- la **présence de moyens létaux** à disposition : armes, médicaments, etc. ;\n- la **qualité du soutien de l'entourage** proche : capacité de soutien ou, à l'inverse, renforcement du risque dans les familles « à transaction suicidaire ou mortifère ».",
+      "notions": [
+        "TRV-C03-N20",
+        "TRV-C03-N21",
+        "TRV-C03-N22"
+      ],
+      "sources": [
+        "Suicide dias 14-16 et commentaires",
+        "Amel p. 23-24",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R05"
+      ]
+    },
+    {
+      "titre": "11. Interpréter le RUD",
+      "texte": "Une grille d'interprétation (site maeker.fr) relie le niveau de risque, les symptômes, l'évaluation RUD et la prise en charge proposée. ATCD = antécédents.\n\n| Niveau | Symptômes | Évaluation RUD | Prise en charge proposée |\n|---|---|---|---|\n| 0 | Pas de détresse | Nulle | Rien à signaler |\n| 1 | Tristesse sans idées noires ni suicidaires | Faible | Avis du médecin traitant |\n| 2 | Idées noires, mais pas suicidaires | Faible | Avis du médecin traitant ou d'un psychiatre |\n| 3 | Idées suicidaires fluctuantes, sans projet ou sans ATCD psychiatriques | Faible à moyenne | Avis psychiatrique ambulatoire |\n| 4 | Idées suicidaires actives, sans projet ou ATCD psychiatriques | Moyenne | Avis psychiatrique, avec ou sans hospitalisation |\n| 5 | Idées suicidaires actives, sans projet, avec ATCD psychiatriques | Moyenne à élevée | Avis psychiatrique, hospitalisation fortement recommandée |\n| 6 | Idées suicidaires actives, avec projet, sans ATCD psychiatriques | Élevée | Hospitalisation en urgence |\n| 7 | Idées suicidaires actives, avec projet et ATCD psychiatriques ; passage à l'acte | Élevée | Hospitalisation en urgence |\n\n**À retenir** : dès qu'il y a des idées suicidaires **actives avec un projet**, on propose une **hospitalisation en urgence**.\n\n> **Complément (Mammano, synthèse 2026-2027)** : c'est une grille de lecture centrée sur le risque suicidaire, un outil imparfait.",
+      "notions": [
+        "TRV-C03-N23"
+      ],
+      "sources": [
+        "Suicide dia 17 et commentaire",
+        "Mammano, chap. 3"
+      ]
+    },
+    {
+      "titre": "12. Formuler la crise",
+      "texte": "Le **RUD** est **indispensable, mais insuffisant**. Le but n'est pas seulement d'évaluer le risque, mais de **comprendre suffisamment la crise pour la désamorcer**.\n\nQuestions clés :\n\n- Que s'est-il passé ?\n- Qu'avez-vous pensé ?\n- Qu'avez-vous ressenti ?\n- Qu'avez-vous fait ?\n- Qu'est-ce qui vous a aidé à tenir ?\n\nElles suivent les domaines du mode suicidaire (déclencheur, cognitions, émotions, comportements) et cherchent ce qui a protégé la personne.",
+      "notions": [
+        "TRV-C03-N24"
+      ],
+      "sources": [
+        "Suicide dia 18 et commentaire",
+        "Mammano, chap. 3"
+      ]
+    },
+    {
+      "titre": "13. Le plan de crise (coping plan)",
+      "texte": "Six étapes :\n\n1. **Reconnaître les signes d'alerte**.\n2. **Utiliser des stratégies personnelles**.\n3. **Contacter des proches**.\n4. **Contacter des professionnels**.\n5. **Sécuriser l'environnement**.\n6. **Se reconnecter à ce qui compte**.\n\nCe que le cours en dit :\n\n- Le plan repose sur la logique du **mode suicidaire** : on l'identifie, avec ses **récurrences** et son **caractère temporaire**.\n- C'est un **processus clinique** : une réflexion avec le patient, par des **questions ouvertes**. « Comment savez-vous qu'une crise commence ? Qu'est-ce qui s'est passé la dernière fois ? Qu'est-ce qui vous a aidé à tenir ? »\n- Les stratégies sont **concrètes** : pas « appeler quelqu'un » mais « téléphoner à mon frère » ; pas « me distraire » mais « aller marcher 15 minutes avec mon chien » ; pas « demander de l'aide » mais « appeler le psychologue ».\n- Un bon plan peut être utilisé **à 3 heures du matin, en détresse intense**.\n- Il agit sur la **rigidité** et la **cristallisation** de la crise : il **réintroduit du choix** pour traverser le moment critique et influencer le mode suicidaire.\n- Il s'établit **en collaboration**.",
+      "notions": [
+        "TRV-C03-N25"
+      ],
+      "sources": [
+        "Suicide dia 19 et commentaire",
+        "Mammano, chap. 3"
+      ]
+    },
+    {
+      "titre": "14. Protocole stratégique face à un patient en état de crise suicidaire",
+      "texte": "Le cours résume le protocole en un préambule et dix étapes (sources : Séguin, 2001 ; Granello, 2010 ; Shea, 2008 ; Vandevoorde, 2013 ; Weishaar et Beck, 1996). Le commentaire donne le détail de chaque étape (Vandevoorde, 2013, p. 84-87).\n\n#### Préambule : sécurité du patient, plan d'urgence, gagner du temps\n\nAssurer la sécurité immédiate du patient ; déclencher le plan d'urgence contre le passage à l'acte ; gagner du temps.\n\n#### 1. Lien de confiance\n\nPrésence chaleureuse, authentique et empathique ; respect, tout en étant directif ; attitude positive, intérêt pour le problème, accueil de la souffrance ; non-jugement (éviter de faire la morale) ; rester avec la personne ; gérer les contre-transferts ; garder son calme et normaliser la crise ; parler calmement, en phrases courtes et précises, d'un ton bas, pour transmettre l'apaisement ; approche collaborative ; proposer une aide à la recherche de solutions ; vérifier sans cesse que la confiance se maintient.\n\n#### 2. Évaluation (sur le présent)\n\nÉvaluer la sévérité et la dangerosité des symptômes : se centrer sur la **crise actuelle** ; aborder **directement** les intentions suicidaires et la mort ; appliquer la **règle des quatre E** (quatre évaluations) : les facteurs de risque, une pathologie psychiatrique, les éléments psychologiques, et le processus suicidaire lui-même.\n\n#### 3. Écouter, comprendre, valider\n\nÉcouter, comprendre et valider la souffrance ; ralentir le rythme ; vérifier la perception des événements ; clarifier les événements et leur déroulement ; classer les problèmes ; relever les solutions déjà utilisées et le recours antérieur aux soins ; identifier le message.\n\n#### 4. Gestion des sentiments\n\nObserver les réactions verbales et non verbales ; mettre des mots sur les émotions ; favoriser la ventilation émotionnelle ; reconnaître la douleur psychique ; enseigner la tolérance aux émotions négatives.\n\n#### 5. Briser l'isolement\n\nRechercher les personnes importantes du réseau naturel ; repérer les organismes et les personnes identifiées ; évaluer leur implication.\n\n#### 6. Formuler la crise (informations théoriques et appliquées, et espoir)\n\nNormaliser les émotions, pensées et comportements ; donner les informations qui permettent à la personne de reprendre le contrôle de sa vie ; partager la compréhension de la crise ; utiliser un modèle explicatif de la crise suicidaire ; **transmettre l'espoir**.\n\n#### 7. Briser le focus sur le suicide\n\nRéduire la fixation attentionnelle sur le suicide et le tiraillement suicidaire ; valoriser et utiliser les ressources de la personne ; peser avec elle l'efficacité des solutions déjà utilisées ; engager le soutien social ; mobiliser les pensées alternatives ; remobiliser les souvenirs et pensées positifs ; travailler les perceptions erronées ; travailler les facteurs de protection et les éléments dissuasifs.\n\n#### 8. Plan d'action adapté (projet à court terme, plan de sécurité, contrat)\n\nDéterminer les problèmes sur lesquels agir ; établir un cadre de résolution de problèmes ; offrir des solutions valables ; établir un **projet à court terme**, réaliste, facile, pas trop ambitieux, adapté aux compétences de la personne pour éviter l'échec ; utiliser un **plan de sécurité** et/ou un **contrat de non-suicide**.\n\n#### 9. Stratégies anti-suicide immédiates\n\n**Cacher les armes** ; élaborer avec le patient des stratégies d'apaisement personnelles (musique, douche chaude, appeler un ami, écrire ses sentiments, faire du sport…) ; **donner le numéro des urgences** et celui d'un proche ; convaincre le patient de ne jamais prendre de décision sous le coup des émotions ; critiquer le geste ; lui apprendre à lire ses comportements et ses idées ; rappeler les informations sur la maladie et ses conséquences (croyances erronées) ; dresser la carte de ses forces passées, de son courage, de ses points positifs.\n\n#### 10. La suite (*What's next*)\n\nAnnoncer la phase d'approfondissement de l'évaluation ; déterminer l'intervention pour les soins futurs ; prévoir avec le patient ce qu'il fera lors d'une prochaine crise et les solutions prévues ; proposer un plan et une orientation ; établir une **veille suicidaire** si besoin.\n\n> **Complément (Vandevoorde, 2013)** : la dynamique globale de l'entretien consiste à « ventiler » les émotions et à briser la fixation des pensées sur le suicide, perçu comme unique solution, tout en tissant la relation et en évaluant le potentiel suicidaire.\n\n> **Complément (Amel, synthèse 2025-2026)** : le lien de confiance peut se briser facilement selon nos actions, par exemple en prévenant les parents d'un mineur.",
+      "notions": [
+        "TRV-C03-N26",
+        "TRV-C03-N27",
+        "TRV-C03-N28",
+        "TRV-C03-N29"
+      ],
+      "sources": [
+        "Suicide dia 20 et commentaire",
+        "Amel p. 24",
+        "Mammano, chap. 3"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "titre": "15. Extrait vidéo : premier entretien avec Bertrand",
+      "texte": "Le cours montre un extrait vidéo (accent québécois), avec huit pistes de discussion : premier entretien avec Bertrand ; quid du processus suicidaire ? ; éléments du RUD ; éléments du mode suicidaire ; quelle est votre expérience ? ; réactions des thérapeutes ; et après, que faire ?\n\nLe commentaire retient trois mots : **deuil non reconnu**, **arrêter la souffrance**, **empathie**.\n\n> **Complément (Amel, synthèse 2025-2026)** : Bertrand vient à contrecœur, sa femme a pris le rendez-vous. Il teste le psychologue (« Je sais ce que vous tentez de faire… »). Le psychologue explore l'ici et maintenant : « Qu'est-ce qui fait que c'est plus difficile maintenant ? » Bertrand se confie alors : son ancienne compagne est morte il y a un an, et il regrette d'être resté avec sa femme.",
+      "notions": [],
+      "sources": [
+        "Suicide dias 21-22 et commentaire",
+        "Amel p. 25"
+      ]
+    },
+    {
+      "titre": "16. Cas particulier : l'euthanasie",
+      "texte": "- **Loi du 16 mai 2002**, étendue aux **mineurs** (dotés de discernement) en **2014**.\n- C'est un **processus qui prend du temps**.\n- Elle est **fréquente chez les patients atteints de cancer**.\n- **Deux facteurs principaux** (Lavery et al., 2001) : la **désintégration** (douleur ou perte de fonction) et la **perte de la communauté** (réduction des relations). Ensemble, ils mènent à une **perte perçue de soi**.\n\n> **Complément (Lavery et al., 2001)** : l'étude porte sur 32 personnes atteintes du VIH ou du sida, pas sur des patients cancéreux. Pour les participants, l'euthanasie était un moyen de limiter cette perte de soi.",
+      "notions": [
+        "TRV-C03-N30"
+      ],
+      "sources": [
+        "Suicide dia 23",
+        "Amel p. 25"
+      ],
+      "refs": [
+        "TRV-C03-R08"
+      ]
+    },
+    {
+      "titre": "17. À retenir",
+      "texte": "1. Le suicide est généralement un **processus** et non une décision soudaine.\n2. L'**évaluation du risque** est **nécessaire mais ne suffit pas**.\n3. **Comprendre la crise** permet de construire des **interventions concrètes et individualisées**.\n\nRessources citées en fin de cours : le site « Intervenir en situation de crise suicidaire » (crisesuicidaire.ccdmd.qc.ca) ; la conférence TEDx de Monique Séguin, « Peut-on faire dévier les trajectoires suicidaires ? » ; et les deux livres de Vandevoorde (2013, 2018).",
+      "notions": [
+        "TRV-C03-N01"
+      ],
+      "sources": [
+        "Suicide dias 24-25"
+      ],
+      "refs": [
+        "TRV-C03-R03",
+        "TRV-C03-R04"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "TRV-C03-R01",
+      "citation": "Shea, S. C. (2008). *Évaluation du potentiel suicidaire*. Paris : Elsevier Masson.",
+      "note": "Cité au cours. Lu à la place : Shea (2009), dans les lectures facultatives (R02)"
+    },
+    {
+      "id": "TRV-C03-R02",
+      "citation": "Shea, S. C. (2009). Suicide assessment. Part 1: Uncovering suicidal intent, a sophisticated art. *Psychiatric Times*, 26(12).",
+      "note": "Lectures facultatives du cours"
+    },
+    {
+      "id": "TRV-C03-R03",
+      "citation": "Vandevoorde, J. (2013). *Psychopathologie du suicide*. Paris : Dunod.",
+      "note": "Lectures facultatives du cours (chap. 2, p. 15-33 ; protocole, p. 84-87)"
+    },
+    {
+      "id": "TRV-C03-R04",
+      "citation": "Vandevoorde, J. (2018). *Évaluer le risque de suicide*. Bruxelles : Mardaga.",
+      "note": "Lectures facultatives du cours"
+    },
+    {
+      "id": "TRV-C03-R05",
+      "citation": "Séguin, M. & Lafleur, C. (2008). *Intervention en situation de crise suicidaire*. Québec : Presses de l'Université Laval."
+    },
+    {
+      "id": "TRV-C03-R06",
+      "citation": "Séguin, M. & Terra, J.-L. (2004). *Formation à l'intervention de crise suicidaire : manuel du formateur*. Paris : Direction générale de la Santé."
+    },
+    {
+      "id": "TRV-C03-R07",
+      "citation": "Bryan, C. J., Butner, J. E., May, A. M., Rugo, K. F., Harris, J., Oakey, D. N., Rozek, D. C. & Bryan, A. O. (2020). Nonlinear change processes and the emergence of suicidal behavior: A conceptual model based on the fluid vulnerability theory of suicide. *New Ideas in Psychology*, 57, 100758.",
+      "lien": "https://doi.org/10.1016/j.newideapsych.2019.100758"
+    },
+    {
+      "id": "TRV-C03-R08",
+      "citation": "Lavery, J. V., Boyle, J., Dickens, B. M., Maclean, H. & Singer, P. A. (2001). Origins of the desire for euthanasia and assisted suicide in people with HIV-1 or AIDS: a qualitative study. *The Lancet*, 358(9279), 362-367."
+    },
+    {
+      "id": "TRV-C03-R09",
+      "citation": "Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. *Journal of Consulting Psychology*, 21(2), 95-103.",
+      "lien": "https://doi.org/10.1037/h0045357"
+    },
+    {
+      "id": "TRV-C03-R10",
+      "citation": "Cerel, J., Brown, M. M., Maple, M., Singleton, M., van de Venne, J., Moore, M. & Flaherty, C. (2019). How many people are exposed to suicide? Not six. *Suicide and Life-Threatening Behavior*, 49(2), 529-534.",
+      "lien": "https://doi.org/10.1111/sltb.12450"
+    },
+    {
+      "id": "TRV-C03-R11",
+      "citation": "Terra, J.-L., Berthier, M.-F., Chauvet, F. & Boutaleb, W. : schéma de la crise suicidaire en entonnoir (site infosuicide.org)."
+    },
+    {
+      "id": "TRV-C03-R12",
+      "citation": "Bureau fédéral du Plan : indicateur « Suicide » (i18), site indicators.be.",
+      "lien": "https://indicators.be/fr/i/G03_SUI/Suicide_%28i18%29"
+    }
+  ],
+  "notions": [
+    {
+      "id": "TRV-C03-N01",
+      "titre": "Le suicide, un processus",
+      "definition": "Le suicide est généralement un processus et non une décision soudaine : 8 personnes sur 10 donnent des signes précurseurs, même si le passage à l'acte peut être impulsif.",
+      "idee_cle": "Évaluer le risque est nécessaire mais ne suffit pas : il faut comprendre la crise.",
+      "pieges": [
+        "« Sur un coup de tête » : le passage à l'acte peut être impulsif, mais le suicide reste un processus."
+      ],
+      "sources": [
+        "Suicide dias 3 (commentaire) et 24"
+      ]
+    },
+    {
+      "id": "TRV-C03-N02",
+      "titre": "Les représentations du suicide",
+      "definition": "Idées courantes (courage ou lâcheté, choix, coup de tête…) que le clinicien doit questionner.",
+      "idee_cle": "Le suicide est un manque de choix plutôt qu'un choix ; l'intention est toujours à prendre au sérieux ; l'ambivalence est toujours présente.",
+      "pieges": [
+        "Faire la morale (« Tu as pensé à tes enfants ? ») : à éviter."
+      ],
+      "sources": [
+        "Suicide dia 3 et commentaire",
+        "Amel p. 21"
+      ]
+    },
+    {
+      "id": "TRV-C03-N03",
+      "titre": "Le tabou : parler du suicide",
+      "definition": "Parler du suicide ne donne pas des idées au patient : le suicide n'est pas un secret et n'est pas généré par une discussion.",
+      "idee_cle": "Normaliser la réticence du patient ; conscientiser celle du clinicien (supervision, travail individuel).",
+      "auteurs": [
+        "Shea (2008)"
+      ],
+      "sources": [
+        "Suicide dia 4"
+      ],
+      "refs": [
+        "TRV-C03-R01",
+        "TRV-C03-R02"
+      ]
+    },
+    {
+      "id": "TRV-C03-N04",
+      "titre": "Les peurs du patient",
+      "definition": "Raisons de taire ses idées suicidaires : honte (faiblesse), immoralité ou péché, tabou, peur d'être pris pour un fou ou d'être enfermé, vouloir mourir sans que personne ne le sache, ne pas croire qu'on puisse l'aider.",
+      "idee_cle": "L'intention dite n'est pas toute l'intention.",
+      "auteurs": [
+        "Shea (2008)"
+      ],
+      "sources": [
+        "Suicide dia 4, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R01",
+        "TRV-C03-R02"
+      ]
+    },
+    {
+      "id": "TRV-C03-N05",
+      "titre": "Les peurs du clinicien",
+      "definition": "Ses propres « monstres » : penser que le suicide est une faiblesse, immoral, tabou, illogique ou une affaire de fou ; trop réagir (hospitaliser trop vite).",
+      "idee_cle": "Il faut en prendre conscience.",
+      "auteurs": [
+        "Shea (2008)"
+      ],
+      "sources": [
+        "Suicide dia 4, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R01"
+      ]
+    },
+    {
+      "id": "TRV-C03-N06",
+      "titre": "Les chiffres du suicide en Belgique",
+      "definition": "En 2021 : 14,4 suicides pour 100 000 habitants (UE27 : 10,2) ; 21,3 chez les hommes, 8,1 chez les femmes ; 1 668 suicides.",
+      "idee_cle": "Taux en baisse depuis 2003, mais au-dessus de l'UE ; les hommes environ 2,5 fois plus que les femmes.",
+      "sources": [
+        "Suicide dia 5 et commentaire",
+        "Amel p. 21"
+      ],
+      "refs": [
+        "TRV-C03-R12"
+      ]
+    },
+    {
+      "id": "TRV-C03-N07",
+      "titre": "Âges à risque et impact du suicide",
+      "definition": "Première cause de décès chez les 15-44 ans (un quart des décès) ; taux élevé aussi après 75 ans ; risque de perdre un patient par suicide au cours d'une carrière : 20 % ; répercussions sur au moins 6 personnes.",
+      "idee_cle": "Les jeunes ont du mal à parler de leur souffrance.",
+      "sources": [
+        "Suicide dia 6 et commentaire",
+        "Amel p. 22"
+      ],
+      "refs": [
+        "TRV-C03-R10"
+      ]
+    },
+    {
+      "id": "TRV-C03-N08",
+      "titre": "Facteurs de risque : suicide et tentative",
+      "definition": "Profils différents : suicide plutôt chez l'homme âgé, rural, au mode opératoire dangereux, avec affection psychiatrique (psychose) ; tentative plutôt chez la femme célibataire, urbaine, au niveau éducatif bas, au chômage, avec trouble anxieux, socialement isolée.",
+      "idee_cle": "Les facteurs pèsent différemment selon l'issue du passage à l'acte.",
+      "auteurs": [
+        "Vandevoorde (2013)"
+      ],
+      "sources": [
+        "Suicide dia 7",
+        "Amel p. 22"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "id": "TRV-C03-N09",
+      "titre": "Facteurs de risque et prédiction",
+      "definition": "Les facteurs de risque renseignent sur la vulnérabilité, mais prédisent mal le passage à l'acte chez un individu : la plupart des personnes à risque ne feront jamais de tentative.",
+      "idee_cle": "Facteurs de risque ⇏ tentative : il faut comprendre la crise actuelle.",
+      "sources": [
+        "Suicide dia 8 et commentaire"
+      ]
+    },
+    {
+      "id": "TRV-C03-N10",
+      "titre": "Les fluctuations du risque",
+      "definition": "Le risque suicidaire fluctue, parfois en quelques heures ou en quelques jours.",
+      "idee_cle": "Distinguer qui est vulnérable et qui essayera réellement de mourir dans les prochains jours.",
+      "sources": [
+        "Suicide dia 8, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R07"
+      ]
+    },
+    {
+      "id": "TRV-C03-N11",
+      "titre": "Le processus de la crise suicidaire",
+      "definition": "Avec le temps, l'intensité de la crise monte : recherche active de solutions, flashs, idéations, ruminations, cristallisation de l'idée suicidaire, passage à l'acte, récupération.",
+      "idee_cle": "Les solutions diminuent pendant que le suicide prend toute la place, jusqu'à l'impasse.",
+      "auteurs": [
+        "Séguin et Terra (2004)"
+      ],
+      "sources": [
+        "Suicide dia 9",
+        "Amel p. 22"
+      ],
+      "refs": [
+        "TRV-C03-R06"
+      ]
+    },
+    {
+      "id": "TRV-C03-N12",
+      "titre": "Les neuf marches de la crise",
+      "definition": "Neuf étapes regroupées en risque moyen (vulnérabilité, flashs, idéation), élevé (rumination, éléments qui se fixent, cristallisation) et extrême (moins de 48 h, imminent, tentative en cours).",
+      "idee_cle": "Comment ? Où ? Quand ? : les questions du scénario.",
+      "sources": [
+        "Suicide dia 9"
+      ]
+    },
+    {
+      "id": "TRV-C03-N13",
+      "titre": "Les trois conditions pour aborder le patient suicidaire",
+      "definition": "Empathie, authenticité et considération positive inconditionnelle.",
+      "idee_cle": "Les attitudes de Rogers, comme dans l'entretien motivationnel.",
+      "auteurs": [
+        "Rogers (1957)"
+      ],
+      "sources": [
+        "Suicide dia 10",
+        "Amel p. 22"
+      ],
+      "refs": [
+        "TRV-C03-R09"
+      ]
+    },
+    {
+      "id": "TRV-C03-N14",
+      "titre": "Le mode suicidaire",
+      "definition": "État psychologique particulier, temporaire et activé par certaines circonstances, où pensées, émotions, sensations corporelles et comportements convergent vers le suicide, perçu comme solution à la souffrance.",
+      "idee_cle": "Les vulnérabilités sont le combustible, les déclencheurs l'étincelle, le mode suicidaire l'incendie.",
+      "auteurs": [
+        "Bryan et al. (2020)"
+      ],
+      "sources": [
+        "Suicide dia 11 et commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R07"
+      ]
+    },
+    {
+      "id": "TRV-C03-N15",
+      "titre": "Prédispositions et déclencheurs",
+      "definition": "Prédispositions : génétique, dysrégulation hormonale (stress), impulsivité, biais attentionnel suicidaire, trauma. Déclencheurs : problèmes relationnels, financiers, professionnels, légaux.",
+      "idee_cle": "Les déclencheurs activent les prédispositions.",
+      "auteurs": [
+        "Bryan et al. (2020)"
+      ],
+      "pieges": [
+        "Un problème financier est un déclencheur, pas une prédisposition."
+      ],
+      "sources": [
+        "Suicide dia 11, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R07"
+      ]
+    },
+    {
+      "id": "TRV-C03-N16",
+      "titre": "Les quatre domaines du mode suicidaire",
+      "definition": "Cognitions (désespoir, fardeau…), émotions (honte, culpabilité…), physiologie (sommeil, agitation…), comportements (substances, retrait social…), qui s'influencent mutuellement.",
+      "idee_cle": "Après une tentative, demander : « Que s'est-il passé dans les deux heures qui ont précédé ? »",
+      "auteurs": [
+        "Bryan et al. (2020)"
+      ],
+      "sources": [
+        "Suicide dia 11, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R07"
+      ]
+    },
+    {
+      "id": "TRV-C03-N17",
+      "titre": "Le RUD",
+      "definition": "Outil d'évaluation du risque suicidaire en trois volets : risque, urgence, dangerosité.",
+      "idee_cle": "Le RUD est indispensable mais insuffisant.",
+      "auteurs": [
+        "Séguin et Lafleur (2008)"
+      ],
+      "sources": [
+        "Suicide dias 12-13",
+        "Amel p. 23"
+      ],
+      "refs": [
+        "TRV-C03-R05"
+      ]
+    },
+    {
+      "id": "TRV-C03-N18",
+      "titre": "L'entonnoir de la crise suicidaire",
+      "definition": "Schéma : la souffrance descend en se resserrant (idées, intention, programmation, mise en œuvre) ; facteurs de risque et de protection sur les parois ; le moyen décide de l'issue (tentative ou décès).",
+      "idee_cle": "Urgence = la descente ; risque = les parois ; dangerosité = le moyen.",
+      "auteurs": [
+        "Terra et al."
+      ],
+      "sources": [
+        "Suicide dia 13"
+      ],
+      "refs": [
+        "TRV-C03-R11"
+      ]
+    },
+    {
+      "id": "TRV-C03-N19",
+      "titre": "Les pensées Velcro",
+      "definition": "Pensées positives ou neutres qui détournent l'attention des pensées suicidaires pour « accrocher l'esprit » à autre chose.",
+      "idee_cle": "Elles retardent ou bloquent la crise suicidaire.",
+      "sources": [
+        "Suicide dia 13, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R11"
+      ]
+    },
+    {
+      "id": "TRV-C03-N20",
+      "titre": "Le risque (R)",
+      "definition": "Facteurs individuels, familiaux et psychosociaux.",
+      "idee_cle": "Dans le recueil de données, surtout les facteurs proximaux.",
+      "sources": [
+        "Suicide dia 14 et commentaire",
+        "Amel p. 23"
+      ],
+      "refs": [
+        "TRV-C03-R05"
+      ]
+    },
+    {
+      "id": "TRV-C03-N21",
+      "titre": "L'urgence (U)",
+      "definition": "Probabilité et imminence du passage à l'acte. Faible : flashs sans scénario ; moyenne : scénario envisagé mais reporté ; élevée : plan clair, passage à l'acte prévu dans les jours à venir.",
+      "idee_cle": "Le moment du passage à l'acte est-il déterminé ?",
+      "sources": [
+        "Suicide dia 15",
+        "Amel p. 23"
+      ],
+      "refs": [
+        "TRV-C03-R04",
+        "TRV-C03-R05"
+      ]
+    },
+    {
+      "id": "TRV-C03-N22",
+      "titre": "La dangerosité (D)",
+      "definition": "Niveau d'élaboration du scénario et létalité du moyen prévu (comment ? quand ? où ?, posées directement), avec souffrance, intentionnalité, impulsivité, élément précipitant, moyens létaux à disposition et soutien de l'entourage.",
+      "idee_cle": "Les questions se posent de façon directe.",
+      "pieges": [
+        "Les moyens relèvent de la dangerosité, pas du risque."
+      ],
+      "sources": [
+        "Suicide dia 16 et commentaire",
+        "Amel p. 24"
+      ],
+      "refs": [
+        "TRV-C03-R05"
+      ]
+    },
+    {
+      "id": "TRV-C03-N23",
+      "titre": "La grille d'interprétation",
+      "definition": "Elle relie le niveau de risque (0 à 7), les symptômes, l'évaluation RUD et la prise en charge proposée.",
+      "idee_cle": "Idées suicidaires actives avec projet : hospitalisation en urgence.",
+      "sources": [
+        "Suicide dia 17"
+      ]
+    },
+    {
+      "id": "TRV-C03-N24",
+      "titre": "La formulation de la crise",
+      "definition": "Comprendre suffisamment la crise pour la désamorcer : que s'est-il passé ? qu'avez-vous pensé ? ressenti ? fait ? qu'est-ce qui vous a aidé à tenir ?",
+      "idee_cle": "Le RUD est indispensable mais insuffisant.",
+      "sources": [
+        "Suicide dia 18 et commentaire"
+      ]
+    },
+    {
+      "id": "TRV-C03-N25",
+      "titre": "Le plan de crise (coping plan)",
+      "definition": "Six étapes : reconnaître les signes d'alerte, stratégies personnelles, contacter des proches, contacter des professionnels, sécuriser l'environnement, se reconnecter à ce qui compte.",
+      "idee_cle": "Des stratégies concrètes, établies en collaboration, utilisables à 3 heures du matin.",
+      "sources": [
+        "Suicide dia 19 et commentaire",
+        "Mammano, chap. 3"
+      ]
+    },
+    {
+      "id": "TRV-C03-N26",
+      "titre": "Le protocole stratégique de crise",
+      "definition": "Un préambule (sécurité, plan d'urgence, gagner du temps) et dix étapes : lien de confiance, évaluation, écouter, sentiments, isolement, formuler la crise, briser le focus, plan d'action, stratégies immédiates, la suite.",
+      "idee_cle": "Ventiler les émotions et briser la fixation sur le suicide.",
+      "auteurs": [
+        "Vandevoorde (2013)"
+      ],
+      "sources": [
+        "Suicide dia 20 et commentaire",
+        "Amel p. 24"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "id": "TRV-C03-N27",
+      "titre": "La règle des quatre E",
+      "definition": "Quatre évaluations : les facteurs de risque, une pathologie psychiatrique, les processus psychologiques, le processus suicidaire lui-même.",
+      "idee_cle": "Elle fait partie de l'étape d'évaluation du protocole.",
+      "auteurs": [
+        "Vandevoorde (2013)"
+      ],
+      "sources": [
+        "Suicide dia 20, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "id": "TRV-C03-N28",
+      "titre": "Formuler la crise et briser le focus",
+      "definition": "Étape 6 : normaliser, informer, partager la compréhension de la crise, transmettre l'espoir. Étape 7 : réduire la fixation sur le suicide, mobiliser ressources, soutien social et pensées alternatives.",
+      "idee_cle": "Transmettre l'espoir.",
+      "sources": [
+        "Suicide dia 20, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "id": "TRV-C03-N29",
+      "titre": "Plan d'action et stratégies immédiates",
+      "definition": "Étape 8 : projet à court terme réaliste, plan de sécurité ou contrat de non-suicide. Étape 9 : cacher les armes, stratégies d'apaisement, numéros d'urgence, pas de décision sous le coup des émotions.",
+      "idee_cle": "Un projet réaliste et facile pour éviter l'échec.",
+      "sources": [
+        "Suicide dia 20, commentaire"
+      ],
+      "refs": [
+        "TRV-C03-R03"
+      ]
+    },
+    {
+      "id": "TRV-C03-N30",
+      "titre": "L'euthanasie",
+      "definition": "Loi belge du 16 mai 2002, étendue aux mineurs dotés de discernement en 2014 ; processus qui prend du temps ; fréquente chez les patients cancéreux.",
+      "idee_cle": "Deux facteurs : désintégration et perte de la communauté, qui mènent à une perte perçue de soi.",
+      "auteurs": [
+        "Lavery et al. (2001)"
+      ],
+      "sources": [
+        "Suicide dia 23",
+        "Amel p. 25"
+      ],
+      "refs": [
+        "TRV-C03-R08"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "TRV-C03-Q001",
+      "notion": "TRV-C03-N22",
+      "type": "qcm",
+      "enonce": "RUD : quelle proposition est fausse ?",
+      "choix": [
+        "Le risque renvoie aux moyens",
+        "L'urgence renvoie au moment du passage à l'acte",
+        "La dangerosité renvoie à la létalité du moyen",
+        "Aucune : elles sont toutes vraies"
+      ],
+      "bonne": 0,
+      "fin_fixe": 1,
+      "explication": "Le risque renvoie aux facteurs de risque (individuels, familiaux, psychosociaux). Les moyens et leur létalité relèvent de la dangerosité. L'urgence renvoie bien au moment du passage à l'acte.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 15 ; Suicide dias 13-16",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "TRV-C03-Q002",
+      "notion": "TRV-C03-N17",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui est vrai sur le RUD ?",
+      "choix": [
+        "R : les facteurs de risque sociaux et personnels",
+        "U : la temporalité du scénario",
+        "D : la dangerosité des moyens",
+        "Toutes ces réponses sont correctes"
+      ],
+      "bonne": 3,
+      "fin_fixe": 1,
+      "explication": "R : les facteurs de risque (individuels, familiaux, psychosociaux). U : la probabilité et l'imminence du passage à l'acte, donc la temporalité du scénario. D : la létalité du moyen et l'élaboration du scénario.",
+      "difficulte": 1,
+      "source": "BDQ janvier 2026, QCM 40 ; Suicide dias 13-16",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "TRV-C03-Q003",
+      "notion": "TRV-C03-N17",
+      "type": "flash",
+      "enonce": "Que désignent les trois lettres du RUD ?",
+      "reponse": "Risque : les facteurs de risque. Urgence : la probabilité et l'imminence du passage à l'acte. Dangerosité : la létalité du moyen prévu dans le scénario.",
+      "explication": "Le RUD est indispensable mais insuffisant : il faut aussi comprendre la crise.",
+      "difficulte": 1,
+      "source": "Suicide dias 12-13 et commentaire",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q004",
+      "notion": "TRV-C03-N21",
+      "type": "flash",
+      "enonce": "Comment distingue-t-on une urgence faible, moyenne et élevée ?",
+      "reponse": "Faible : pense au suicide, pas de scénario précis, simples flashs. Moyenne : scénario envisagé, mais reporté. Élevée : planification claire, passage à l'acte prévu pour les jours à venir.",
+      "explication": "Complément (Vandevoorde, 2018) : l'urgence vise un passage à l'acte dans les 48 heures.",
+      "difficulte": 1,
+      "source": "Suicide dia 15",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q005",
+      "notion": "TRV-C03-N22",
+      "type": "flash",
+      "enonce": "Que faut-il évaluer pour la dangerosité ?",
+      "reponse": "L'élaboration du scénario et la létalité du moyen (comment ? quand ? où ?), le niveau de souffrance, le degré d'intentionnalité, les éléments d'impulsivité, l'élément précipitant, les moyens létaux à disposition, la qualité du soutien de l'entourage.",
+      "explication": "Les questions comment, quand et où se posent de façon directe.",
+      "difficulte": 3,
+      "source": "Suicide dia 16 et commentaire",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q006",
+      "notion": "TRV-C03-N20",
+      "type": "flash",
+      "enonce": "Quelles sont les trois familles de facteurs du « R » du RUD ? Donne un exemple de chacune.",
+      "reponse": "Individuels (ex. antécédents suicidaires personnels), familiaux (ex. violence ou abus dans la vie du sujet), psychosociaux (ex. isolement social et affectif).",
+      "explication": "Autres exemples : style cognitif rigide (individuel), pertes et abandons précoces (familial), deuil ou intimidation (psychosocial).",
+      "difficulte": 2,
+      "source": "Suicide dia 14",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q007",
+      "notion": "TRV-C03-N20",
+      "type": "qcm",
+      "enonce": "Dans le « R » du RUD, à quelle famille appartiennent les pertes et abandons précoces ?",
+      "choix": [
+        "Facteurs individuels",
+        "Facteurs familiaux",
+        "Facteurs psychosociaux",
+        "Ce n'est pas un facteur du RUD"
+      ],
+      "bonne": 1,
+      "explication": "Les facteurs familiaux comprennent aussi la violence et les abus, les conflits avec les parents, l'alcoolisme ou les problèmes de santé mentale des parents, la négligence et la désorganisation familiale.",
+      "difficulte": 2,
+      "source": "Suicide dia 14",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q008",
+      "notion": "TRV-C03-N23",
+      "type": "qcm",
+      "enonce": "Selon la grille d'interprétation du RUD, quel tableau justifie une hospitalisation en urgence ?",
+      "choix": [
+        "Des idées noires, mais pas suicidaires",
+        "Des idées suicidaires fluctuantes, sans projet",
+        "Des idées suicidaires actives, sans projet ni antécédents psychiatriques",
+        "Des idées suicidaires actives, avec un projet"
+      ],
+      "bonne": 3,
+      "explication": "Avec des idées actives sans projet, on demande un avis psychiatrique ; l'hospitalisation est fortement recommandée s'il y a des antécédents psychiatriques.",
+      "difficulte": 1,
+      "source": "Suicide dia 17",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q009",
+      "notion": "TRV-C03-N18",
+      "type": "flash",
+      "enonce": "Dans l'entonnoir de la crise suicidaire (Terra et al.), où se trouvent le risque, l'urgence et la dangerosité ?",
+      "reponse": "Le risque : les facteurs de risque et de protection sur les parois. L'urgence : la descente de la souffrance (idées, intention, programmation, mise en œuvre). La dangerosité : le moyen, au goulot, qui décide de l'issue (tentative ou décès).",
+      "explication": "Les pensées Velcro, sur la paroi, retardent ou bloquent la crise.",
+      "difficulte": 2,
+      "source": "Suicide dia 13",
+      "refs": [
+        "TRV-C03-R11"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q010",
+      "notion": "TRV-C03-N14",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le mode suicidaire (Bryan et al., 2020) ?",
+      "reponse": "Un état psychologique particulier, temporaire et activé par certaines circonstances, où pensées, émotions, sensations corporelles et comportements convergent vers le suicide, perçu comme solution à la souffrance.",
+      "explication": "Image du cours : les vulnérabilités sont le combustible, les déclencheurs l'étincelle, le mode suicidaire l'incendie.",
+      "difficulte": 2,
+      "source": "Suicide dia 11, commentaire",
+      "refs": [
+        "TRV-C03-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q011",
+      "notion": "TRV-C03-N16",
+      "type": "flash",
+      "enonce": "Cite les composantes du modèle du mode suicidaire.",
+      "reponse": "Les prédispositions, les déclencheurs, quatre domaines (cognitions, émotions, physiologie, comportements), et l'aboutissement : idées suicidaires et potentiel de passage à l'acte.",
+      "explication": "Exemples : prédisposition = impulsivité ; déclencheur = rupture ; cognition = perception d'être un fardeau.",
+      "difficulte": 2,
+      "source": "Suicide dia 11",
+      "refs": [
+        "TRV-C03-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q012",
+      "notion": "TRV-C03-N16",
+      "type": "flash",
+      "enonce": "Explique les liens du modèle du mode suicidaire.",
+      "reponse": "Les déclencheurs activent les prédispositions, qui entrent dans le système des quatre domaines. Ceux-ci s'influencent mutuellement et convergent vers les idées suicidaires et le potentiel de passage à l'acte.",
+      "explication": "Chaque domaine est relié à ses voisins par une flèche à double sens ; une flèche centrale pointe dans les quatre directions.",
+      "difficulte": 3,
+      "source": "Suicide dia 11",
+      "refs": [
+        "TRV-C03-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q013",
+      "notion": "TRV-C03-N15",
+      "type": "qcm",
+      "enonce": "Mode suicidaire : quel exemple est mal classé ?",
+      "choix": [
+        "Désespoir : cognitions",
+        "Honte : émotions",
+        "Agitation : physiologie",
+        "Retrait social : comportements",
+        "Automutilation non suicidaire : comportements",
+        "Problème financier : prédispositions",
+        "Impulsivité : prédispositions"
+      ],
+      "bonne": 5,
+      "explication": "Un problème financier est un déclencheur, comme les problèmes relationnels, professionnels ou légaux. Les autres classements viennent du commentaire du cours.",
+      "difficulte": 3,
+      "source": "Suicide dia 11, commentaire",
+      "refs": [
+        "TRV-C03-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q014",
+      "notion": "TRV-C03-N16",
+      "type": "flash",
+      "enonce": "Après une tentative, quelle question est souvent plus utile que « Pourquoi vouliez-vous mourir ? »",
+      "reponse": "« Que s'est-il passé dans les deux heures qui ont précédé ? »",
+      "explication": "Elle cherche le déclencheur et l'activation du mode suicidaire, plutôt qu'une raison générale.",
+      "difficulte": 1,
+      "source": "Suicide dia 11, commentaire",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q015",
+      "notion": "TRV-C03-N11",
+      "type": "flash",
+      "enonce": "Cite dans l'ordre les étapes du processus de la crise suicidaire (Séguin et Terra, 2004).",
+      "reponse": "Recherche active de solutions, flashs suicidaires, idéations suicidaires, ruminations suicidaires, cristallisation de l'idée suicidaire, passage à l'acte, récupération.",
+      "explication": "Avec le temps, l'intensité de la crise monte.",
+      "difficulte": 2,
+      "source": "Suicide dia 9",
+      "refs": [
+        "TRV-C03-R06"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q016",
+      "notion": "TRV-C03-N11",
+      "type": "flash",
+      "enonce": "Explique les liens du schéma de la crise suicidaire (Séguin et Terra, 2004).",
+      "reponse": "À chaque étape, l'intensité monte, les solutions diminuent et le suicide prend plus de place. Quand il ne reste plus de solution, c'est l'impasse et le passage à l'acte. Ensuite l'intensité redescend : récupération, où des solutions réapparaissent.",
+      "explication": "Complément (Amel) : juste avant le passage à l'acte, la personne semble souvent plus calme, car elle a « trouvé sa solution ».",
+      "difficulte": 3,
+      "source": "Suicide dia 9",
+      "refs": [
+        "TRV-C03-R06"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q017",
+      "notion": "TRV-C03-N11",
+      "type": "qcm",
+      "enonce": "Dans le processus de la crise suicidaire, quelle étape précède directement le passage à l'acte ?",
+      "choix": [
+        "Les ruminations suicidaires",
+        "Les idéations suicidaires",
+        "La cristallisation de l'idée suicidaire",
+        "Les flashs suicidaires",
+        "La récupération"
+      ],
+      "bonne": 2,
+      "explication": "Ordre : recherche de solutions, flashs, idéations, ruminations, cristallisation, passage à l'acte, récupération.",
+      "difficulte": 1,
+      "source": "Suicide dia 9",
+      "refs": [
+        "TRV-C03-R06"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q018",
+      "notion": "TRV-C03-N09",
+      "type": "flash",
+      "enonce": "Pourquoi les facteurs de risque ne suffisent-ils pas à prévenir le suicide ?",
+      "reponse": "Ils renseignent sur la vulnérabilité, mais prédisent mal le passage à l'acte chez un individu : la plupart des personnes à risque ne feront jamais de tentative, et le risque fluctue en quelques heures ou jours. Il faut comprendre la crise actuelle.",
+      "explication": "Pendant longtemps, la suicidologie s'est centrée sur les facteurs de risque.",
+      "difficulte": 3,
+      "source": "Suicide dia 8 et commentaire",
+      "refs": [
+        "TRV-C03-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q019",
+      "notion": "TRV-C03-N08",
+      "type": "qcm",
+      "enonce": "Selon le tableau de Vandevoorde (2013), quelle caractéristique est plutôt liée à la tentative de suicide qu'au suicide abouti ?",
+      "choix": [
+        "Être un homme âgé",
+        "Vivre en milieu rural",
+        "Un diagnostic de psychose",
+        "Un trouble anxieux",
+        "Un mode opératoire plus dangereux"
+      ],
+      "bonne": 3,
+      "explication": "Suicide abouti : homme âgé, milieu rural, mode opératoire plus dangereux, affection psychiatrique, psychose. Tentative : femme célibataire, milieu urbain, niveau éducatif bas, chômage, trouble anxieux, isolement social.",
+      "difficulte": 3,
+      "source": "Suicide dia 7",
+      "refs": [
+        "TRV-C03-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q020",
+      "notion": "TRV-C03-N13",
+      "type": "flash",
+      "enonce": "Quelles sont les trois conditions pour aborder un patient suicidaire ?",
+      "reponse": "L'empathie, l'authenticité et la considération positive inconditionnelle.",
+      "explication": "Ce sont les attitudes de Rogers, déjà vues dans l'entretien motivationnel.",
+      "difficulte": 1,
+      "source": "Suicide dia 10",
+      "refs": [
+        "TRV-C03-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q021",
+      "notion": "TRV-C03-N03",
+      "type": "flash",
+      "enonce": "Parler du suicide avec un patient peut-il lui donner des idées ?",
+      "reponse": "Non. Le suicide n'est pas un secret, tout le monde sait qu'il existe, et il n'est pas généré par une simple discussion.",
+      "explication": "Face à la réticence du patient : normaliser. Face à celle du clinicien : conscientiser, supervision, travail individuel.",
+      "difficulte": 1,
+      "source": "Suicide dia 4",
+      "refs": [
+        "TRV-C03-R01"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q022",
+      "notion": "TRV-C03-N02",
+      "type": "flash",
+      "enonce": "Que retenir des représentations « c'était son choix » et « c'est arrivé sur un coup de tête » ?",
+      "reponse": "Ce n'est pas un choix, mais un manque de choix : le suicide devient le seul recours. Et c'est un processus : 8 personnes sur 10 donnent des signes précurseurs, même si le passage à l'acte peut être impulsif.",
+      "explication": "Le cours ajoute : l'intention suicidaire est toujours à prendre au sérieux, et l'ambivalence est toujours présente.",
+      "difficulte": 1,
+      "source": "Suicide dia 3, commentaire",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q023",
+      "notion": "TRV-C03-N04",
+      "type": "qcm",
+      "enonce": "Laquelle de ces propositions n'est pas une peur du patient qui l'empêche de parler de ses idées suicidaires ?",
+      "choix": [
+        "Il a honte, car il voit le suicide comme une faiblesse",
+        "Il pense que le suicide est immoral ou un péché",
+        "Il craint d'être pris pour un fou",
+        "Il a peur d'être enfermé",
+        "Il ne croit pas que quelqu'un puisse l'aider",
+        "Il a tendance à trop réagir et à faire hospitaliser trop vite"
+      ],
+      "bonne": 5,
+      "explication": "Trop réagir face aux idéations, par exemple hospitaliser trop vite, est une peur du clinicien. Les autres sont des peurs du patient citées au cours (Shea, 2008).",
+      "difficulte": 1,
+      "source": "Suicide dia 4, commentaire",
+      "refs": [
+        "TRV-C03-R01"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q024",
+      "notion": "TRV-C03-N24",
+      "type": "flash",
+      "enonce": "Quelles sont les questions clés pour formuler la crise ?",
+      "reponse": "Que s'est-il passé ? Qu'avez-vous pensé ? Qu'avez-vous ressenti ? Qu'avez-vous fait ? Qu'est-ce qui vous a aidé à tenir ?",
+      "explication": "Le RUD est indispensable mais insuffisant : le but est de comprendre la crise pour la désamorcer.",
+      "difficulte": 2,
+      "source": "Suicide dia 18",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q025",
+      "notion": "TRV-C03-N25",
+      "type": "flash",
+      "enonce": "Cite les six étapes du plan de crise (coping plan).",
+      "reponse": "Reconnaître les signes d'alerte, utiliser des stratégies personnelles, contacter des proches, contacter des professionnels, sécuriser l'environnement, se reconnecter à ce qui compte.",
+      "explication": "Les stratégies doivent être concrètes : « téléphoner à mon frère » plutôt qu'« appeler quelqu'un ».",
+      "difficulte": 2,
+      "source": "Suicide dia 19",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q026",
+      "notion": "TRV-C03-N25",
+      "type": "flash",
+      "enonce": "Qu'est-ce qui fait un bon plan de crise ?",
+      "reponse": "Il est établi en collaboration, par des questions ouvertes ; ses stratégies sont concrètes ; il est utilisable à 3 heures du matin en détresse intense ; il réintroduit du choix face à la rigidité de la crise.",
+      "explication": "Il repose sur la logique du mode suicidaire, avec ses récurrences et son caractère temporaire.",
+      "difficulte": 3,
+      "source": "Suicide dia 19, commentaire",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q027",
+      "notion": "TRV-C03-N26",
+      "type": "flash",
+      "enonce": "Cite dans l'ordre le préambule et les dix étapes du protocole stratégique face à une crise suicidaire.",
+      "reponse": "Préambule : sécurité, plan d'urgence, gagner du temps. Puis : 1. lien de confiance ; 2. évaluation (sur le présent) ; 3. écouter, comprendre, valider ; 4. gestion des sentiments ; 5. briser l'isolement ; 6. formuler la crise ; 7. briser le focus sur le suicide ; 8. plan d'action adapté ; 9. stratégies anti-suicide immédiates ; 10. la suite.",
+      "explication": "Détail de chaque étape : Vandevoorde (2013), p. 84-87.",
+      "difficulte": 3,
+      "source": "Suicide dia 20",
+      "refs": [
+        "TRV-C03-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q028",
+      "notion": "TRV-C03-N27",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la règle des quatre E (Vandevoorde) ?",
+      "reponse": "Quatre évaluations : les facteurs de risque, une pathologie psychiatrique, les éléments psychologiques, et le processus suicidaire lui-même.",
+      "explication": "Elle se trouve à l'étape d'évaluation du protocole, avec l'abord direct des intentions suicidaires et de la mort.",
+      "difficulte": 3,
+      "source": "Suicide dia 20, commentaire",
+      "refs": [
+        "TRV-C03-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q029",
+      "notion": "TRV-C03-N29",
+      "type": "qcm",
+      "enonce": "Dans le protocole stratégique, à quelle étape « cacher les armes » et « donner le numéro des urgences » ?",
+      "choix": [
+        "Le préambule",
+        "Le lien de confiance",
+        "Le plan d'action adapté",
+        "Les stratégies anti-suicide immédiates",
+        "La suite (what's next)"
+      ],
+      "bonne": 3,
+      "explication": "Le plan d'action adapté (étape 8) porte sur un projet à court terme, un plan de sécurité ou un contrat de non-suicide. Les stratégies immédiates (étape 9) sont les mesures concrètes pour passer le moment critique.",
+      "difficulte": 2,
+      "source": "Suicide dia 20, commentaire",
+      "refs": [
+        "TRV-C03-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q030",
+      "notion": "TRV-C03-N07",
+      "type": "qcm",
+      "enonce": "Chiffres du suicide : quelle proposition est fausse ?",
+      "choix": [
+        "La Belgique a un taux plus élevé que la moyenne de l'UE27",
+        "Les hommes se suicident environ 2,5 fois plus que les femmes",
+        "Le suicide est la première cause de décès chez les 15-44 ans",
+        "Le risque de perdre un patient par suicide au cours d'une carrière est d'environ 20 %",
+        "Le taux de suicide en Belgique augmente depuis 2003"
+      ],
+      "bonne": 4,
+      "explication": "Le taux baisse depuis 2003, en Belgique comme dans l'UE. Les autres propositions viennent du cours.",
+      "difficulte": 1,
+      "source": "Suicide dias 5-6 et commentaires",
+      "refs": [
+        "TRV-C03-R12"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q031",
+      "notion": "TRV-C03-N30",
+      "type": "flash",
+      "enonce": "Euthanasie : quelle loi, quelle extension, et quels sont les deux facteurs principaux selon Lavery et al. (2001) ?",
+      "reponse": "Loi du 16 mai 2002, étendue aux mineurs dotés de discernement en 2014. Facteurs : la désintégration (douleur ou perte de fonction) et la perte de la communauté (réduction des relations), qui mènent à une perte perçue de soi.",
+      "explication": "Complément : l'étude de Lavery portait sur des personnes atteintes du VIH ou du sida.",
+      "difficulte": 2,
+      "source": "Suicide dia 23",
+      "refs": [
+        "TRV-C03-R08"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q032",
+      "notion": "TRV-C03-N17",
+      "type": "ouverte",
+      "enonce": "Un patient vous parle d'idées suicidaires. Comment évaluez-vous le risque, et pourquoi cette évaluation ne suffit-elle pas ?",
+      "reponse_modele": "On aborde directement le suicide : en parler ne donne pas d'idées. On utilise le RUD (Séguin et Lafleur, 2008).\n\nRisque : les facteurs individuels (antécédents suicidaires, santé mentale, désespoir, impulsivité), familiaux (violence, pertes précoces, alcoolisme des parents) et psychosociaux (isolement, rupture, deuil, difficultés économiques).\n\nUrgence : la probabilité et l'imminence du passage à l'acte. Faible : flashs sans scénario. Moyenne : scénario envisagé mais reporté. Élevée : plan clair, passage à l'acte prévu dans les jours à venir.\n\nDangerosité : l'élaboration du scénario et la létalité du moyen, avec des questions directes (comment ? quand ? où ?), les moyens létaux à disposition, la souffrance, l'intentionnalité, l'impulsivité, l'élément précipitant et le soutien de l'entourage.\n\nCette évaluation est indispensable mais insuffisante. Les facteurs de risque renseignent sur la vulnérabilité, mais prédisent mal le passage à l'acte chez un individu, et le risque fluctue en quelques heures. Il faut donc formuler la crise : que s'est-il passé ? qu'avez-vous pensé, ressenti, fait ? qu'est-ce qui vous a aidé à tenir ? Cette compréhension permet de construire avec le patient un plan de crise concret.",
+      "criteres": [
+        {
+          "texte": "Définit les trois volets du RUD",
+          "points": 3
+        },
+        {
+          "texte": "Décrit les trois niveaux d'urgence",
+          "points": 1
+        },
+        {
+          "texte": "Cite les questions directes de la dangerosité (comment, quand, où) et au moins deux autres éléments",
+          "points": 2
+        },
+        {
+          "texte": "Explique les limites des facteurs de risque (vulnérabilité, prédiction individuelle, fluctuations)",
+          "points": 2
+        },
+        {
+          "texte": "Présente la formulation de la crise avec ses questions clés",
+          "points": 1
+        },
+        {
+          "texte": "Mentionne le plan de crise comme suite concrète",
+          "points": 1
+        }
+      ],
+      "longueur": "15 à 20 lignes",
+      "explication": "Aucune question ouverte sur le suicide dans les examens connus : question construite à partir du cours.",
+      "difficulte": 3,
+      "source": "Suicide dias 8, 12-19",
+      "refs": [
+        "TRV-C03-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C03-Q033",
+      "notion": "TRV-C03-N14",
+      "type": "ouverte",
+      "enonce": "Présentez le mode suicidaire (Bryan et al., 2020) et son intérêt pour le clinicien.",
+      "reponse_modele": "Le mode suicidaire est un état psychologique particulier, temporaire et activé par certaines circonstances. Les pensées, les émotions, les sensations corporelles et les comportements y convergent vers le suicide, perçu comme une solution à la souffrance.\n\nDes prédispositions (génétique, dysrégulation hormonale du stress, impulsivité, biais attentionnel suicidaire, trauma) sont activées par des déclencheurs (problèmes relationnels, financiers, professionnels, légaux). Elles entrent dans un système de quatre domaines qui s'influencent mutuellement : cognitions (désespoir, sentiment d'être un fardeau, blâme de soi), émotions (honte, culpabilité, colère), physiologie (troubles du sommeil, agitation, douleur) et comportements (consommation, automutilation, retrait social). L'ensemble mène aux idées suicidaires et au potentiel de passage à l'acte. Les vulnérabilités sont le combustible, les déclencheurs l'étincelle, le mode suicidaire l'incendie.\n\nPour le clinicien, le modèle déplace la question de « pourquoi vouloir mourir ? » vers « que s'est-il passé dans les deux heures qui ont précédé ? ». Il aide à formuler la crise, et il fonde le plan de crise : comme le mode est temporaire et récurrent, la personne apprend à en reconnaître les signes et prépare des stratégies concrètes pour le traverser.",
+      "criteres": [
+        {
+          "texte": "Donne la définition (temporaire, activé, convergence vers le suicide comme solution)",
+          "points": 2
+        },
+        {
+          "texte": "Explique le rôle des prédispositions et des déclencheurs, avec des exemples",
+          "points": 2
+        },
+        {
+          "texte": "Cite les quatre domaines avec un exemple chacun",
+          "points": 2
+        },
+        {
+          "texte": "Précise que les domaines s'influencent mutuellement et mènent aux idées suicidaires",
+          "points": 1
+        },
+        {
+          "texte": "Utilise l'image du combustible, de l'étincelle et de l'incendie",
+          "points": 1
+        },
+        {
+          "texte": "Montre l'intérêt clinique : question des deux heures, formulation de la crise, plan de crise",
+          "points": 2
+        }
+      ],
+      "longueur": "15 à 20 lignes",
+      "explication": "Question construite à partir du cours, comme la précédente.",
+      "difficulte": 3,
+      "source": "Suicide dias 11, 18-19",
+      "refs": [
+        "TRV-C03-R07"
+      ],
+      "origine": "generee"
+    }
+  ]
+}
