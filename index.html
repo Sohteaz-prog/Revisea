@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2k">
+<html lang="fr" data-version="1.0-e2l">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -835,6 +835,15 @@ p { margin: 0; }
 }
 .notions-chapitre-titre b { font-weight: 700; }
 .bloc-notions-chapitre:first-child .notions-chapitre-titre { margin-top: 0; }
+/* 1.0-e2l : titre de chapitre de E10 en bandeau plein (piste A choisie sur le canevas « titres de
+   chapitre dans Notions ») : couleurs du bouton principal, foncé en thème clair, clair en sombre */
+.notions-chapitre-titre {
+  display: flex; align-items: center; gap: 10px; padding: 11px 14px;
+  background: var(--btn-fond); color: var(--btn-texte); border: 0;
+}
+.notions-chapitre-code { flex: none; font-size: 13px; line-height: 18px; font-weight: 700; padding: 1px 8px; border: 1.5px solid currentColor; border-radius: 7px; }
+.notions-chapitre-nom { flex: 1; min-width: 0; font-size: 15px; line-height: 20px; font-weight: 600; }
+.notions-chapitre-nombre { flex: none; font-size: 12px; line-height: 16px; font-weight: 400; opacity: 0.8; }
 
 </style>
 </head>
@@ -930,7 +939,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2k";
+  var VERSION = "1.0-e2l";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -5912,7 +5921,14 @@ p { margin: 0; }
           g.chapitres.map((c) => el(
             "div",
             { class: "bloc-notions-chapitre", "data-chapitre": c.chapitre },
-            el("p", { class: "notions-chapitre-titre" }, el("b", null, codeCourt(c.chapitre)), ` · ${c.titre}`),
+            // piste A (1.0-e2l) : bandeau aux couleurs du bouton principal, code en étiquette, nombre à droite
+            el(
+              "p",
+              { class: "notions-chapitre-titre" },
+              el("span", { class: "notions-chapitre-code" }, codeCourt(c.chapitre)),
+              el("span", { class: "notions-chapitre-nom" }, c.titre),
+              el("span", { class: "notions-chapitre-nombre" }, pluriel2(c.notions.length))
+            ),
             c.notions.map((n) => el("button", {
               type: "button",
               class: "rangee",
