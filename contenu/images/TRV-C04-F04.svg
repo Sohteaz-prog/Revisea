@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 396" width="780" height="396" role="img" aria-label="Capital psychologique (HERO)">
+<title>Capital psychologique (HERO)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker><marker id="fb" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9A5A22"/></marker></defs>
+<rect width="780" height="396" fill="#FFFFFF"/>
+<rect x="8" y="110" width="160" height="140" rx="12" fill="#2F5E52" stroke="#2F5E52" stroke-width="1"/>
+<text x="88" y="139.9" font-size="14" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ANTÉCÉDENTS</text>
+<text x="20" y="162.1" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Indicateurs</text>
+<text x="20" y="178.3" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">  démographiques</text>
+<text x="20" y="194.6" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Personnalité</text>
+<text x="20" y="210.8" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Contexte</text>
+<text x="20" y="227.1" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• …</text>
+<line x1="170" y1="180" x2="215" y2="180" stroke="#1A1C20" stroke-width="3" marker-end="url(#f)"/>
+<circle cx="390" cy="180" r="118" fill="none" stroke="#B7C4BE" stroke-width="7"/><circle cx="390" cy="180" r="58" fill="#2F5E52"/><text x="390" y="176.2" font-size="14" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Capital</text>
+<text x="390" y="193.7" font-size="14" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychologique</text>
+<circle cx="390" cy="62" r="44" fill="#8DB84A"/><text x="390" y="66.4" font-size="12.5" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Espoir</text>
+<circle cx="508" cy="180" r="44" fill="#7FCFA5"/><text x="508" y="176.6" font-size="12.5" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sentiment</text>
+<text x="508" y="192.2" font-size="12.5" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">d'efficacité</text>
+<circle cx="390" cy="298" r="44" fill="#9AA3A8"/><text x="390" y="302.4" font-size="12.5" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Résilience</text>
+<circle cx="272" cy="180" r="44" fill="#E3A43A"/><text x="272" y="184.4" font-size="12.5" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Optimisme</text>
+<text x="390" y="368.4" font-size="12.5" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Les quatre ressources s'influencent et se renforcent mutuellement.</text>
+<line x1="565" y1="180" x2="605" y2="180" stroke="#9A5A22" stroke-width="3" marker-end="url(#fb)"/>
+<rect x="610" y="110" width="162" height="140" rx="12" fill="#9A5A22" stroke="#9A5A22" stroke-width="1"/>
+<text x="691" y="139.9" font-size="14" font-weight="700" fill="#FFF" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">IMPACTS</text>
+<text x="622" y="162.1" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Attitudes,</text>
+<text x="622" y="178.3" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">  comportements</text>
+<text x="622" y="194.6" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Santé</text>
+<text x="622" y="210.8" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Relations</text>
+<text x="622" y="227.1" font-size="13" fill="#FFF" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">• Bien-être</text>
+<text x="390" y="392.2" font-size="12" fill="#555" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">D'après Luthans et Youssef-Morgan (2017).</text>
+</svg>
