@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 705" width="560" height="705" role="img" aria-label="Soi indépendant : frontière fermée, les autres sont séparés. Soi interdépendant : frontière ouverte, les autres en font partie">
+<title>Soi indépendant : frontière fermée, les autres sont séparés. Soi interdépendant : frontière ouverte, les autres en font partie</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="705" fill="#FFFFFF"/>
+<text x="280" y="28" font-size="19" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soi indépendant</text>
+<circle cx="280" cy="180" r="62" fill="#BFD9D6" fill-opacity="0.9" stroke="#2F6E68" stroke-width="2.6"/>
+<circle cx="169" cy="112" r="34" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 153.76549744522922 100.435063274364 L 163.76549744522922 110.435063274364 M 153.76549744522922 110.435063274364 L 163.76549744522922 100.435063274364" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 180.79751490676594 119.36308567394852 L 190.79751490676594 129.36308567394852 M 180.79751490676594 129.36308567394852 L 190.79751490676594 119.36308567394852" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="131" y="106" font-size="14" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mère</text>
+<circle cx="391" cy="112" r="34" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 396.23450255477076 100.43506327436396 L 406.23450255477076 110.43506327436396 M 396.23450255477076 110.43506327436396 L 406.23450255477076 100.43506327436396" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 369.20248509323403 119.36308567394849 L 379.20248509323403 129.3630856739485 M 369.20248509323403 129.3630856739485 L 379.20248509323403 119.36308567394849" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="429" y="106" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Père</text>
+<circle cx="415" cy="190" r="28" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 422.43681531757835 186.33024655719558 L 432.43681531757835 196.33024655719558 M 422.43681531757835 196.33024655719558 L 432.43681531757835 186.33024655719558" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 395.5395584691012 183.9770415030088 L 405.5395584691012 193.9770415030088 M 395.5395584691012 193.9770415030088 L 405.5395584691012 183.9770415030088" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="455" y="197" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fratrie</text>
+<circle cx="376" cy="263" r="30" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 379.651803615609 266.9238815542512 L 389.651803615609 276.9238815542512 M 379.651803615609 276.9238815542512 L 389.651803615609 266.9238815542512" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 359.14570696119915 246.41778489984128 L 369.14570696119915 256.4177848998413 M 359.14570696119915 256.4177848998413 L 369.14570696119915 246.41778489984128" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="406" y="281" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Collègue</text>
+<circle cx="184" cy="263" r="28" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 170.34819638439097 266.9238815542512 L 180.34819638439097 276.9238815542512 M 170.34819638439097 276.9238815542512 L 180.34819638439097 266.9238815542512" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 189.44007947642777 247.8319984622144 L 199.44007947642777 257.8319984622144 M 189.44007947642777 257.8319984622144 L 199.44007947642777 247.8319984622144" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="156" y="280" font-size="14" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ami</text>
+<circle cx="144" cy="184" r="28" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 127.09015760117381 179.53693457132513 L 137.09015760117381 189.53693457132513 M 127.09015760117381 189.53693457132513 L 137.09015760117381 179.53693457132513" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 154.0737099306894 178.59464816035762 L 164.0737099306894 188.59464816035762 M 154.0737099306894 188.59464816035762 L 164.0737099306894 178.59464816035762" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="104" y="190" font-size="14" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ami</text>
+<path d="M 253 183 L 263 193 M 253 193 L 263 183" stroke="#A33A1E" stroke-width="3.4"/>
+<path d="M 275 173 L 285 183 M 275 183 L 285 173" stroke="#A33A1E" stroke-width="3.4"/>
+<path d="M 297 183 L 307 193 M 297 193 L 307 183" stroke="#A33A1E" stroke-width="3.4"/>
+<path d="M 263 205 L 273 215 M 263 215 L 273 205" stroke="#A33A1E" stroke-width="3.4"/>
+<path d="M 287 205 L 297 215 M 287 215 L 297 205" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="280" y="158" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soi</text>
+<text x="280" y="372" font-size="19" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soi interdépendant</text>
+<circle cx="280" cy="520" r="84" fill="#BFD9D6" fill-opacity="0.55" stroke="#2F6E68" stroke-width="2.6" stroke-dasharray="8 6"/>
+<circle cx="200" cy="467" r="34" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 184.89327512821092 455.3480506194912 L 194.89327512821092 465.3480506194912 M 184.89327512821092 465.3480506194912 L 194.89327512821092 455.3480506194912" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 211.92529258974764 474.2760730190757 L 221.92529258974764 484.2760730190757 M 211.92529258974764 484.2760730190757 L 221.92529258974764 474.2760730190757" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="162" y="461" font-size="14" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mère</text>
+<circle cx="360" cy="467" r="34" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 365.1067248717891 455.3480506194912 L 375.1067248717891 465.3480506194912 M 365.1067248717891 465.3480506194912 L 375.1067248717891 455.3480506194912" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 338.07470741025236 474.27607301907574 L 348.07470741025236 484.27607301907574 M 338.07470741025236 484.27607301907574 L 348.07470741025236 474.27607301907574" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="398" y="461" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Père</text>
+<circle cx="378" cy="528" r="28" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 384.581416790092 524.0641972457564 L 394.581416790092 534.0641972457564 M 384.581416790092 534.0641972457564 L 394.581416790092 524.0641972457564" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 357.6841599416149 521.7109921915697 L 367.6841599416149 531.7109921915697 M 357.6841599416149 531.7109921915697 L 367.6841599416149 521.7109921915697" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="417" y="534" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fratrie</text>
+<circle cx="349" cy="585" r="30" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 352.78174593052023 588.5391052434009 L 362.78174593052023 598.5391052434009 M 352.78174593052023 598.5391052434009 L 362.78174593052023 588.5391052434009" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 332.27564927611036 568.033008588991 L 342.27564927611036 578.033008588991 M 332.27564927611036 578.033008588991 L 342.27564927611036 568.033008588991" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="379" y="603" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Collègue</text>
+<circle cx="211" cy="585" r="28" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 197.21825406947977 588.5391052434009 L 207.21825406947977 598.5391052434009 M 197.21825406947977 598.5391052434009 L 207.21825406947977 588.5391052434009" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 216.31013716151656 569.4472221513641 L 226.31013716151656 579.4472221513641 M 216.31013716151656 579.4472221513641 L 226.31013716151656 569.4472221513641" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="182" y="602" font-size="14" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ami</text>
+<circle cx="182" cy="523" r="28" fill="#F7DEB0" fill-opacity=".7" stroke="#C98A1E" stroke-width="2"/>
+<path d="M 165.06700902789945 518.6295476570601 L 175.06700902789945 528.6295476570601 M 165.06700902789945 528.6295476570601 L 175.06700902789945 518.6295476570601" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 192.05056135741503 517.6872612460926 L 202.05056135741503 527.6872612460926 M 192.05056135741503 527.6872612460926 L 202.05056135741503 517.6872612460926" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="142" y="529" font-size="14" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ami</text>
+<path d="M 261 533 L 271 543 M 261 543 L 271 533" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 289 533 L 299 543 M 289 543 L 299 533" stroke="#1A1C20" stroke-width="1.6"/>
+<path d="M 275 549 L 285 559 M 275 559 L 285 549" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="280" y="516" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soi</text>
+<path d="M 65 677 L 75 687 M 65 687 L 75 677" stroke="#A33A1E" stroke-width="3.4"/>
+<text x="84" y="687" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Caractéristiques qui définissent le plus la personne</text>
+</svg>

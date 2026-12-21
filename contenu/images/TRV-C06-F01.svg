@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 415" width="560" height="415" role="img" aria-label="Cadre de la psychologie socio-écologique : écologie sociale, culture, esprit et comportement">
+<title>Cadre de la psychologie socio-écologique : écologie sociale, culture, esprit et comportement</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="415" fill="#FFFFFF"/>
+<ellipse cx="280" cy="85" rx="150" ry="68" fill="#CFE3AE" fill-opacity="1" stroke="#6E9A2E" stroke-width="2"/>
+<text x="280" y="72.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Écologie sociale</text>
+<text x="280" y="94.0" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">environnements physique,</text>
+<text x="280" y="111.5" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sociétal et interpersonnel</text>
+<ellipse cx="115" cy="330" rx="102" ry="62" fill="#F7DEB0" fill-opacity="1" stroke="#C98A1E" stroke-width="2"/>
+<text x="115" y="320" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Culture</text>
+<text x="115" y="342.0" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">symboles, sens,</text>
+<text x="115" y="359.5" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rituels</text>
+<ellipse cx="445" cy="330" rx="102" ry="62" fill="#BFD9D6" fill-opacity="1" stroke="#2F6E68" stroke-width="2"/>
+<text x="445" y="324.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Esprit humain</text>
+<text x="445" y="345.2" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et comportement</text>
+<path d="M 186 148 L 122 262" fill="none" stroke="#1A1C20" stroke-width="4.5" marker-end="url(#f)"/>
+<path d="M 150 268 L 214 154" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M 374 148 L 438 262" fill="none" stroke="#1A1C20" stroke-width="4.5" marker-end="url(#f)"/>
+<path d="M 410 268 L 346 154" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M 220 322 L 338 322" fill="none" stroke="#1A1C20" stroke-width="4.5" marker-end="url(#f)"/>
+<path d="M 340 344 L 222 344" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="76" y="190.0" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Psychologie</text>
+<text x="76" y="206.2" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">socio-écologique</text>
+<text x="484" y="190.0" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Psychologie</text>
+<text x="484" y="206.2" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">socio-écologique</text>
+<text x="280" y="376.0" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Psychologie culturelle</text>
+<text x="280" y="392.2" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(Markus et Kitayama, 1991)</text>
+</svg>

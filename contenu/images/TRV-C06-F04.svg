@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" width="560" height="350" role="img" aria-label="Valeurs culturelles, honte, culpabilité, suppression et symptômes dépressifs">
+<title>Valeurs culturelles, honte, culpabilité, suppression et symptômes dépressifs</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="350" fill="#FFFFFF"/>
+<ellipse cx="82" cy="85" rx="70" ry="42" fill="#F7DEB0" fill-opacity="1" stroke="#C98A1E" stroke-width="2"/>
+<text x="82" y="82.0" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Valeurs</text>
+<text x="82" y="100.8" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">asiatiques</text>
+<ellipse cx="82" cy="265" rx="70" ry="46" fill="#BFD9D6" fill-opacity="1" stroke="#2F6E68" stroke-width="2"/>
+<text x="82" y="254.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Valeurs</text>
+<text x="82" y="270.1" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">européennes-</text>
+<text x="82" y="286.2" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">américaines</text>
+<ellipse cx="238" cy="85" rx="52" ry="36" fill="#F7DEB0" fill-opacity="1" stroke="#C98A1E" stroke-width="2"/>
+<text x="238" y="91" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Honte</text>
+<ellipse cx="238" cy="265" rx="58" ry="36" fill="#BFD9D6" fill-opacity="1" stroke="#2F6E68" stroke-width="2"/>
+<text x="238" y="271" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Culpabilité</text>
+<ellipse cx="362" cy="175" rx="60" ry="38" fill="#E9CDB2" fill-opacity="1" stroke="#8A5A33" stroke-width="2"/>
+<text x="362" y="181" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Suppression</text>
+<ellipse cx="505" cy="175" rx="52" ry="42" fill="#CFE3AE" fill-opacity="1" stroke="#6E9A2E" stroke-width="2"/>
+<text x="505" y="171.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Symptômes</text>
+<text x="505" y="188.5" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dépressifs</text>
+<path d="M 152 85 L 184 85" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="168" y="74" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,36</text>
+<path d="M 152 265 L 178 265" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="166" y="254" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,62</text>
+<path d="M 278 107 L 322 144" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="290" y="142" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,30</text>
+<path d="M 282 242 L 322 206" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="290" y="218" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">−0,17</text>
+<path d="M 422 175 L 452 175" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="438" y="163" font-size="13" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,12</text>
+<path d="M 288 74 C 380 50 470 70 497 131" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="420" y="62" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,48</text>
+<path d="M 294 274 C 380 300 470 285 497 219" fill="none" stroke="#1A1C20" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="420" y="304" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">−0,20</text>
+<path d="M 44 122 C 14 155 14 190 42 226" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M 42 226 C 14 190 14 155 44 122" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M 224 122 C 196 155 196 195 222 228" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M 222 228 C 196 195 196 155 224 122" fill="none" stroke="#1A1C20" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="280" y="336" font-size="13" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Signe − : plus il y a de culpabilité, moins il y a de suppression ou de symptômes</text>
+</svg>

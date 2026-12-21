@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 342" width="560" height="342" role="img" aria-label="Internalisation du stigmate : le stigmate vécu et le stigmate perçu nourrissent l'auto-stigmatisation, qui nuit au bien-être et au rétablissement">
+<title>Internalisation du stigmate : le stigmate vécu et le stigmate perçu nourrissent l'auto-stigmatisation, qui nuit au bien-être et au rétablissement</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="342" fill="#FFFFFF"/>
+<rect x="20" y="40" width="165" height="70" rx="8" fill="#F7DEB0" stroke="#C98A1E" stroke-width="2"/>
+<text x="102" y="70.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stigmate</text>
+<text x="102" y="91.2" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vécu</text>
+<rect x="20" y="230" width="165" height="70" rx="8" fill="#F7DEB0" stroke="#C98A1E" stroke-width="2"/>
+<text x="102" y="260.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stigmate</text>
+<text x="102" y="281.2" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">perçu</text>
+<rect x="245" y="135" width="140" height="70" rx="8" fill="#BFD9D6" stroke="#2F6E68" stroke-width="2"/>
+<text x="315" y="165.0" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Auto-</text>
+<text x="315" y="185.0" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">stigmatisation</text>
+<rect x="440" y="135" width="110" height="70" rx="8" fill="#CFE3AE" stroke="#6E9A2E" stroke-width="2"/>
+<text x="495" y="160.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Bien-être et</text>
+<text x="495" y="176.1" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rétablisse-</text>
+<text x="495" y="192.2" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ment</text>
+<path d="M 185 85 L 258 133" fill="none" stroke="#1A1C20" stroke-width="3" marker-end="url(#f)"/>
+<path d="M 185 255 L 258 207" fill="none" stroke="#1A1C20" stroke-width="3" marker-end="url(#f)"/>
+<path d="M 385 170 L 438 170" fill="none" stroke="#1A1C20" stroke-width="3" marker-end="url(#f)"/>
+<path d="M 102 40 L 102 18 L 495 18 L 495 133" fill="none" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M 102 300 L 102 324 L 495 324 L 495 207" fill="none" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M 50 112 L 50 228" fill="none" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M 50 228 L 50 112" fill="none" stroke="#1A1C20" stroke-width="1.8" marker-end="url(#f)"/>
+<text x="60" y="176" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,34</text>
+<text x="228" y="98" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,55</text>
+<text x="228" y="252" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,12</text>
+<text x="411" y="160" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0,37</text>
+<text x="228" y="62.0" font-size="13" fill="#A33A1E" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">plus fort si la culture</text>
+<text x="228" y="78.2" font-size="13" fill="#A33A1E" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">est collectiviste</text>
+<text x="228" y="276.0" font-size="13" fill="#A33A1E" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">plus fort si la culture</text>
+<text x="228" y="292.2" font-size="13" fill="#A33A1E" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">est collectiviste</text>
+</svg>
