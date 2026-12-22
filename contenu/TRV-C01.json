@@ -4,16 +4,16 @@
   "chapitre": "TRV-C01",
   "ordre": 1,
   "titre": "Introduction, normal et pathologique",
-  "mise_a_jour": "2026-12-20",
+  "mise_a_jour": "2026-12-22",
   "dernier_id": {
     "notion": 22,
-    "question": 45,
-    "reference": 12
+    "question": 48,
+    "reference": 13
   },
   "cours": [
     {
       "titre": "1. Expliquer une psychopathologie : du modèle bio-psycho-social à Kinderman",
-      "texte": "Le cours présente deux **modèles explicatifs du développement d'une psychopathologie**.\n\n### Le modèle bio-psycho-social\n\nC'est une **conceptualisation bio-psycho-sociale**, **issue du modèle médical**. Chaque déterminant (biologique, psychologique, social) explique une **part variable** de la psychopathologie.\n\n![Modèle bio-psycho-social : trois cercles qui se recoupent, la santé mentale au centre. Redessiné d'après la dia 24 de l'introduction (libellés traduits de l'anglais).](images/TRV-C01-F01.svg)\n\n#### Le schéma : composantes\n\nTrois cercles qui se recoupent.\n\n| Cercle | Exemples |\n|---|---|\n| **Biologique** | santé physique, handicap, vulnérabilités génétiques |\n| **Psychologique** | estime de soi, coping, compétences sociales |\n| **Social** | pairs, école, circonstances familiales |\n\n#### Le schéma : ce qui se trouve aux intersections\n\n1. Biologique + psychologique : **tempérament, QI**.\n2. Biologique + social : **effets des drogues**.\n3. Psychologique + social : **relations familiales, trauma**.\n4. Les trois ensemble, au centre : la **santé mentale**.\n\n### L'ajout des processus psychologiques\n\nLe modèle suivant (Kinderman et Tai, 2007 ; Nef, Philippot et Verhofstadt, 2012) ajoute les **processus psychologiques**, dits **transdiagnostiques**, comme **médiateurs** des problèmes mentaux. C'est une **modélisation psychologique** qui vise à **expliquer et prédire** les facteurs **proximaux** (les processus psychologiques) et **distaux** (facteurs biologiques, sociaux et circonstanciels) qui jouent un rôle dans l'**apparition** et le **maintien** des difficultés psychologiques.\n\n![Modèle de Kinderman : des causes distales aux problèmes secondaires, en passant par les processus psychologiques. Redessiné d'après la dia 25 de l'introduction.](images/TRV-C01-F02.svg)\n\n#### Le modèle de Kinderman : composantes\n\n1. **Causes distales** : facteurs **biologiques**, **sociaux**, **circonstanciels et événements de vie**.\n2. **Causes proximales** : processus psychologiques **intra-individuels** et processus **interpersonnels, relationnels**.\n3. **Problèmes psychologiques** (phénomènes psychologiques perturbés).\n4. **Problèmes secondaires**.\n\n#### Le modèle de Kinderman : liens, dans l'ordre\n\n1. Les facteurs sociaux s'influencent mutuellement avec les facteurs biologiques, et avec les facteurs circonstanciels (doubles flèches).\n2. Chacun des trois agit sur les **processus psychologiques** : la flèche des facteurs biologiques pointe vers les processus intra-individuels, celle des facteurs circonstanciels vers les processus interpersonnels, celle des facteurs sociaux vers l'ensemble des processus.\n3. Les processus intra-individuels et interpersonnels **s'influencent l'un l'autre**, en boucle.\n4. Ces processus mènent aux **problèmes psychologiques**.\n5. Les problèmes psychologiques mènent aux **problèmes secondaires**.\n\n**À retenir :** les causes distales n'agissent pas directement, elles passent par les processus psychologiques.\n\n> **Complément (Kinderman et Tai, 2007)** : la perturbation des processus psychologiques est la voie finale commune vers le trouble. La pauvreté est un exemple de facteur social, les abus subis dans l'enfance un exemple de facteur circonstanciel. L'article n'emploie pas les mots « distal » et « proximal », qui sont ceux du cours.\n\n### Les quatre implications du modèle\n\n- Un même trouble peut avoir **plusieurs causes** (étiopathologie multiple).\n- La conceptualisation de cas est **hypothétique** : basée sur la théorie, modifiée par ce que dit le patient.\n- On peut **intégrer diverses approches** valides et cohérentes, pour une compréhension multidisciplinaire et éclectique.\n- On intervient sur les **processus dysfonctionnels en jeu** plutôt que sur les causes distales, parfois **immodifiables**.",
+      "texte": "Le cours présente deux **modèles explicatifs du développement d'une psychopathologie**.\n\n### Le modèle bio-psycho-social\n\nC'est une **conceptualisation bio-psycho-sociale**, **issue du modèle médical**. Chaque déterminant (biologique, psychologique, social) explique une **part variable** de la psychopathologie.\n\n![Modèle bio-psycho-social : trois cercles qui se recoupent, la santé mentale au centre. Redessiné d'après la dia 24 de l'introduction (libellés traduits de l'anglais).](images/TRV-C01-F01.svg)\n\n#### Le schéma : composantes\n\nTrois cercles qui se recoupent.\n\n| Cercle | Exemples |\n|---|---|\n| **Biologique** | santé physique, handicap, vulnérabilités génétiques |\n| **Psychologique** | estime de soi, coping, compétences sociales |\n| **Social** | pairs, école, circonstances familiales |\n\n#### Le schéma : ce qui se trouve aux intersections\n\n1. Biologique + psychologique : **tempérament, QI**.\n2. Biologique + social : **effets des drogues**.\n3. Psychologique + social : **relations familiales, trauma**.\n4. Les trois ensemble, au centre : la **santé mentale**.\n\n### L'ajout des processus psychologiques\n\nLe modèle suivant (Kinderman et Tai, 2007 ; Nef, Philippot et Verhofstadt, 2012) ajoute les **processus psychologiques**, dits **transdiagnostiques**, comme **médiateurs** des problèmes mentaux. C'est une **modélisation psychologique** qui vise à **expliquer et prédire** les facteurs **proximaux** (les processus psychologiques) et **distaux** (facteurs biologiques, sociaux et circonstanciels) qui jouent un rôle dans l'**apparition** et le **maintien** des difficultés psychologiques.\n\n![Modèle de Kinderman : des causes distales aux problèmes secondaires, en passant par les processus psychologiques. Redessiné d'après la dia 25 de l'introduction.](images/TRV-C01-F02.svg)\n\n#### Le modèle de Kinderman : composantes\n\n1. **Causes distales** : facteurs **biologiques**, **sociaux**, **circonstanciels et événements de vie**.\n2. **Causes proximales** : processus psychologiques **intra-individuels** et processus **interpersonnels, relationnels**.\n3. **Problèmes psychologiques** (phénomènes psychologiques perturbés).\n4. **Problèmes secondaires**.\n\n#### Le modèle de Kinderman : liens, dans l'ordre\n\n1. Les facteurs sociaux s'influencent mutuellement avec les facteurs biologiques, et avec les facteurs circonstanciels (doubles flèches).\n2. Chacun des trois agit sur les **processus psychologiques** : la flèche des facteurs biologiques pointe vers les processus intra-individuels, celle des facteurs circonstanciels vers les processus interpersonnels, celle des facteurs sociaux vers l'ensemble des processus.\n3. Les processus intra-individuels et interpersonnels **s'influencent l'un l'autre**, en boucle.\n4. Ces processus mènent aux **problèmes psychologiques**.\n5. Les problèmes psychologiques mènent aux **problèmes secondaires**.\n\n**À retenir :** les causes distales n'agissent pas directement, elles passent par les processus psychologiques.\n\n> **Complément (Kinderman, 2005)** : Kinderman critique le modèle bio-psycho-social. En principe, il traite les trois déterminants comme des partenaires égaux ; en pratique, le biologique domine, et le psychologique et le social ne sont vus que comme des modulateurs de son effet. D'où son modèle, où les processus psychologiques sont la voie commune.\n\n> **Complément (Kinderman et Tai, 2007)** : la perturbation des processus psychologiques est la voie finale commune vers le trouble. La pauvreté est un exemple de facteur social, les abus subis dans l'enfance un exemple de facteur circonstanciel. L'article n'emploie pas les mots « distal » et « proximal », qui sont ceux du cours.\n\n### Les quatre implications du modèle\n\n- Un même trouble peut avoir **plusieurs causes** (étiopathologie multiple).\n- La conceptualisation de cas est **hypothétique** : basée sur la théorie, modifiée par ce que dit le patient.\n- On peut **intégrer diverses approches** valides et cohérentes, pour une compréhension multidisciplinaire et éclectique.\n- On intervient sur les **processus dysfonctionnels en jeu** plutôt que sur les causes distales, parfois **immodifiables**.",
       "notions": [
         "TRV-C01-N20",
         "TRV-C01-N01",
@@ -25,7 +25,8 @@
       ],
       "refs": [
         "TRV-C01-R01",
-        "TRV-C01-R02"
+        "TRV-C01-R02",
+        "TRV-C01-R13"
       ]
     },
     {
@@ -131,7 +132,7 @@
     },
     {
       "titre": "9. La dépression, pathologie transversale, et le deuil normal",
-      "texte": "### Trouble dépressif persistant (DSM-5)\n\n- **Humeur dépressive**\n- **2 symptômes au moins parmi 6** : appétit perturbé, sommeil perturbé, fatigue, faible estime de soi, difficultés de concentration, perte d'espoir\n- **Durée : 2 ans**\n\n> **Complément (DSM-5, 2013)** : chez l'enfant et l'adolescent, 1 an suffit.\n\n### Pourquoi « transversale » ?\n\n- Elle peut apparaître **de l'enfance à la sénescence** (lifespan).\n- Lien potentiel avec un **trauma** (psychotraumatismes).\n- Impact sur les **systèmes relationnels** (relationnelle).\n- **Comorbidités**.\n- **Différents regards** selon les orientations.\n\n### Dépression ? Le cas de M. L.\n\nM. L., 58 ans, consulte à la demande de son médecin traitant, inquiet d'un changement marqué de son comportement depuis plusieurs semaines.\n\n- **Perte d'intérêt** pour ses activités habituelles (lecture, promenades quotidiennes).\n- **Fatigue** persistante, **réveils précoces**, perte d'appétit, **perte de 3 kg** en un mois.\n- **Pensées récurrentes sur le sens de la vie**, avec une forme de résignation, **sans idées suicidaires actives**.\n- **Tristesse profonde**, qu'il qualifie de « normale » mais « envahissante » ; difficultés de concentration au travail.\n- **Pas d'antécédent psychiatrique**, pas de ralentissement psychomoteur franc, pas de culpabilité excessive.\n\nLe cours conclut : **deuil normal**.\n\n**À retenir :** des symptômes dépressifs ne suffisent pas à conclure à un trouble.\n\n> **Complément (DSM-5, 2013)** : une réaction attendue, ou approuvée par la culture, à un stress ou à une perte n'est pas un trouble mental.",
+      "texte": "### Trouble dépressif persistant (DSM-5)\n\n- **Humeur dépressive**\n- **2 symptômes au moins parmi 6** : dysrégulation de l'appétit, dysrégulation du sommeil, fatigue, faible estime de soi, difficultés de concentration, perte d'espoir\n- **Durée : 2 ans**\n\n> **Complément (DSM-5, 2013)** : le trouble dépressif persistant est un nom nouveau du DSM-5, qui regroupe l'ancien trouble dysthymique et la dépression majeure chronique. L'humeur dépressive est présente la plus grande partie de la journée, plus d'un jour sur deux. Appétit : perte d'appétit ou hyperphagie ; sommeil : insomnie ou hypersomnie ; fatigue : manque d'énergie ; concentration : ou difficulté à prendre des décisions. Chez l'enfant et l'adolescent, 1 an suffit.\n\n### Pourquoi « transversale » ?\n\n- Elle peut apparaître **de l'enfance à la sénescence** (lifespan).\n- Lien potentiel avec un **trauma** (psychotraumatismes).\n- Impact sur les **systèmes relationnels** (relationnelle).\n- **Comorbidités**.\n- **Différents regards** selon les orientations.\n\n### Dépression ? Le cas de M. L.\n\nM. L., 58 ans, consulte à la demande de son médecin traitant, inquiet d'un changement marqué de son comportement depuis plusieurs semaines.\n\n- **Perte d'intérêt** pour ses activités habituelles (lecture, promenades quotidiennes).\n- **Fatigue** persistante, **réveils précoces**, perte d'appétit, **perte de 3 kg** en un mois.\n- **Pensées récurrentes sur le sens de la vie**, avec une forme de résignation, **sans idées suicidaires actives**.\n- **Tristesse profonde**, qu'il qualifie de « normale » mais « envahissante » ; difficultés de concentration au travail.\n- **Pas d'antécédent psychiatrique**, pas de ralentissement psychomoteur franc, pas de culpabilité excessive.\n\nLe cours conclut : **deuil normal**.\n\n**À retenir :** des symptômes dépressifs ne suffisent pas à conclure à un trouble.\n\n> **Complément (DSM-5, 2013)** : une réaction attendue, ou approuvée par la culture, à un stress ou à une perte n'est pas un trouble mental.",
       "notions": [
         "TRV-C01-N12",
         "TRV-C01-N19",
@@ -212,6 +213,12 @@
     {
       "id": "TRV-C01-R12",
       "citation": "Vallerand et Verner-Filion, « Passion et addiction : théorie et recherche »"
+    },
+    {
+      "id": "TRV-C01-R13",
+      "citation": "Kinderman, P. (2005). A psychological model of mental disorder. *Harvard Review of Psychiatry*, 13(4), 206-217.",
+      "lien": "https://doi.org/10.1080/10673220500243349",
+      "note": "Cité par Kinderman et Tai (2007)."
     }
   ],
   "notions": [
@@ -225,7 +232,7 @@
         "Nef, Philippot et Verhofstadt (2012)"
       ],
       "pieges": [
-        "Distal = facteurs biologiques, sociaux, circonstanciels ; proximal = processus psychologiques."
+        "Distal = facteurs biologiques, sociaux et circonstanciels (dont les événements de vie) ; proximal = processus psychologiques."
       ],
       "sources": [
         "Intro dia 25",
@@ -239,7 +246,7 @@
     {
       "id": "TRV-C01-N02",
       "titre": "Les quatre implications du modèle",
-      "definition": "Étiopathologie multiple ; conceptualisation de cas hypothétique ; intégration de diverses approches ; interventions centrées sur les processus en jeu.",
+      "definition": "① Étiopathologie multiple : plusieurs causes possibles pour un même trouble.\n② Conceptualisation de cas hypothétique : basée sur la théorie, modifiée par ce que dit le patient.\n③ Intégration de diverses approches, valides et cohérentes : une compréhension multidisciplinaire et éclectique.\n④ Interventions centrées sur les processus dysfonctionnels en jeu.",
       "idee_cle": "On travaille sur les processus, car les causes distales sont parfois immodifiables.",
       "liens": [
         "TRV-C01-N01"
@@ -275,7 +282,7 @@
     {
       "id": "TRV-C01-N05",
       "titre": "Les deux sens de « psychopathologie » (APA)",
-      "definition": "1. L'étude scientifique des troubles mentaux. 2. Les manifestations comportementales ou cognitives de ces troubles.",
+      "definition": "① L'étude scientifique des troubles mentaux (fondements théoriques, étiologie, évolution, symptômes, diagnostic, traitement). Dans ce sens, le terme est parfois synonyme de psychologie anormale (abnormal psychology).\n② Les manifestations comportementales ou cognitives de ces troubles. Dans ce sens, il est parfois synonyme de trouble mental.",
       "idee_cle": "Une science, et les manifestations qu'elle étudie.",
       "pieges": [
         "APA désigne ici l'American Psychological Association, pas l'association de psychiatrie qui publie le DSM."
@@ -288,7 +295,7 @@
     {
       "id": "TRV-C01-N06",
       "titre": "Les trois critères du trouble mental",
-      "definition": "1. Dysfonctionnement psychologique. 2. Détresse personnelle ou déficience fonctionnelle. 3. Caractère inhabituel ou inattendu dans un contexte culturel donné.",
+      "definition": "① Dysfonctionnement psychologique\n② Détresse personnelle ou déficience fonctionnelle\n③ Caractère inhabituel ou inattendu dans un contexte culturel donné",
       "idee_cle": "Dysfonctionnement, détresse ou déficience, caractère atypique.",
       "exemple": "Cindy : cache et noie ses émotions (1) ; honte et perte du logement (2) ; fait la fête sans pouvoir s'arrêter (3).",
       "pieges": [
@@ -305,7 +312,7 @@
     {
       "id": "TRV-C01-N07",
       "titre": "Pourquoi aucun critère ne suffit",
-      "definition": "Une cassure peut être normale et temporaire ; la souffrance est parfois normale, et parfois absente d'un trouble ; le rare n'est pas toujours pathologique, et le fréquent l'est parfois.",
+      "definition": "① Une cassure peut être normale et passagère.\n② La souffrance est parfois normale (deuil, rupture), et parfois absente d'un trouble.\n③ Le rare n'est pas toujours pathologique, et ce qui est accepté l'est parfois.",
       "idee_cle": "Chaque critère a ses contre-exemples : il faut les croiser.",
       "liens": [
         "TRV-C01-N06"
@@ -367,7 +374,7 @@
     {
       "id": "TRV-C01-N11",
       "titre": "L'étendue et l'accumulation",
-      "definition": "Étendue de la symptomatologie, accumulation de facteurs aggravants et épuisement des ressources.",
+      "definition": "① Étendue de la symptomatologie (nombre de difficultés)\n② Accumulation de facteurs aggravants\n③ Épuisement des ressources",
       "idee_cle": "Un processus d'abord adaptatif devient pathologique quand les contextes s'élargissent et que les ressources s'épuisent.",
       "auteurs": [
         "Kreusch et Quertemont (2011)"
@@ -384,11 +391,14 @@
     {
       "id": "TRV-C01-N12",
       "titre": "Le trouble dépressif persistant (DSM-5)",
-      "definition": "Humeur dépressive, avec au moins 2 symptômes parmi 6 (appétit, sommeil, fatigue, faible estime de soi, concentration, perte d'espoir), pendant 2 ans.",
-      "idee_cle": "Humeur dépressive, 2 symptômes, 2 ans.",
+      "definition": "① Humeur dépressive\n② Au moins 2 symptômes parmi 6 : dysrégulation de l'appétit (perte d'appétit ou hyperphagie), dysrégulation du sommeil (insomnie ou hypersomnie), fatigue (manque d'énergie), faible estime de soi, difficultés de concentration (ou à prendre des décisions), perte d'espoir\n③ Durée : 2 ans (1 an chez l'enfant et l'adolescent)",
+      "idee_cle": "Humeur dépressive, 2 symptômes sur 6, pendant 2 ans.",
       "sources": [
         "Intro dia 69",
         "Amel p. 14"
+      ],
+      "pieges": [
+        "Nom nouveau du DSM-5 : il regroupe l'ancien trouble dysthymique et la dépression majeure chronique du DSM-IV."
       ]
     },
     {
@@ -433,8 +443,8 @@
     {
       "id": "TRV-C01-N15",
       "titre": "Les quatre facettes de l'impulsivité",
-      "definition": "Recherche de sensations, manque de préméditation, urgence (négative, positive), manque de persévérance. L'impulsivité est une composante transdiagnostique.",
-      "idee_cle": "À chaque facette correspond un processus psychologique.",
+      "definition": "Composante transdiagnostique, donnée au cours comme exemple de la notion de contrôle. Quatre facettes, chacune liée à un processus psychologique :\n① Recherche de sensations → sensibilité aux récompenses\n② Manque de préméditation → prise en compte des conséquences\n③ Urgence (négative, positive) → inhibition des réponses dominantes : retenir une réaction automatique ou très forte\n④ Manque de persévérance → résistance aux pensées intrusives",
+      "idee_cle": "Un même processus se retrouve dans plusieurs troubles : c'est le sens de « transdiagnostique ».",
       "auteurs": [
         "Billieux et al. (2018)"
       ],
@@ -491,7 +501,7 @@
     {
       "id": "TRV-C01-N19",
       "titre": "Pourquoi la dépression est une pathologie transversale",
-      "definition": "Elle apparaît de l'enfance à la sénescence, peut être liée à un trauma, a un impact sur les systèmes relationnels, s'accompagne de comorbidités et reçoit différents regards selon les orientations.",
+      "definition": "① De l'enfance à la sénescence (lifespan)\n② Lien potentiel avec un trauma (psychotraumatismes)\n③ Impact sur les systèmes relationnels (relationnelle)\n④ Comorbidités : elle peut accompagner d'autres troubles\n⑤ Différents regards selon les orientations théoriques",
       "idee_cle": "Toutes les parties du cours peuvent l'éclairer.",
       "liens": [
         "TRV-C01-N12"
@@ -517,7 +527,7 @@
     {
       "id": "TRV-C01-N21",
       "titre": "Ce qu'étudie chaque approche",
-      "definition": "Relationnelle : la souffrance dans son contexte relationnel. Intégrative : un maximum de niveaux, sans préséance. Psychotraumatismes : la souffrance consécutive à un trauma. Lifespan : la souffrance de l'enfant à la personne âgée.",
+      "definition": "① Relationnelle : la souffrance dans son contexte relationnel\n② Intégrative : un maximum de niveaux, sans préséance\n③ Psychotraumatismes : la souffrance consécutive à un trauma\n④ Lifespan : la souffrance de l'enfant à la personne âgée",
       "idee_cle": "À chaque approche son objet.",
       "liens": [
         "TRV-C01-N04"
@@ -560,12 +570,13 @@
         "Les problèmes secondaires, comme causes distales des problèmes mentaux"
       ],
       "bonne": 0,
-      "explication": "Les processus psychologiques sont les causes proximales, par lesquelles passent les autres facteurs. Les facteurs biologiques et sociaux étaient déjà dans le modèle bio-psycho-social, et ce sont des causes distales. Les problèmes secondaires viennent à la fin de la chaîne.",
+      "explication": "Les processus psychologiques sont les causes proximales, par lesquelles passent les autres facteurs. Les facteurs biologiques et sociaux étaient déjà dans le modèle bio-psycho-social, et ce sont des causes distales. Les problèmes secondaires viennent à la fin de la chaîne. Complément (Kinderman, 2005) : en principe, les trois déterminants sont des partenaires égaux ; en pratique, le biologique domine, et le psychologique et le social ne sont vus que comme des modulateurs de son effet. Le cours ne développe pas cette critique.",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 20 ; Intro dia 25",
       "refs": [
         "TRV-C01-R01",
-        "TRV-C01-R02"
+        "TRV-C01-R02",
+        "TRV-C01-R13"
       ],
       "origine": "examen"
     },
@@ -596,8 +607,8 @@
       "notion": "TRV-C01-N01",
       "type": "flash",
       "enonce": "Modèle de Kinderman : cite les composantes, de gauche à droite.",
-      "reponse": "Causes distales, causes proximales (processus psychologiques), problèmes psychologiques, problèmes secondaires.",
-      "explication": "Causes distales : biologiques, sociales, circonstancielles et événements de vie. Causes proximales : processus intra-individuels et interpersonnels.",
+      "reponse": "① Causes distales : facteurs biologiques, sociaux et circonstanciels\n② Causes proximales : processus psychologiques, intra-individuels et interpersonnels\n③ Problèmes psychologiques\n④ Problèmes secondaires",
+      "explication": "Les causes distales n'agissent pas directement : elles passent par les processus psychologiques (causes proximales).",
       "difficulte": 2,
       "source": "Intro dia 25",
       "refs": [
@@ -611,7 +622,7 @@
       "notion": "TRV-C01-N01",
       "type": "flash",
       "enonce": "Modèle de Kinderman : explique les liens entre les composantes.",
-      "reponse": "Les causes distales agissent sur les processus psychologiques, qui s'influencent entre eux. Ces processus mènent aux problèmes psychologiques, puis aux problèmes secondaires.",
+      "reponse": "① Les causes distales s'influencent entre elles et agissent sur les processus psychologiques.\n② Les processus intra-individuels et interpersonnels s'influencent en boucle.\n③ Ces processus mènent aux problèmes psychologiques,\n④ puis aux problèmes secondaires.",
       "explication": "Les facteurs sociaux s'influencent aussi mutuellement avec les facteurs biologiques et circonstanciels.",
       "difficulte": 3,
       "source": "Intro dia 25",
@@ -627,18 +638,21 @@
       "type": "flash",
       "enonce": "Que dit le modèle bio-psycho-social ?",
       "reponse": "Les déterminants biologiques, psychologiques et sociaux expliquent chacun une part variable de la psychopathologie.",
-      "explication": "Il est issu du modèle médical. Le modèle de Kinderman y ajoute les processus psychologiques comme médiateurs.",
+      "explication": "Il est issu du modèle médical. Le modèle de Kinderman y ajoute les processus psychologiques comme médiateurs. Complément (Kinderman, 2005) : en principe, les trois déterminants sont des partenaires égaux ; en pratique, le biologique domine, et le psychologique et le social ne sont vus que comme des modulateurs de son effet. Le cours ne développe pas cette critique.",
       "difficulte": 1,
       "source": "Intro dia 24",
-      "origine": "generee"
+      "origine": "generee",
+      "refs": [
+        "TRV-C01-R13"
+      ]
     },
     {
       "id": "TRV-C01-Q002",
       "notion": "TRV-C01-N02",
       "type": "flash",
       "enonce": "Cite les quatre implications du modèle de Kinderman.",
-      "reponse": "1. Plusieurs causes pour un même trouble. 2. Conceptualisation de cas hypothétique. 3. Intégration de diverses approches. 4. Interventions sur les processus en jeu.",
-      "explication": "La dernière est la plus pratique : les causes distales sont parfois immodifiables.",
+      "reponse": "① Étiopathologie multiple : plusieurs causes possibles pour un même trouble.\n② Conceptualisation de cas hypothétique : basée sur la théorie, modifiée par ce que dit le patient.\n③ Intégration de diverses approches, valides et cohérentes : une compréhension multidisciplinaire et éclectique.\n④ Interventions centrées sur les processus dysfonctionnels en jeu, plutôt que sur les causes distales, parfois immodifiables.",
+      "explication": "La dernière est la plus pratique : on agit sur ce qui peut changer, les processus.",
       "difficulte": 3,
       "source": "Intro dia 26",
       "origine": "generee"
@@ -648,7 +662,7 @@
       "notion": "TRV-C01-N06",
       "type": "flash",
       "enonce": "Cite les trois critères du trouble mental vus au cours.",
-      "reponse": "1. Dysfonctionnement psychologique. 2. Détresse personnelle ou déficience fonctionnelle. 3. Caractère inhabituel ou inattendu dans un contexte culturel donné.",
+      "reponse": "① Dysfonctionnement psychologique\n② Détresse personnelle ou déficience fonctionnelle\n③ Caractère inhabituel ou inattendu dans un contexte culturel donné",
       "explication": "Aucun ne suffit à lui seul. Écart avec la source (DSM-5, 2013) : le cours les attribue au DSM-5, mais cette liste est la définition de Barlow et Durand.",
       "difficulte": 1,
       "source": "Intro dia 49",
@@ -662,12 +676,12 @@
       "choix": [
         "L'absence de souffrance est une caractéristique de certains troubles",
         "Un comportement accepté par la société peut être pathologique",
-        "Une cassure dans le fonctionnement habituel suffit pour parler de trouble",
+        "Une cassure dans le fonctionnement habituel suffit, à elle seule, pour parler de trouble mental",
         "Un comportement rare peut être normal",
         "La souffrance est normale dans de nombreux contextes"
       ],
       "bonne": 2,
-      "explication": "Une cassure peut être normale et temporaire, comme la peur lors de l'arrêt brutal d'un véhicule. Les autres propositions sont les limites des critères 2 et 3, telles que le cours les donne.",
+      "explication": "C'est la proposition fausse : aucun critère ne suffit seul. Une cassure peut être normale et passagère, comme la peur lors de l'arrêt brutal d'un véhicule. Les autres propositions sont justes : ce sont les limites des critères 2 et 3, telles que le cours les donne.",
       "difficulte": 2,
       "source": "Intro dias 50-52",
       "refs": [
@@ -680,8 +694,8 @@
       "notion": "TRV-C01-N07",
       "type": "flash",
       "enonce": "Donne un contre-exemple pour chacun des trois critères du trouble mental.",
-      "reponse": "1. La peur lors de l'arrêt brutal d'un véhicule. 2. La souffrance après la perte d'un proche. 3. Les artistes : atypiques, pas pathologiques.",
-      "explication": "Autres contre-exemples du cours : s'évanouir à la vue du sang ; l'alexithymie (trouble sans souffrance) ; le binge drinking (accepté mais pathologique).",
+      "reponse": "① Dysfonctionnement : une cassure peut être normale et passagère (peur lors de l'arrêt brutal d'un véhicule).\n② Détresse : la souffrance est normale dans certains contextes, et elle passe (perte d'un proche).\n③ Caractère inhabituel : le rare n'est pas toujours pathologique (artistes, adolescents).\nÀ retenir : pris seul, chaque critère peut décrire un état normal, souvent passager.",
+      "explication": "Autres contre-exemples du cours : s'évanouir à la vue du sang (critère 1) ; l'alexithymie, un trouble sans souffrance (critère 2) ; le binge drinking, accepté mais pathologique (critère 3).",
       "difficulte": 3,
       "source": "Intro dias 50-52",
       "refs": [
@@ -694,7 +708,7 @@
       "notion": "TRV-C01-N11",
       "type": "ouverte",
       "enonce": "Décrivez un processus non pathologique et expliquez, de manière transversale, comment il peut devenir pathologique.",
-      "reponse_modele": "Processus choisi : la consommation d'alcool. Au départ, elle est en général adaptative : se sentir plus à l'aise en société, calmer l'anxiété. Elle devient pathologique quand deux mouvements se combinent (Kreusch et Quertemont, 2011) : les contextes internes et externes qui entraînent la consommation s'élargissent, et les ressources pour la contrôler diminuent (support social, fonctions exécutives). Les conséquences négatives s'accumulent alors pour la personne et son entourage.\n\nOn repère ce passage avec plusieurs critères croisés : perte de contrôle, chronicité, étendue des symptômes, détresse personnelle et impact fonctionnel. Aucun ne suffit seul : boire en soirée est socialement accepté et peut pourtant être pathologique.\n\nLecture transversale : des facteurs distaux (biologiques, sociaux, événements de vie) agissent à travers des processus psychologiques (modèle de Kinderman). Chez Cindy, une rupture et une tromperie (événements de vie), un évitement des émotions (processus intra-individuel), des modèles familiaux (regard développemental) et un isolement croissant (regard relationnel) se combinent. Les approches se complètent, comme les couches d'un millefeuille.",
+      "reponse_modele": "① Le processus de départ : la consommation d'alcool, en général adaptative au début (se sentir plus à l'aise en société, calmer l'anxiété).\n\n② La bascule (Kreusch et Quertemont, 2011) : deux mouvements se combinent. Les contextes internes et externes qui entraînent la consommation s'élargissent, et les ressources pour la contrôler diminuent (support social, fonctions exécutives). Les conséquences négatives s'accumulent pour la personne et son entourage.\n\n③ Les critères du passage au pathologique, à croiser : perte de contrôle, chronicité, étendue des symptômes, détresse personnelle et impact fonctionnel. Aucun ne suffit seul : boire en soirée est socialement accepté et peut pourtant être pathologique.\n\n④ La lecture transversale (modèle de Kinderman) : des causes distales agissent à travers des processus psychologiques. Par exemple, une vulnérabilité génétique (biologique), des pairs qui boivent (social) ou une rupture (événement de vie) passent par l'évitement des émotions ou l'isolement (processus). Chez Cindy, la tromperie découverte (événement de vie), l'évitement de ses émotions (processus intra-individuel), les modèles de sa famille (regard développemental) et l'isolement (regard relationnel) se combinent. Les approches se complètent, comme les couches d'un millefeuille.",
       "criteres": [
         {
           "texte": "Décrit un processus et sa fonction adaptative au départ",
@@ -766,8 +780,8 @@
       "notion": "TRV-C01-N11",
       "type": "flash",
       "enonce": "Quels sont les trois éléments à regarder dans la notion d'étendue et d'accumulation ?",
-      "reponse": "L'étendue de la symptomatologie, l'accumulation de facteurs aggravants et l'épuisement des ressources.",
-      "explication": "Dans l'exemple de l'alcool, les ressources qui s'épuisent sont le support social et les fonctions exécutives.",
+      "reponse": "① Étendue de la symptomatologie : le nombre de difficultés (Cindy : tristesse, alcool, honte)\n② Accumulation de facteurs aggravants (Cindy : relation violente, pertes financières, la rue)\n③ Épuisement des ressources (Cindy : perte du travail et des loisirs, isolement ; pour l'alcool : support social, fonctions exécutives)",
+      "explication": "C'est la dimension qui s'ajoute à l'intensité, au contrôle et à la chronicité. Exemple développé au cours : l'alcool (Kreusch et Quertemont, 2011).",
       "difficulte": 2,
       "source": "Intro dia 59",
       "refs": [
@@ -801,8 +815,8 @@
       "notion": "TRV-C01-N19",
       "type": "flash",
       "enonce": "Cite les cinq raisons pour lesquelles la dépression est une pathologie transversale.",
-      "reponse": "Tous les âges, lien possible avec un trauma, impact sur les systèmes relationnels, comorbidités, regards différents selon les orientations.",
-      "explication": "Chaque raison renvoie à une partie du cours.",
+      "reponse": "① De l'enfance à la sénescence (lifespan)\n② Lien potentiel avec un trauma (psychotraumatismes)\n③ Impact sur les systèmes relationnels (relationnelle)\n④ Comorbidités : elle peut accompagner d'autres troubles\n⑤ Différents regards selon les orientations théoriques",
+      "explication": "Chaque raison renvoie à une partie du cours : c'est pourquoi la dépression sert d'exemple de pathologie transversale.",
       "difficulte": 3,
       "source": "Intro dia 69",
       "origine": "generee"
@@ -812,8 +826,8 @@
       "notion": "TRV-C01-N12",
       "type": "flash",
       "enonce": "Quels sont les critères du trouble dépressif persistant (DSM-5) donnés au cours ?",
-      "reponse": "Une humeur dépressive, au moins 2 symptômes parmi 6, pendant 2 ans.",
-      "explication": "Les six symptômes : appétit, sommeil, fatigue, faible estime de soi, concentration, perte d'espoir.",
+      "reponse": "① Humeur dépressive\n② Au moins 2 symptômes parmi 6 : dysrégulation de l'appétit, dysrégulation du sommeil, fatigue, faible estime de soi, difficultés de concentration, perte d'espoir\n③ Durée : 2 ans",
+      "explication": "Complément (DSM-5, 2013) : nom nouveau du DSM-5, qui regroupe l'ancien trouble dysthymique et la dépression majeure chronique. Humeur dépressive la plus grande partie de la journée, plus d'un jour sur deux ; 1 an suffit chez l'enfant et l'adolescent. Appétit : perte d'appétit ou hyperphagie. Sommeil : insomnie ou hypersomnie. Fatigue : manque d'énergie. Concentration : ou difficulté à prendre des décisions.",
       "difficulte": 3,
       "source": "Intro dia 69",
       "origine": "generee"
@@ -876,7 +890,8 @@
       "explication": "Critère basé sur l'observation. Sa limite : il ne dit pas si la pathologie est une autre population ou un processus habituel poussé à l'extrême.",
       "difficulte": 2,
       "source": "Intro dia 55",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q035",
@@ -884,7 +899,7 @@
       "type": "flash",
       "enonce": "Quelle est la limite du critère d'intensité (score au-delà du percentile 95) ?",
       "reponse": "Il ne dit pas si la pathologie est une population distincte ou un processus habituel poussé à l'extrême.",
-      "explication": "Son avantage : il est basé sur l'observation et n'est pas influencé par les valeurs.",
+      "explication": "Le percentile 95 signifie que le score dépasse 95 % des scores de la population : seuls 5 % vont plus loin. Rien à voir avec le seuil de signification (0,05) des tests statistiques. Avantage du critère : basé sur l'observation, non influencé par les valeurs.",
       "difficulte": 2,
       "source": "Intro dia 55",
       "origine": "generee"
@@ -893,7 +908,7 @@
       "id": "TRV-C01-Q019",
       "notion": "TRV-C01-N16",
       "type": "qcm",
-      "enonce": "Diego est hospitalisé depuis plusieurs semaines. Sa mère s'inquiète, l'organisation de la famille est chamboulée et les grands-parents aident. Quelle dimension distingue surtout son stress de celui du parent d'Alice, qui n'est pas rentrée de l'école ce soir ?",
+      "enonce": "Le cours compare deux parents. Celui d'Alice vit un stress intense : sa fille n'est pas rentrée de l'école ce soir. La mère de Diego, hospitalisé depuis plusieurs semaines après un accident de vélo, s'inquiète, et toute l'organisation de la famille est chamboulée. Quelle dimension distingue surtout ces deux situations ?",
       "choix": [
         "L'intensité",
         "Le contrôle",
@@ -901,7 +916,7 @@
         "Le caractère atypique"
       ],
       "bonne": 2,
-      "explication": "Le stress du parent d'Alice est intense mais lié à une situation ponctuelle. Celui de la mère de Diego dure. S'il se prolonge et épuise les ressources, il peut mener au burnout parental.",
+      "explication": "La chronicité : le stress du parent d'Alice est intense mais ponctuel ; celui de la mère de Diego dure. S'il se prolonge et épuise les ressources, il peut mener au burnout parental. C'est l'exemple du cours pour la chronicité (dia 58).",
       "difficulte": 1,
       "source": "Intro dia 58",
       "refs": [
@@ -914,11 +929,12 @@
       "notion": "TRV-C01-N15",
       "type": "flash",
       "enonce": "Cite les quatre facettes de l'impulsivité.",
-      "reponse": "Recherche de sensations, manque de préméditation, urgence (négative et positive), manque de persévérance.",
-      "explication": "Complément (Rochat et al., 2018) : ce sont les dimensions du modèle UPPS.",
+      "reponse": "① Recherche de sensations\n② Manque de préméditation\n③ Urgence (négative et positive)\n④ Manque de persévérance",
+      "explication": "Au cours, l'impulsivité est l'exemple de la notion de contrôle (dia 57) : un comportement qui échappe à la personne. Complément (Rochat et al., 2018) : ce sont les dimensions du modèle UPPS.",
       "difficulte": 3,
       "source": "Intro dia 57",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q027",
@@ -926,18 +942,19 @@
       "type": "flash",
       "enonce": "À quel processus psychologique est liée l'urgence, l'une des facettes de l'impulsivité ?",
       "reponse": "À l'inhibition des réponses dominantes.",
-      "explication": "Les autres paires : recherche de sensations et récompenses ; manque de préméditation et conséquences ; manque de persévérance et pensées intrusives.",
+      "explication": "Inhiber une réponse dominante, c'est retenir une réaction automatique ou très forte. Complément (Rochat et al., 2018) : l'urgence est la tendance à réagir fortement sous le coup d'une émotion. Les autres paires : recherche de sensations et récompenses ; manque de préméditation et conséquences ; manque de persévérance et pensées intrusives.",
       "difficulte": 3,
       "source": "Intro dia 57",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q005",
       "notion": "TRV-C01-N05",
       "type": "flash",
       "enonce": "Quels sont les deux sens du mot « psychopathologie » selon l'American Psychological Association ?",
-      "reponse": "1. L'étude scientifique des troubles mentaux. 2. Les manifestations comportementales ou cognitives de ces troubles.",
-      "explication": "Le premier sens est parfois synonyme de psychologie de l'anormal, le second de trouble mental.",
+      "reponse": "① L'étude scientifique des troubles mentaux (fondements théoriques, étiologie, évolution, symptômes, diagnostic, traitement). Dans ce sens, le terme est parfois synonyme de psychologie anormale (abnormal psychology).\n② Les manifestations comportementales ou cognitives de ces troubles. Dans ce sens, il est parfois synonyme de trouble mental.",
+      "explication": "Cette définition pose la question du normal et de l'anormal, qui n'a pas une seule réponse.",
       "difficulte": 2,
       "source": "Intro dia 48",
       "origine": "generee"
@@ -951,7 +968,8 @@
       "explication": "L'approche relationnelle étudie le contexte relationnel, les psychotraumatismes l'après-trauma, le lifespan l'évolution de l'enfant à la personne âgée.",
       "difficulte": 1,
       "source": "Intro dias 32-35",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q014",
@@ -986,15 +1004,16 @@
         "TRV-C01-R08",
         "TRV-C01-R12"
       ],
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q013",
       "notion": "TRV-C01-N13",
       "type": "flash",
-      "enonce": "Que veut dire « vieille recette, nouveau diagnostic » ?",
-      "reponse": "On fait un nouveau diagnostic d'un comportement du quotidien avec une démarche déjà connue : observation, évaluation, facteurs de risque.",
-      "explication": "C'est le danger de la surpathologisation. Exemples du cours : le tango, le smartphone. Complément (Billieux et al., 2015) : la recette est celle de l'abus de substances, et on décide d'avance qu'il s'agit d'une addiction.",
+      "enonce": "Surpathologisation : que veut dire « vieille recette, nouveau diagnostic » ?",
+      "reponse": "Pour un comportement du quotidien (tango, smartphone), on reprend une démarche déjà connue, en trois temps :\n① observation\n② évaluation\n③ facteurs de risque\nOn en fait un nouveau diagnostic, au risque de rendre pathologique un comportement normal.",
+      "explication": "Complément (Billieux et al., 2015) : la « recette » est celle des addictions aux substances. On part d'une anecdote, on décide d'avance qu'il s'agit d'une addiction, on l'évalue avec les critères des substances, et on retrouve forcément les mêmes facteurs de risque.",
       "difficulte": 2,
       "source": "Intro dia 71",
       "refs": [
@@ -1020,7 +1039,8 @@
       "explication": "Toutes sont vraies : un trouble peut avoir plusieurs causes (implication du modèle de Kinderman) ; les couches du millefeuille sont les processus dysfonctionnels ou fonctionnels ; l'approche relationnelle étudie la souffrance dans son contexte relationnel ; l'APA donne deux sens au mot « psychopathologie » ; le percentile 95 ne dit pas si la pathologie est une autre population.",
       "difficulte": 3,
       "source": "Intro dias 26, 29, 32, 48 et 55",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q001",
@@ -1161,6 +1181,61 @@
       "source": "Intro dia 28",
       "origine": "generee",
       "retiree": true
+    },
+    {
+      "difficulte": 2,
+      "origine": "generee",
+      "id": "TRV-C01-Q046",
+      "notion": "TRV-C01-N02",
+      "type": "qcm",
+      "enonce": "Quelle proposition est juste ?",
+      "choix": [
+        "Selon l'APA, « psychopathologie » désigne seulement l'étude scientifique des troubles mentaux",
+        "Pour Canguilhem, la maladie n'est que l'inverse de la santé",
+        "Un score au-delà du percentile 95 prouve que la pathologie est une population distincte",
+        "Selon le modèle de Kinderman, on intervient sur les processus en jeu, car les causes distales sont parfois immodifiables",
+        "Toutes ces propositions sont justes",
+        "Aucune de ces propositions n'est juste"
+      ],
+      "bonne": 3,
+      "fin_fixe": 2,
+      "explication": "Seule la proposition sur Kinderman est juste : c'est la quatrième implication du modèle. L'APA donne deux sens au mot : l'étude scientifique des troubles et leurs manifestations. Pour Canguilhem, la maladie est aussi un effort vers un nouvel équilibre. Le percentile 95 ne dit pas si la pathologie est une autre population ou un processus habituel poussé à l'extrême.",
+      "source": "Intro dias 26, 48, 54 et 55",
+      "refs": [
+        "TRV-C01-R01",
+        "TRV-C01-R04"
+      ]
+    },
+    {
+      "difficulte": 2,
+      "origine": "generee",
+      "id": "TRV-C01-Q047",
+      "notion": "TRV-C01-N14",
+      "type": "qcm",
+      "enonce": "Passion et addiction : quelle proposition est juste ?",
+      "choix": [
+        "La passion harmonieuse est un facteur de risque d'addiction",
+        "La passion obsessive est un facteur de risque d'addiction, par sa persistance rigide",
+        "Seules les substances peuvent mener à une addiction",
+        "Une activité passionnante pratiquée souvent est forcément une addiction"
+      ],
+      "bonne": 1,
+      "explication": "Selon le modèle dualiste de la passion, ce qui compte est la manière de s'engager dans l'activité. La passion obsessive, à la persistance rigide, est un facteur de risque ; la passion harmonieuse n'est pas associée aux conduites addictives. Des activités peuvent aussi devenir addictives, pas seulement les substances : jeux d'argent, jeux vidéo, achats en ligne, activité physique.",
+      "source": "Intro dia 72",
+      "refs": [
+        "TRV-C01-R12"
+      ]
+    },
+    {
+      "difficulte": 2,
+      "origine": "generee",
+      "id": "TRV-C01-Q048",
+      "notion": "TRV-C01-N15",
+      "type": "flash",
+      "enonce": "Pourquoi dit-on que l'impulsivité est une composante « transdiagnostique » ?",
+      "reponse": "Parce qu'on la retrouve dans plusieurs troubles différents (dépendances, TDAH, troubles alimentaires, personnalité borderline…).",
+      "explication": "C'est l'exemple du cours pour la notion de contrôle : le comportement est-il volontaire, ou échappe-t-il à la personne ? Le détail des quatre facettes est dans la notion et dans le cours.",
+      "source": "Intro dia 57"
     }
   ]
 }
