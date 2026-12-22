@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2n">
+<html lang="fr" data-version="1.0-e2o">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -398,7 +398,7 @@ p { margin: 0; }
 .carte-tete { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .carte-rappel { font-size: 15px; line-height: 22px; color: var(--texte-2); }
 .carte-sep { height: 1px; background: var(--trait); flex: none; }
-.carte-reponse { flex: 1; }
+.carte-reponse { flex: 1; white-space: pre-line; } /* D100 : retours à la ligne du texte affichés */
 .carte-ma-reponse {
   font-size: 14px; line-height: 20px; color: var(--texte-2); flex: none;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
@@ -656,6 +656,7 @@ p { margin: 0; }
 .explication, .encadre-gris, .encadre-modele { display: flex; flex-direction: column; gap: 6px; }
 .encadre-gris { padding: 12px 14px; border-radius: var(--r-bouton); background: var(--surface-2); }
 .encadre-modele { padding: 12px 14px; border-radius: var(--r-bouton); border: 1.5px solid var(--trait); }
+.explication p, .encadre-modele p { white-space: pre-line; } /* D100 */
 .texte-saisi { white-space: pre-wrap; }
 .zone-ecrire {
   width: 100%; min-height: 150px; resize: vertical; border: 1.5px solid var(--trait); border-radius: var(--r-bouton);
@@ -696,6 +697,7 @@ p { margin: 0; }
 /* ---------- E7 · Fiche notion ---------- */
 .surligne { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--app) 26%, transparent) 62%); }
 .encadre-definition { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border-radius: var(--r-bloc); border: 2px solid var(--app); background: var(--surface); }
+.encadre-definition p { white-space: pre-line; } /* D100 */
 .bloc-rubriques { padding: 4px 16px; }
 .rubrique-notion { display: flex; flex-direction: column; gap: 4px; padding: 12px 0; border-bottom: 1px solid var(--trait); }
 .rubrique-notion:last-child { border-bottom: 0; }
@@ -971,7 +973,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2n";
+  var VERSION = "1.0-e2o";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -3942,7 +3944,7 @@ p { margin: 0; }
       {
         id: "EXE-C03-N02",
         titre: "Effet du test",
-        definition: "Se tester aide plus à retenir que relire le même temps.",
+        definition: "Se tester aide plus à retenir que relire le même temps.\nC'est l'effet de test.",
         idee_cle: "Récupérer une information la renforce.",
         sources: [
           "exemple inventé"
@@ -3972,7 +3974,7 @@ p { margin: 0; }
         notion: "EXE-C03-N01",
         type: "flash",
         enonce: "Question volontairement très longue, pour essayer l'affichage des textes longs sur une flashcard : en reprenant l'idée de l'espacement des révisions, explique pourquoi l'intervalle entre deux révisions devrait dépendre du délai qui reste avant l'examen, donne un exemple chiffré pour un examen dans six semaines, puis précise ce qui change pendant la dernière semaine, en particulier la veille de l'examen, et ce que l'appli fait d'une question ratée dans la séance.",
-        reponse: "Réponse volontairement longue, pour essayer le défilement au verso. L'intervalle utile grandit avec le délai avant l'examen : environ un cinquième de ce délai pour un examen à quelques semaines. Pour un examen dans six semaines, les plus longs intervalles tournent autour de 7 à 10 jours. Pendant la dernière semaine, le plafond resserre tout : 25 % des jours restants, deux jours au minimum. La veille, les boîtes seules s'appliquent. Une question ratée revient environ quatre questions plus loin, trois passages au plus, puis attend le lendemain. Fais défiler jusqu'ici : « Voir la notion » et les articles cités restent accessibles sous ce texte.",
+        reponse: "Réponse volontairement longue, en liste, pour essayer le défilement au verso (D100) :\n1. L'intervalle utile grandit avec le délai avant l'examen : environ un cinquième de ce délai pour un examen à quelques semaines.\n2. Pour un examen dans six semaines, les plus longs intervalles tournent autour de 7 à 10 jours.\n3. Pendant la dernière semaine, le plafond resserre tout : 25 % des jours restants, deux jours au minimum.\n4. La veille, les boîtes seules s'appliquent.\n5. Une question ratée revient environ quatre questions plus loin, trois passages au plus, puis attend le lendemain.\nFais défiler jusqu'ici : « Voir la notion » et les articles cités restent accessibles sous ce texte.",
         explication: "Question d'essai des textes longs.",
         difficulte: 2,
         source: "exemple inventé",
@@ -3994,7 +3996,7 @@ p { margin: 0; }
           "Recopier le chapitre"
         ],
         bonne: 1,
-        explication: "Se tester oblige à récupérer l'information.",
+        explication: "Se tester oblige à récupérer l'information.\nRelire ne le demande pas.",
         difficulte: 1,
         source: "exemple inventé",
         origine: "generee",
@@ -4007,7 +4009,7 @@ p { margin: 0; }
         notion: "EXE-C03-N02",
         type: "ouverte",
         enonce: "Pourquoi se tester aide-t-il à retenir ?",
-        reponse_modele: "Récupérer une information en mémoire la renforce davantage que la relire.",
+        reponse_modele: "Récupérer une information en mémoire la renforce davantage que la relire.\n– Se tester oblige à rechercher la réponse.\n– Relire donne seulement une impression de familiarité.",
         criteres: [
           {
             texte: "Parle de récupération en mémoire",
