@@ -8,7 +8,7 @@
  "dernier_id": {
   "notion": 26,
   "question": 33,
-  "reference": 16
+  "reference": 18
  },
  "cours": [
   {
@@ -125,17 +125,19 @@
   },
   {
    "titre": "8. Les psychothérapies humanistes",
-   "texte": "Elles illustrent la place centrale de la relation (Veilleux et Joanne, 2022).\n\n| Concept clé | Ce que cela veut dire |\n|---|---|\n| **Approche phénoménologique** | La **réalité subjective** prime sur toute interprétation ou conceptualisation objective |\n| **Autodétermination** | L'individu est **libre et responsable** de ses choix |\n| **Vision holistique** | L'être humain est un tout qui dépasse la somme de ses parties ; on ne le comprend que dans sa **relation à son environnement** |\n| **Centrée sur le patient** | Il est l'**expert de sa réalité**, capable de trouver des solutions ; approche individualisée, **peu « manuélisée »** |\n\n**La relation thérapeutique est le terreau du changement**, grâce à une attitude **authentique**, **empathique** et à la **considération positive inconditionnelle**. Ces thérapies ont fait l'objet d'une validation empirique depuis les 30 dernières années.\n\n> **À part, d'après tes notes de cours (hors examen)** : dans l'approche de Rogers, on dit « **client** » plutôt que « **patient** ». Le mot souligne que la personne est **active** : elle choisit la démarche et y participe, au lieu de recevoir un soin passivement. En anglais, c'est bien *client* (la personne qu'un professionnel accompagne) et non *customer* (l'acheteur).\n\n> **Complément (Jaeken et al., 2015, p. 237)** : les auteurs font le même choix de mot, pour souligner la démarche active et volontaire de la personne.",
+   "texte": "Elles illustrent la place centrale de la relation (Veilleux et Joanne, 2022).\n\n| Concept clé | Ce que cela veut dire |\n|---|---|\n| **Approche phénoménologique** | La **réalité subjective** prime sur toute interprétation ou conceptualisation objective |\n| **Autodétermination** | L'individu est **libre et responsable** de ses choix |\n| **Vision holistique** | L'être humain est un tout qui dépasse la somme de ses parties ; on ne le comprend que dans sa **relation à son environnement** |\n| **Centrée sur le patient** | Il est l'**expert de sa réalité**, capable de trouver des solutions ; approche individualisée, **peu « manuélisée »** |\n\n**La relation thérapeutique est le terreau du changement**, grâce à une attitude **authentique**, **empathique** et à la **considération positive inconditionnelle**. Ces thérapies ont fait l'objet d'une validation empirique depuis les 30 dernières années.\n\n> **Complément personnel, sans doute hors examen (Rogers, 1951 ; Van Rillaer, 2023)** : ces idées viennent de l'approche **centrée sur la personne** de Rogers, qui dit « **client** » plutôt que « **patient** ». Pour lui, « patient » évoque la médecine : un malade passif, qui suit un traitement. Le client est au contraire **actif** : il choisit la démarche, y participe et **reste responsable** de sa situation. Le mot anglais *client* désigne donc la personne qu'un professionnel accompagne, pas un acheteur (*customer*). Rogers a ensuite préféré parler de thérapie « centrée sur la personne », pour insister sur la rencontre entre deux personnes, mais il a gardé le mot « client ».\n\n> **Complément (Jaeken et al., 2015, p. 237)** : les auteurs font le même choix de mot, pour souligner la démarche active et volontaire de la personne.",
    "notions": [
     "TRV-C05-N15"
    ],
    "sources": [
     "Modèles d'intégration dia 16",
-    "Notes de cours de l'étudiant (client et patient)"
+    "Notes de cours de l'étudiant (client et patient), vérifiées"
    ],
    "refs": [
     "TRV-C05-R09",
-    "TRV-C05-R04"
+    "TRV-C05-R04",
+    "TRV-C05-R17",
+    "TRV-C05-R18"
    ]
   },
   {
@@ -345,6 +347,16 @@
    "citation": "Bachelart, M. (2017). L'approche intégrative en psychothérapie : entre tentative de déradicalisation des thérapeutes et invitation à la rencontre. *Psychothérapies*, 37(3), 171-181.",
    "lien": "https://doi.org/10.3917/psys.173.0171",
    "note": "Accès par la bibliothèque de l'ULiège"
+  },
+  {
+   "id": "TRV-C05-R17",
+   "citation": "Rogers, C. R. (1951). *Client-centered therapy*. Houghton Mifflin.",
+   "note": "Livre, connu ici par des textes qui le citent"
+  },
+  {
+   "id": "TRV-C05-R18",
+   "citation": "Van Rillaer, J. (2023). Histoire de la « psychothérapie centrée sur la personne ». *Science et pseudo-sciences*, 345, 95-99.",
+   "lien": "https://www.afis.org/Histoire-de-la-psychotherapie-centree-sur-la-personne"
   }
  ],
  "notions": [
