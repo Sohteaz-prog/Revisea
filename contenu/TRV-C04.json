@@ -4,7 +4,7 @@
   "chapitre": "TRV-C04",
   "ordre": 4,
   "titre": "Psychologie positive",
-  "mise_a_jour": "2026-12-21",
+  "mise_a_jour": "2026-12-22",
   "dernier_id": {
     "notion": 28,
     "question": 34,
@@ -329,7 +329,7 @@
     {
       "id": "TRV-C04-N01",
       "titre": "Origines de la psychologie positive",
-      "definition": "Seligman étudiait la résignation acquise (chez l'animal puis chez l'homme), qui produit trois déficits : motivationnel (passivité), cognitif (ne pas apprendre que ses actions ont un impact) et émotionnel (anxiété, tristesse).",
+      "definition": "Seligman étudiait la résignation acquise (chez l'animal puis chez l'homme), qui produit trois déficits :\n① Motivationnel (passivité)\n② Cognitif (ne pas apprendre que ses actions ont un impact)\n③ Émotionnel (anxiété, tristesse)",
       "idee_cle": "Après une discussion avec sa fille : ne pas uniquement corriger les faiblesses, mais cultiver les forces.",
       "auteurs": [
         "Seligman"
@@ -359,7 +359,7 @@
     {
       "id": "TRV-C04-N03",
       "titre": "Missions et niveaux d'intervention",
-      "definition": "Missions : soigner la maladie mentale, rendre la vie plus épanouie, développer les ressources. Niveaux : individuel (intrapersonnel), groupe (interpersonnel), institution (social et politique).",
+      "definition": "Missions :\n① Soigner la maladie mentale\n② Rendre la vie plus épanouie\n③ Développer les ressources\nNiveaux :\n① Individuel (intrapersonnel)\n② Groupe (interpersonnel)\n③ Institution (social et politique)",
       "idee_cle": "La gratitude agit au niveau du groupe ; l'école est un lieu d'application institutionnelle.",
       "sources": [
         "Ressources dia 3 et commentaire"
@@ -383,7 +383,7 @@
     {
       "id": "TRV-C04-N05",
       "titre": "Le bonheur : 50, 40, 10",
-      "definition": "Le bonheur dépendrait à 50 % de la génétique, à 40 % de nos pensées et actions, et à 10 % des facteurs externes.",
+      "definition": "Le bonheur dépendrait :\n① À 50 % de la génétique\n② À 40 % de nos pensées et actions\n③ À 10 % des facteurs externes",
       "idee_cle": "Le bien-être a des conséquences sur la santé, les performances, le succès et le fonctionnement optimal.",
       "pieges": [
         "Hansenne critique cette répartition : la part de nos actions serait plutôt d'environ 20 %."
@@ -399,7 +399,7 @@
     {
       "id": "TRV-C04-N06",
       "titre": "Le modèle PERMA",
-      "definition": "Cinq composantes du bien-être : Positive emotion (émotions positives), Engagement, Positive Relationships (relations positives), Meaning (sens), Accomplishment (accomplissement).",
+      "definition": "Cinq composantes du bien-être :\n① Positive emotion (émotions positives)\n② Engagement\n③ Positive Relationships (relations positives)\n④ Meaning (sens)\n⑤ Accomplishment (accomplissement)",
       "idee_cle": "Critiqué : pas testé, redondant avec des conceptions antérieures.",
       "sources": [
         "Ressources dia 4, commentaire"
@@ -440,7 +440,7 @@
     {
       "id": "TRV-C04-N09",
       "titre": "Les facteurs de protection",
-      "definition": "Caractéristiques de l'individu, de son environnement familial ou contextuel, qui diminuent le risque de survenue d'un problème et aident à se remettre des événements. Trois catégories : individuels, familiaux, environnementaux.",
+      "definition": "Caractéristiques de l'individu, de son environnement familial ou contextuel, qui diminuent le risque de survenue d'un problème et aident à se remettre des événements. Trois catégories :\n① Individuels\n② Familiaux\n③ Environnementaux",
       "idee_cle": "Exemples : résolution de problèmes, attachement sécurisant, soutien social.",
       "auteurs": [
         "Shankland (2019)"
@@ -490,7 +490,7 @@
     {
       "id": "TRV-C04-N13",
       "titre": "Le cercle de ressources",
-      "definition": "Trois cercles emboîtés : ressources personnelles (au centre), sociales, environnementales (à l'extérieur).",
+      "definition": "Trois cercles emboîtés :\n① Ressources personnelles (au centre)\n② Sociales\n③ Environnementales (à l'extérieur)",
       "idee_cle": "Exemples : mon humour ; ma maman ; le parc d'à côté.",
       "auteurs": [
         "Shankland, Gayet et Richeux (2021)"
@@ -505,7 +505,7 @@
     {
       "id": "TRV-C04-N14",
       "titre": "La prévention",
-      "definition": "Moyens de se prémunir contre les problèmes. Primaire : empêcher l'apparition ; secondaire : réduire l'impact des troubles naissants ; tertiaire : prise en charge de la maladie existante. Stratégies : programmes éducatifs, santé mentale et physique, développement des forces.",
+      "definition": "Moyens de se prémunir contre les problèmes.\n① Primaire : empêcher l'apparition\n② Secondaire : réduire l'impact des troubles naissants\n③ Tertiaire : prise en charge de la maladie existante\nStratégies : programmes éducatifs, santé mentale et physique, développement des forces.",
       "idee_cle": "Exemples : Penn Resiliency Program, projet Geelong.",
       "sources": [
         "Ressources dia 9 et commentaire"
@@ -532,7 +532,7 @@
     {
       "id": "TRV-C04-N16",
       "titre": "Les six vertus du VIA",
-      "definition": "Sagesse et connaissance, courage, humanité, justice, tempérance, transcendance.",
+      "definition": "① Sagesse et connaissance\n② Courage\n③ Humanité\n④ Justice\n⑤ Tempérance\n⑥ Transcendance",
       "idee_cle": "Chaque vertu répond à une question centrale (comprendre le monde, agir malgré les difficultés, être en relation, fonctionner en groupe, se réguler, trouver du sens).",
       "sources": [
         "Ressources dia 11, commentaire"
@@ -544,7 +544,7 @@
     {
       "id": "TRV-C04-N17",
       "titre": "Les 24 forces du VIA",
-      "definition": "Exemples : créativité et curiosité (sagesse), persévérance (courage), gentillesse (humanité), travail d'équipe (justice), autorégulation (tempérance), gratitude et humour (transcendance).",
+      "definition": "Exemples :\n① Créativité et curiosité (sagesse)\n② Persévérance (courage)\n③ Gentillesse (humanité)\n④ Travail d'équipe (justice)\n⑤ Autorégulation (tempérance)\n⑥ Gratitude et humour (transcendance)",
       "idee_cle": "La roue du cours donne la liste complète.",
       "sources": [
         "Ressources dia 11"
@@ -556,7 +556,7 @@
     {
       "id": "TRV-C04-N18",
       "titre": "Le capital psychologique (HERO)",
-      "definition": "Quatre ressources modifiables, associées à l'adaptation et facilement observables : espoir (Hope), sentiment d'efficacité (Efficacy), résilience (Resilience), optimisme (Optimism).",
+      "definition": "Quatre ressources modifiables, associées à l'adaptation et facilement observables :\n① Espoir (Hope)\n② Sentiment d'efficacité (Efficacy)\n③ Résilience (Resilience)\n④ Optimisme (Optimism)",
       "idee_cle": "Elles s'influencent et se renforcent mutuellement, comme des vases communicants.",
       "auteurs": [
         "Luthans et Youssef-Morgan (2017)"
@@ -571,7 +571,7 @@
     {
       "id": "TRV-C04-N19",
       "titre": "Antécédents et impacts du capital psychologique",
-      "definition": "Antécédents : indicateurs démographiques, personnalité, contexte. Impacts : attitudes, comportements, santé, relations, bien-être.",
+      "definition": "Antécédents :\n① Indicateurs démographiques\n② Personnalité\n③ Contexte\nImpacts :\n① Attitudes\n② Comportements\n③ Santé\n④ Relations\n⑤ Bien-être",
       "idee_cle": "Issu de l'étude des organisations : plus d'engagement, moins de stress, de meilleures performances.",
       "sources": [
         "Ressources dia 12 et commentaire"
@@ -616,7 +616,7 @@
     {
       "id": "TRV-C04-N23",
       "titre": "Le modèle d'élargissement et de construction (Fredrickson)",
-      "definition": "Les émotions positives élargissent la façon de penser et le répertoire d'action, augmentent la capacité à résoudre des problèmes et construisent des ressources personnelles durables, dans une spirale ascendante.",
+      "definition": "Les émotions positives :\n① Élargissent la façon de penser et le répertoire d'action\n② Augmentent la capacité à résoudre des problèmes\n③ Construisent des ressources personnelles durables\n… dans une spirale ascendante.",
       "idee_cle": "Les émotions négatives, elles, resserrent le répertoire d'action.",
       "auteurs": [
         "Fredrickson (1998, 2001)"
@@ -640,7 +640,7 @@
     {
       "id": "TRV-C04-N25",
       "titre": "Les modèles cliniques centrés sur les forces",
-      "definition": "Strengths-Based Approach, Positive Psychotherapy, Strengths-Based Case Conceptualization.",
+      "definition": "① Strengths-Based Approach\n② Positive Psychotherapy\n③ Strengths-Based Case Conceptualization",
       "idee_cle": "Ils identifient forces, ressources et facteurs de protection, et débouchent sur des applications cliniques.",
       "sources": [
         "Ressources dia 19 et commentaire"
@@ -649,7 +649,7 @@
     {
       "id": "TRV-C04-N26",
       "titre": "Les critiques de la psychologie positive (Hansenne, 2021)",
-      "definition": "Fragilités empiriques, quantification simpliste du bien-être, effet modéré voire nul des interventions, biais culturel (populations WEIRD), effet pervers de l'injonction au bonheur, ressources individuelles parfois insuffisantes, recouvrement des concepts.",
+      "definition": "① Fragilités empiriques\n② Quantification simpliste du bien-être\n③ Effet modéré voire nul des interventions\n④ Biais culturel (populations WEIRD)\n⑤ Effet pervers de l'injonction au bonheur\n⑥ Ressources individuelles parfois insuffisantes\n⑦ Recouvrement des concepts",
       "idee_cle": "L'injonction au bonheur culpabilise les personnes malheureuses.",
       "auteurs": [
         "Hansenne (2021)"
@@ -799,7 +799,7 @@
       "notion": "TRV-C04-N13",
       "type": "flash",
       "enonce": "Quels sont les trois cercles du cercle de ressources ?",
-      "reponse": "Au centre, les ressources personnelles (forces, qualités, compétences, activités pour prendre soin de soi) ; puis les ressources sociales (famille, amis, personnes sur qui compter) ; à l'extérieur, les ressources environnementales (lieux qui apaisent, où l'on se sent bien).",
+      "reponse": "① Au centre, les ressources personnelles (forces, qualités, compétences, activités pour prendre soin de soi)\n② Les ressources sociales (famille, amis, personnes sur qui compter)\n③ À l'extérieur, les ressources environnementales (lieux qui apaisent, où l'on se sent bien)",
       "explication": "Shankland, Gayet et Richeux (2021).",
       "difficulte": 1,
       "source": "Ressources dia 8",
@@ -861,7 +861,7 @@
       "notion": "TRV-C04-N18",
       "type": "flash",
       "enonce": "Cite les quatre composantes du capital psychologique (HERO) et définis-les.",
-      "reponse": "H, Hope (espoir) : poursuivre ses objectifs en trouvant des alternatives en cas d'obstacle. E, Efficacy (sentiment d'efficacité) : confiance en ses capacités pour accomplir une tâche. R, Resilience (résilience) : surmonter un obstacle, rebondir face à l'adversité. O, Optimism (optimisme) : attendre des résultats futurs positifs.",
+      "reponse": "① H, Hope (espoir) : poursuivre ses objectifs en trouvant des alternatives en cas d'obstacle\n② E, Efficacy (sentiment d'efficacité) : confiance en ses capacités pour accomplir une tâche\n③ R, Resilience (résilience) : surmonter un obstacle, rebondir face à l'adversité\n④ O, Optimism (optimisme) : attendre des résultats futurs positifs",
       "explication": "Ce sont 4 ressources modifiables, associées à l'adaptation et facilement observables.",
       "difficulte": 2,
       "source": "Ressources dia 12, commentaire",
@@ -910,7 +910,7 @@
       "notion": "TRV-C04-N20",
       "type": "flash",
       "enonce": "Quelles critiques le cours fait-il à la notion de résilience ?",
-      "reponse": "Elle remet la responsabilité sur la personne (« tu n'es pas assez résiliente »), avec une idée de performance (par opposition à la robustesse) ; c'est un concept flou et fourre-tout ; et elle implique un trauma.",
+      "reponse": "① Elle remet la responsabilité sur la personne (« tu n'es pas assez résiliente »), avec une idée de performance (par opposition à la robustesse)\n② C'est un concept flou et fourre-tout\n③ Elle implique un trauma",
       "explication": "Le cours définit la résilience comme la capacité à surmonter un obstacle, à rebondir face à l'adversité.",
       "difficulte": 3,
       "source": "Ressources dia 12, commentaire",
@@ -946,7 +946,7 @@
       "notion": "TRV-C04-N16",
       "type": "flash",
       "enonce": "Quelles sont les six vertus du VIA ?",
-      "reponse": "Sagesse et connaissance, courage, humanité, justice, tempérance, transcendance.",
+      "reponse": "① Sagesse et connaissance\n② Courage\n③ Humanité\n④ Justice\n⑤ Tempérance\n⑥ Transcendance",
       "explication": "Chacune répond à une question centrale : comprendre le monde, agir malgré les difficultés, être en relation, fonctionner en groupe, se réguler, trouver du sens et garder l'espoir.",
       "difficulte": 2,
       "source": "Ressources dia 11",
@@ -999,7 +999,7 @@
       "notion": "TRV-C04-N28",
       "type": "flash",
       "enonce": "Selon la conclusion du cours, à quoi servent VIA, HERO et le raisonnement clinique ?",
-      "reponse": "VIA sert à identifier, HERO à conceptualiser, et le raisonnement clinique à intégrer.",
+      "reponse": "① VIA sert à identifier\n② HERO à conceptualiser\n③ Le raisonnement clinique à intégrer",
       "explication": "Une compréhension complète identifie les symptômes et vulnérabilités, mais aussi les ressources et facteurs de protection.",
       "difficulte": 1,
       "source": "Ressources dia 21",
@@ -1010,7 +1010,7 @@
       "notion": "TRV-C04-N23",
       "type": "flash",
       "enonce": "Quelles sont les étapes du modèle d'élargissement et de construction de Fredrickson ?",
-      "reponse": "L'expérience d'émotions positives élargit la façon de penser et le répertoire de comportements, augmente la capacité à résoudre des problèmes, puis construit des ressources personnelles durables, dans une spirale ascendante.",
+      "reponse": "L'expérience d'émotions positives :\n① Élargit la façon de penser et le répertoire de comportements\n② Augmente la capacité à résoudre des problèmes\n③ Construit des ressources personnelles durables\n… dans une spirale ascendante.",
       "explication": "Les émotions négatives, au contraire, resserrent le répertoire d'action.",
       "difficulte": 2,
       "source": "Ressources dia 16",
@@ -1024,7 +1024,7 @@
       "notion": "TRV-C04-N01",
       "type": "flash",
       "enonce": "D'où vient la psychologie positive ? Quels sont les trois déficits de la résignation acquise ?",
-      "reponse": "Des travaux de Seligman sur la résignation acquise, chez l'animal puis chez l'homme. Déficits : motivationnel (passivité, manque d'initiative), cognitif (difficulté à apprendre que ses actions ont un impact), émotionnel (anxiété, tristesse).",
+      "reponse": "Des travaux de Seligman sur la résignation acquise, chez l'animal puis chez l'homme. Déficits :\n① Motivationnel (passivité, manque d'initiative)\n② Cognitif (difficulté à apprendre que ses actions ont un impact)\n③ Émotionnel (anxiété, tristesse)",
       "explication": "Une discussion avec sa fille Nikki l'aurait amené à cultiver les forces plutôt que corriger seulement les faiblesses.",
       "difficulte": 2,
       "source": "Ressources dia 2 et commentaire",
@@ -1038,7 +1038,7 @@
       "notion": "TRV-C04-N02",
       "type": "flash",
       "enonce": "Comment définit-on la psychologie positive, et quelles sont ses trois missions ?",
-      "reponse": "L'étude scientifique du fonctionnement humain optimal (Ben-Shahar, 2010). Missions : soigner la maladie mentale, rendre la vie plus épanouie, développer les ressources.",
+      "reponse": "L'étude scientifique du fonctionnement humain optimal (Ben-Shahar, 2010). Missions :\n① Soigner la maladie mentale\n② Rendre la vie plus épanouie\n③ Développer les ressources",
       "explication": "Elle est multidisciplinaire et ne nie pas la souffrance.",
       "difficulte": 1,
       "source": "Ressources dia 3",
@@ -1049,7 +1049,7 @@
       "notion": "TRV-C04-N03",
       "type": "flash",
       "enonce": "Quels sont les trois niveaux d'intervention de la psychologie positive ? Donne un exemple de chacun.",
-      "reponse": "Individuel (intrapersonnel) : optimisme, pleine conscience, forces de caractère. Groupe (interpersonnel) : gratitude, altruisme. Institution (social et politique) : bénévolat, politiques publiques, programmes de bien-être à l'école.",
+      "reponse": "① Individuel (intrapersonnel) : optimisme, pleine conscience, forces de caractère\n② Groupe (interpersonnel) : gratitude, altruisme\n③ Institution (social et politique) : bénévolat, politiques publiques, programmes de bien-être à l'école",
       "explication": "Le commentaire du cours donne ces exemples.",
       "difficulte": 3,
       "source": "Ressources dia 3, commentaire",
@@ -1060,7 +1060,7 @@
       "notion": "TRV-C04-N06",
       "type": "flash",
       "enonce": "Que signifie l'acronyme PERMA ?",
-      "reponse": "Positive emotion (émotions positives), Engagement, Positive Relationships (relations positives), Meaning (sens), Accomplishment (accomplissement).",
+      "reponse": "① Positive emotion (émotions positives)\n② Engagement\n③ Positive Relationships (relations positives)\n④ Meaning (sens)\n⑤ Accomplishment (accomplissement)",
       "explication": "Hansenne critique ce modèle : il n'a pas été testé et est redondant avec des conceptions antérieures.",
       "difficulte": 1,
       "source": "Ressources dia 4, commentaire",
@@ -1094,7 +1094,7 @@
       "notion": "TRV-C04-N14",
       "type": "flash",
       "enonce": "Quels sont les trois niveaux de prévention ?",
-      "reponse": "Primaire : empêcher l'apparition des problèmes. Secondaire : réduire l'impact des troubles naissants. Tertiaire : prendre en charge la maladie existante, en s'appuyant sur ce qui va bien chez la personne.",
+      "reponse": "① Primaire : empêcher l'apparition des problèmes\n② Secondaire : réduire l'impact des troubles naissants\n③ Tertiaire : prendre en charge la maladie existante, en s'appuyant sur ce qui va bien chez la personne",
       "explication": "Exemples de stratégies : programmes éducatifs (Penn Resiliency Program, projet Geelong), santé mentale et physique, développement des forces.",
       "difficulte": 1,
       "source": "Ressources dia 9, commentaire",
@@ -1119,7 +1119,7 @@
       "notion": "TRV-C04-N26",
       "type": "flash",
       "enonce": "Quelles sont les critiques de Hansenne (2021) à la psychologie positive ?",
-      "reponse": "Belles idées mais fragilités empiriques ; quantification simpliste du bien-être ; effet modéré, voire nul, des interventions ; biais culturel (populations WEIRD) ; effet pervers de l'injonction au bonheur ; ressources individuelles parfois insuffisantes ; recouvrement des concepts.",
+      "reponse": "① Belles idées mais fragilités empiriques\n② Quantification simpliste du bien-être\n③ Effet modéré, voire nul, des interventions\n④ Biais culturel (populations WEIRD)\n⑤ Effet pervers de l'injonction au bonheur\n⑥ Ressources individuelles parfois insuffisantes\n⑦ Recouvrement des concepts",
       "explication": "La réponse de la recherche : la psychologie positive 2.0, qui intègre le rôle adaptatif des émotions négatives.",
       "difficulte": 3,
       "source": "Ressources dia 20",
@@ -1169,7 +1169,7 @@
       "notion": "TRV-C04-N25",
       "type": "flash",
       "enonce": "Cite les trois modèles cliniques centrés sur les forces.",
-      "reponse": "La Strengths-Based Approach, la Positive Psychotherapy (psychothérapie positive) et la Strengths-Based Case Conceptualization.",
+      "reponse": "① La Strengths-Based Approach\n② La Positive Psychotherapy (psychothérapie positive)\n③ La Strengths-Based Case Conceptualization",
       "explication": "Ils identifient les forces, ressources et facteurs de protection, et débouchent sur des applications cliniques.",
       "difficulte": 3,
       "source": "Ressources dia 19",

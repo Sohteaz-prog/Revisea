@@ -4,7 +4,7 @@
   "chapitre": "TRV-C02",
   "ordre": 2,
   "titre": "Motivation",
-  "mise_a_jour": "2026-12-20",
+  "mise_a_jour": "2026-12-22",
   "dernier_id": {
     "notion": 35,
     "question": 32,
@@ -273,7 +273,7 @@
     {
       "id": "TRV-C02-N01",
       "titre": "Le modèle des stades du changement",
-      "definition": "Le changement passe par des stades : précontemplation, contemplation, préparation, action, maintien, avec des rechutes possibles.",
+      "definition": "Le changement passe par des stades :\n① Précontemplation\n② Contemplation\n③ Préparation\n④ Action\n⑤ Maintien\n… avec des rechutes possibles.",
       "idee_cle": "Le changement n'est pas un phénomène unitaire.",
       "auteurs": [
         "Prochaska et Di Clemente (1982)"
@@ -389,7 +389,7 @@
     {
       "id": "TRV-C02-N11",
       "titre": "Le style adapté à chaque stade",
-      "definition": "Planter une graine, aider à clarifier, aider à préparer, soutenir l'action, discuter du risque de rechute et soutenir.",
+      "definition": "① Planter une graine\n② Aider à clarifier\n③ Aider à préparer\n④ Soutenir l'action\n⑤ Discuter du risque de rechute et soutenir",
       "idee_cle": "On n'intervient pas de la même façon à chaque stade.",
       "auteurs": [
         "Foisy (2011)"
@@ -485,7 +485,7 @@
     {
       "id": "TRV-C02-N18",
       "titre": "Ce que l'empathie n'est pas",
-      "definition": "Vivre l'émotion de l'autre (sympathie), projeter son vécu sur lui, le plaindre.",
+      "definition": "① Vivre l'émotion de l'autre (sympathie)\n② Projeter son vécu sur lui\n③ Le plaindre",
       "idee_cle": "Trois confusions : sympathie, projection, plainte.",
       "liens": [
         "TRV-C02-N17"
@@ -498,7 +498,7 @@
     {
       "id": "TRV-C02-N19",
       "titre": "Les trois dispositions au changement",
-      "definition": "Être capable (confiance), vouloir (importance), être prêt (priorité).",
+      "definition": "① Être capable (confiance)\n② Vouloir (importance)\n③ Être prêt (priorité)",
       "idee_cle": "Comment, pourquoi, quand changer ?",
       "pieges": [
         "Le soutien social aide, mais ne fait pas partie des trois conditions."
@@ -549,7 +549,7 @@
     {
       "id": "TRV-C02-N23",
       "titre": "Les principes directeurs de l'entretien motivationnel",
-      "definition": "Motivation intrinsèque, ambivalence résolue par le patient, pas de persuasion, style doux, thérapeute orientant, motivation fluctuante, partenariat.",
+      "definition": "① Motivation intrinsèque\n② Ambivalence résolue par le patient\n③ Pas de persuasion\n④ Style doux\n⑤ Thérapeute orientant\n⑥ Motivation fluctuante\n⑦ Partenariat",
       "idee_cle": "Le patient trouve lui-même ses raisons.",
       "sources": [
         "Motiv. dia 26 et commentaire",
@@ -585,7 +585,7 @@
     {
       "id": "TRV-C02-N26",
       "titre": "Les quatre stratégies générales",
-      "definition": "Empathie et acceptation de l'ambivalence ; divergences ; ne pas s'opposer de front à la résistance ; sentiment d'efficacité personnelle.",
+      "definition": "① Empathie et acceptation de l'ambivalence\n② Divergences\n③ Ne pas s'opposer de front à la résistance\n④ Sentiment d'efficacité personnelle",
       "idee_cle": "Empathie, divergences, résistance, efficacité.",
       "sources": [
         "Motiv. dia 28",
@@ -624,7 +624,7 @@
     {
       "id": "TRV-C02-N29",
       "titre": "Les cinq stratégies d'ouverture",
-      "definition": "Questions ouvertes ; reflet et écoute active ; soutenir ; résumer et récapituler ; informer et conseiller.",
+      "definition": "① Questions ouvertes\n② Reflet et écoute active\n③ Soutenir\n④ Résumer et récapituler\n⑤ Informer et conseiller",
       "idee_cle": "Cinq outils pour faire parler la personne.",
       "auteurs": [
         "de Neckere (2021)"
@@ -676,7 +676,7 @@
     {
       "id": "TRV-C02-N33",
       "titre": "Les limites de l'entretien motivationnel",
-      "definition": "À adapter en cas de troubles cognitifs, schizophrénie, psychose, troubles d'apprentissage, adolescents ; attention à la culture.",
+      "definition": "À adapter en cas de :\n① Troubles cognitifs\n② Schizophrénie\n③ Psychose\n④ Troubles d'apprentissage\n⑤ Adolescents\nAttention à la culture.",
       "idee_cle": "Adapter, pas exclure.",
       "sources": [
         "Motiv. dia 34"
@@ -744,7 +744,7 @@
       "notion": "TRV-C02-N01",
       "type": "flash",
       "enonce": "Cite dans l'ordre les stades du changement de Prochaska et Di Clemente.",
-      "reponse": "Précontemplation, contemplation, préparation, action, maintien.",
+      "reponse": "① Précontemplation\n② Contemplation\n③ Préparation\n④ Action\n⑤ Maintien",
       "explication": "La rechute peut survenir ensuite. La personne avance en spirale : elle ne repart pas de zéro.",
       "difficulte": 1,
       "source": "Motiv. dia 11 ; Modèles dia 34",
@@ -1044,7 +1044,7 @@
       "notion": "TRV-C02-N19",
       "type": "flash",
       "enonce": "Cite les trois dispositions au changement, et la question à laquelle chacune répond.",
-      "reponse": "Être capable (comment ?), vouloir (pourquoi ?), être prêt (quand ?).",
+      "reponse": "① Être capable (comment ?)\n② Vouloir (pourquoi ?)\n③ Être prêt (quand ?)",
       "explication": "Confiance, importance et priorité.",
       "difficulte": 3,
       "source": "Motiv. dia 21 et commentaire",
@@ -1079,7 +1079,7 @@
       "notion": "TRV-C02-N26",
       "type": "flash",
       "enonce": "Cite les quatre stratégies générales de l'entretien motivationnel.",
-      "reponse": "1. Empathie et acceptation de l'ambivalence. 2. Développer les divergences. 3. Ne pas s'opposer de front à la résistance. 4. Nourrir le sentiment d'efficacité.",
+      "reponse": "① Empathie et acceptation de l'ambivalence\n② Développer les divergences\n③ Ne pas s'opposer de front à la résistance\n④ Nourrir le sentiment d'efficacité",
       "explication": "La divergence est l'écart entre le comportement présent et les objectifs ou valeurs de la personne.",
       "difficulte": 3,
       "source": "Motiv. dia 28",
@@ -1121,7 +1121,7 @@
       "notion": "TRV-C02-N29",
       "type": "flash",
       "enonce": "Cite les cinq stratégies d'ouverture (de Neckere, 2021).",
-      "reponse": "Questions ouvertes, reflet et écoute active, soutenir, résumer et récapituler, informer et conseiller.",
+      "reponse": "① Questions ouvertes\n② Reflet et écoute active\n③ Soutenir\n④ Résumer et récapituler\n⑤ Informer et conseiller",
       "explication": "Piège d'examen possible : une liste où il manque un élément.",
       "difficulte": 3,
       "source": "Motiv. dia 31",
@@ -1157,7 +1157,7 @@
       "notion": "TRV-C02-N11",
       "type": "flash",
       "enonce": "Associe un style d'intervention à chaque stade du changement (Foisy, 2011).",
-      "reponse": "Précontemplation : planter une graine. Contemplation : clarifier. Préparation : préparer. Action : soutenir. Maintien et rechute : discuter du risque.",
+      "reponse": "① Précontemplation : planter une graine\n② Contemplation : clarifier\n③ Préparation : préparer\n④ Action : soutenir\n⑤ Maintien et rechute : discuter du risque",
       "explication": "La précontemplation et la contemplation sont les deux plus faciles à confondre.",
       "difficulte": 3,
       "source": "Modèles dia 34",
@@ -1231,7 +1231,7 @@
       "notion": "TRV-C02-N33",
       "type": "flash",
       "enonce": "Avec quels publics faut-il adapter l'entretien motivationnel ?",
-      "reponse": "Troubles cognitifs, schizophrénie et psychose, troubles d'apprentissage, adolescents.",
+      "reponse": "① Troubles cognitifs\n② Schizophrénie et psychose\n③ Troubles d'apprentissage\n④ Adolescents",
       "explication": "Autre point d'attention du cours : la culture.",
       "difficulte": 3,
       "source": "Motiv. dia 34",

@@ -4,7 +4,7 @@
  "chapitre": "TRV-C06",
  "ordre": 6,
  "titre": "Aspects culturels",
- "mise_a_jour": "2026-12-21",
+ "mise_a_jour": "2026-12-22",
  "dernier_id": {
   "notion": 40,
   "question": 35,
@@ -590,7 +590,7 @@
   {
    "id": "TRV-C06-N01",
    "titre": "Le biais WEIRD",
-   "definition": "Les participants en psychologie sont surtout Western, Educated, Industrialized, Rich, Democratic : environ 12 % de la population, mais 96 % des publications.",
+   "definition": "Les participants en psychologie sont surtout :\n① Western\n② Educated\n③ Industrialized\n④ Rich\n⑤ Democratic\nEnviron 12 % de la population, mais 96 % des publications.",
    "idee_cle": "On généralise à tous ce qu'on a observé chez une minorité.",
    "auteurs": [
     "Henrich, Heine et Norenzayan (2010)"
@@ -606,7 +606,7 @@
   {
    "id": "TRV-C06-N02",
    "titre": "La compétence multiculturelle",
-   "definition": "Trois composantes : conscience culturelle (son arrière-plan et ses biais), connaissances culturelles (normes d'un groupe), compétences culturelles (adapter le traitement).",
+   "definition": "Trois composantes :\n① Conscience culturelle (son arrière-plan et ses biais)\n② Connaissances culturelles (normes d'un groupe)\n③ Compétences culturelles (adapter le traitement)",
    "idee_cle": "Conscience → connaissances → compétences.",
    "pieges": [
     "La conscience culturelle porte aussi sur la culture du thérapeute, pas seulement sur celle du patient."
@@ -647,7 +647,7 @@
   {
    "id": "TRV-C06-N05",
    "titre": "Les dimensions de Hofstede",
-   "definition": "Distance hiérarchique, contrôle de l'incertitude, individualisme, masculinité/féminité ; puis orientation à long terme et indulgence.",
+   "definition": "① Distance hiérarchique\n② Contrôle de l'incertitude\n③ Individualisme\n④ Masculinité/féminité\n⑤ Puis orientation à long terme\n⑥ Indulgence",
    "idee_cle": "Des valeurs nationales, mesurées à partir du travail.",
    "auteurs": [
     "Hofstede"
@@ -692,7 +692,7 @@
   {
    "id": "TRV-C06-N08",
    "titre": "Le Global Collectivism Index",
-   "definition": "Mesure le collectivisme par six indicateurs du mode de vie : fécondité, ménages élargis, mariages/divorces, religiosité, voitures, favoritisme envers son groupe.",
+   "definition": "Mesure le collectivisme par six indicateurs du mode de vie :\n① Fécondité\n② Ménages élargis\n③ Mariages/divorces\n④ Religiosité\n⑤ Voitures\n⑥ Favoritisme envers son groupe",
    "idee_cle": "Observer comment on vit, au lieu de poser des questions.",
    "auteurs": [
     "Pelham et al. (2022)"
@@ -739,7 +739,7 @@
   {
    "id": "TRV-C06-N11",
    "titre": "Cultures de la dignité, de l'honneur et de la face",
-   "definition": "Dignité : valeur inhérente à la personne. Face : valeur donnée par sa place, humilité et harmonie. Honneur : valeur donnée par les autres, à défendre car on peut la perdre.",
+   "definition": "① Dignité : valeur inhérente à la personne\n② Face : valeur donnée par sa place, humilité et harmonie\n③ Honneur : valeur donnée par les autres, à défendre car on peut la perdre",
    "idee_cle": "D'où vient la valeur d'une personne ?",
    "auteurs": [
     "Smith et al. (2021)"
@@ -807,7 +807,7 @@
   {
    "id": "TRV-C06-N15",
    "titre": "Le portrait des personnes non-WEIRD",
-   "definition": "Famille et groupe, passé, religion et tradition, place attribuée, statut et conformité, soi qui change selon le contexte, honneur et honte.",
+   "definition": "① Famille et groupe\n② Passé\n③ Religion et tradition\n④ Place attribuée\n⑤ Statut et conformité\n⑥ Soi qui change selon le contexte\n⑦ Honneur et honte",
    "idee_cle": "Les notions en « self- » deviennent sociales ou collectives.",
    "sources": [
     "Podcast culture dias 19 et 36"
@@ -816,7 +816,7 @@
   {
    "id": "TRV-C06-N16",
    "titre": "Les trois échelles de temps de l'environnement",
-   "definition": "Historique (climat, parasites), moyen terme (religion, parenté, économie), immédiat (éducation, COVID-19).",
+   "definition": "① Historique (climat, parasites)\n② Moyen terme (religion, parenté, économie)\n③ Immédiat (éducation, COVID-19)",
    "idee_cle": "L'individualisme et le collectivisme viennent de l'environnement.",
    "sources": [
     "Podcast culture dia 20"
@@ -896,7 +896,7 @@
   {
    "id": "TRV-C06-N21",
    "titre": "Les valeurs émancipatrices",
-   "definition": "Autonomie, égalité entre les genres, choix (liberté sexuelle, divorce, avortement) et voix (liberté d'expression, vote).",
+   "definition": "① Autonomie\n② Égalité entre les genres\n③ Choix (liberté sexuelle, divorce, avortement)\n④ Voix (liberté d'expression, vote)",
    "idee_cle": "Proches des valeurs fondatrices de l'Union européenne.",
    "auteurs": [
     "Welzel (2013)"
@@ -1019,7 +1019,7 @@
   {
    "id": "TRV-C06-N29",
    "titre": "Les quatre formes de stigmatisation",
-   "definition": "Perçue (ce que pense le public), vécue (discrimination subie), anticipée (discrimination attendue), internalisée (stigmate accepté et appliqué à soi).",
+   "definition": "① Perçue (ce que pense le public)\n② Vécue (discrimination subie)\n③ Anticipée (discrimination attendue)\n④ Internalisée (stigmate accepté et appliqué à soi)",
    "idee_cle": "L'auto-stigmatisation crée une « identité de malade ».",
    "pieges": [
     "Savoir que le public stigmatise (perçu) n'est pas être d'accord avec lui (internalisé)."
@@ -1146,7 +1146,7 @@
   {
    "id": "TRV-C06-N38",
    "titre": "Facultatif : les concepts culturels de détresse",
-   "definition": "DSM-5 : idiomes culturels de la détresse, explications culturelles, syndromes culturels.",
+   "definition": "DSM-5 :\n① Idiomes culturels de la détresse\n② Explications culturelles\n③ Syndromes culturels",
    "idee_cle": "Des façons différentes de vivre et de dire la souffrance.",
    "exemple": "Avoir le cafard ; malédiction ; ataque de nervios.",
    "sources": [
@@ -1156,7 +1156,7 @@
   {
    "id": "TRV-C06-N39",
    "titre": "Facultatif : l'entretien de formulation culturelle",
-   "definition": "Entretien semi-structuré du DSM-5, en quatre questions : problème, causes, stress et soutien, aide utile.",
+   "definition": "Entretien semi-structuré du DSM-5, en quatre questions :\n① Problème\n② Causes\n③ Stress et soutien\n④ Aide utile",
    "idee_cle": "Comprendre le sens du problème, pas confirmer un diagnostic.",
    "sources": [
     "Culture (facultatif) dia 13"
@@ -1165,7 +1165,7 @@
   {
    "id": "TRV-C06-N40",
    "titre": "La posture du psychologue face à la culture",
-   "definition": "Authenticité, empathie et considération positive inconditionnelle, avec humilité culturelle et réflexivité.",
+   "definition": "① Authenticité\n② Empathie\n③ Considération positive inconditionnelle\n… avec humilité culturelle et réflexivité.",
    "idee_cle": "Reconnaître qu'on ne peut pas tout savoir, et apprendre de l'autre.",
    "auteurs": [
     "Foronda et al. (2016)"
@@ -1313,7 +1313,7 @@
    "notion": "TRV-C06-N01",
    "type": "flash",
    "enonce": "Que veut dire WEIRD, et quel problème ce mot dénonce-t-il ?",
-   "reponse": "Western, Educated, Industrialized, Rich, Democratic : la psychologie étudie surtout cette minorité et généralise ensuite à toute l'humanité.",
+   "reponse": "① Western\n② Educated\n③ Industrialized\n④ Rich\n⑤ Democratic\nLa psychologie étudie surtout cette minorité et généralise ensuite à toute l'humanité.",
    "explication": "Environ 12 % de la population mondiale, mais 96 % des publications (Henrich, Heine et Norenzayan, 2010).",
    "difficulte": 1,
    "source": "Podcast culture dia 2",
@@ -1366,7 +1366,7 @@
    "notion": "TRV-C06-N29",
    "type": "flash",
    "enonce": "Quelles sont les quatre formes de stigmatisation liées aux troubles mentaux ?",
-   "reponse": "Perçue (ce que pense le public), vécue (discrimination subie), anticipée (discrimination attendue), internalisée (je l'accepte et me l'applique).",
+   "reponse": "① Perçue (ce que pense le public)\n② Vécue (discrimination subie)\n③ Anticipée (discrimination attendue)\n④ Internalisée (je l'accepte et me l'applique)",
    "explication": "L'internalisée, ou auto-stigmatisation, remplace peu à peu l'identité sociale par une « identité de malade ».",
    "difficulte": 2,
    "source": "Podcast culture dia 70",
@@ -1416,7 +1416,7 @@
    "notion": "TRV-C06-N02",
    "type": "flash",
    "enonce": "Quelles sont les trois composantes de la compétence multiculturelle ?",
-   "reponse": "Conscience culturelle (son arrière-plan et ses biais), connaissances culturelles (normes d'un groupe), compétences culturelles (adapter le traitement).",
+   "reponse": "① Conscience culturelle (son arrière-plan et ses biais)\n② Connaissances culturelles (normes d'un groupe)\n③ Compétences culturelles (adapter le traitement)",
    "explication": "Le cours ne vise que la première. Elle porte aussi sur la culture du thérapeute lui-même.",
    "difficulte": 2,
    "source": "Podcast culture dia 3",
@@ -1496,7 +1496,7 @@
    "notion": "TRV-C06-N11",
    "type": "flash",
    "enonce": "D'où vient la valeur d'une personne dans une culture de la dignité, de la face et de l'honneur ?",
-   "reponse": "Dignité : elle est inhérente. Face : donnée par sa place dans une hiérarchie stable. Honneur : donnée par les autres, elle peut se perdre et se défend.",
+   "reponse": "① Dignité : elle est inhérente\n② Face : donnée par sa place dans une hiérarchie stable\n③ Honneur : donnée par les autres, elle peut se perdre et se défend",
    "explication": "Point absent du PDF, mais expliqué dans le podcast. Une insulte vise la personne (dignité) ou sa famille (honneur).",
    "difficulte": 2,
    "source": "Podcast culture à 27-32 min",
@@ -1510,7 +1510,7 @@
    "notion": "TRV-C06-N16",
    "type": "flash",
    "enonce": "Selon le cours, quelles sont les trois échelles de temps de l'environnement à l'origine de l'individualisme et du collectivisme ? Donne un exemple de chacune.",
-   "reponse": "Historique : climat, eau fraîche, parasites. Moyen terme : religion, parenté, économie. Immédiat : éducation, COVID-19.",
+   "reponse": "① Historique : climat, eau fraîche, parasites\n② Moyen terme : religion, parenté, économie\n③ Immédiat : éducation, COVID-19",
    "explication": "Ce sont surtout des corrélations entre pays : elles ne prouvent pas la cause.",
    "difficulte": 2,
    "source": "Podcast culture dia 20",
@@ -1618,7 +1618,7 @@
    "notion": "TRV-C06-N24",
    "type": "flash",
    "enonce": "Quelles sont les quatre vulnérabilités cognitives de la dépression, et que deviennent-elles dans les cultures collectivistes ?",
-   "reponse": "Pensées automatiques, attitudes dysfonctionnelles, schémas, croyances irrationnelles. Les trois premières y distinguent moins bien qui est déprimé.",
+   "reponse": "① Pensées automatiques\n② Attitudes dysfonctionnelles\n③ Schémas\n④ Croyances irrationnelles\nLes trois premières y distinguent moins bien qui est déprimé.",
    "explication": "Bartucz, David et Matu (2022). Le modèle cognitivo-comportemental a surtout été validé chez les WEIRD.",
    "difficulte": 3,
    "source": "Podcast culture dias 59-60",

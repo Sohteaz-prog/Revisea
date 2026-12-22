@@ -4,7 +4,7 @@
  "chapitre": "TRV-C05",
  "ordre": 5,
  "titre": "Modèles d'intégration",
- "mise_a_jour": "2026-12-21",
+ "mise_a_jour": "2026-12-22",
  "dernier_id": {
   "notion": 26,
   "question": 33,
@@ -369,7 +369,7 @@
   {
    "id": "TRV-C05-N02",
    "titre": "Les cinq constats en faveur d'une approche transversale",
-   "definition": "Pluralité des approches ; aucune thérapie supérieure et des facteurs communs ; thérapeutes souvent éclectiques ; patients demandeurs d'information ; cas variés et complexes.",
+   "definition": "① Pluralité des approches\n② Aucune thérapie supérieure et des facteurs communs\n③ Thérapeutes souvent éclectiques\n④ Patients demandeurs d'information\n⑤ Cas variés et complexes",
    "idee_cle": "Aucune approche ne suffit pour tous les patients, et aucune n'est démontrée supérieure.",
    "auteurs": [
     "Goldfried (1980)",
@@ -389,7 +389,7 @@
   {
    "id": "TRV-C05-N03",
    "titre": "Les raisons d'intégrer",
-   "definition": "Principes généraux ; raisons personnelles, logiques ou éthiques ; efficacité thérapeutique ; mieux comprendre la rencontre ; interroger la pratique.",
+   "definition": "① Principes généraux\n② Raisons personnelles, logiques ou éthiques\n③ Efficacité thérapeutique\n④ Mieux comprendre la rencontre\n⑤ Interroger la pratique",
    "idee_cle": "On intègre pour mieux répondre au patient et pour questionner les théories.",
    "auteurs": [
     "Bachelart (2017)"
@@ -408,7 +408,7 @@
   {
    "id": "TRV-C05-N04",
    "titre": "Augmenter la conscience, selon chaque courant",
-   "definition": "Un principe commun réalisé par des moyens différents : confrontation, clarification et interprétation (psychodynamique), reflet (centrée sur la personne), auto-observation (TCC).",
+   "definition": "Un principe commun réalisé par des moyens différents :\n① Confrontation, clarification et interprétation (psychodynamique)\n② Reflet (centrée sur la personne)\n③ Auto-observation (TCC)",
    "idee_cle": "Même but, moyens différents.",
    "auteurs": [
     "Bachelart (2017)"
@@ -502,7 +502,7 @@
   {
    "id": "TRV-C05-N10",
    "titre": "Les quatre facteurs communs",
-   "definition": "Qualité de l'alliance thérapeutique, empathie, considération positive inconditionnelle et congruence du thérapeute.",
+   "definition": "① Qualité de l'alliance thérapeutique\n② Empathie\n③ Considération positive inconditionnelle\n④ Congruence du thérapeute",
    "idee_cle": "Le cours les présente comme les conditions nécessaires et suffisantes du changement.",
    "auteurs": [
     "Jaeken, Verhofstadt et Van Broeck (2015)"
@@ -567,7 +567,7 @@
   {
    "id": "TRV-C05-N14",
    "titre": "Les ingrédients de la réussite d'une thérapie",
-   "definition": "Facteurs extra-thérapeutiques 40 %, facteurs communs 30 %, techniques spécifiques 15 %, attentes du patient 15 %.",
+   "definition": "① Facteurs extra-thérapeutiques 40 %\n② Facteurs communs 30 %\n③ Techniques spécifiques 15 %\n④ Attentes du patient 15 %",
    "idee_cle": "Les facteurs communs comptent deux fois plus que les techniques spécifiques.",
    "auteurs": [
     "Lambert et Barley (2002)"
@@ -586,7 +586,7 @@
   {
    "id": "TRV-C05-N15",
    "titre": "Les psychothérapies humanistes",
-   "definition": "Approche phénoménologique, autodétermination, vision holistique, centration sur le patient ; la relation est le terreau du changement.",
+   "definition": "① Approche phénoménologique\n② Autodétermination\n③ Vision holistique\n④ Centration sur le patient\nLa relation est le terreau du changement.",
    "idee_cle": "Le patient est l'expert de sa réalité.",
    "auteurs": [
     "Veilleux et Joanne (2022)"
@@ -674,7 +674,7 @@
   {
    "id": "TRV-C05-N20",
    "titre": "Distinguer les modèles d'intégration",
-   "definition": "Théories fusionnées : intégration théorique. Une base qui accueille : assimilative. Techniques sans cadre : éclectisme. Théories côte à côte : pluralisme.",
+   "definition": "① Théories fusionnées : intégration théorique\n② Une base qui accueille : assimilative\n③ Techniques sans cadre : éclectisme\n④ Théories côte à côte : pluralisme",
    "idee_cle": "Demander : théories ou techniques ? fusionnées ou non ? une orientation principale ?",
    "auteurs": [
     "Bachelart et al. (2011)"
@@ -733,7 +733,7 @@
   {
    "id": "TRV-C05-N24",
    "titre": "Reconnaître un modèle dans une vignette",
-   "definition": "Groupe « stress » et Mme V : éclectisme technique. Mme H : intégration assimilative. Cours : pluralisme.",
+   "definition": "① Groupe « stress » et Mme V : éclectisme technique\n② Mme H : intégration assimilative\n③ Cours : pluralisme",
    "idee_cle": "Chercher s'il y a une orientation principale.",
    "pieges": [
     "Un génogramme ou un schéma systémique ne décide pas du modèle : c'est la présence d'une orientation principale."
@@ -758,7 +758,7 @@
   {
    "id": "TRV-C05-N26",
    "titre": "Avantages et inconvénients de l'intégration",
-   "definition": "Pour : sur mesure, plus de techniques, processus, vision holistique… Contre : confusion, perte de profondeur, choix complexes, formation…",
+   "definition": "Pour :\n① Sur mesure\n② Plus de techniques\n③ Processus\n④ Vision holistique…\nContre :\n① Confusion\n② Perte de profondeur\n③ Choix complexes\n④ Formation…",
    "idee_cle": "Plus souple, mais plus exigeant.",
    "sources": [
     "Modèles d'intégration dia 42"
@@ -1022,7 +1022,7 @@
    "notion": "TRV-C05-N26",
    "type": "flash",
    "enonce": "Cite deux avantages et un inconvénient de l'intégration de techniques ou de théories.",
-   "reponse": "Avantages : sur mesure pour le patient, plus de techniques disponibles, attention aux processus plutôt qu'aux symptômes, vision holistique… Inconvénients : déroutant, perte de profondeur, choix plus complexes, plus de formation.",
+   "reponse": "Avantages :\n① Sur mesure pour le patient\n② Plus de techniques disponibles\n③ Attention aux processus plutôt qu'aux symptômes\n④ Vision holistique…\nInconvénients :\n① Déroutant\n② Perte de profondeur\n③ Choix plus complexes\n④ Plus de formation",
    "explication": "Autres avantages : de nombreux troubles et demandes, remise en question du psychologue, discussion avec d'autres professionnels. Autre inconvénient : on est surtout entraîné à un seul modèle.",
    "difficulte": 1,
    "source": "BDQ janvier 2026, question ouverte 2 ; Modèles d'intégration dia 42",
@@ -1033,7 +1033,7 @@
    "notion": "TRV-C05-N14",
    "type": "flash",
    "enonce": "Quels sont les quatre ingrédients de la réussite d'une thérapie, et leur part (Lambert et Barley, 2002) ?",
-   "reponse": "Facteurs extra-thérapeutiques 40 %, facteurs communs (techniques non spécifiques) 30 %, techniques spécifiques 15 %, attentes du patient 15 %.",
+   "reponse": "① Facteurs extra-thérapeutiques 40 %\n② Facteurs communs (techniques non spécifiques) 30 %\n③ Techniques spécifiques 15 %\n④ Attentes du patient 15 %",
    "explication": "Les facteurs communs comptent deux fois plus que les techniques spécifiques.",
    "difficulte": 2,
    "source": "Modèles d'intégration dia 12",
@@ -1047,7 +1047,7 @@
    "notion": "TRV-C05-N10",
    "type": "flash",
    "enonce": "Quels sont les quatre facteurs communs qui expliquent l'efficacité d'une thérapie ?",
-   "reponse": "La qualité de l'alliance thérapeutique, et trois attitudes du thérapeute : empathie, considération positive inconditionnelle, congruence.",
+   "reponse": "① La qualité de l'alliance thérapeutique\nTrois attitudes du thérapeute :\n② Empathie\n③ Considération positive inconditionnelle\n④ Congruence",
    "explication": "Le cours les présente comme les conditions nécessaires et suffisantes pour le changement du patient. L'article cité (Jaeken et al., 2015, p. 240) met l'alliance à part : à l'examen, garde la version du cours.",
    "difficulte": 1,
    "source": "Modèles d'intégration dia 10",
@@ -1255,7 +1255,7 @@
    "notion": "TRV-C05-N03",
    "type": "flash",
    "enonce": "Cite les cinq raisons d'intégrer différentes pratiques.",
-   "reponse": "Principes généraux ; raisons personnelles, logiques ou éthiques ; efficacité thérapeutique ; mieux comprendre la rencontre ; interroger la pratique.",
+   "reponse": "① Principes généraux\n② Raisons personnelles, logiques ou éthiques\n③ Efficacité thérapeutique\n④ Mieux comprendre la rencontre\n⑤ Interroger la pratique",
    "explication": "La séance sur les modèles d'intégration y ajoute l'humilité du thérapeute et sa curiosité pour les autres approches.",
    "difficulte": 2,
    "source": "Introduction dias 41-45",
@@ -1269,7 +1269,7 @@
    "notion": "TRV-C05-N02",
    "type": "flash",
    "enonce": "Quels constats favorisent une approche transversale ?",
-   "reponse": "Pluralité des approches ; aucune thérapie supérieure et des facteurs communs ; thérapeutes éclectiques ; patients demandeurs d'information ; cas variés et complexes.",
+   "reponse": "① Pluralité des approches\n② Aucune thérapie supérieure et des facteurs communs\n③ Thérapeutes éclectiques\n④ Patients demandeurs d'information\n⑤ Cas variés et complexes",
    "explication": "Un seul type de prise en charge ne fonctionne pas pour tous les patients (Petot, 2002).",
    "difficulte": 3,
    "source": "Introduction dia 40",
@@ -1286,7 +1286,7 @@
    "notion": "TRV-C05-N13",
    "type": "flash",
    "enonce": "Quels accords théoriques sont communs à toutes les psychothérapies ?",
-   "reponse": "L'attention à la demande (motivations et attentes), l'attention à l'utilité du symptôme, et l'augmentation de la conscience du sujet.",
+   "reponse": "① L'attention à la demande (motivations et attentes)\n② L'attention à l'utilité du symptôme\n③ L'augmentation de la conscience du sujet",
    "explication": "Point d'attention : tenir compte en parallèle des facteurs spécifiques, par exemple avec la personne âgée. La dia cite Jaeken et al. (2015), mais ces idées viennent de Bachelart (2017).",
    "difficulte": 3,
    "source": "Modèles d'intégration dia 13",
@@ -1300,7 +1300,7 @@
    "notion": "TRV-C05-N04",
    "type": "flash",
    "enonce": "Comment chaque courant augmente-t-il la conscience du patient (psychodynamique, centré sur la personne, TCC) ?",
-   "reponse": "Psychodynamique : confrontation, clarification, interprétation. Centré sur la personne : reflet. TCC : auto-observation.",
+   "reponse": "① Psychodynamique : confrontation, clarification, interprétation\n② Centré sur la personne : reflet\n③ TCC : auto-observation",
    "explication": "Un même principe général, réalisé par des moyens différents : c'est la première raison d'intégrer.",
    "difficulte": 3,
    "source": "Introduction dia 41",
