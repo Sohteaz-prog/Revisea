@@ -1,0 +1,1131 @@
+{
+ "format": 1,
+ "approche": "LIF",
+ "chapitre": "LIF-C01",
+ "ordre": 1,
+ "titre": "Enfance et troubles du neurodéveloppement",
+ "mise_a_jour": "2026-12-22",
+ "dernier_id": {
+  "notion": 28,
+  "question": 30,
+  "reference": 15
+ },
+ "cours": [
+  {
+   "titre": "1. Une discipline à part",
+   "texte": "Ce module (Prof. Raffaella Di Schiena) poursuit trois buts :\n\n- **comprendre** ce qui distingue la psychopathologie de l'enfant et de l'adolescent de celle de l'adulte ;\n- **reconnaître** les manifestations fréquentes à ces âges ;\n- **prévenir** : repérer tôt les facteurs de risque et adapter l'intervention.\n\n#### Trois spécificités de la psychopathologie de l'enfance\n\n| Spécificité | Ce qu'elle veut dire |\n|---|---|\n| **Discipline récente** | Née plus tard que celle de l'adulte ; l'enfant n'est reconnu que peu à peu comme un sujet à part entière |\n| **Développement ralenti** | Freiné par des **préjugés théoriques** et des **limitations méthodologiques** |\n| **Intérêt croissant** | Essor actuel, grâce aux avancées scientifiques et à une meilleure compréhension des enjeux préventifs |\n\nLes sections 2 à 4 reprennent ces trois points dans l'ordre.",
+   "notions": [
+    "LIF-C01-N01"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 1-4"
+   ],
+   "refs": [
+    "LIF-C01-R01"
+   ]
+  },
+  {
+   "titre": "2. L'enfance à travers les âges",
+   "texte": "| Époque | Vision de l'enfant |\n|---|---|\n| **Antiquité et Moyen Âge** | Un **adulte en miniature**, sans spécificités développementales reconnues |\n| **John Locke (1693)** | La ***tabula rasa*** : l'esprit de l'enfant est une **page blanche**. Dans *Pensées sur l'éducation*, trois méthodes : développement corporel, formation du caractère, programme d'études adapté |\n| **Jean-Jacques Rousseau et les Lumières (1762)** | Un **temps béni et précieux**, à protéger et à respecter. Éduquer, c'est **préserver** l'enfant des influences néfastes de la société et l'éveiller peu à peu à sa liberté et à son autonomie |\n| **Révolution industrielle (XIXe siècle)** | L'enfant est une **force de travail** et un **être de droit**. La **scolarité obligatoire**, dans plusieurs pays européens, est une étape cruciale : l'enfance devient une période spécifique |\n| **XXe siècle et les deux guerres** | L'enfant est **reconnu juridiquement**. Il existe en dehors de ses parents : il n'est ni leur prolongation ni leur objet. Des organisations défendent ses droits (Save the Children Union, Unicef) |\n\n**Locke ou Rousseau ?** Pour Locke, l'enfant est à **remplir** (page blanche). Pour Rousseau, il est à **préserver**.\n\n> **Écart avec la source (site de l'Unicef)** : la dia place la création de ces organisations « entre les deux guerres ». C'est vrai pour la Save the Children Union (1920), pas pour l'Unicef, créé le 11 décembre 1946, **après** la Seconde Guerre mondiale.",
+   "notions": [
+    "LIF-C01-N02"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 5-6"
+   ]
+  },
+  {
+   "titre": "3. Ce qui a ralenti la discipline",
+   "texte": "**Sujet déjà tombé (janvier 2026).** Il faut savoir citer et expliquer ces freins, sans mélanger les deux familles.\n\n#### 1. Trois préjugés théoriques\n\n| Préjugé | Contenu | Conséquence |\n|---|---|---|\n| **Normalisation des troubles** | Les altérations affectives, comportementales ou cognitives seraient des manifestations **normales** du développement | De véritables troubles sont reconnus **trop tard** |\n| **Théorie de la « mauvaise mère »** | Quand les perturbations sont évidentes, comme dans l'**autisme de Kanner** (autisme typique), la faute est attribuée à une **mère « froide »** ou inadéquate | Les **véritables causes** sont occultées |\n| **Transposition abusive** | Les troubles de l'enfant seraient **identiques** à ceux de l'adulte | Les **spécificités développementales** et les expressions propres à l'enfant sont négligées |\n\n#### 2. Quatre limitations méthodologiques\n\n| Limite | Contenu |\n|---|---|\n| **Échantillons surtout cliniques** | Échantillons restreints de patients : on connaît mal le fonctionnement psychologique **normal** |\n| **Absence d'instruments adaptés** | Pas d'outils conçus pour chaque âge : évaluation diagnostique **approximative et peu fiable** |\n| **Sources d'information limitées** | On a longtemps sous-estimé l'intérêt de **croiser** parents, enseignants et pairs |\n| **Résistances environnementales** | Parents et enseignants se sentent **envahis et jugés**, et résistent |\n\n**Pour les retenir** : un préjugé théorique est une **idée fausse sur l'enfant** ; une limitation méthodologique est un **obstacle pour l'étudier**.",
+   "notions": [
+    "LIF-C01-N03",
+    "LIF-C01-N04"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 7-9"
+   ]
+  },
+  {
+   "titre": "4. Un intérêt croissant",
+   "texte": "#### Les acquis d'aujourd'hui\n\n- **Continuité développementale** : une partie significative des troubles de l'adulte prend son origine dans l'enfance. D'où l'importance d'une **intervention précoce**, avant l'évolution vers des pathologies plus sévères.\n- **Conscience de l'impact** d'une santé mentale non soignée : conséquences majeures sur l'adaptation future du jeune, et **coût pour toute la société**.\n- **Avancées scientifiques** : études **longitudinales** et **épidémiologiques**, donc meilleure compréhension des trajectoires développementales et des facteurs de risque et de protection.\n- **Outils diagnostiques modernes** : nouvelles classifications et instruments d'évaluation spécialisés.\n\n#### Chiffres montrés (affiche de l'Unicef sur les traumatismes de l'enfance)\n\n| Expérience rapportée | Part |\n|---|---|\n| Au moins une expérience traumatique dans l'enfance | **89 %** (un tiers en a vécu quatre ou plus) |\n| Harcèlement à l'école | 44,4 % |\n| Se sentir non protégé ou non aimé, sans soutien | 28,4 % |\n| Humiliation verbale | 25,2 % |\n| Discrimination | 12,9 % (dont 48,7 % en raison de l'orientation sexuelle) |\n\n**Ce qu'il faut en retenir** : les expériences difficiles sont très fréquentes.\n\n> **Écart avec la source (Barrense-Dias et al., 2021, étude pour l'Unicef Suisse et Liechtenstein, 1 197 jeunes de 14 à 19 ans)** : les 89 % et le tiers « quatre ou plus » concernent seulement les jeunes avec des **signes d'anxiété ou de dépression**. Sur **tous** les jeunes : 69 % et 18 %. Les autres chiffres portent bien sur tous. Recrutement en ligne, non représentatif.",
+   "notions": [
+    "LIF-C01-N05"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 10-11"
+   ],
+   "refs": [
+    "LIF-C01-R12"
+   ]
+  },
+  {
+   "titre": "5. Repères : fréquence, sexe, âge et facteurs de risque",
+   "texte": "#### Principaux troubles, selon la CIM-10\n\n| Trouble | Prévalence vie entière | Garçons / filles | Âge moyen de début |\n|---|---|---|---|\n| Déficience intellectuelle | 2-3 % | 2/1 | avant 3 ans |\n| Autisme | 4 pour 10 000 | 4/1 | avant 3 ans |\n| Trouble hyperkinétique | 1-2 % | 4/1 | avant 6 ans |\n| Dyslexie | 2 % | 2/1 | 6 ans |\n| Trouble obsessionnel compulsif | 0,5 % | 2/1 | 10 ans |\n| Anxiété de séparation | 3 % | 1/1 | 6 ans |\n| Suicide | 0,5 par an pour 100 000 (5-14 ans) | 1/2 | 15 ans |\n| Dépression | 2-5 % | 1/2 | 15 ans |\n\n**Ce qu'il faut en retenir** : les troubles **précoces** (avant 6 ans) touchent surtout les **garçons**. À l'**adolescence**, la dépression touche surtout les **filles**.\n\n**Attention à deux lignes** : ce tableau est ancien. L'autisme (4 pour 10 000) et le trouble hyperkinétique (1-2 %) y sont bien plus rares que dans les dias suivantes (sections 8 et 10), parce que les définitions se sont élargies.\n\n> **Écart avec une autre source (Delamare, congrès Urgences 2013)** : en France, en 2009, le suicide des 5-14 ans touchait **plus les garçons** (0,7 pour 100 000) que les filles (0,3). Le rapport 1/2 du tableau pour le suicide est donc douteux.\n\n#### Facteurs de risque psychopathologique chez l'enfant\n\n| Liés à l'**enfant** | Liés au **contexte** |\n|---|---|\n| Prématurité, malformation, réanimation à la naissance | Famille monoparentale |\n| Maladie chronique ou handicap | Parents avec une pathologie psychiatrique |\n| Enfant placé ou séparé de ses proches | Événements de vie traumatiques |\n| Enfant maltraité | Conditions socio-économiques défavorisées |\n| Sexe masculin | |\n\n**Piège** : la maltraitance et la séparation sont classées parmi les facteurs liés à l'**enfant**.\n\n#### Facteurs d'alerte récents\n\nL'**usage problématique des smartphones** et les conséquences de la **pandémie de COVID-19** demandent d'adapter vite les connaissances et les pratiques.\n\n**Constat alarmant** : la plupart des jeunes qui vont mal sont plus facilement repérés par le **système pénal** que par le **système de soins** (Costello, Egger et Angold, 2005 ; Hinshaw et Cicchetti, 2000 ; Loeber et Farrington, 2000 ; Mash et Dozois, 2003).",
+   "notions": [
+    "LIF-C01-N06",
+    "LIF-C01-N07"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 12-14"
+   ],
+   "refs": [
+    "LIF-C01-R08"
+   ]
+  },
+  {
+   "titre": "6. Comorbidité et profils internalisés ou externalisés",
+   "texte": "#### La comorbidité est la règle\n\n**Comorbidité** : présence simultanée de plusieurs troubles chez un même enfant. Elle est **fréquente** et complique à la fois le **diagnostic** et la **prise en charge**. Il faut donc une approche **globale et intégrative**.\n\nL'étude de Greene et al. (2002) compare trois groupes de jeunes **suivis en consultation**. Pourcentages mesurés sur le graphique de l'article :\n\n| Diagnostic associé | Ni TOP ni trouble des conduites (695) | TOP seul (643) | TOP + trouble des conduites (262) |\n|---|---|---|---|\n| TDAH | 64 % | 79 % | 85 % |\n| Dépression majeure sévère | 13 % | 30 % | 53 % |\n| Trouble bipolaire | 5 % | 21 % | 46 % |\n| Plusieurs troubles anxieux | 28 % | 37 % | 43 % |\n| Syndrome de Gilles de la Tourette | 7 % | 12 % | 10 % |\n| Trouble envahissant du développement | 3 % | 5 % | 3 % |\n| Troubles du langage | 24 % | 24 % | 22 % |\n\n*TOP : trouble oppositionnel avec provocation.*\n\n**Ce qu'il faut en retenir** : avec un TOP, le TDAH, la dépression, le trouble bipolaire et l'anxiété sont plus fréquents. Si un trouble des conduites s'y ajoute, seuls la **dépression** et le **trouble bipolaire** augmentent encore nettement. Tourette, trouble envahissant du développement et langage : pas de différence.\n\n#### Aller au-delà du DSM-5 et de la CIM-11 : deux profils\n\n| | **Profil internalisé** | **Profil externalisé** |\n|---|---|---|\n| **Qui est touché ?** | Surtout le **« soi »** de l'enfant | L'enfant **et son entourage** |\n| **Troubles** | Manque de confiance en soi, dépression, anxiété généralisée, phobies spécifiques, perte d'intérêt marquée | **TDAH, trouble des conduites, trouble oppositionnel avec provocation** |\n| **Manifestations** | Retrait social, isolement, rumination | Comportements disruptifs, impulsivité, agressivité, opposition systématique aux règles et à l'autorité |\n| **Repérage** | L'enfant **« souffre en silence »** : peut passer **inaperçu** à l'école et en famille | **Plus facile** : il perturbe l'environnement social |",
+   "notions": [
+    "LIF-C01-N08",
+    "LIF-C01-N09"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 15-16"
+   ],
+   "refs": [
+    "LIF-C01-R02"
+   ]
+  },
+  {
+   "titre": "7. Troubles du neurodéveloppement (TND)",
+   "texte": "Une catégorie particulièrement importante à repérer, avec un grand impact à l'**âge adulte**.\n\n#### Quatre caractéristiques essentielles\n\n**Sujet déjà tombé (août 2026) : en donner et en définir au moins trois.**\n\n1. **Pervasifs** : ils concernent des domaines variés : attention, langage, apprentissages scolaires, interactions sociales, motricité.\n2. **Apparition précoce** : symptômes dès les premières années, souvent **avant l'âge scolaire**. Cette précocité est cruciale pour le diagnostic et l'intervention.\n3. **Caractère durable** : ils persistent, avec une **évolution développementale atypique** qui demande un **suivi à long terme**.\n4. **Impact majeur** : répercussions sur la vie quotidienne, scolaire, sociale et émotionnelle de l'enfant **et de sa famille**. C'est un des **motifs principaux de consultation** chez les enfants et les adolescents.\n\n#### Principaux types cités dans le DSM-5\n\n| Type | Contenu |\n|---|---|\n| **Troubles du spectre de l'autisme (TSA)** | Altérations de la communication sociale, comportements restreints et répétitifs |\n| **TDAH** | Trouble du déficit de l'attention avec ou sans hyperactivité |\n| **Troubles des apprentissages** | Dyslexie, dyscalculie, dysorthographie |\n| **Troubles du langage** | Difficultés de développement du langage et de la communication |\n| **Troubles moteurs** | Trouble développemental de la coordination |\n| **Déficience intellectuelle** | Limitations significatives du fonctionnement intellectuel |\n\nLe cours développe les deux premiers : le TDAH (section 8) et le TSA (sections 9 et 10), puis les **compare** (section 11).",
+   "notions": [
+    "LIF-C01-N10",
+    "LIF-C01-N11"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 17-19"
+   ]
+  },
+  {
+   "titre": "8. TDAH",
+   "texte": "#### Trois symptômes\n\n![TDAH : inattention, hyperactivité et impulsivité, reliées en cycle. Redessiné d'après la dia 20.](images/LIF-C01-F01.svg)\n\n- **Inattention** : difficulté à rester concentré, tendance à oublier, à perdre ses affaires, à se laisser distraire par des stimuli mineurs.\n- **Hyperactivité** : agitation motrice visible dès la maternelle, ou **agitation interne** qui persiste à l'adolescence.\n- **Impulsivité** : réponses données trop vite, incapacité d'attendre son tour, décisions précipitées.\n\n**Lien** : le schéma les relie en **cycle** (inattention → hyperactivité → impulsivité → inattention). La dia n'explique pas les flèches.\n\n> **Complément (Martel et al., 2021)** : les symptômes du TDAH sont liés entre eux, mais aucune direction de cause à effet n'est établie : retenir trois symptômes, pas une chaîne de causes. Les plus centraux relèvent surtout de l'**inattention** (se laisser distraire, peine à soutenir l'attention).\n\n#### Retentissement, au-delà des symptômes\n\n- **Difficultés scolaires** : concentration et organisation.\n- **Conflits familiaux** : tensions liées aux comportements difficiles.\n- **Rejet par les pairs** : isolement social, difficultés relationnelles.\n- **Estime de soi fragilisée** : sentiment d'échec répété.\n\n#### Épidémiologie\n\n- Enfants : environ **5 %** dans le monde. L'estimation varie beaucoup selon les critères (CIM-10, DSM-5, CFTMEA…).\n- **3 garçons pour 1 fille.**\n- Adultes : environ **2,5 %** dans le monde.\n- Des troubles comorbides chez **52 à 66 %** des enfants (études européennes). Ils compliquent le repérage, le diagnostic et la prise en charge.\n\n#### Comorbidités du TDAH chez l'enfant\n\n| Trouble associé | Fréquence, selon les études (Clemow et al., 2017) |\n|---|---|\n| Trouble des conduites ou TOP | 24 à 60 % |\n| Troubles des apprentissages et du langage | 23 à 46 % |\n| Anxiété | 18 à 50 % |\n| TSA (troubles envahissants du développement) | 12 à 50 % |\n| Dépression | 16 à 26 % |\n| Tics, syndrome de Gilles de la Tourette | 7 à 30 % |\n| Abus de substances | 22 % |\n| Trouble bipolaire | 0 à 22 % |\n| Hyperphagie (*binge eating*) | 12 % |\n| Trouble obsessionnel compulsif | 2 % |\n\nCombien de comorbidités ? (Larson et al., 2011 ; 5 028 enfants aux États-Unis) : **aucune 33 %**, une 33 %, deux 16 %, trois ou plus 18 %.\n\n**Ce qu'il faut en retenir** : **deux enfants sur trois** avec un TDAH ont au moins un autre trouble.\n\n> **Écart avec la source (Larson et al., 2011)** : le schéma de la dia écrit « *At least one* : 33 % » (au moins une). L'article dit **exactement une** : 33 %. « Au moins une » donne **67 %**.\n\n#### Première prise en charge\n\nLa **formation des parents**. Chez les enfants d'**âge préscolaire** avec des symptômes de TDAH, elle peut apporter des améliorations significatives et réduire le comportement **oppositionnel**.",
+   "notions": [
+    "LIF-C01-N12",
+    "LIF-C01-N13",
+    "LIF-C01-N14"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 20-25"
+   ],
+   "refs": [
+    "LIF-C01-R03",
+    "LIF-C01-R04",
+    "LIF-C01-R13"
+   ]
+  },
+  {
+   "titre": "9. Autisme (TSA) : deux groupes de symptômes",
+   "texte": "Un tableau différent du TDAH, avec un noyau symptomatique bien défini. **Deux groupes selon le DSM-5** :\n\n1. **Communication sociale** : difficultés à partager les émotions, à comprendre les **implicites**, à ajuster son comportement au contexte.\n2. **Comportements répétitifs** : routines rigides, intérêts intenses et spécifiques, stéréotypies motrices, particularités sensorielles marquées.\n\n#### Groupe 1 : communication sociale\n\n**Comportements sociaux atypiques** : approches brusques ou maladroites, évitement social, contact visuel réduit, difficulté à lire les **signaux non verbaux**, pas de partage d'intérêt, manque de **réciprocité émotionnelle**.\n\n**Particularités du langage**\n- **Langage variable** : très élaboré, ou avec des erreurs. La **prosodie** (la mélodie de la voix) est souvent neutre ou atypique.\n- **Retard de langage** : **pas nécessairement présent**.\n- **Expression** : néologismes (mots inventés), paraphasies (un mot pour un autre), routines verbales répétitives, écholalie (répétition des mots d'autrui).\n\n**Symbolisme limité**\n- Expressions **idiomatiques** comprises au sens propre (« avoir un chat dans la gorge »).\n- Humour, second degré et **sarcasme** difficiles à saisir.\n- **Métaphores** des films et des livres interprétées littéralement.\n\n**Piège d'examen (janvier 2026)** : la difficulté avec le sarcasme vient de la compréhension de l'**implicite**, pas d'un retard de langage, qui n'est pas systématique.\n\n#### Groupe 2 : comportements répétitifs et restreints\n\n**Besoin de structure et de prévisibilité**\n- **Besoin de contrôle** : maîtriser l'environnement réduit l'anxiété face à l'imprévu.\n- **Rigidité comportementale** : les routines sécurisent. Les interrompre peut provoquer une détresse importante (crises de colère).\n- **Intolérance au changement** : l'imprévu peut être très perturbant.\n\n**Intérêts spécifiques** : attention aux détails que les autres ne voient pas, expertise dans des domaines précis, engagement passionné (**îlot de compétence**).\n\n**Particularités motrices** : stéréotypies (mouvements répétitifs, parfois présents), dyspraxie (coordination fine ou globale), postures atypiques (hypotonie ou rigidité).\n\n**Particularités sensorielles** : hypersensibilité aux **bruits** et aux **lumières**, difficultés avec certaines **textures** (aliments, vêtements), mais aussi **recherche** de stimulations (se balancer, tourner, toucher). Il y a donc fuite de certaines sensations et recherche d'autres.",
+   "notions": [
+    "LIF-C01-N15",
+    "LIF-C01-N16",
+    "LIF-C01-N17"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 26-33"
+   ]
+  },
+  {
+   "titre": "10. Une « épidémie » d'autisme ?",
+   "texte": "Les **diagnostics** augmentent beaucoup.\n\n| Période | Estimation (CDC, États-Unis) |\n|---|---|\n| Années 1980 | 4 à 5 enfants sur 10 000 |\n| Années 1990 | 30 à 60 sur 10 000 |\n| 2000 | 1 sur 150 |\n| 2010 | 1 sur 68 |\n| 2020 | **1 sur 36** |\n\n**En France**, d'après le recours aux soins (Ponnou et al., 2025) : 0,1 % de la population en 2010, **0,2 % en 2022**. Chez les enfants de **8 ans**, la prévalence double : de 0,45 % à **0,94 %**. Sur le graphique, la courbe monte chaque année de 2011 à 2022, et reste environ **trois fois plus haute** chez les hommes que chez les femmes.\n\n> **Complément (CDC, données de 2022)** : le chiffre le plus récent est de 1 enfant de 8 ans sur 31.\n\n#### Pourquoi cette hausse ?\n\n- **Élargissement de la population** : avant, seulement des enfants en institution ; aujourd'hui aussi ceux qui n'y sont pas.\n- **Critères diagnostiques** plus larges : des formes plus légères sont reconnues.\n- **Sensibilisation accrue** des professionnels et du public : détection plus précoce.\n\nSelon le cours, ces facteurs expliquent **environ 60 %** de l'augmentation des diagnostics.\n\n**Ce qu'il faut en retenir** : la hausse tient surtout à une **autre façon de compter et de repérer**. Ce n'est pas la preuve d'une « épidémie ».\n\n> **Complément (Hansen et al., 2015, résumé)** : la dia ne donne pas la source des 60 %. Ce chiffre correspond à une étude **danoise** sur les enfants nés de 1980 à 1991. Il porte sur deux changements : les **critères** (1994) et l'ajout des patients **ambulatoires** dans le registre (1995). La sensibilisation n'y est pas mesurée, et 40 % de la hausse reste inexpliquée.",
+   "notions": [
+    "LIF-C01-N18"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 34-35"
+   ],
+   "refs": [
+    "LIF-C01-R05",
+    "LIF-C01-R06",
+    "LIF-C01-R09"
+   ]
+  },
+  {
+   "titre": "11. Fonctions exécutives : le point commun du TDAH et du TSA",
+   "texte": "**La question du cours** : pourquoi regrouper TDAH et TSA dans les TND, alors que leurs symptômes sont si différents ?\n\n**La réponse** : dans les deux cas, les **fonctions exécutives** sont fortement impliquées.\n\n**Définition** : ensemble de **processus cognitifs supérieurs**, situés au croisement du **cortex préfrontal** et de ses réseaux de connexions.\n\n#### Les quatre fonctions exécutives\n\n| Fonction | Capacité à… |\n|---|---|\n| **Inhibition** | retenir une réponse automatique, résister aux distractions, contrôler ses impulsions |\n| **Flexibilité** | passer d'une tâche à l'autre, s'adapter aux changements, modifier sa stratégie |\n| **Mémoire de travail** | garder une information active tout en faisant une opération mentale complexe |\n| **Planification** | organiser ses actions dans le temps, anticiper, structurer ses activités |\n\n#### Leur développement\n\n![Développement des fonctions exécutives en quatre étapes. Redessiné d'après la dia 38.](images/LIF-C01-F02.svg)\n\nPetite enfance (inhibition, mémoire de travail simple) → enfance (flexibilité, premières planifications) → adolescence (maturation des réseaux **fronto-pariétaux**, contrôle perfectionné) → âge adulte (stabilisation, grande variabilité entre personnes). Cela prend **plus de deux décennies** et repose sur les réseaux **fronto-striato-cérébelleux**.\n\n#### TDAH et TSA comparés\n\n**Sujet déjà tombé (janvier 2026, QCM).**\n\n| | **TDAH** | **TSA** |\n|---|---|---|\n| **Fonctions touchées** | Inhibition **altérée**, flexibilité **réduite**, mémoire de travail **fragile** ; effort cognitif prolongé difficile | Flexibilité, planification, inhibition, mémoire de travail (**flexibilité** et **mémoire de travail** sont entourées sur la dia) |\n| **Ce qui s'ajoute** | **Difficultés motivationnelles** : attendre une récompense différée est difficile, recherche de l'**immédiateté**, effort mal régulé | Le monde apparaît **chaotique et incompréhensible** : **anxiété importante** |\n| **Dans le comportement** | Réponses trop rapides, difficulté à attendre (section 8) | Crises de colère, fuite, évitement |\n| **Bases neurobiologiques citées** | Régulation **dopaminergique et noradrénergique**, circuits fronto-striataux et fronto-cérébelleux | Pas précisées dans les dias |\n\n**Pièges de cette question** : la dopamine est citée pour le **TDAH**, pas pour le TSA. C'est le **TDAH** qui supporte mal les **délais**. Et la flexibilité est touchée dans les **deux**.\n\n#### Dans le TSA : du déficit au comportement\n\n![Autisme : du déficit exécutif à l'anxiété, puis aux comportements. Redessiné d'après la dia 40.](images/LIF-C01-F03.svg)\n\n**Déficit exécutif** → le monde paraît **chaotique** → **anxiété** → **crises de colère, fuite, évitement**. Ces réactions semblent excessives, mais elles reflètent un monde perçu comme angoissant.\n\n> **Complément (Townes et al., 2023, méta-analyse de 58 articles)** : comparés directement, les deux groupes ont des profils exécutifs **très proches**. Aucune fonction exécutive ne les sépare, planification comprise. Cela appuie l'idée d'une base commune.",
+   "notions": [
+    "LIF-C01-N19",
+    "LIF-C01-N20",
+    "LIF-C01-N21",
+    "LIF-C01-N22",
+    "LIF-C01-N23"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 36-40"
+   ],
+   "refs": [
+    "LIF-C01-R10"
+   ]
+  },
+  {
+   "titre": "12. Théorie de l'esprit et TSA",
+   "texte": "**Théorie de l'esprit** (*Theory of Mind*, ToM) : capacité à se représenter les **états mentaux des autres** et à **prédire leurs comportements**.\n\nLes personnes avec un TSA ont un **déficit significatif** dans cette capacité (**Baron-Cohen, Leslie et Frith, 1985**). Il explique de nombreuses difficultés **sociales et communicatives**.\n\n> **Complément (Baron-Cohen et al., 1985)** : l'épreuve de « Sally et Anne ». Sally range sa bille puis sort ; Anne la déplace. Où Sally va-t-elle chercher ? Il faut comprendre qu'elle a une **croyance fausse**. Environ 85 % des enfants au développement typique et 86 % des enfants avec une trisomie 21 réussissent. **80 % des enfants autistes échouent**, malgré un âge mental plus élevé.\n\n**Notes de cours** : cette explication est **contestée**. Les difficultés seraient plutôt liées aux déficits des **fonctions exécutives**.\n\n> **Complément (Gernsbacher et Yergeau, 2019 ; Joseph et Tager-Flusberg, 2004)** : beaucoup de personnes autistes réussissent ces épreuves, qui dépendent fortement du **langage**. Le lien avec les fonctions exécutives existe, mais il est surtout net pour une épreuve de mémoire de travail et d'inhibition. Le débat reste ouvert.\n\n**À ne pas confondre** : les **fonctions exécutives** règlent ma propre action ; la **théorie de l'esprit** me fait comprendre ce que pense l'autre.",
+   "notions": [
+    "LIF-C01-N24"
+   ],
+   "sources": [
+    "Enfant et adolescent dia 41"
+   ],
+   "refs": [
+    "LIF-C01-R07",
+    "LIF-C01-R14",
+    "LIF-C01-R15"
+   ]
+  },
+  {
+   "titre": "13. Neurodiversité",
+   "texte": "#### Des profils très différents\n\n![Profils de trois personnes autistes sur dix dimensions. Image du cours, dia 42 (Institut Pasteur).](images/LIF-C01-F04.png)\n\nLe graphique compare trois personnes autistes sur **dix dimensions** : langage, interactions sociales, routines et répétitions, déficience intellectuelle, hyperactivité, attention, hypersensorialité, épilepsie, alimentation, sommeil. Exemple : la déficience intellectuelle est forte chez Y et absente chez Z.\n\n**Ce qu'il faut en retenir** : les profils sont **hétérogènes**. C'est le sens du mot « spectre ».\n\n#### Le symbole de l'infini\n\n- **Diversité infinie** : variété illimitée des profils, sans hiérarchie ni norme.\n- **Spectre de couleurs** : la richesse des expériences.\n- **Perspective positive** : l'autisme n'est pas un problème à résoudre, c'est une **neurodiversité à valoriser**.\n\n#### Histoire du mouvement\n\n| Période | Étape |\n|---|---|\n| Fin des années 1990 | **Judy Singer**, sociologue autiste, propose le terme, inspirée par les mouvements pour les droits civiques |\n| Années 2000 | Le concept se répand dans les communautés autistes ; des groupes de revendication se forment |\n| Années 2010 | La recherche commence à adopter cette perspective |\n| Aujourd'hui | Mouvement mondial, qui influence les politiques publiques et l'éducation |\n\n> **Écart avec une autre source (Botha et al., 2024)** : des chercheurs autistes montrent que le concept s'est construit **collectivement**, et qu'il ne vient pas de Judy Singer seule.\n\n#### Pourtant…\n\n- La **stigmatisation persiste** : l'image de l'**autisme de Kanner** domine encore les représentations.\n- Les **parents craignent** souvent le diagnostic à cause de ces représentations limitées.\n- Il faut donc **sensibiliser** et diffuser une vision plus large.",
+   "notions": [
+    "LIF-C01-N25"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 42-45"
+   ],
+   "refs": [
+    "LIF-C01-R11"
+   ]
+  },
+  {
+   "titre": "14. Santé mentale et vulnérabilité dépressive",
+   "texte": "#### Quatre troubles souvent associés aux TND\n\n| Trouble | Particularité |\n|---|---|\n| **Anxiété** | Souvent chronique et intense, face aux situations **sociales** ou aux stimulations **sensorielles** |\n| **PTSD** | Lié à des expériences sociales négatives **répétées** |\n| **Dépression** | Fréquente à l'**adolescence**, souvent liée à l'**isolement social** |\n| **TOC** | Ritualisations excessives pour gérer l'**angoisse** |\n\n#### Pourquoi plus de symptômes dépressifs ?\n\nLes jeunes avec un **TDAH ou un TSA** ont un risque accru, surtout à l'**adolescence**. Quatre mécanismes :\n\n1. **Déficits de régulation émotionnelle** : l'enfant qui peine à **inhiber** une réaction ou à **se détacher** d'une idée négative est plus exposé à l'anxiété et à la **rumination**.\n2. **Expériences d'échec répétées** : les difficultés scolaires et le **rejet par les pairs** renforcent le sentiment d'infériorité et l'**impuissance apprise**.\n3. **Coût du camouflage** (*camouflaging*) : dans l'**autisme**, l'effort constant pour paraître « comme les autres » entraîne fatigue chronique et risque d'**épuisement**.\n4. **Difficultés associées** : troubles du **sommeil**, troubles sensoriels, **douleurs** somatiques.\n\n**Lien avec la section 11** : peiner à **inhiber** une réaction ou à **se détacher** d'une idée fait penser à l'inhibition et à la flexibilité. Les fonctions exécutives éclairent donc aussi cette vulnérabilité.",
+   "notions": [
+    "LIF-C01-N26",
+    "LIF-C01-N27"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 46-47"
+   ]
+  },
+  {
+   "titre": "15. Prise en charge et inclusivité",
+   "texte": "Les TND révèlent les **fragilités** du cerveau en développement, mais aussi ses **capacités d'adaptation** remarquables.\n\n#### Trois principes de prise en charge\n\n- **Intervention précoce** : agir dès les premiers signes.\n- **Approche ciblée** : adapter l'intervention aux spécificités de chaque trouble.\n- **Prise en charge globale** : tenir compte de l'environnement familial et social.\n\n#### Vers une philosophie de l'inclusivité\n\n- **Reconnaissance de la diversité** : les cerveaux fonctionnent différemment, et cela enrichit la société.\n- **Perspective équilibrée** : les difficultés **existent réellement**, mais ce ne sont pas des anomalies à corriger.\n- **Adaptation sociétale** : la société doit s'adapter ; les personnes neurodivergentes ne devraient pas porter tout le fardeau.\n- **Valorisation des talents** : des perspectives différentes sont précieuses pour l'innovation.",
+   "notions": [
+    "LIF-C01-N28"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 48-49"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "LIF-C01-R01",
+   "citation": "Dumas, J. E. (2013). *Psychopathologie de l'enfant et de l'adolescent* (4e éd.). De Boeck Supérieur.",
+   "note": "Livre, source du cours"
+  },
+  {
+   "id": "LIF-C01-R02",
+   "citation": "Greene, R. W., Biederman, J., Zerwas, S., Monuteaux, M. C., Goring, J. C. & Faraone, S. V. (2002). Psychiatric comorbidity, family dysfunction, and social impairment in referred youth with oppositional defiant disorder. *American Journal of Psychiatry*, 159(7), 1214-1224.",
+   "lien": "https://doi.org/10.1176/appi.ajp.159.7.1214"
+  },
+  {
+   "id": "LIF-C01-R03",
+   "citation": "Larson, K., Russ, S. A., Kahn, R. S. & Halfon, N. (2011). Patterns of comorbidity, functioning, and service use for US children with ADHD, 2007. *Pediatrics*, 127(3), 462-470.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3065146/",
+   "note": "Accès libre"
+  },
+  {
+   "id": "LIF-C01-R04",
+   "citation": "Clemow, D. B., Bushe, C., Mancini, M., Ossipov, M. H. & Upadhyaya, H. (2017). A review of the efficacy of atomoxetine in the treatment of attention-deficit hyperactivity disorder in children and adult patients with common comorbidities. *Neuropsychiatric Disease and Treatment*, 13, 357-371.",
+   "lien": "https://doi.org/10.2147/NDT.S115707",
+   "note": "Accès libre"
+  },
+  {
+   "id": "LIF-C01-R05",
+   "citation": "Ponnou, S., Briffault, X., Aragno, V., Thomé, B. & Chamak, B. (2025). Prévalence des diagnostics d'autisme via le système national de données de santé. Analyse rétrospective de cohorte sur la période 2010-2022. *Neuropsychiatrie de l'Enfance et de l'Adolescence*, 73(5), 276-288.",
+   "lien": "https://doi.org/10.1016/j.neurenf.2025.01.006"
+  },
+  {
+   "id": "LIF-C01-R06",
+   "citation": "Centers for Disease Control and Prevention. *Data and Statistics on Autism Spectrum Disorder* (réseau ADDM, 2000-2022).",
+   "lien": "https://www.cdc.gov/autism/data-research/",
+   "note": "Page officielle, en anglais"
+  },
+  {
+   "id": "LIF-C01-R07",
+   "citation": "Baron-Cohen, S., Leslie, A. M. & Frith, U. (1985). Does the autistic child have a \"theory of mind\"? *Cognition*, 21(1), 37-46.",
+   "lien": "https://doi.org/10.1016/0010-0277(85)90022-8"
+  },
+  {
+   "id": "LIF-C01-R08",
+   "citation": "Costello, E. J., Egger, H. & Angold, A. (2005). 10-year research update review: The epidemiology of child and adolescent psychiatric disorders: I. Methods and public health burden. *Journal of the American Academy of Child & Adolescent Psychiatry*, 44(10), 972-986.",
+   "lien": "https://scholars.duke.edu/publication/757764",
+   "note": "Page officielle de l'université Duke, avec le résumé"
+  },
+  {
+   "id": "LIF-C01-R09",
+   "citation": "Hansen, S. N., Schendel, D. E. & Parner, E. T. (2015). Explaining the increase in the prevalence of autism spectrum disorders: The proportion attributable to changes in reporting practices. *JAMA Pediatrics*, 169(1), 56-62.",
+   "lien": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/1919642",
+   "note": "Complément : non cité au cours"
+  },
+  {
+   "id": "LIF-C01-R10",
+   "citation": "Townes, P., Liu, C., Panesar, P., Devoe, D., Lee, S. Y., Taylor, G., Arnold, P. D., Crosbie, J. & Schachar, R. (2023). Do ASD and ADHD have distinct executive function deficits? A systematic review and meta-analysis of direct comparison studies. *Journal of Attention Disorders*, 27(14), 1571-1582.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10637091/",
+   "note": "Complément : non cité au cours ; accès libre"
+  },
+  {
+   "id": "LIF-C01-R11",
+   "citation": "Botha, M., Chapman, R., Giwa Onaiwu, M., Kapp, S. K., Stannard Ashley, A. & Walker, N. (2024). The neurodiversity concept was developed collectively: An overdue correction on the origins of neurodiversity theory. *Autism*, 28(6), 1591-1594.",
+   "lien": "https://doi.org/10.1177/13623613241237871",
+   "note": "Complément : non cité au cours"
+  },
+  {
+   "id": "LIF-C01-R12",
+   "citation": "Barrense-Dias, Y., Chok, L. & Surís, J.-C. (2021). *A picture of the mental health of adolescents in Switzerland and Liechtenstein* (Raisons de santé 323). Unisanté.",
+   "lien": "https://www.unisante.ch/fr/formation-recherche/recherche/publications/raisons-sante/raisons-sante-323",
+   "note": "Étude à l'origine de l'affiche de la dia 10"
+  },
+  {
+   "id": "LIF-C01-R13",
+   "citation": "Martel, M. M., Goh, P. K., Lee, C. A., Karalunas, S. L. & Nigg, J. T. (2021). Longitudinal ADHD symptom networks in childhood and adolescence: Key symptoms, stability, and predictive validity. *Journal of Abnormal Psychology*, 130(5), 562-574.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8480395/",
+   "note": "Complément : non cité au cours ; accès libre"
+  },
+  {
+   "id": "LIF-C01-R14",
+   "citation": "Gernsbacher, M. A. & Yergeau, M. (2019). Empirical failures of the claim that autistic people lack a theory of mind. *Archives of Scientific Psychology*, 7(1), 102-118.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6959478/",
+   "note": "Complément : non cité au cours ; accès libre"
+  },
+  {
+   "id": "LIF-C01-R15",
+   "citation": "Joseph, R. M. & Tager-Flusberg, H. (2004). The relationship of theory of mind and executive functions to symptom type and severity in children with autism. *Development and Psychopathology*, 16(1), 137-155.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1201455/",
+   "note": "Complément : non cité au cours ; accès libre"
+  }
+ ],
+ "notions": [
+  {
+   "id": "LIF-C01-N01",
+   "titre": "Trois spécificités de la psychopathologie de l'enfance",
+   "definition": "① Discipline récente\n② Développement ralenti\n③ Intérêt croissant",
+   "idee_cle": "Née tard, freinée longtemps, aujourd'hui en plein essor.",
+   "sources": [
+    "Enfant et adolescent dia 4"
+   ],
+   "refs": [
+    "LIF-C01-R01"
+   ]
+  },
+  {
+   "id": "LIF-C01-N02",
+   "titre": "L'enfance à travers les âges",
+   "definition": "① Antiquité et Moyen Âge : adulte en miniature\n② Locke (1693) : page blanche\n③ Rousseau (1762) : temps précieux à préserver\n④ Révolution industrielle : scolarité obligatoire\n⑤ XXe siècle : reconnaissance juridique",
+   "idee_cle": "L'enfant devient peu à peu un sujet à part entière.",
+   "auteurs": [
+    "John Locke (1693)",
+    "Jean-Jacques Rousseau (1762)"
+   ],
+   "pieges": [
+    "Locke : une page à remplir. Rousseau : un enfant à préserver."
+   ],
+   "sources": [
+    "Enfant et adolescent dias 5-6"
+   ]
+  },
+  {
+   "id": "LIF-C01-N03",
+   "titre": "Préjugés théoriques",
+   "definition": "① Normalisation des troubles\n② Théorie de la « mauvaise mère »\n③ Transposition abusive du modèle adulte",
+   "idee_cle": "Trois idées fausses sur l'enfant ont freiné la discipline.",
+   "liens": [
+    "LIF-C01-N04"
+   ],
+   "pieges": [
+    "Ne pas les mélanger avec les limitations méthodologiques."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 8"
+   ]
+  },
+  {
+   "id": "LIF-C01-N04",
+   "titre": "Limitations méthodologiques",
+   "definition": "① Échantillons surtout cliniques\n② Absence d'instruments adaptés\n③ Sources d'information limitées\n④ Résistances environnementales",
+   "idee_cle": "Quatre obstacles pour étudier l'enfant.",
+   "liens": [
+    "LIF-C01-N03"
+   ],
+   "pieges": [
+    "Les résistances des parents et des enseignants sont une limite méthodologique, pas un préjugé théorique."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 9"
+   ]
+  },
+  {
+   "id": "LIF-C01-N05",
+   "titre": "Acquis d'aujourd'hui",
+   "definition": "① Continuité développementale\n② Conscience de l'impact des troubles non soignés\n③ Avancées scientifiques (études longitudinales et épidémiologiques)\n④ Outils diagnostiques modernes",
+   "idee_cle": "Beaucoup de troubles de l'adulte commencent dans l'enfance : il faut agir tôt.",
+   "sources": [
+    "Enfant et adolescent dia 11"
+   ]
+  },
+  {
+   "id": "LIF-C01-N06",
+   "titre": "Fréquence, sexe et âge de début",
+   "definition": "Les troubles précoces (déficience intellectuelle, autisme, trouble hyperkinétique) touchent surtout les garçons ; la dépression, vers 15 ans, surtout les filles.",
+   "idee_cle": "Garçons plus touchés tôt, filles plus touchées par la dépression à l'adolescence.",
+   "pieges": [
+    "Le tableau suit la CIM-10 : ses chiffres pour l'autisme et le TDAH sont plus bas que ceux des autres dias."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 12"
+   ]
+  },
+  {
+   "id": "LIF-C01-N07",
+   "titre": "Facteurs de risque et d'alerte",
+   "definition": "① Liés à l'enfant : prématurité, maladie ou handicap, séparation, maltraitance, sexe masculin\n② Liés au contexte : famille monoparentale, parent avec une pathologie psychiatrique, événements traumatiques, précarité\n③ Alertes récentes : smartphones, COVID-19",
+   "idee_cle": "Deux familles de facteurs : l'enfant et son contexte.",
+   "auteurs": [
+    "Costello, Egger et Angold (2005)"
+   ],
+   "pieges": [
+    "La maltraitance est classée parmi les facteurs liés à l'enfant."
+   ],
+   "sources": [
+    "Enfant et adolescent dias 13-14"
+   ],
+   "refs": [
+    "LIF-C01-R08"
+   ]
+  },
+  {
+   "id": "LIF-C01-N08",
+   "titre": "Comorbidité",
+   "definition": "Présence simultanée de plusieurs troubles chez un même enfant.",
+   "idee_cle": "Fréquente, elle complique le diagnostic et la prise en charge : approche globale et intégrative.",
+   "auteurs": [
+    "Greene et al. (2002)"
+   ],
+   "sources": [
+    "Enfant et adolescent dia 15"
+   ],
+   "refs": [
+    "LIF-C01-R02"
+   ]
+  },
+  {
+   "id": "LIF-C01-N09",
+   "titre": "Profils internalisés et externalisés",
+   "definition": "Internalisé : la souffrance touche surtout le « soi » (anxiété, dépression, retrait).\nExternalisé : elle touche aussi l'entourage (TDAH, trouble des conduites, trouble oppositionnel).",
+   "idee_cle": "L'un souffre en silence, l'autre se fait remarquer.",
+   "pieges": [
+    "Le TDAH est un TND et il est classé parmi les profils externalisés."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 16"
+   ]
+  },
+  {
+   "id": "LIF-C01-N10",
+   "titre": "Caractéristiques essentielles des TND",
+   "definition": "① Pervasifs\n② Apparition précoce\n③ Caractère durable\n④ Impact majeur",
+   "idee_cle": "Variés, précoces, durables, lourds de conséquences.",
+   "pieges": [
+    "« Pervasif » : qui touche des domaines variés."
+   ],
+   "sources": [
+    "Enfant et adolescent dias 17-18"
+   ]
+  },
+  {
+   "id": "LIF-C01-N11",
+   "titre": "Types de TND (DSM-5)",
+   "definition": "① Troubles du spectre de l'autisme\n② TDAH\n③ Troubles des apprentissages\n④ Troubles du langage\n⑤ Troubles moteurs\n⑥ Déficience intellectuelle",
+   "idee_cle": "Six grands types ; le cours développe le TDAH et le TSA.",
+   "sources": [
+    "Enfant et adolescent dia 19"
+   ]
+  },
+  {
+   "id": "LIF-C01-N12",
+   "titre": "Triade du TDAH",
+   "definition": "① Inattention\n② Hyperactivité\n③ Impulsivité",
+   "idee_cle": "À l'adolescence, l'hyperactivité peut devenir une agitation interne.",
+   "sources": [
+    "Enfant et adolescent dia 20"
+   ]
+  },
+  {
+   "id": "LIF-C01-N13",
+   "titre": "Retentissement et épidémiologie du TDAH",
+   "definition": "① Scolaire\n② Familial (conflits)\n③ Social (rejet par les pairs)\n④ Estime de soi\nFréquence : environ 5 % des enfants et 2,5 % des adultes ; 3 garçons pour 1 fille.",
+   "idee_cle": "Deux enfants sur trois avec un TDAH ont au moins un autre trouble.",
+   "auteurs": [
+    "Larson et al. (2011)",
+    "Clemow et al. (2017)"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 21-23"
+   ],
+   "refs": [
+    "LIF-C01-R03",
+    "LIF-C01-R04"
+   ]
+  },
+  {
+   "id": "LIF-C01-N14",
+   "titre": "Formation des parents (TDAH)",
+   "definition": "Première prise en charge à l'âge préscolaire : elle peut améliorer les symptômes et réduire le comportement oppositionnel.",
+   "idee_cle": "On commence par les parents.",
+   "sources": [
+    "Enfant et adolescent dia 24"
+   ]
+  },
+  {
+   "id": "LIF-C01-N15",
+   "titre": "Deux groupes de symptômes du TSA",
+   "definition": "① Communication sociale\n② Comportements répétitifs (routines, intérêts spécifiques, stéréotypies, particularités sensorielles)",
+   "idee_cle": "Il faut penser aux deux groupes, selon le DSM-5.",
+   "pieges": [
+    "La communication seule n'est qu'un des deux groupes."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 26"
+   ]
+  },
+  {
+   "id": "LIF-C01-N16",
+   "titre": "Communication et langage dans le TSA",
+   "definition": "① Comportements sociaux atypiques, peu de réciprocité\n② Langage variable, prosodie neutre ou atypique, écholalie\n③ Symbolisme limité : sens littéral",
+   "idee_cle": "Le problème central est l'implicite, pas le retard de langage.",
+   "exemple": "« Avoir un chat dans la gorge » compris au sens propre.",
+   "pieges": [
+    "Le retard de langage n'est pas nécessairement présent."
+   ],
+   "sources": [
+    "Enfant et adolescent dias 27, 29-30"
+   ]
+  },
+  {
+   "id": "LIF-C01-N17",
+   "titre": "Structure, intérêts, motricité et sensorialité dans le TSA",
+   "definition": "① Besoin de contrôle, rigidité, intolérance au changement\n② Intérêts spécifiques (îlot de compétence)\n③ Stéréotypies, dyspraxie, postures atypiques\n④ Hypersensibilité et recherche de stimulations",
+   "idee_cle": "La routine protège de l'anxiété.",
+   "sources": [
+    "Enfant et adolescent dias 28, 31-33"
+   ]
+  },
+  {
+   "id": "LIF-C01-N18",
+   "titre": "« Épidémie » d'autisme",
+   "definition": "Hausse forte des diagnostics (de 4-5 pour 10 000 dans les années 1980 à 1 sur 36 en 2020), due en grande partie à :\n① l'élargissement de la population\n② des critères plus larges\n③ une sensibilisation accrue",
+   "idee_cle": "On compte et on repère autrement : environ 60 % de la hausse selon le cours.",
+   "auteurs": [
+    "Ponnou et al. (2025)",
+    "Hansen et al. (2015)"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 34-35"
+   ],
+   "refs": [
+    "LIF-C01-R05",
+    "LIF-C01-R06",
+    "LIF-C01-R09"
+   ]
+  },
+  {
+   "id": "LIF-C01-N19",
+   "titre": "Fonctions exécutives, point commun du TDAH et du TSA",
+   "definition": "Processus cognitifs supérieurs, situés au croisement du cortex préfrontal et de ses réseaux, fortement impliqués dans le TDAH et l'autisme.",
+   "idee_cle": "C'est ce qui justifie de les ranger tous deux parmi les TND.",
+   "auteurs": [
+    "Townes et al. (2023)"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 36-37"
+   ],
+   "refs": [
+    "LIF-C01-R10"
+   ]
+  },
+  {
+   "id": "LIF-C01-N20",
+   "titre": "Quatre fonctions exécutives",
+   "definition": "① Inhibition\n② Flexibilité\n③ Mémoire de travail\n④ Planification",
+   "idee_cle": "Se retenir, s'adapter, garder en tête, organiser.",
+   "sources": [
+    "Enfant et adolescent dia 37"
+   ]
+  },
+  {
+   "id": "LIF-C01-N21",
+   "titre": "Développement des fonctions exécutives",
+   "definition": "① Petite enfance : inhibition, mémoire de travail simple\n② Enfance : flexibilité, premières planifications\n③ Adolescence : maturation fronto-pariétale\n④ Âge adulte : stabilisation",
+   "idee_cle": "Une maturation de plus de deux décennies.",
+   "sources": [
+    "Enfant et adolescent dia 38"
+   ]
+  },
+  {
+   "id": "LIF-C01-N22",
+   "titre": "Déficit exécutif dans le TDAH",
+   "definition": "① Altérations cognitives : inhibition, flexibilité, mémoire de travail\n② Difficultés motivationnelles : récompense différée, immédiateté\n③ Bases neurobiologiques : dopamine et noradrénaline, circuits fronto-striataux et fronto-cérébelleux",
+   "idee_cle": "Le TDAH supporte mal l'attente.",
+   "liens": [
+    "LIF-C01-N23"
+   ],
+   "sources": [
+    "Enfant et adolescent dia 39"
+   ]
+  },
+  {
+   "id": "LIF-C01-N23",
+   "titre": "Déficit exécutif dans le TSA",
+   "definition": "① Déficit exécutif →\n② monde perçu comme chaotique et incompréhensible →\n③ anxiété importante →\n④ crises de colère, fuite, évitement",
+   "idee_cle": "Des réactions qui semblent excessives reflètent un monde angoissant.",
+   "liens": [
+    "LIF-C01-N22"
+   ],
+   "sources": [
+    "Enfant et adolescent dia 40"
+   ]
+  },
+  {
+   "id": "LIF-C01-N24",
+   "titre": "Théorie de l'esprit",
+   "definition": "Capacité à se représenter les états mentaux des autres et à prédire leurs comportements ; déficit significatif dans le TSA.",
+   "idee_cle": "Selon le cours, son déficit explique beaucoup de difficultés sociales ; cette explication est contestée.",
+   "auteurs": [
+    "Baron-Cohen, Leslie et Frith (1985)"
+   ],
+   "exemple": "Épreuve de Sally et Anne (complément).",
+   "pieges": [
+    "Fonctions exécutives : régler ma propre action. Théorie de l'esprit : comprendre l'autre."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 41"
+   ],
+   "refs": [
+    "LIF-C01-R07"
+   ]
+  },
+  {
+   "id": "LIF-C01-N25",
+   "titre": "Neurodiversité",
+   "definition": "Les fonctionnements neurologiques sont divers : l'autisme n'est pas un problème à résoudre, mais une diversité à valoriser.",
+   "idee_cle": "Profils hétérogènes, sans hiérarchie ni norme ; la stigmatisation persiste.",
+   "auteurs": [
+    "Judy Singer (selon le cours)",
+    "Botha et al. (2024)"
+   ],
+   "sources": [
+    "Enfant et adolescent dias 42-45"
+   ],
+   "refs": [
+    "LIF-C01-R11"
+   ]
+  },
+  {
+   "id": "LIF-C01-N26",
+   "titre": "Troubles associés aux TND",
+   "definition": "① Anxiété\n② PTSD\n③ Dépression\n④ TOC",
+   "idee_cle": "Souvent liés aux expériences sociales négatives, à l'isolement ou à l'angoisse.",
+   "sources": [
+    "Enfant et adolescent dia 46"
+   ]
+  },
+  {
+   "id": "LIF-C01-N27",
+   "titre": "Vulnérabilité dépressive dans les TND",
+   "definition": "① Déficits de régulation émotionnelle\n② Expériences d'échec répétées\n③ Coût du camouflage\n④ Difficultés associées (sommeil, sensoriel, douleurs)",
+   "idee_cle": "Quatre mécanismes, surtout à l'adolescence.",
+   "pieges": [
+    "Le camouflage est décrit pour l'autisme."
+   ],
+   "sources": [
+    "Enfant et adolescent dia 47"
+   ]
+  },
+  {
+   "id": "LIF-C01-N28",
+   "titre": "Prise en charge et inclusivité",
+   "definition": "① Intervention précoce\n② Approche ciblée\n③ Prise en charge globale",
+   "idee_cle": "Aider la personne, et adapter aussi la société.",
+   "sources": [
+    "Enfant et adolescent dias 48-49"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "LIF-C01-Q001",
+   "notion": "LIF-C01-N03",
+   "type": "flash",
+   "enonce": "Quels trois préjugés théoriques ont ralenti la psychopathologie de l'enfant, et avec quelle conséquence ?",
+   "reponse": "① Normalisation (« c'est normal à cet âge ») : troubles reconnus trop tard\n② « Mauvaise mère » (mère froide fautive) : vraies causes occultées\n③ Transposition abusive (mêmes troubles que l'adulte) : spécificités de l'enfant négligées",
+   "explication": "Sujet de janvier 2026.\nUn préjugé théorique est une idée fausse sur l'enfant.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 8",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q002",
+   "notion": "LIF-C01-N04",
+   "type": "flash",
+   "enonce": "Quelles quatre limitations méthodologiques ont ralenti la psychopathologie de l'enfant ? Explique chacune.",
+   "reponse": "① Échantillons surtout cliniques : fonctionnement normal mal connu\n② Pas d'instruments adaptés à l'âge : évaluation peu fiable\n③ Sources limitées : parents, enseignants et pairs peu croisés\n④ Résistances : parents et enseignants se sentent jugés",
+   "explication": "Ce sont des obstacles pour étudier l'enfant, pas des idées fausses à son sujet.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 9",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q003",
+   "notion": "LIF-C01-N10",
+   "type": "flash",
+   "enonce": "Quelles sont les quatre caractéristiques essentielles des troubles du neurodéveloppement ?",
+   "reponse": "① Pervasifs : domaines variés\n② Apparition précoce : souvent avant l'âge scolaire\n③ Durables : évolution atypique, suivi à long terme\n④ Impact majeur : vie quotidienne, scolaire, sociale, émotionnelle",
+   "explication": "Sujet d'août 2026 (« donnez et définissez au moins trois caractéristiques »).",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 18",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q004",
+   "notion": "LIF-C01-N22",
+   "type": "qcm",
+   "enonce": "Fonctions exécutives dans le TSA et le TDAH : quelle proposition est juste ?",
+   "choix": [
+    "Le TSA s'explique, selon le cours, par une anomalie du réseau dopaminergique",
+    "Le TDAH s'accompagne d'une difficulté à supporter les délais",
+    "La flexibilité est réduite dans le TDAH, mais préservée dans le TSA",
+    "La planification est le seul point faible commun ; la mémoire de travail est épargnée dans les deux"
+   ],
+   "bonne": 1,
+   "explication": "Dans le TDAH, attendre une récompense différée est difficile (volet motivationnel).\nLa dopamine est citée pour le TDAH, pas pour le TSA.\nFlexibilité et mémoire de travail sont touchées dans les deux.",
+   "difficulte": 3,
+   "source": "BDQ janvier 2026, QCM 8 ; Enfant et adolescent dias 39-40",
+   "origine": "examen"
+  },
+  {
+   "id": "LIF-C01-Q005",
+   "notion": "LIF-C01-N16",
+   "type": "qcm",
+   "enonce": "Les problèmes de communication d'une personne avec un TSA :",
+   "choix": [
+    "couvrent, à eux seuls, les deux groupes de symptômes retenus par le DSM-5",
+    "viennent d'un retard de langage, que l'on retrouve chez toutes ces personnes",
+    "se voient avec le sarcasme, mal compris à cause d'un vocabulaire trop pauvre",
+    "vont avec un manque de réciprocité et une difficulté à saisir l'implicite"
+   ],
+   "bonne": 3,
+   "explication": "Le noyau est social : réciprocité, implicites, signaux non verbaux.\nLe retard de langage n'est pas nécessairement présent.\nLe sarcasme pose problème parce qu'il est implicite.\nLa communication sociale n'est qu'un groupe sur deux.",
+   "difficulte": 2,
+   "source": "BDQ janvier 2026, QCM 35 ; Enfant et adolescent dias 26-30",
+   "origine": "examen"
+  },
+  {
+   "id": "LIF-C01-Q006",
+   "notion": "LIF-C01-N09",
+   "type": "flash",
+   "enonce": "Quelle est la différence entre un profil internalisé et un profil externalisé ? Donne des exemples.",
+   "reponse": "Internalisé : touche surtout le « soi » (anxiété, dépression, retrait) et passe souvent inaperçu.\nExternalisé : touche aussi l'entourage (TDAH, trouble des conduites, trouble oppositionnel) et se repère plus facilement.",
+   "explication": "L'enfant internalisé « souffre en silence » ; l'enfant externalisé perturbe son environnement.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 16",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q007",
+   "notion": "LIF-C01-N12",
+   "type": "flash",
+   "enonce": "Quels sont les trois symptômes du TDAH ?",
+   "reponse": "① Inattention\n② Hyperactivité\n③ Impulsivité",
+   "explication": "À l'adolescence, l'hyperactivité peut prendre la forme d'une agitation interne.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 20",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q008",
+   "notion": "LIF-C01-N15",
+   "type": "flash",
+   "enonce": "Quels sont les deux groupes de symptômes du TSA selon le DSM-5 ?",
+   "reponse": "① Communication sociale\n② Comportements répétitifs : routines, intérêts spécifiques, stéréotypies, particularités sensorielles",
+   "explication": "Les particularités sensorielles font partie du second groupe.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 26",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q009",
+   "notion": "LIF-C01-N19",
+   "type": "flash",
+   "enonce": "Pourquoi regrouper TDAH et TSA parmi les TND, alors que leurs symptômes sont si différents ?",
+   "reponse": "Parce que les fonctions exécutives sont fortement impliquées dans les deux.",
+   "explication": "Le cours pose la question (dia 36), puis y répond par les fonctions exécutives (dia 37).",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dias 36-37",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q010",
+   "notion": "LIF-C01-N20",
+   "type": "flash",
+   "enonce": "Cite et définis les quatre fonctions exécutives.",
+   "reponse": "① Inhibition : retenir une réponse automatique, résister aux distractions\n② Flexibilité : changer de tâche ou de stratégie\n③ Mémoire de travail : garder une information active pendant une opération mentale\n④ Planification : organiser ses actions dans le temps",
+   "explication": "Elles se situent au croisement du cortex préfrontal et de ses réseaux.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 37",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q011",
+   "notion": "LIF-C01-N22",
+   "type": "flash",
+   "enonce": "Quels sont les trois volets du déficit exécutif dans le TDAH ?",
+   "reponse": "① Cognitif : inhibition altérée, flexibilité réduite, mémoire de travail fragile\n② Motivationnel : récompense différée difficile à attendre\n③ Neurobiologique : dopamine et noradrénaline, circuits fronto-striataux et fronto-cérébelleux",
+   "explication": "Le volet motivationnel est la clé du QCM tombé en janvier 2026.",
+   "difficulte": 3,
+   "source": "Enfant et adolescent dia 39",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q012",
+   "notion": "LIF-C01-N23",
+   "type": "flash",
+   "enonce": "Dans le TSA, comment passe-t-on du déficit exécutif aux crises de colère ?",
+   "reponse": "① Le monde paraît chaotique et incompréhensible,\n② ce qui crée une anxiété importante.\n③ D'où les crises de colère, la fuite ou l'évitement.",
+   "explication": "La réaction semble excessive, mais elle reflète un monde perçu comme angoissant.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 40",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q013",
+   "notion": "LIF-C01-N24",
+   "type": "flash",
+   "enonce": "Qu'est-ce que la théorie de l'esprit ?",
+   "reponse": "La capacité à se représenter les états mentaux des autres et à prédire leurs comportements.",
+   "explication": "Selon le cours, déficit significatif dans le TSA (Baron-Cohen, Leslie et Frith, 1985), qui explique beaucoup de difficultés sociales et communicatives.\nCette explication est contestée : ces difficultés seraient plutôt liées aux fonctions exécutives.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 41",
+   "refs": [
+    "LIF-C01-R07"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q014",
+   "notion": "LIF-C01-N27",
+   "type": "flash",
+   "enonce": "Par quels quatre mécanismes un TDAH ou un TSA rend-il plus vulnérable à la dépression ?",
+   "reponse": "① Régulation émotionnelle déficitaire\n② Échecs répétés\n③ Coût du camouflage (autisme)\n④ Difficultés associées : sommeil, sensoriel, douleurs",
+   "explication": "Risque accru surtout à l'adolescence.",
+   "difficulte": 3,
+   "source": "Enfant et adolescent dia 47",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q015",
+   "notion": "LIF-C01-N18",
+   "type": "flash",
+   "enonce": "Quels facteurs expliquent, selon le cours, une grande partie de la hausse des diagnostics d'autisme ?",
+   "reponse": "① Population élargie : aussi les enfants hors institution\n② Critères diagnostiques plus larges\n③ Sensibilisation accrue",
+   "explication": "Environ 60 % de la hausse selon la dia 35.\nOn compte et on repère autrement.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 35",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q016",
+   "notion": "LIF-C01-N25",
+   "type": "flash",
+   "enonce": "Que défend la perspective de la neurodiversité à propos de l'autisme ?",
+   "reponse": "L'autisme n'est pas un problème à résoudre, mais une diversité à valoriser, sans hiérarchie ni norme entre les profils.",
+   "explication": "Perspective équilibrée : les difficultés existent réellement, et la société doit aussi s'adapter.\nLe symbole est l'infini aux couleurs de l'arc-en-ciel.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dias 43, 49",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q017",
+   "notion": "LIF-C01-N03",
+   "type": "qcm",
+   "enonce": "Parmi ces freins, lequel est un préjugé théorique, et non une limitation méthodologique ?",
+   "choix": [
+    "Le manque d'instruments d'évaluation adaptés aux différents âges",
+    "Le recours à des échantillons restreints et surtout cliniques",
+    "L'assimilation des troubles de l'enfant à ceux de l'adulte",
+    "La résistance des parents et des enseignants, qui se sentent jugés",
+    "L'information recueillie auprès d'une seule source"
+   ],
+   "bonne": 2,
+   "explication": "C'est la transposition abusive : une idée fausse sur l'enfant.\nLes quatre autres sont des obstacles pour l'étudier.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dias 8-9",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q018",
+   "notion": "LIF-C01-N10",
+   "type": "qcm",
+   "enonce": "Troubles du neurodéveloppement : quelle proposition est fausse ?",
+   "choix": [
+    "Leurs symptômes apparaissent souvent avant l'âge scolaire",
+    "Chacun se limite à un seul domaine de fonctionnement",
+    "Leur évolution demande un suivi à long terme",
+    "Ils ont des répercussions sur la famille",
+    "Aucune : elles sont toutes vraies"
+   ],
+   "bonne": 1,
+   "fin_fixe": 1,
+   "explication": "Les TND sont « pervasifs » : ils concernent des domaines variés (attention, langage, apprentissages, interactions, motricité).\nLes trois autres reprennent la précocité, la durée et l'impact.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 18",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q019",
+   "notion": "LIF-C01-N09",
+   "type": "qcm",
+   "enonce": "Lina, 10 ans, rumine, s'isole à la récréation et ne joue plus. Son institutrice dit : « Elle est sage, tout va bien. » Que penser ?",
+   "choix": [
+    "Profil externalisé, car sa souffrance se voit dans son comportement",
+    "Profil externalisé, souvent repéré tard par l'école",
+    "Profil internalisé, en général vite repéré par l'école",
+    "Profil internalisé, qui peut passer inaperçu"
+   ],
+   "bonne": 3,
+   "explication": "Retrait, isolement et rumination : l'enfant « souffre en silence ».\nC'est l'externalisé qui se repère facilement, parce qu'il perturbe son entourage.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 16",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q020",
+   "notion": "LIF-C01-N20",
+   "type": "qcm",
+   "enonce": "Hugo connaît la consigne, mais il répond avant la fin de la question et n'arrive pas à se retenir. Quelle fonction exécutive est surtout en cause ?",
+   "choix": [
+    "La planification",
+    "La flexibilité",
+    "L'inhibition",
+    "La mémoire de travail"
+   ],
+   "bonne": 2,
+   "explication": "Retenir une réponse automatique et contrôler ses impulsions, c'est l'inhibition.\nLa mémoire de travail n'est pas en cause : il se souvient de la consigne.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 37",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q021",
+   "notion": "LIF-C01-N17",
+   "type": "qcm",
+   "enonce": "Que peut-on observer dans le TSA, d'après le cours ?",
+   "choix": [
+    "Une écholalie",
+    "Une prosodie neutre ou atypique",
+    "Des expressions idiomatiques comprises au sens propre",
+    "Une recherche de stimulations sensorielles",
+    "Une dyspraxie",
+    "Toutes ces réponses sont correctes",
+    "Aucune de ces réponses n'est correcte"
+   ],
+   "bonne": 5,
+   "fin_fixe": 2,
+   "explication": "Écholalie et prosodie : particularités du langage.\nSens propre : symbolisme limité.\nRecherche de stimulations : la sensorialité ne se réduit pas à l'hypersensibilité.\nDyspraxie : particularité motrice.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dias 29-33",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q022",
+   "notion": "LIF-C01-N24",
+   "type": "qcm",
+   "enonce": "À quels auteurs le cours associe-t-il le déficit de théorie de l'esprit dans l'autisme ?",
+   "choix": [
+    "Costello, Egger et Angold",
+    "Baron-Cohen, Leslie et Frith",
+    "Kanner et Singer",
+    "Hinshaw et Cicchetti"
+   ],
+   "bonne": 1,
+   "explication": "Baron-Cohen, Leslie et Frith (1985).\nKanner est lié à l'autisme typique.\nCostello et al. et Hinshaw et Cicchetti sont cités pour le repérage des jeunes par le système pénal.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 41",
+   "refs": [
+    "LIF-C01-R07"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q023",
+   "notion": "LIF-C01-N18",
+   "type": "qcm",
+   "enonce": "Selon le cours, la hausse des diagnostics d'autisme prouve une véritable « épidémie » : le nombre réel de personnes autistes a explosé.",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bonne": 1,
+   "explication": "Population élargie, critères plus larges et sensibilisation expliquent environ 60 % de la hausse.\nLe mot « épidémie » est justement mis en question.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dias 34-35",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q024",
+   "notion": "LIF-C01-N08",
+   "type": "qcm",
+   "enonce": "À propos de la comorbidité chez l'enfant, quelle proposition est juste ?",
+   "choix": [
+    "Elle est rare : un enfant présente en général un seul trouble",
+    "Elle désigne deux troubles qui se succèdent dans le temps",
+    "Elle facilite le diagnostic, car les signes sont plus nombreux",
+    "Elle justifie de traiter chaque trouble séparément",
+    "Aucune de ces réponses n'est correcte"
+   ],
+   "bonne": 4,
+   "fin_fixe": 1,
+   "explication": "La comorbidité est la règle.\nC'est la présence simultanée de plusieurs troubles.\nElle complique le diagnostic et la prise en charge, et demande une approche globale et intégrative.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 15",
+   "refs": [
+    "LIF-C01-R02"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q025",
+   "notion": "LIF-C01-N27",
+   "type": "qcm",
+   "enonce": "Yanis, 16 ans, autiste, copie toute la journée les gestes et les phrases de ses camarades. Le soir, il est vidé. Quel mécanisme de vulnérabilité dépressive est illustré ?",
+   "choix": [
+    "Les expériences d'échec répétées",
+    "Le coût du camouflage",
+    "L'impuissance apprise",
+    "L'intolérance au changement",
+    "Le déficit de régulation émotionnelle"
+   ],
+   "bonne": 1,
+   "explication": "L'effort constant pour paraître « comme les autres » entraîne fatigue chronique et risque d'épuisement.\nL'impuissance apprise vient, elle, des échecs et du rejet répétés.",
+   "difficulte": 2,
+   "source": "Enfant et adolescent dia 47",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q026",
+   "notion": "LIF-C01-N07",
+   "type": "qcm",
+   "enonce": "Lequel de ces facteurs de risque est classé, au cours, parmi les facteurs liés au contexte ?",
+   "choix": [
+    "La maltraitance subie par l'enfant",
+    "Le placement ou la séparation d'avec les proches",
+    "La maladie chronique ou le handicap",
+    "La pathologie psychiatrique d'un parent",
+    "La prématurité"
+   ],
+   "bonne": 3,
+   "explication": "Contexte : famille monoparentale, parent avec une pathologie psychiatrique, événements traumatiques, précarité.\nPiège : maltraitance et séparation sont classées parmi les facteurs liés à l'enfant.",
+   "difficulte": 3,
+   "source": "Enfant et adolescent dia 13",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q027",
+   "notion": "LIF-C01-N02",
+   "type": "qcm",
+   "enonce": "Quel auteur compare l'esprit de l'enfant à une page blanche ?",
+   "choix": [
+    "Jean-Jacques Rousseau",
+    "Leo Kanner",
+    "John Locke",
+    "Judy Singer"
+   ],
+   "bonne": 2,
+   "explication": "C'est la tabula rasa de Locke (1693).\nRousseau (1762) voit l'enfance comme un temps précieux, à préserver des influences de la société.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 5",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q028",
+   "notion": "LIF-C01-N14",
+   "type": "qcm",
+   "enonce": "Un enfant de 4 ans présente des symptômes de TDAH. Quelle est la première prise en charge selon le cours ?",
+   "choix": [
+    "La formation des parents",
+    "Le traitement par stimulants",
+    "L'entraînement de la mémoire de travail",
+    "La psychothérapie individuelle de l'enfant"
+   ],
+   "bonne": 0,
+   "explication": "À l'âge préscolaire, la formation des parents peut améliorer les symptômes et réduire le comportement oppositionnel.",
+   "difficulte": 1,
+   "source": "Enfant et adolescent dia 24",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C01-Q029",
+   "notion": "LIF-C01-N03",
+   "type": "ouverte",
+   "enonce": "Mentionnez trois préjugés théoriques ou limites méthodologiques qui expliquent le ralentissement des études sur la psychopathologie de l'enfant.",
+   "reponse_modele": "Le développement de la psychopathologie de l'enfant a été freiné par des préjugés théoriques et par des limitations méthodologiques.\n\n① La normalisation des troubles (préjugé).\nDe nombreux théoriciens considéraient les altérations affectives, comportementales ou cognitives comme des manifestations normales du développement.\nDe véritables troubles ont donc été reconnus tardivement.\n\n② La transposition abusive (préjugé).\nOn admettait que les troubles de l'enfant étaient identiques à ceux de l'adulte.\nOn négligeait ainsi les spécificités développementales et les expressions propres à l'enfant.\n\n③ L'absence d'instruments adaptés (limite méthodologique).\nFaute d'outils conçus pour chaque âge, l'évaluation diagnostique restait approximative et peu fiable.\n\nAutres réponses possibles :\n④ la théorie de la « mauvaise mère », qui attribuait par exemple l'autisme de Kanner à une mère froide et cachait les vraies causes\n⑤ les échantillons surtout cliniques\n⑥ les sources d'information limitées\n⑦ les résistances des parents et des enseignants",
+   "criteres": [
+    {
+     "texte": "Cite un premier frein du cours et l'explique",
+     "points": 2
+    },
+    {
+     "texte": "Cite un deuxième frein et l'explique",
+     "points": 2
+    },
+    {
+     "texte": "Cite un troisième frein et l'explique",
+     "points": 2
+    },
+    {
+     "texte": "Donne la conséquence d'au moins deux freins (diagnostic tardif, causes occultées, évaluation peu fiable…)",
+     "points": 2
+    },
+    {
+     "texte": "Range correctement chaque frein : préjugé théorique ou limite méthodologique",
+     "points": 2
+    }
+   ],
+   "longueur": "10 à 15 lignes",
+   "explication": "Question tombée en janvier 2026.\nTrois freins suffisent, mais il faut les expliquer, pas seulement les nommer.",
+   "difficulte": 2,
+   "source": "BDQ janvier 2026, question ouverte Lifespan ; Enfant et adolescent dias 8-9",
+   "origine": "examen"
+  },
+  {
+   "id": "LIF-C01-Q030",
+   "notion": "LIF-C01-N10",
+   "type": "ouverte",
+   "enonce": "Donnez et définissez au minimum trois caractéristiques des troubles du neurodéveloppement (TND).",
+   "reponse_modele": "Les troubles du neurodéveloppement ont quatre caractéristiques essentielles.\n\n① Ils sont pervasifs : ils concernent des domaines aussi variés que l'attention, le langage, les apprentissages scolaires, les interactions sociales ou la motricité.\n\n② Leur apparition est précoce : les symptômes se manifestent dès les premières années de vie, souvent avant l'âge scolaire.\nCette précocité est cruciale pour le diagnostic et l'intervention.\n\n③ Ils sont durables : ils persistent dans le temps, avec une évolution développementale atypique qui nécessite un suivi à long terme.\n\n④ Leur impact est majeur : ils ont des répercussions sur la vie quotidienne, scolaire, sociale et émotionnelle de l'enfant et de sa famille.\nIls représentent un des motifs principaux de consultation.\n\nExemples : le TDAH et les troubles du spectre de l'autisme.",
+   "criteres": [
+    {
+     "texte": "Cite et définit une première caractéristique",
+     "points": 3
+    },
+    {
+     "texte": "Cite et définit une deuxième caractéristique",
+     "points": 3
+    },
+    {
+     "texte": "Cite et définit une troisième caractéristique",
+     "points": 3
+    },
+    {
+     "texte": "Illustre par un exemple de TND ou de domaine touché",
+     "points": 1
+    }
+   ],
+   "longueur": "8 à 12 lignes",
+   "explication": "Question tombée en août 2026.\nDonner la quatrième caractéristique est une sécurité si une définition est imprécise.",
+   "difficulte": 1,
+   "source": "BDQ août 2026, question ouverte Lifespan ; Enfant et adolescent dia 18",
+   "origine": "examen"
+  }
+ ]
+}
