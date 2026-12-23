@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 416" width="560" height="416" role="img" aria-label="Autisme : du déficit exécutif à l&#x27;anxiété, puis aux comportements">
+<title>Autisme : du déficit exécutif à l&#x27;anxiété, puis aux comportements</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="416" fill="#FFFFFF"/>
+<rect x="60" y="16" width="440" height="112" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="44" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Déficit des fonctions exécutives</text>
+<text x="280" y="72" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Flexibilité cognitive · Planification</text>
+<text x="280" y="94" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Inhibition · Mémoire de travail</text>
+<text x="280" y="117" font-size="12.5" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(flexibilité et mémoire de travail entourées sur la dia)</text>
+<path d="M280,129 L280,163" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="60" y="166" width="440" height="88" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="194" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Impact</text>
+<text x="280" y="219" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Le monde paraît chaotique et incompréhensible :</text>
+<text x="280" y="240" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anxiété importante</text>
+<path d="M280,255 L280,289" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="60" y="292" width="440" height="108" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="320" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Comportements</text>
+<text x="280" y="345" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Crises de colère, fuite, évitement</text>
+<text x="280" y="369" font-size="14" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réactions qui semblent excessives,</text>
+<text x="280" y="388" font-size="14" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mais qui reflètent un monde perçu comme angoissant</text>
+</svg>
