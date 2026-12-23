@@ -513,6 +513,10 @@
       "sources": [
         "Motiv. dia 17",
         "Amel p. 17"
+      ],
+      "liens": [
+        "TRV-C02-N16",
+        "TRV-C02-N17"
       ]
     },
     {
@@ -532,7 +536,11 @@
         "TRV-C02-R06",
         "TRV-C02-R10"
       ],
-      "exemple": "Avec une personne qui a un trouble lié à l'alcool : accepter qu'elle ait de bonnes raisons de continuer à boire."
+      "exemple": "Avec une personne qui a un trouble lié à l'alcool : accepter qu'elle ait de bonnes raisons de continuer à boire.",
+      "liens": [
+        "TRV-C02-N15",
+        "TRV-C02-N17"
+      ]
     },
     {
       "id": "TRV-C02-N17",
@@ -545,6 +553,8 @@
         "Culture dia 15"
       ],
       "liens": [
+        "TRV-C02-N15",
+        "TRV-C02-N16",
         "TRV-C02-N18",
         "TRV-C02-N26"
       ]
@@ -674,7 +684,7 @@
     {
       "id": "TRV-C02-N27",
       "titre": "Le discours-changement",
-      "definition": "Tout ce que la personne dit elle-même en faveur du changement.\n① On cherche à le faire ressortir, puis à l'augmenter, en qualité et en quantité\n② C'est elle qui nomme ses raisons : on ne les lui impose pas\n③ Idéalement, elle passe de la réflexion à l'engagement",
+      "definition": "Les raisons de changer que la personne nomme elle-même.\n① On cherche à les faire ressortir, puis à les augmenter, en qualité et en quantité\n② On ne les lui impose pas\n③ Idéalement, elle passe de la réflexion à l'engagement",
       "idee_cle": "De la réflexion vers l'engagement.",
       "pieges": [
         "La confrontation directe augmente la résistance."
@@ -773,8 +783,8 @@
     {
       "id": "TRV-C02-N34",
       "titre": "L'évolution de la tentation et de l'ambivalence",
-      "definition": "La tentation est élevée en précontemplation et en contemplation, puis diminue dès la préparation. L'ambivalence est faible, puis maximale en contemplation, puis diminue.",
-      "idee_cle": "L'ambivalence culmine en contemplation.",
+      "definition": "La tentation est élevée en précontemplation et en contemplation, puis diminue dès la préparation. L'ambivalence est faible, puis très forte en contemplation, puis diminue.",
+      "idee_cle": "L'ambivalence est la plus marquée en contemplation.",
       "liens": [
         "TRV-C02-N01",
         "TRV-C02-N21"
@@ -850,7 +860,7 @@
       "reponse": "① Précontemplation et contemplation : on peut aller de l'une à l'autre, dans les deux sens\n② Ensuite, dans l'ordre : contemplation, préparation, action, maintien\n③ Après le maintien : sortie définitive, ou rechute\n④ La rechute ramène dans le cercle : en précontemplation si la personne minimise, en contemplation sinon",
       "explication": "La contemplation peut donc se répéter : à chaque tour, on y repasse. Les deux cercles du cours diffèrent sur le stade où ramène la rechute ; Prochaska et Di Clemente (1982) décrivent les deux retours.",
       "difficulte": 3,
-      "source": "Motiv. dia 11 ; Modèles dia 34",
+      "source": "Motiv. dias 11 et 13 ; Modèles dia 34",
       "refs": [
         "TRV-C02-R01"
       ],
@@ -990,7 +1000,8 @@
       "difficulte": 3,
       "source": "BDQ août 2026, questions ouvertes 1 et 2 ; Motiv. dias 14-20 et 26",
       "refs": [
-        "TRV-C02-R03"
+        "TRV-C02-R03",
+        "TRV-C02-R10"
       ],
       "origine": "examen"
     },
@@ -1038,7 +1049,7 @@
         "Aucune de ces réponses n'est correcte"
       ],
       "bonne": 0,
-      "explication": "Le piège est d'inverser les deux. Congruence : être conscient de ce qu'on vit, en soi. Transparence : en partager quelque chose avec l'autre. L'empathie et la considération positive inconditionnelle sont deux autres attitudes.",
+      "explication": "Le piège est d'inverser les deux. L'empathie et la considération positive inconditionnelle sont deux autres attitudes. Complément (synthèse d'Amel) : congruence, être conscient de ce qu'on vit ; transparence, le partager de façon adaptée.",
       "difficulte": 1,
       "source": "BDQ août 2026, QCM 12 ; Motiv. dia 17",
       "origine": "examen",
@@ -1079,7 +1090,7 @@
         "Faux"
       ],
       "bonne": 0,
-      "explication": "Question d'examen (janvier 2026), reprise telle quelle : d'où le lien avec la culture. Dans l'entretien motivationnel, l'empathie est l'une des trois attitudes et la première des quatre stratégies. Dans l'approche de la culture, elle sert à chercher à comprendre le point de vue de la personne, sans partir du nôtre.",
+      "explication": "Question d'examen (janvier 2026) : d'où le lien avec la culture. Dans l'entretien motivationnel, l'empathie est l'une des trois attitudes et la première des quatre stratégies. Dans l'approche de la culture, elle sert à chercher à comprendre le point de vue de la personne, sans partir du nôtre.",
       "difficulte": 1,
       "source": "BDQ janvier 2026, QCM 23 ; Motiv. dias 16, 20 et 28 ; Culture dia 15",
       "origine": "examen"
@@ -1107,7 +1118,7 @@
         "« J'aimerais comprendre ce que vous vivez. »"
       ],
       "bonne": 3,
-      "explication": "Le cours dit « chercher à comprendre », parce que l'empathie est un processus : « j'aimerais comprendre » laisse la personne expliquer. Dire « je vous comprends » suppose qu'on sait déjà. « Je ressens » relève de la sympathie, « J'ai déjà vécu » de la projection, « Je suis désolé » revient à plaindre.",
+      "explication": "Le cours dit « chercher à comprendre », parce que l'empathie est un processus. « Je ressens » relève de la sympathie, « J'ai déjà vécu » de la projection, « Je suis désolé » revient à plaindre.",
       "difficulte": 2,
       "source": "Motiv. dias 19-20",
       "origine": "generee"
@@ -1126,7 +1137,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 1,
-      "explication": "Le cours cite trois conditions : être capable (confiance), vouloir (importance) et être prêt (priorité). Le soutien social n'est pas une condition à part : le cours donne « je suis bien entouré » comme une raison d'avoir confiance. Il aide donc, sans être obligatoire.",
+      "explication": "Le cours cite trois conditions : être capable (confiance), vouloir (importance) et être prêt (priorité). Le soutien social n'est pas une condition à part : le cours donne « je suis bien entouré » comme une raison d'avoir confiance.",
       "difficulte": 3,
       "source": "BDQ janvier 2026, QCM 39 ; Motiv. dia 21",
       "origine": "examen"
@@ -1172,7 +1183,7 @@
       "type": "flash",
       "enonce": "Cite les quatre stratégies générales de l'entretien motivationnel.",
       "reponse": "① Empathie et acceptation de l'ambivalence\n② Développer les divergences\n③ Ne pas s'opposer de front à la résistance\n④ Nourrir le sentiment d'efficacité",
-      "explication": "Divergence : l'écart entre le comportement actuel et les objectifs ou valeurs de la personne. Chaque stratégie est expliquée dans la notion.",
+      "explication": "Divergence : l'écart entre le comportement actuel et les objectifs ou valeurs de la personne.",
       "difficulte": 3,
       "source": "Motiv. dia 28",
       "refs": [
@@ -1185,8 +1196,8 @@
       "notion": "TRV-C02-N27",
       "type": "flash",
       "enonce": "Qu'est-ce que le discours-changement, et que cherche-t-on à en faire ?",
-      "reponse": "① C'est tout ce que la personne dit elle-même en faveur du changement\n② Le but est de le faire ressortir et de l'augmenter, sans lui imposer nos raisons",
-      "explication": "Exemple : « Si j'arrêtais, je pourrais revoir mes enfants. » La confrontation directe produit l'inverse : agressivité et résistance.",
+      "reponse": "① Ce sont les raisons de changer que la personne nomme elle-même\n② Le but est de le faire ressortir et de l'augmenter, sans lui imposer nos raisons",
+      "explication": "La confrontation directe produit l'inverse : agressivité et résistance.",
       "difficulte": 2,
       "source": "Motiv. dia 29",
       "origine": "generee"
@@ -1197,13 +1208,13 @@
       "type": "qcm",
       "enonce": "Selon le cours, d'où vient le plus souvent la résistance d'un patient en entretien motivationnel ?",
       "choix": [
-        "D'un décalage dans la relation, souvent provoqué par l'intervenant",
+        "D'une dissonance dans la relation, souvent provoquée par le conseiller",
         "D'un trait de caractère stable, propre à ce patient",
         "D'un manque d'informations claires sur les conséquences à long terme",
         "D'un soutien social trop faible dans son entourage"
       ],
       "bonne": 0,
-      "explication": "La résistance est interpersonnelle : le cours parle d'une « dissonance » dans la relation. Elle apparaît par exemple quand l'intervenant évalue mal le stade ou va trop vite pour la personne, ou quand il laisse voir un jugement. C'est un signal pour s'ajuster.",
+      "explication": "La résistance est interpersonnelle : c'est un signal de dissonance (un décalage) dans la relation. Exemples du cours : mauvaise évaluation du stade, jugements de valeur.",
       "difficulte": 2,
       "source": "Motiv. dia 30",
       "origine": "generee"
