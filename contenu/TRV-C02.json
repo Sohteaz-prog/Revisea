@@ -4,7 +4,7 @@
   "chapitre": "TRV-C02",
   "ordre": 2,
   "titre": "Motivation",
-  "mise_a_jour": "2026-12-22",
+  "mise_a_jour": "2026-12-23",
   "dernier_id": {
     "notion": 35,
     "question": 34,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Le modèle trans-théorique du changement (Prochaska et Di Clemente)",
-      "texte": "**Le changement n'est pas un phénomène unitaire** : il ne se fait pas en un seul bloc. Le modèle trans-théorique du changement (Prochaska et Di Clemente, 1982) le décrit en stades. La théorie est surtout basée sur les **addictions**, mais elle vaut pour **tout changement**.\n\nCe que le cours en dit (Foisy, 2011) :\n\n- il met en évidence **5 stades** du changement ;\n- il se base sur l'analyse des principales **approches thérapeutiques réputées efficaces** ;\n- il est **centré sur les processus** du changement ;\n- il est utilisé dans **de nombreux cadres**.\n\nLe cours s'ouvre sur cinq questions posées au public : qui aimerait changer quelque chose en lui ? qui fait quelque chose pour y arriver ? qui estime ne pas en être capable ? pour qui est-ce important de changer ? qui se sent prêt à changer ? Elles annoncent les **dispositions au changement** (section 8).\n\n> **Complément (Miller et Rollnick, 2019)** : le modèle des stades et l'entretien motivationnel sont souvent confondus. Ils sont compatibles et complémentaires, mais les stades ne font pas partie de l'entretien motivationnel.\n\n> **Complément (Prochaska et Di Clemente, 1982)** : le modèle est né de la comparaison de 18 grands systèmes de psychothérapie, dont les auteurs tirent cinq processus de changement communs (prise de conscience, catharsis, choix, action sur les stimuli conditionnels, contrôle des contingences). Dans cet article, quatre stades forment une « porte tournante » : contemplation, détermination, action, maintien. La précontemplation les précède, et la sortie définitive suit le maintien.\n\n> **Complément (Prochaska et DiClemente, 1983, résumé)** : dans cet article sur l'arrêt du tabac, les cinq stades sont précontemplation, contemplation, action, maintien et rechute. La préparation n'y figure pas.",
+      "texte": "**Le changement n'est pas un phénomène unitaire.** Le modèle trans-théorique du changement (Prochaska et Di Clemente, 1982) le décrit en stades. La théorie est surtout basée sur les **addictions**, mais elle vaut pour **tout changement**.\n\nCe que le cours en dit (Foisy, 2011) :\n\n- il met en évidence **5 stades** du changement ;\n- il se base sur l'analyse des principales **approches thérapeutiques réputées efficaces** ;\n- il est **centré sur les processus** du changement ;\n- il est utilisé dans **de nombreux cadres**.\n\nLe cours s'ouvre sur cinq questions posées au public : qui aimerait changer quelque chose en lui ? qui fait quelque chose pour y arriver ? qui estime ne pas en être capable ? pour qui est-ce important de changer ? qui se sent prêt à changer ? Elles annoncent les **dispositions au changement** (section 8).\n\n> **Complément (Miller et Rollnick, 2019)** : le modèle des stades et l'entretien motivationnel sont souvent confondus. Ils sont compatibles et complémentaires, mais les stades ne font pas partie de l'entretien motivationnel.\n\n> **Complément (Prochaska et Di Clemente, 1982)** : le modèle est né de la comparaison de 18 grands systèmes de psychothérapie, dont les auteurs tirent cinq processus de changement communs (prise de conscience, catharsis, choix, action sur les stimuli conditionnels, contrôle des contingences). Dans cet article, quatre stades forment une « porte tournante » : contemplation, détermination, action, maintien. La précontemplation les précède, et la sortie définitive suit le maintien.\n\n> **Complément (Prochaska et DiClemente, 1983, résumé)** : dans cet article sur l'arrêt du tabac, les cinq stades sont précontemplation, contemplation, action, maintien et rechute. La préparation n'y figure pas.",
       "notions": [
         "TRV-C02-N01"
       ],
@@ -280,8 +280,8 @@
     {
       "id": "TRV-C02-N01",
       "titre": "Le modèle des stades du changement",
-      "definition": "Le changement passe par des stades :\n① Précontemplation : « je n'ai pas de problème »\n② Contemplation : « j'ai envie de changer, et je n'ai pas envie »\n③ Préparation : « j'ai décidé de changer »\n④ Action : « je change »\n⑤ Maintien : le changement tient depuis plus de 6 mois\nLa rechute est fréquente : on revient dans le cercle, mais sans repartir de zéro (spirale, montagne).\nSchéma : Étudier → Schémas → « Cercle des stades du changement » et « Spirale du changement »",
-      "idee_cle": "Le changement n'est pas un phénomène unitaire : il ne se fait pas en un seul bloc.",
+      "definition": "Le changement passe par des stades :\n① Précontemplation : « je n'ai pas de problème »\n② Contemplation : « j'ai envie de changer, et je n'ai pas envie »\n③ Préparation : « j'ai décidé de changer »\n④ Action : « je change mon comportement »\n⑤ Maintien : le changement tient depuis plus de 6 mois\nLa rechute est fréquente : on revient dans le cercle, mais sans repartir de zéro (spirale, montagne).",
+      "idee_cle": "Le changement n'est pas un phénomène unitaire.",
       "auteurs": [
         "Prochaska et Di Clemente (1982)"
       ],
@@ -307,8 +307,8 @@
     {
       "id": "TRV-C02-N02",
       "titre": "La précontemplation",
-      "definition": "« Je n'ai pas de problème. »\n① Problème : la personne ne le voit pas, le nie, ou le voit seulement chez les autres\n② Ambivalence : peu ou pas ; beaucoup d'avantages à continuer, peu à arrêter\n③ Conséquences à long terme : elle ne les connaît pas ou n'en tient pas compte\n④ Tentation : élevée\n⑤ Traitement : forte résistance, donc une intervention est difficile à proposer",
-      "idee_cle": "Le déni du problème, c'est ici.",
+      "definition": "① Problème : la personne ne le voit pas, ou seulement chez les autres\n② Ambivalence : peu ou pas ; elle voit surtout des avantages à continuer\n③ Tentation : élevée\n④ Traitement : forte résistance",
+      "idee_cle": "« Je n'ai pas de problème. »",
       "pieges": [
         "Le déni du problème, c'est la précontemplation, pas la contemplation.",
         "« J'ai encore le temps », « j'ai d'autres priorités » : dans le cours, c'est la contemplation, car la personne reconnaît déjà le problème."
@@ -326,8 +326,8 @@
     {
       "id": "TRV-C02-N03",
       "titre": "La contemplation",
-      "definition": "« J'ai envie de changer, et je n'ai pas envie. »\n① Problème : la personne le reconnaît et parle de ses conséquences\n② Ambivalence : très forte ; elle veut arrêter et continuer, avantages et inconvénients s'équilibrent\n③ Elle repousse : encore le temps, d'autres priorités, pas capable, n'imagine pas sa vie sans\n④ Tentation : encore élevée\n⑤ Traitement : elle demande de l'aide et vient plus volontiers",
-      "idee_cle": "Elle sait, mais elle hésite.",
+      "definition": "① Problème : la personne le reconnaît, mais repousse (encore le temps, d'autres priorités, pas capable)\n② Ambivalence : très forte ; avantages et inconvénients s'équilibrent\n③ Tentation : encore élevée\n④ Traitement : elle demande de l'aide",
+      "idee_cle": "« J'ai envie de changer, et je n'ai pas envie. »",
       "sources": [
         "Motiv. dia 6, commentaire",
         "Modèles dia 34",
@@ -342,11 +342,10 @@
     {
       "id": "TRV-C02-N04",
       "titre": "La préparation",
-      "definition": "« J'ai décidé de changer. »\n① Décision : prise, pour les prochains jours, semaines ou mois\n② Ambivalence : moins marquée ; les avantages d'arrêter dépassent ceux de continuer\n③ Tentation : elle diminue\n④ Confiance : en ses capacités, en son thérapeute et en son entourage\n⑤ Traitement : elle demande à agir et planifie",
+      "definition": "① Décision : prise, pour les prochains jours, semaines ou mois\n② Ambivalence : moins marquée ; les avantages d'arrêter l'emportent\n③ Tentation : elle diminue\n④ Traitement : elle demande à agir, avec confiance en elle et en son thérapeute",
       "idee_cle": "La décision est prise, pas encore le changement.",
       "pieges": [
-        "Le changement de comportement commence au stade de l'action.",
-        "L'ambivalence est moins forte, elle n'a pas disparu."
+        "Le changement de comportement commence au stade de l'action."
       ],
       "sources": [
         "Motiv. dia 7, commentaire",
@@ -361,7 +360,7 @@
     {
       "id": "TRV-C02-N05",
       "titre": "L'action",
-      "definition": "« Je change mon comportement. »\n① Changement : réel, avec un projet précis (où, avec qui, comment) et des méthodes apprises\n② Prix à payer : la personne se sent capable de l'assumer ; l'étape est très stressante\n③ Entourage : souvent perte du soutien, voire rejet, des personnes habituelles\n④ Risque principal : l'échec, c'est-à-dire ne pas réussir à mettre en place le changement\n⑤ Rôle du thérapeute : soutenir",
+      "definition": "① Changement : réel, avec un projet précis et des méthodes apprises\n② Étape stressante : la personne « paie le prix » et perd souvent le soutien de son entourage habituel\n③ Risque principal : l'échec\n④ Rôle du thérapeute : soutenir",
       "idee_cle": "Le risque principal est l'échec.",
       "sources": [
         "Motiv. dia 8, commentaire",
@@ -375,7 +374,7 @@
     {
       "id": "TRV-C02-N06",
       "titre": "Le maintien",
-      "definition": "« Le changement tient. »\n① Durée : plus de 6 mois\n② Bénéfices : la personne commence à les toucher (qualité de vie, estime de soi, confiance)\n③ Tentation : elle diminue ; les situations à haut risque sont connues et gérées\n④ Suivi : les entretiens s'espacent\n⑤ Risque principal : la rechute",
+      "definition": "① Durée : plus de 6 mois\n② Bénéfices : la personne commence à les toucher\n③ Tentation : elle diminue\n④ Suivi : les entretiens s'espacent\n⑤ Risque principal : la rechute",
       "idee_cle": "Le risque principal est la rechute.",
       "sources": [
         "Motiv. dia 9, commentaire",
@@ -389,7 +388,7 @@
     {
       "id": "TRV-C02-N07",
       "titre": "La rechute",
-      "definition": "Dans les addictions, elle est la règle, pas l'exception.\n① Avant : on la prépare dès la contemplation, pour qu'elle ne soit pas vécue comme un drame\n② Après : on reprend là où en est la personne, en précontemplation si elle minimise, en contemplation sinon\n③ Sens : on ne repart pas de zéro, l'expérience reste",
+      "definition": "Dans les addictions, elle est la règle, pas l'exception.\n① Avant : on la prépare dès la contemplation\n② Après : la personne revient en précontemplation si elle minimise, en contemplation sinon",
       "idee_cle": "Rechute ≠ chute.",
       "sources": [
         "Motiv. dia 10, commentaire",
@@ -406,7 +405,7 @@
     {
       "id": "TRV-C02-N08",
       "titre": "La métaphore de la montagne",
-      "definition": "L'objectif est le sommet. Après une rechute, on ne retombe jamais au pied de la montagne : l'expérience de l'escalade sert encore. On regarde aussi le chemin parcouru, et on peut faire demi-tour pour prendre un autre chemin.",
+      "definition": "Après une rechute, on ne retombe jamais au pied de la montagne. On regarde aussi le chemin parcouru, et on peut changer de chemin.",
       "idee_cle": "On ne recommence pas à zéro.",
       "sources": [
         "Motiv. dia 12, commentaire",
@@ -420,7 +419,7 @@
     {
       "id": "TRV-C02-N09",
       "titre": "Comprendre la rechute",
-      "definition": "Deux questions à se poser :\n① Comment se produit la première prise ? Y a-t-il un facteur déclenchant ? La personne était-elle préparée à la situation ? Sinon, quelles décisions, en apparence sans rapport, l'ont exposée au risque ?\n② Comment cette première prise aboutit-elle à toutes les autres ? On surveille la minimisation et la dramatisation.\nSchéma : Étudier → Schémas → « Comprendre la rechute »",
+      "definition": "Deux questions à se poser :\n① Comment se produit la première prise ? Y a-t-il un facteur déclenchant ? La personne était-elle préparée à la situation ? Sinon, quelles décisions, en apparence sans rapport, l'ont exposée au risque ?\n② Comment cette première prise aboutit-elle à toutes les autres ?",
       "idee_cle": "Distinguer la première prise de la reprise.",
       "sources": [
         "Motiv. dia 13",
@@ -454,13 +453,12 @@
       ],
       "refs": [
         "TRV-C02-R08"
-      ],
-      "exemple": "Planter une graine : semer un doute ou une question, sans chercher à convaincre."
+      ]
     },
     {
       "id": "TRV-C02-N12",
       "titre": "L'entretien motivationnel : définition",
-      "definition": "Méthode de communication directive et centrée sur la personne (Miller et Rollnick).\n① But : augmenter la motivation intrinsèque au changement\n② Moyen : explorer et résoudre l'ambivalence\n③ Forme : des stratégies centrées sur la personne, des techniques semi-directives et un style relationnel",
+      "definition": "Méthode de communication directive et centrée sur la personne (Miller et Rollnick).\n① But : augmenter la motivation intrinsèque au changement\n② Moyen : explorer et résoudre l'ambivalence",
       "idee_cle": "Motivation intrinsèque et ambivalence sont les deux mots clés.",
       "auteurs": [
         "Miller et Rollnick"
@@ -507,7 +505,7 @@
     {
       "id": "TRV-C02-N15",
       "titre": "L'authenticité",
-      "definition": "Le thérapeute s'accepte avec ses pensées, émotions, comportements et sensations. Deux dimensions :\n① Congruence, facette interne : il est aligné avec lui-même et conscient de ce qu'il vit\n② Transparence, facette externe : il en partage quelque chose avec le patient, de façon adaptée",
+      "definition": "Le thérapeute s'accepte avec ses pensées, émotions, comportements et sensations. Deux dimensions :\n① Congruence, facette interne (intrapersonnelle)\n② Transparence, facette externe (interpersonnelle)\nComplément (synthèse d'Amel) : être conscient de ce qu'on vit ; le partager de façon adaptée.",
       "idee_cle": "Congruence : interne. Transparence : externe.",
       "pieges": [
         "Congruence = intrapersonnelle ; transparence = interpersonnelle. Les BDQ inversent les deux."
@@ -515,14 +513,13 @@
       "sources": [
         "Motiv. dia 17",
         "Amel p. 17"
-      ],
-      "exemple": "Le thérapeute remarque qu'il est agacé (congruence). Il l'exprime avec tact, sans juger, si cela aide le patient (transparence)."
+      ]
     },
     {
       "id": "TRV-C02-N16",
       "titre": "La considération positive inconditionnelle",
-      "definition": "Accueillir l'autre avec des sentiments positifs (chaleur, attention, respect) et le prendre comme il est, malgré nos jugements.\n① Inconditionnelle : quoi que la personne exprime ou vive\n② Acceptation, et non approbation : on accepte la personne, pas forcément ses actes\n③ Sans possessivité ni égoïsme : on n'attend rien en retour\n④ Effets : la personne se sent libre de s'exprimer, puis apprend à se considérer elle-même positivement",
-      "idee_cle": "Accepter n'est pas approuver.",
+      "definition": "Accueillir l'autre avec des sentiments positifs (chaleur, respect) et le prendre comme il est, malgré nos jugements, quoi qu'il exprime ou vive, « sans possessivité ni égoïsme » (Rogers).\nComplément (Haudiquet, 2021) : accepter la personne n'est pas approuver ses actes.",
+      "idee_cle": "Elle génère une liberté d'expression et une CPI interne chez le patient.",
       "auteurs": [
         "Rogers"
       ],
@@ -540,11 +537,12 @@
     {
       "id": "TRV-C02-N17",
       "titre": "L'empathie",
-      "definition": "Chercher à comprendre l'autre à SA place, dans SON cadre de référence.\n① Écouter et percevoir ses ressentis\n② Laisser de côté nos intérêts, nos valeurs et nos jugements\n③ Rester lucide : comprendre l'émotion sans la vivre à sa place\nElle est essentielle dans l'entretien motivationnel comme dans l'approche de la culture : dans les deux cas, on part du point de vue de la personne.",
-      "idee_cle": "On dit « chercher à » : c'est un processus.",
+      "definition": "Chercher à comprendre l'autre à SA place, dans SON cadre de référence.\n① Écouter et percevoir ses ressentis\n② Laisser de côté nos intérêts, nos valeurs et nos jugements\n③ Même rôle face à la culture : tenter de comprendre la perspective de la personne",
+      "idee_cle": "Comprendre en restant lucide.",
       "sources": [
         "Motiv. dia 20 et commentaire",
-        "Amel p. 17"
+        "Amel p. 17",
+        "Culture dia 15"
       ],
       "liens": [
         "TRV-C02-N18",
@@ -592,8 +590,8 @@
     {
       "id": "TRV-C02-N21",
       "titre": "L'ambivalence",
-      "definition": "Avoir en même temps des raisons de changer et des raisons de ne pas changer.\n① Normale : c'est un phénomène humain, pas un manque de volonté\n② Maximale en contemplation\n③ Deux faces : le discours-changement et la résistance\n④ C'est le patient qui la résout, pas le thérapeute\nSchéma : Étudier → Schémas → « Ambivalence, une balance »",
-      "idee_cle": "Un phénomène humain normal, pas un manque de volonté.",
+      "definition": "Avoir en même temps des raisons de changer et des raisons de ne pas changer.\n① Très forte en contemplation\n② Deux revers : le discours-changement et la résistance\n③ C'est le patient qui la résout",
+      "idee_cle": "Un phénomène humain normal.",
       "sources": [
         "Motiv. dia 25 et commentaire",
         "Amel p. 18"
@@ -661,7 +659,7 @@
     {
       "id": "TRV-C02-N26",
       "titre": "Les quatre stratégies générales",
-      "definition": "① Empathie et acceptation de l'ambivalence : reconnaître qu'hésiter est normal\n② Divergences : faire voir l'écart entre le comportement actuel et les objectifs ou valeurs de la personne\n③ Ne pas s'opposer de front à la résistance : ne pas argumenter contre elle, l'accompagner\n④ Sentiment d'efficacité personnelle : nourrir la confiance dans sa capacité de changer, avec optimisme",
+      "definition": "① Empathie et acceptation de l'ambivalence\n② Divergences : faire voir l'écart entre le comportement actuel et les objectifs ou valeurs\n③ Ne pas s'opposer de front à la résistance, donc ne pas argumenter\n④ Sentiment d'efficacité personnelle : nourrir la confiance dans sa capacité de changer",
       "idee_cle": "Empathie, divergences, résistance, efficacité.",
       "sources": [
         "Motiv. dia 28",
@@ -694,7 +692,7 @@
     {
       "id": "TRV-C02-N28",
       "titre": "La résistance",
-      "definition": "L'autre face de l'ambivalence : discours-changement et résistance vont ensemble.\n① Elle est interpersonnelle : ce n'est pas un trait du patient\n② Elle signale un décalage dans la relation, souvent provoqué par l'intervenant : stade mal évalué, jugement de valeur\n③ C'est donc un indice utile : on ralentit et on s'ajuste au rythme de la personne",
+      "definition": "L'autre revers de l'ambivalence, face au discours-changement.\n① Elle est interpersonnelle\n② Elle signale une dissonance dans la relation, souvent provoquée par le conseiller : stade mal évalué, jugements de valeur",
       "idee_cle": "On l'accompagne : « Roll with resistance ».",
       "pieges": [
         "Écart avec la source (Miller et Rollnick, 2019) : le terme est abandonné au profit de « discours-maintien » et « dissonance »."
@@ -766,7 +764,7 @@
     {
       "id": "TRV-C02-N33",
       "titre": "Les limites de l'entretien motivationnel",
-      "definition": "① À adapter en cas de troubles cognitifs, schizophrénie, psychose, troubles d'apprentissage, et avec les adolescents\n② Attention à la culture\n③ Ses limites sont souvent abordées par ses propres défenseurs",
+      "definition": "À adapter en cas de :\n① Troubles cognitifs\n② Schizophrénie\n③ Psychose\n④ Troubles d'apprentissage\n⑤ Adolescents\nAttention à la culture.",
       "idee_cle": "Adapter, pas exclure.",
       "sources": [
         "Motiv. dia 34"
@@ -789,7 +787,7 @@
     {
       "id": "TRV-C02-N35",
       "titre": "Le cercle et la spirale",
-      "definition": "Deux schémas du même modèle.\n① Le cercle montre la succession des stades. Précontemplation et contemplation communiquent dans les deux sens. Du maintien, on sort définitivement ou on rechute.\n② La spirale montre qu'on progresse malgré la rechute : on repasse par les stades, un étage plus haut.\nSchémas : Étudier → Schémas → « Cercle des stades du changement » et « Spirale du changement »",
+      "definition": "Deux schémas du même modèle.\n① Le cercle montre la succession des stades. Précontemplation et contemplation communiquent dans les deux sens. Du maintien, on sort définitivement ou on rechute.\n② La spirale montre qu'on progresse malgré la rechute : on repasse par les stades, un étage plus haut.",
       "idee_cle": "On tourne dans le cercle, on monte dans la spirale.",
       "liens": [
         "TRV-C02-N01",
@@ -874,7 +872,7 @@
       "notion": "TRV-C02-N04",
       "type": "flash",
       "enonce": "Qu'est-ce qui distingue la préparation de l'action ?",
-      "reponse": "① Préparation : la décision est prise, mais le comportement n'a pas encore changé ; la personne planifie et demande à agir\n② Action : elle change réellement son comportement, avec un projet précis ; c'est une étape stressante",
+      "reponse": "① Préparation : la décision est prise, mais le comportement n'a pas encore changé ; la personne demande à agir\n② Action : elle change réellement son comportement, avec un projet précis ; c'est une étape stressante",
       "explication": "En préparation, l'ambivalence est moins marquée et la tentation diminue. En action, le risque principal est l'échec, et la personne perd souvent le soutien de son entourage habituel.",
       "difficulte": 2,
       "source": "Motiv. dias 7-8, commentaires ; Modèles dia 34",
@@ -886,7 +884,7 @@
       "type": "flash",
       "enonce": "Quel est le risque principal au stade de l'action, et au stade du maintien ?",
       "reponse": "① Action : l'échec\n② Maintien (plus de 6 mois) : la rechute",
-      "explication": "« Échec » est le mot du cours : ne pas réussir à mettre en place le changement. L'abandon, lui, est cité comme une réaction possible après une rechute, quand la personne dramatise.",
+      "explication": "« Échec » est le mot du cours. L'abandon, lui, est cité comme une réaction possible après une rechute, quand la personne dramatise.",
       "difficulte": 1,
       "source": "Motiv. dias 8-9, commentaires",
       "origine": "generee"
@@ -918,7 +916,7 @@
       "notion": "TRV-C02-N01",
       "type": "ouverte",
       "enonce": "Présentez les stades du changement de Prochaska et Di Clemente. Quelle est la place de la rechute ?",
-      "reponse_modele": "Le changement ne se fait pas en un bloc (il n'est pas « unitaire ») : il passe par des stades.\n\n① Précontemplation : la personne ne voit pas de problème ; peu d'ambivalence. Style : planter une graine.\n② Contemplation : elle reconnaît le problème, mais elle est très ambivalente. Style : aider à clarifier.\n③ Préparation : elle a décidé de changer ; les avantages d'arrêter l'emportent. Style : aider à préparer.\n④ Action : elle change son comportement ; étape stressante, risque d'échec. Style : soutenir.\n⑤ Maintien : le changement dure depuis plus de 6 mois ; le risque est la rechute. Style : en discuter.\n\nLa rechute, dans les addictions :\n① Elle est la règle, pas l'exception. On la prépare dès la contemplation.\n② Elle ne ramène pas au point de départ : l'expérience reste (montagne, spirale).\n③ Pour la comprendre, deux questions : comment s'est produite la première prise ? Comment a-t-elle mené à toutes les autres ?\n④ Deux réactions à surveiller : minimiser, ce qui ramène en précontemplation, et dramatiser, ce qui mène à l'abandon. Sinon, la personne revient plutôt en contemplation.",
+      "reponse_modele": "Le changement n'est pas un phénomène unitaire : il passe par des stades.\n\n① Précontemplation : la personne ne voit pas de problème ; peu d'ambivalence. Style : planter une graine.\n② Contemplation : elle reconnaît le problème, mais elle est très ambivalente. Style : aider à clarifier.\n③ Préparation : elle a décidé de changer ; les avantages d'arrêter l'emportent. Style : aider à préparer.\n④ Action : elle change son comportement ; étape stressante, risque d'échec. Style : soutenir.\n⑤ Maintien : le changement dure depuis plus de 6 mois ; le risque est la rechute. Style : en discuter.\n\nLa rechute, dans les addictions :\n① Elle est la règle, pas l'exception. On la prépare dès la contemplation.\n② Elle ne ramène pas au point de départ : l'expérience reste (montagne, spirale).\n③ Pour la comprendre, deux questions : comment s'est produite la première prise ? Comment a-t-elle mené à toutes les autres ?\n④ Deux réactions à surveiller : minimiser, ce qui ramène en précontemplation, et dramatiser, ce qui mène à l'abandon. Sinon, la personne revient plutôt en contemplation.",
       "criteres": [
         {
           "texte": "Cite les stades dans l'ordre",
@@ -988,7 +986,7 @@
         }
       ],
       "longueur": "15 à 20 lignes",
-      "explication": "Question tombée en août 2026, avec un volet sur la culture (voir chapitre 6). Réponse construite à partir des dias 14 à 20 et 26, complétées par la synthèse d'Amel (p. 17) pour la congruence et la transparence.",
+      "explication": "Question tombée en août 2026, avec un volet sur la culture (voir chapitre 6). Réponse construite à partir des dias 14 à 20 et 26, complétées par la synthèse d'Amel (p. 17) pour la congruence et la transparence, et par Haudiquet (2021) pour « accepter n'est pas approuver ».",
       "difficulte": 3,
       "source": "BDQ août 2026, questions ouvertes 1 et 2 ; Motiv. dias 14-20 et 26",
       "refs": [
@@ -1051,8 +1049,8 @@
       "notion": "TRV-C02-N15",
       "type": "flash",
       "enonce": "Dans l'authenticité, quelle est la différence entre congruence et transparence ?",
-      "reponse": "① Congruence, facette interne : le thérapeute est aligné avec lui-même et conscient de ce qu'il vit\n② Transparence, facette externe : il en partage quelque chose avec le patient, de façon adaptée",
-      "explication": "Exemple : remarquer qu'on est agacé (congruence), puis le dire avec tact si cela aide (transparence). Interne = intrapersonnelle ; externe = interpersonnelle. Définitions développées dans la synthèse d'Amel (p. 17).",
+      "reponse": "① Congruence, facette interne (intrapersonnelle) : être conscient de ce qu'on vit\n② Transparence, facette externe (interpersonnelle) : le partager avec le patient, de façon adaptée",
+      "explication": "Le cours donne seulement interne et externe. Complément (synthèse d'Amel, p. 17) : la description de chaque facette.",
       "difficulte": 3,
       "source": "Motiv. dia 17",
       "origine": "generee"
@@ -1062,8 +1060,8 @@
       "notion": "TRV-C02-N16",
       "type": "flash",
       "enonce": "Qu'est-ce que la considération positive inconditionnelle ?",
-      "reponse": "Accueillir l'autre avec des sentiments positifs (chaleur, attention, respect) et le prendre comme il est, malgré nos jugements. Accepter n'est pas approuver. La personne se sent alors libre de s'exprimer.",
-      "explication": "Accepter n'est pas approuver : on accepte la personne, pas forcément ses actes (Haudiquet, 2021). Effets : elle se sent libre de s'exprimer et apprend à se considérer elle-même positivement.",
+      "reponse": "Accueillir l'autre avec des sentiments positifs (chaleur, respect) et le prendre comme il est, malgré nos jugements.",
+      "explication": "Effets : liberté d'expression et considération positive interne chez le patient. Complément (Haudiquet, 2021) : accepter la personne n'est pas approuver ses actes.",
       "difficulte": 1,
       "source": "Motiv. dia 18",
       "refs": [
@@ -1252,7 +1250,7 @@
       "type": "flash",
       "enonce": "Associe un style d'intervention à chaque stade du changement (Foisy, 2011).",
       "reponse": "① Précontemplation : planter une graine\n② Contemplation : clarifier\n③ Préparation : préparer\n④ Action : soutenir\n⑤ Maintien et rechute : discuter du risque",
-      "explication": "« Planter une graine » est l'expression exacte du cours (Foisy, 2011) : semer un doute ou une question, sans chercher à convaincre.",
+      "explication": "« Planter une graine » est l'expression exacte du cours (Foisy, 2011).",
       "difficulte": 3,
       "source": "Modèles dia 34",
       "refs": [
@@ -1337,8 +1335,8 @@
       "notion": "TRV-C02-N33",
       "type": "flash",
       "enonce": "Quelles sont les limites de l'entretien motivationnel selon le cours ?",
-      "reponse": "① Il faut l'adapter à certains publics : troubles cognitifs, schizophrénie, psychose, troubles d'apprentissage, adolescents\n② Il faut faire attention à la culture",
-      "explication": "Adapter ne veut pas dire exclure. Le cours note aussi que ces limites sont souvent abordées par les défenseurs de l'entretien motivationnel eux-mêmes.",
+      "reponse": "À adapter en cas de :\n① Troubles cognitifs\n② Schizophrénie, psychose\n③ Troubles d'apprentissage\n④ Adolescents\nAttention aussi à la culture.",
+      "explication": "Le cours ajoute que ces limites sont souvent abordées par les défenseurs de l'entretien motivationnel.",
       "source": "Motiv. dia 34",
       "difficulte": 2,
       "origine": "generee"
@@ -1352,7 +1350,8 @@
       "explication": "C'est un phénomène humain normal. Exemple : « Je voudrais arrêter de boire, mais c'est la seule chose qui m'aide à tenir au travail. »",
       "source": "Motiv. dias 6 et 25, commentaires ; Amel p. 18",
       "difficulte": 2,
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     }
   ]
 }
