@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2o">
+<html lang="fr" data-version="1.0-e2p">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -657,6 +657,12 @@ p { margin: 0; }
 .encadre-gris { padding: 12px 14px; border-radius: var(--r-bouton); background: var(--surface-2); }
 .encadre-modele { padding: 12px 14px; border-radius: var(--r-bouton); border: 1.5px solid var(--trait); }
 .explication p, .encadre-modele p { white-space: pre-line; } /* D100 */
+/* D102 : même explication que les QCM, repliée (verso des flashcards, correction des ouvertes) */
+.explication-repliable { display: block; }
+.explication-repliable > summary { list-style: none; min-height: 44px; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.explication-repliable > summary::-webkit-details-marker { display: none; }
+.explication-repliable .chevron { color: var(--texte-2); flex: none; display: inline-flex; transition: transform var(--duree-rapide); }
+.explication-repliable[open] .chevron { transform: rotate(180deg); }
 .texte-saisi { white-space: pre-wrap; }
 .zone-ecrire {
   width: 100%; min-height: 150px; resize: vertical; border: 1.5px solid var(--trait); border-radius: var(--r-bouton);
@@ -973,7 +979,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2o";
+  var VERSION = "1.0-e2p";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -3975,7 +3981,7 @@ p { margin: 0; }
         type: "flash",
         enonce: "Question volontairement très longue, pour essayer l'affichage des textes longs sur une flashcard : en reprenant l'idée de l'espacement des révisions, explique pourquoi l'intervalle entre deux révisions devrait dépendre du délai qui reste avant l'examen, donne un exemple chiffré pour un examen dans six semaines, puis précise ce qui change pendant la dernière semaine, en particulier la veille de l'examen, et ce que l'appli fait d'une question ratée dans la séance.",
         reponse: "Réponse volontairement longue, en liste, pour essayer le défilement au verso (D100) :\n1. L'intervalle utile grandit avec le délai avant l'examen : environ un cinquième de ce délai pour un examen à quelques semaines.\n2. Pour un examen dans six semaines, les plus longs intervalles tournent autour de 7 à 10 jours.\n3. Pendant la dernière semaine, le plafond resserre tout : 25 % des jours restants, deux jours au minimum.\n4. La veille, les boîtes seules s'appliquent.\n5. Une question ratée revient environ quatre questions plus loin, trois passages au plus, puis attend le lendemain.\nFais défiler jusqu'ici : « Voir la notion » et les articles cités restent accessibles sous ce texte.",
-        explication: "Question d'essai des textes longs.",
+        explication: "Question d'essai des textes longs, avec une explication sur plusieurs lignes (D102).\n1. L'intervalle suit le délai avant l'examen, pas l'inverse.\n2. Le plafond évite qu'une carte revienne après l'examen.\n3. Ouvrir ou refermer ce bloc ne retourne pas la carte et ne la fait pas glisser.",
         difficulte: 2,
         source: "exemple inventé",
         origine: "generee",
@@ -4020,7 +4026,7 @@ p { margin: 0; }
             points: 1
           }
         ],
-        explication: "Question d'exemple.",
+        explication: "Question d'exemple.\nL'explication complète la réponse modèle.",
         difficulte: 2,
         source: "exemple inventé",
         origine: "generee",
@@ -4034,7 +4040,6 @@ p { margin: 0; }
         type: "flash",
         enonce: "Une question sans référence : le bloc « Articles cités » est absent.",
         reponse: "Pas de bloc ici.",
-        explication: "Question d'exemple.",
         difficulte: 1,
         source: "exemple inventé",
         origine: "generee"
@@ -5054,6 +5059,20 @@ p { margin: 0; }
     );
   }
   var articlesDe = (q) => blocArticles(referencesDe(chapitre(q.chapitre), q.refs));
+  function blocExplication(q) {
+    if (!q.explication || !String(q.explication).trim()) return null;
+    return el(
+      "details",
+      { class: "explication explication-repliable", "data-test": "explication" },
+      el(
+        "summary",
+        { onclick: (ev) => ev.stopPropagation() },
+        el("span", { class: "rubrique-mini" }, "Explication"),
+        el("span", { class: "chevron" }, icone("chevronBas", 18, 2))
+      ),
+      el("p", null, q.explication)
+    );
+  }
   function ligneResultat(evaluation, { surMaisFaux, reprise, detail } = {}) {
     const ic = evaluation === "connu" ? "coche" : evaluation === "rate" ? "croix" : "moitie";
     return el(
@@ -5289,6 +5308,7 @@ p { margin: 0; }
             el("p", { class: "enonce" }, q.enonce),
             el("div", { class: "encadre-gris" }, el("span", { class: "rubrique-mini" }, "Ta réponse"), el("p", { class: "texte-saisi" }, texte3.value.trim())),
             el("div", { class: "encadre-modele" }, el("span", { class: "rubrique-mini" }, "Réponse modèle"), el("p", null, q.reponse_modele)),
+            blocExplication(q),
             piedSource(q),
             articlesDe(q)
           );
@@ -5353,6 +5373,7 @@ p { margin: 0; }
             el("div", { class: "carte-sep" }),
             maReponse,
             el("p", { class: "enonce carte-reponse" }, q.reponse),
+            blocExplication(q),
             articlesDe(q)
           ),
           piedSource(q)
