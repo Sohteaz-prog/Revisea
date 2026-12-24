@@ -328,6 +328,12 @@
    ],
    "refs": [
     "LIF-C01-R01"
+   ],
+   "liens": [
+    "LIF-C01-N02",
+    "LIF-C01-N03",
+    "LIF-C01-N04",
+    "LIF-C01-N05"
    ]
   },
   {
@@ -344,6 +350,9 @@
    ],
    "sources": [
     "Enfant et adolescent dias 5-6"
+   ],
+   "liens": [
+    "LIF-C01-N01"
    ]
   },
   {
@@ -351,14 +360,15 @@
    "titre": "Préjugés théoriques",
    "definition": "① Normalisation des troubles\n② Théorie de la « mauvaise mère »\n③ Transposition abusive du modèle adulte",
    "idee_cle": "Trois idées fausses sur l'enfant ont freiné la discipline.",
-   "liens": [
-    "LIF-C01-N04"
-   ],
    "pieges": [
     "Ne pas les mélanger avec les limitations méthodologiques."
    ],
    "sources": [
     "Enfant et adolescent dia 8"
+   ],
+   "liens": [
+    "LIF-C01-N01",
+    "LIF-C01-N04"
    ]
   },
   {
@@ -366,14 +376,15 @@
    "titre": "Limitations méthodologiques",
    "definition": "① Échantillons surtout cliniques\n② Absence d'instruments adaptés\n③ Sources d'information limitées\n④ Résistances environnementales",
    "idee_cle": "Quatre obstacles pour étudier l'enfant.",
-   "liens": [
-    "LIF-C01-N03"
-   ],
    "pieges": [
     "Les résistances des parents et des enseignants sont une limite méthodologique, pas un préjugé théorique."
    ],
    "sources": [
     "Enfant et adolescent dia 9"
+   ],
+   "liens": [
+    "LIF-C01-N01",
+    "LIF-C01-N03"
    ]
   },
   {
@@ -383,6 +394,9 @@
    "idee_cle": "Beaucoup de troubles de l'adulte commencent dans l'enfance : il faut agir tôt.",
    "sources": [
     "Enfant et adolescent dia 11"
+   ],
+   "liens": [
+    "LIF-C01-N01"
    ]
   },
   {
@@ -395,6 +409,10 @@
    ],
    "sources": [
     "Enfant et adolescent dia 12"
+   ],
+   "liens": [
+    "LIF-C01-N07",
+    "LIF-C01-N18"
    ]
   },
   {
@@ -413,6 +431,9 @@
    ],
    "refs": [
     "LIF-C01-R08"
+   ],
+   "liens": [
+    "LIF-C01-N06"
    ]
   },
   {
@@ -428,6 +449,10 @@
    ],
    "refs": [
     "LIF-C01-R02"
+   ],
+   "liens": [
+    "LIF-C01-N13",
+    "LIF-C01-N26"
    ]
   },
   {
@@ -440,6 +465,9 @@
    ],
    "sources": [
     "Enfant et adolescent dia 16"
+   ],
+   "liens": [
+    "LIF-C01-N12"
    ]
   },
   {
@@ -452,6 +480,9 @@
    ],
    "sources": [
     "Enfant et adolescent dias 17-18"
+   ],
+   "liens": [
+    "LIF-C01-N11"
    ]
   },
   {
@@ -461,6 +492,11 @@
    "idee_cle": "Six grands types ; le cours développe le TDAH et le TSA.",
    "sources": [
     "Enfant et adolescent dia 19"
+   ],
+   "liens": [
+    "LIF-C01-N10",
+    "LIF-C01-N12",
+    "LIF-C01-N15"
    ]
   },
   {
@@ -470,6 +506,13 @@
    "idee_cle": "À l'adolescence, l'hyperactivité peut devenir une agitation interne.",
    "sources": [
     "Enfant et adolescent dia 20"
+   ],
+   "liens": [
+    "LIF-C01-N09",
+    "LIF-C01-N11",
+    "LIF-C01-N13",
+    "LIF-C01-N14",
+    "LIF-C01-N22"
    ]
   },
   {
@@ -487,6 +530,10 @@
    "refs": [
     "LIF-C01-R03",
     "LIF-C01-R04"
+   ],
+   "liens": [
+    "LIF-C01-N08",
+    "LIF-C01-N12"
    ]
   },
   {
@@ -496,6 +543,10 @@
    "idee_cle": "On commence par les parents.",
    "sources": [
     "Enfant et adolescent dia 24"
+   ],
+   "liens": [
+    "LIF-C01-N12",
+    "LIF-C01-N28"
    ]
   },
   {
@@ -508,6 +559,11 @@
    ],
    "sources": [
     "Enfant et adolescent dia 26"
+   ],
+   "liens": [
+    "LIF-C01-N11",
+    "LIF-C01-N16",
+    "LIF-C01-N17"
    ]
   },
   {
@@ -521,6 +577,10 @@
    ],
    "sources": [
     "Enfant et adolescent dias 27, 29-30"
+   ],
+   "liens": [
+    "LIF-C01-N15",
+    "LIF-C01-N24"
    ]
   },
   {
@@ -530,12 +590,15 @@
    "idee_cle": "La routine protège de l'anxiété.",
    "sources": [
     "Enfant et adolescent dias 28, 31-33"
+   ],
+   "liens": [
+    "LIF-C01-N15"
    ]
   },
   {
    "id": "LIF-C01-N18",
    "titre": "« Épidémie » d'autisme",
-   "definition": "Hausse forte des diagnostics (de 4-5 pour 10 000 dans les années 1980 à 1 sur 36 en 2020), due en grande partie à :\n① l'élargissement de la population\n② des critères diagnostiques plus larges (formes légères reconnues)\n③ une sensibilisation accrue des professionnels et du public",
+   "definition": "Hausse forte des diagnostics (de 4-5 pour 10 000 dans les années 1980 à 1 sur 36 en 2020), due en grande partie à :\n① l'élargissement de la population\n② des critères diagnostiques plus larges (formes légères reconnues)\n③ une sensibilisation accrue des professionnels et du public\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "On compte et on repère autrement : environ 60 % de la hausse selon le cours.",
    "auteurs": [
     "Ponnou et al. (2025)",
@@ -548,12 +611,15 @@
     "LIF-C01-R05",
     "LIF-C01-R06",
     "LIF-C01-R09"
+   ],
+   "liens": [
+    "LIF-C01-N06"
    ]
   },
   {
    "id": "LIF-C01-N19",
    "titre": "Fonctions exécutives, point commun du TDAH et du TSA",
-   "definition": "Processus cognitifs supérieurs, situés au croisement du cortex préfrontal et de ses réseaux, fortement impliqués dans le TDAH et l'autisme.",
+   "definition": "Processus cognitifs supérieurs, situés au croisement du cortex préfrontal et de ses réseaux, fortement impliqués dans le TDAH et l'autisme.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "C'est ce qui justifie de les ranger tous deux parmi les TND.",
    "auteurs": [
     "Townes et al. (2023)"
@@ -563,48 +629,70 @@
    ],
    "refs": [
     "LIF-C01-R10"
+   ],
+   "liens": [
+    "LIF-C01-N20",
+    "LIF-C01-N21",
+    "LIF-C01-N22",
+    "LIF-C01-N23",
+    "LIF-C01-N24"
    ]
   },
   {
    "id": "LIF-C01-N20",
    "titre": "Quatre fonctions exécutives",
-   "definition": "① Inhibition\n② Flexibilité\n③ Mémoire de travail\n④ Planification",
+   "definition": "① Inhibition\n② Flexibilité\n③ Mémoire de travail\n④ Planification\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Se retenir, s'adapter, garder en tête, organiser.",
    "sources": [
     "Enfant et adolescent dia 37"
+   ],
+   "liens": [
+    "LIF-C01-N19",
+    "LIF-C01-N21",
+    "LIF-C01-N22",
+    "LIF-C01-N23"
    ]
   },
   {
    "id": "LIF-C01-N21",
    "titre": "Développement des fonctions exécutives",
-   "definition": "① Petite enfance : inhibition, mémoire de travail simple\n② Enfance : flexibilité, premières planifications\n③ Adolescence : maturation fronto-pariétale\n④ Âge adulte : stabilisation",
-   "idee_cle": "Une maturation de plus de deux décennies. Schéma : section 11 du cours.",
+   "definition": "① Petite enfance : inhibition, mémoire de travail simple\n② Enfance : flexibilité, premières planifications\n③ Adolescence : maturation fronto-pariétale\n④ Âge adulte : stabilisation\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "Une maturation de plus de deux décennies.",
    "sources": [
     "Enfant et adolescent dia 38"
+   ],
+   "liens": [
+    "LIF-C01-N19",
+    "LIF-C01-N20"
    ]
   },
   {
    "id": "LIF-C01-N22",
    "titre": "Déficit exécutif dans le TDAH",
-   "definition": "① Altérations cognitives : inhibition altérée, flexibilité réduite, mémoire de travail fragile\n② Difficultés motivationnelles : récompense différée difficile à attendre, recherche de l'immédiateté, effort mal régulé\n③ Bases neurobiologiques : anomalies de la régulation de la dopamine et de la noradrénaline, dans les circuits fronto-striataux et fronto-cérébelleux",
+   "definition": "① Altérations cognitives : inhibition altérée, flexibilité réduite, mémoire de travail fragile\n② Difficultés motivationnelles : récompense différée difficile à attendre, recherche de l'immédiateté, effort mal régulé\n③ Bases neurobiologiques : anomalies de la régulation de la dopamine et de la noradrénaline, dans les circuits fronto-striataux et fronto-cérébelleux\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Le TDAH supporte mal l'attente.",
-   "liens": [
-    "LIF-C01-N23"
-   ],
    "sources": [
     "Enfant et adolescent dia 39"
+   ],
+   "liens": [
+    "LIF-C01-N12",
+    "LIF-C01-N19",
+    "LIF-C01-N20",
+    "LIF-C01-N23"
    ]
   },
   {
    "id": "LIF-C01-N23",
    "titre": "Déficit exécutif dans le TSA",
-   "definition": "① Déficit exécutif →\n② monde perçu comme chaotique et incompréhensible →\n③ anxiété importante →\n④ crises de colère, fuite, évitement",
-   "idee_cle": "Des réactions qui semblent excessives reflètent un monde angoissant. Schéma : section 11 du cours.",
-   "liens": [
-    "LIF-C01-N22"
-   ],
+   "definition": "① Déficit exécutif →\n② monde perçu comme chaotique et incompréhensible →\n③ anxiété importante →\n④ crises de colère, fuite, évitement\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "Des réactions qui semblent excessives reflètent un monde angoissant.",
    "sources": [
     "Enfant et adolescent dia 40"
+   ],
+   "liens": [
+    "LIF-C01-N19",
+    "LIF-C01-N20",
+    "LIF-C01-N22"
    ]
   },
   {
@@ -624,12 +712,16 @@
    ],
    "refs": [
     "LIF-C01-R07"
+   ],
+   "liens": [
+    "LIF-C01-N16",
+    "LIF-C01-N19"
    ]
   },
   {
    "id": "LIF-C01-N25",
    "titre": "Neurodiversité",
-   "definition": "Les fonctionnements neurologiques sont divers : l'autisme n'est pas un problème à résoudre, mais une diversité à valoriser.",
+   "definition": "Les fonctionnements neurologiques sont divers : l'autisme n'est pas un problème à résoudre, mais une diversité à valoriser.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Profils hétérogènes, sans hiérarchie ni norme ; la stigmatisation persiste.",
    "auteurs": [
     "Judy Singer (selon le cours)",
@@ -640,6 +732,9 @@
    ],
    "refs": [
     "LIF-C01-R11"
+   ],
+   "liens": [
+    "LIF-C01-N28"
    ]
   },
   {
@@ -649,6 +744,10 @@
    "idee_cle": "Souvent liés aux expériences sociales négatives, à l'isolement ou à l'angoisse.",
    "sources": [
     "Enfant et adolescent dia 46"
+   ],
+   "liens": [
+    "LIF-C01-N08",
+    "LIF-C01-N27"
    ]
   },
   {
@@ -661,6 +760,9 @@
    ],
    "sources": [
     "Enfant et adolescent dia 47"
+   ],
+   "liens": [
+    "LIF-C01-N26"
    ]
   },
   {
@@ -670,6 +772,10 @@
    "idee_cle": "Aider la personne, et adapter aussi la société.",
    "sources": [
     "Enfant et adolescent dias 48-49"
+   ],
+   "liens": [
+    "LIF-C01-N14",
+    "LIF-C01-N25"
    ]
   }
  ],
