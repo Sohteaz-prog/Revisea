@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 434" width="560" height="434" role="img" aria-label="Modèle vulnérabilité-stress : facteurs distaux, facteurs proximaux, trouble anxieux">
+<title>Modèle vulnérabilité-stress : facteurs distaux, facteurs proximaux, trouble anxieux</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="434" fill="#FFFFFF"/>
+<rect x="50" y="12" width="460" height="128" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="39" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Distal (loin dans le temps)</text>
+<text x="280" y="63" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Héritabilité du TAG : environ 30 %</text>
+<text x="280" y="85" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Tempérament, névrosisme</text>
+<text x="280" y="107" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Adversité précoce</text>
+<text x="280" y="129" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Lieu de contrôle externe</text>
+<path d="M280,142 L280,170" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="50" y="174" width="460" height="128" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="201" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Proximal (récent)</text>
+<text x="280" y="225" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Maladies chroniques (cœur, poumons)</text>
+<text x="280" y="247" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pertes, deuils, événements de vie</text>
+<text x="280" y="269" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Limitations fonctionnelles, déclin cognitif</text>
+<text x="280" y="291" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dépression, phobie, psychotropes</text>
+<path d="M280,304 L280,332" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="50" y="336" width="460" height="84" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="363" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble anxieux</text>
+<text x="280" y="387" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stress chronique, axe du stress (cortisol),</text>
+<text x="280" y="409" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">système nerveux autonome</text>
+</svg>

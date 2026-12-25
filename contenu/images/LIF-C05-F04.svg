@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 566" width="560" height="566" role="img" aria-label="Belgique, enquête de santé 2023-2024 : anxiété, médicaments et consultations selon l&#x27;âge">
+<title>Belgique, enquête de santé 2023-2024 : anxiété, médicaments et consultations selon l&#x27;âge</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="566" fill="#FFFFFF"/>
+<text x="280" y="28" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Score d’anxiété élevé (GAD-7 ≥ 10), en %</text>
+<rect x="32" y="96.8" width="50" height="67.2" rx="3" fill="#C9CDD3"/>
+<text x="57" y="90.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">16,0</text>
+<text x="57" y="182" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">15-24</text>
+<rect x="104" y="104.8" width="50" height="59.2" rx="3" fill="#C9CDD3"/>
+<text x="129" y="98.78" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">14,1</text>
+<text x="129" y="182" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">25-34</text>
+<rect x="176" y="96.4" width="50" height="67.6" rx="3" fill="#C9CDD3"/>
+<text x="201" y="90.38" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">16,1</text>
+<text x="201" y="182" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">35-44</text>
+<rect x="248" y="103.5" width="50" height="60.5" rx="3" fill="#C9CDD3"/>
+<text x="273" y="97.52" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">14,4</text>
+<text x="273" y="182" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">45-54</text>
+<rect x="320" y="114.4" width="50" height="49.6" rx="3" fill="#C9CDD3"/>
+<text x="345" y="108.44" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">11,8</text>
+<text x="345" y="182" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">55-64</text>
+<rect x="392" y="128.7" width="50" height="35.3" rx="3" fill="#1558B0"/>
+<text x="417" y="122.72" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">8,4</text>
+<text x="417" y="182" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">65-74</text>
+<rect x="464" y="135.9" width="50" height="28.1" rx="3" fill="#1558B0"/>
+<text x="489" y="129.86" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">6,7</text>
+<text x="489" y="182" font-size="13.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">75 et +</text>
+<path d="M24,164 L536,164" stroke="#777" stroke-width="1.5"/>
+<text x="280" y="214" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Calmant ou somnifère (2 dernières semaines), en %</text>
+<rect x="32" y="326.9" width="50" height="23.1" rx="3" fill="#C9CDD3"/>
+<text x="57" y="320.9" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">5,5</text>
+<text x="57" y="368" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">15-24</text>
+<rect x="104" y="334.0" width="50" height="16.0" rx="3" fill="#C9CDD3"/>
+<text x="129" y="328.04" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3,8</text>
+<text x="129" y="368" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">25-34</text>
+<rect x="176" y="312.6" width="50" height="37.4" rx="3" fill="#C9CDD3"/>
+<text x="201" y="306.62" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">8,9</text>
+<text x="201" y="368" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">35-44</text>
+<rect x="248" y="293.3" width="50" height="56.7" rx="3" fill="#C9CDD3"/>
+<text x="273" y="287.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">13,5</text>
+<text x="273" y="368" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">45-54</text>
+<rect x="320" y="293.3" width="50" height="56.7" rx="3" fill="#C9CDD3"/>
+<text x="345" y="287.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">13,5</text>
+<text x="345" y="368" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">55-64</text>
+<rect x="392" y="263.1" width="50" height="86.9" rx="3" fill="#B3261E"/>
+<text x="417" y="257.06" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">20,7</text>
+<text x="417" y="368" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">65-74</text>
+<rect x="464" y="248.4" width="50" height="101.6" rx="3" fill="#B3261E"/>
+<text x="489" y="242.36" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">24,2</text>
+<text x="489" y="368" font-size="13.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">75 et +</text>
+<path d="M24,350 L536,350" stroke="#777" stroke-width="1.5"/>
+<text x="280" y="400" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Professionnel consulté (problème psychique), en %</text>
+<rect x="32" y="471.3" width="50" height="64.7" rx="3" fill="#C9CDD3"/>
+<text x="57" y="465.32" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">15,4</text>
+<text x="57" y="554" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">15-24</text>
+<rect x="104" y="449.9" width="50" height="86.1" rx="3" fill="#C9CDD3"/>
+<text x="129" y="443.9" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">20,5</text>
+<text x="129" y="554" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">25-34</text>
+<rect x="176" y="455.4" width="50" height="80.6" rx="3" fill="#C9CDD3"/>
+<text x="201" y="449.36" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">19,2</text>
+<text x="201" y="554" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">35-44</text>
+<rect x="248" y="461.2" width="50" height="74.8" rx="3" fill="#C9CDD3"/>
+<text x="273" y="455.24" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">17,8</text>
+<text x="273" y="554" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">45-54</text>
+<rect x="320" y="491.1" width="50" height="44.9" rx="3" fill="#C9CDD3"/>
+<text x="345" y="485.06" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">10,7</text>
+<text x="345" y="554" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">55-64</text>
+<rect x="392" y="511.2" width="50" height="24.8" rx="3" fill="#2E7D32"/>
+<text x="417" y="505.22" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">5,9</text>
+<text x="417" y="554" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">65-74</text>
+<rect x="464" y="517.9" width="50" height="18.1" rx="3" fill="#2E7D32"/>
+<text x="489" y="511.94000000000005" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4,3</text>
+<text x="489" y="554" font-size="13.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">75 et +</text>
+<path d="M24,536 L536,536" stroke="#777" stroke-width="1.5"/>
+</svg>
