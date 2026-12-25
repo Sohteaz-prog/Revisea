@@ -1,0 +1,1252 @@
+{
+ "format": 1,
+ "approche": "LIF",
+ "chapitre": "LIF-C04",
+ "ordre": 4,
+ "titre": "Dépression de la personne âgée",
+ "mise_a_jour": "2026-12-25",
+ "dernier_id": {
+  "notion": 29,
+  "question": 30,
+  "reference": 10
+ },
+ "cours": [
+  {
+   "titre": "1. Santé mentale et fil conducteur",
+   "texte": "Cours de **Chloé Caudoux**, psychologue en vieillissements (4 décembre 2026).\n\n**Objectifs** : connaître les déterminants de la qualité de vie et les particularités psychologiques du vieillissement ; différencier vieillissement, troubles psychiques et troubles cognitifs ; décrire une évaluation clinique globale ; identifier des pistes de prise en charge adaptées.\n\nLe cours suit quatre temps :\n\n1. **Comprendre** : vieillissement, santé mentale, vulnérabilités (sections 2 à 8).\n2. **Repérer** : manifestations cliniques et critères diagnostiques (sections 9 à 12).\n3. **Différencier** : deuil, dépression, troubles neurocognitifs (sections 9 et 13).\n4. **Agir** : évaluation, sécurité, prise en charge (sections 14 à 20).\n\n#### Santé mentale (OMS)\n\nUn **état de bien-être mental** qui permet de :\n\n1. faire face aux **difficultés** de la vie ;\n2. développer ses **capacités** ;\n3. **apprendre** et **travailler** ;\n4. **contribuer** à sa communauté.\n\n**Ce qu'il faut en retenir** : la santé mentale n'est **pas seulement l'absence de maladie** psychiatrique. Elle concerne aussi les ressources, les liens, le fonctionnement et la qualité de vie.",
+   "notions": [
+    "LIF-C04-N01"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 1-4"
+   ]
+  },
+  {
+   "titre": "2. Vieillir : des changements bio-psycho-sociaux",
+   "texte": "Le vieillissement agit sur les **trois** dimensions, et elles **s'influencent** entre elles.\n\n| Dimension | Changements |\n|---|---|\n| **Biologique** | Vue, audition, odorat et goût peuvent diminuer. Densité osseuse, immunité et tension artérielle évoluent. Maladies chroniques et douleurs possibles |\n| **Psychologique** | Orientation accrue vers les **expériences positives** chez beaucoup de personnes. Adaptation, résilience, stratégies de régulation. Vulnérabilité possible si les ressources diminuent |\n| **Sociale** | Deuils, retraite, changements de rôles. Devenir aidant ou grand-parent. Dépendance, perte de contrôle, sentiment de finitude, entrée en institution |\n\n#### Vieillissement normal ou souffrance psychique ?\n\n- **Adaptations fréquentes** : beaucoup de personnes mobilisent leur résilience. Elles ajustent leurs activités, leurs attentes et leurs liens.\n- **Signaux de vulnérabilité** : chez certaines, ces stratégies **ne suffisent plus**. On voit alors une perte de confiance, un désengagement progressif, une souffrance et une altération du fonctionnement. Le risque de trouble psychologique augmente.\n\n**Ce qu'il faut en retenir** : le vieillissement n'explique pas, à lui seul, un **changement marqué** de l'humeur ou du comportement.",
+   "notions": [
+    "LIF-C04-N02",
+    "LIF-C04-N03"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 5-6"
+   ]
+  },
+  {
+   "titre": "3. Dépression en chiffres",
+   "texte": "#### Covid-19 : un révélateur, pas un point de départ\n\nZaninotto et al. (2022) ont suivi **5 146 personnes** en Angleterre (âge moyen : 67,7 ans).\n\n| Moment | Symptômes dépressifs |\n|---|---|\n| Avant la pandémie | **12,5 %** |\n| Juin-juillet 2020 | **22,6 %** |\n| Novembre-décembre 2020 | **28,5 %** |\n\n- L'**anxiété** passe de 9,4 % à 10,9 % entre les deux périodes de 2020.\n- La **solitude** et la **qualité de vie** se dégradent aussi.\n\n> **Complément (Zaninotto et al., 2022)** : ce sont des questionnaires de dépistage, pas des diagnostics.\n\n#### Prévalence et sous-diagnostic : un problème déjà présent avant\n\n- **5,7 %** des plus de 60 ans ont une dépression (Devita et al., 2022).\n- **49 %** : chiffre rapporté pour les personnes vivant en **institution**.\n- **47,3 %** des dépressions seulement sont **bien identifiées** par les médecins généralistes.\n\n> **Écart avec la source (Devita et al., 2022)** : l'article donne 49 % pour les personnes vivant **à domicile ou en maison de repos**, quelles que soient la sévérité et la définition retenues.\n\n> **Complément (Mitchell et al., 2010)** : le chiffre de 47,3 % vient de cette méta-analyse, pas des deux articles cités par la dia. Il porte bien sur les personnes âgées.\n\n**Ce qu'il faut en retenir** : la dépression de la personne âgée est **sous-diagnostiquée**, et le problème existait **avant** la pandémie.",
+   "notions": [
+    "LIF-C04-N04"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 7-8"
+   ],
+   "refs": [
+    "LIF-C04-R01",
+    "LIF-C04-R02",
+    "LIF-C04-R10"
+   ]
+  },
+  {
+   "titre": "4. Antidépresseurs : sous ou sur-prescription ?",
+   "texte": "Le cours montre un **sous-recours** et des **indications imprécises**.\n\n- **Sous-recours** : dans **15 des 19 pays** étudiés, les **65 ans et plus** avec des symptômes dépressifs reçoivent **moins souvent** un antidépresseur que les 50-64 ans (Chen et al., 2022).\n- **Indications imprécises** : au Danemark, **28 %** des prescriptions n'ont pas d'indication claire. Elle est **absente** (18,1 %) ou **non précisée** (9,9 %) (Ishtiak-Ahmed et al., 2022).\n\n**Ce qu'il faut en retenir** : le **volume** de prescriptions ne garantit ni un diagnostic pertinent, ni un traitement adapté.\n\n> **Complément (synthèse Mammano 2026-27)** : on pencherait plutôt pour une **surmédication**, liée au préjugé que toutes les personnes âgées sont dépressives. Ce n'est pas une certitude.",
+   "notions": [
+    "LIF-C04-N05"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 9"
+   ],
+   "refs": [
+    "LIF-C04-R03",
+    "LIF-C04-R04"
+   ]
+  },
+  {
+   "titre": "5. Vulnérabilité multifactorielle",
+   "texte": "| **Facteurs de risque** | **Facteurs de protection** |\n|---|---|\n| Antécédents dépressifs | Relations sociales significatives |\n| Maladies chroniques, douleurs, perte d'autonomie | Activité physique adaptée |\n| Deuils et transitions de vie | Sentiment d'utilité et de compétence |\n| Isolement ou soutien fragile | Autonomie et participation aux décisions |\n| Troubles cognitifs associés | Activités porteuses de sens |\n| Sédentarité | Soutien familial et professionnel |\n\n*(Coin et al., 2023 ; Tsutsumimoto et al., 2017)*\n\n> **Complément (Tsutsumimoto et al., 2017)** : sur 15 mois, rester assis **4 heures ou plus** par jour est associé à un risque plus élevé de symptômes dépressifs.\n\n> **Complément (Devita et al., 2022)** : **devenir aidant** d'un proche malade est aussi un facteur de risque.",
+   "notions": [
+    "LIF-C04-N06",
+    "LIF-C04-N07"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 10"
+   ],
+   "refs": [
+    "LIF-C04-R02",
+    "LIF-C04-R05",
+    "LIF-C04-R06"
+   ]
+  },
+  {
+   "titre": "6. Cascade de vulnérabilités",
+   "texte": "Une cascade **peut** s'installer.\n\n![Cascade de vulnérabilités. Redessiné d'après la dia 11.](images/LIF-C04-F01.svg)\n\n1. **Chute** : douleur, hospitalisation.\n2. **Perte d'autonomie** : la dépendance augmente.\n3. **Retrait** : moins de sorties et de contacts.\n4. **Désengagement** (moins de plaisir et de projets) et **anxiété**.\n\n**Ce qu'il faut en retenir** : l'**accumulation** de pertes, de contraintes et de vulnérabilités **peut** fragiliser l'équilibre psychique.",
+   "notions": [
+    "LIF-C04-N08"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 11"
+   ]
+  },
+  {
+   "titre": "7. Anxiété de la personne âgée",
+   "texte": "Manifestations fréquentes :\n\n1. **Inquiétudes persistantes** : santé, avenir, finances, devenir des proches, peur de la dépendance.\n2. **Peur de tomber** ou de l'évolution : on limite ses déplacements, on évite la marche ou les sorties.\n3. **Hypervigilance corporelle** : **attention accrue** aux sensations physiques, interprétées comme des signes de danger.\n4. **Manifestations physiques** : tensions, agitation, troubles du sommeil, palpitations, difficultés respiratoires.\n5. **Évitement** : refus de certaines activités, consultations ou situations sociales, par peur de ce qui pourrait arriver. Il est très marqué en cas d'**incontinence**.\n6. **Questions répétitives, comportements stéréotypés** : par exemple, appuyer sans cesse sur la sonnette. C'est souvent un besoin de **réassurance** et de sécurité.",
+   "notions": [
+    "LIF-C04-N09"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 12"
+   ]
+  },
+  {
+   "titre": "8. Dépression ou anxiété ?",
+   "texte": "#### Comment les différencier ?\n\n| **Dépression** | **Anxiété** |\n|---|---|\n| « Plus rien ne changera. » | « Et si quelque chose arrivait ? » |\n| Vision négative de soi et de l'avenir | Anticipation d'un **danger** |\n| Tristesse, anhédonie, ralentissement | Tension, inquiétude, hypervigilance |\n| Désengagement par **perte d'intérêt** ou d'énergie | Évitement par **peur** |\n| Impuissance, désespoir | Recherche de réassurance |\n\n**Piège** : dans les deux cas, la personne **peut** ne plus sortir. La question est **pourquoi** : elle n'en a plus envie, ou elle a peur ?\n\n#### Deux troubles qui s'entretiennent\n\n![Cercle du trouble anxio-dépressif. Redessiné d'après la dia 14.](images/LIF-C04-F02.svg)\n\nL'anxiété mène à l'**évitement**, puis à l'**isolement**. L'**humeur** baisse, la personne se sent **incapable**, et l'anxiété augmente encore.",
+   "notions": [
+    "LIF-C04-N10",
+    "LIF-C04-N11"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 13-14"
+   ]
+  },
+  {
+   "titre": "9. Tristesse, deuil et épisode dépressif",
+   "texte": "| | Ce que c'est | Repère |\n|---|---|---|\n| **Tristesse** | Émotion humaine **normale**, souvent liée à une situation | Elle peut fluctuer et **coexister** avec des moments de **plaisir** ou de réconfort |\n| **Deuil** | Processus d'**adaptation à une perte** | La douleur peut revenir par **vagues**, notamment face aux rappels du défunt |\n| **Épisode dépressif** | **Ensemble de symptômes** persistants, avec retentissement significatif | Humeur dépressive et/ou perte d'intérêt, avec d'autres symptômes |\n\n**Piège** : le deuil **n'exclut pas** un épisode dépressif. Les deux peuvent coexister.",
+   "notions": [
+    "LIF-C04-N12"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 17"
+   ]
+  },
+  {
+   "titre": "10. Épisode dépressif caractérisé (DSM-5)",
+   "texte": "#### Deux symptômes centraux\n\nAu moins **un des deux** doit être présent :\n\n1. **humeur dépressive** ;\n2. **anhédonie** : diminution marquée de l'intérêt ou du plaisir.\n\n#### Autres symptômes possibles\n\n1. Modification de l'**appétit** ou du poids.\n2. **Insomnie** ou hypersomnie.\n3. **Agitation** ou ralentissement psychomoteur.\n4. **Fatigue** ou perte d'énergie.\n5. **Dévalorisation** ou culpabilité excessive.\n6. Difficultés de **concentration** ou de décision.\n7. Pensées de **mort** ou idées suicidaires.\n\n#### Conditions\n\nAu moins **5 symptômes**, sur une même période de **2 semaines**, avec **souffrance** cliniquement significative ou **altération du fonctionnement**.\n\n#### Pas seulement une liste de symptômes\n\nIl faut aussi :\n\n1. évaluer l'effet d'une **substance**, d'un **médicament** ou d'une **affection médicale** ;\n2. chercher des antécédents d'épisode **maniaque** ou **hypomaniaque** ;\n3. examiner les **diagnostics différentiels** et les comorbidités ;\n4. replacer les symptômes dans l'**histoire de vie** et le contexte.\n\n**Ce qu'il faut en retenir** : un score ou un critère isolé **ne fait pas** un diagnostic.",
+   "notions": [
+    "LIF-C04-N13"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 18-19"
+   ]
+  },
+  {
+   "titre": "11. Présentation clinique chez la personne âgée",
+   "texte": "#### Des manifestations parfois moins typiques\n\n1. **Dévalorisation** : « Je ne sers plus à rien. »\n2. **Plaintes somatiques** : douleurs, troubles digestifs, fatigue.\n3. **Désengagement** : moins d'activités, retrait, perte d'intérêt.\n4. **Ralentissement** : réponses lentes, baisse d'initiative.\n5. **Cognition** : attention, concentration, fonctions exécutives.\n6. **Mort** : désir de mort, propos d'adieu, idées suicidaires.\n\n#### Le changement de comportement, un signal\n\n**Ce qui doit alerter** :\n\n1. une **rupture** avec le fonctionnement habituel ;\n2. un retrait ou un refus **inhabituel** ;\n3. une irritabilité **nouvelle** ;\n4. une perte d'initiative et de plaisir.\n\n**Conséquences** : risque de **mortalité** plus élevé, **qualité de vie** diminuée (Covinsky et al., 2013).\n\n> **Complément (Covinsky et al., 2013)** : le risque de décès ou de perte d'autonomie est lié à la **perte de plaisir**. La tristesse seule ne l'augmente pas de façon significative. Il faut donc demander si la personne a perdu l'intérêt, même quand elle dit ne pas être triste.\n\n**Piège** : un changement **brutal** impose aussi de chercher une **cause médicale aiguë**, un **delirium**, une **douleur** ou un effet **médicamenteux**.\n\n#### Les plaintes somatiques\n\nManifestations possibles : douleurs persistantes ou inexpliquées, troubles digestifs, du sommeil ou de l'appétit, fatigue, préoccupations de santé (hypocondrie), troubles sexuels.\n\nLa présentation est **parfois** marquée par ces plaintes. La dépression **risque** alors d'être moins reconnue, car :\n\n1. les symptômes sont attribués au **vieillissement** ;\n2. la présentation est centrée sur le **corps** ;\n3. l'humeur dépressive est **peu verbalisée** ;\n4. les **maladies** et les **traitements** sont nombreux.\n\nCes symptômes peuvent aussi augmenter le risque de symptômes dépressifs **sévères** et de **passage à l'acte** (Jeong et al., 2013).\n\n> **Complément (Hegeman et al., 2015)** : entre personnes âgées déprimées, un âge plus élevé ne rend pas les symptômes somatiques plus sévères. En revanche, les plus âgées montrent **moins** de symptômes de l'humeur et de la motivation.",
+   "notions": [
+    "LIF-C04-N14",
+    "LIF-C04-N15"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 20-22"
+   ],
+   "refs": [
+    "LIF-C04-R07",
+    "LIF-C04-R08",
+    "LIF-C04-R09"
+   ]
+  },
+  {
+   "titre": "12. Douleur et humeur",
+   "texte": "La relation va **dans les deux sens**.\n\n**La douleur peut fragiliser l'humeur** :\n\n1. sommeil perturbé ;\n2. activités limitées ;\n3. perte d'autonomie ;\n4. retrait social ;\n5. anticipation anxieuse et sentiment d'impuissance.\n\n**La dépression peut amplifier la douleur** :\n\n1. plus d'**attention** portée aux sensations ;\n2. moins de **ressources** pour s'adapter ;\n3. sommeil et énergie altérés ;\n4. souffrance et douleur peuvent s'entretenir.\n\n**Ce qu'il faut en retenir** : la douleur reste **réelle**, même sans cause médicale suffisante. On poursuit **toujours** l'évaluation somatique.\n\n#### Quel lien dans le cerveau ?\n\n| Région | Rôle | Sur l'image du cours |\n|---|---|---|\n| **Cortex préfrontal** | Régulation émotionnelle. Lien avec la **substance grise périaqueducale**, qui filtre les messages nerveux | Partie médiane : volume réduit, moins active |\n| **Cortex cingulaire antérieur** | Évalue la souffrance morale, à partir du signal de l'**insula** (capteur des sensations internes) | Volume réduit, moins actif |\n| **Amygdale** | Mémoire et traitement émotionnels, avec l'hippocampe | **Trop active** |\n| **Hippocampe** | En lien avec l'amygdale | Volume réduit |\n\nL'image montre aussi une flèche **barrée** du cortex préfrontal vers l'amygdale. Elle n'a pas de légende.",
+   "notions": [
+    "LIF-C04-N16",
+    "LIF-C04-N17"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 23-24"
+   ]
+  },
+  {
+   "titre": "13. Dépression et cognition",
+   "texte": "#### Trois fonctions peuvent être touchées\n\n1. **Attention** : la maintenir, suivre une conversation, traiter plusieurs informations.\n2. **Fonctions exécutives** : planification, initiation, flexibilité mentale, décision, résolution de problèmes.\n3. **Mémoire** : plaintes et difficultés de **récupération** possibles ; l'encodage et le rappel peuvent être influencés par l'attention.\n\nL'image du cours compare deux cerveaux : celui de la personne déprimée y paraît **moins actif**.\n\nDes difficultés peuvent **persister après la rémission** : il faut un suivi (Devita et al., 2022).\n\n#### Dépression ou trouble neurocognitif ?\n\n| À explorer | **Dépression** | **Trouble neurocognitif** |\n|---|---|---|\n| **Début** | **Brutal** | Souvent **progressif**, selon l'étiologie |\n| **Plainte cognitive** | Transitoire, fluctuante | Variable, comme la conscience des difficultés |\n| **Orientation** | **Bonne** (temps et espace) | Désorientation **marquée** |\n| **Indiçage** | Peut **aider** | Aide **peu ou pas** |\n| **Désir de répondre** | **Diminué** | **Présent** |\n\n**Indiçage** : donner un indice pour aider la personne à retrouver l'information.\n\n**Piège** : ces repères, isolés, ne posent **pas** un diagnostic. Les deux troubles peuvent **coexister**. L'évaluation se fait **dans le temps**.\n\n#### Dépression et démence en même temps\n\nSignes à repérer :\n\n- **irritabilité** et **nervosité** ;\n- **changement brutal** de comportement dans les activités.\n\n« On ne peut pas ne pas communiquer » : il faut observer le **non-verbal**.",
+   "notions": [
+    "LIF-C04-N18",
+    "LIF-C04-N19",
+    "LIF-C04-N20"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 25-28"
+   ],
+   "refs": [
+    "LIF-C04-R02"
+   ]
+  },
+  {
+   "titre": "14. Risque suicidaire",
+   "texte": "**Ne jamais banaliser les paroles de mort.**\n\n#### Signaux d'alerte possibles\n\n1. Désespoir, perte de perspective.\n2. Sentiment d'**être un poids**.\n3. Discours d'**adieu**, mise en ordre des affaires.\n4. Retrait inhabituel.\n5. Idées de mort, propos suicidaires.\n6. Recherche d'un moyen ou scénario.\n\n#### Des questions directes et respectueuses\n\n- « Pensez-vous parfois que vous préféreriez ne plus être là ? »\n- « Avez-vous pensé à mettre fin à vos jours ? »\n- « Avez-vous imaginé comment ? »\n\n**À explorer** :\n\n1. l'**intention** ;\n2. le **scénario** ;\n3. l'**accès aux moyens** ;\n4. les **antécédents** ;\n5. les **facteurs de protection**.\n\n**Attention** : le risque est aussi possible chez une personne avec une **démence** (**impulsivité**).\n\n**Risque immédiat** : ne pas laisser la personne seule, et organiser une **évaluation urgente** selon les procédures locales.\n\n> **Complément (synthèse Mammano 2026-27)** : le risque suicidaire augmente avec l'âge, surtout chez les hommes.",
+   "notions": [
+    "LIF-C04-N21"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 29"
+   ]
+  },
+  {
+   "titre": "15. Évaluation clinique et outils",
+   "texte": "#### Partir de la personne, pas seulement du symptôme\n\n1. **Histoire** : antécédents, épisodes, traitements, événements de vie.\n2. **Symptômes** : humeur, plaisir, sommeil, appétit, énergie, cognition.\n3. **Retentissement** : autonomie, activités, relations, qualité de vie.\n4. **Contexte** : santé physique, douleur, médicaments, environnement.\n5. **Sécurité** : idées de mort, risque suicidaire, vulnérabilités.\n6. **Ressources** : forces, liens, habitudes, activités porteuses de sens.\n\n#### Dépister n'est pas diagnostiquer\n\n| | **GDS-15** | **Échelle de Cornell** |\n|---|---|---|\n| **Pour qui ?** | Personnes **âgées** | Personnes avec une **démence** |\n| **Qui répond ?** | La personne | La personne **et** un **informant** |\n| **Forme** | 15 items, oui / non | 19 items, cotés de 0 à 2 |\n\n- **GDS** : *Geriatric Depression Scale*. Exemples : « Avez-vous le sentiment que votre vie est vide ? », « Vous sentez-vous inutile ? »\n- **Cornell** : cinq domaines, soit humeur, comportement, symptômes somatiques, fonctions cycliques et troubles idéatoires. On cote la semaine avant l'entretien, sur **38** points. **Aucun point** si le symptôme vient d'une infirmité ou d'une maladie somatique. Un score de **10** fait penser à un syndrome dépressif.\n\n**Ce qu'il faut en retenir** : un score positif invite à **approfondir**. Il ne suffit pas pour un diagnostic.\n\n> **Complément (synthèse Mammano 2026-27)** : la GDS existe aussi en 30 items. Pour l'anxiété, il y a la GAI, en 20 items.",
+   "notions": [
+    "LIF-C04-N22",
+    "LIF-C04-N23"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 30-32"
+   ]
+  },
+  {
+   "titre": "16. Prise en charge individualisée et multimodale",
+   "texte": "| **Psychothérapies** | **Interventions psychosociales** |\n|---|---|\n| Thérapie cognitivo-comportementale | Soutien des liens sociaux |\n| Restructuration cognitive : « et alors ? » | Activités porteuses de sens |\n| Résolution de problèmes | Activité physique adaptée |\n| Travail sur le deuil, la perte de contrôle, l'estime de soi, le sentiment d'utilité | Soutien à l'autonomie, participation aux décisions quotidiennes |\n\nLes interventions psychosociales concernent **tous** les intervenants.\n\n**Le choix dépend** de la sévérité, des préférences, des comorbidités, des ressources et de l'accessibilité.\n\n#### Activation comportementale\n\n**Principe** : ne pas attendre le retour spontané de la **motivation** pour proposer une action adaptée.\n\n![Activation comportementale en quatre étapes. Redessiné d'après la dia 34.](images/LIF-C04-F03.svg)\n\n**Exemple** : pour Madeleine, qui aimait jardiner, reprendre soin de quelques plantes peut être un premier pas vers une activité qui avait du sens (section 20).",
+   "notions": [
+    "LIF-C04-N24",
+    "LIF-C04-N25"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 33-34"
+   ]
+  },
+  {
+   "titre": "17. Accompagnement au quotidien",
+   "texte": "#### 1. Rythme et mise en action\n\n- Aider à retrouver un bon **rythme circadien**.\n- Optimiser le **sommeil**, avec ou sans médicaments.\n- **Luminothérapie** : recommandée quand la luminosité baisse, ou en cas de dépression saisonnière.\n- **Planifier** des activités petit à petit, avec un calendrier, et accompagner la personne.\n- Valoriser le **sentiment d'utilité** : « Voulez-vous m'aider ? »\n\n**Cohérence cardiaque** : caler sa respiration sur son rythme cardiaque. On inspire 5 secondes et on expire 5 secondes, soit **6 respirations par minute**, pendant **5 minutes**, **3 fois par jour**.\n\nEffets cités au cours (sans source) :\n\n- **corps** : moins de cortisol, de sucre dans le sang, d'inflammation, de tension artérielle et de douleur ; meilleure immunité et meilleure récupération physique ;\n- **cerveau** : plus d'ocytocine, de dopamine et de sérotonine ; meilleure mémoire et meilleur apprentissage ;\n- **comportement** : sommeil régulé, moins d'hyperactivité.\n\n#### 2. Suivi médical\n\n- Aider à **comprendre** les traitements.\n- **Réévaluer** régulièrement : le psychologue **doit** avoir une vue sur les traitements, et il peut les requestionner.\n- Proposer des entrevues avec le médecin traitant.\n- **À domicile** : semainier (parfois automatique), aides familiales pour la prise, passage régulier du médecin. *Exemple* : un plan de prise, avec chaque médicament, son utilité et le moment de la journée.\n\n#### Antidépresseurs : précautions en gériatrie\n\n**Avant et pendant le traitement** :\n\n1. vérifier l'**indication** et les objectifs ;\n2. examiner les autres traitements et les **interactions** ;\n3. surveiller la **tolérance** et les effets indésirables ;\n4. faire attention à l'**hyponatrémie** et au risque de **chute**, selon le profil ;\n5. réévaluer régulièrement **bénéfices** et **risques**.\n\n**En équipe** :\n\n1. décision **médicale** individualisée ;\n2. information et **consentement** de la personne ;\n3. suivi de l'efficacité et de l'**observance** ;\n4. réévaluation de la **durée** ;\n5. **pas d'arrêt brutal** sans avis médical.\n\n**« Start low, go slow »** : commencer bas, augmenter lentement. C'est de la prudence, pas une raison de **sous-doser systématiquement** un traitement indiqué.\n\n**Hyponatrémie** : taux de sodium trop bas dans le sang.\n\n#### 3. Alimentation\n\n- Surveiller les **variations de poids**, proposer un ou une diététicienne.\n- En cas de perte de poids : aliments riches en **protéines**.\n- Alimentation « **plaisir** ».\n\n#### 4. Activité physique\n\n- Favoriser la **verticalisation** : mettre la personne debout.\n- Proposer un kinésithérapeute ou un ergothérapeute.\n\n#### 5. Soins et hygiène\n\n- **Soins infirmiers** : douleur, plaies, maladies chroniques comme le diabète.\n- **Soins d'hygiène** pour stimuler l'estime de soi : bain, coiffeur, ongles, maquillage, barbe. L'**image corporelle** compte.\n- Aider la personne à se rendre à ses rendez-vous médicaux.",
+   "notions": [
+    "LIF-C04-N26",
+    "LIF-C04-N27"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 35-40"
+   ]
+  },
+  {
+   "titre": "18. Prise en charge de l'anxiété",
+   "texte": "Les principes sont **similaires**, mais plus spécifiques.\n\n#### 1. Réorienter progressivement vers des perspectives positives\n\n- Identifier les ressources et les expériences qui se sont **bien passées**.\n- Rappeler les éléments **concrets et rassurants**.\n- Montrer les possibilités, **sans nier** les difficultés.\n\n#### 2. Couper le cercle vicieux\n\n- Se recentrer sur les **sensations corporelles**.\n- Aller vers une activité qui amène au **calme**.\n\n#### 3. Favoriser la restructuration cognitive\n\n- Repérer les pensées négatives et les anticipations **catastrophiques**.\n- **Questionner** les scénarios redoutés.\n- Construire **avec la personne** des interprétations **alternatives**, plus nuancées et réalistes.\n\n#### 4. Restaurer le sentiment de contrôle\n\n- Proposer des **choix simples**.\n- Utiliser des **repères visuels** : calendrier des rendez-vous, horaire des intervenants.\n- **Anticiper** certaines situations et identifier des **stratégies** pour diminuer l'anxiété. *Exemple* : pour la peur d'une incontinence en sortie, essayer des protections adaptées ou revoir le traitement diurétique.\n\n#### 5. Proposer une exposition adaptée\n\n- Faire **avec** la personne les activités qu'elle redoute.\n- L'exposer à ses craintes de façon **progressive**.\n- Éviter la **mise en échec**, qui renforce l'anxiété.\n- Découper l'objectif en petites réussites (*quick wins*). *Exemple* : pour la peur de chuter, se mettre debout avec aide quelques secondes, puis quelques minutes.",
+   "notions": [
+    "LIF-C04-N28"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 41-42"
+   ]
+  },
+  {
+   "titre": "19. Équipe coordonnée et pièges cliniques",
+   "texte": "#### Chacun son rôle, autour du patient\n\n| Intervenant | Rôle |\n|---|---|\n| **Psychologue** | Évaluation, psychothérapie, soutien, psychoéducation |\n| **Médecin, psychiatre** | Diagnostic, bilan médical, stratégie thérapeutique |\n| **Équipe soignante** | Observation quotidienne, repérage, continuité |\n| **Ergothérapeute, kiné** | Autonomie, mobilité, activités adaptées |\n| **Proches** | Histoire de vie, liens, soutien selon les souhaits de la personne |\n| **Diététicien** | Repas adapté |\n\nS'y ajoutent les éducateurs, le logopède et la logistique.\n\n#### Cinq pièges à éviter\n\n1. **Banaliser** : « C'est normal à son âge. »\n2. **Tout attribuer au vieillissement** : on ignore un changement récent ou marqué.\n3. **Tout attribuer au somatique** : on oublie la souffrance psychique.\n4. **Confondre deuil et dépression** : on n'évalue pas un épisode dépressif associé.\n5. **Se fier au traitement** : on croit qu'une prescription vaut diagnostic et suivi.\n\nÀ l'inverse, ne pas chercher une pathologie derrière **chaque** changement. Il faut reconnaître celui qui mérite une investigation.\n\n#### Cinq idées essentielles\n\n1. Le vieillissement **n'explique pas assez** la souffrance psychique.\n2. La dépression peut se montrer par des **plaintes somatiques**, un **retrait** ou un **changement** de comportement.\n3. Deuil, dépression et troubles neurocognitifs peuvent **se chevaucher**.\n4. Tout **discours de mort** mérite une exploration directe et attentive.\n5. L'accompagnement est **individualisé**, **multidimensionnel** et **coordonné**.",
+   "notions": [
+    "LIF-C04-N29"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 43-45"
+   ]
+  },
+  {
+   "titre": "20. Deux cas cliniques",
+   "texte": "Les dias posent les questions, sans donner de réponse.\n\n#### Madeleine, 79 ans. « Normal ? »\n\n- **Avant** : elle vit seule depuis le décès de son mari, il y a deux ans. Elle aime jardiner, recevoir ses petits-enfants et voir quelques amies.\n- **Il y a six mois** : elle **chute** et se fracture le col du fémur. Après l'hospitalisation et la revalidation, ses **enfants décident** qu'un retour chez elle n'est plus assez sûr. Elle entre en maison de repos et le vit difficilement.\n- **Depuis** : elle participe de moins en moins, préfère rester dans sa chambre et refuse souvent les repas en commun.\n- Elle est plus **irritable** avec le personnel et ses enfants. Elle leur reproche de ne pas **comprendre** ce qu'elle ressent, et d'avoir **décidé à sa place**.\n- Elle se **dévalorise** : elle dit n'être plus capable de rien et être un **poids** pour ses enfants. « Avant, j'étais **quelqu'un** », maintenant elle ne sert plus à grand-chose.\n- Elle refuse des objets personnels pour décorer sa chambre : elle ne s'y sentira jamais chez elle.\n- Ses enfants s'inquiètent : ils ont le **sentiment** de ne plus la reconnaître.\n\n> **Proposition (à partir du cours, pas une correction)** : non, ce n'est pas « normal à son âge ». C'est une **rupture** avec son fonctionnement habituel : retrait, irritabilité nouvelle, dévalorisation, sentiment d'être un poids. On retrouve la **cascade** (section 6). À faire : évaluer un épisode dépressif, explorer les idées de mort, lui rendre des **décisions**, reprendre une activité qui a du sens.\n\n#### Jeanne, 82 ans. « Dépression ? Majoration de l'antidépresseur ? »\n\n- Elle arrive en maison de repos pour un **court séjour**, avec un **antidépresseur** dans son dossier.\n- **Veuve depuis six mois** : beaucoup de difficultés à **vivre** depuis le décès, tristesse persistante, vide, quotidien plus difficile. Elle se sent parfois seule et peine à retrouver ses habitudes.\n- Elle parle souvent de son mari et reste très attachée à ses souvenirs. Devant sa **photo**, elle a parfois l'impression qu'il lui fait un **clin d'œil**.\n- L'équipe note quelques difficultés cognitives : des **oublis**, une certaine difficulté à se repérer dans certaines situations. Elle semble aussi avoir besoin de plus de temps pour répondre ou agir.\n- Elle a parfois l'impression qu'une partie de sa vie s'est **arrêtée**.\n\n> **Proposition (à partir du cours, pas une correction)** : le récit évoque d'abord un **deuil**, ravivé par les rappels du défunt. Il n'exclut pas un épisode dépressif. Les oublis et la difficulté à se repérer demandent une évaluation **cognitive** dans le temps. Avant de majorer, il faut vérifier l'**indication** du traitement et ses effets : une prescription ne vaut pas un diagnostic.",
+   "notions": [
+    "LIF-C04-N08",
+    "LIF-C04-N12",
+    "LIF-C04-N15"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 15-16"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "LIF-C04-R01",
+   "citation": "Zaninotto, P., Iob, E., Demakakos, P. & Steptoe, A. (2022). Immediate and longer-term changes in the mental health and well-being of older adults in England during the COVID-19 pandemic. *JAMA Psychiatry*, 79(2), 151-159.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8696687",
+   "note": "Accès libre"
+  },
+  {
+   "id": "LIF-C04-R02",
+   "citation": "Devita, M., De Salvo, R., Ravelli, A., De Rui, M., Coin, A., Sergi, G. & Mapelli, D. (2022). Recognizing depression in the elderly: Practical guidance and challenges for clinical management. *Neuropsychiatric Disease and Treatment*, 18, 2867-2880.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9741828",
+   "note": "Accès libre"
+  },
+  {
+   "id": "LIF-C04-R03",
+   "citation": "Chen, S., Ford, T. J., Jones, P. B. & Cardinal, R. N. (2022). Prevalence, progress, and subgroup disparities in pharmacological antidepressant treatment of those who screen positive for depressive symptoms: A repetitive cross-sectional study in 19 European countries. *The Lancet Regional Health - Europe*, 17, 100368.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8969158/",
+   "note": "Accès libre"
+  },
+  {
+   "id": "LIF-C04-R04",
+   "citation": "Ishtiak-Ahmed, K., Liu, X., Christensen, K. S. & Gasse, C. (2022). Treatment indications and potential off-label use of antidepressants among older adults: A population-based descriptive study in Denmark. *International Journal of Geriatric Psychiatry*, 37(12).",
+   "lien": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9828742/",
+   "note": "Accès libre"
+  },
+  {
+   "id": "LIF-C04-R05",
+   "citation": "Coin, A., Devita, M., Bizzotto, M., Bubola, A., Manzato, E., Sergi, G. & Trevisan, C. (2023). The association between cognitive reserve and depressive mood in older inpatients: Gender and age differences. *Experimental Aging Research*, 49(2), 173-182.",
+   "lien": "https://research.unipd.it/handle/11577/3444738",
+   "note": "Résumé en ligne"
+  },
+  {
+   "id": "LIF-C04-R06",
+   "citation": "Tsutsumimoto, K., Makizako, H., Doi, T., Hotta, R., Nakakubo, S., Shimada, H. & Suzuki, T. (2017). Prospective associations between sedentary behaviour and incident depressive symptoms in older people: A 15-month longitudinal cohort study. *International Journal of Geriatric Psychiatry*, 32(2), 193-200.",
+   "lien": "https://searchworks.jioinstitute.edu.in/articles/edb__120747620",
+   "note": "Résumé en ligne (catalogue de bibliothèque)"
+  },
+  {
+   "id": "LIF-C04-R07",
+   "citation": "Covinsky, K. E., Cenzer, I. S., Yaffe, K., O'Brien, S. & Blazer, D. G. (2014). Dysphoria and anhedonia as risk factors for disability or death in older persons: Implications for the assessment of geriatric depression. *The American Journal of Geriatric Psychiatry*, 22(6), 606-613.",
+   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3766414",
+   "note": "Accès libre ; en ligne en 2013, paru en 2014"
+  },
+  {
+   "id": "LIF-C04-R08",
+   "citation": "Jeong, H.-G., Han, C., Park, M. H., Ryu, S.-H., Pae, C.-U., Lee, J. Y., Kim, S. H. & Steffens, D. C. (2014). Influence of the number and severity of somatic symptoms on the severity of depression and suicidality in community-dwelling elders. *Asia-Pacific Psychiatry*, 6(3), 274-283.",
+   "lien": "https://scholars.duke.edu/publication/1032796",
+   "note": "Paru en 2014 ; résumé en ligne"
+  },
+  {
+   "id": "LIF-C04-R09",
+   "citation": "Hegeman, J. M., de Waal, M. W. M., Comijs, H. C., Kok, R. M. & van der Mast, R. C. (2015). Depression in later life: A more somatic presentation? *Journal of Affective Disorders*, 170, 196-202.",
+   "lien": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2860634/view",
+   "note": "Version de la thèse de l'auteure (chapitre 4)"
+  },
+  {
+   "id": "LIF-C04-R10",
+   "citation": "Mitchell, A. J., Rao, S. & Vaze, A. (2010). Do primary care physicians have particular difficulty identifying late-life depression? A meta-analysis stratified by age. *Psychotherapy and Psychosomatics*, 79(5), 285-294.",
+   "lien": "https://karger.com/pps/article/79/5/285/282497/Do-Primary-Care-Physicians-Have-Particular",
+   "note": "Ajoutée : source du 47,3 % ; résumé en ligne"
+  }
+ ],
+ "notions": [
+  {
+   "id": "LIF-C04-N01",
+   "titre": "Santé mentale (OMS)",
+   "definition": "État de bien-être mental qui permet de :\n① faire face aux difficultés\n② développer ses capacités\n③ apprendre et travailler\n④ contribuer à sa communauté",
+   "idee_cle": "Ce n'est pas seulement l'absence de maladie psychiatrique.",
+   "auteurs": [
+    "OMS"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 4"
+   ],
+   "liens": [
+    "LIF-C04-N02"
+   ]
+  },
+  {
+   "id": "LIF-C04-N02",
+   "titre": "Changements bio-psycho-sociaux du vieillissement",
+   "definition": "① Biologiques : sens, os, immunité, maladies\n② Psychologiques : adaptation, résilience\n③ Sociaux : deuils, retraite, rôles, institution",
+   "idee_cle": "Le vieillissement agit sur les trois dimensions, et elles s'influencent entre elles.",
+   "sources": [
+    "Anxiété et dépression dia 5"
+   ],
+   "liens": [
+    "LIF-C04-N01",
+    "LIF-C04-N03"
+   ]
+  },
+  {
+   "id": "LIF-C04-N03",
+   "titre": "Vieillissement normal ou souffrance psychique",
+   "definition": "Souffrance qui apparaît quand les stratégies d'adaptation ne suffisent plus : perte de confiance, désengagement, fonctionnement altéré.",
+   "idee_cle": "Le vieillissement n'explique pas, à lui seul, un changement marqué.",
+   "pieges": [
+    "« C'est normal à son âge » est un piège."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 6"
+   ],
+   "liens": [
+    "LIF-C04-N02",
+    "LIF-C04-N15",
+    "LIF-C04-N29"
+   ]
+  },
+  {
+   "id": "LIF-C04-N04",
+   "titre": "Sous-diagnostic de la dépression",
+   "definition": "Dépression de la personne âgée souvent non repérée, déjà avant le Covid-19.",
+   "idee_cle": "Selon le cours, moins de la moitié des cas sont bien identifiés par les généralistes.",
+   "auteurs": [
+    "Zaninotto et al. (2022)",
+    "Devita et al. (2022)",
+    "Mitchell et al. (2010)"
+   ],
+   "pieges": [
+    "Le Covid-19 a révélé le problème, il ne l'a pas créé."
+   ],
+   "sources": [
+    "Anxiété et dépression dias 7-8"
+   ],
+   "refs": [
+    "LIF-C04-R01",
+    "LIF-C04-R02",
+    "LIF-C04-R10"
+   ],
+   "liens": [
+    "LIF-C04-N05",
+    "LIF-C04-N14"
+   ]
+  },
+  {
+   "id": "LIF-C04-N05",
+   "titre": "Antidépresseurs : sous-recours et indications imprécises",
+   "definition": "① Sous-recours : avec des symptômes dépressifs, moins souvent prescrits à 65 ans et plus qu'à 50-64 ans (15 pays sur 19)\n② Indications imprécises : raison absente ou non précisée",
+   "idee_cle": "Beaucoup de prescriptions ne veut pas dire de bons traitements.",
+   "auteurs": [
+    "Chen et al. (2022)",
+    "Ishtiak-Ahmed et al. (2022)"
+   ],
+   "sources": [
+    "Anxiété et dépression dia 9"
+   ],
+   "refs": [
+    "LIF-C04-R03",
+    "LIF-C04-R04"
+   ],
+   "liens": [
+    "LIF-C04-N04",
+    "LIF-C04-N27"
+   ]
+  },
+  {
+   "id": "LIF-C04-N06",
+   "titre": "Facteurs de risque de la dépression",
+   "definition": "① Antécédents dépressifs\n② Maladies, douleurs, perte d'autonomie\n③ Deuils et transitions\n④ Isolement\n⑤ Troubles cognitifs\n⑥ Sédentarité",
+   "idee_cle": "La vulnérabilité est multifactorielle.",
+   "sources": [
+    "Anxiété et dépression dia 10"
+   ],
+   "refs": [
+    "LIF-C04-R05",
+    "LIF-C04-R06"
+   ],
+   "liens": [
+    "LIF-C04-N07",
+    "LIF-C04-N08"
+   ]
+  },
+  {
+   "id": "LIF-C04-N07",
+   "titre": "Facteurs de protection contre la dépression",
+   "definition": "① Relations significatives\n② Activité physique adaptée\n③ Sentiment d'utilité\n④ Autonomie et décisions\n⑤ Activités porteuses de sens\n⑥ Soutien familial et professionnel",
+   "idee_cle": "Ce sont aussi des pistes pour la prise en charge.",
+   "sources": [
+    "Anxiété et dépression dia 10"
+   ],
+   "refs": [
+    "LIF-C04-R05",
+    "LIF-C04-R06"
+   ],
+   "liens": [
+    "LIF-C04-N06",
+    "LIF-C04-N24"
+   ]
+  },
+  {
+   "id": "LIF-C04-N08",
+   "titre": "Cascade de vulnérabilités",
+   "definition": "① Chute\n② Perte d'autonomie\n③ Retrait\n④ Désengagement et anxiété\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "L'accumulation des pertes peut fragiliser l'équilibre psychique.",
+   "exemple": "Madeleine : chute, fracture, maison de repos, retrait.",
+   "sources": [
+    "Anxiété et dépression dia 11"
+   ],
+   "liens": [
+    "LIF-C04-N06",
+    "LIF-C04-N11"
+   ]
+  },
+  {
+   "id": "LIF-C04-N09",
+   "titre": "Anxiété de la personne âgée",
+   "definition": "① Inquiétudes persistantes\n② Peur de tomber\n③ Hypervigilance corporelle\n④ Signes physiques\n⑤ Évitement\n⑥ Questions répétitives",
+   "idee_cle": "Derrière les demandes répétées, il y a souvent un besoin de réassurance.",
+   "exemple": "Appuyer sans cesse sur la sonnette.",
+   "sources": [
+    "Anxiété et dépression dia 12"
+   ],
+   "liens": [
+    "LIF-C04-N10",
+    "LIF-C04-N28"
+   ]
+  },
+  {
+   "id": "LIF-C04-N10",
+   "titre": "Dépression ou anxiété",
+   "definition": "Dépression : « Plus rien ne changera », perte d'intérêt.\nAnxiété : « Et si quelque chose arrivait ? », peur d'un danger.\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "La même absence de sorties peut venir d'une perte d'envie ou d'une peur.",
+   "pieges": [
+    "Le retrait ne suffit pas à trancher : il faut chercher sa raison."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 13"
+   ],
+   "liens": [
+    "LIF-C04-N09",
+    "LIF-C04-N11",
+    "LIF-C04-N13"
+   ]
+  },
+  {
+   "id": "LIF-C04-N11",
+   "titre": "Cercle anxio-dépressif",
+   "definition": "① Anxiété\n② Évitement\n③ Isolement\n④ Baisse de l'humeur\n⑤ Sentiment d'incapacité, puis anxiété à nouveau\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "Anxiété et dépression s'entretiennent.",
+   "sources": [
+    "Anxiété et dépression dia 14"
+   ],
+   "liens": [
+    "LIF-C04-N08",
+    "LIF-C04-N10"
+   ]
+  },
+  {
+   "id": "LIF-C04-N12",
+   "titre": "Tristesse, deuil et épisode dépressif",
+   "definition": "Tristesse : émotion normale, qui peut fluctuer.\nDeuil : adaptation à une perte, dont la douleur peut revenir par vagues.\nÉpisode dépressif : symptômes persistants, avec retentissement.",
+   "idee_cle": "Le deuil n'est pas une dépression, mais il ne l'exclut pas.",
+   "pieges": [
+    "Deuil et épisode dépressif peuvent coexister."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 17"
+   ],
+   "liens": [
+    "LIF-C04-N13",
+    "LIF-C04-N29"
+   ]
+  },
+  {
+   "id": "LIF-C04-N13",
+   "titre": "Épisode dépressif caractérisé (DSM-5)",
+   "definition": "① Au moins 5 symptômes\n② Pendant 2 semaines\n③ Dont l'humeur dépressive ou l'anhédonie\n④ Avec souffrance ou altération du fonctionnement",
+   "idee_cle": "Un score ou un critère isolé ne fait pas un diagnostic.",
+   "auteurs": [
+    "DSM-5"
+   ],
+   "pieges": [
+    "Un seul des deux symptômes centraux suffit : la tristesse n'est pas obligatoire."
+   ],
+   "sources": [
+    "Anxiété et dépression dias 18-19"
+   ],
+   "liens": [
+    "LIF-C04-N10",
+    "LIF-C04-N12",
+    "LIF-C04-N14"
+   ]
+  },
+  {
+   "id": "LIF-C04-N14",
+   "titre": "Présentation parfois moins typique chez la personne âgée",
+   "definition": "① Dévalorisation\n② Plaintes somatiques\n③ Désengagement\n④ Ralentissement\n⑤ Troubles cognitifs\n⑥ Désir de mort",
+   "idee_cle": "La présentation est parfois centrée sur le corps, d'où un risque de passer à côté.",
+   "auteurs": [
+    "Jeong et al. (2013)",
+    "Hegeman et al. (2015)"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 20, 22"
+   ],
+   "refs": [
+    "LIF-C04-R08",
+    "LIF-C04-R09"
+   ],
+   "liens": [
+    "LIF-C04-N04",
+    "LIF-C04-N13",
+    "LIF-C04-N15",
+    "LIF-C04-N16"
+   ]
+  },
+  {
+   "id": "LIF-C04-N15",
+   "titre": "Changement de comportement",
+   "definition": "Rupture avec le fonctionnement habituel : retrait ou refus inhabituel, irritabilité nouvelle, perte d'initiative et de plaisir.",
+   "idee_cle": "C'est un signal à investiguer.",
+   "auteurs": [
+    "Covinsky et al. (2013)"
+   ],
+   "pieges": [
+    "Un changement brutal impose aussi de chercher une cause médicale aiguë."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 21"
+   ],
+   "refs": [
+    "LIF-C04-R07"
+   ],
+   "liens": [
+    "LIF-C04-N03",
+    "LIF-C04-N14"
+   ]
+  },
+  {
+   "id": "LIF-C04-N16",
+   "titre": "Douleur et humeur",
+   "definition": "Relation bidirectionnelle : la douleur peut fragiliser l'humeur, et la dépression peut amplifier la douleur.",
+   "idee_cle": "La douleur reste réelle, même sans cause médicale suffisante.",
+   "sources": [
+    "Anxiété et dépression dia 23"
+   ],
+   "liens": [
+    "LIF-C04-N14",
+    "LIF-C04-N17"
+   ]
+  },
+  {
+   "id": "LIF-C04-N17",
+   "titre": "Régions cérébrales de la douleur et de l'humeur",
+   "definition": "① Cortex préfrontal : régule les émotions\n② Cortex cingulaire antérieur : évalue la souffrance morale\n③ Amygdale : mémoire et traitement émotionnels",
+   "idee_cle": "Sur l'image du cours, l'amygdale est trop active, et le cortex préfrontal médian pas assez.",
+   "sources": [
+    "Anxiété et dépression dia 24"
+   ],
+   "liens": [
+    "LIF-C04-N16"
+   ]
+  },
+  {
+   "id": "LIF-C04-N18",
+   "titre": "Dépression et cognition",
+   "definition": "① Attention\n② Fonctions exécutives\n③ Mémoire : plaintes, difficultés de récupération possibles",
+   "idee_cle": "Des difficultés peuvent persister après la rémission.",
+   "auteurs": [
+    "Devita et al. (2022)"
+   ],
+   "sources": [
+    "Anxiété et dépression dias 25-26"
+   ],
+   "refs": [
+    "LIF-C04-R02"
+   ],
+   "liens": [
+    "LIF-C04-N19"
+   ]
+  },
+  {
+   "id": "LIF-C04-N19",
+   "titre": "Dépression ou trouble neurocognitif",
+   "definition": "Cinq repères :\n① début\n② plainte cognitive\n③ orientation\n④ indiçage\n⑤ désir de répondre",
+   "idee_cle": "Dépression : début brutal, bonne orientation, indiçage qui peut aider, désir de répondre diminué.",
+   "pieges": [
+    "Aucun repère isolé ne suffit, et les deux troubles peuvent coexister."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 27"
+   ],
+   "liens": [
+    "LIF-C04-N18",
+    "LIF-C04-N20"
+   ]
+  },
+  {
+   "id": "LIF-C04-N20",
+   "titre": "Dépression et démence coexistantes",
+   "definition": "Signes à repérer :\n① irritabilité et nervosité\n② changement brutal dans les activités\n③ comportement non verbal",
+   "idee_cle": "On ne peut pas ne pas communiquer.",
+   "sources": [
+    "Anxiété et dépression dia 28"
+   ],
+   "liens": [
+    "LIF-C04-N19",
+    "LIF-C04-N23"
+   ]
+  },
+  {
+   "id": "LIF-C04-N21",
+   "titre": "Risque suicidaire de la personne âgée",
+   "definition": "À explorer :\n① intention\n② scénario\n③ accès aux moyens\n④ antécédents\n⑤ facteurs de protection",
+   "idee_cle": "On pose des questions directes et respectueuses, sans banaliser.",
+   "pieges": [
+    "Le risque est aussi possible en cas de démence (impulsivité)."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 29"
+   ],
+   "liens": [
+    "LIF-C04-N22"
+   ]
+  },
+  {
+   "id": "LIF-C04-N22",
+   "titre": "Évaluation clinique globale",
+   "definition": "① Histoire\n② Symptômes\n③ Retentissement\n④ Contexte\n⑤ Sécurité\n⑥ Ressources",
+   "idee_cle": "On part de la personne, pas seulement du symptôme.",
+   "sources": [
+    "Anxiété et dépression dia 30"
+   ],
+   "liens": [
+    "LIF-C04-N21",
+    "LIF-C04-N23"
+   ]
+  },
+  {
+   "id": "LIF-C04-N23",
+   "titre": "GDS-15 et échelle de Cornell",
+   "definition": "GDS-15 : 15 questions oui / non, pour les personnes âgées.\nCornell : dépression dans la démence, avec un informant.",
+   "idee_cle": "Dépister n'est pas diagnostiquer.",
+   "pieges": [
+    "Un score positif invite à approfondir, il ne pose pas un diagnostic."
+   ],
+   "sources": [
+    "Anxiété et dépression dias 31-32"
+   ],
+   "liens": [
+    "LIF-C04-N20",
+    "LIF-C04-N22"
+   ]
+  },
+  {
+   "id": "LIF-C04-N24",
+   "titre": "Prise en charge multimodale",
+   "definition": "① Psychothérapies : TCC, restructuration cognitive, résolution de problèmes, travail sur le deuil\n② Interventions psychosociales : liens, activités, autonomie, décisions\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "Elle est individualisée. Les interventions psychosociales sont l'affaire de tous les intervenants.",
+   "sources": [
+    "Anxiété et dépression dia 33"
+   ],
+   "liens": [
+    "LIF-C04-N07",
+    "LIF-C04-N25",
+    "LIF-C04-N26",
+    "LIF-C04-N28"
+   ]
+  },
+  {
+   "id": "LIF-C04-N25",
+   "titre": "Activation comportementale",
+   "definition": "① Comprendre ce qui a du sens\n② Fractionner\n③ Accompagner\n④ Observer\nSchéma : bouton « Voir dans le cours ».",
+   "idee_cle": "On n'attend pas le retour spontané de la motivation pour agir.",
+   "exemple": "Madeleine reprend soin de quelques plantes.",
+   "pieges": [
+    "On n'exige pas un plaisir immédiat."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 34"
+   ],
+   "liens": [
+    "LIF-C04-N24"
+   ]
+  },
+  {
+   "id": "LIF-C04-N26",
+   "titre": "Accompagnement au quotidien",
+   "definition": "① Rythme et mise en action\n② Suivi médical\n③ Alimentation\n④ Activité physique\n⑤ Soins et hygiène",
+   "idee_cle": "Le corps, l'image de soi et le rythme de vie comptent aussi.",
+   "sources": [
+    "Anxiété et dépression dias 35-37, 39-40"
+   ],
+   "liens": [
+    "LIF-C04-N24",
+    "LIF-C04-N27"
+   ]
+  },
+  {
+   "id": "LIF-C04-N27",
+   "titre": "Antidépresseurs en gériatrie : précautions",
+   "definition": "① Vérifier l'indication\n② Examiner les interactions\n③ Surveiller la tolérance\n④ Attention à l'hyponatrémie et aux chutes\n⑤ Réévaluer bénéfices et risques",
+   "idee_cle": "« Start low, go slow », sans sous-doser systématiquement un traitement indiqué.",
+   "pieges": [
+    "Jamais d'arrêt brutal sans avis médical."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 38"
+   ],
+   "liens": [
+    "LIF-C04-N05",
+    "LIF-C04-N26"
+   ]
+  },
+  {
+   "id": "LIF-C04-N28",
+   "titre": "Prise en charge de l'anxiété",
+   "definition": "① Réorienter progressivement vers le positif\n② Couper le cercle vicieux\n③ Restructurer les pensées\n④ Restaurer le contrôle\n⑤ Exposer progressivement",
+   "idee_cle": "Principes proches de la dépression, mais plus spécifiques.",
+   "pieges": [
+    "Éviter la mise en échec : elle renforce l'anxiété."
+   ],
+   "sources": [
+    "Anxiété et dépression dias 41-42"
+   ],
+   "liens": [
+    "LIF-C04-N09",
+    "LIF-C04-N24"
+   ]
+  },
+  {
+   "id": "LIF-C04-N29",
+   "titre": "Cinq pièges cliniques",
+   "definition": "① Banaliser\n② Tout attribuer au vieillissement\n③ Tout attribuer au somatique\n④ Confondre deuil et dépression\n⑤ Se fier au traitement",
+   "idee_cle": "Reconnaître le changement qui mérite une investigation.",
+   "pieges": [
+    "Ne pas chercher non plus une pathologie derrière chaque changement."
+   ],
+   "sources": [
+    "Anxiété et dépression dia 44"
+   ],
+   "liens": [
+    "LIF-C04-N03",
+    "LIF-C04-N12"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "LIF-C04-Q001",
+   "notion": "LIF-C04-N19",
+   "type": "flash",
+   "enonce": "Dépression ou trouble neurocognitif : que montrent, dans la dépression, les cinq repères du cours ?",
+   "reponse": "① Début brutal\n② Plainte transitoire, fluctuante\n③ Bonne orientation dans le temps et l'espace\n④ L'indiçage peut aider\n⑤ Désir de répondre diminué",
+   "explication": "Dans le trouble neurocognitif : début souvent progressif, désorientation marquée, indiçage peu utile, désir de répondre présent.\nAucun repère isolé ne suffit.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dia 27",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q002",
+   "notion": "LIF-C04-N19",
+   "type": "qcm",
+   "enonce": "André, 80 ans, oublie ses rendez-vous depuis trois ans, de plus en plus. Il se perd dans son quartier, et les indices ne l'aident pas. Il cherche volontiers à répondre. Que suggèrent ces repères ?",
+   "choix": [
+    "Une dépression",
+    "Un trouble neurocognitif",
+    "Un deuil avec épisode dépressif",
+    "Un trouble anxieux"
+   ],
+   "bonne": 1,
+   "explication": "Début progressif, désorientation, indiçage inutile et désir de répondre vont dans ce sens.\nDans la dépression, le début est plutôt brutal, l'orientation bonne et le désir de répondre diminué.\nCes repères ne suffisent pas pour un diagnostic.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 27",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q003",
+   "notion": "LIF-C04-N12",
+   "type": "flash",
+   "enonce": "Comment distinguer tristesse, deuil et épisode dépressif ?",
+   "reponse": "Tristesse : émotion normale, qui peut fluctuer.\nDeuil : adaptation à une perte, dont la douleur peut revenir par vagues.\nÉpisode dépressif : ensemble de symptômes persistants, avec retentissement.",
+   "explication": "La tristesse peut coexister avec des moments de plaisir.\nLe deuil n'exclut pas un épisode dépressif.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 17",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q004",
+   "notion": "LIF-C04-N12",
+   "type": "qcm",
+   "enonce": "Rosa a perdu son mari il y a quatre mois. Elle pleure devant ses photos, puis rit en racontant un souvenir. Elle continue à voir ses amies. Qu'est-ce que cela évoque d'abord ?",
+   "choix": [
+    "Un deuil",
+    "Un épisode dépressif",
+    "Un trouble neurocognitif"
+   ],
+   "bonne": 0,
+   "explication": "Sa douleur revient face aux rappels du défunt, et elle garde ses activités.\nUn épisode dépressif serait persistant, avec un retentissement significatif.\nIl reste possible : le deuil ne l'exclut pas.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 17",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q005",
+   "notion": "LIF-C04-N13",
+   "type": "flash",
+   "enonce": "Selon le DSM-5, quels sont les deux symptômes centraux de l'épisode dépressif caractérisé, et combien en faut-il ?",
+   "reponse": "L'humeur dépressive et l'anhédonie (perte d'intérêt ou de plaisir).\nAu moins un des deux doit être présent.",
+   "explication": "Une personne âgée peut donc être déprimée sans se dire triste.",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dia 18",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q006",
+   "notion": "LIF-C04-N13",
+   "type": "qcm",
+   "enonce": "Paul, 77 ans, n'a plus de plaisir à rien, mais il dit ne pas être triste. Peut-il s'agir d'un épisode dépressif caractérisé (DSM-5) ?",
+   "choix": [
+    "Non, car l'humeur dépressive est obligatoire dans tous les cas",
+    "Non, car la perte de plaisir est normale à cet âge",
+    "Oui, la perte de plaisir suffit à elle seule pour le diagnostic",
+    "Oui, si au moins cinq symptômes durent deux semaines, avec retentissement",
+    "Oui, mais seulement si un proche confirme sa tristesse"
+   ],
+   "bonne": 3,
+   "explication": "L'anhédonie est l'un des deux symptômes centraux, et un seul des deux suffit.\nIl faut encore atteindre cinq symptômes, sur une même période de deux semaines, avec souffrance ou altération du fonctionnement.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dias 18-19",
+   "refs": [
+    "LIF-C04-R07"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q007",
+   "notion": "LIF-C04-N10",
+   "type": "flash",
+   "enonce": "Quelle phrase résume la dépression, et quelle phrase résume l'anxiété ?",
+   "reponse": "Dépression : « Plus rien ne changera. »\nAnxiété : « Et si quelque chose arrivait ? »",
+   "explication": "La dépression porte une vision négative de soi et de l'avenir.\nL'anxiété anticipe un danger.",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dia 13",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q008",
+   "notion": "LIF-C04-N10",
+   "type": "qcm",
+   "enonce": "Lucien refuse les sorties en groupe. Il aimerait y aller, mais il craint un accident d'incontinence. Que traduit surtout son refus ?",
+   "choix": [
+    "Un désengagement par perte d'intérêt",
+    "Un évitement par peur",
+    "Un ralentissement dépressif",
+    "Une désorientation dans l'espace"
+   ],
+   "bonne": 1,
+   "explication": "Son envie est intacte : c'est la peur qui l'arrête, donc plutôt l'anxiété.\nDans la dépression, il se désengagerait par perte d'intérêt ou d'énergie.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dias 12-13",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q009",
+   "notion": "LIF-C04-N11",
+   "type": "flash",
+   "enonce": "Quelles sont les cinq étapes du cercle anxio-dépressif ?",
+   "reponse": "① Anxiété\n② Évitement des activités\n③ Isolement\n④ Baisse de l'humeur\n⑤ Sentiment d'incapacité, dévalorisation",
+   "explication": "Le sentiment d'incapacité relance l'anxiété : les deux troubles s'entretiennent.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 14",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q010",
+   "notion": "LIF-C04-N08",
+   "type": "flash",
+   "enonce": "Dans la cascade de vulnérabilités du cours, que peut-il se passer après une chute ?",
+   "reponse": "① Perte d'autonomie\n② Retrait\n③ Désengagement et anxiété",
+   "explication": "L'accumulation des pertes et des contraintes peut fragiliser l'équilibre psychique.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 11",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q011",
+   "notion": "LIF-C04-N14",
+   "type": "flash",
+   "enonce": "Quelles sont les six manifestations de la dépression chez la personne âgée, selon le cours ?",
+   "reponse": "① Dévalorisation\n② Plaintes somatiques\n③ Désengagement\n④ Ralentissement\n⑤ Troubles cognitifs\n⑥ Désir de mort",
+   "explication": "Elles sont parfois moins typiques : l'humeur dépressive peut être peu verbalisée.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dias 20, 22",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q012",
+   "notion": "LIF-C04-N14",
+   "type": "qcm",
+   "enonce": "La dépression de la personne âgée risque d'être moins bien reconnue. Quelle raison n'est pas citée au cours ?",
+   "choix": [
+    "Les symptômes sont attribués au vieillissement",
+    "La présentation est centrée sur le corps",
+    "L'humeur dépressive est peu verbalisée",
+    "Les maladies et les traitements sont nombreux",
+    "Les symptômes disparaissent sans traitement"
+   ],
+   "bonne": 4,
+   "explication": "Le cours ne le dit pas.\nIl cite quatre raisons : attribution au vieillissement, présentation somatique, humeur peu verbalisée, maladies et traitements multiples.",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dia 22",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q013",
+   "notion": "LIF-C04-N15",
+   "type": "qcm",
+   "enonce": "Une résidente change brutalement de comportement en deux jours. Que faut-il chercher aussi, selon le cours ?",
+   "choix": [
+    "Une cause médicale aiguë, un delirium, une douleur ou un effet médicamenteux",
+    "Un trait de personnalité ancien, que l'entrée en institution aurait révélé au grand jour",
+    "Un effet normal du vieillissement, qui se stabilisera en quelques semaines",
+    "Un conflit familial ancien, à traiter en priorité avec les enfants"
+   ],
+   "bonne": 0,
+   "explication": "Un changement brutal impose une recherche médicale, sans oublier la dépression.\nL'attribuer au vieillissement est l'un des cinq pièges.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dias 21, 44",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q014",
+   "notion": "LIF-C04-N16",
+   "type": "flash",
+   "enonce": "Comment la douleur et l'humeur s'influencent-elles ?",
+   "reponse": "Dans les deux sens.\nLa douleur peut fragiliser l'humeur : sommeil, activités, autonomie.\nLa dépression peut amplifier la douleur : plus d'attention aux sensations, moins de ressources.",
+   "explication": "La douleur reste réelle, même sans cause médicale suffisante.\nOn poursuit toujours l'évaluation somatique.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 23",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q015",
+   "notion": "LIF-C04-N18",
+   "type": "flash",
+   "enonce": "Quelles sont les trois fonctions cognitives qui peuvent être touchées dans la dépression ?",
+   "reponse": "① Attention\n② Fonctions exécutives\n③ Mémoire",
+   "explication": "Pour la mémoire : plaintes et difficultés de récupération possibles.\nDes difficultés peuvent persister après la rémission.",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dia 26",
+   "refs": [
+    "LIF-C04-R02"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q016",
+   "notion": "LIF-C04-N20",
+   "type": "qcm",
+   "enonce": "Quand une dépression et une démence coexistent, à quoi faut-il être attentif, selon le cours ?",
+   "choix": [
+    "Au récit que la personne fait de sa tristesse",
+    "Au score obtenu à un seul test de mémoire",
+    "À l'irritabilité et au comportement non verbal",
+    "À la disparition progressive de toute plainte physique"
+   ],
+   "bonne": 2,
+   "explication": "Le cours cite l'irritabilité, la nervosité et un changement brutal dans les activités.\n« On ne peut pas ne pas communiquer » : le comportement parle, même quand les mots manquent.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dia 28",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q017",
+   "notion": "LIF-C04-N21",
+   "type": "flash",
+   "enonce": "Face à des idées suicidaires, quels sont les cinq éléments à explorer ?",
+   "reponse": "① Intention\n② Scénario\n③ Accès aux moyens\n④ Antécédents\n⑤ Facteurs de protection",
+   "explication": "Les questions sont directes et respectueuses.\nEn cas de risque immédiat, on ne laisse pas la personne seule et on organise une évaluation urgente.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dia 29",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q018",
+   "notion": "LIF-C04-N21",
+   "type": "qcm",
+   "enonce": "Une résidente dit : « Je ne suis plus qu'un poids, vivement que ça s'arrête. » Que faire, selon le cours ?",
+   "choix": [
+    "La rassurer et changer de sujet, pour ne pas renforcer ses idées",
+    "Lui demander directement si elle pense à mettre fin à ses jours",
+    "Attendre qu'elle en reparle, car ces paroles sont fréquentes à cet âge",
+    "Écarter le risque si elle présente une démence"
+   ],
+   "bonne": 1,
+   "explication": "Se sentir un poids est un signal d'alerte.\nOn pose une question directe et respectueuse, sans banaliser.\nEn cas de démence, le risque est aussi possible (impulsivité).",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dia 29",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q019",
+   "notion": "LIF-C04-N23",
+   "type": "flash",
+   "enonce": "GDS-15 ou échelle de Cornell : à qui s'adresse chaque outil, et qui répond ?",
+   "reponse": "GDS-15 : pour les personnes âgées, qui répondent elles-mêmes.\nCornell : pour la dépression dans la démence, avec la personne et un informant.",
+   "explication": "Ce sont des outils de dépistage : un score positif invite à approfondir, sans poser un diagnostic.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dias 31-32",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q020",
+   "notion": "LIF-C04-N23",
+   "type": "qcm",
+   "enonce": "Quel outil choisir pour repérer une dépression chez une personne atteinte de démence ?",
+   "choix": [
+    "La GDS-15",
+    "L'échelle de Cornell"
+   ],
+   "bonne": 1,
+   "explication": "L'échelle de Cornell combine les informations de la personne et d'un informant.\nLa GDS-15 repose sur les seules réponses de la personne.",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dias 31-32",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q021",
+   "notion": "LIF-C04-N25",
+   "type": "flash",
+   "enonce": "Quelles sont les quatre étapes de l'activation comportementale ?",
+   "reponse": "① Comprendre ce qui a du sens\n② Fractionner en une activité petite et réaliste\n③ Accompagner : lever les obstacles\n④ Observer, sans exiger un plaisir immédiat",
+   "explication": "Principe : ne pas attendre le retour spontané de la motivation pour proposer une action.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 34",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q022",
+   "notion": "LIF-C04-N27",
+   "type": "qcm",
+   "enonce": "À propos des antidépresseurs en gériatrie, quelle réponse est juste ?",
+   "choix": [
+    "Il faut surveiller l'hyponatrémie et le risque de chute",
+    "Il ne faut pas les arrêter brutalement sans avis médical",
+    "« Start low, go slow » ne veut pas dire sous-doser systématiquement",
+    "Toutes ces réponses sont correctes",
+    "Aucune de ces réponses n'est correcte"
+   ],
+   "bonne": 3,
+   "fin_fixe": 2,
+   "explication": "Les trois premières sont des précautions du cours.\nOn vérifie aussi l'indication et les interactions, et on réévalue régulièrement bénéfices et risques.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 38",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q023",
+   "notion": "LIF-C04-N28",
+   "type": "flash",
+   "enonce": "Quels sont les cinq principes de la prise en charge de l'anxiété chez la personne âgée ?",
+   "reponse": "① Réorienter progressivement vers des perspectives positives\n② Couper le cercle vicieux\n③ Restructurer les pensées\n④ Restaurer le sentiment de contrôle\n⑤ Exposer de façon adaptée",
+   "explication": "L'exposition est progressive, avec de petites réussites : la mise en échec renforce l'anxiété.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dias 41-42",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q024",
+   "notion": "LIF-C04-N29",
+   "type": "flash",
+   "enonce": "Quels sont les cinq pièges cliniques à éviter ?",
+   "reponse": "① Banaliser\n② Tout attribuer au vieillissement\n③ Tout attribuer au somatique\n④ Confondre deuil et dépression\n⑤ Se fier au traitement",
+   "explication": "Une prescription ne vaut ni diagnostic, ni suivi.\nÀ l'inverse, on ne cherche pas une pathologie derrière chaque changement.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 44",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q025",
+   "notion": "LIF-C04-N06",
+   "type": "flash",
+   "enonce": "Quels sont les six facteurs de risque de dépression cités au cours ?",
+   "reponse": "① Antécédents dépressifs\n② Maladies, douleurs, perte d'autonomie\n③ Deuils et transitions de vie\n④ Isolement, soutien fragile\n⑤ Troubles cognitifs\n⑥ Sédentarité",
+   "explication": "La vulnérabilité est multifactorielle.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dia 10",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q026",
+   "notion": "LIF-C04-N07",
+   "type": "qcm",
+   "enonce": "Laquelle de ces propositions n'est pas un facteur de protection cité au cours ?",
+   "choix": [
+    "Participer aux décisions",
+    "Faire une activité physique adaptée",
+    "Éviter les activités qui fatiguent",
+    "Avoir des activités porteuses de sens",
+    "Se sentir utile et compétent",
+    "Avoir des relations sociales significatives"
+   ],
+   "bonne": 2,
+   "explication": "Éviter ses activités mène plutôt à l'isolement, et la sédentarité est un facteur de risque.\nLes cinq autres sont des facteurs de protection.",
+   "difficulte": 1,
+   "source": "Anxiété et dépression dia 10",
+   "refs": [
+    "LIF-C04-R06"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q027",
+   "notion": "LIF-C04-N05",
+   "type": "qcm",
+   "enonce": "Que montrent les études citées au cours sur les antidépresseurs chez les personnes âgées ?",
+   "choix": [
+    "Un excès de prescriptions dans tous les pays étudiés",
+    "Des prescriptions presque toujours bien justifiées",
+    "À la fois un sous-recours et des indications imprécises",
+    "Une hausse des prescriptions, qui garantit de meilleurs soins"
+   ],
+   "bonne": 2,
+   "explication": "Dans 15 pays sur 19, avec des symptômes dépressifs, les 65 ans et plus en reçoivent moins souvent que les 50-64 ans.\nAu Danemark, 28 % des prescriptions ont une indication absente ou non précisée.\nLe volume ne garantit pas la qualité.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dia 9",
+   "refs": [
+    "LIF-C04-R03",
+    "LIF-C04-R04"
+   ],
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q028",
+   "notion": "LIF-C04-N24",
+   "type": "flash",
+   "enonce": "Sur quels deux volets repose la prise en charge multimodale ? (avec un exemple pour chacun)",
+   "reponse": "Psychothérapies : TCC, résolution de problèmes, travail sur le deuil.\nInterventions psychosociales : liens sociaux, activités porteuses de sens, autonomie.",
+   "explication": "Le choix dépend de la sévérité, des préférences, des comorbidités, des ressources et de l'accessibilité.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dia 33",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q029",
+   "notion": "LIF-C04-N19",
+   "type": "ouverte",
+   "enonce": "Une personne de 78 ans se plaint de sa mémoire. Comment distinguer une dépression d'un trouble neurocognitif, et avec quelles précautions ?",
+   "reponse_modele": "La dépression peut toucher l'attention, les fonctions exécutives et la mémoire.\nElle peut donc ressembler à un trouble neurocognitif.\nLe cours donne cinq repères.\n\n① Le début.\nIl est plutôt brutal dans la dépression, souvent progressif dans le trouble neurocognitif.\n\n② La plainte.\nElle est transitoire et fluctuante dans la dépression.\nElle varie dans le trouble neurocognitif, comme la conscience des difficultés.\n\n③ L'orientation.\nElle est bonne dans la dépression, très perturbée dans le trouble neurocognitif.\n\n④ L'indiçage.\nUn indice peut aider la personne déprimée.\nIl aide peu ou pas dans le trouble neurocognitif.\n\n⑤ Le désir de répondre.\nIl est diminué dans la dépression, présent dans le trouble neurocognitif.\n\nPrécautions.\nAucun repère isolé ne suffit, et les deux troubles peuvent coexister.\nL'évaluation se fait dans le temps.\nSi la personne a une démence, on observe l'irritabilité et le non-verbal, et on peut utiliser l'échelle de Cornell.",
+   "criteres": [
+    {
+     "texte": "Compare le début et l'évolution",
+     "points": 2
+    },
+    {
+     "texte": "Compare l'orientation",
+     "points": 2
+    },
+    {
+     "texte": "Compare l'effet de l'indiçage",
+     "points": 2
+    },
+    {
+     "texte": "Compare le désir de répondre ou la plainte",
+     "points": 1
+    },
+    {
+     "texte": "Précise qu'aucun repère isolé ne suffit et que les deux peuvent coexister",
+     "points": 3
+    }
+   ],
+   "longueur": "12 à 15 lignes",
+   "explication": "Le tableau du cours donne la structure.\nLa nuance finale compte autant que les repères.",
+   "difficulte": 3,
+   "source": "Anxiété et dépression dias 26-28, 32",
+   "origine": "generee"
+  },
+  {
+   "id": "LIF-C04-Q030",
+   "notion": "LIF-C04-N14",
+   "type": "ouverte",
+   "enonce": "Pourquoi la dépression de la personne âgée risque-t-elle de passer inaperçue, et comment l'évaluer correctement ?",
+   "reponse_modele": "① Une présentation parfois moins typique.\nLa personne peut se plaindre surtout de son corps : douleurs, troubles digestifs, fatigue.\nOn voit aussi une dévalorisation, un désengagement, un ralentissement, des troubles cognitifs ou un désir de mort.\n\n② Un risque de moindre reconnaissance.\nLes symptômes sont attribués au vieillissement, l'humeur est peu verbalisée, et les maladies et traitements sont nombreux.\n\n③ Des pièges cliniques.\nOn banalise (« c'est normal à son âge »), on attribue tout au somatique, on confond deuil et dépression, ou on se fie à une prescription.\n\n④ Une évaluation qui part de la personne.\nOn cherche une rupture avec le fonctionnement habituel.\nOn vérifie les critères du DSM-5 : au moins cinq symptômes pendant deux semaines, dont l'humeur dépressive ou l'anhédonie, avec retentissement.\nOn utilise un outil de dépistage : GDS-15, ou Cornell en cas de démence.\nUn score positif ne suffit pas pour un diagnostic.\n\n⑤ La sécurité.\nTout discours de mort est exploré par des questions directes : intention, scénario, accès aux moyens, antécédents, facteurs de protection.",
+   "criteres": [
+    {
+     "texte": "Décrit la présentation parfois moins typique, dont les plaintes somatiques",
+     "points": 2
+    },
+    {
+     "texte": "Explique pourquoi la dépression risque d'être moins reconnue",
+     "points": 2
+    },
+    {
+     "texte": "Cite des pièges cliniques",
+     "points": 2
+    },
+    {
+     "texte": "Décrit l'évaluation : critères et outils de dépistage",
+     "points": 2
+    },
+    {
+     "texte": "Explore le risque suicidaire par des questions directes",
+     "points": 2
+    }
+   ],
+   "longueur": "15 lignes environ",
+   "explication": "Un exemple aide : une résidente qui se retire, devient irritable et se dit un poids.",
+   "difficulte": 2,
+   "source": "Anxiété et dépression dias 18-22, 29-32, 44",
+   "origine": "generee"
+  }
+ ]
+}
