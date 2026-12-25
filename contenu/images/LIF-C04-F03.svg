@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 362" width="560" height="362" role="img" aria-label="Activation comportementale en quatre étapes">
+<title>Activation comportementale en quatre étapes</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="362" fill="#FFFFFF"/>
+<rect x="80" y="12" width="400" height="60" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="37" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Comprendre</text>
+<text x="280" y="60" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ce qui a du sens pour la personne</text>
+<path d="M280,74 L280,100" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<rect x="80" y="104" width="400" height="60" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="129" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Fractionner</text>
+<text x="280" y="152" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">une activité petite et réaliste</text>
+<path d="M280,166 L280,192" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<rect x="80" y="196" width="400" height="60" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="221" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Accompagner</text>
+<text x="280" y="244" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">lever les obstacles, soutenir l'initiative</text>
+<path d="M280,258 L280,284" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<rect x="80" y="288" width="400" height="60" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="313" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4. Observer</text>
+<text x="280" y="336" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">évaluer, sans exiger un plaisir immédiat</text>
+</svg>

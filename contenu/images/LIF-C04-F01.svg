@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 410" width="560" height="410" role="img" aria-label="Cascade de vulnérabilités : de la chute au désengagement et à l&#x27;anxiété">
+<title>Cascade de vulnérabilités : de la chute au désengagement et à l&#x27;anxiété</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="410" fill="#FFFFFF"/>
+<rect x="130" y="14" width="300" height="64" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="41" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chute</text>
+<text x="280" y="64" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">douleur, hospitalisation</text>
+<path d="M280,80 L280,108" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<rect x="130" y="112" width="300" height="64" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="139" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Perte d'autonomie</text>
+<text x="280" y="162" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dépendance accrue</text>
+<path d="M280,178 L280,206" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<rect x="130" y="210" width="300" height="64" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="237" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Retrait</text>
+<text x="280" y="260" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">moins de sorties et de contacts</text>
+<path d="M230,276 L160,318" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M330,276 L400,318" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<rect x="20" y="322" width="250" height="72" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="145" y="350" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Désengagement</text>
+<text x="145" y="374" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">moins de plaisir et de projets</text>
+<rect x="290" y="322" width="250" height="72" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="415" y="364" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété</text>
+</svg>
