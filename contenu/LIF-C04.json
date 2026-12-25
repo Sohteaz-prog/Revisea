@@ -8,7 +8,7 @@
   "dernier_id": {
     "notion": 29,
     "question": 30,
-    "reference": 10
+    "reference": 11
   },
   "cours": [
     {
@@ -149,7 +149,7 @@
     },
     {
       "titre": "12. Douleur et humeur",
-      "texte": "La relation va **dans les deux sens**.\n\n**La douleur peut fragiliser l'humeur** :\n\n1. sommeil perturbé ;\n2. activités limitées ;\n3. perte d'autonomie ;\n4. retrait social ;\n5. anticipation anxieuse et sentiment d'impuissance.\n\n**La dépression peut amplifier la douleur** :\n\n1. plus d'**attention** portée aux sensations ;\n2. moins de **ressources** pour s'adapter ;\n3. sommeil et énergie altérés ;\n4. souffrance et douleur peuvent s'entretenir.\n\n**Ce qu'il faut en retenir** : la douleur reste **réelle**, même sans cause médicale suffisante. On poursuit **toujours** l'évaluation somatique.\n\n#### Quel lien dans le cerveau ?\n\n| Région et rôle | Sur l'image du cours |\n|---|---|\n| **Cortex préfrontal** : régulation émotionnelle. Lien avec la **substance grise périaqueducale**, qui filtre les messages nerveux | Partie médiane : volume réduit, moins active |\n| **Cortex cingulaire antérieur** : évalue la souffrance morale, à partir du signal de l'**insula** (capteur des sensations internes) | Volume réduit, moins actif |\n| **Amygdale** : mémoire et traitement émotionnels, avec l'hippocampe | **Trop active** |\n| **Hippocampe** : en lien avec l'amygdale | Volume réduit |\n\nL'image montre aussi une flèche **barrée** du cortex préfrontal vers l'amygdale. Elle n'a pas de légende.\n\n> **Cours oral (podcast, 44:29)** : dans la dépression, le cortex préfrontal **calme moins** les émotions négatives. La substance grise périaqueducale **filtre moins** les messages nerveux : même une sensation **non douloureuse** peut passer et être interprétée. Le cortex cingulaire juge la sensation désagréable **avant même** le signal de l'insula. L'amygdale réactive les souvenirs négatifs **en boucle**.",
+      "texte": "La relation va **dans les deux sens**.\n\n**La douleur peut fragiliser l'humeur** :\n\n1. sommeil perturbé ;\n2. activités limitées ;\n3. perte d'autonomie ;\n4. retrait social ;\n5. anticipation anxieuse et sentiment d'impuissance.\n\n**La dépression peut amplifier la douleur** :\n\n1. plus d'**attention** portée aux sensations ;\n2. moins de **ressources** pour s'adapter ;\n3. sommeil et énergie altérés ;\n4. souffrance et douleur peuvent s'entretenir.\n\n**Ce qu'il faut en retenir** : la douleur reste **réelle**, même sans cause médicale suffisante. On poursuit **toujours** l'évaluation somatique.\n\n#### Quel lien dans le cerveau ?\n\n| Région et rôle | Sur l'image du cours |\n|---|---|\n| **Cortex préfrontal** : régulation émotionnelle. Lien avec la **substance grise périaqueducale**, qui filtre les messages nerveux | Partie médiane : volume réduit, moins active |\n| **Cortex cingulaire antérieur** : évalue la souffrance morale, à partir du signal de l'**insula** (capteur des sensations internes) | Volume réduit, moins actif |\n| **Amygdale** : mémoire et traitement émotionnels, avec l'hippocampe | **Trop active** |\n| **Hippocampe** : en lien avec l'amygdale | Volume réduit |\n\nL'image montre aussi une flèche **barrée** du cortex préfrontal vers l'amygdale. Elle n'a pas de légende.\n\n> **Cours oral (podcast, 44:29)** : dans la dépression, le cortex préfrontal **calme moins** les émotions négatives. La substance grise périaqueducale **filtre moins** les messages nerveux : même une sensation **non douloureuse** peut passer et être interprétée. Le cortex cingulaire juge la sensation désagréable **avant même** le signal de l'insula. L'amygdale réactive les souvenirs négatifs **en boucle**.\n\n> **Complément (Strigo et al., 2008)** : chez de jeunes adultes déprimés, les zones qui freinent la douleur sont **moins actives**, et l'amygdale l'est **davantage**. L'étude ne porte pas sur des personnes âgées. Elle ne teste ni l'ordre entre l'insula et le cingulaire, ni les souvenirs négatifs.",
       "notions": [
         "LIF-C04-N16",
         "LIF-C04-N17"
@@ -157,6 +157,9 @@
       "sources": [
         "Anxiété et dépression dias 23-24",
         "Cours oral du 4 décembre 2026 (podcast)"
+      ],
+      "refs": [
+        "LIF-C04-R11"
       ]
     },
     {
@@ -316,6 +319,12 @@
       "citation": "Mitchell, A. J., Rao, S. & Vaze, A. (2010). Do primary care physicians have particular difficulty identifying late-life depression? A meta-analysis stratified by age. *Psychotherapy and Psychosomatics*, 79(5), 285-294.",
       "lien": "https://karger.com/pps/article/79/5/285/282497/Do-Primary-Care-Physicians-Have-Particular",
       "note": "Ajoutée : source du 47,3 % ; résumé en ligne"
+    },
+    {
+      "id": "LIF-C04-R11",
+      "citation": "Strigo, I. A., Simmons, A. N., Matthews, S. C., Craig, A. D. & Paulus, M. P. (2008). Association of major depressive disorder with altered functional brain response during anticipation and processing of heat pain. *Archives of General Psychiatry*, 65(11), 1275-1284.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2702160",
+      "note": "Accès libre ; complément : non cité au cours"
     }
   ],
   "notions": [
