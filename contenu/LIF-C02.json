@@ -1,1228 +1,1233 @@
 {
- "format": 1,
- "approche": "LIF",
- "chapitre": "LIF-C02",
- "ordre": 2,
- "titre": "Douleur",
- "mise_a_jour": "2026-12-24",
- "dernier_id": {
-  "notion": 23,
-  "question": 32,
-  "reference": 15
- },
- "cours": [
-  {
-   "titre": "1. Définir la douleur",
-   "texte": "Ce module est donné par Céline Stassart (chargée de cours, ULiège).\n\n**Sujet déjà tombé (août 2026) : la définition.**\n\n**Douleur** : une expérience **sensorielle ou émotionnelle déplaisante**, associée à une **lésion réelle ou potentielle** (IASP, 2020).\n\n#### Un cas célèbre (Fisher et al., 1995)\n\nUn ouvrier du bâtiment tombe. Un clou transperce sa chaussure de part en part. Sa douleur est telle qu'on l'emmène en urgence à l'hôpital pour retirer le clou. Les chirurgiens découpent la chaussure : le clou est passé **entre deux orteils**, sans aucune lésion.\n\n**Ce qu'il faut en retenir** : on peut avoir **très mal sans lésion**. Une lésion seulement **potentielle**, ou crue réelle, suffit.\n\n> **Écart avec la source (Raja et al., 2020, pour l'IASP)** : le texte anglais dit « sensorielle **et** émotionnelle », là où la dia dit « ou ». Depuis 2020, il ajoute aussi que l'expérience peut simplement **ressembler** à celle d'une lésion.",
-   "notions": [
-    "LIF-C02-N01"
-   ],
-   "sources": [
-    "Douleur dias 1-2"
-   ],
-   "refs": [
-    "LIF-C02-R01",
-    "LIF-C02-R02"
-   ]
-  },
-  {
-   "titre": "2. Douleur aiguë et douleur chronique",
-   "texte": "| | **Douleur aiguë** | **Douleur chronique** |\n|---|---|---|\n| **Définition** | – | Douleur qui **persiste au-delà de la durée attendue** par rapport à la cause |\n| **Expression** | Se reconnaît **facilement** : pleurs, cris, agitation chez l'enfant | Souvent différente, **moins marquée** |\n| **Attention à** | Peut être confondue avec la **peur** chez l'enfant | Évaluer aussi le **retentissement** sur la vie quotidienne : activités, école, vie sociale |\n\n**Piège** : un enfant qui montre peu sa douleur peut quand même souffrir. Dans la douleur chronique, on évalue le retentissement **en plus** de l'intensité et des signes habituels.\n\n> **Complément (synthèse Mammano 2026-27)** : la douleur aiguë est une douleur immédiate, lors d'un choc ou d'une lésion.",
-   "notions": [
-    "LIF-C02-N02"
-   ],
-   "sources": [
-    "Douleur dias 3-4"
-   ],
-   "refs": [
-    "LIF-C02-R10"
-   ]
-  },
-  {
-   "titre": "3. Impacts de la douleur",
-   "texte": "#### Sur la vie quotidienne\n\nLa douleur a un impact important sur la **qualité de vie** et le **bien-être affectif**. Elle limite l'**autonomie** dans les activités quotidiennes. Toutes les sphères sont touchées : familiale, sociale, scolaire, professionnelle.\n\n#### Douleur et psychopathologie : un lien dans les deux sens\n\n- La douleur a des **répercussions** importantes sur la psychopathologie.\n- La psychopathologie influence la **perception** et la **gestion** de la douleur.\n\n**Exemples** :\n\n- arthrite et dépression ou anxiété ;\n- migraine chronique et anxiété ;\n- douleurs neuropathiques et dépression ou anxiété ;\n- lombalgie chronique ;\n- fibromyalgie ;\n- douleurs abdominales (maladie de Crohn, maladie cœliaque).\n\n#### Les chiffres (Aaron et al., 2025)\n\nRevue systématique de plus de **347 000 adultes** en douleur chronique (études de 2013 à 2023) :\n\n| Trouble | Part des patients |\n|---|---|\n| Dépression | **39 %** |\n| Anxiété | **40 %** |\n| Dépression majeure diagnostiquée | 36,7 % |\n| Trouble anxieux généralisé diagnostiqué | 16,7 % |\n\n**Ce qu'il faut en retenir** : environ **quatre adultes sur dix** en douleur chronique ont des symptômes dépressifs, et autant des symptômes anxieux.\n\n> **Complément (Aaron et al., 2025)** : les taux les plus hauts concernent la **fibromyalgie** (54 % et 55,5 %). Les maux de tête chroniques sont **exclus** de l'étude. Elle ne dit pas lequel, de la douleur ou du trouble, vient en premier.\n\n#### En oncologie : trois sources de douleur\n\n1. Les **gestes de soins** : prise de sang, injections, myélogrammes, biopsies.\n2. Les **traitements** : chirurgie, chimiothérapie, radiothérapie.\n3. Le **cancer lui-même** : infiltration de la tumeur dans les tissus ou les organes.",
-   "notions": [
-    "LIF-C02-N03",
-    "LIF-C02-N04",
-    "LIF-C02-N05"
-   ],
-   "sources": [
-    "Douleur dias 5-8"
-   ],
-   "refs": [
-    "LIF-C02-R03"
-   ]
-  },
-  {
-   "titre": "4. Modèle biomédical et sa critique",
-   "texte": "**George L. Engel**, professeur de psychiatrie et de médecine à l'Université de Rochester, est le premier, en **1977**, à critiquer vivement le **modèle biomédical** de la maladie.\n\nIl lui reproche deux choses :\n\n1. **Le corps vu comme une machine** : la maladie serait un simple dysfonctionnement de cette machine.\n2. **Des symptômes jugés secondaires** : la douleur, les troubles du sommeil ou la dépression disparaîtraient dès que la maladie est guérie.",
-   "notions": [
-    "LIF-C02-N06"
-   ],
-   "sources": [
-    "Douleur dia 9"
-   ],
-   "refs": [
-    "LIF-C02-R04"
-   ]
-  },
-  {
-   "titre": "5. Modèle biopsychosocial",
-   "texte": "Il se développe quand le monde médical constate qu'il ne peut pas résoudre certains problèmes cruciaux.\n\n**Idée centrale** : les facteurs **biologiques**, **psychologiques** et **sociaux** participent **simultanément** au maintien de la santé ou au développement de la maladie.\n\n![Modèle biopsychosocial : la santé au croisement des trois types de facteurs. Image de la dia 10.](images/LIF-C02-F01.jpg)\n\n| Facteurs | Contenu |\n|---|---|\n| **Biologiques** | Santé physique, prédispositions génétiques, effet de la médication, système immunitaire, réponse physiologique au stress |\n| **Psychologiques** | Santé mentale, estime de soi, émotions, croyances, perceptions, mémoire, gestion du stress, comportements |\n| **Sociaux** | Proches, famille, travail, traditions culturelles, statut socio-économique, relations personnelles |\n\nIl est **à la fois** :\n\n- un **modèle théorique** : un ensemble cohérent et articulé d'hypothèses qui expliquent la santé et la maladie ;\n- un **outil clinique** : un ensemble de moyens diagnostiques et thérapeutiques directement applicables.\n\n#### Deux ingrédients d'une pratique biopsychosociale\n\n**Premier ingrédient : élargir les perspectives**, dans l'évaluation et dans l'intervention.\n\n- On évalue les attitudes, croyances, attentes, comportements, facteurs émotionnels et relationnels, et le contexte social et culturel. On intervient sur ces facteurs.\n- Les trois dimensions sont abordées **en même temps**. On n'envoie plus le patient « chez le psy » après l'échec d'une intervention somatique.\n- Le travail est **interdisciplinaire**.\n\n**Second ingrédient : la participation active** du patient et de ses proches.\n\n- La simple « prescription » ne suffit pas.\n- On discute les écarts entre l'idée que le patient se fait de sa maladie (représentation **profane**) et la représentation **scientifique**.\n- L'**éducation** et l'**information** sont mises en avant.\n\nLa **relation thérapeutique** en est profondément modifiée.\n\n#### Le modèle le plus abouti, mais mal compris et mal utilisé\n\n**Piège** : « psychologique » désigne surtout des processus cognitifs, émotionnels et comportementaux **normaux**, et non des aspects **psychopathologiques**.\n\nChacun a pu le constater :\n\n- ce qui nous touche émotionnellement a des répercussions **physiques** (par exemple, les symptômes d'anxiété) ;\n- personne ne vit avec une maladie chronique sans **ajustements émotionnels**.",
-   "notions": [
-    "LIF-C02-N07",
-    "LIF-C02-N08"
-   ],
-   "sources": [
-    "Douleur dias 10-12"
-   ],
-   "refs": [
-    "LIF-C02-R04"
-   ]
-  },
-  {
-   "titre": "6. Variables en jeu dans la douleur",
-   "texte": "Le modèle de **McGrath et Hillier (2003)** montre pourquoi une même lésion ne fait pas mal de la même façon à tout le monde. *(Le cours écrit « Mc Grath & Hiller ».)*\n\n![Variables en jeu dans l'expérience de la douleur. Redessiné d'après la dia 13.](images/LIF-C02-F02.svg)\n\n#### Les composantes\n\n- **Variables individuelles et sociales** : âge, niveau cognitif, sexe, tempérament, expériences antérieures, influences familiales et culturelles.\n- **Point de départ** : lésion de tissu, stimulation nerveuse.\n- **Point d'arrivée** : expérience **subjective** de la douleur.\n\nEntre les deux, **quatre processus** :\n\n1. **Perceptivo-sensoriels** : maturation du système nerveux.\n2. **Cognitifs** : sélection de l'information, mémoire, interprétation, compréhension, perception du degré de contrôle, attention.\n3. **Affectifs** : émotions négatives (anxiété, colère) et positives.\n4. **Comportements**.\n\n#### Les liens\n\n1. Les variables individuelles et sociales influencent les **quatre processus**.\n2. Ces processus agissent **sur le trajet** entre la lésion et la douleur ressentie : ils le **modulent**.\n\n**Ce qu'il faut en retenir** : la lésion ne détermine pas, à elle seule, la douleur ressentie.\n\nLes sections 8 et 9 détaillent les processus cognitifs, la section 10 les processus affectifs, la section 11 les comportements.",
-   "notions": [
-    "LIF-C02-N09"
-   ],
-   "sources": [
-    "Douleur dias 13, 18, 26, 29"
-   ],
-   "refs": [
-    "LIF-C02-R05",
-    "LIF-C02-R10"
-   ]
-  },
-  {
-   "titre": "7. Théorie du portillon",
-   "texte": "**Melzack et Wall (1965)** : la perception de la douleur est un **processus interprétatif**, qui peut être influencé par des **facteurs psychologiques**. Le cours parle d'un **modèle intégratif**.\n\n#### L'image de la porte\n\nLes signaux de la douleur voyagent dans le corps par des « **portes nerveuses** ».\n\n![Théorie du portillon. Redessiné d'après la dia 16.](images/LIF-C02-F03.svg)\n\n- Les stimuli physiques, les émotions, les cognitions, la mémoire et l'attention **agissent sur la porte**.\n- **Porte ouverte** → stimulation **douloureuse**.\n- **Porte fermée** → aucune stimulation, ou stimulation **non douloureuse**.\n\n| | **Ouvre la porte** | **Ferme la porte** |\n|---|---|---|\n| **Stimuli physiques** | Étendue des lésions | Médication |\n| **État émotionnel et cognitif** | Anxiété, inquiétudes, tension ; ennui ; colère ; tristesse | Émotion positive ; relaxation |\n| **Attention** | **Focalisation** sur la douleur | **Distraction** |\n\n**Piège** : l'**ennui** ouvre la porte, comme l'anxiété, la colère ou la tristesse.\n\n#### Trois composantes en interaction\n\n1. **Sensorielle-discriminative** : la base **neurologique**. Elle sert à localiser la douleur et à en situer les propriétés dans l'espace et le temps.\n2. **Émotionnelle-motivationnelle** : la dimension **affective**, qui pousse à l'**action** (attaque ou fuite).\n3. **Cognitive-évaluative** : l'**évaluation** des signaux sensoriels par les facteurs cognitifs.\n\n**Pour les retenir** : je **sens** (où ?), je **réagis** (que faire ?), j'**évalue** (qu'est-ce que cela veut dire ?).\n\n> **Écart avec la source (Melzack, 2011)** : ces trois composantes ne viennent pas de l'article de 1965, mais d'un texte de **Melzack et Casey (1968)**, qui a élargi la théorie du portillon.",
-   "notions": [
-    "LIF-C02-N10",
-    "LIF-C02-N11",
-    "LIF-C02-N12"
-   ],
-   "sources": [
-    "Douleur dias 14-17"
-   ],
-   "refs": [
-    "LIF-C02-R06",
-    "LIF-C02-R07",
-    "LIF-C02-R10"
-   ]
-  },
-  {
-   "titre": "8. Processus cognitifs : contrôle et attention",
-   "texte": "#### Perception de contrôle et auto-efficacité\n\n**Auto-efficacité** : croyances d'une personne en son efficacité à **contrôler son propre fonctionnement** et à **exercer un contrôle sur les événements** qui affectent sa vie.\n\n- Elle a un **rôle clé dans le stress** : elle influence la vigilance envers les menaces potentielles.\n- Le **locus de contrôle** peut être **interne** ou **externe**.\n- Ce processus est **très important** dans la gestion des douleurs **chroniques**.\n\n> **Complément (synthèse Mammano 2026-27)** : beaucoup de patients disent qu'ils ne peuvent rien faire contre leur douleur. C'est un locus de contrôle **externe**, qui n'aide pas à faire face. Le but est de les amener vers un locus **interne** : comprendre qu'ils peuvent agir.\n\n#### Attention\n\n**Attention** : une ressource que l'on accorde à des tâches ou à des activités. Elle est **limitée**.\n\n- On la répartit entre plusieurs tâches, jusqu'à ce qu'elle ne suffise plus.\n- Les tâches entrent alors en **concurrence** : une seule capte l'attention.\n\n**Quand on a mal** :\n\n1. L'attention va **directement** vers la source de la douleur.\n2. La douleur devient le stimulus le **plus saillant**.\n3. La douleur ressentie **augmente**.\n\nEssayer de **ne pas penser** à la douleur est **voué à l'échec**. Il faut une **autre tâche** : selon **Melzack et Wall (1983)**, toute tâche qui détourne l'attention pourrait réduire, voire inhiber, la douleur, en **intensité** et en **sensations déplaisantes**.",
-   "notions": [
-    "LIF-C02-N13",
-    "LIF-C02-N14"
-   ],
-   "sources": [
-    "Douleur dias 19-21"
-   ],
-   "refs": [
-    "LIF-C02-R10"
-   ]
-  },
-  {
-   "titre": "9. Processus cognitifs : signification et mémoire",
-   "texte": "#### Signification et interprétation\n\n- Tout stimulus qui nous paraît **significatif** déclenche des processus cognitifs.\n- Nous **sélectionnons** sans cesse des informations, et cela influence notre interprétation.\n- Un **dialogue intérieur** accompagne la douleur.\n\n**Exemple** : une même douleur n'a pas le même sens dans un contexte de **guérison** ou de **détérioration**.\n\n#### Mémoire de la douleur\n\n- Se souvenir d'événements douloureux joue un rôle **essentiel** dans les expériences suivantes, avec de possibles conséquences à **long terme**.\n- L'**anticipation anxieuse** augmente la perception de la douleur.\n\n**Deux études chez le nouveau-né** :\n\n| Étude | Qui est comparé ? | Résultat |\n|---|---|---|\n| **Taylor et al. (2000)**, vaccin à **8 semaines** | Naissance difficile, douloureuse, ou naissance normale | Naissance difficile : **cri plus long**, hormones de stress toujours élevées |\n| **Taddio et al. (2002)**, test de Guthrie à **3 jours** | Mère diabétique (nombreux prélèvements dès la naissance) ou bébé sain jamais piqué | Déjà piqués : pleurs et grimaces **plus présents et plus longs** |\n\n**Ce qu'il faut en retenir** : dès les premiers jours, une douleur passée **augmente** la réaction à la douleur suivante.\n\n> **Complément (Taddio et al., 2002)** : 21 bébés par groupe. Les bébés de mère diabétique avaient été piqués au talon de façon répétée pendant les 24 à 36 premières heures. Ils avaient appris à **anticiper** la douleur.\n\n#### Séquelles à long terme : la sensibilisation\n\nLa douleur répétée agit sur le **seuil de perception**. Une confrontation répétée à la maladie et à la souffrance, sans guérison ni amélioration :\n\n- **ne crée pas** d'habituation ni de désensibilisation ;\n- **augmente la sensibilité** à la douleur.\n\n**Prévenir la douleur** = empêcher l'apparition de cette sensibilisation.",
-   "notions": [
-    "LIF-C02-N15",
-    "LIF-C02-N16",
-    "LIF-C02-N17"
-   ],
-   "sources": [
-    "Douleur dias 22-25"
-   ],
-   "refs": [
-    "LIF-C02-R08",
-    "LIF-C02-R09",
-    "LIF-C02-R10"
-   ]
-  },
-  {
-   "titre": "10. Processus affectifs",
-   "texte": "La douleur peut s'accompagner d'**anxiété**, de **stress** ou d'**irritabilité**.\n\n#### Chez l'enfant\n\n- Il distingue mal les **signaux de danger** et de **sécurité**.\n- Plus il est jeune, plus les causes et les conséquences lui échappent, et plus ses **défenses cognitives** contre la douleur sont **immatures**.\n- Ces compétences se développent avec l'**âge**.\n- **Généralisation** : l'anxiété ne se limite pas au soin pénible. Elle s'étend à la chambre, au médecin, aux personnes en blouse blanche.\n\n#### Catastrophisation de la douleur\n\n**Définition** : orientation **négative** envers les stimuli douloureux, avec une inquiétude **exagérée ou persévérante** sur :\n\n1. les **conséquences négatives** de la douleur ;\n2. le **manque de contrôle** perçu sur les symptômes ;\n3. l'**incapacité à faire face**.\n\n> **Complément (Sciruicchio et al., 2019)** : chez des enfants et des adolescents migraineux, la catastrophisation va avec une moins bonne **qualité de vie**, plus d'**anxiété** et plus de **dépression**.",
-   "notions": [
-    "LIF-C02-N18",
-    "LIF-C02-N19"
-   ],
-   "sources": [
-    "Douleur dias 27-28"
-   ],
-   "refs": [
-    "LIF-C02-R10",
-    "LIF-C02-R11"
-   ]
-  },
-  {
-   "titre": "11. Comportements : stratégies de coping",
-   "texte": "La douleur est un **signal de danger**. Elle déclenche des comportements destinés à **reprendre le contrôle** : les **stratégies de coping**.\n\n#### 1. Centrées sur la situation\n\n- **Évitement**.\n- **Inactivité** ou **activité excessive**.\n\n> **Complément (Lindell et Grimby-Ekman, 2022)** : chez de jeunes adultes, le **stress**, un **sommeil non réparateur** et l'**inactivité physique** augmentent le risque de douleur chronique un an plus tard.\n\n#### Le piège de l'évitement\n\n![Comportement d'évitement. Redessiné d'après la dia 31 ; les noms des axes, absents de la dia, viennent de son texte.](images/LIF-C02-F04.svg)\n\n1. Éviter fait **baisser vite** la peur.\n2. Mais, au fil des évitements, la peur **ne redescend plus à 0**.\n3. À la confrontation suivante, elle **remonte d'un niveau**.\n4. La personne n'a **jamais l'occasion de se confronter à la réalité**.\n5. Les **croyances** se maintiennent et la **peur se renforce**.\n6. La **confiance en soi** et le sentiment de pouvoir faire face diminuent.\n\n**Ce qu'il faut en retenir** : l'évitement soulage **tout de suite**, mais entretient la peur **à long terme**.\n\n#### 2. Centrées sur les cognitions et les affects\n\n| Stratégie | En quoi elle consiste |\n|---|---|\n| **Recherche d'informations** | Informations pertinentes : questions, observations, lectures |\n| **Distraction externe** | Se centrer sur un élément de l'**environnement**, sans rapport avec la douleur |\n| **Distraction interne** | Se centrer sur une **autre partie du corps** ou une autre sensation |\n| **Focalisation interne** | Se centrer sur la **partie douloureuse** |\n| **Hypervigilance** | Citée sans définition |\n| **Auto-verbalisations positives** | Penser aux bénéfices, à ses réussites passées |\n| **Auto-verbalisations négatives** | Se rappeler la douleur vécue, se dire qu'on ne la supportera pas |\n| **Recherche de support affectif** | Demander à quelqu'un d'accompagner, de parler |\n\n> **Complément (Van Damme et al., 2004)** : l'**hypervigilance** à la douleur est un état d'alerte excessif envers elle.\n\n#### Selon l'âge\n\nLe **jeune enfant** réagit surtout en se focalisant sur la **source de la douleur**. Le développement émotionnel et cognitif rend possibles d'**autres stratégies**.",
-   "notions": [
-    "LIF-C02-N20",
-    "LIF-C02-N21"
-   ],
-   "sources": [
-    "Douleur dias 30-33"
-   ],
-   "refs": [
-    "LIF-C02-R10",
-    "LIF-C02-R12",
-    "LIF-C02-R15"
-   ]
-  },
-  {
-   "titre": "12. Rôle des parents",
-   "texte": "Le comportement des parents influence la façon dont l'enfant **gère sa douleur**. Ils sont des **modèles**, le père comme la mère.\n\n#### Trois expériences d'apprentissage, après des symptômes de douleur et de peur\n\n1. **Renforcement**.\n2. **Transmission d'informations négatives**.\n3. **Modeling** : l'enfant apprend en observant ses parents.\n\n> **Complément (Asmundson et al., 2012 ; Caruso et al., 2021)** : la dia ne donne pas d'exemples. **Renforcement** : dispenser l'enfant de ses activités quand il a mal, ce qui va avec plus d'incapacité. **Modeling** : un parent anxieux montre la peur et l'évitement. À l'inverse, une mère qui soutient l'**autonomie** et pose un **cadre clair** favorise l'adhésion au traitement.\n\n#### Modèle peur-évitement de la douleur chronique (complément)\n\n![Modèle peur-évitement chez l'enfant (Asmundson et al., 2012). Redessiné et traduit d'après la dia reprise dans les synthèses.](images/LIF-C02-F05.svg)\n\n> **Complément (Asmundson et al., 2012 ; synthèses Mammano 2026-27 et Amel)** : ce modèle figure dans les deux synthèses, mais pas dans le PDF de cette année. Il relie la catastrophisation, l'évitement et le rôle des parents.\n>\n> - **Cercle vicieux** : catastrophisation → peur et anxiété liées à la douleur → fuite et évitement → incapacité → douleur plus forte.\n> - **Voie de la guérison** : peu de peur → confrontation → guérison.\n> - **Parents** : leurs réactions et leur façon de gérer la douleur influencent l'enfant, et inversement.",
-   "notions": [
-    "LIF-C02-N22"
-   ],
-   "sources": [
-    "Douleur dia 34"
-   ],
-   "refs": [
-    "LIF-C02-R13",
-    "LIF-C02-R14"
-   ]
-  },
-  {
-   "titre": "13. Avant d'intervenir : le bilan",
-   "texte": "#### Pourquoi un bilan psychologique ?\n\nDans la douleur **chronique**, l'évaluation psychologique est **essentielle** : elle repère les facteurs psychopathologiques qui peuvent **aggraver la douleur** ou **empêcher la personne de se soigner**.\n\n#### Ce qu'on explore\n\n**La douleur et la demande**\n\n- Expliquer la raison d'être du bilan.\n- **Partir de la douleur** : depuis quand, quelle intensité ? Cela crée l'empathie et la relation thérapeutique.\n- Attentes du patient et motivation pour le traitement.\n\n**Le retentissement**\n\n- Limitations fonctionnelles, niveau d'invalidité, impact sur le sommeil.\n- Répercussions psychologiques : anxiété, tristesse, colère.\n\n**La façon de faire face**\n\n- Stratégies actives ou passives, relaxation, distraction, hyperactivité ou hypoactivité, respect de ses limites.\n- Croyances liées à la douleur.\n- Compréhension du problème : représentations et attributions.\n- Attitude envers les médicaments : représentations, consommation abusive, non-adhérence.\n- Traits de personnalité liés à la gestion de la douleur : perfectionnisme, trait anxieux, hyperactivité.\n\n**Le contexte**\n\n- Situation familiale et scolaire.\n- Soutien social et familial.\n- Projets de vie.\n\n#### Un outil montré au cours : l'analyse biopsychosociale de la douleur (modèle PSCEBSM)\n\nLa fiche comporte huit cases : description de la douleur ; facteurs **médicaux et somatiques** ; **cognitifs** ; **psychologiques et émotionnels** ; **comportementaux** ; **sociaux** et environnementaux ; **motivation** ; **objectifs** du traitement.",
-   "notions": [
-    "LIF-C02-N23"
-   ],
-   "sources": [
-    "Douleur dias 35-38"
-   ],
-   "refs": [
-    "LIF-C02-R10"
-   ]
-  },
-  {
-   "titre": "14. Cas clinique : les migraines de Léo",
-   "texte": "La seconde version de la dia surligne en rouge les éléments importants : ils sont en **gras** ci-dessous.\n\n#### Le cas\n\nLéo, **13 ans**, a des migraines depuis trois ans. Il a vu un acupuncteur et un ostéopathe, et reçu un traitement homéopathique, sans effet. Il y a deux ans, un neuro-pédiatre lui a prescrit un traitement de crise.\n\n- **Migraines** : **3 à 4 par mois**, surtout **le lundi matin**, de **6 à 24 heures**, douleur à **7/10** sur l'échelle visuelle analogique (EVA). **Leur rythme s'accélère depuis trois ans.** Douleurs des deux côtés, aggravées par l'activité physique, très souvent avec nausées et vomissements, toujours avec vertige.\n- **Céphalées de tension** : 1 à 2 par semaine, de 30 minutes à 5 heures, à 2/10.\n- **Pensées** : il se sent **impuissant** : « **Je ne peux rien faire pour arrêter la douleur** », « Cela ne **s'améliorera jamais** ». Il a **peur qu'on ne le croie pas** et se sent différent des autres. Il **anticipe les crises avec anxiété** : ce pourrait être **grave**, et il **craint** que la douleur augmente.\n- **Comportements** : il **fuit** des activités, de peur qu'une crise se déclenche : moins de handball, invitations refusées. Pendant la crise, il est **en retrait, passif, recroquevillé** sur son lit.\n- **École** : niveau moyen, travail irrégulier, résultats en chute depuis septembre. Il **redoute d'être interrogé et de rater ses contrôles**. Cela déclenche souvent un mal de tête, qui **l'empêche de se concentrer**. Dès qu'il sent des **modifications physiques**, il va à l'infirmerie et veut que ses parents viennent le chercher : environ un jour d'absence par semaine. Les maux de tête **diminuent beaucoup pendant les vacances**.\n- **Situations nouvelles** : **les gérer** donne toujours des maux de tête. Il refuse le voyage scolaire et **ne veut pas dormir chez des amis**. Il y anticipe très souvent des **dangers potentiels**.\n- **Demande** : il consulte un centre spécialisé dans les céphalées. Il veut de l'aide pour ses maux de tête, plus fréquents que l'an passé. Sa mère s'inquiète pour sa scolarité.\n\n#### Relier le cas au cours\n\n> **Proposition d'analyse** (la dia surligne les éléments, sans les nommer ; les synthèses ne donnent pas de correction)\n>\n> - **Douleur chronique** : fréquence, durée et intensité, avec un retentissement sur l'école, le sport et les amis.\n> - **Auto-efficacité faible** : il se sent impuissant, « Je ne peux rien faire ».\n> - **Catastrophisation** : « Cela ne s'améliorera jamais », peur que ce soit grave.\n> - **Anticipation anxieuse** : il attend les crises et les dangers.\n> - **Attention** : il guette les modifications physiques.\n> - **Évitement et inactivité** : il fuit les activités, reste passif et en retrait.\n> - **Parents** : venir le chercher à chaque signe pourrait renforcer le comportement.\n> - **Contexte scolaire** : maux de tête le lundi et avant les contrôles, bien moins fréquents en vacances.",
-   "notions": [
-    "LIF-C02-N13",
-    "LIF-C02-N19",
-    "LIF-C02-N21",
-    "LIF-C02-N22",
-    "LIF-C02-N23"
-   ],
-   "sources": [
-    "Douleur dias 39-40"
-   ]
-  }
- ],
- "references": [
-  {
-   "id": "LIF-C02-R01",
-   "citation": "Raja, S. N., Carr, D. B., Cohen, M., et al. (2020). The revised International Association for the Study of Pain definition of pain: Concepts, challenges, and compromises. *Pain*, 161(9), 1976-1982.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C02-R02",
-   "citation": "Fisher et al. (1995). Cas publié dans la rubrique « Minerva » du *British Medical Journal*.",
-   "note": "Cas clinique ; page du journal non trouvée"
-  },
-  {
-   "id": "LIF-C02-R03",
-   "citation": "Aaron, R. V., Ravyts, S. G., Carnahan, N. D., Bhattiprolu, K., Harte, N., McCaulley, C. C., Vitalicia, L., Rogers, A. B., Wegener, S. T. & Dudeney, J. (2025). Prevalence of depression and anxiety among adults with chronic pain: A systematic review and meta-analysis. *JAMA Network Open*, 8(3), e250268.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11889470/",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C02-R04",
-   "citation": "Engel, G. L. (1977). The need for a new medical model: A challenge for biomedicine. *Science*, 196(4286), 129-136.",
-   "lien": "https://pubmed.ncbi.nlm.nih.gov/847460/"
-  },
-  {
-   "id": "LIF-C02-R05",
-   "citation": "McGrath, P. A. & Hillier, L. M. (2003). Modifying the psychological factors that intensify children's pain and prolong disability. Dans N. L. Schechter, C. B. Berde & M. Yaster (dir.), *Pain in infants, children, and adolescents* (2e éd., p. 85-104). Lippincott Williams & Wilkins.",
-   "note": "Chapitre de livre ; le cours écrit « Hiller »"
-  },
-  {
-   "id": "LIF-C02-R06",
-   "citation": "Melzack, R. & Wall, P. D. (1965). Pain mechanisms: A new theory. *Science*, 150(3699), 971-979.",
-   "lien": "https://pubmed.ncbi.nlm.nih.gov/5320816/"
-  },
-  {
-   "id": "LIF-C02-R07",
-   "citation": "Melzack, R. (2011). The story of pain. *The Psychologist*, British Psychological Society.",
-   "lien": "https://www.bps.org.uk/psychologist/story-pain",
-   "note": "Complément : non cité au cours ; accès libre"
-  },
-  {
-   "id": "LIF-C02-R08",
-   "citation": "Taylor, A., Fisk, N. M. & Glover, V. (2000). Mode of delivery and subsequent stress response. *The Lancet*, 355(9198), 120.",
-   "lien": "https://doi.org/10.1016/s0140-6736(99)02549-0"
-  },
-  {
-   "id": "LIF-C02-R09",
-   "citation": "Taddio, A., Shah, V., Gilbert-MacLeod, C. & Katz, J. (2002). Conditioning and hyperalgesia in newborns exposed to repeated heel lances. *JAMA*, 288(7), 857-861.",
-   "lien": "https://yorkspace.library.yorku.ca/items/e3da7326-55ca-4e87-9c21-0adead685518",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C02-R10",
-   "citation": "Van Broeck, N. & Van Rillaer, J. (2012). *L'accompagnement psychologique des enfants malades*. Odile Jacob.",
-   "lien": "https://en.odilejacob.fr/catalogue/psychology/child-development/giving-psychological-support-to-seriously-ill-children_9782738127426.php",
-   "note": "Livre, source principale du cours"
-  },
-  {
-   "id": "LIF-C02-R11",
-   "citation": "Sciruicchio, V., Simeone, M., Foschino Barbaro, M. G., Tanzi, R. C., Delussi, M. D., Libro, G., D'Agnano, D., Basiliana, R. & de Tommaso, M. (2019). Pain catastrophizing in childhood migraine: An observational study in a tertiary headache center. *Frontiers in Neurology*, 10, 114.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6384232/",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C02-R12",
-   "citation": "Lindell, M. & Grimby-Ekman, A. (2022). Stress, non-restorative sleep, and physical inactivity as risk factors for chronic pain in young adults: A cohort study. *PLoS ONE*, 17(1), e0262601.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782303/",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C02-R13",
-   "citation": "Caruso, A., Grolnick, W., Rabner, J. & Lebel, A. (2021). Parenting, self-regulation, and treatment adherence in pediatric chronic headache: A self-determination theory perspective. *Journal of Health Psychology*, 26(10), 1637-1650.",
-   "lien": "https://commons.clarku.edu/faculty_psychology/446",
-   "note": "Résumé en ligne"
-  },
-  {
-   "id": "LIF-C02-R14",
-   "citation": "Asmundson, G. J. G., Noel, M., Petter, M. & Parkerson, H. A. (2012). Pediatric fear-avoidance model of chronic pain: Foundation, application and future directions. *Pain Research & Management*, 17(6), 397-405.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659014/",
-   "note": "Complément : non cité au cours ; accès libre"
-  },
-  {
-   "id": "LIF-C02-R15",
-   "citation": "Van Damme, S., Crombez, G., Eccleston, C. & Roelofs, J. (2004). The role of hypervigilance in the experience of pain. Dans G. J. G. Asmundson, J. W. S. Vlaeyen & G. Crombez (dir.), *Understanding and treating the fear of pain*. Oxford University Press.",
-   "lien": "https://researchportal.bath.ac.uk/en/publications/the-role-of-hypervigilance-in-the-experience-of-pain/",
-   "note": "Complément : non cité au cours ; résumé seulement"
-  }
- ],
- "notions": [
-  {
-   "id": "LIF-C02-N01",
-   "titre": "Douleur (définition)",
-   "definition": "Expérience sensorielle ou émotionnelle déplaisante, associée à une lésion réelle ou potentielle.",
-   "idee_cle": "On peut avoir mal sans lésion.",
-   "auteurs": [
-    "IASP (2020)",
-    "Fisher et al. (1995)"
-   ],
-   "exemple": "L'ouvrier et le clou passé entre ses orteils.",
-   "pieges": [
-    "Une lésion organique n'est pas nécessaire."
-   ],
-   "sources": [
-    "Douleur dia 2"
-   ],
-   "refs": [
-    "LIF-C02-R01",
-    "LIF-C02-R02"
-   ],
-   "liens": [
-    "LIF-C02-N02"
-   ]
-  },
-  {
-   "id": "LIF-C02-N02",
-   "titre": "Douleur aiguë et douleur chronique",
-   "definition": "Aiguë : facile à reconnaître chez l'enfant, mais confondue avec la peur.\nChronique : persiste au-delà de la durée attendue par rapport à la cause.",
-   "idee_cle": "La douleur chronique se voit moins, mais retentit sur toute la vie.",
-   "pieges": [
-    "Dans la douleur chronique, l'expression est moins marquée, pas plus."
-   ],
-   "sources": [
-    "Douleur dias 3-4"
-   ],
-   "liens": [
-    "LIF-C02-N01",
-    "LIF-C02-N03"
-   ]
-  },
-  {
-   "id": "LIF-C02-N03",
-   "titre": "Impacts de la douleur",
-   "definition": "① Qualité de vie\n② Bien-être affectif\n③ Autonomie dans les activités quotidiennes",
-   "idee_cle": "Toutes les sphères de la vie sont touchées.",
-   "sources": [
-    "Douleur dia 5"
-   ],
-   "liens": [
-    "LIF-C02-N02",
-    "LIF-C02-N04"
-   ]
-  },
-  {
-   "id": "LIF-C02-N04",
-   "titre": "Douleur et psychopathologie",
-   "definition": "Influence dans les deux sens : la douleur retentit sur la psychopathologie, et la psychopathologie modifie la perception et la gestion de la douleur.",
-   "idee_cle": "Environ quatre adultes sur dix en douleur chronique sont touchés par la dépression, et autant par l'anxiété.",
-   "auteurs": [
-    "Aaron et al. (2025)"
-   ],
-   "exemple": "Fibromyalgie, migraine chronique, arthrite.",
-   "sources": [
-    "Douleur dias 6-7"
-   ],
-   "refs": [
-    "LIF-C02-R03"
-   ],
-   "liens": [
-    "LIF-C02-N03",
-    "LIF-C02-N23"
-   ]
-  },
-  {
-   "id": "LIF-C02-N05",
-   "titre": "Douleur en oncologie",
-   "definition": "① Gestes de soins\n② Traitements (chirurgie, chimiothérapie, radiothérapie)\n③ Cancer lui-même",
-   "idee_cle": "La douleur ne vient pas seulement de la tumeur.",
-   "sources": [
-    "Douleur dia 8"
-   ]
-  },
-  {
-   "id": "LIF-C02-N06",
-   "titre": "Modèle biomédical",
-   "definition": "Modèle critiqué par Engel, où le corps est une machine et la maladie un dysfonctionnement de cette machine.",
-   "idee_cle": "La douleur y est un symptôme secondaire, qui disparaît avec la maladie.",
-   "auteurs": [
-    "Engel (1977)"
-   ],
-   "pieges": [
-    "Engel critique ce modèle ; il ne le défend pas."
-   ],
-   "sources": [
-    "Douleur dia 9"
-   ],
-   "refs": [
-    "LIF-C02-R04"
-   ],
-   "liens": [
-    "LIF-C02-N07"
-   ]
-  },
-  {
-   "id": "LIF-C02-N07",
-   "titre": "Modèle biopsychosocial",
-   "definition": "Représentation de l'être humain où des facteurs biologiques, psychologiques et sociaux participent simultanément à la santé ou à la maladie.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "À la fois modèle théorique et outil clinique.",
-   "auteurs": [
-    "Engel (1977)"
-   ],
-   "pieges": [
-    "« Psychologique » désigne surtout des processus normaux, pas la psychopathologie."
-   ],
-   "sources": [
-    "Douleur dias 10, 12"
-   ],
-   "refs": [
-    "LIF-C02-R04"
-   ],
-   "liens": [
-    "LIF-C02-N06",
-    "LIF-C02-N08"
-   ]
-  },
-  {
-   "id": "LIF-C02-N08",
-   "titre": "Pratique clinique biopsychosociale",
-   "definition": "Deux ingrédients : élargir les perspectives et faire participer activement le patient et ses proches.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "On n'envoie plus chez le psy seulement après l'échec du traitement somatique.",
-   "sources": [
-    "Douleur dia 11"
-   ],
-   "liens": [
-    "LIF-C02-N07",
-    "LIF-C02-N23"
-   ]
-  },
-  {
-   "id": "LIF-C02-N09",
-   "titre": "Variables en jeu dans la douleur",
-   "definition": "Quatre processus modulent le passage de la lésion à la douleur ressentie :\n① perceptivo-sensoriels\n② cognitifs\n③ affectifs\n④ comportements\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "La lésion ne détermine pas, à elle seule, la douleur.",
-   "auteurs": [
-    "McGrath et Hillier (2003)"
-   ],
-   "pieges": [
-    "Les variables individuelles et sociales agissent sur les quatre processus."
-   ],
-   "sources": [
-    "Douleur dias 13, 18, 26, 29"
-   ],
-   "refs": [
-    "LIF-C02-R05"
-   ],
-   "liens": [
-    "LIF-C02-N13",
-    "LIF-C02-N14",
-    "LIF-C02-N15",
-    "LIF-C02-N16",
-    "LIF-C02-N18",
-    "LIF-C02-N19",
-    "LIF-C02-N20",
-    "LIF-C02-N22"
-   ]
-  },
-  {
-   "id": "LIF-C02-N10",
-   "titre": "Théorie du portillon",
-   "definition": "Théorie qui présente la perception de la douleur comme un processus interprétatif, influencé par des facteurs psychologiques.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Une porte nerveuse laisse plus ou moins passer la douleur.",
-   "auteurs": [
-    "Melzack et Wall (1965)"
-   ],
-   "sources": [
-    "Douleur dias 14, 16"
-   ],
-   "refs": [
-    "LIF-C02-R06"
-   ],
-   "liens": [
-    "LIF-C02-N11",
-    "LIF-C02-N12"
-   ]
-  },
-  {
-   "id": "LIF-C02-N11",
-   "titre": "Trois composantes de la douleur",
-   "definition": "① Sensorielle-discriminative : localiser et situer dans le temps\n② Émotionnelle-motivationnelle : pousser à l'action\n③ Cognitive-évaluative : évaluer les signaux\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Sentir, réagir, évaluer.",
-   "auteurs": [
-    "Melzack et Wall (1965)"
-   ],
-   "pieges": [
-    "L'attaque ou la fuite relèvent de la composante émotionnelle-motivationnelle."
-   ],
-   "sources": [
-    "Douleur dia 15"
-   ],
-   "refs": [
-    "LIF-C02-R06",
-    "LIF-C02-R07"
-   ],
-   "liens": [
-    "LIF-C02-N10"
-   ]
-  },
-  {
-   "id": "LIF-C02-N12",
-   "titre": "Ouverture et fermeture de la porte",
-   "definition": "Ouvrent : étendue des lésions, anxiété, tension, ennui, colère, tristesse, focalisation.\nFerment : médication, émotion positive, relaxation, distraction.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Les émotions négatives et l'attention portée à la douleur ouvrent la porte.",
-   "auteurs": [
-    "Melzack et Wall (1965)"
-   ],
-   "pieges": [
-    "L'ennui ouvre la porte."
-   ],
-   "sources": [
-    "Douleur dia 17"
-   ],
-   "liens": [
-    "LIF-C02-N10",
-    "LIF-C02-N14"
-   ]
-  },
-  {
-   "id": "LIF-C02-N13",
-   "titre": "Auto-efficacité et perception de contrôle",
-   "definition": "Croyances en son efficacité à contrôler son propre fonctionnement et les événements qui affectent sa vie.",
-   "idee_cle": "Très importante dans la gestion des douleurs chroniques.",
-   "exemple": "« Je ne peux rien faire pour arrêter la douleur » (Léo).",
-   "sources": [
-    "Douleur dia 19"
-   ],
-   "liens": [
-    "LIF-C02-N09",
-    "LIF-C02-N19"
-   ]
-  },
-  {
-   "id": "LIF-C02-N14",
-   "titre": "Attention et douleur",
-   "definition": "Ressource limitée, attirée directement par la source de la douleur, ce qui augmente la douleur ressentie.",
-   "idee_cle": "Se forcer à ne pas y penser échoue ; une autre tâche peut aider.",
-   "auteurs": [
-    "Melzack et Wall (1983)"
-   ],
-   "sources": [
-    "Douleur dias 20-21"
-   ],
-   "liens": [
-    "LIF-C02-N09",
-    "LIF-C02-N12",
-    "LIF-C02-N20"
-   ]
-  },
-  {
-   "id": "LIF-C02-N15",
-   "titre": "Signification de la douleur",
-   "definition": "Sens donné à la douleur d'après les informations que l'on sélectionne et le dialogue intérieur.",
-   "idee_cle": "La même douleur se vit autrement selon son contexte.",
-   "exemple": "Douleur de guérison ou de détérioration.",
-   "sources": [
-    "Douleur dia 22"
-   ],
-   "liens": [
-    "LIF-C02-N09"
-   ]
-  },
-  {
-   "id": "LIF-C02-N16",
-   "titre": "Mémoire de la douleur",
-   "definition": "Souvenir d'événements douloureux, qui influence les expériences suivantes, notamment par l'anticipation anxieuse.",
-   "idee_cle": "Une douleur passée augmente la réaction à la suivante.",
-   "auteurs": [
-    "Taylor et al. (2000)",
-    "Taddio et al. (2002)"
-   ],
-   "exemple": "Les nouveau-nés souvent piqués pleurent davantage lors d'une nouvelle prise de sang.",
-   "sources": [
-    "Douleur dias 23-24"
-   ],
-   "refs": [
-    "LIF-C02-R08",
-    "LIF-C02-R09"
-   ],
-   "liens": [
-    "LIF-C02-N09",
-    "LIF-C02-N17"
-   ]
-  },
-  {
-   "id": "LIF-C02-N17",
-   "titre": "Sensibilisation à la douleur",
-   "definition": "Augmentation de la sensibilité à la douleur après une confrontation répétée, sans guérison ni amélioration.",
-   "idee_cle": "On ne s'habitue pas à la douleur répétée.",
-   "pieges": [
-    "Ce n'est ni une habituation, ni une désensibilisation."
-   ],
-   "sources": [
-    "Douleur dia 25"
-   ],
-   "liens": [
-    "LIF-C02-N16"
-   ]
-  },
-  {
-   "id": "LIF-C02-N18",
-   "titre": "Émotions et douleur chez l'enfant",
-   "definition": "① Danger et sécurité mal distingués\n② Défenses cognitives immatures\n③ Généralisation de l'anxiété",
-   "idee_cle": "Plus l'enfant est jeune, plus les causes et les conséquences lui échappent.",
-   "exemple": "Peur de toute personne en blouse blanche.",
-   "sources": [
-    "Douleur dia 27"
-   ],
-   "liens": [
-    "LIF-C02-N09"
-   ]
-  },
-  {
-   "id": "LIF-C02-N19",
-   "titre": "Catastrophisation",
-   "definition": "Inquiétude exagérée ou persévérante sur :\n① les conséquences négatives de la douleur\n② le manque de contrôle perçu\n③ l'incapacité à faire face",
-   "idee_cle": "Une orientation négative envers les stimuli douloureux.",
-   "exemple": "« Cela ne s'améliorera jamais » (Léo).",
-   "sources": [
-    "Douleur dia 28"
-   ],
-   "refs": [
-    "LIF-C02-R11"
-   ],
-   "liens": [
-    "LIF-C02-N09",
-    "LIF-C02-N13"
-   ]
-  },
-  {
-   "id": "LIF-C02-N20",
-   "titre": "Stratégies de coping",
-   "definition": "Comportements destinés à reprendre le contrôle, centrés sur la situation ou sur les cognitions et les affects.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "La douleur est un signal de danger auquel on cherche à répondre.",
-   "pieges": [
-    "Distraction interne : une autre partie du corps. Focalisation interne : la partie douloureuse."
-   ],
-   "sources": [
-    "Douleur dias 30, 32-33"
-   ],
-   "liens": [
-    "LIF-C02-N09",
-    "LIF-C02-N14",
-    "LIF-C02-N21"
-   ]
-  },
-  {
-   "id": "LIF-C02-N21",
-   "titre": "Comportement d'évitement",
-   "definition": "Stratégie centrée sur la situation, qui fait vite baisser la peur mais la renforce à long terme.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Sans confrontation à la réalité, les croyances se maintiennent.",
-   "exemple": "Léo réduit le handball et refuse les invitations.",
-   "sources": [
-    "Douleur dia 31"
-   ],
-   "liens": [
-    "LIF-C02-N20"
-   ]
-  },
-  {
-   "id": "LIF-C02-N22",
-   "titre": "Influence des parents",
-   "definition": "Trois expériences d'apprentissage :\n① renforcement\n② transmission d'informations négatives\n③ modeling\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Les parents sont des modèles, le père comme la mère.",
-   "auteurs": [
-    "Caruso et al. (2021)"
-   ],
-   "sources": [
-    "Douleur dia 34"
-   ],
-   "refs": [
-    "LIF-C02-R13"
-   ],
-   "liens": [
-    "LIF-C02-N09"
-   ]
-  },
-  {
-   "id": "LIF-C02-N23",
-   "titre": "Bilan psychologique de la douleur",
-   "definition": "Évaluation qui repère les facteurs psychopathologiques pouvant aggraver la douleur ou empêcher de se soigner.",
-   "idee_cle": "On part de la douleur, puis on explore le retentissement, le coping et le contexte.",
-   "auteurs": [
-    "Bioy et Lignier (2020)"
-   ],
-   "sources": [
-    "Douleur dias 36-37"
-   ],
-   "liens": [
-    "LIF-C02-N04",
-    "LIF-C02-N08"
-   ]
-  }
- ],
- "questions": [
-  {
-   "id": "LIF-C02-Q001",
-   "notion": "LIF-C02-N01",
-   "type": "qcm",
-   "enonce": "Selon la définition du cours, la douleur :",
-   "choix": [
-    "suppose nécessairement une lésion organique, que l'examen médical ou l'imagerie doit pouvoir mettre en évidence",
-    "est une expérience sensorielle ou émotionnelle déplaisante, associée à une lésion réelle ou potentielle",
-    "est une sensation purement physique, dont l'intensité est proportionnelle à l'étendue de la lésion",
-    "est un symptôme secondaire de la maladie, qui disparaît de lui-même dès que celle-ci est guérie"
-   ],
-   "bonne": 1,
-   "explication": "La lésion peut être seulement potentielle : l'ouvrier avait très mal alors que le clou n'avait rien touché.\nLa douleur comme symptôme secondaire, c'est le modèle biomédical critiqué par Engel.",
-   "difficulte": 1,
-   "source": "BDQ août 2026, QCM 20 ; Douleur dia 2",
-   "refs": [
-    "LIF-C02-R01"
-   ],
-   "origine": "examen"
-  },
-  {
-   "id": "LIF-C02-Q002",
-   "notion": "LIF-C02-N01",
-   "type": "flash",
-   "enonce": "Comment le cours définit-il la douleur (IASP, 2020) ?",
-   "reponse": "Une expérience sensorielle ou émotionnelle déplaisante, associée à une lésion réelle ou potentielle.",
-   "explication": "La lésion n'est donc pas nécessaire.\nLe texte anglais de l'IASP dit « sensorielle et émotionnelle ».",
-   "difficulte": 1,
-   "source": "Douleur dia 2",
-   "refs": [
-    "LIF-C02-R01"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q003",
-   "notion": "LIF-C02-N10",
-   "type": "flash",
-   "enonce": "Que dit la théorie du portillon, et qui en sont les auteurs ?",
-   "reponse": "La perception de la douleur est un processus interprétatif, influencé par des facteurs psychologiques (Melzack et Wall, 1965).",
-   "explication": "Une porte nerveuse, plus ou moins ouverte, laisse passer la douleur.",
-   "difficulte": 1,
-   "source": "Douleur dias 14, 16",
-   "refs": [
-    "LIF-C02-R06"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q004",
-   "notion": "LIF-C02-N12",
-   "type": "flash",
-   "enonce": "Théorie du portillon : qu'est-ce qui ouvre la porte, et qu'est-ce qui la ferme ?",
-   "reponse": "Ouvrent : lésions étendues, anxiété, ennui, colère, tristesse, focalisation sur la douleur.\nFerment : médication, émotion positive, relaxation, distraction.",
-   "explication": "Trois entrées : stimuli physiques, état émotionnel et cognitif, attention.",
-   "difficulte": 2,
-   "source": "Douleur dia 17",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q005",
-   "notion": "LIF-C02-N11",
-   "type": "flash",
-   "enonce": "Quelles sont les trois composantes de la douleur ?",
-   "reponse": "① Sensorielle-discriminative : localiser la douleur\n② Émotionnelle-motivationnelle : pousser à l'action (attaque, fuite)\n③ Cognitive-évaluative : évaluer les signaux",
-   "explication": "Sentir, réagir, évaluer.\nLe cours les rattache à la théorie du portillon ; elles viennent en fait de Melzack et Casey (1968).",
-   "difficulte": 3,
-   "source": "Douleur dia 15",
-   "refs": [
-    "LIF-C02-R07"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q006",
-   "notion": "LIF-C02-N09",
-   "type": "flash",
-   "enonce": "Quels sont les quatre processus du modèle de McGrath et Hillier (2003) ?",
-   "reponse": "① Perceptivo-sensoriels\n② Cognitifs\n③ Affectifs\n④ Comportements",
-   "explication": "Ils dépendent des variables individuelles et sociales : âge, sexe, tempérament, expériences antérieures, famille, culture.",
-   "difficulte": 2,
-   "source": "Douleur dia 13",
-   "refs": [
-    "LIF-C02-R05"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q007",
-   "notion": "LIF-C02-N09",
-   "type": "flash",
-   "enonce": "Explique les liens du modèle de McGrath et Hillier (2003).",
-   "reponse": "① Les variables individuelles et sociales influencent quatre processus.\n② Ces processus modulent le passage de la lésion à la douleur ressentie.",
-   "explication": "La même lésion ne fait donc pas mal de la même façon à tout le monde.",
-   "difficulte": 3,
-   "source": "Douleur dia 13",
-   "refs": [
-    "LIF-C02-R05"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q008",
-   "notion": "LIF-C02-N06",
-   "type": "flash",
-   "enonce": "Quelles sont les deux critiques d'Engel (1977) contre le modèle biomédical ?",
-   "reponse": "① Le corps y est vu comme une machine, et la maladie comme une panne.\n② La douleur, le sommeil ou la dépression y sont des symptômes secondaires, censés disparaître avec la maladie.",
-   "explication": "Engel était professeur de psychiatrie et de médecine à Rochester.",
-   "difficulte": 2,
-   "source": "Douleur dia 9",
-   "refs": [
-    "LIF-C02-R04"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q009",
-   "notion": "LIF-C02-N07",
-   "type": "flash",
-   "enonce": "Qu'est-ce que le modèle biopsychosocial ?",
-   "reponse": "Des facteurs biologiques, psychologiques et sociaux participent simultanément à la santé ou à la maladie.",
-   "explication": "C'est à la fois un modèle théorique et un outil clinique.",
-   "difficulte": 1,
-   "source": "Douleur dia 10",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q010",
-   "notion": "LIF-C02-N08",
-   "type": "flash",
-   "enonce": "Quels sont les deux ingrédients d'une pratique clinique biopsychosociale ?",
-   "reponse": "① Élargir les perspectives : les trois dimensions en même temps, en équipe interdisciplinaire\n② Faire participer activement le patient et ses proches",
-   "explication": "La simple prescription ne suffit pas.\nOn discute les représentations du patient, avec éducation et information.",
-   "difficulte": 2,
-   "source": "Douleur dia 11",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q011",
-   "notion": "LIF-C02-N19",
-   "type": "flash",
-   "enonce": "Qu'est-ce que la catastrophisation de la douleur ?",
-   "reponse": "Une inquiétude exagérée ou persévérante sur :\n① les conséquences négatives de la douleur\n② le manque de contrôle perçu\n③ l'incapacité à faire face",
-   "explication": "C'est une orientation négative envers les stimuli douloureux.",
-   "difficulte": 2,
-   "source": "Douleur dia 28",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q012",
-   "notion": "LIF-C02-N21",
-   "type": "flash",
-   "enonce": "Pourquoi l'évitement entretient-il la peur ?",
-   "reponse": "① Il fait vite baisser la peur, mais elle ne redescend plus à 0.\n② Sans confrontation à la réalité, les croyances se maintiennent.\n③ La peur remonte plus haut la fois suivante.",
-   "explication": "La confiance en soi et le sentiment de pouvoir faire face diminuent.",
-   "difficulte": 3,
-   "source": "Douleur dia 31",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q013",
-   "notion": "LIF-C02-N17",
-   "type": "flash",
-   "enonce": "Que produit une douleur répétée, sans guérison ni amélioration ?",
-   "reponse": "Une sensibilisation : la sensibilité à la douleur augmente.",
-   "explication": "Ce n'est ni une habituation, ni une désensibilisation.\nPrévenir la douleur, c'est empêcher cette sensibilisation.",
-   "difficulte": 2,
-   "source": "Douleur dia 25",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q014",
-   "notion": "LIF-C02-N13",
-   "type": "flash",
-   "enonce": "Qu'est-ce que le sentiment d'auto-efficacité ?",
-   "reponse": "La croyance en son efficacité à contrôler son propre fonctionnement et les événements qui affectent sa vie.",
-   "explication": "Processus très important dans la gestion des douleurs chroniques.",
-   "difficulte": 1,
-   "source": "Douleur dia 19",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q015",
-   "notion": "LIF-C02-N02",
-   "type": "flash",
-   "enonce": "Qu'est-ce qui distingue la douleur chronique de la douleur aiguë ?",
-   "reponse": "Aiguë : facile à reconnaître (pleurs, cris, agitation).\nChronique : dure au-delà de la durée attendue, avec une expression moins marquée.",
-   "explication": "Dans la douleur chronique, évaluer aussi le retentissement sur la vie quotidienne.\nChez l'enfant, la douleur aiguë peut être confondue avec la peur.",
-   "difficulte": 1,
-   "source": "Douleur dias 3-4",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q016",
-   "notion": "LIF-C02-N14",
-   "type": "flash",
-   "enonce": "Pourquoi essayer de « ne pas penser à la douleur » échoue-t-il, et que faire à la place ?",
-   "reponse": "L'attention va directement vers la douleur, stimulus le plus saillant.\nIl faut une autre tâche, qui détourne l'attention.",
-   "explication": "Selon Melzack et Wall (1983), une telle tâche pourrait réduire l'intensité perçue et les sensations déplaisantes.",
-   "difficulte": 2,
-   "source": "Douleur dia 21",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q017",
-   "notion": "LIF-C02-N22",
-   "type": "flash",
-   "enonce": "Par quelles trois expériences d'apprentissage les parents influencent-ils la douleur de l'enfant ?",
-   "reponse": "① Renforcement\n② Transmission d'informations négatives\n③ Modeling",
-   "explication": "Le père compte autant que la mère comme modèle.",
-   "difficulte": 2,
-   "source": "Douleur dia 34",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q018",
-   "notion": "LIF-C02-N12",
-   "type": "qcm",
-   "enonce": "Théorie du portillon : lequel de ces éléments ferme la porte ?",
-   "choix": [
-    "L'ennui",
-    "La colère",
-    "La relaxation",
-    "L'étendue des lésions",
-    "La focalisation sur la douleur"
-   ],
-   "bonne": 2,
-   "explication": "La relaxation, l'émotion positive, la distraction et la médication ferment la porte.\nL'ennui l'ouvre, comme la colère, la tristesse et l'anxiété.",
-   "difficulte": 1,
-   "source": "Douleur dia 17",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q019",
-   "notion": "LIF-C02-N11",
-   "type": "qcm",
-   "enonce": "Noé se brûle : il retire sa main et veut s'enfuir. Quelle composante de la douleur le pousse à agir ?",
-   "choix": [
-    "Sensorielle-discriminative",
-    "Émotionnelle-motivationnelle",
-    "Cognitive-évaluative"
-   ],
-   "bonne": 1,
-   "explication": "C'est la dimension affective, qui pousse à l'action : attaque ou fuite.\nLa composante sensorielle-discriminative sert à localiser la douleur.",
-   "difficulte": 2,
-   "source": "Douleur dia 15",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q020",
-   "notion": "LIF-C02-N07",
-   "type": "qcm",
-   "enonce": "À propos du modèle biopsychosocial, quelle proposition est fausse ?",
-   "choix": [
-    "Il est à la fois un modèle théorique et un outil clinique",
-    "Il aborde les trois dimensions simultanément",
-    "Il demande la participation active du patient",
-    "« Psychologique » y désigne surtout la psychopathologie",
-    "Il reste mal compris et mal utilisé"
-   ],
-   "bonne": 3,
-   "explication": "« Psychologique » désigne surtout des processus cognitifs, émotionnels et comportementaux normaux.\nLes quatre autres propositions sont dans le cours.",
-   "difficulte": 3,
-   "source": "Douleur dias 10-12",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q021",
-   "notion": "LIF-C02-N09",
-   "type": "qcm",
-   "enonce": "Dans le modèle de McGrath et Hillier (2003), lequel de ces éléments est un processus cognitif ?",
-   "choix": [
-    "L'anxiété",
-    "Le tempérament",
-    "La maturation du système nerveux",
-    "La perception du degré de contrôle",
-    "Les influences familiales et culturelles"
-   ],
-   "bonne": 3,
-   "explication": "L'anxiété est un processus affectif.\nLa maturation du système nerveux est un processus perceptivo-sensoriel.\nLe tempérament et les influences familiales sont des variables individuelles et sociales.",
-   "difficulte": 3,
-   "source": "Douleur dia 13",
-   "refs": [
-    "LIF-C02-R05"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q022",
-   "notion": "LIF-C02-N20",
-   "type": "qcm",
-   "enonce": "Pendant une prise de sang, Tim compte les carreaux du mur. Quelle stratégie de coping utilise-t-il ?",
-   "choix": [
-    "La distraction interne",
-    "La distraction externe",
-    "La focalisation interne",
-    "La recherche d'informations",
-    "Les auto-verbalisations positives",
-    "La recherche de support affectif"
-   ],
-   "bonne": 1,
-   "explication": "Il se centre sur un élément de l'environnement, sans rapport avec la douleur.\nDans la distraction interne, il se centrerait sur une autre partie de son corps.",
-   "difficulte": 2,
-   "source": "Douleur dia 32",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q023",
-   "notion": "LIF-C02-N04",
-   "type": "qcm",
-   "enonce": "À propos de la douleur chronique et de la psychopathologie, quelle réponse est juste ?",
-   "choix": [
-    "La douleur peut avoir des répercussions sur la psychopathologie",
-    "La psychopathologie peut influencer la perception de la douleur",
-    "La fibromyalgie est un exemple cité au cours",
-    "Environ quatre adultes sur dix en douleur chronique présentent une dépression",
-    "Toutes ces réponses sont correctes",
-    "Aucune de ces réponses n'est correcte"
-   ],
-   "bonne": 4,
-   "fin_fixe": 2,
-   "explication": "Le lien va dans les deux sens.\nLa fibromyalgie est citée, comme l'arthrite ou la migraine chronique.\nAaron et al. (2025) : 39 % pour la dépression, 40 % pour l'anxiété.",
-   "difficulte": 2,
-   "source": "Douleur dias 6-7",
-   "refs": [
-    "LIF-C02-R03"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q024",
-   "notion": "LIF-C02-N16",
-   "type": "qcm",
-   "enonce": "Lors d'une prise de sang à 3 jours, des nouveau-nés déjà piqués plusieurs fois pleurent plus que des bébés jamais piqués (Taddio et al., 2002). Que montre ce résultat ?",
-   "choix": [
-    "Une habituation : la répétition diminue la réaction",
-    "Une généralisation de l'anxiété aux personnes en blouse blanche",
-    "Une mémoire de la douleur, qui augmente la réaction suivante",
-    "Une catastrophisation, liée à l'incapacité à faire face"
-   ],
-   "bonne": 2,
-   "explication": "La douleur passée influence l'expérience suivante, dès les premiers jours.\nUne habituation donnerait l'inverse : moins de pleurs.",
-   "difficulte": 2,
-   "source": "Douleur dia 24",
-   "refs": [
-    "LIF-C02-R09"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q025",
-   "notion": "LIF-C02-N18",
-   "type": "qcm",
-   "enonce": "Après plusieurs ponctions, Inès, 4 ans, pleure dès qu'une personne en blouse blanche entre dans sa chambre. De quoi s'agit-il ?",
-   "choix": [
-    "D'une distraction externe",
-    "D'une désensibilisation",
-    "D'une généralisation de la réponse",
-    "D'une recherche de support affectif"
-   ],
-   "bonne": 2,
-   "explication": "L'anxiété ne se limite plus au soin pénible : elle s'étend à la chambre, au médecin, aux blouses blanches.\nUne désensibilisation ferait baisser la peur.",
-   "difficulte": 1,
-   "source": "Douleur dia 27",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q026",
-   "notion": "LIF-C02-N13",
-   "type": "qcm",
-   "enonce": "Léo, 13 ans, migraineux, répète : « Je ne peux rien faire pour arrêter la douleur. » Qu'illustre surtout cette phrase ?",
-   "choix": [
-    "Une auto-efficacité faible",
-    "Une généralisation de la réponse",
-    "Une recherche de support affectif",
-    "Un modeling des parents"
-   ],
-   "bonne": 0,
-   "explication": "Il ne croit pas pouvoir agir sur sa douleur.\nLe manque de contrôle perçu est aussi un des objets de la catastrophisation.\nLa synthèse Mammano y voit un locus de contrôle externe.",
-   "difficulte": 2,
-   "source": "Douleur dias 19, 39",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q027",
-   "notion": "LIF-C02-N19",
-   "type": "qcm",
-   "enonce": "Catastrophisation de la douleur : sur quoi l'inquiétude exagérée ne porte-t-elle pas, d'après la définition du cours ?",
-   "choix": [
-    "Les conséquences négatives de la douleur",
-    "Le manque de contrôle perçu sur les symptômes",
-    "L'incapacité à faire face à la douleur",
-    "La réaction des parents à la douleur",
-    "Aucune : les quatre éléments en font partie"
-   ],
-   "bonne": 3,
-   "fin_fixe": 1,
-   "explication": "La définition cite trois objets : conséquences négatives, manque de contrôle, incapacité à faire face.\nLes parents interviennent autrement : renforcement, informations négatives, modeling.",
-   "difficulte": 3,
-   "source": "Douleur dia 28",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q028",
-   "notion": "LIF-C02-N23",
-   "type": "qcm",
-   "enonce": "Dans la douleur chronique, à quoi sert surtout l'évaluation psychologique, selon le cours ?",
-   "choix": [
-    "À vérifier qu'une lésion organique explique bien la douleur ressentie",
-    "À montrer que la douleur est d'origine psychologique, et non physique",
-    "À prendre le relais quand l'intervention somatique a échoué",
-    "À repérer ce qui peut aggraver la douleur ou empêcher de se soigner"
-   ],
-   "bonne": 3,
-   "explication": "Elle identifie les facteurs psychopathologiques qui pourraient aggraver la douleur ou empêcher la personne de se soigner.\nEnvoyer le patient chez le psy après l'échec du traitement somatique, c'est ce que le modèle biopsychosocial refuse.",
-   "difficulte": 2,
-   "source": "Douleur dias 11, 37",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q029",
-   "notion": "LIF-C02-N10",
-   "type": "ouverte",
-   "enonce": "Expliquez la théorie du portillon (Melzack et Wall, 1965) et montrez, avec un exemple, comment des facteurs psychologiques modifient la douleur.",
-   "reponse_modele": "Melzack et Wall (1965) présentent la perception de la douleur comme un processus interprétatif, influencé par des facteurs psychologiques.\n\n① L'image.\nLes signaux de la douleur passent par des « portes nerveuses ».\nPorte ouverte : la stimulation est douloureuse.\nPorte fermée : il n'y a pas de stimulation, ou elle n'est pas douloureuse.\n\n② Ce qui ouvre la porte.\nL'étendue des lésions, l'anxiété, la tension, l'ennui, la colère, la tristesse et la focalisation sur la douleur.\n\n③ Ce qui ferme la porte.\nLa médication, les émotions positives, la relaxation et la distraction.\n\n④ Trois composantes en interaction.\nLa composante sensorielle-discriminative localise la douleur.\nLa composante émotionnelle-motivationnelle pousse à l'action, par exemple la fuite.\nLa composante cognitive-évaluative évalue les signaux.\n\nExemple : un enfant anxieux, qui fixe l'aiguille, a plus mal. S'il regarde un dessin animé et se détend, la même piqûre est moins douloureuse.",
-   "criteres": [
+  "format": 1,
+  "approche": "LIF",
+  "chapitre": "LIF-C02",
+  "ordre": 2,
+  "titre": "Douleur",
+  "mise_a_jour": "2026-12-25",
+  "dernier_id": {
+    "notion": 23,
+    "question": 32,
+    "reference": 16
+  },
+  "cours": [
     {
-     "texte": "Définit la perception de la douleur comme un processus interprétatif, influencé par des facteurs psychologiques",
-     "points": 2
+      "titre": "1. Définir la douleur",
+      "texte": "Ce module est donné par Céline Stassart (chargée de cours, ULiège).\n\n**Sujet déjà tombé (août 2026) : la définition.**\n\n**Douleur** : une expérience **sensorielle ou émotionnelle déplaisante**, associée à une **lésion réelle ou potentielle** (IASP, 2020).\n\n#### Un cas célèbre (Fisher et al., 1995)\n\nUn ouvrier du bâtiment tombe. Un clou transperce sa chaussure de part en part. Sa douleur est telle qu'on l'emmène en urgence à l'hôpital pour retirer le clou. Les chirurgiens découpent la chaussure : le clou est passé **entre deux orteils**, sans aucune lésion.\n\n**Ce qu'il faut en retenir** : on peut avoir **très mal sans lésion**. Une lésion seulement **potentielle**, ou crue réelle, suffit.\n\n> **Écart avec la source (Raja et al., 2020, pour l'IASP)** : le texte anglais dit « sensorielle **et** émotionnelle », là où la dia dit « ou ». Depuis 2020, il ajoute aussi que l'expérience peut simplement **ressembler** à celle d'une lésion.",
+      "notions": [
+        "LIF-C02-N01"
+      ],
+      "sources": [
+        "Douleur dias 1-2"
+      ],
+      "refs": [
+        "LIF-C02-R01",
+        "LIF-C02-R02"
+      ]
     },
     {
-     "texte": "Explique l'image de la porte ouverte ou fermée",
-     "points": 1
+      "titre": "2. Douleur aiguë et douleur chronique",
+      "texte": "#### Douleur aiguë\n\n- Se reconnaît **facilement** : pleurs, cris, agitation chez l'enfant.\n- Chez l'enfant, elle **peut** être confondue avec la **peur**.\n\n> **Complément (ANSM ; synthèse Mammano 2026-27)** : la dia ne définit pas la douleur aiguë. C'est une douleur **immédiate**, lors d'un choc ou d'une lésion. Elle est **courte**, disparaît avec sa cause et sert d'**alarme**.\n\n#### Douleur chronique\n\n- Douleur qui **persiste au-delà de la durée attendue** par rapport à la cause.\n- Son expression est souvent différente, **moins marquée**.\n- On évalue aussi le **retentissement** sur la vie quotidienne (activités, école, vie sociale), **en plus** de l'intensité et des signes habituels.\n\n> **Complément (ANSM)** : on parle en général de douleur chronique après **3 mois**. Elle ne joue plus son rôle d'alarme.\n\n**Piège** : un enfant qui montre peu sa douleur peut quand même souffrir.",
+      "notions": [
+        "LIF-C02-N02"
+      ],
+      "sources": [
+        "Douleur dias 3-4"
+      ],
+      "refs": [
+        "LIF-C02-R10",
+        "LIF-C02-R16"
+      ]
     },
     {
-     "texte": "Cite au moins deux facteurs qui ouvrent la porte",
-     "points": 2
+      "titre": "3. Impacts de la douleur",
+      "texte": "#### Sur la vie quotidienne\n\nLa douleur a un impact important sur la **qualité de vie** et le **bien-être affectif**. Elle limite l'**autonomie** dans les activités quotidiennes. Toutes les sphères sont touchées : familiale, sociale, scolaire, professionnelle.\n\n#### Douleur et psychopathologie : un lien dans les deux sens\n\n- La douleur a des **répercussions** importantes sur la psychopathologie.\n- La psychopathologie influence la **perception** et la **gestion** de la douleur.\n\n**Exemples** :\n\n- arthrite et dépression ou anxiété ;\n- migraine chronique et anxiété ;\n- douleurs neuropathiques et dépression ou anxiété ;\n- lombalgie chronique ;\n- fibromyalgie ;\n- douleurs abdominales (maladie de Crohn, maladie cœliaque).\n\n#### Les chiffres (Aaron et al., 2025)\n\nRevue systématique de plus de **347 000 adultes** en douleur chronique (études de 2013 à 2023) :\n\n| Trouble | Part des patients |\n|---|---|\n| Dépression | **39 %** |\n| Anxiété | **40 %** |\n| Dépression majeure diagnostiquée | 36,7 % |\n| Trouble anxieux généralisé diagnostiqué | 16,7 % |\n\n**Ce qu'il faut en retenir** : environ **quatre adultes sur dix** en douleur chronique ont des symptômes dépressifs, et autant des symptômes anxieux.\n\n> **Complément (Aaron et al., 2025)** : les taux les plus hauts concernent la **fibromyalgie** (54 % et 55,5 %). Les maux de tête chroniques sont **exclus** de l'étude. Elle ne dit pas lequel, de la douleur ou du trouble, vient en premier.\n\n#### En oncologie : trois sources de douleur\n\n1. Les **gestes de soins** : prise de sang, injections, myélogrammes, biopsies.\n2. Les **traitements** : chirurgie, chimiothérapie, radiothérapie.\n3. Le **cancer lui-même** : infiltration de la tumeur dans les tissus ou les organes.",
+      "notions": [
+        "LIF-C02-N03",
+        "LIF-C02-N04",
+        "LIF-C02-N05"
+      ],
+      "sources": [
+        "Douleur dias 5-8"
+      ],
+      "refs": [
+        "LIF-C02-R03"
+      ]
     },
     {
-     "texte": "Cite au moins deux facteurs qui la ferment",
-     "points": 2
+      "titre": "4. Modèle biomédical et sa critique",
+      "texte": "**George L. Engel**, professeur de psychiatrie et de médecine à l'Université de Rochester, est le premier, en **1977**, à critiquer vivement le **modèle biomédical** de la maladie.\n\nIl critique deux idées de ce modèle :\n\n1. **Le corps est une machine** : la maladie est liée à un dysfonctionnement de cette machine.\n2. **Ce qui accompagne la maladie est d'importance secondaire** : la douleur, les troubles du sommeil, la dépression. Une fois la maladie guérie, ils disparaîtraient.\n\n**En clair** : pour ce modèle, seule la « panne » du corps compte. On la répare, et le reste suit. « Secondaire » veut dire ici **moins important**.\n\n**Pourquoi ces trois exemples ensemble ?** Le cours ne dit pas qu'ils se valent. Il montre que ce modèle les traite tous comme de simples **accompagnements** de la maladie.",
+      "notions": [
+        "LIF-C02-N06"
+      ],
+      "sources": [
+        "Douleur dia 9"
+      ],
+      "refs": [
+        "LIF-C02-R04"
+      ]
     },
     {
-     "texte": "Cite et distingue les trois composantes",
-     "points": 2
+      "titre": "5. Modèle biopsychosocial",
+      "texte": "Il se développe quand le monde médical constate qu'il ne peut pas résoudre certains problèmes cruciaux.\n\n**Idée centrale** : les facteurs **biologiques**, **psychologiques** et **sociaux** participent **simultanément** au maintien de la santé ou au développement de la maladie.\n\n![Modèle biopsychosocial : la santé au croisement des trois types de facteurs. Image de la dia 10.](images/LIF-C02-F01.jpg)\n\n| Facteurs | Contenu |\n|---|---|\n| **Biologiques** | Santé physique, prédispositions génétiques, effet de la médication, système immunitaire, réponse physiologique au stress |\n| **Psychologiques** | Santé mentale, estime de soi, émotions, croyances, perceptions, mémoire, gestion du stress, comportements |\n| **Sociaux** | Proches, famille, travail, traditions culturelles, statut socio-économique, relations personnelles |\n\nIl est **à la fois** :\n\n- un **modèle théorique** : un ensemble cohérent et articulé d'hypothèses qui expliquent la santé et la maladie ;\n- un **outil clinique** : un ensemble de moyens diagnostiques et thérapeutiques directement applicables.\n\n#### Deux ingrédients d'une pratique biopsychosociale\n\n**Premier ingrédient : élargir les perspectives**, dans l'évaluation et dans l'intervention.\n\n- On évalue les attitudes, croyances, attentes, comportements, facteurs émotionnels et relationnels, et le contexte social et culturel. On intervient sur ces facteurs.\n- Les trois dimensions sont abordées **en même temps**. On n'envoie plus le patient « chez le psy » après l'échec d'une intervention somatique.\n- Le travail est **interdisciplinaire**.\n\n**Second ingrédient : la participation active** du patient et de ses proches.\n\n- La simple « prescription » ne suffit pas.\n- On discute les écarts entre l'idée que le patient se fait de sa maladie (représentation **profane**) et la représentation **scientifique**.\n- L'**éducation** et l'**information** sont mises en avant.\n\nLa **relation thérapeutique** en est profondément modifiée.\n\n#### Le modèle le plus abouti, mais mal compris et mal utilisé\n\n**Piège** : « psychologique » désigne surtout des processus cognitifs, émotionnels et comportementaux **normaux**, et non des aspects **psychopathologiques**.\n\nChacun a pu le constater :\n\n- ce qui nous touche émotionnellement a des répercussions **physiques** (par exemple, les symptômes d'anxiété) ;\n- personne ne vit avec une maladie chronique sans **ajustements émotionnels**.",
+      "notions": [
+        "LIF-C02-N07",
+        "LIF-C02-N08"
+      ],
+      "sources": [
+        "Douleur dias 10-12"
+      ],
+      "refs": [
+        "LIF-C02-R04"
+      ]
     },
     {
-     "texte": "Donne un exemple où un facteur psychologique modifie la douleur",
-     "points": 1
+      "titre": "6. Variables en jeu dans la douleur",
+      "texte": "Le modèle de **McGrath et Hillier (2003)** montre pourquoi une même lésion ne fait pas mal de la même façon à tout le monde. *(Le cours écrit « Mc Grath & Hiller ».)*\n\n![Variables en jeu dans l'expérience de la douleur. Redessiné d'après la dia 13.](images/LIF-C02-F02.svg)\n\n#### Les composantes\n\n- **Variables individuelles et sociales** : âge, niveau cognitif, sexe, tempérament, expériences antérieures, influences familiales et culturelles.\n- **Point de départ** : lésion de tissu, stimulation nerveuse.\n- **Point d'arrivée** : expérience **subjective** de la douleur.\n\nEntre les deux, **quatre processus** :\n\n1. **Perceptivo-sensoriels** : maturation du système nerveux.\n2. **Cognitifs** : sélection de l'information, mémoire, interprétation, compréhension, perception du degré de contrôle, attention.\n3. **Affectifs** : émotions négatives (anxiété, colère) et positives.\n4. **Comportements**.\n\n#### Les liens\n\n1. Les variables individuelles et sociales influencent les **quatre processus**.\n2. Ces processus agissent **sur le trajet** entre la lésion et la douleur ressentie : ils le **modulent**.\n\n**Ce qu'il faut en retenir** : la lésion ne détermine pas, à elle seule, la douleur ressentie.\n\nLes sections 8 et 9 détaillent les processus cognitifs, la section 10 les processus affectifs, la section 11 les comportements.",
+      "notions": [
+        "LIF-C02-N09"
+      ],
+      "sources": [
+        "Douleur dias 13, 18, 26, 29"
+      ],
+      "refs": [
+        "LIF-C02-R05",
+        "LIF-C02-R10"
+      ]
+    },
+    {
+      "titre": "7. Théorie du portillon",
+      "texte": "**Melzack et Wall (1965)** : la perception de la douleur est un **processus interprétatif**, qui peut être influencé par des **facteurs psychologiques**. Le cours parle d'un **modèle intégratif**.\n\n**Intérêt clinique (notes de cours)** : cette théorie est **facile à expliquer** au patient. Elle sert à la **psychoéducation** : montrer les aspects et les mécanismes psychologiques qui influencent la douleur.\n\n#### L'image de la porte\n\nLes signaux de la douleur voyagent dans le corps par des « **portes nerveuses** ».\n\n![Théorie du portillon. Redessiné d'après la dia 16.](images/LIF-C02-F03.svg)\n\n- Les stimuli physiques, les émotions, les cognitions, la mémoire et l'attention **agissent sur la porte**.\n- **Porte ouverte** → stimulation **douloureuse**.\n- **Porte fermée** → aucune stimulation, ou stimulation **non douloureuse**.\n\n| | **Ouvre la porte** | **Ferme la porte** |\n|---|---|---|\n| Stimuli physiques | Étendue des lésions | Médication |\n| État émotionnel et cognitif | Anxiété, tension, inquiétudes ; ennui ; colère ; tristesse | Émotion positive ; relaxation |\n| Attention | Se focaliser sur la douleur | Distraction |\n\n**Piège** : l'**ennui** ouvre la porte, comme l'anxiété, la colère ou la tristesse.\n\n#### Trois composantes en interaction\n\nLa perception de la douleur **dépend** de ces trois composantes.\n\n1. **Sensorielle-discriminative** : la base **neurologique**. Elle sert à localiser la douleur et à en situer les propriétés dans l'espace et le temps.\n2. **Émotionnelle-motivationnelle** : la dimension **affective**, qui pousse à l'**action** (attaque ou fuite).\n3. **Cognitive-évaluative** : l'**évaluation** des signaux sensoriels par les facteurs cognitifs.\n\n**Pour les retenir** : je **sens** (où ?), je **réagis** (que faire ?), j'**évalue** (qu'est-ce que cela veut dire ?).\n\n> **Écart avec la source (Melzack, 2011)** : ces trois composantes ne viennent pas de l'article de 1965, mais d'un texte de **Melzack et Casey (1968)**, qui a élargi la théorie du portillon.",
+      "notions": [
+        "LIF-C02-N10",
+        "LIF-C02-N11",
+        "LIF-C02-N12"
+      ],
+      "sources": [
+        "Douleur dias 14-17"
+      ],
+      "refs": [
+        "LIF-C02-R06",
+        "LIF-C02-R07",
+        "LIF-C02-R10"
+      ]
+    },
+    {
+      "titre": "8. Processus cognitifs : contrôle et attention",
+      "texte": "### 1. PERCEPTION DE CONTRÔLE ET SENTIMENT D'AUTO-EFFICACITÉ\n\n**Sentiment d'auto-efficacité** : croyances d'une personne en son efficacité à **contrôler son propre fonctionnement** et à **exercer un contrôle sur les événements** qui affectent sa vie.\n\n- Il a un **rôle clé dans les réactions de stress** : il influence la vigilance envers les menaces potentielles.\n- Le **locus de contrôle** est l'endroit où l'on situe ce contrôle. **Interne** : « je peux agir sur ma douleur ». **Externe** : « cela ne dépend pas de moi ».\n- Ce processus est **très important** dans la gestion des douleurs **chroniques**.\n\n> **Complément (synthèse Mammano 2026-27)** : beaucoup de patients disent qu'ils ne peuvent rien faire contre leur douleur. C'est un locus de contrôle **externe**, qui n'aide pas à faire face. Le but est de les amener vers un locus **interne** : comprendre qu'ils peuvent agir.\n\n### 2. ATTENTION\n\n**Attention** : une ressource que l'on accorde à des tâches ou à des activités. Elle est **limitée**.\n\n- On la répartit entre plusieurs tâches, jusqu'à ce qu'elle ne suffise plus.\n- Les tâches entrent alors en **concurrence** : une seule capte l'attention.\n\n**Quand on a mal** :\n\n1. L'attention va **directement** vers la source de la douleur.\n2. La douleur devient le stimulus le **plus saillant**.\n3. La douleur ressentie **augmente**.\n\nEssayer de **ne pas penser** à la douleur est **voué à l'échec**. Il faut une **autre tâche** : selon **Melzack et Wall (1983)**, toute tâche qui détourne l'attention pourrait réduire, voire inhiber, la douleur, en **intensité** et en **sensations déplaisantes**.",
+      "notions": [
+        "LIF-C02-N13",
+        "LIF-C02-N14"
+      ],
+      "sources": [
+        "Douleur dias 19-21"
+      ],
+      "refs": [
+        "LIF-C02-R10"
+      ]
+    },
+    {
+      "titre": "9. Processus cognitifs : signification et mémoire",
+      "texte": "#### Signification et interprétation\n\n- Tout stimulus qui nous paraît **significatif** déclenche des processus cognitifs.\n- Nous **sélectionnons** sans cesse des informations, et cela influence notre interprétation.\n- Un **dialogue intérieur** accompagne la douleur.\n\n**Exemple** : une même douleur n'a pas le même sens dans un contexte de **guérison** ou de **détérioration**.\n\n#### Mémoire de la douleur\n\n- Se souvenir d'événements douloureux joue un rôle **essentiel** dans les expériences suivantes, avec de possibles conséquences à **long terme**.\n- L'**anticipation anxieuse** augmente la perception de la douleur.\n\n**Deux études chez le nouveau-né** :\n\n| Étude | Qui est comparé ? | Résultat |\n|---|---|---|\n| **Taylor et al. (2000)**, vaccin à **8 semaines** | Naissance difficile, douloureuse, ou naissance normale | Naissance difficile : **cri plus long**, hormones de stress toujours élevées |\n| **Taddio et al. (2002)**, test de Guthrie à **3 jours** | Mère diabétique (nombreux prélèvements dès la naissance) ou bébé sain jamais piqué | Déjà piqués : pleurs et grimaces **plus présents et plus longs** |\n\n**Ce qu'il faut en retenir** : dès les premiers jours, une douleur passée **augmente** la réaction à la douleur suivante.\n\n> **Complément (Taddio et al., 2002)** : 21 bébés par groupe. Les bébés de mère diabétique avaient été piqués au talon de façon répétée pendant les 24 à 36 premières heures. Ils avaient appris à **anticiper** la douleur.\n\n#### Séquelles à long terme : la sensibilisation\n\nLa douleur répétée agit sur le **seuil de perception**. Une confrontation répétée à la maladie et à la souffrance, sans guérison ni amélioration :\n\n- **ne crée pas** d'habituation ni de désensibilisation ;\n- **augmente la sensibilité** à la douleur.\n\n**Prévenir la douleur** = empêcher l'apparition de cette sensibilisation.",
+      "notions": [
+        "LIF-C02-N15",
+        "LIF-C02-N16",
+        "LIF-C02-N17"
+      ],
+      "sources": [
+        "Douleur dias 22-25"
+      ],
+      "refs": [
+        "LIF-C02-R08",
+        "LIF-C02-R09",
+        "LIF-C02-R10"
+      ]
+    },
+    {
+      "titre": "10. Processus affectifs",
+      "texte": "La douleur peut s'accompagner d'**anxiété**, de **stress** ou d'**irritabilité**. Elle prend énormément d'**énergie**, ce qui peut rendre irritable (notes de cours).\n\n#### Chez l'enfant\n\n- Il distingue mal les **signaux de danger** et de **sécurité**.\n- Plus il est jeune, plus les causes et les conséquences lui échappent, et plus ses **défenses cognitives** contre la douleur sont **immatures**.\n- Ces compétences se développent avec l'**âge**.\n- **Généralisation** : l'anxiété ne se limite pas au soin pénible. Elle s'étend à la chambre, au médecin, aux personnes en blouse blanche.\n\n#### Catastrophisation de la douleur\n\n**Définition** : orientation **négative** envers les stimuli douloureux, avec une inquiétude **exagérée ou persévérante** sur :\n\n1. les **conséquences négatives** de la douleur ;\n2. le **manque de contrôle** perçu sur les symptômes ;\n3. l'**incapacité à faire face à la douleur**.\n\n> **Complément (Sciruicchio et al., 2019)** : chez des enfants et des adolescents migraineux, la catastrophisation va avec une moins bonne **qualité de vie**, plus d'**anxiété** et plus de **dépression**.",
+      "notions": [
+        "LIF-C02-N18",
+        "LIF-C02-N19"
+      ],
+      "sources": [
+        "Douleur dias 27-28"
+      ],
+      "refs": [
+        "LIF-C02-R10",
+        "LIF-C02-R11"
+      ]
+    },
+    {
+      "titre": "11. Comportements : stratégies de coping",
+      "texte": "La douleur est un **signal de danger**. Elle déclenche des comportements destinés à **reprendre le contrôle** : les **stratégies de coping**.\n\n#### 1. Centrées sur la situation\n\n- **Évitement**.\n- **Inactivité** ou **activité excessive**.\n\n> **Complément (Lindell et Grimby-Ekman, 2022)** : chez de jeunes adultes, le **stress**, un **sommeil non réparateur** et l'**inactivité physique** augmentent le risque de douleur chronique un an plus tard.\n\n#### Le piège de l'évitement\n\n![Comportement d'évitement. Redessiné d'après la dia 31 ; les noms des axes, absents de la dia, viennent de son texte.](images/LIF-C02-F04.svg)\n\n1. Éviter fait **baisser vite** la peur.\n2. Mais, au fil des évitements, la peur **ne redescend plus à 0**.\n3. À la confrontation suivante, elle **remonte d'un niveau**.\n4. La personne n'a **jamais l'occasion de se confronter à la réalité**.\n5. Les **croyances** se maintiennent et la **peur se renforce**.\n6. La **confiance en soi** et le sentiment de pouvoir faire face (**auto-efficacité**) diminuent.\n\n**Ce qu'il faut en retenir** : l'évitement soulage **tout de suite**, mais entretient la peur **à long terme**. C'est un **cercle vicieux** : plus on évite, plus la peur augmente (notes de cours).\n\n#### 2. Centrées sur les cognitions et les affects\n\n| Stratégie | En quoi elle consiste |\n|---|---|\n| **Recherche d'informations** | Informations pertinentes : questions, observations, lectures |\n| **Distraction externe** | Se centrer sur un élément de l'**environnement**, sans rapport avec la douleur |\n| **Distraction interne** | Se centrer sur une **autre partie du corps** ou une autre sensation |\n| **Focalisation interne** | Se centrer sur la **partie douloureuse** |\n| **Hypervigilance** | Citée sans définition |\n| **Auto-verbalisations positives** | Penser aux bénéfices, à ses réussites passées |\n| **Auto-verbalisations négatives** | Se rappeler la douleur vécue, se dire qu'on ne la supportera pas |\n| **Recherche de support affectif** | Demander à quelqu'un d'accompagner, de parler |\n\n> **Complément (Van Damme et al., 2004)** : l'**hypervigilance** à la douleur est un état d'alerte excessif envers elle.\n\n#### Selon l'âge\n\nLe **jeune enfant** réagit surtout en se focalisant sur la **source de la douleur**. Le développement émotionnel et cognitif rend possibles d'**autres stratégies**.",
+      "notions": [
+        "LIF-C02-N20",
+        "LIF-C02-N21"
+      ],
+      "sources": [
+        "Douleur dias 30-33"
+      ],
+      "refs": [
+        "LIF-C02-R10",
+        "LIF-C02-R12",
+        "LIF-C02-R15"
+      ]
+    },
+    {
+      "titre": "12. Rôle des parents",
+      "texte": "Le comportement des parents influence la façon dont l'enfant **gère sa douleur**. Ils sont des **modèles**, le père comme la mère.\n\n#### Trois expériences d'apprentissage, après des symptômes de douleur et de peur\n\n1. **Renforcement**.\n2. **Transmission d'informations négatives**.\n3. **Modeling** : l'enfant apprend en observant ses parents.\n\n> **Complément (Asmundson et al., 2012 ; Caruso et al., 2021)** : la dia ne donne pas d'exemples. **Renforcement** : dispenser l'enfant de ses activités quand il a mal, ce qui va avec plus d'incapacité. **Modeling** : un parent anxieux montre la peur et l'évitement. À l'inverse, une mère qui soutient l'**autonomie** et pose un **cadre clair** favorise l'adhésion au traitement.\n\n#### Modèle peur-évitement de la douleur chronique (complément)\n\n![Modèle peur-évitement chez l'enfant (Asmundson et al., 2012). Redessiné et traduit d'après la dia reprise dans les synthèses.](images/LIF-C02-F05.svg)\n\n> **Complément (Asmundson et al., 2012 ; synthèses Mammano 2026-27 et Amel)** : ce modèle figure dans les deux synthèses, mais pas dans le PDF de cette année. Il relie la catastrophisation, l'évitement et le rôle des parents.\n>\n> - **Cercle vicieux** : catastrophisation → peur et anxiété liées à la douleur → fuite et évitement → incapacité → douleur plus forte.\n> - **Voie de la guérison** : peu de peur → confrontation → guérison.\n> - **Parents** : leurs réactions et leur façon de gérer la douleur influencent l'enfant, et inversement.",
+      "notions": [
+        "LIF-C02-N22"
+      ],
+      "sources": [
+        "Douleur dia 34"
+      ],
+      "refs": [
+        "LIF-C02-R13",
+        "LIF-C02-R14"
+      ]
+    },
+    {
+      "titre": "13. Avant d'intervenir : le bilan",
+      "texte": "#### Pourquoi un bilan psychologique ?\n\nDans la douleur **chronique**, l'évaluation psychologique est **essentielle** : elle repère les facteurs psychopathologiques qui peuvent **aggraver la douleur** ou **empêcher la personne de se soigner**.\n\n#### Ce qu'on explore\n\n**La douleur et la demande**\n\n- Expliquer la **raison d'être du bilan** : pourquoi il est important qu'un psychologue soit là (notes de cours).\n- **Partir de la douleur** : depuis quand, quelle intensité ? Cela crée l'empathie et la relation thérapeutique.\n- Attentes du patient et motivation pour le traitement.\n\n**Le retentissement**\n\n- Limitations fonctionnelles, niveau d'invalidité, impact sur le sommeil.\n- Répercussions psychologiques : anxiété, tristesse, colère.\n\n**La façon de faire face**\n\n- Stratégies actives ou passives, relaxation, distraction, hyperactivité ou hypoactivité, respect de ses limites.\n- Croyances liées à la douleur.\n- Compréhension du problème : représentations et attributions. Il est important de **reconnaître** la représentation que la personne a de sa douleur (notes de cours).\n- Attitude envers les médicaments : représentations, consommation abusive, non-adhérence.\n- Traits de personnalité liés à la gestion de la douleur : perfectionnisme, trait anxieux, hyperactivité.\n\n**Le contexte**\n\n- Situation familiale et scolaire.\n- Soutien social et familial.\n- Projets de vie.\n\n#### Un outil montré au cours : l'analyse biopsychosociale de la douleur (modèle PSCEBSM)\n\nLa fiche comporte huit cases : description de la douleur ; facteurs **médicaux et somatiques** ; **cognitifs** ; **psychologiques et émotionnels** ; **comportementaux** ; **sociaux** et environnementaux ; **motivation** ; **objectifs** du traitement.",
+      "notions": [
+        "LIF-C02-N23"
+      ],
+      "sources": [
+        "Douleur dias 35-38"
+      ],
+      "refs": [
+        "LIF-C02-R10"
+      ]
+    },
+    {
+      "titre": "14. Cas clinique : les migraines de Léo",
+      "texte": "La seconde version de la dia surligne en rouge les éléments importants : ils sont en **gras** ci-dessous.\n\n#### Le cas\n\nLéo, **13 ans**, a des migraines depuis trois ans. Il a vu un acupuncteur et un ostéopathe, et reçu un traitement homéopathique, sans effet. Il y a deux ans, un neuro-pédiatre lui a prescrit un traitement de crise.\n\n- **Migraines** : **3 à 4 par mois**, surtout **le lundi matin**, de **6 à 24 heures**, douleur à **7/10** sur l'échelle visuelle analogique (EVA). **Leur rythme s'accélère depuis trois ans.** Douleurs des deux côtés, aggravées par l'activité physique, très souvent avec nausées et vomissements, toujours avec vertige.\n- **Céphalées de tension** : 1 à 2 par semaine, de 30 minutes à 5 heures, à 2/10.\n- **Pensées** : il se sent **impuissant** : « **Je ne peux rien faire pour arrêter la douleur** », « Cela ne **s'améliorera jamais** ». Il a **peur qu'on ne le croie pas** et se sent différent des autres. Il **anticipe les crises avec anxiété** : ce pourrait être **grave**, et il **craint** que la douleur augmente.\n- **Comportements** : il **fuit** des activités, de peur qu'une crise se déclenche : moins de handball, invitations refusées. Pendant la crise, il est **en retrait, passif, recroquevillé** sur son lit.\n- **École** : niveau moyen, travail irrégulier, résultats en chute depuis septembre. Il **redoute d'être interrogé et de rater ses contrôles**. Cela déclenche souvent un mal de tête, qui **l'empêche de se concentrer**. Dès qu'il sent des **modifications physiques**, il va à l'infirmerie et veut que ses parents viennent le chercher : environ un jour d'absence par semaine. Les maux de tête **diminuent beaucoup pendant les vacances**.\n- **Situations nouvelles** : **les gérer** donne toujours des maux de tête. Il refuse le voyage scolaire et **ne veut pas dormir chez des amis**. Il y anticipe très souvent des **dangers potentiels**.\n- **Demande** : il consulte un centre spécialisé dans les céphalées. Il veut de l'aide pour ses maux de tête, plus fréquents que l'an passé. Sa mère s'inquiète pour sa scolarité.\n\n#### Relier le cas au cours\n\n> **Proposition d'analyse** (la dia surligne les éléments, sans les nommer ; les synthèses ne donnent pas de correction)\n>\n> - **Douleur chronique** : fréquence, durée et intensité, avec un retentissement sur l'école, le sport et les amis.\n> - **Auto-efficacité faible** : il se sent impuissant, « Je ne peux rien faire ».\n> - **Catastrophisation** : « Cela ne s'améliorera jamais », peur que ce soit grave.\n> - **Anticipation anxieuse** : il attend les crises et les dangers.\n> - **Attention** : il guette les modifications physiques.\n> - **Évitement et inactivité** : il fuit les activités, reste passif et en retrait.\n> - **Parents** : venir le chercher à chaque signe pourrait renforcer le comportement.\n> - **Contexte scolaire** : maux de tête le lundi et avant les contrôles, bien moins fréquents en vacances.",
+      "notions": [
+        "LIF-C02-N13",
+        "LIF-C02-N19",
+        "LIF-C02-N21",
+        "LIF-C02-N22",
+        "LIF-C02-N23"
+      ],
+      "sources": [
+        "Douleur dias 39-40"
+      ]
     }
-   ],
-   "longueur": "10 à 15 lignes",
-   "explication": "Une question sur un modèle d'auteur à expliquer ressemble à celles des anciens examens.",
-   "difficulte": 2,
-   "source": "Douleur dias 14-17",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q030",
-   "notion": "LIF-C02-N07",
-   "type": "ouverte",
-   "enonce": "Comparez le modèle biomédical et le modèle biopsychosocial de la douleur. Qu'est-ce que le second change dans la pratique clinique ?",
-   "reponse_modele": "Le modèle biomédical a été critiqué par Engel dès 1977.\n\n① Modèle biomédical. Le corps est vu comme une machine, et la maladie comme un dysfonctionnement de cette machine.\nLa douleur, les troubles du sommeil ou la dépression sont des symptômes secondaires, censés disparaître avec la maladie.\n\n② Modèle biopsychosocial. Des facteurs biologiques, psychologiques et sociaux participent simultanément à la santé ou à la maladie.\nC'est à la fois un modèle théorique et un outil clinique.\n\n③ Premier changement : élargir les perspectives.\nOn évalue aussi les croyances, les émotions, les comportements et le contexte.\nLes trois dimensions sont abordées en même temps, en équipe interdisciplinaire.\nOn n'envoie plus le patient chez le psy seulement après l'échec du traitement somatique.\n\n④ Second changement : la participation active du patient et de ses proches.\nLa prescription ne suffit pas : on discute les représentations, on informe et on éduque.\n\nAttention : « psychologique » désigne ici surtout des processus normaux, et non la psychopathologie.",
-   "criteres": [
+  ],
+  "references": [
     {
-     "texte": "Décrit le modèle biomédical : corps machine, symptômes secondaires",
-     "points": 2
+      "id": "LIF-C02-R01",
+      "citation": "Raja, S. N., Carr, D. B., Cohen, M., et al. (2020). The revised International Association for the Study of Pain definition of pain: Concepts, challenges, and compromises. *Pain*, 161(9), 1976-1982.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/",
+      "note": "Accès libre"
     },
     {
-     "texte": "Cite Engel (1977) comme auteur de la critique",
-     "points": 1
+      "id": "LIF-C02-R02",
+      "citation": "Fisher et al. (1995). Cas publié dans la rubrique « Minerva » du *British Medical Journal*.",
+      "note": "Cas clinique ; page du journal non trouvée"
     },
     {
-     "texte": "Définit le modèle biopsychosocial : trois types de facteurs, simultanément",
-     "points": 3
+      "id": "LIF-C02-R03",
+      "citation": "Aaron, R. V., Ravyts, S. G., Carnahan, N. D., Bhattiprolu, K., Harte, N., McCaulley, C. C., Vitalicia, L., Rogers, A. B., Wegener, S. T. & Dudeney, J. (2025). Prevalence of depression and anxiety among adults with chronic pain: A systematic review and meta-analysis. *JAMA Network Open*, 8(3), e250268.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11889470/",
+      "note": "Accès libre"
     },
     {
-     "texte": "Explique l'élargissement des perspectives (évaluation, intervention, interdisciplinarité)",
-     "points": 2
+      "id": "LIF-C02-R04",
+      "citation": "Engel, G. L. (1977). The need for a new medical model: A challenge for biomedicine. *Science*, 196(4286), 129-136.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/847460/"
     },
     {
-     "texte": "Explique la participation active du patient et de ses proches",
-     "points": 2
+      "id": "LIF-C02-R05",
+      "citation": "McGrath, P. A. & Hillier, L. M. (2003). Modifying the psychological factors that intensify children's pain and prolong disability. Dans N. L. Schechter, C. B. Berde & M. Yaster (dir.), *Pain in infants, children, and adolescents* (2e éd., p. 85-104). Lippincott Williams & Wilkins.",
+      "note": "Chapitre de livre ; le cours écrit « Hiller »"
+    },
+    {
+      "id": "LIF-C02-R06",
+      "citation": "Melzack, R. & Wall, P. D. (1965). Pain mechanisms: A new theory. *Science*, 150(3699), 971-979.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/5320816/"
+    },
+    {
+      "id": "LIF-C02-R07",
+      "citation": "Melzack, R. (2011). The story of pain. *The Psychologist*, British Psychological Society.",
+      "lien": "https://www.bps.org.uk/psychologist/story-pain",
+      "note": "Complément : non cité au cours ; accès libre"
+    },
+    {
+      "id": "LIF-C02-R08",
+      "citation": "Taylor, A., Fisk, N. M. & Glover, V. (2000). Mode of delivery and subsequent stress response. *The Lancet*, 355(9198), 120.",
+      "lien": "https://doi.org/10.1016/s0140-6736(99)02549-0"
+    },
+    {
+      "id": "LIF-C02-R09",
+      "citation": "Taddio, A., Shah, V., Gilbert-MacLeod, C. & Katz, J. (2002). Conditioning and hyperalgesia in newborns exposed to repeated heel lances. *JAMA*, 288(7), 857-861.",
+      "lien": "https://yorkspace.library.yorku.ca/items/e3da7326-55ca-4e87-9c21-0adead685518",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C02-R10",
+      "citation": "Van Broeck, N. & Van Rillaer, J. (2012). *L'accompagnement psychologique des enfants malades*. Odile Jacob.",
+      "lien": "https://en.odilejacob.fr/catalogue/psychology/child-development/giving-psychological-support-to-seriously-ill-children_9782738127426.php",
+      "note": "Livre, source principale du cours"
+    },
+    {
+      "id": "LIF-C02-R11",
+      "citation": "Sciruicchio, V., Simeone, M., Foschino Barbaro, M. G., Tanzi, R. C., Delussi, M. D., Libro, G., D'Agnano, D., Basiliana, R. & de Tommaso, M. (2019). Pain catastrophizing in childhood migraine: An observational study in a tertiary headache center. *Frontiers in Neurology*, 10, 114.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6384232/",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C02-R12",
+      "citation": "Lindell, M. & Grimby-Ekman, A. (2022). Stress, non-restorative sleep, and physical inactivity as risk factors for chronic pain in young adults: A cohort study. *PLoS ONE*, 17(1), e0262601.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782303/",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C02-R13",
+      "citation": "Caruso, A., Grolnick, W., Rabner, J. & Lebel, A. (2021). Parenting, self-regulation, and treatment adherence in pediatric chronic headache: A self-determination theory perspective. *Journal of Health Psychology*, 26(10), 1637-1650.",
+      "lien": "https://commons.clarku.edu/faculty_psychology/446",
+      "note": "Résumé en ligne"
+    },
+    {
+      "id": "LIF-C02-R14",
+      "citation": "Asmundson, G. J. G., Noel, M., Petter, M. & Parkerson, H. A. (2012). Pediatric fear-avoidance model of chronic pain: Foundation, application and future directions. *Pain Research & Management*, 17(6), 397-405.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659014/",
+      "note": "Complément : non cité au cours ; accès libre"
+    },
+    {
+      "id": "LIF-C02-R15",
+      "citation": "Van Damme, S., Crombez, G., Eccleston, C. & Roelofs, J. (2004). The role of hypervigilance in the experience of pain. Dans G. J. G. Asmundson, J. W. S. Vlaeyen & G. Crombez (dir.), *Understanding and treating the fear of pain*. Oxford University Press.",
+      "lien": "https://researchportal.bath.ac.uk/en/publications/the-role-of-hypervigilance-in-the-experience-of-pain/",
+      "note": "Complément : non cité au cours ; résumé seulement"
+    },
+    {
+      "id": "LIF-C02-R16",
+      "citation": "Agence nationale de sécurité du médicament (ANSM). *Traitement de la douleur*. Dossier thématique.",
+      "lien": "https://ansm.sante.fr/dossiers-thematiques/traitement-de-la-douleur",
+      "note": "Complément : non cité au cours"
     }
-   ],
-   "longueur": "10 à 15 lignes",
-   "explication": "Préciser le sens de « psychologique » montre que le modèle est bien compris.",
-   "difficulte": 2,
-   "source": "Douleur dias 9-12",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q031",
-   "notion": "LIF-C02-N05",
-   "type": "qcm",
-   "enonce": "Un enfant atteint d'un cancer a mal pendant un myélogramme. D'après le cours, à quelle source de douleur en oncologie cela correspond-il ?",
-   "choix": [
-    "Les traitements",
-    "Les gestes de soins",
-    "Le cancer lui-même"
-   ],
-   "bonne": 1,
-   "explication": "Le myélogramme est cité avec les prises de sang, les injections et les biopsies.\nLes traitements sont la chirurgie, la chimiothérapie et la radiothérapie.\nLe cancer lui-même fait mal quand la tumeur infiltre les tissus ou les organes.",
-   "difficulte": 1,
-   "source": "Douleur dia 8",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C02-Q032",
-   "notion": "LIF-C02-N03",
-   "type": "flash",
-   "enonce": "Sur quoi la douleur a-t-elle un impact important au quotidien ?",
-   "reponse": "① Qualité de vie\n② Bien-être affectif\n③ Autonomie dans les activités quotidiennes",
-   "explication": "Toutes les sphères sont touchées : familiale, sociale, scolaire et professionnelle.",
-   "difficulte": 1,
-   "source": "Douleur dia 5",
-   "origine": "generee"
-  }
- ]
+  ],
+  "notions": [
+    {
+      "id": "LIF-C02-N01",
+      "titre": "Douleur (définition)",
+      "definition": "Expérience sensorielle ou émotionnelle déplaisante, associée à une lésion réelle ou potentielle.",
+      "idee_cle": "On peut avoir mal sans lésion.",
+      "auteurs": [
+        "IASP (2020)",
+        "Fisher et al. (1995)"
+      ],
+      "exemple": "L'ouvrier et le clou passé entre ses orteils.",
+      "pieges": [
+        "Une lésion organique n'est pas nécessaire."
+      ],
+      "sources": [
+        "Douleur dia 2"
+      ],
+      "refs": [
+        "LIF-C02-R01",
+        "LIF-C02-R02"
+      ],
+      "liens": [
+        "LIF-C02-N02"
+      ]
+    },
+    {
+      "id": "LIF-C02-N02",
+      "titre": "Douleur aiguë et douleur chronique",
+      "definition": "Aiguë : facile à reconnaître chez l'enfant, mais peut être confondue avec la peur.\nChronique : persiste au-delà de la durée attendue par rapport à la cause.",
+      "idee_cle": "La douleur chronique se voit moins, mais retentit sur toute la vie.",
+      "pieges": [
+        "Dans la douleur chronique, l'expression est moins marquée, pas plus."
+      ],
+      "sources": [
+        "Douleur dias 3-4"
+      ],
+      "liens": [
+        "LIF-C02-N01",
+        "LIF-C02-N03"
+      ]
+    },
+    {
+      "id": "LIF-C02-N03",
+      "titre": "Impacts de la douleur",
+      "definition": "① Qualité de vie\n② Bien-être affectif\n③ Autonomie dans les activités quotidiennes",
+      "idee_cle": "Toutes les sphères de la vie sont touchées.",
+      "sources": [
+        "Douleur dia 5"
+      ],
+      "liens": [
+        "LIF-C02-N02",
+        "LIF-C02-N04"
+      ]
+    },
+    {
+      "id": "LIF-C02-N04",
+      "titre": "Douleur et psychopathologie",
+      "definition": "Influence dans les deux sens : la douleur retentit sur la psychopathologie, et la psychopathologie modifie la perception et la gestion de la douleur.",
+      "idee_cle": "Environ quatre adultes sur dix en douleur chronique sont touchés par la dépression, et autant par l'anxiété.",
+      "auteurs": [
+        "Aaron et al. (2025)"
+      ],
+      "exemple": "Fibromyalgie, migraine chronique, arthrite.",
+      "sources": [
+        "Douleur dias 6-7"
+      ],
+      "refs": [
+        "LIF-C02-R03"
+      ],
+      "liens": [
+        "LIF-C02-N03",
+        "LIF-C02-N23"
+      ]
+    },
+    {
+      "id": "LIF-C02-N05",
+      "titre": "Douleur en oncologie",
+      "definition": "① Gestes de soins\n② Traitements (chirurgie, chimiothérapie, radiothérapie)\n③ Cancer lui-même",
+      "idee_cle": "La douleur ne vient pas seulement de la tumeur.",
+      "sources": [
+        "Douleur dia 8"
+      ]
+    },
+    {
+      "id": "LIF-C02-N06",
+      "titre": "Modèle biomédical",
+      "definition": "Modèle critiqué par Engel, où le corps est une machine et la maladie un dysfonctionnement de cette machine.",
+      "idee_cle": "La douleur y est d'importance secondaire : elle disparaîtrait avec la maladie.",
+      "auteurs": [
+        "Engel (1977)"
+      ],
+      "pieges": [
+        "Engel critique ce modèle ; il ne le défend pas."
+      ],
+      "sources": [
+        "Douleur dia 9"
+      ],
+      "refs": [
+        "LIF-C02-R04"
+      ],
+      "liens": [
+        "LIF-C02-N07"
+      ]
+    },
+    {
+      "id": "LIF-C02-N07",
+      "titre": "Modèle biopsychosocial",
+      "definition": "Représentation de l'être humain où des facteurs biologiques, psychologiques et sociaux participent simultanément à la santé ou à la maladie.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "À la fois modèle théorique et outil clinique.",
+      "auteurs": [
+        "Engel (1977)"
+      ],
+      "pieges": [
+        "« Psychologique » désigne surtout des processus normaux, pas la psychopathologie.",
+        "Il reste mal compris et mal utilisé."
+      ],
+      "sources": [
+        "Douleur dias 10, 12"
+      ],
+      "refs": [
+        "LIF-C02-R04"
+      ],
+      "liens": [
+        "LIF-C02-N06",
+        "LIF-C02-N08"
+      ]
+    },
+    {
+      "id": "LIF-C02-N08",
+      "titre": "Pratique clinique biopsychosociale",
+      "definition": "Deux ingrédients : élargir les perspectives et faire participer activement le patient et ses proches.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "On n'envoie plus chez le psy seulement après l'échec du traitement somatique.",
+      "sources": [
+        "Douleur dia 11"
+      ],
+      "liens": [
+        "LIF-C02-N07",
+        "LIF-C02-N23"
+      ]
+    },
+    {
+      "id": "LIF-C02-N09",
+      "titre": "Modèle de McGrath et Hillier : variables en jeu dans la douleur",
+      "definition": "① Variables individuelles et sociales : âge, sexe, tempérament, expériences antérieures, famille, culture\n② Quatre processus, influencés par ces variables : perceptivo-sensoriels, cognitifs, affectifs, comportements\n③ De la lésion à la douleur ressentie : les quatre processus modulent ce passage\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La lésion ne détermine pas, à elle seule, la douleur.",
+      "auteurs": [
+        "McGrath et Hillier (2003)"
+      ],
+      "pieges": [
+        "Les comportements sont l'un des quatre processus, pas un simple résultat de la douleur."
+      ],
+      "sources": [
+        "Douleur dias 13, 18, 26, 29"
+      ],
+      "refs": [
+        "LIF-C02-R05"
+      ],
+      "liens": [
+        "LIF-C02-N13",
+        "LIF-C02-N14",
+        "LIF-C02-N18",
+        "LIF-C02-N20"
+      ]
+    },
+    {
+      "id": "LIF-C02-N10",
+      "titre": "Théorie du portillon",
+      "definition": "Théorie qui présente la perception de la douleur comme un processus interprétatif, influencé par des facteurs psychologiques.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une porte nerveuse laisse plus ou moins passer la douleur.",
+      "auteurs": [
+        "Melzack et Wall (1965)"
+      ],
+      "sources": [
+        "Douleur dias 14, 16"
+      ],
+      "refs": [
+        "LIF-C02-R06"
+      ],
+      "liens": [
+        "LIF-C02-N11",
+        "LIF-C02-N12"
+      ]
+    },
+    {
+      "id": "LIF-C02-N11",
+      "titre": "Trois composantes de la douleur",
+      "definition": "① Sensorielle-discriminative : localiser et situer dans le temps\n② Émotionnelle-motivationnelle : pousser à l'action\n③ Cognitive-évaluative : évaluer les signaux\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Sentir, réagir, évaluer.",
+      "auteurs": [
+        "Melzack et Wall (1965)"
+      ],
+      "pieges": [
+        "L'attaque ou la fuite relèvent de la composante émotionnelle-motivationnelle."
+      ],
+      "sources": [
+        "Douleur dia 15"
+      ],
+      "refs": [
+        "LIF-C02-R06",
+        "LIF-C02-R07"
+      ],
+      "liens": [
+        "LIF-C02-N10"
+      ]
+    },
+    {
+      "id": "LIF-C02-N12",
+      "titre": "Ouverture et fermeture de la porte",
+      "definition": "Ouvrent : étendue des lésions, anxiété, tension, ennui, colère, tristesse, focalisation.\nFerment : médication, émotion positive, relaxation, distraction.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Les émotions négatives et l'attention portée à la douleur ouvrent la porte.",
+      "auteurs": [
+        "Melzack et Wall (1965)"
+      ],
+      "pieges": [
+        "L'ennui ouvre la porte."
+      ],
+      "sources": [
+        "Douleur dia 17"
+      ],
+      "liens": [
+        "LIF-C02-N10",
+        "LIF-C02-N14"
+      ]
+    },
+    {
+      "id": "LIF-C02-N13",
+      "titre": "Sentiment d'auto-efficacité et perception de contrôle",
+      "definition": "Croyances en son efficacité à contrôler son propre fonctionnement et les événements qui affectent sa vie.",
+      "idee_cle": "Très importante dans la gestion des douleurs chroniques.",
+      "exemple": "« Je ne peux rien faire pour arrêter la douleur » (Léo).",
+      "sources": [
+        "Douleur dia 19"
+      ],
+      "liens": [
+        "LIF-C02-N09",
+        "LIF-C02-N19"
+      ]
+    },
+    {
+      "id": "LIF-C02-N14",
+      "titre": "Attention et douleur",
+      "definition": "Ressource limitée, attirée directement par la source de la douleur, ce qui augmente la douleur ressentie.",
+      "idee_cle": "Se forcer à ne pas y penser échoue ; une autre tâche peut aider.",
+      "auteurs": [
+        "Melzack et Wall (1983)"
+      ],
+      "sources": [
+        "Douleur dias 20-21"
+      ],
+      "liens": [
+        "LIF-C02-N09",
+        "LIF-C02-N12",
+        "LIF-C02-N20"
+      ]
+    },
+    {
+      "id": "LIF-C02-N15",
+      "titre": "Signification de la douleur",
+      "definition": "Sens donné à la douleur d'après les informations que l'on sélectionne et le dialogue intérieur.",
+      "idee_cle": "La même douleur se vit autrement selon son contexte.",
+      "exemple": "Douleur de guérison ou de détérioration.",
+      "sources": [
+        "Douleur dia 22"
+      ],
+      "liens": [
+        "LIF-C02-N19"
+      ]
+    },
+    {
+      "id": "LIF-C02-N16",
+      "titre": "Mémoire de la douleur",
+      "definition": "Souvenir d'événements douloureux, qui influence les expériences suivantes, notamment par l'anticipation anxieuse.",
+      "idee_cle": "Une douleur passée augmente la réaction à la suivante.",
+      "auteurs": [
+        "Taylor et al. (2000)",
+        "Taddio et al. (2002)"
+      ],
+      "exemple": "Les nouveau-nés souvent piqués pleurent davantage lors d'une nouvelle prise de sang.",
+      "sources": [
+        "Douleur dias 23-24"
+      ],
+      "refs": [
+        "LIF-C02-R08",
+        "LIF-C02-R09"
+      ],
+      "liens": [
+        "LIF-C02-N17"
+      ]
+    },
+    {
+      "id": "LIF-C02-N17",
+      "titre": "Sensibilisation à la douleur",
+      "definition": "Augmentation de la sensibilité à la douleur après une confrontation répétée, sans guérison ni amélioration.",
+      "idee_cle": "On ne s'habitue pas à la douleur répétée.",
+      "pieges": [
+        "Ce n'est ni une habituation, ni une désensibilisation."
+      ],
+      "sources": [
+        "Douleur dia 25"
+      ],
+      "liens": [
+        "LIF-C02-N16"
+      ]
+    },
+    {
+      "id": "LIF-C02-N18",
+      "titre": "Émotions et douleur chez l'enfant",
+      "definition": "① Danger et sécurité mal distingués\n② Défenses cognitives immatures\n③ Généralisation de l'anxiété",
+      "idee_cle": "Plus l'enfant est jeune, plus les causes et les conséquences lui échappent.",
+      "exemple": "Peur de toute personne en blouse blanche.",
+      "sources": [
+        "Douleur dia 27"
+      ],
+      "liens": [
+        "LIF-C02-N09"
+      ]
+    },
+    {
+      "id": "LIF-C02-N19",
+      "titre": "Catastrophisation",
+      "definition": "Inquiétude exagérée ou persévérante sur :\n① les conséquences négatives de la douleur\n② le manque de contrôle perçu\n③ l'incapacité à faire face à la douleur",
+      "idee_cle": "Une orientation négative envers les stimuli douloureux.",
+      "exemple": "« Cela ne s'améliorera jamais » (Léo).",
+      "sources": [
+        "Douleur dia 28"
+      ],
+      "refs": [
+        "LIF-C02-R11"
+      ],
+      "liens": [
+        "LIF-C02-N13",
+        "LIF-C02-N15"
+      ]
+    },
+    {
+      "id": "LIF-C02-N20",
+      "titre": "Stratégies de coping",
+      "definition": "Comportements destinés à reprendre le contrôle, centrés sur la situation ou sur les cognitions et les affects.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La douleur est un signal de danger auquel on cherche à répondre.",
+      "pieges": [
+        "Distraction interne : une autre partie du corps. Focalisation interne : la partie douloureuse."
+      ],
+      "sources": [
+        "Douleur dias 30, 32-33"
+      ],
+      "liens": [
+        "LIF-C02-N09",
+        "LIF-C02-N14",
+        "LIF-C02-N21"
+      ]
+    },
+    {
+      "id": "LIF-C02-N21",
+      "titre": "Comportement d'évitement",
+      "definition": "Stratégie centrée sur la situation, qui fait vite baisser la peur mais la renforce à long terme.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Cercle vicieux : sans confrontation à la réalité, les croyances se maintiennent.",
+      "exemple": "Léo réduit le handball et refuse les invitations.",
+      "sources": [
+        "Douleur dia 31"
+      ],
+      "liens": [
+        "LIF-C02-N20",
+        "LIF-C02-N22"
+      ]
+    },
+    {
+      "id": "LIF-C02-N22",
+      "titre": "Influence des parents",
+      "definition": "Trois expériences d'apprentissage :\n① renforcement\n② transmission d'informations négatives\n③ modeling\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Les parents sont des modèles, le père comme la mère.",
+      "auteurs": [
+        "Caruso et al. (2021)"
+      ],
+      "sources": [
+        "Douleur dia 34"
+      ],
+      "refs": [
+        "LIF-C02-R13"
+      ],
+      "liens": [
+        "LIF-C02-N21"
+      ]
+    },
+    {
+      "id": "LIF-C02-N23",
+      "titre": "Bilan psychologique de la douleur",
+      "definition": "Évaluation qui repère les facteurs psychopathologiques pouvant aggraver la douleur ou empêcher de se soigner.",
+      "idee_cle": "On part de la douleur, puis on explore le retentissement, le coping et le contexte.",
+      "auteurs": [
+        "Bioy et Lignier (2020)"
+      ],
+      "sources": [
+        "Douleur dias 36-37"
+      ],
+      "liens": [
+        "LIF-C02-N04",
+        "LIF-C02-N08"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "LIF-C02-Q001",
+      "notion": "LIF-C02-N01",
+      "type": "qcm",
+      "enonce": "Selon la définition du cours, la douleur :",
+      "choix": [
+        "suppose nécessairement une lésion organique, que l'examen médical ou l'imagerie doit pouvoir mettre en évidence",
+        "est une expérience sensorielle ou émotionnelle déplaisante, associée à une lésion réelle ou potentielle",
+        "est une sensation purement physique, dont l'intensité est proportionnelle à l'étendue de la lésion",
+        "est un symptôme secondaire de la maladie, qui disparaît de lui-même dès que celle-ci est guérie"
+      ],
+      "bonne": 1,
+      "explication": "La lésion peut être seulement potentielle : l'ouvrier avait très mal alors que le clou n'avait rien touché.\nLa douleur comme symptôme secondaire, c'est le modèle biomédical critiqué par Engel.\nLe texte anglais de l'IASP dit « sensorielle et émotionnelle ».",
+      "difficulte": 1,
+      "source": "BDQ août 2026, QCM 20 ; Douleur dia 2",
+      "refs": [
+        "LIF-C02-R01"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "LIF-C02-Q002",
+      "notion": "LIF-C02-N01",
+      "type": "flash",
+      "enonce": "Comment le cours définit-il la douleur (IASP, 2020) ?",
+      "reponse": "Une expérience sensorielle ou émotionnelle déplaisante, associée à une lésion réelle ou potentielle.",
+      "explication": "La lésion n'est donc pas nécessaire.\nLe texte anglais de l'IASP dit « sensorielle et émotionnelle ».",
+      "difficulte": 1,
+      "source": "Douleur dia 2",
+      "refs": [
+        "LIF-C02-R01"
+      ],
+      "origine": "generee",
+      "retiree": true
+    },
+    {
+      "id": "LIF-C02-Q003",
+      "notion": "LIF-C02-N10",
+      "type": "flash",
+      "enonce": "Que dit la théorie du portillon, et qui en sont les auteurs ?",
+      "reponse": "La perception de la douleur est un processus interprétatif, influencé par des facteurs psychologiques (Melzack et Wall, 1965).",
+      "explication": "Une porte nerveuse, plus ou moins ouverte, laisse passer la douleur.\nFacile à expliquer au patient : utile en psychoéducation (notes de cours).",
+      "difficulte": 1,
+      "source": "Douleur dias 14, 16",
+      "refs": [
+        "LIF-C02-R06"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q004",
+      "notion": "LIF-C02-N12",
+      "type": "flash",
+      "enonce": "Théorie du portillon : qu'est-ce qui ouvre la porte, et qu'est-ce qui la ferme ?",
+      "reponse": "Ouvrent : lésions étendues, anxiété, ennui, colère, tristesse, focalisation sur la douleur.\nFerment : médication, émotion positive, relaxation, distraction.",
+      "explication": "Trois entrées : stimuli physiques, état émotionnel et cognitif, attention.",
+      "difficulte": 2,
+      "source": "Douleur dia 17",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q005",
+      "notion": "LIF-C02-N11",
+      "type": "flash",
+      "enonce": "Quelles sont les trois composantes de la douleur ?",
+      "reponse": "① Sensorielle-discriminative : localiser la douleur\n② Émotionnelle-motivationnelle : pousser à l'action (attaque, fuite)\n③ Cognitive-évaluative : évaluer les signaux",
+      "explication": "Sentir, réagir, évaluer.\nLe cours les rattache à la théorie du portillon ; elles viennent en fait de Melzack et Casey (1968).",
+      "difficulte": 3,
+      "source": "Douleur dia 15",
+      "refs": [
+        "LIF-C02-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q006",
+      "notion": "LIF-C02-N09",
+      "type": "flash",
+      "enonce": "Modèle de McGrath et Hillier (2003), « variables en jeu dans la douleur » : quels sont ses éléments, et comment sont-ils reliés ?",
+      "reponse": "① Des variables individuelles et sociales influencent quatre processus.\n② Ces processus sont perceptivo-sensoriels, cognitifs, affectifs et comportementaux.\n③ Ils modulent le passage de la lésion à la douleur ressentie.",
+      "explication": "Variables : âge, sexe, tempérament, expériences antérieures, famille, culture.\nLa même lésion ne fait donc pas mal de la même façon à tout le monde.",
+      "difficulte": 3,
+      "source": "Douleur dia 13",
+      "refs": [
+        "LIF-C02-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q007",
+      "notion": "LIF-C02-N09",
+      "type": "flash",
+      "enonce": "Explique les liens du modèle de McGrath et Hillier (2003).",
+      "reponse": "① Les variables individuelles et sociales influencent quatre processus.\n② Ces processus modulent le passage de la lésion à la douleur ressentie.",
+      "explication": "La même lésion ne fait donc pas mal de la même façon à tout le monde.",
+      "difficulte": 3,
+      "source": "Douleur dia 13",
+      "refs": [
+        "LIF-C02-R05"
+      ],
+      "origine": "generee",
+      "retiree": true
+    },
+    {
+      "id": "LIF-C02-Q008",
+      "notion": "LIF-C02-N06",
+      "type": "flash",
+      "enonce": "Quelles sont les deux critiques d'Engel (1977) contre le modèle biomédical ?",
+      "reponse": "① Le corps y est vu comme une machine, et la maladie comme une panne.\n② La douleur, les troubles du sommeil et la dépression y sont d'importance secondaire : ils disparaîtraient avec la maladie.",
+      "explication": "Engel était professeur de psychiatrie et de médecine à Rochester.",
+      "difficulte": 2,
+      "source": "Douleur dia 9",
+      "refs": [
+        "LIF-C02-R04"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q009",
+      "notion": "LIF-C02-N07",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le modèle biopsychosocial ?",
+      "reponse": "Des facteurs biologiques, psychologiques et sociaux participent simultanément à la santé ou à la maladie.",
+      "explication": "C'est à la fois un modèle théorique et un outil clinique.",
+      "difficulte": 1,
+      "source": "Douleur dia 10",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q010",
+      "notion": "LIF-C02-N08",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le modèle biopsychosocial change dans la pratique clinique ?",
+      "reponse": "① On élargit les perspectives : les trois dimensions sont abordées en même temps, en équipe.\n② Le patient et ses proches participent activement.",
+      "explication": "La simple prescription ne suffit pas.\nOn discute les représentations du patient, avec éducation et information.",
+      "difficulte": 2,
+      "source": "Douleur dia 11",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q011",
+      "notion": "LIF-C02-N19",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la catastrophisation de la douleur ?",
+      "reponse": "Une inquiétude exagérée ou persévérante sur :\n① les conséquences négatives de la douleur\n② le manque de contrôle perçu\n③ l'incapacité à faire face à la douleur",
+      "explication": "C'est une orientation négative envers les stimuli douloureux.",
+      "difficulte": 2,
+      "source": "Douleur dia 28",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q012",
+      "notion": "LIF-C02-N21",
+      "type": "flash",
+      "enonce": "Pourquoi l'évitement entretient-il la peur ?",
+      "reponse": "① Il fait vite baisser la peur, mais elle ne redescend plus à 0.\n② Sans confrontation à la réalité, les croyances se maintiennent.\n③ La peur remonte plus haut la fois suivante.",
+      "explication": "La confiance en soi et le sentiment de pouvoir faire face diminuent.",
+      "difficulte": 3,
+      "source": "Douleur dia 31",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q013",
+      "notion": "LIF-C02-N17",
+      "type": "flash",
+      "enonce": "Que produit une douleur répétée, sans guérison ni amélioration ?",
+      "reponse": "Une sensibilisation : la sensibilité à la douleur augmente.",
+      "explication": "Ce n'est ni une habituation, ni une désensibilisation.\nPrévenir la douleur, c'est empêcher cette sensibilisation.",
+      "difficulte": 2,
+      "source": "Douleur dia 25",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q014",
+      "notion": "LIF-C02-N13",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le sentiment d'auto-efficacité ?",
+      "reponse": "La croyance en son efficacité à contrôler son propre fonctionnement et les événements qui affectent sa vie.",
+      "explication": "Processus très important dans la gestion des douleurs chroniques.",
+      "difficulte": 1,
+      "source": "Douleur dia 19",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q015",
+      "notion": "LIF-C02-N02",
+      "type": "flash",
+      "enonce": "Qu'est-ce qui distingue la douleur chronique de la douleur aiguë ?",
+      "reponse": "Aiguë : facile à reconnaître (pleurs, cris, agitation).\nChronique : dure au-delà de la durée attendue, avec une expression moins marquée.",
+      "explication": "Dans la douleur chronique, évaluer aussi le retentissement sur la vie quotidienne.\nChez l'enfant, la douleur aiguë peut être confondue avec la peur.",
+      "difficulte": 1,
+      "source": "Douleur dias 3-4",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q016",
+      "notion": "LIF-C02-N14",
+      "type": "flash",
+      "enonce": "Pourquoi essayer de « ne pas penser à la douleur » échoue-t-il, et que faire à la place ?",
+      "reponse": "L'attention va directement vers la douleur, stimulus le plus saillant.\nIl faut une autre tâche, qui détourne l'attention.",
+      "explication": "Essayer de ne pas y penser, c'est encore y penser.\nSelon Melzack et Wall (1983), une telle tâche pourrait réduire l'intensité perçue et les sensations déplaisantes.",
+      "difficulte": 2,
+      "source": "Douleur dia 21",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q017",
+      "notion": "LIF-C02-N22",
+      "type": "flash",
+      "enonce": "Par quelles trois expériences d'apprentissage les parents influencent-ils la douleur de l'enfant ?",
+      "reponse": "① Renforcement\n② Transmission d'informations négatives\n③ Modeling",
+      "explication": "Exemples ajoutés, absents de la dia :\nRenforcement : dispenser l'enfant de ses activités quand il a mal.\nInformations négatives : lui dire « tu vas avoir très mal ».\nModeling : il voit son parent avoir peur et éviter.\nLe père compte autant que la mère comme modèle.",
+      "difficulte": 2,
+      "source": "Douleur dia 34",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q018",
+      "notion": "LIF-C02-N12",
+      "type": "qcm",
+      "enonce": "Théorie du portillon : lequel de ces éléments ferme la porte ?",
+      "choix": [
+        "L'ennui",
+        "La colère",
+        "La relaxation",
+        "L'étendue des lésions",
+        "La focalisation sur la douleur"
+      ],
+      "bonne": 2,
+      "explication": "La relaxation, l'émotion positive, la distraction et la médication ferment la porte.\nL'ennui l'ouvre, comme la colère, la tristesse et l'anxiété.",
+      "difficulte": 1,
+      "source": "Douleur dia 17",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q019",
+      "notion": "LIF-C02-N11",
+      "type": "qcm",
+      "enonce": "Noé se brûle : il retire sa main et veut s'enfuir. Quelle composante de la douleur le pousse à agir ?",
+      "choix": [
+        "Sensorielle-discriminative",
+        "Émotionnelle-motivationnelle",
+        "Cognitive-évaluative"
+      ],
+      "bonne": 1,
+      "explication": "C'est la dimension affective, qui pousse à l'action : attaque ou fuite.\nLa composante sensorielle-discriminative sert à localiser la douleur.",
+      "difficulte": 2,
+      "source": "Douleur dia 15",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q020",
+      "notion": "LIF-C02-N07",
+      "type": "qcm",
+      "enonce": "À propos du modèle biopsychosocial, quelle proposition est fausse ?",
+      "choix": [
+        "Il est à la fois un modèle théorique et un outil clinique",
+        "Il aborde les trois dimensions simultanément",
+        "« Psychologique » y désigne surtout la psychopathologie",
+        "Il reste mal compris et mal utilisé"
+      ],
+      "bonne": 2,
+      "explication": "« Psychologique » désigne surtout des processus cognitifs, émotionnels et comportementaux normaux.\nLes trois autres propositions sont dans le cours.",
+      "difficulte": 3,
+      "source": "Douleur dias 10-12",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q021",
+      "notion": "LIF-C02-N09",
+      "type": "qcm",
+      "enonce": "Dans le modèle de McGrath et Hillier (2003), lequel de ces éléments est un processus cognitif ?",
+      "choix": [
+        "L'anxiété",
+        "Le tempérament",
+        "La maturation du système nerveux",
+        "La perception du degré de contrôle",
+        "Les influences familiales et culturelles"
+      ],
+      "bonne": 3,
+      "explication": "L'anxiété est un processus affectif.\nLa maturation du système nerveux est un processus perceptivo-sensoriel.\nLe tempérament et les influences familiales sont des variables individuelles et sociales.",
+      "difficulte": 3,
+      "source": "Douleur dia 13",
+      "refs": [
+        "LIF-C02-R05"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q022",
+      "notion": "LIF-C02-N20",
+      "type": "qcm",
+      "enonce": "Pendant une prise de sang, Tim compte les carreaux du mur. Quelle stratégie de coping utilise-t-il ?",
+      "choix": [
+        "La distraction interne",
+        "La distraction externe",
+        "La focalisation interne",
+        "La recherche d'informations",
+        "Les auto-verbalisations positives",
+        "La recherche de support affectif"
+      ],
+      "bonne": 1,
+      "explication": "Il se centre sur un élément de l'environnement, sans rapport avec la douleur.\nDans la distraction interne, il se centrerait sur une autre partie de son corps.",
+      "difficulte": 2,
+      "source": "Douleur dia 32",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q023",
+      "notion": "LIF-C02-N04",
+      "type": "qcm",
+      "enonce": "À propos de la douleur chronique et de la psychopathologie, quelle réponse est juste ?",
+      "choix": [
+        "La douleur peut avoir des répercussions sur la psychopathologie",
+        "La psychopathologie peut influencer la perception de la douleur",
+        "La fibromyalgie est un exemple cité au cours",
+        "Environ quatre adultes sur dix en douleur chronique présentent une dépression",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 2,
+      "explication": "Le lien va dans les deux sens.\nLa fibromyalgie est citée, comme l'arthrite ou la migraine chronique.\nAaron et al. (2025) : 39 % pour la dépression, 40 % pour l'anxiété.",
+      "difficulte": 2,
+      "source": "Douleur dias 6-7",
+      "refs": [
+        "LIF-C02-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q024",
+      "notion": "LIF-C02-N16",
+      "type": "qcm",
+      "enonce": "Lors d'une prise de sang à 3 jours, des nouveau-nés déjà piqués plusieurs fois pleurent plus que des bébés jamais piqués (Taddio et al., 2002). Que montre ce résultat ?",
+      "choix": [
+        "Une habituation : la répétition diminue la réaction",
+        "Une généralisation de l'anxiété aux personnes en blouse blanche",
+        "Une mémoire de la douleur, qui augmente la réaction suivante",
+        "Une catastrophisation, liée à l'incapacité à faire face"
+      ],
+      "bonne": 2,
+      "explication": "La douleur passée influence l'expérience suivante, dès les premiers jours.\nUne habituation donnerait l'inverse : moins de pleurs.",
+      "difficulte": 2,
+      "source": "Douleur dia 24",
+      "refs": [
+        "LIF-C02-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q025",
+      "notion": "LIF-C02-N18",
+      "type": "qcm",
+      "enonce": "Après plusieurs ponctions, Inès, 4 ans, pleure dès qu'une personne en blouse blanche entre dans sa chambre. De quoi s'agit-il ?",
+      "choix": [
+        "D'une distraction externe",
+        "D'une désensibilisation",
+        "D'une généralisation de la réponse",
+        "D'une recherche de support affectif"
+      ],
+      "bonne": 2,
+      "explication": "L'anxiété ne se limite plus au soin pénible : elle s'étend à la chambre, au médecin, aux blouses blanches.\nUne désensibilisation ferait baisser la peur.",
+      "difficulte": 1,
+      "source": "Douleur dia 27",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q026",
+      "notion": "LIF-C02-N13",
+      "type": "qcm",
+      "enonce": "Léo, 13 ans, migraineux, répète : « Je ne peux rien faire pour arrêter la douleur. » Qu'illustre surtout cette phrase ?",
+      "choix": [
+        "Une auto-efficacité faible",
+        "Une généralisation de la réponse",
+        "Une recherche de support affectif",
+        "Un modeling des parents"
+      ],
+      "bonne": 0,
+      "explication": "Il ne croit pas pouvoir agir sur sa douleur.\nLe manque de contrôle perçu est aussi un des objets de la catastrophisation.\nLa synthèse Mammano y voit un locus de contrôle externe.",
+      "difficulte": 2,
+      "source": "Douleur dias 19, 39",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q027",
+      "notion": "LIF-C02-N19",
+      "type": "qcm",
+      "enonce": "Catastrophisation de la douleur : sur quoi l'inquiétude exagérée ne porte-t-elle pas, d'après la définition du cours ?",
+      "choix": [
+        "Les conséquences négatives de la douleur",
+        "Le manque de contrôle perçu sur les symptômes",
+        "L'incapacité à faire face à la douleur",
+        "La réaction des parents à la douleur",
+        "Aucune : les quatre éléments en font partie"
+      ],
+      "bonne": 3,
+      "fin_fixe": 1,
+      "explication": "La définition cite trois objets : conséquences négatives, manque de contrôle, incapacité à faire face.\nLes parents interviennent autrement : renforcement, informations négatives, modeling.",
+      "difficulte": 3,
+      "source": "Douleur dia 28",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q028",
+      "notion": "LIF-C02-N23",
+      "type": "qcm",
+      "enonce": "Dans la douleur chronique, à quoi sert surtout l'évaluation psychologique, selon le cours ?",
+      "choix": [
+        "À vérifier qu'une lésion organique explique bien la douleur ressentie",
+        "À montrer que la douleur est d'origine psychologique, et non physique",
+        "À prendre le relais quand l'intervention somatique a échoué",
+        "À repérer ce qui peut aggraver la douleur ou empêcher de se soigner"
+      ],
+      "bonne": 3,
+      "explication": "Elle identifie les facteurs psychopathologiques qui pourraient aggraver la douleur ou empêcher la personne de se soigner.\nEnvoyer le patient chez le psy après l'échec du traitement somatique, c'est ce que le modèle biopsychosocial refuse.",
+      "difficulte": 2,
+      "source": "Douleur dias 11, 37",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q029",
+      "notion": "LIF-C02-N10",
+      "type": "ouverte",
+      "enonce": "Expliquez la théorie du portillon (Melzack et Wall, 1965) et montrez, avec un exemple, comment des facteurs psychologiques modifient la douleur.",
+      "reponse_modele": "Melzack et Wall (1965) présentent la perception de la douleur comme un processus interprétatif, influencé par des facteurs psychologiques.\n\n① L'image.\nLes signaux de la douleur passent par des « portes nerveuses ».\nPorte ouverte : la stimulation est douloureuse.\nPorte fermée : il n'y a pas de stimulation, ou elle n'est pas douloureuse.\n\n② Ce qui ouvre la porte.\nL'étendue des lésions, l'anxiété, la tension, l'ennui, la colère, la tristesse et la focalisation sur la douleur.\n\n③ Ce qui ferme la porte.\nLa médication, les émotions positives, la relaxation et la distraction.\n\n④ Trois composantes en interaction.\nLa composante sensorielle-discriminative localise la douleur.\nLa composante émotionnelle-motivationnelle pousse à l'action, par exemple la fuite.\nLa composante cognitive-évaluative évalue les signaux.\n\nExemple : un enfant anxieux, qui fixe l'aiguille, a plus mal. S'il regarde un dessin animé et se détend, la même piqûre est moins douloureuse.",
+      "criteres": [
+        {
+          "texte": "Définit la perception de la douleur comme un processus interprétatif, influencé par des facteurs psychologiques",
+          "points": 2
+        },
+        {
+          "texte": "Explique l'image de la porte ouverte ou fermée",
+          "points": 1
+        },
+        {
+          "texte": "Cite au moins deux facteurs qui ouvrent la porte",
+          "points": 2
+        },
+        {
+          "texte": "Cite au moins deux facteurs qui la ferment",
+          "points": 2
+        },
+        {
+          "texte": "Cite et distingue les trois composantes",
+          "points": 2
+        },
+        {
+          "texte": "Donne un exemple où un facteur psychologique modifie la douleur",
+          "points": 1
+        }
+      ],
+      "longueur": "10 à 15 lignes",
+      "explication": "Une question sur un modèle d'auteur à expliquer ressemble à celles des anciens examens.",
+      "difficulte": 2,
+      "source": "Douleur dias 14-17",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q030",
+      "notion": "LIF-C02-N07",
+      "type": "ouverte",
+      "enonce": "Comparez le modèle biomédical et le modèle biopsychosocial de la douleur. Qu'est-ce que le second change dans la pratique clinique ?",
+      "reponse_modele": "Le modèle biomédical a été critiqué par Engel dès 1977.\n\n① Modèle biomédical. Le corps est vu comme une machine, et la maladie comme un dysfonctionnement de cette machine.\nLa douleur, les troubles du sommeil ou la dépression sont d'importance secondaire : ils disparaîtraient avec la maladie.\n\n② Modèle biopsychosocial. Des facteurs biologiques, psychologiques et sociaux participent simultanément à la santé ou à la maladie.\nC'est à la fois un modèle théorique et un outil clinique.\n\n③ Premier changement : élargir les perspectives.\nOn évalue aussi les croyances, les émotions, les comportements et le contexte.\nLes trois dimensions sont abordées en même temps, en équipe interdisciplinaire.\nOn n'envoie plus le patient chez le psy seulement après l'échec du traitement somatique.\n\n④ Second changement : la participation active du patient et de ses proches.\nLa prescription ne suffit pas : on discute les représentations, on informe et on éduque.\n\nAttention : « psychologique » désigne ici surtout des processus normaux, et non la psychopathologie.",
+      "criteres": [
+        {
+          "texte": "Décrit le modèle biomédical : corps machine, symptômes secondaires",
+          "points": 2
+        },
+        {
+          "texte": "Cite Engel (1977) comme auteur de la critique",
+          "points": 1
+        },
+        {
+          "texte": "Définit le modèle biopsychosocial : trois types de facteurs, simultanément",
+          "points": 3
+        },
+        {
+          "texte": "Explique l'élargissement des perspectives (évaluation, intervention, interdisciplinarité)",
+          "points": 2
+        },
+        {
+          "texte": "Explique la participation active du patient et de ses proches",
+          "points": 2
+        }
+      ],
+      "longueur": "10 à 15 lignes",
+      "explication": "Préciser le sens de « psychologique » montre que le modèle est bien compris.",
+      "difficulte": 2,
+      "source": "Douleur dias 9-12",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q031",
+      "notion": "LIF-C02-N05",
+      "type": "qcm",
+      "enonce": "Un enfant atteint d'un cancer a mal pendant un myélogramme. D'après le cours, à quelle source de douleur en oncologie cela correspond-il ?",
+      "choix": [
+        "Les traitements",
+        "Les gestes de soins",
+        "Le cancer lui-même"
+      ],
+      "bonne": 1,
+      "explication": "Le myélogramme est cité avec les prises de sang, les injections et les biopsies.\nLes traitements sont la chirurgie, la chimiothérapie et la radiothérapie.\nLe cancer lui-même fait mal quand la tumeur infiltre les tissus ou les organes.",
+      "difficulte": 1,
+      "source": "Douleur dia 8",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C02-Q032",
+      "notion": "LIF-C02-N03",
+      "type": "flash",
+      "enonce": "Sur quoi la douleur a-t-elle un impact important au quotidien ?",
+      "reponse": "① Qualité de vie\n② Bien-être affectif\n③ Autonomie dans les activités quotidiennes",
+      "explication": "Toutes les sphères sont touchées : familiale, sociale, scolaire et professionnelle.",
+      "difficulte": 1,
+      "source": "Douleur dia 5",
+      "origine": "generee"
+    }
+  ]
 }

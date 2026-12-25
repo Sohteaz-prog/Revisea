@@ -1,1426 +1,1456 @@
 {
- "format": 1,
- "approche": "LIF",
- "chapitre": "LIF-C03",
- "ordre": 3,
- "titre": "Introduction à la psychogérontologie",
- "mise_a_jour": "2026-12-25",
- "dernier_id": {
-  "notion": 27,
-  "question": 30,
-  "reference": 20
- },
- "cours": [
-  {
-   "titre": "1. Discipline spécifique",
-   "texte": "Ce module est donné par **Stéphane Adam**.\n\nLa **psychogérontologie** est une **discipline spécifique**, comme la psychologie de l'enfant (Amieva, Bergua et Adam, 2018). Elle a :\n\n1. des **contextes** différents ;\n2. des **enjeux cliniques** spécifiques ;\n3. des **modèles et théories** spécifiques, ce qui exige une spécialisation ;\n4. une **méthodologie** propre.\n\nLe cours suit trois temps : l'**histoire** de la discipline (sections 2 à 9), le **cadre clinique** (sections 10 à 12), les **thématiques** propres au vieillissement (sections 13 à 18).",
-   "notions": [
-    "LIF-C03-N01"
-   ],
-   "sources": [
-    "Psychogérontologie dias 1-2"
-   ],
-   "refs": [
-    "LIF-C03-R01"
-   ]
-  },
-  {
-   "titre": "2. 1960-1980 : une vieillesse délaissée",
-   "texte": "La psychologie apparaît comme **domaine spécifique au sein de la gérontologie**. Mais les travaux sur le vieillissement sont presque absents.\n\n- **Cariou** (1982) s'étonne de leur quasi-absence.\n- **Piéron** (1960) rappelle qu'il a fallu attendre **1930** pour les premières études psychologiques sur le vieillissement.\n\n#### Pourquoi ? Des préjugés tenaces\n\nLes psychologues auraient été victimes de l'image d'une vieillesse « **naufrage** » et « **maladie** ».\n\n| Auteur | Idée |\n|---|---|\n| **Térence** (161 av. J.-C.) | La vieillesse est, par elle-même, une maladie |\n| **Aristote** | La vieillesse est une « maladie naturelle » |\n| **Freud** (1904) | Après 50 ans, plus assez de plasticité psychique pour une psychanalyse : les « vieilles gens » ne sont plus éducables |\n| **Ferenczi** (1921) | En vieillissant, on redevient narcissique comme un enfant, cynique, méchant et avare ; la libido régresse à des étapes prégénitales |\n| **Simone de Beauvoir** (1970) | Elle **dénonce** : la société traite si mal les vieillards qu'on peut douter qu'ils soient des hommes ; la vieillesse est un secret honteux, un sujet interdit |\n\n**Ce qu'il faut en retenir** : si la vieillesse est une **maladie**, elle est avant tout l'affaire des **médecins**, pas des psychologues.\n\n**Piège** : Simone de Beauvoir ne partage pas ce regard, elle le critique.\n\n#### Jusqu'à quand se développe-t-on ?\n\n| Auteurs | Le développement s'arrête |\n|---|---|\n| **Freud** (1904) | à l'**enfance** (personnalité) |\n| **Levinson** (1978), **Frieze** (1978), **Gilligan** (1979) | à l'**âge adulte** |\n| **Bühler** (1967), **Erikson** (1968, 1980) | vers **60 ans** |\n\nLa vie psychique **au-delà de 65 ans** semble donc **délaissée par tous**.",
-   "notions": [
-    "LIF-C03-N02",
-    "LIF-C03-N03"
-   ],
-   "sources": [
-    "Psychogérontologie dias 3-14"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ]
-  },
-  {
-   "titre": "3. 1960-1980 : les prémices d'un changement",
-   "texte": "#### Dans la recherche\n\n- **S. Pacaud** est la première psychologue d'une unité de recherche à s'intéresser au vieillissement en France.\n- Pour elle (1965), la gérontologie n'étudie pas que les personnes âgées : elle s'intéresse à des processus qui vont **de la naissance à la mort**.\n- **Début des années 70** : recherches et publications sur la psychologie du vieillissement **augmentent**.\n\n#### Sur le terrain, à l'hôpital\n\nLe psychologue connaît une « **grande solitude** » :\n\n1. pas de **support théorique** ;\n2. pas de **formation** spécifique sur la personne âgée ;\n3. pas de **collègues** avec qui partager son expérience ;\n4. des **outils** appris pendant les études, inutilisables dans la majorité des cas.",
-   "notions": [
-    "LIF-C03-N04"
-   ],
-   "sources": [
-    "Psychogérontologie dias 15-17"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ]
-  },
-  {
-   "titre": "4. 1981-1999 : des approches plurielles",
-   "texte": "#### Un « avant » et un « après » 1985\n\nLes travaux sur le vieillissement augmentent **nettement**, dans tous les domaines. La dia associe ce tournant à **Rita Hayworth**, à sa fille **Yasmin Aga Khan** et à **Alzheimer's Disease International** (ADI, 1985).\n\n> **Complément (synthèses Mammano 2026-27 et Amel)** : Rita Hayworth, actrice célèbre, avait la maladie d'Alzheimer. Sa médiatisation et l'action de sa fille ont fait connaître la maladie et relancé la recherche.\n\n> **Écart avec la source (site d'ADI)** : l'association a été fondée en **1984**, puis enregistrée en **1985**.\n\n#### Recherche expérimentale\n\n- Aspects **psychophysiologiques** du vieillissement : temps de réaction, vision, audition.\n- **Vieillissement cognitif**.\n- **Comparaisons** jeunes / personnes âgées.\n\n**Limites** : ces études vont **rarement au-delà de 75-80 ans**, et restent « **modestes** » en France.\n\n#### Psychologie clinique\n\nÀ partir du milieu des années 80, et surtout dans les années 90, les cliniciens se regroupent par région : associations, groupes de travail, séminaires, colloques. Naissent aussi les **premières formations** et les **premiers enseignements** sur la vieillesse.\n\nQuatre thèmes :\n\n1. **Thérapie des démences** (Grosclaude, 1995, 1996).\n2. **Soutien des familles** de patients déments (Ploton, 1998).\n3. **Métier de psychologue** en gériatrie (Villerbu, 1995).\n4. **Épreuves projectives** (Péruchon, 1990, 1994).\n\nLe psychologue est toujours seul, mais un peu mieux « **outillé** » : MMSE en version française, RL/RI-16, BEM 144.",
-   "notions": [
-    "LIF-C03-N05",
-    "LIF-C03-N06"
-   ],
-   "sources": [
-    "Psychogérontologie dias 18-23"
-   ],
-   "refs": [
-    "LIF-C03-R02",
-    "LIF-C03-R03"
-   ]
-  },
-  {
-   "titre": "5. 1981-1999 : une discipline intégrative",
-   "texte": "**Psychologies du vieillissement, ou psychogérontologie ?**\n\nIl existe **des** psychologues : systémicien, psychologue TCC, psychologue de la santé, neuropsychologue… Le **psychogérontologue** les englobe.\n\nPour **Jean Bouisson** (2018), la psychogérontologie naît de la nécessité d'**intégrer des données multiples et complexes**, issues de disciplines parfois très proches, parfois très distantes, par leurs **méthodes** et leurs **objectifs**.\n\n**Ce qu'il faut en retenir** : la psychogérontologie est, **par essence, une discipline intégrative**.\n\nLa fin de la période voit aussi :\n\n- la **littérature scientifique** augmenter : revues *Psychology and Aging*, *Journal of Gerontology* ;\n- les **études de cohortes** apparaître : étude de Berlin (Berlin Aging Study), cohorte PAQUID.",
-   "notions": [
-    "LIF-C03-N07"
-   ],
-   "sources": [
-    "Psychogérontologie dias 24-27"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ]
-  },
-  {
-   "titre": "6. 2000-2015 : une société qui vieillit",
-   "texte": "**La psychogérontologie, ou juste ses prémices ?** L'évolution majeure est celle de la **société**.\n\n#### Démographie\n\nLa « **vague démographique** » vient des baby-boomers, devenus « papy-boomers » (North et Fiske, 2015).\n\n| Population | Avant | Après |\n|---|---|---|\n| **65 ans et +**, pays de l'OCDE | 9 % (1960), 17 % (2018) | **27,1 %** (2050) |\n| **80 ans et +**, pays de l'OCDE | 4,6 % (2017) | **10,1 %** (2050) |\n| **80 ans et +**, Wallonie | 5,1 % (2021) | **11,3 %** (2071) |\n\n**Ce qu'il faut en retenir** : la part des **80 ans et plus** fait **plus que doubler**.\n\n#### Des mots nouveaux\n\nL'espérance de vie augmente toujours. On ne dit plus « vieux » ni « vieillard », mais « **seniors** », « **3e âge** », « **4e âge** » ou « **aînés** ».\n\n#### De la famille à trois étages à la famille à quatre étages\n\n![Famille à trois étages et famille à quatre étages. Redessiné d'après les dias 36 et 37.](images/LIF-C03-F01.svg)\n\n**Nouvel enjeu clinique** : les retraités du 3e âge sont pris entre deux générations. Ils sont à la fois **aidants** d'un parent du 4e âge et **grands-parents**.\n\n#### Mais : la « tyrannie du bien-vieillir »\n\n**Jeunisme** : on se sent **coupable de se laisser aller à vieillir**. Le « bien-vieillir » devient un culte, voire une **tyrannie**.",
-   "notions": [
-    "LIF-C03-N08",
-    "LIF-C03-N09",
-    "LIF-C03-N10"
-   ],
-   "sources": [
-    "Psychogérontologie dias 28-38"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ]
-  },
-  {
-   "titre": "7. 2000-2015 : crises et nouveau regard",
-   "texte": "#### Événements marquants\n\n- **Canicule de 2003** : **15 000** personnes âgées décèdent, par **déshydratation**. Les consciences se réveillent sur la prise en charge **médico-sociale** des aînés.\n- La dia compare ce pic de décès à celui du **Covid-19** en 2020.\n\n**Effet « boost »** : les avancées s'accélèrent en gériatrie et dans d'autres domaines, dont la **psychologie**.\n\n#### Deux regards sur le vieillissement\n\n| **Vision « défectologique »** | **Nouveau regard** |\n|---|---|\n| Chercher ce qui est **perdu** avec l'âge | Chercher ce que les aînés ont à nous **apprendre** |\n| Déclin cognitif, deuil, dépendance | Bonheur qui augmente avec l'âge (maturité émotionnelle), sentiment d'utilité et bénévolat, théories de l'**adaptation**, **zones bleues** |\n\n**Sujet déjà tombé (janvier 2025)** : citer trois moments historiques qui ont mis en lumière les personnes âgées et fait avancer la recherche. Le cours en donne trois :\n\n1. le tournant de **1985** et la maladie d'Alzheimer (section 4) ;\n2. le **vieillissement de la population** dans les années 2000 (section 6) ;\n3. la **canicule de 2003**.",
-   "notions": [
-    "LIF-C03-N11",
-    "LIF-C03-N12"
-   ],
-   "sources": [
-    "Psychogérontologie dias 39-42"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ]
-  },
-  {
-   "titre": "8. Zones bleues",
-   "texte": "**Sujet déjà tombé (janvier 2024, janvier et août 2026).**\n\n**Michel Poulain** est un démographe belge, professeur émérite à l'UCLouvain et chercheur à l'université de Tallinn (Estonie). Ses études cherchent à comprendre la **longévité**.\n\n- **Record validé** : Jeanne Calment (France), 122 ans et 164 jours (1875-1997). Les huit suivantes de la liste ont vécu de 117 à 119 ans ; ce sont toutes des femmes.\n- **Wallonie** : 818 centenaires au 1er janvier 2022.\n\n#### La question posée\n\nPourquoi des centenaires vivent-ils **nettement plus longtemps** que les gens autour d'eux, dans un **même environnement physique** et une **même société** ? Deux pistes : la **génétique** et le **style de vie**.\n\n#### Un angle nouveau : la répartition sur le territoire\n\n![Répartition des centenaires sur un territoire. Redessiné d'après les dias 48 et 49.](images/LIF-C03-F02.svg)\n\n**Zone bleue** : une répartition **non aléatoire** des centenaires, avec une **poche de longévité**.\n\n**Piège** : « beaucoup de centenaires » (b) ne suffit pas. Il faut qu'ils soient **concentrés** dans une zone (d).\n\n**Premier exemple : la Sardaigne**, au sud-est de la province de Nuoro.\n\n- **91 centenaires** parmi les 18 000 personnes nées dans la région entre 1880 et 1900.\n- Village de **Seulo** : 20 centenaires recensés entre 1996 et 2016.\n\n#### Cinq zones bleues dans le monde\n\n1. **Sardaigne** (Italie).\n2. **Icarie** (Grèce).\n3. **Okinawa** (Japon).\n4. **Nicoya** (Costa Rica).\n5. **Loma Linda** (États-Unis).\n\n> **Écart avec la source (Poulain et al., 2013)** : l'article cité ne décrit que **quatre** zones bleues. Loma Linda n'y figure pas.\n\n#### Six caractéristiques\n\n1. **Éviter le stress** : se détendre, dormir assez et bien.\n2. **Famille** : des relations proches, essentielles.\n3. **Communauté** : un soutien fort, fondé sur la convivialité et le respect mutuel.\n4. **But dans la vie** et religiosité.\n5. **Manger sainement**.\n6. **Bouger naturellement**.\n\n> **Complément (synthèse Mammano 2026-27)** : on mange des produits locaux, en quantité raisonnable. Ces zones sont souvent montagneuses : se déplacer suffit à faire de l'exercice.\n\n**Donner un sens à sa vie** : avoir des buts est lié à un meilleur fonctionnement physique et à moins de maladies cardiovasculaires et de déclin cognitif. Le risque de décès, toutes causes confondues, serait plus faible (Shiba et al., 2021).\n\n> **Complément (Shiba et al., 2022)** : 13 159 Américains de plus de 50 ans, suivis huit ans. C'est une **association** : elle ne prouve pas que le but dans la vie allonge la vie.",
-   "notions": [
-    "LIF-C03-N13",
-    "LIF-C03-N14"
-   ],
-   "sources": [
-    "Psychogérontologie dias 43-56"
-   ],
-   "refs": [
-    "LIF-C03-R04",
-    "LIF-C03-R05",
-    "LIF-C03-R06"
-   ]
-  },
-  {
-   "titre": "9. Psychologues isolés et peu formés",
-   "texte": "Enquête d'octobre 2014, auprès de **588 psychologues** en gérontologie :\n\n| Réponse | Part |\n|---|---|\n| Sentiment de **solitude** | **72 %** |\n| A suivi un **cursus spécialisé** en gérontologie | **47 %** |\n| Se sent **isolé** dans son travail | **22 %** |\n\nLes autres viennent d'une autre formation : psychologie de l'enfant, psychologie sociale, etc.\n\n**Conséquences** :\n\n- un **problème de crédibilité** ;\n- un sentiment d'**épuisement professionnel**, parfois ou souvent ;\n- un **malaise**, voire une vraie souffrance au travail : certains pensent changer de secteur, de structure ou même de métier.\n\n**Conclusion** : il faut développer des **formations structurées**.",
-   "notions": [
-    "LIF-C03-N15"
-   ],
-   "sources": [
-    "Psychogérontologie dias 57-59"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ]
-  },
-  {
-   "titre": "10. Cadre clinique : neutralité et lieux",
-   "texte": "#### Neutralité et « distance relationnelle »\n\nEn général, on préconise la **neutralité thérapeutique** :\n\n- le psychologue **ne prend pas parti** sur ce que la personne amène ;\n- il **ne parle pas de lui** : c'est la distance relationnelle ;\n- cela ne veut **pas** dire **froideur** ;\n- le but est de développer l'**alliance thérapeutique**.\n\n**Mais**, dans le cadre du vieillissement, c'est **difficile, voire impossible**.\n\n**L'avis du professeur** : avec la personne âgée, neutralité et distance relationnelle sont **à oublier** *(notes de cours)*.\n\n- Avec de la **distance**, elle **ne revient plus**.\n- C'est la **proximité construite** qui la fait revenir.\n\n> **Complément (synthèse Mammano 2026-27)** : la personne âgée cherche avant tout la **relation**. Si le psychologue garde ses distances, elle ne reviendra pas. Le travail clinique se construit sur cette relation.\n\n#### Lieux de consultation\n\nLa consultation dans le **bureau** du psychologue est l'**exception**. Les contextes sont **multiples** :\n\n- l'**hôpital gériatrique** ;\n- la **maison de repos et de soins** ;\n- le **domicile privé**.",
-   "notions": [
-    "LIF-C03-N16",
-    "LIF-C03-N17"
-   ],
-   "sources": [
-    "Psychogérontologie dias 60-65",
-    "Notes de cours"
-   ]
-  },
-  {
-   "titre": "11. Relation au cœur du soin",
-   "texte": "La relation et les **échanges réciproques** sont essentiels.\n\n**Investir la relation** est nécessaire pour *(notes de cours)* :\n\n1. **mettre en confiance** ;\n2. **avoir accès** à la personne ;\n3. **commencer la thérapie**.\n\nOr, en institution, le **temps** manque.\n\n#### Le lièvre et la tortue\n\n- Le **résident**, la **tortue**, se sent harcelé, oppressé.\n- Le **soignant**, le **lièvre**, doit finir : le kiné vient après, il faut faire manger, et il n'a pas le temps d'écouter ou de parler.\n\nLe personnel est **pressé** et en **sous-effectif** *(notes de cours)*.\n\n#### Les chiffres\n\n| Étude | Résultat |\n|---|---|\n| **Burgio et al. (1990)** | Les professionnels ne passent que **10,7 %** de leur temps à échanger avec un résident. La majorité des échanges est **fonctionnelle**, et non relationnelle |\n| **Mallidou et al. (2013)**, 7 aides-soignants | Sur 8 heures : soins 52 %, autres activités 23 %, aide pour manger 8 %, réseau 6 %, temps personnel 6 %, administratif 4 %, **lien social 1 %** |\n| **Knopp-Sihota et al. (2015)**, 583 aides-soignants | **86 %** se sentent en retard dans leur journée ; **52 %** ne discutent pas avec les résidents |\n\n> **Complément (Knopp-Sihota et al., 2015)** : ces 52 % n'ont pas pu parler avec les résidents pendant leur **dernière journée**, faute de temps. C'est la tâche la plus souvent laissée de côté.\n\n#### Ce que change une bonne communication\n\nS'intéresser à la personne et à son **histoire de vie** va avec (Zimmerman et al., 2005) :\n\n1. une **meilleure qualité de vie** ;\n2. **moins d'agressivité** ;\n3. **moins de dépression**.\n\n> **Écart avec la source (Zimmerman et al., 2005)** : l'article ne confirme que la **qualité de vie**, chez des résidents atteints de démence. L'agressivité et la dépression n'y sont pas étudiées comme des effets de la communication. C'est une **association**, pas une preuve de cause.\n\n**Ce qu'il faut en retenir** : le temps que je « perds » à la relation est du temps que je **gagne**. Gérer un **refus** prend plus de temps que construire la relation *(notes de cours)*.\n\n#### L'uniforme\n\nL'uniforme crée, à lui seul, une **distance relationnelle**.",
-   "notions": [
-    "LIF-C03-N18"
-   ],
-   "sources": [
-    "Psychogérontologie dias 66-74",
-    "Notes de cours"
-   ],
-   "refs": [
-    "LIF-C03-R07",
-    "LIF-C03-R08",
-    "LIF-C03-R09",
-    "LIF-C03-R10"
-   ]
-  },
-  {
-   "titre": "12. Psychologue et équipe : les comportements difficiles",
-   "texte": "Le rôle du psychologue est parfois de **réguler les comportements et les attitudes des professionnels**, par la formation et la sensibilisation. Face aux « comportements difficiles », ils se sentent souvent **démunis**.\n\n#### Quatre leviers\n\n1. **Connaître** le résident et son histoire de vie : intérêts, habitudes.\n2. **Observer et consigner** le comportement, de façon objective et rigoureuse.\n3. **Communiquer** de façon **non âgiste** et centrée sur la personne.\n4. **Prendre le temps** de construire une relation.\n\n#### Une formation évaluée à Liège (Deprez et al., en préparation)\n\nDeux jours, donnés par une neuropsychologue avec l'UPsySen, à **30 professionnels** (avril 2023).\n\n- **Jour 1, approche globale** : changer l'environnement et l'organisation de la maison de repos pour réduire ces comportements en général (bruit, communication, assignation fixe).\n- **Jour 2, approche individualisée** : gérer un comportement précis.\n\n**Méthode** : avant et après la formation, chacun répond à une **vignette** différente, tirée au sort parmi quatre : que mettre en place pour comprendre et gérer la situation ?\n\n*Exemple de vignette* : Mr A, 78 ans, a une démence frontotemporale diagnostiquée il y a un an. Il vit en maison de repos depuis six mois, avec une adaptation difficile. Son épouse n'arrivait plus à gérer son agressivité ; elle vient une à deux fois par semaine. Il ne supporte ni les contrariétés ni qu'on lui dise « non ». D'après les soignants, il crie « sans raison », tape sur les murs et les tables, et casse des objets.\n\nLes professionnels se notent eux-mêmes. Pour limiter le **biais de désirabilité sociale**, des **juges externes en aveugle**, naïfs ou experts, notent aussi les enregistrements : pertinence, confiance, compétence.\n\n| Note | Avant | Après |\n|---|---|---|\n| **Professionnels** (sur 100) : aisance | 58,1 | **69,2** |\n| Professionnels : compétence | 60,8 | **71,5** |\n| **Juges naïfs** (sur 10) : pertinence | 6,5 | **7,1** |\n| Juges naïfs : confiance | 5,7 | **6,5** |\n| Juges naïfs : compétence | 5,6 | **6,4** |\n| **Juges experts** (sur 10) : pertinence | 5,3 | **6,3** |\n| Juges experts : confiance | 5 | **6,3** |\n| Juges experts : compétence | 5,2 | **6,1** |\n\n**Ce qu'il faut en retenir** : après la formation, **toutes les notes montent**, même celles des juges qui ignorent si l'entretien a eu lieu avant ou après.",
-   "notions": [
-    "LIF-C03-N19"
-   ],
-   "sources": [
-    "Psychogérontologie dias 75-86"
-   ],
-   "refs": [
-    "LIF-C03-R11"
-   ]
-  },
-  {
-   "titre": "13. Aidants proches",
-   "texte": "Il y a deux sortes d'aidants :\n\n- les aidants **formels** : les professionnels ;\n- les aidants **informels**, ou **proches** (*caregivers*).\n\n**Aidant proche** : personne **non professionnelle** qui vient en aide, **par défaut ou par choix**, à une personne **dépendante de son entourage** (Charte européenne de l'aidant familial, COFACE).\n\n#### Des acteurs économiques\n\nLes contributions marchandes et non marchandes des **60 ans et plus** représentent **7 à 8 % du PIB** (Bloom et al., 2020) :\n\n- **9 700 €** par personne âgée en Europe ;\n- **17 200 €** par personne âgée aux États-Unis.\n\nElles comprennent la garde des petits-enfants, l'aide à des personnes hors du ménage, le bénévolat et le travail rémunéré.\n\n> **Complément (Bloom et al., 2020)** : l'étude porte sur **tous** les 60 ans et plus, pas seulement sur les aidants. Le total est de 7,3 % du PIB.",
-   "notions": [
-    "LIF-C03-N20"
-   ],
-   "sources": [
-    "Psychogérontologie dias 87-90"
-   ],
-   "refs": [
-    "LIF-C03-R12"
-   ]
-  },
-  {
-   "titre": "14. Modèle ICIM : le burnout de l'aidant",
-   "texte": "**ICIM** : *Informal Caregiving Integrative Model* (Gérain et Zech, 2019). Il réunit les modèles de la « **charge** » et le concept de **burnout**, vu comme un résultat de la charge ressentie.\n\n#### L'idée, en trois temps\n\n1. **Contexte** : la situation « objective ».\n2. **Évaluation subjective** : des « lunettes déformantes ». Chacun voit la même situation à sa façon.\n3. **Résultats** : les conséquences, dont la détresse psychologique.\n\n![Modèle ICIM. Redessiné d'après les dias 94 et 95.](images/LIF-C03-F03.svg)\n\n#### Les composantes\n\n**Déterminants** (demandes et ressources)\n\n- **Aidant proche** : données socio-démographiques, facteurs psychologiques, état physique.\n- **Éléments contextuels** : stresseurs primaires et secondaires.\n- **Environnement social**.\n\n**Médiateurs**\n\n- **Évaluation subjective** de la situation.\n- **Qualité de la relation** avec la personne aidée.\n- **Coping** : il agit sur les effets des déterminants et des deux autres médiateurs.\n\n**Conséquences spécifiques** : le **burnout**, en trois dimensions.\n\n1. **Épuisement émotionnel**.\n2. **Détachement émotionnel**.\n3. **Accomplissement personnel** (réduit).\n\n**Conséquences générales** : pour l'**aidant proche** et pour l'**aidé**.\n\n#### Les liens à retenir\n\n- Les déterminants agissent sur le burnout **directement** et **par les médiateurs**.\n- Les conséquences **reviennent** sur les déterminants : c'est une **boucle**.\n\n> **Complément (Gérain et Zech, 2019)** : **stresseurs primaires** = ce qu'exige l'aide elle-même (symptômes, tâches, heures, perte d'autonomie). **Stresseurs secondaires** = ce qui en découle (moins de temps libre, conflits familiaux, soucis d'argent). **Détachement** = réponse distante envers la personne aidée, traitée à l'extrême comme un objet. L'article présente un **cadre théorique**, pas encore testé.",
-   "notions": [
-    "LIF-C03-N21",
-    "LIF-C03-N22"
-   ],
-   "sources": [
-    "Psychogérontologie dias 91-97"
-   ],
-   "refs": [
-    "LIF-C03-R13"
-   ]
-  },
-  {
-   "titre": "15. Conséquences pour l'aidant",
-   "texte": "**Psychologiques et sociales** :\n\n- **détresse psychologique** (Pinquart et Sörensen, 2003) ;\n- **dépression** (Covinsky et al., 2003) ;\n- **anxiété** (Akkerman et Ostwald, 2004) ;\n- **isolement social** (Schulz et al., 1995) ;\n- moindre **qualité de vie** (Thomas et al., 2006).\n\n**Physiques** :\n\n- plus de **psychotropes** (Mestheneos et Triantafillou, 2005) ;\n- problèmes de **santé** (King et al., 1994) ;\n- plus de **maladies coronariennes** (von Känel et al., 2008) ;\n- **hypertension** (Shaw et al., 1999) ;\n- hyperactivation du **système de coagulation** (von Känel et al., 2001) ;\n- taux de **cortisol** plus élevés et **troubles du sommeil** (Vedhara et al., 1999).\n\n**Risque de décès plus élevé** : jusqu'à **63 %** de plus (Schulz et Beach, 1999).\n\n> **Écart avec la source (Schulz et Beach, 1999)** : ces 63 % concernent les **conjoints âgés** qui aident **et** ressentent une **tension** liée à cette aide, pas tous les aidants.",
-   "notions": [
-    "LIF-C03-N23"
-   ],
-   "sources": [
-    "Psychogérontologie dias 98-110"
-   ],
-   "refs": [
-    "LIF-C03-R14"
-   ]
-  },
-  {
-   "titre": "16. Conséquences pour l'aidé",
-   "texte": "Quand l'aidant est en **burnout** ou en **détresse psychologique**, la personne aidée en subit aussi les effets :\n\n1. **Maltraitance ou négligence** : **33,4 %** dans une étude sur 829 paires aidant-aidé. Elle est liée au **sentiment de charge** et à l'**anxiété** de l'aidant (Orfila et al., 2018).\n2. Risque accru d'**hospitalisation** et de réhospitalisation (Bonin-Guillaume et al., 2015).\n3. Risque accru d'**institutionnalisation** : entrée en EHPAD ou en maison de repos (Brodaty et al., 1993).\n\n> **Écart avec la source (Orfila et al., 2018)** : 33,4 % est la part des aidants **à risque** de maltraitance, d'après un questionnaire de dépistage. Ce n'est pas la part de maltraitances constatées. Le facteur le plus lié à ce risque est l'agressivité de la personne aidée, telle que l'aidant la perçoit.",
-   "notions": [
-    "LIF-C03-N24"
-   ],
-   "sources": [
-    "Psychogérontologie dias 111-114"
-   ],
-   "refs": [
-    "LIF-C03-R15",
-    "LIF-C03-R16"
-   ]
-  },
-  {
-   "titre": "17. Soutenir les aidants",
-   "texte": "La **santé mentale** des aidants informels est **trop peu prise en considération**. Pourtant, un **soutien psychologique ou psychoéducatif individuel** est efficace.\n\n#### Mittelman et al. (2006)\n\n| | Services habituels | Services renforcés |\n|---|---|---|\n| **Jours avant l'entrée** en maison de repos | 874 | **1 203** |\n\n- **Coût** : environ **600 €**.\n- **Bénéfice** : environ **24 000 €**.\n\n> **Complément (Mittelman et al., 2006)** : l'étude porte sur les conjoints de malades d'Alzheimer. Quand elle tient compte de tous les facteurs, le délai gagné est de **557 jours**. L'effet passe surtout par le bien-être de l'aidant : soutien social, réaction aux troubles du comportement, humeur.\n\n#### Les rapports du KCE (centre belge d'expertise des soins de santé)\n\n- **2009 (111B)** : dans la maladie d'Alzheimer, l'efficacité de nombreuses interventions, avec ou sans médicaments, est **sujette à caution**, **sauf le soutien aux soignants**.\n- **2011 (160B)** : parmi les interventions non pharmacologiques, le **soutien et la formation des aidants** sont les mieux recommandés. Ils retardent notamment l'**institutionnalisation**.",
-   "notions": [
-    "LIF-C03-N25"
-   ],
-   "sources": [
-    "Psychogérontologie dias 115-118"
-   ],
-   "refs": [
-    "LIF-C03-R17"
-   ]
-  },
-  {
-   "titre": "18. Vieillir avec un handicap ou un trouble psychiatrique",
-   "texte": "#### Trisomie 21 : une situation inédite\n\n| Année de publication | Espérance de vie | Pays |\n|---|---|---|\n| 1929 | 9 ans | Royaume-Uni |\n| 1949 | 12 ans | Royaume-Uni |\n| 1963 | 18 ans | Australie |\n| 1973 | 30 ans | États-Unis |\n| 1982 | 35 ans | International |\n| 1991 | 56 ans | États-Unis |\n| 2002 | **60 ans** | Australie |\n\n*(Bittles et Glasson, 2004)*\n\nLa situation est **inédite et non connue**. Elle l'est d'autant plus que ces personnes subissent les effets de l'âge **plus fortement** et **plus tôt** : la **sénescence** débute vers **40-45 ans** (Bittles et al., 2006).\n\n> **Complément (Bittles et al., 2007)** : l'article place cette étape **après 40 ans**. Dans la population générale, elle commence le plus souvent après 65 ans.\n\n#### Schizophrénie\n\n- **1 %** seulement de la littérature sur la schizophrénie parle du vieillissement (Castle et Murray, 1993).\n- **1 personne sur 7** souffrant de schizophrénie a **65 ans ou plus**.\n- Leur nombre devrait **doubler en 20 ans** (Schultz et al., 1997).\n\n**Ce qu'il faut en retenir** : deux populations qui vieillissent, et que la recherche connaît encore mal.",
-   "notions": [
-    "LIF-C03-N26",
-    "LIF-C03-N27"
-   ],
-   "sources": [
-    "Psychogérontologie dias 119-126"
-   ],
-   "refs": [
-    "LIF-C03-R18",
-    "LIF-C03-R19",
-    "LIF-C03-R20"
-   ]
-  }
- ],
- "references": [
-  {
-   "id": "LIF-C03-R01",
-   "citation": "Amieva, H., Bergua, V. & Adam, S. (dir.) (2018). *Psychogérontologie : 5 leçons fondées sur des cas cliniques*. De Boeck Supérieur.",
-   "lien": "https://oskar-bordeaux.fr/handle/20.500.12278/187438",
-   "note": "Livre de référence du cours ; notice seulement"
-  },
-  {
-   "id": "LIF-C03-R02",
-   "citation": "Bouisson, J. (2018). Émergence et développement de la psychogérontologie en France. De Boeck Supérieur.",
-   "note": "Texte source de la partie historique ; page non trouvée"
-  },
-  {
-   "id": "LIF-C03-R03",
-   "citation": "Alzheimer's Disease International. *Our history*.",
-   "lien": "https://www.alzint.org/about-us/our-history/",
-   "note": "Complément : non cité au cours ; page de l'association"
-  },
-  {
-   "id": "LIF-C03-R04",
-   "citation": "Poulain, M., Herm, A. & Pes, G. (2013). The Blue Zones: Areas of exceptional longevity around the world. *Vienna Yearbook of Population Research*, 11, 87-108.",
-   "lien": "https://ideas.repec.org/a/vid/yearbk/v11y2013i1p87-108.html",
-   "note": "Résumé en ligne"
-  },
-  {
-   "id": "LIF-C03-R05",
-   "citation": "Shiba, K., et al. (2021). Associations between purpose in life and mortality by SES. *American Journal of Preventive Medicine*, 61(2), e53-e61.",
-   "lien": "https://hrs.isr.umich.edu/bibcite/reference/15988",
-   "note": "Résumé en ligne"
-  },
-  {
-   "id": "LIF-C03-R06",
-   "citation": "Shiba, K., et al. (2022). Purpose in life and 8-year mortality by gender and race/ethnicity among older adults in the U.S. *Preventive Medicine*, 164, 107310.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11044184",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C03-R07",
-   "citation": "Burgio, L. D., Engel, B. T., Hawkins, A., McCormick, K. & Scheve, A. (1990). A descriptive analysis of nursing staff behaviors in a teaching nursing home: Differences among NAs, LPNs, and RNs. *The Gerontologist*, 30(1), 107-112.",
-   "lien": "https://doi.org/10.1093/geront/30.1.107"
-  },
-  {
-   "id": "LIF-C03-R08",
-   "citation": "Mallidou, A. A., et al. (2013). Health care aides use of time in a residential long-term care unit: A time and motion study. *International Journal of Nursing Studies*, 50(9), 1229-1239.",
-   "lien": "https://doi.org/10.1016/j.ijnurstu.2012.12.009"
-  },
-  {
-   "id": "LIF-C03-R09",
-   "citation": "Knopp-Sihota, J. A., Niehaus, L., Squires, J. E., Norton, P. G. & Estabrooks, C. A. (2015). Factors associated with rushed and missed resident care in western Canadian nursing homes: A cross-sectional survey of health care aides. *Journal of Clinical Nursing*, 24(19-20), 2815-2825.",
-   "lien": "https://doi.org/10.1111/jocn.12887"
-  },
-  {
-   "id": "LIF-C03-R10",
-   "citation": "Zimmerman, S., Sloane, P. D., Williams, C. S., Reed, P. S., Preisser, J. S., Eckert, J. K., Boustani, M. & Dobbs, D. (2005). Dementia care and quality of life in assisted living and nursing homes. *The Gerontologist*, 45(Spec. 1), 133-146.",
-   "lien": "https://pubmed.ncbi.nlm.nih.gov/16230760/"
-  },
-  {
-   "id": "LIF-C03-R11",
-   "citation": "Deprez et al. (en préparation). Challenging behaviors in nursing homes: Impact of a staff training on laypeople's perceptions of staff competence.",
-   "note": "Pas encore publié"
-  },
-  {
-   "id": "LIF-C03-R12",
-   "citation": "Bloom, D. E., Khoury, A., Algur, E. & Sevilla, J. P. (2020). Valuing productive non-market activities of older adults in Europe and the US. *De Economist*, 168(2), 153-181.",
-   "lien": "https://ideas.repec.org/a/kap/decono/v168y2020i2d10.1007_s10645-020-09362-1.html",
-   "note": "Résumé en ligne"
-  },
-  {
-   "id": "LIF-C03-R13",
-   "citation": "Gérain, P. & Zech, E. (2019). Informal caregiver burnout? Development of a theoretical framework to understand the impact of caregiving. *Frontiers in Psychology*, 10, 1748.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689954",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C03-R14",
-   "citation": "Schulz, R. & Beach, S. R. (1999). Caregiving as a risk factor for mortality: The Caregiver Health Effects Study. *JAMA*, 282(23), 2215-2219.",
-   "lien": "https://pubmed.ncbi.nlm.nih.gov/10605972/",
-   "note": "Le cours indique une autre revue"
-  },
-  {
-   "id": "LIF-C03-R15",
-   "citation": "Orfila, F., Coma-Solé, M., Cabanas, M., Cegri-Lombardo, F., Moleras-Serra, A. & Pujol-Ribera, E. (2018). Family caregiver mistreatment of the elderly: Prevalence of risk and associated factors. *BMC Public Health*, 18, 167.",
-   "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778739",
-   "note": "Accès libre"
-  },
-  {
-   "id": "LIF-C03-R16",
-   "citation": "Brodaty, H., McGilchrist, C., Harris, L. & Peters, K. E. (1993). Time until institutionalization and death in patients with dementia: Role of caregiver training and risk factors. *Archives of Neurology*, 50(6), 643-650.",
-   "lien": "https://www.qxmd.com/r/8503802",
-   "note": "Le cours indique « JAMA »"
-  },
-  {
-   "id": "LIF-C03-R17",
-   "citation": "Mittelman, M. S., et al. (2006). Improving caregiver well-being delays nursing home placement of patients with Alzheimer disease. *Neurology*, 67(9), 1592-1599.",
-   "lien": "https://www.qxmd.com/r/17101889",
-   "note": "Résumé en ligne"
-  },
-  {
-   "id": "LIF-C03-R18",
-   "citation": "Bittles, A. H. & Glasson, E. J. (2004). Clinical, social, and ethical implications of changing life expectancy in Down syndrome. *Developmental Medicine & Child Neurology*, 46(4), 282-286.",
-   "lien": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Clinical-social-and-ethical-implications-of/991005543206607891",
-   "note": "Notice seulement"
-  },
-  {
-   "id": "LIF-C03-R19",
-   "citation": "Bittles, A. H., Bower, C., Hussain, R. & Glasson, E. J. (2007). The four ages of Down syndrome. *European Journal of Public Health*, 17(2), 221-225.",
-   "lien": "https://hdl.handle.net/1959.11/3009",
-   "note": "En ligne en 2006, paru en 2007"
-  },
-  {
-   "id": "LIF-C03-R20",
-   "citation": "Schultz, S. K., et al. (1997). The life course of schizophrenia: Age and symptom dimensions. *Schizophrenia Research*, 23(1), 15-23.",
-   "lien": "https://iro.uiowa.edu/esploro/outputs/journalArticle/The-life-course-of-schizophrenia-age/9984003415302771",
-   "note": "Résumé en ligne"
-  }
- ],
- "notions": [
-  {
-   "id": "LIF-C03-N01",
-   "titre": "Psychogérontologie",
-   "definition": "Discipline spécifique, consacrée à la psychologie du vieillissement :\n① contextes différents\n② enjeux cliniques spécifiques\n③ modèles et théories spécifiques\n④ méthodologie propre",
-   "idee_cle": "Une discipline à part, comme la psychologie de l'enfant.",
-   "auteurs": [
-    "Amieva, Bergua et Adam (2018)"
-   ],
-   "sources": [
-    "Psychogérontologie dia 2"
-   ],
-   "refs": [
-    "LIF-C03-R01"
-   ],
-   "liens": [
-    "LIF-C03-N07"
-   ]
-  },
-  {
-   "id": "LIF-C03-N02",
-   "titre": "Vieillesse vue comme une maladie",
-   "definition": "Préjugé d'une vieillesse « naufrage » et « maladie », qui en fait l'affaire des médecins plutôt que des psychologues.",
-   "idee_cle": "Ce préjugé explique en partie le retard de la recherche en psychologie.",
-   "auteurs": [
-    "Aristote",
-    "Térence",
-    "Freud (1904)",
-    "Ferenczi (1921)"
-   ],
-   "pieges": [
-    "Simone de Beauvoir (1970) dénonce ce regard, elle ne le partage pas."
-   ],
-   "sources": [
-    "Psychogérontologie dias 6-12"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N03",
-    "LIF-C03-N12"
-   ]
-  },
-  {
-   "id": "LIF-C03-N03",
-   "titre": "Développement après 60 ans, un oubli",
-   "definition": "Le développement s'arrêterait :\n① à l'enfance (Freud)\n② à l'âge adulte (Levinson, Frieze, Gilligan)\n③ vers 60 ans (Bühler, Erikson)",
-   "idee_cle": "La vie psychique au-delà de 65 ans semble délaissée par tous.",
-   "auteurs": [
-    "Freud (1904)",
-    "Levinson (1978)",
-    "Erikson (1968, 1980)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 13-14"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N02",
-    "LIF-C03-N04"
-   ]
-  },
-  {
-   "id": "LIF-C03-N04",
-   "titre": "Solitude du psychologue de terrain (1960-1980)",
-   "definition": "① Pas de support théorique\n② Pas de formation sur la personne âgée\n③ Pas de collègues\n④ Outils inutilisables",
-   "idee_cle": "La psychologie entre dans la gérontologie, mais le clinicien reste seul.",
-   "auteurs": [
-    "S. Pacaud (1965)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 15-17"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N03",
-    "LIF-C03-N15"
-   ]
-  },
-  {
-   "id": "LIF-C03-N05",
-   "titre": "Tournant de 1985",
-   "definition": "Moment à partir duquel les travaux sur le vieillissement augmentent nettement, autour de la maladie d'Alzheimer.",
-   "idee_cle": "Rita Hayworth, sa fille et Alzheimer's Disease International font connaître la maladie.",
-   "sources": [
-    "Psychogérontologie dia 18"
-   ],
-   "refs": [
-    "LIF-C03-R03"
-   ],
-   "liens": [
-    "LIF-C03-N06",
-    "LIF-C03-N11"
-   ]
-  },
-  {
-   "id": "LIF-C03-N06",
-   "titre": "Approches plurielles (1981-1999)",
-   "definition": "Recherche : psychophysiologie, vieillissement cognitif, comparaisons jeunes / âgés.\nClinique : démences, familles, métier de psychologue, épreuves projectives.",
-   "idee_cle": "Le psychologue reste seul, mais mieux outillé.",
-   "pieges": [
-    "Les études vont rarement au-delà de 75-80 ans."
-   ],
-   "sources": [
-    "Psychogérontologie dias 19-23"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N05",
-    "LIF-C03-N07"
-   ]
-  },
-  {
-   "id": "LIF-C03-N07",
-   "titre": "Discipline intégrative",
-   "definition": "Discipline qui intègre des données multiples et complexes, issues de disciplines proches ou distantes par leurs méthodes et leurs objectifs.",
-   "idee_cle": "Le psychogérontologue réunit les apports de plusieurs psychologies.",
-   "auteurs": [
-    "Bouisson (2018)"
-   ],
-   "exemple": "TCC, systémique, neuropsychologie, psychologie de la santé.",
-   "sources": [
-    "Psychogérontologie dias 24-26"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N01",
-    "LIF-C03-N06"
-   ]
-  },
-  {
-   "id": "LIF-C03-N08",
-   "titre": "Vieillissement de la population",
-   "definition": "Hausse forte de la part des personnes âgées dans les pays de l'OCDE et en Wallonie.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "La part des 80 ans et plus fait plus que doubler.",
-   "auteurs": [
-    "OCDE (2019)",
-    "IWEPS (2020)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 29-35"
-   ],
-   "liens": [
-    "LIF-C03-N09",
-    "LIF-C03-N10",
-    "LIF-C03-N26"
-   ]
-  },
-  {
-   "id": "LIF-C03-N09",
-   "titre": "Famille à quatre étages",
-   "definition": "Famille où coexistent jeunes, adultes, 3e âge et 4e âge, parce que l'espérance de vie augmente.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Les retraités du 3e âge sont à la fois aidants d'un parent et grands-parents.",
-   "auteurs": [
-    "Bouisson (2018)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 36-37"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N08",
-    "LIF-C03-N20"
-   ]
-  },
-  {
-   "id": "LIF-C03-N10",
-   "titre": "Jeunisme et tyrannie du bien-vieillir",
-   "definition": "Culpabilité à se laisser aller à vieillir, dans une société qui fait du « bien-vieillir » un culte.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Les mots s'adoucissent (seniors, aînés), mais vieillir reste mal vu.",
-   "auteurs": [
-    "Bouisson (2018)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 35, 38"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N08",
-    "LIF-C03-N12"
-   ]
-  },
-  {
-   "id": "LIF-C03-N11",
-   "titre": "Canicule de 2003",
-   "definition": "Vague de chaleur où 15 000 personnes âgées sont mortes de déshydratation.",
-   "idee_cle": "Elle a réveillé les consciences sur la prise en charge médico-sociale des aînés.",
-   "sources": [
-    "Psychogérontologie dias 39-40"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N05"
-   ]
-  },
-  {
-   "id": "LIF-C03-N12",
-   "titre": "Vision défectologique du vieillissement",
-   "definition": "Tendance des études à chercher surtout ce qui est perdu avec l'âge : déclin cognitif, deuil, dépendance.",
-   "idee_cle": "De nouvelles études cherchent ce que les aînés peuvent nous apprendre.",
-   "auteurs": [
-    "Bouisson (2018)"
-   ],
-   "exemple": "À l'inverse : bonheur qui augmente avec l'âge, bénévolat, zones bleues.",
-   "sources": [
-    "Psychogérontologie dias 41-42"
-   ],
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "liens": [
-    "LIF-C03-N02",
-    "LIF-C03-N10",
-    "LIF-C03-N13"
-   ]
-  },
-  {
-   "id": "LIF-C03-N13",
-   "titre": "Zone bleue",
-   "definition": "Zone où les centenaires sont répartis de façon non aléatoire, avec une poche de longévité.\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "On cherche pourquoi on y vit plus longtemps : génétique et style de vie.",
-   "auteurs": [
-    "Poulain et al. (2013)"
-   ],
-   "exemple": "La Sardaigne, au sud-est de la province de Nuoro.",
-   "pieges": [
-    "Une forte prévalence ne suffit pas : il faut une concentration dans une zone."
-   ],
-   "sources": [
-    "Psychogérontologie dias 44-53"
-   ],
-   "refs": [
-    "LIF-C03-R04"
-   ],
-   "liens": [
-    "LIF-C03-N12",
-    "LIF-C03-N14"
-   ]
-  },
-  {
-   "id": "LIF-C03-N14",
-   "titre": "Caractéristiques des zones bleues",
-   "definition": "① Éviter le stress\n② Famille\n③ Communauté\n④ But dans la vie\n⑤ Manger sainement\n⑥ Bouger naturellement\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Un mode de vie autant relationnel que physique.",
-   "auteurs": [
-    "Poulain et al. (2013)",
-    "Shiba et al. (2021)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 54-55"
-   ],
-   "refs": [
-    "LIF-C03-R04",
-    "LIF-C03-R05"
-   ],
-   "liens": [
-    "LIF-C03-N13"
-   ]
-  },
-  {
-   "id": "LIF-C03-N15",
-   "titre": "Isolement et formation des psychologues",
-   "definition": "Situation relevée par une enquête de 2014 : la plupart des psychologues en gérontologie se sentent seuls, et moins de la moitié ont un cursus spécialisé.",
-   "idee_cle": "Il faut développer des formations structurées.",
-   "sources": [
-    "Psychogérontologie dias 57-59"
-   ],
-   "liens": [
-    "LIF-C03-N04"
-   ]
-  },
-  {
-   "id": "LIF-C03-N16",
-   "titre": "Neutralité thérapeutique",
-   "definition": "Position où le psychologue ne prend pas parti et ne parle pas de lui, pour développer l'alliance thérapeutique.",
-   "idee_cle": "Avec la personne âgée, elle est à oublier : c'est la proximité construite qui la fait revenir.",
-   "pieges": [
-    "Neutralité ne veut pas dire froideur."
-   ],
-   "sources": [
-    "Psychogérontologie dias 61-62",
-    "Notes de cours"
-   ],
-   "liens": [
-    "LIF-C03-N17",
-    "LIF-C03-N18"
-   ]
-  },
-  {
-   "id": "LIF-C03-N17",
-   "titre": "Lieux de consultation",
-   "definition": "① Hôpital gériatrique\n② Maison de repos et de soins\n③ Domicile privé",
-   "idee_cle": "La consultation en bureau est l'exception.",
-   "sources": [
-    "Psychogérontologie dias 63-65"
-   ],
-   "liens": [
-    "LIF-C03-N16"
-   ]
-  },
-  {
-   "id": "LIF-C03-N18",
-   "titre": "Relation réciproque avec la personne âgée",
-   "definition": "Relation dans laquelle le professionnel s'investit, avec un échange dans les deux sens, pour :\n① mettre en confiance\n② avoir accès à la personne\n③ commencer la thérapie",
-   "idee_cle": "Le temps « perdu » à la relation est du temps gagné : gérer un refus prend plus de temps.",
-   "auteurs": [
-    "Burgio et al. (1990)",
-    "Zimmerman et al. (2005)"
-   ],
-   "pieges": [
-    "En maison de repos, la majorité des échanges est fonctionnelle, et non relationnelle.",
-    "L'uniforme peut suffire à créer une distance."
-   ],
-   "sources": [
-    "Psychogérontologie dias 66-74",
-    "Notes de cours"
-   ],
-   "refs": [
-    "LIF-C03-R07",
-    "LIF-C03-R08",
-    "LIF-C03-R09",
-    "LIF-C03-R10"
-   ],
-   "liens": [
-    "LIF-C03-N16",
-    "LIF-C03-N19"
-   ]
-  },
-  {
-   "id": "LIF-C03-N19",
-   "titre": "Gestion des comportements difficiles",
-   "definition": "① Connaître le résident et son histoire\n② Observer et consigner\n③ Communiquer sans âgisme\n④ Prendre le temps de la relation",
-   "idee_cle": "Le psychologue forme et soutient aussi les professionnels.",
-   "auteurs": [
-    "Deprez et al. (en préparation)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 75-86"
-   ],
-   "refs": [
-    "LIF-C03-R11"
-   ],
-   "liens": [
-    "LIF-C03-N18"
-   ]
-  },
-  {
-   "id": "LIF-C03-N20",
-   "titre": "Aidant proche",
-   "definition": "Personne non professionnelle qui vient en aide, par défaut ou par choix, à une personne dépendante de son entourage.",
-   "idee_cle": "On l'appelle aussi aidant informel, par opposition aux professionnels.",
-   "auteurs": [
-    "COFACE"
-   ],
-   "exemple": "Un conjoint qui aide son épouse à se laver et à manger.",
-   "pieges": [
-    "On peut être aidant sans l'avoir choisi."
-   ],
-   "sources": [
-    "Psychogérontologie dias 88-89"
-   ],
-   "liens": [
-    "LIF-C03-N09",
-    "LIF-C03-N21",
-    "LIF-C03-N25"
-   ]
-  },
-  {
-   "id": "LIF-C03-N21",
-   "titre": "Modèle ICIM",
-   "definition": "Modèle du burnout de l'aidant :\n① déterminants\n② médiateurs\n③ burnout\n④ conséquences générales\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Il réunit les modèles de la charge et le burnout.",
-   "auteurs": [
-    "Gérain et Zech (2019)"
-   ],
-   "pieges": [
-    "L'évaluation subjective est un médiateur, pas un déterminant."
-   ],
-   "sources": [
-    "Psychogérontologie dias 94-95, 97"
-   ],
-   "refs": [
-    "LIF-C03-R13"
-   ],
-   "liens": [
-    "LIF-C03-N20",
-    "LIF-C03-N22"
-   ]
-  },
-  {
-   "id": "LIF-C03-N22",
-   "titre": "Burnout de l'aidant",
-   "definition": "① Épuisement émotionnel\n② Détachement émotionnel\n③ Accomplissement personnel réduit\nSchéma : bouton « Voir dans le cours ».",
-   "idee_cle": "Conséquence spécifique de la charge ressentie, dans le modèle ICIM.",
-   "auteurs": [
-    "Gérain et Zech (2019)"
-   ],
-   "sources": [
-    "Psychogérontologie dia 96"
-   ],
-   "refs": [
-    "LIF-C03-R13"
-   ],
-   "liens": [
-    "LIF-C03-N21",
-    "LIF-C03-N23",
-    "LIF-C03-N24"
-   ]
-  },
-  {
-   "id": "LIF-C03-N23",
-   "titre": "Conséquences pour l'aidant",
-   "definition": "Psychologiques et sociales : détresse, dépression, anxiété, isolement.\nPhysiques : problèmes cardiaques, hypertension, cortisol, sommeil.\nRisque de décès plus élevé.",
-   "idee_cle": "L'aide pèse sur la santé mentale et sur la santé physique.",
-   "auteurs": [
-    "Schulz et Beach (1999)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 98-110"
-   ],
-   "refs": [
-    "LIF-C03-R14"
-   ],
-   "liens": [
-    "LIF-C03-N22"
-   ]
-  },
-  {
-   "id": "LIF-C03-N24",
-   "titre": "Conséquences pour l'aidé",
-   "definition": "① Maltraitance ou négligence\n② Hospitalisation et réhospitalisation\n③ Institutionnalisation",
-   "idee_cle": "La détresse de l'aidant retentit sur la personne aidée.",
-   "auteurs": [
-    "Orfila et al. (2018)",
-    "Brodaty et al. (1993)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 111-114"
-   ],
-   "refs": [
-    "LIF-C03-R15",
-    "LIF-C03-R16"
-   ],
-   "liens": [
-    "LIF-C03-N22",
-    "LIF-C03-N25"
-   ]
-  },
-  {
-   "id": "LIF-C03-N25",
-   "titre": "Soutien aux aidants",
-   "definition": "Aide psychologique ou psychoéducative individuelle, qui retarde l'entrée en maison de repos.",
-   "idee_cle": "Elle coûte peu et rapporte beaucoup : environ 600 € contre 24 000 €.",
-   "auteurs": [
-    "Mittelman et al. (2006)",
-    "KCE (2009, 2011)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 115-118"
-   ],
-   "refs": [
-    "LIF-C03-R17"
-   ],
-   "liens": [
-    "LIF-C03-N20",
-    "LIF-C03-N24"
-   ]
-  },
-  {
-   "id": "LIF-C03-N26",
-   "titre": "Vieillissement et trisomie 21",
-   "definition": "Situation inédite : l'espérance de vie atteint environ 60 ans, et la sénescence débute vers 40-45 ans.",
-   "idee_cle": "Les effets de l'âge sont plus forts et plus précoces.",
-   "auteurs": [
-    "Bittles et Glasson (2004)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 121-123"
-   ],
-   "refs": [
-    "LIF-C03-R18",
-    "LIF-C03-R19"
-   ],
-   "liens": [
-    "LIF-C03-N08",
-    "LIF-C03-N27"
-   ]
-  },
-  {
-   "id": "LIF-C03-N27",
-   "titre": "Vieillissement et schizophrénie",
-   "definition": "Population âgée qui grandit : 1 personne sur 7 souffrant de schizophrénie a 65 ans ou plus.",
-   "idee_cle": "Seulement 1 % de la littérature sur la schizophrénie parle du vieillissement.",
-   "auteurs": [
-    "Castle et Murray (1993)",
-    "Schultz et al. (1997)"
-   ],
-   "sources": [
-    "Psychogérontologie dias 124-125"
-   ],
-   "refs": [
-    "LIF-C03-R20"
-   ],
-   "liens": [
-    "LIF-C03-N26"
-   ]
-  }
- ],
- "questions": [
-  {
-   "id": "LIF-C03-Q001",
-   "notion": "LIF-C03-N13",
-   "type": "qcm",
-   "enonce": "D'après la répartition des centenaires sur un territoire, qu'est-ce qu'une zone bleue ?",
-   "choix": [
-    "Une forte prévalence de centenaires, répartis au hasard",
-    "Une faible prévalence de centenaires, répartis au hasard",
-    "Une répartition non aléatoire, avec une poche de longévité",
-    "Une région isolée, où tous les habitants ont les mêmes gènes",
-    "Une région où l'espérance de vie moyenne dépasse 100 ans"
-   ],
-   "bonne": 2,
-   "explication": "Les centenaires y sont concentrés dans une zone.\nUne forte prévalence ne suffit pas : ils pourraient être nombreux mais répartis au hasard.",
-   "difficulte": 2,
-   "source": "BDQ août 2026, QCM 21 ; Psychogérontologie dias 48-49",
-   "refs": [
-    "LIF-C03-R04"
-   ],
-   "origine": "examen"
-  },
-  {
-   "id": "LIF-C03-Q002",
-   "notion": "LIF-C03-N13",
-   "type": "qcm",
-   "enonce": "Dans l'étude des zones bleues, par quoi cherche-t-on à expliquer la longévité ?",
-   "choix": [
-    "Par la génétique seule, car on vit longtemps de génération en génération",
-    "Par l'alimentation surtout, les autres habitudes étant secondaires",
-    "Par le lieu de vie seul, car la montagne oblige à bouger",
-    "Par la génétique et le style de vie, dans un même environnement"
-   ],
-   "bonne": 3,
-   "explication": "On se demande pourquoi certains vivent plus longtemps que leurs voisins, dans le même environnement et la même société.\nL'alimentation et l'activité physique comptent, mais parmi d'autres habitudes de vie.",
-   "difficulte": 3,
-   "source": "BDQ janvier 2026, QCM 15 ; Psychogérontologie dias 46, 54",
-   "refs": [
-    "LIF-C03-R04"
-   ],
-   "origine": "examen"
-  },
-  {
-   "id": "LIF-C03-Q003",
-   "notion": "LIF-C03-N05",
-   "type": "flash",
-   "enonce": "Cite trois moments historiques qui ont mis en lumière les personnes âgées et fait avancer la recherche.",
-   "reponse": "① Tournant de 1985 : la maladie d'Alzheimer devient connue\n② Vieillissement de la population dans les années 2000\n③ Canicule de 2003",
-   "explication": "1985 est le tournant du cours, avec Rita Hayworth et Alzheimer's Disease International. La canicule a fait 15 000 morts parmi les personnes âgées.",
-   "difficulte": 2,
-   "source": "BDQ janvier 2025, question 12 ; Psychogérontologie dias 18, 28-39",
-   "refs": [
-    "LIF-C03-R02",
-    "LIF-C03-R03"
-   ],
-   "origine": "examen"
-  },
-  {
-   "id": "LIF-C03-Q004",
-   "notion": "LIF-C03-N13",
-   "type": "flash",
-   "enonce": "Qu'est-ce qu'une zone bleue ?",
-   "reponse": "Une zone où les centenaires sont répartis de façon non aléatoire, avec une poche de longévité.",
-   "explication": "Exemple : la Sardaigne, au sud-est de la province de Nuoro.\nMichel Poulain, démographe belge, a étudié ces zones.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dias 48-50",
-   "refs": [
-    "LIF-C03-R04"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q005",
-   "notion": "LIF-C03-N14",
-   "type": "flash",
-   "enonce": "Quelles sont les six caractéristiques des zones bleues ?",
-   "reponse": "① Éviter le stress\n② Famille\n③ Communauté\n④ But dans la vie\n⑤ Manger sainement\n⑥ Bouger naturellement",
-   "explication": "Trois touchent aux relations et au sens (famille, communauté, but).\nTrois touchent aux habitudes (stress, alimentation, mouvement).",
-   "difficulte": 2,
-   "source": "Psychogérontologie dia 54",
-   "refs": [
-    "LIF-C03-R04"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q006",
-   "notion": "LIF-C03-N01",
-   "type": "flash",
-   "enonce": "Pourquoi la psychogérontologie est-elle une discipline spécifique ? (quatre raisons)",
-   "reponse": "① Contextes différents\n② Enjeux cliniques spécifiques\n③ Modèles et théories spécifiques\n④ Méthodologie propre",
-   "explication": "Le cours la compare à la psychologie de l'enfant.\nElle exige une spécialisation.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dia 2",
-   "refs": [
-    "LIF-C03-R01"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q007",
-   "notion": "LIF-C03-N07",
-   "type": "flash",
-   "enonce": "Pourquoi dit-on que la psychogérontologie est une discipline intégrative ?",
-   "reponse": "Elle intègre des données multiples et complexes, issues de disciplines proches ou distantes par leurs méthodes et leurs objectifs.",
-   "explication": "Idée de Jean Bouisson (2018).\nNeuropsychologie, TCC, systémique et psychologie de la santé y contribuent.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 24-26",
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q008",
-   "notion": "LIF-C03-N02",
-   "type": "flash",
-   "enonce": "Quel préjugé explique que la psychologie ait longtemps délaissé la vieillesse ?",
-   "reponse": "La vieillesse était vue comme une maladie, donc comme l'affaire des médecins.",
-   "explication": "On retrouve cette idée chez Aristote et Térence.\nFreud (1904) jugeait la psychanalyse inadaptée après 50 ans.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 6-11",
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q009",
-   "notion": "LIF-C03-N09",
-   "type": "flash",
-   "enonce": "Quel nouvel enjeu clinique crée la famille à quatre étages ?",
-   "reponse": "Les retraités du 3e âge se retrouvent au milieu : aidants d'un parent du 4e âge, et grands-parents.",
-   "explication": "La famille est passée de trois à quatre étages avec la hausse de l'espérance de vie.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 36-37",
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q010",
-   "notion": "LIF-C03-N12",
-   "type": "flash",
-   "enonce": "Qu'est-ce que la vision « défectologique » du vieillissement ?",
-   "reponse": "La tendance à chercher surtout ce qui est perdu avec l'âge.",
-   "explication": "Exemples : déclin cognitif, deuil, dépendance.\nDe nouvelles études cherchent au contraire ce que les aînés peuvent nous apprendre.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dias 41-42",
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q011",
-   "notion": "LIF-C03-N16",
-   "type": "flash",
-   "enonce": "Avec une personne âgée, pourquoi investir la relation plutôt que garder ses distances ?",
-   "reponse": "Avec de la distance, elle ne revient plus.\nUne relation réciproque sert à :\n① la mettre en confiance\n② avoir accès à elle\n③ commencer la thérapie",
-   "explication": "En général, on préconise la neutralité : ne pas prendre parti et ne pas parler de soi.\nAvec la personne âgée, elle est difficile, voire impossible.\nC'est la proximité construite qui la fait revenir.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 61-66 ; notes de cours",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q012",
-   "notion": "LIF-C03-N18",
-   "type": "flash",
-   "enonce": "En maison de repos, quels sont les quatre bénéfices d'une bonne relation avec les résidents ?",
-   "reponse": "① Meilleure qualité de vie\n② Moins d'agressivité\n③ Moins de dépression\n④ Du temps gagné, car gérer un refus prend plus de temps",
-   "explication": "Il s'agit de s'intéresser à la personne et à son histoire de vie.\nD'où l'idée du cours : le temps « perdu » à la relation est du temps gagné.\nÉcart avec la source : Zimmerman et al. (2005) ne confirme que la qualité de vie.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 71-72 ; notes de cours",
-   "refs": [
-    "LIF-C03-R10"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q013",
-   "notion": "LIF-C03-N19",
-   "type": "flash",
-   "enonce": "Face aux « comportements difficiles » d'un résident, quels sont les quatre leviers pour les professionnels ?",
-   "reponse": "① Connaître la personne et son histoire de vie\n② Observer et consigner le comportement\n③ Communiquer sans âgisme\n④ Prendre le temps de construire une relation",
-   "explication": "Le psychologue peut former et sensibiliser l'équipe, souvent démunie.",
-   "difficulte": 3,
-   "source": "Psychogérontologie dias 75-77",
-   "refs": [
-    "LIF-C03-R11"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q014",
-   "notion": "LIF-C03-N20",
-   "type": "flash",
-   "enonce": "Qu'est-ce qu'un aidant proche ?",
-   "reponse": "Une personne non professionnelle qui aide, par défaut ou par choix, une personne dépendante de son entourage.",
-   "explication": "On parle aussi d'aidant informel.\nLes aidants formels sont les professionnels.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dias 88-89",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q015",
-   "notion": "LIF-C03-N21",
-   "type": "flash",
-   "enonce": "Dans le modèle ICIM, quelles sont les quatre étapes, et que contient chacune ?",
-   "reponse": "① Déterminants : aidant, éléments contextuels, environnement social\n② Médiateurs : évaluation subjective, qualité de la relation, coping\n③ Conséquence spécifique : burnout\n④ Conséquences générales : aidant et aidé",
-   "explication": "Les conséquences reviennent ensuite sur les déterminants : c'est une boucle.\nModèle de Gérain et Zech (2019).",
-   "difficulte": 3,
-   "source": "Psychogérontologie dias 94-95",
-   "refs": [
-    "LIF-C03-R13"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q016",
-   "notion": "LIF-C03-N22",
-   "type": "flash",
-   "enonce": "Quelles sont les trois dimensions du burnout de l'aidant ?",
-   "reponse": "① Épuisement émotionnel\n② Détachement émotionnel\n③ Accomplissement personnel réduit",
-   "explication": "Dans le modèle ICIM, le burnout est un résultat de la charge ressentie.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dia 96",
-   "refs": [
-    "LIF-C03-R13"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q017",
-   "notion": "LIF-C03-N23",
-   "type": "flash",
-   "enonce": "Quelles sont les conséquences de l'aide pour l'aidant proche ? (deux catégories, avec des exemples)",
-   "reponse": "Psychologiques et sociales : détresse, dépression, anxiété, isolement.\nPhysiques : maladies coronariennes, hypertension, cortisol, troubles du sommeil.",
-   "explication": "S'y ajoutent une moindre qualité de vie, plus de psychotropes et un risque de décès plus élevé.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 98-110",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q018",
-   "notion": "LIF-C03-N24",
-   "type": "flash",
-   "enonce": "Quelles sont les trois conséquences de la détresse de l'aidant pour l'aidé ?",
-   "reponse": "① Maltraitance ou négligence\n② Hospitalisation et réhospitalisation\n③ Institutionnalisation",
-   "explication": "La maltraitance est liée au sentiment de charge et à l'anxiété de l'aidant (Orfila et al., 2018).",
-   "difficulte": 3,
-   "source": "Psychogérontologie dias 112-114",
-   "refs": [
-    "LIF-C03-R15",
-    "LIF-C03-R16"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q019",
-   "notion": "LIF-C03-N14",
-   "type": "qcm",
-   "enonce": "Laquelle de ces propositions n'est pas une caractéristique des zones bleues citée au cours ?",
-   "choix": [
-    "Éviter le stress",
-    "Bouger naturellement",
-    "Avoir un but dans la vie",
-    "Entretenir des liens familiaux proches",
-    "Bénéficier d'un suivi médical renforcé",
-    "Vivre dans une communauté solidaire",
-    "Manger sainement"
-   ],
-   "bonne": 4,
-   "explication": "Le suivi médical n'est pas cité.\nLes six autres forment la liste du cours : stress, mouvement, but, famille, communauté, alimentation.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dia 54",
-   "refs": [
-    "LIF-C03-R04"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q020",
-   "notion": "LIF-C03-N06",
-   "type": "qcm",
-   "enonce": "À propos des recherches sur le vieillissement entre 1981 et 1999, quelle proposition est fausse ?",
-   "choix": [
-    "Elles augmentent nettement après 1985",
-    "Elles comparent des jeunes et des personnes âgées",
-    "Elles portent sur le vieillissement cognitif",
-    "Elles portent surtout sur les plus de 80 ans",
-    "Elles restent modestes en France"
-   ],
-   "bonne": 3,
-   "explication": "Elles vont rarement au-delà de 75-80 ans.\nLes quatre autres propositions sont dans le cours.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 18-20",
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q021",
-   "notion": "LIF-C03-N03",
-   "type": "qcm",
-   "enonce": "Selon Bühler et Erikson, jusqu'à quand se poursuit le développement ?",
-   "choix": [
-    "Jusqu'à la fin de l'enfance",
-    "Jusqu'à l'âge adulte",
-    "Jusqu'à 60 ans environ"
-   ],
-   "bonne": 2,
-   "explication": "Pour Freud, la personnalité se fixe à l'enfance.\nPour Levinson, Frieze et Gilligan, le développement s'arrête à l'âge adulte.\nPersonne ne va au-delà de 65 ans.",
-   "difficulte": 3,
-   "source": "Psychogérontologie dias 13-14",
-   "refs": [
-    "LIF-C03-R02"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q022",
-   "notion": "LIF-C03-N08",
-   "type": "qcm",
-   "enonce": "Dans les pays de l'OCDE, comment évolue la part des 80 ans et plus entre 2017 et 2050 ?",
-   "choix": [
-    "Elle reste à peu près stable",
-    "Elle augmente d'environ un quart",
-    "Elle augmente d'environ la moitié",
-    "Elle fait plus que doubler",
-    "Elle est multipliée par quatre"
-   ],
-   "bonne": 3,
-   "explication": "Elle passe de 4,6 % à 10,1 %.\nEn Wallonie, la hausse est du même ordre : de 5,1 % en 2021 à 11,3 % en 2071.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dias 33-34",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q023",
-   "notion": "LIF-C03-N17",
-   "type": "qcm",
-   "enonce": "Où le psychologue rencontre-t-il le plus souvent les personnes âgées ?",
-   "choix": [
-    "Dans son bureau, comme les autres adultes",
-    "Dans son bureau, sauf si la personne ne peut plus se déplacer",
-    "À l'hôpital gériatrique, en maison de repos ou à domicile",
-    "Seulement en maison de repos, auprès des résidents"
-   ],
-   "bonne": 2,
-   "explication": "La consultation en bureau est l'exception.\nLes contextes sont multiples : la maison de repos n'est que l'un d'eux.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dias 63-65",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q024",
-   "notion": "LIF-C03-N21",
-   "type": "qcm",
-   "enonce": "Dans le modèle ICIM, qu'est-ce que l'évaluation subjective de la situation ?",
-   "choix": [
-    "Un déterminant",
-    "Un médiateur",
-    "Une conséquence spécifique",
-    "Une conséquence générale"
-   ],
-   "bonne": 1,
-   "explication": "Elle se place entre les déterminants et le burnout, comme la qualité de la relation et le coping.\nLes déterminants décrivent le contexte : aidant, stresseurs, environnement social.",
-   "difficulte": 3,
-   "source": "Psychogérontologie dias 94-95",
-   "refs": [
-    "LIF-C03-R13"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q025",
-   "notion": "LIF-C03-N22",
-   "type": "qcm",
-   "enonce": "Karim aide son père dépendant depuis trois ans. Il fait les gestes machinalement, sans plus rien ressentir pour lui. Quelle dimension du burnout cela illustre-t-il ?",
-   "choix": [
-    "L'épuisement émotionnel",
-    "Le détachement émotionnel",
-    "La réduction de l'accomplissement personnel"
-   ],
-   "bonne": 1,
-   "explication": "Karim met son père à distance.\nL'épuisement serait le sentiment d'être vidé, de ne plus pouvoir continuer.\nLa perte d'accomplissement serait de ne plus trouver de sens à ce qu'il fait.",
-   "difficulte": 3,
-   "source": "Psychogérontologie dia 96",
-   "refs": [
-    "LIF-C03-R13"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q026",
-   "notion": "LIF-C03-N20",
-   "type": "qcm",
-   "enonce": "Laquelle de ces personnes est un aidant proche ?",
-   "choix": [
-    "Une infirmière qui passe chaque jour au domicile d'une patiente dépendante",
-    "Un fils qui aide chaque jour sa mère dépendante, faute d'autre solution",
-    "Une bénévole qui anime un atelier de lecture dans une maison de repos",
-    "Une psychologue qui reçoit une famille épuisée par la maladie d'un parent"
-   ],
-   "bonne": 1,
-   "explication": "Il n'est pas professionnel, et sa mère fait partie de son entourage.\nIl aide « par défaut » : on peut être aidant sans l'avoir choisi.\nL'infirmière est une aidante formelle.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 88-89",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q027",
-   "notion": "LIF-C03-N25",
-   "type": "qcm",
-   "enonce": "À propos du soutien psychologique ou psychoéducatif des aidants, quelle réponse est juste ?",
-   "choix": [
-    "Il retarde l'entrée de la personne aidée en maison de repos",
-    "Il rapporte bien plus qu'il ne coûte",
-    "Le KCE recommande le soutien et la formation des aidants",
-    "Toutes ces réponses sont correctes",
-    "Aucune de ces réponses n'est correcte"
-   ],
-   "bonne": 3,
-   "fin_fixe": 2,
-   "explication": "Mittelman et al. (2006) : 1 203 jours avant l'entrée, contre 874 avec les services habituels.\nLe coût est d'environ 600 €, pour un bénéfice d'environ 24 000 €.\nLe rapport du KCE de 2011 en fait l'intervention non pharmacologique la mieux recommandée.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 115-118",
-   "refs": [
-    "LIF-C03-R17"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q028",
-   "notion": "LIF-C03-N26",
-   "type": "qcm",
-   "enonce": "Comment les personnes avec une trisomie 21 vivent-elles les effets de l'âge ?",
-   "choix": [
-    "Au même âge que les autres, mais plus fortement",
-    "Plus tôt, dès 40-45 ans, et plus fortement",
-    "Plus tôt, dès 40-45 ans, mais moins fortement que les autres",
-    "Plus tard, grâce à la hausse de leur espérance de vie"
-   ],
-   "bonne": 1,
-   "explication": "La sénescence débute vers 40-45 ans.\nLeur espérance de vie est passée de 9 ans (1929) à 60 ans (2002) : la situation est inédite.",
-   "difficulte": 1,
-   "source": "Psychogérontologie dias 121-123",
-   "refs": [
-    "LIF-C03-R18",
-    "LIF-C03-R19"
-   ],
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q029",
-   "notion": "LIF-C03-N21",
-   "type": "ouverte",
-   "enonce": "Expliquez le modèle ICIM (Gérain et Zech, 2019), puis les conséquences de la détresse de l'aidant proche pour lui-même et pour la personne aidée.",
-   "reponse_modele": "Le modèle ICIM explique le burnout des aidants proches : des personnes non professionnelles qui aident, par défaut ou par choix, une personne dépendante de leur entourage.\nIl réunit les modèles de la charge et le concept de burnout.\n\n① Déterminants.\nCe sont les demandes et les ressources : l'aidant (données socio-démographiques, facteurs psychologiques, état physique), les éléments contextuels (stresseurs primaires et secondaires) et l'environnement social.\n\n② Médiateurs.\nL'aidant évalue sa situation de façon subjective.\nLa qualité de la relation et le coping jouent aussi un rôle.\n\n③ Burnout.\nIl a trois dimensions : épuisement émotionnel, détachement émotionnel, accomplissement personnel réduit.\n\n④ Conséquences pour l'aidant.\nElles sont psychologiques et sociales (détresse, dépression, anxiété, isolement) et physiques (maladies coronariennes, hypertension, troubles du sommeil).\nLe risque de décès est plus élevé.\n\n⑤ Conséquences pour l'aidé.\nLe risque de maltraitance ou de négligence, d'hospitalisation et d'institutionnalisation augmente.\n\nCes conséquences reviennent sur les déterminants : c'est une boucle.\nD'où l'intérêt de soutenir les aidants.",
-   "criteres": [
+  "format": 1,
+  "approche": "LIF",
+  "chapitre": "LIF-C03",
+  "ordre": 3,
+  "titre": "Introduction à la psychogérontologie",
+  "mise_a_jour": "2026-12-25",
+  "dernier_id": {
+    "notion": 28,
+    "question": 30,
+    "reference": 20
+  },
+  "cours": [
     {
-     "texte": "Cite les déterminants : aidant, éléments contextuels, environnement social",
-     "points": 2
+      "titre": "1. Discipline spécifique",
+      "texte": "Ce module est donné par **Stéphane Adam**.\n\nLa **psychogérontologie** est une **discipline spécifique**, comme la psychologie de l'enfant (Amieva, Bergua et Adam, 2018). Elle a :\n\n1. des **contextes** différents ;\n2. des **enjeux cliniques** spécifiques ;\n3. des **modèles et théories** spécifiques, ce qui exige une spécialisation ;\n4. une **méthodologie** propre.\n\nLe cours suit trois temps : l'**histoire** de la discipline (sections 2 à 9), le **cadre clinique** (sections 10 à 12), les **thématiques** propres au vieillissement (sections 13 à 18).",
+      "notions": [
+        "LIF-C03-N01"
+      ],
+      "sources": [
+        "Psychogérontologie dias 1-2"
+      ],
+      "refs": [
+        "LIF-C03-R01"
+      ]
     },
     {
-     "texte": "Cite les médiateurs, dont l'évaluation subjective",
-     "points": 2
+      "titre": "2. 1960-1980 : une vieillesse délaissée",
+      "texte": "La psychologie apparaît comme **domaine spécifique au sein de la gérontologie**. Mais les travaux sur le vieillissement sont presque absents.\n\n- **Cariou** (1982) s'étonne de leur quasi-absence.\n- **Piéron** (1960) rappelle qu'il a fallu attendre **1930** pour les premières études psychologiques sur le vieillissement.\n\n#### Pourquoi ? Des préjugés tenaces\n\nLes psychologues auraient été victimes de l'image d'une vieillesse « **naufrage** » et « **maladie** ».\n\n| Auteur | Idée |\n|---|---|\n| **Térence** (161 av. J.-C.) | La vieillesse est, par elle-même, une maladie |\n| **Aristote** | La vieillesse est une « maladie naturelle » |\n| **Freud** (1904) | Après 50 ans, plus assez de plasticité psychique pour une psychanalyse : les « vieilles gens » ne sont plus éducables |\n| **Ferenczi** (1921) | En vieillissant, on redevient narcissique comme un enfant, cynique, méchant et avare ; la libido régresse à des étapes prégénitales |\n| **Simone de Beauvoir** (1970) | Elle **dénonce** : la société traite si mal les vieillards qu'on peut douter qu'ils soient des hommes ; la vieillesse est un secret honteux, un sujet interdit |\n\n**Ce qu'il faut en retenir** : si la vieillesse est une **maladie**, elle est avant tout l'affaire des **médecins**, pas des psychologues.\n\n**Piège** : Simone de Beauvoir ne partage pas ce regard, elle le critique.\n\n#### Jusqu'à quand se développe-t-on ?\n\n| Auteurs | Le développement s'arrête |\n|---|---|\n| **Freud** (1904) | à l'**enfance** (personnalité) |\n| **Levinson** (1978), **Frieze** (1978), **Gilligan** (1979) | à l'**âge adulte** |\n| **Bühler** (1967), **Erikson** (1968, 1980) | vers **60 ans** |\n\nLa vie psychique **au-delà de 65 ans** semble donc **délaissée par tous**.",
+      "notions": [
+        "LIF-C03-N02",
+        "LIF-C03-N03"
+      ],
+      "sources": [
+        "Psychogérontologie dias 3-14"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ]
     },
     {
-     "texte": "Donne les trois dimensions du burnout",
-     "points": 2
+      "titre": "3. 1960-1980 : les prémices d'un changement",
+      "texte": "#### Dans la recherche\n\n- **S. Pacaud** est la première psychologue d'une unité de recherche à s'intéresser au vieillissement en France.\n- Pour elle (1965), la gérontologie n'étudie pas que les personnes âgées : elle s'intéresse à des processus qui vont **de la naissance à la mort**.\n- **Début des années 70** : recherches et publications sur la psychologie du vieillissement **augmentent**.\n\n#### Sur le terrain, à l'hôpital\n\nLe psychologue connaît une « **grande solitude** » :\n\n1. pas de **support théorique** ;\n2. pas de **formation** spécifique sur la personne âgée ;\n3. pas de **collègues** avec qui partager son expérience ;\n4. des **outils** appris pendant les études, inutilisables dans la majorité des cas.",
+      "notions": [
+        "LIF-C03-N04"
+      ],
+      "sources": [
+        "Psychogérontologie dias 15-17"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ]
     },
     {
-     "texte": "Donne des conséquences psychologiques et physiques pour l'aidant",
-     "points": 2
+      "titre": "4. 1981-1999 : des approches plurielles",
+      "texte": "#### Un « avant » et un « après » 1985\n\nLes travaux sur le vieillissement augmentent **nettement**, dans tous les domaines. La dia associe ce tournant à **Rita Hayworth**, à sa fille **Yasmin Aga Khan** et à **Alzheimer's Disease International** (ADI, 1985).\n\n> **Complément (synthèses Mammano 2026-27 et Amel)** : Rita Hayworth, actrice célèbre, avait la maladie d'Alzheimer. Sa médiatisation et l'action de sa fille ont fait connaître la maladie et relancé la recherche.\n\n> **Écart avec la source (site d'ADI)** : l'association a été fondée en **1984**, puis enregistrée en **1985**.\n\n#### Recherche expérimentale\n\n- Aspects **psychophysiologiques** du vieillissement : temps de réaction, vision, audition.\n- **Vieillissement cognitif**.\n- **Comparaisons** jeunes / personnes âgées.\n\n**Limites** : ces études vont **rarement au-delà de 75-80 ans**, et restent « **modestes** » en France.\n\n#### Psychologie clinique\n\nÀ partir du milieu des années 80, et surtout dans les années 90, les cliniciens se regroupent par région : associations, groupes de travail, séminaires, colloques. Naissent aussi les **premières formations** et les **premiers enseignements** sur la vieillesse.\n\nQuatre thèmes :\n\n1. **Thérapie des démences** (Grosclaude, 1995, 1996).\n2. **Soutien des familles** de patients déments (Ploton, 1998).\n3. **Métier de psychologue** en gériatrie (Villerbu, 1995).\n4. **Épreuves projectives** (Péruchon, 1990, 1994).\n\nLe psychologue est toujours seul, mais un peu mieux « **outillé** » : MMSE en version française, RL/RI-16, BEM 144.",
+      "notions": [
+        "LIF-C03-N05",
+        "LIF-C03-N06"
+      ],
+      "sources": [
+        "Psychogérontologie dias 18-23"
+      ],
+      "refs": [
+        "LIF-C03-R02",
+        "LIF-C03-R03"
+      ]
     },
     {
-     "texte": "Donne des conséquences pour l'aidé : maltraitance, hospitalisation, institutionnalisation",
-     "points": 2
+      "titre": "5. 1981-1999 : une discipline intégrative",
+      "texte": "**Psychologies du vieillissement, ou psychogérontologie ?**\n\nIl existe **des** psychologues : systémicien, psychologue TCC, psychologue de la santé, neuropsychologue… Le **psychogérontologue** les englobe.\n\nPour **Jean Bouisson** (2018), la psychogérontologie naît de la nécessité d'**intégrer des données multiples et complexes**, issues de disciplines parfois très proches, parfois très distantes, par leurs **méthodes** et leurs **objectifs**.\n\n**Ce qu'il faut en retenir** : la psychogérontologie est, **par essence, une discipline intégrative**.\n\nLa fin de la période voit aussi :\n\n- la **littérature scientifique** augmenter : revues *Psychology and Aging*, *Journal of Gerontology* ;\n- les **études de cohortes** apparaître : étude de Berlin (Berlin Aging Study), cohorte PAQUID.",
+      "notions": [
+        "LIF-C03-N07"
+      ],
+      "sources": [
+        "Psychogérontologie dias 24-27"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ]
+    },
+    {
+      "titre": "6. 2000-2015 : une société qui vieillit",
+      "texte": "**La psychogérontologie, ou juste ses prémices ?** L'évolution majeure est celle de la **société**.\n\n#### Démographie\n\nLa « **vague démographique** » vient des baby-boomers, devenus « papy-boomers » (North et Fiske, 2015).\n\n| Population | Avant | Après |\n|---|---|---|\n| **65 ans et +**, pays de l'OCDE | 9 % (1960), 17 % (2018) | **27,1 %** (2050) |\n| **80 ans et +**, pays de l'OCDE | 4,6 % (2017) | **10,1 %** (2050) |\n| **80 ans et +**, Wallonie | 5,1 % (2021) | **11,3 %** (2071) |\n\n**Ce qu'il faut en retenir** : la part des **80 ans et plus** fait **plus que doubler**.\n\n#### De la famille à trois étages à la famille à quatre étages\n\n![Famille à trois étages et famille à quatre étages. Redessiné d'après les dias 36 et 37.](images/LIF-C03-F01.svg)\n\n**Nouvel enjeu clinique** : les retraités du 3e âge sont pris entre deux générations. Ils sont à la fois **aidants** d'un parent du 4e âge et **grands-parents**.\n\n#### Des mots plus doux, mais un devoir de « bien vieillir »\n\nL'espérance de vie augmente toujours, et le vocabulaire change. On ne dit plus « vieux » ni « vieillard », mais « **seniors** », « **3e âge** », « **4e âge** » ou « **aînés** ».\n\n**Mais** ces mots plus doux ne veulent pas dire que vieillir est mieux accepté. C'est le **jeunisme** : on se sent **coupable de se laisser aller à vieillir**. Le « bien-vieillir » devient un culte, voire une **tyrannie**.\n\n> **Complément (synthèse d'Amel, année passée)** : cette pression pousse à cacher les signes de l'âge et à garder une apparence et des capacités idéales.",
+      "notions": [
+        "LIF-C03-N08",
+        "LIF-C03-N09",
+        "LIF-C03-N10"
+      ],
+      "sources": [
+        "Psychogérontologie dias 28-38"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ]
+    },
+    {
+      "titre": "7. 2000-2015 : crises et nouveau regard",
+      "texte": "#### Événements marquants\n\n- **Canicule de 2003** : **15 000** personnes âgées décèdent, par **déshydratation**. Les consciences se réveillent sur la prise en charge **médico-sociale** des aînés.\n- La dia compare ce pic de décès à celui du **Covid-19** en 2020.\n\n**Effet « boost »** : les avancées s'accélèrent en gériatrie et dans d'autres domaines, dont la **psychologie**.\n\n#### Deux regards sur le vieillissement\n\n| **Vision « défectologique »** | **Nouveau regard** |\n|---|---|\n| Chercher ce qui est **perdu** avec l'âge | Chercher ce que les aînés ont à nous **apprendre** |\n| Déclin cognitif, deuil, dépendance | Bonheur qui augmente avec l'âge (maturité émotionnelle), sentiment d'utilité et bénévolat, théories de l'**adaptation**, **zones bleues** |\n\n**Sujet déjà tombé (janvier 2025)** : citer trois moments historiques qui ont mis en lumière les personnes âgées et fait avancer la recherche. Le cours en donne trois :\n\n1. **1985, la maladie d'Alzheimer devient connue** : autour de l'actrice **Rita Hayworth**, de sa fille **Yasmin Aga Khan** et d'**Alzheimer's Disease International** (section 4). Les travaux sur le vieillissement augmentent nettement.\n2. **Années 2000, la population vieillit** : la part des 80 ans et plus va plus que doubler (section 6).\n3. **2003, la canicule** : **15 000** personnes âgées meurent de déshydratation. Les consciences se réveillent sur leur prise en charge médico-sociale.",
+      "notions": [
+        "LIF-C03-N11",
+        "LIF-C03-N12",
+        "LIF-C03-N28"
+      ],
+      "sources": [
+        "Psychogérontologie dias 39-42"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ]
+    },
+    {
+      "titre": "8. Zones bleues",
+      "texte": "**Sujet déjà tombé (janvier 2024, janvier et août 2026).**\n\n**Michel Poulain** est un démographe belge, professeur émérite à l'UCLouvain et chercheur à l'université de Tallinn (Estonie). Ses études cherchent à comprendre la **longévité**.\n\n- **Record validé** : Jeanne Calment (France), 122 ans et 164 jours (1875-1997). Les huit suivantes de la liste ont vécu de 117 à 119 ans ; ce sont toutes des femmes.\n- **Wallonie** : 818 centenaires au 1er janvier 2022.\n\n#### La question posée\n\nPourquoi des centenaires vivent-ils **nettement plus longtemps** que les gens autour d'eux, dans un **même environnement physique** et une **même société** ? Deux pistes : la **génétique** et le **style de vie**.\n\n#### Un angle nouveau : la répartition sur le territoire\n\n![Répartition des centenaires sur un territoire. Redessiné d'après les dias 48 et 49.](images/LIF-C03-F02.svg)\n\n**Zone bleue** : une zone limitée où les centenaires sont **beaucoup plus concentrés** qu'autour. Cette concentration n'est pas due au hasard. Le cours parle d'une répartition **non aléatoire**, avec une **poche de longévité**.\n\n> **Complément (Poulain et al., 2013)** : dans une zone bleue, les habitants partagent un **même mode de vie** et un **même environnement**, et leur longévité exceptionnelle a été **vérifiée**.\n\n**Piège** : « beaucoup de centenaires » (b) ne suffit pas. Il faut qu'ils soient **concentrés** dans une zone (d).\n\n**Premier exemple : la Sardaigne**, au sud-est de la province de Nuoro.\n\n- **91 centenaires** parmi les 18 000 personnes nées dans la région entre 1880 et 1900.\n- Village de **Seulo** : 20 centenaires recensés entre 1996 et 2016.\n\n#### Cinq zones bleues dans le monde\n\n1. **Sardaigne** (Italie).\n2. **Icarie** (Grèce).\n3. **Okinawa** (Japon).\n4. **Nicoya** (Costa Rica).\n5. **Loma Linda** (États-Unis).\n\n> **Écart avec la source (Poulain et al., 2013)** : l'article cité ne décrit que **quatre** zones bleues. Loma Linda n'y figure pas.\n\n#### Six caractéristiques\n\n1. **Éviter le stress** : se détendre, dormir assez et bien. *Le rythme de vie est calme.*\n2. **Famille** : des relations proches, essentielles. *Forte cohésion, on vit près les uns des autres.*\n3. **Communauté** : un soutien fort, fondé sur la convivialité et le respect mutuel. *Tout le monde se connaît. Ce lien est souvent perdu en maison de repos.*\n4. **But dans la vie** et religiosité. *Se sentir utile, donner un sens à sa vie, avec une forte spiritualité.*\n5. **Manger sagement**. *Circuit court : on mange ce qu'on produit.*\n6. **Bouger naturellement**. *Le relief est escarpé : se déplacer suffit à faire de l'exercice.*\n\n*En italique : notes de cours.*\n\n**À discuter (notes de cours)** : on conseille aux personnes âgées un habitat adapté, tout à plat. Pourtant, garder un escalier oblige à bouger régulièrement.\n\n> **Complément (synthèse Mammano 2026-27)** : on mange en quantité raisonnable, et les familles sont peu dispersées.\n\n**Donner un sens à sa vie** : avoir des buts est lié à un meilleur fonctionnement physique et à moins de maladies cardiovasculaires et de déclin cognitif. Le risque de décès, toutes causes confondues, serait plus faible (Shiba et al., 2021).\n\n> **Complément (Shiba et al., 2022)** : 13 159 Américains de plus de 50 ans, suivis huit ans. C'est une **association** : elle ne prouve pas que le but dans la vie allonge la vie.",
+      "notions": [
+        "LIF-C03-N13",
+        "LIF-C03-N14"
+      ],
+      "sources": [
+        "Psychogérontologie dias 43-56"
+      ],
+      "refs": [
+        "LIF-C03-R04",
+        "LIF-C03-R05",
+        "LIF-C03-R06"
+      ]
+    },
+    {
+      "titre": "9. Psychologues isolés et peu formés",
+      "texte": "Enquête d'octobre 2014, auprès de **588 psychologues** en gérontologie :\n\n| Réponse | Part |\n|---|---|\n| Sentiment de **solitude** | **72 %** |\n| A suivi un **cursus spécialisé** en gérontologie | **47 %** |\n| Se sent **isolé** dans son travail | **22 %** |\n\nLes autres viennent d'une autre formation : psychologie de l'enfant, psychologie sociale, etc.\n\n**Conséquences** :\n\n- un **problème de crédibilité** ;\n- un sentiment d'**épuisement professionnel**, parfois ou souvent ;\n- un **malaise**, voire une vraie souffrance au travail : certains pensent changer de secteur, de structure ou même de métier.\n\n**Conclusion** : il faut développer des **formations structurées**.",
+      "notions": [
+        "LIF-C03-N15"
+      ],
+      "sources": [
+        "Psychogérontologie dias 57-59"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ]
+    },
+    {
+      "titre": "10. Cadre clinique : neutralité et lieux",
+      "texte": "#### Neutralité et « distance relationnelle »\n\nEn général, on préconise la **neutralité thérapeutique** :\n\n- le psychologue **ne prend pas parti** sur ce que la personne amène ;\n- il **ne parle pas de lui** : c'est la distance relationnelle ;\n- cela ne veut **pas** dire **froideur** ;\n- le but est de développer l'**alliance thérapeutique**.\n\n**Mais**, dans le cadre du vieillissement, c'est **difficile, voire impossible**.\n\n**L'avis du professeur** : avec la personne âgée, neutralité et distance relationnelle sont **à oublier** *(notes de cours)*.\n\n- Avec de la **distance**, elle **ne revient plus**.\n- C'est la **proximité construite** qui la fait revenir.\n\n> **Complément (synthèse Mammano 2026-27)** : la personne âgée cherche avant tout la **relation**. Si le psychologue garde ses distances, elle ne reviendra pas. Le travail clinique se construit sur cette relation.\n\n#### Lieux de consultation\n\nLa consultation dans le **bureau** du psychologue est l'**exception**. Les contextes sont **multiples** :\n\n- l'**hôpital gériatrique** ;\n- la **maison de repos et de soins** ;\n- le **domicile privé**.",
+      "notions": [
+        "LIF-C03-N16",
+        "LIF-C03-N17"
+      ],
+      "sources": [
+        "Psychogérontologie dias 60-65",
+        "Notes de cours"
+      ]
+    },
+    {
+      "titre": "11. Relation au cœur du soin",
+      "texte": "La relation et les **échanges réciproques** sont essentiels.\n\n**Investir la relation** est nécessaire pour *(notes de cours)* :\n\n1. **mettre en confiance** ;\n2. **avoir accès** à la personne ;\n3. **commencer la thérapie**.\n\nOr, en institution, le **temps** manque.\n\n#### Le lièvre et la tortue\n\n- Le **résident**, la **tortue**, se sent harcelé, oppressé.\n- Le **soignant**, le **lièvre**, doit finir : le kiné vient après, il faut faire manger, et il n'a pas le temps d'écouter ou de parler.\n\nLe personnel est **pressé** et en **sous-effectif** *(notes de cours)*.\n\n#### Les chiffres\n\n| Étude | Résultat |\n|---|---|\n| **Burgio et al. (1990)** | Les professionnels ne passent que **10,7 %** de leur temps à échanger avec un résident. La majorité des échanges est **fonctionnelle**, et non relationnelle |\n| **Mallidou et al. (2013)**, 7 aides-soignants | Sur 8 heures : soins 52 %, autres activités 23 %, aide pour manger 8 %, réseau 6 %, temps personnel 6 %, administratif 4 %, **lien social 1 %** |\n| **Knopp-Sihota et al. (2015)**, 583 aides-soignants | **86 %** se sentent en retard dans leur journée ; **52 %** ne discutent pas avec les résidents |\n\n> **Complément (Knopp-Sihota et al., 2015)** : ces 52 % n'ont pas pu parler avec les résidents pendant leur **dernière journée**, faute de temps. C'est la tâche la plus souvent laissée de côté.\n\n#### Ce que change une bonne communication\n\nS'intéresser à la personne et à son **histoire de vie** va avec (Zimmerman et al., 2005) :\n\n1. une **meilleure qualité de vie** ;\n2. **moins d'agressivité** ;\n3. **moins de dépression**.\n\n> **Écart avec la source (Zimmerman et al., 2005)** : l'article ne confirme que la **qualité de vie**, chez des résidents atteints de démence. L'agressivité et la dépression n'y sont pas étudiées comme des effets de la communication. C'est une **association**, pas une preuve de cause.\n\n**Ce qu'il faut en retenir** : le temps que je « perds » à la relation est du temps que je **gagne**. Gérer un **refus** prend plus de temps que construire la relation *(notes de cours)*.\n\n#### L'uniforme\n\nL'uniforme crée, à lui seul, une **distance relationnelle**.",
+      "notions": [
+        "LIF-C03-N18"
+      ],
+      "sources": [
+        "Psychogérontologie dias 66-74",
+        "Notes de cours"
+      ],
+      "refs": [
+        "LIF-C03-R07",
+        "LIF-C03-R08",
+        "LIF-C03-R09",
+        "LIF-C03-R10"
+      ]
+    },
+    {
+      "titre": "12. Psychologue et équipe : les comportements difficiles",
+      "texte": "Le rôle du psychologue est parfois de **réguler les comportements et les attitudes des professionnels**, par la formation et la sensibilisation. Face aux « comportements difficiles », ils se sentent souvent **démunis**.\n\n#### Quatre points importants\n\n1. **Connaître** le résident et son histoire de vie : intérêts, habitudes.\n2. **Observer et consigner** le comportement, de façon objective et rigoureuse.\n3. **Communiquer** de façon **non âgiste** et centrée sur la personne.\n4. **Prendre le temps** de construire une relation.\n\n#### Une formation évaluée à Liège (Deprez et al., en préparation)\n\nDeux jours, donnés par une neuropsychologue avec l'UPsySen, à **30 professionnels** (avril 2023).\n\n- **Jour 1, approche globale** : changer l'environnement et l'organisation de la maison de repos pour réduire ces comportements en général (bruit, communication, assignation fixe).\n- **Jour 2, approche individualisée** : gérer un comportement précis.\n\n**Méthode** : avant et après la formation, chacun répond à une **vignette** différente, tirée au sort parmi quatre : que mettre en place pour comprendre et gérer la situation ?\n\n*Exemple de vignette* : Mr A, 78 ans, a une démence frontotemporale diagnostiquée il y a un an. Il vit en maison de repos depuis six mois, avec une adaptation difficile. Son épouse n'arrivait plus à gérer son agressivité ; elle vient une à deux fois par semaine. Il ne supporte ni les contrariétés ni qu'on lui dise « non ». D'après les soignants, il crie « sans raison », tape sur les murs et les tables, et casse des objets.\n\nLes professionnels se notent eux-mêmes. Pour limiter le **biais de désirabilité sociale**, des **juges externes en aveugle**, naïfs ou experts, notent aussi les enregistrements : pertinence, confiance, compétence.\n\n| Note | Avant | Après |\n|---|---|---|\n| **Professionnels** (sur 100) : aisance | 58,1 | **69,2** |\n| Professionnels : compétence | 60,8 | **71,5** |\n| **Juges naïfs** (sur 10) : pertinence | 6,5 | **7,1** |\n| Juges naïfs : confiance | 5,7 | **6,5** |\n| Juges naïfs : compétence | 5,6 | **6,4** |\n| **Juges experts** (sur 10) : pertinence | 5,3 | **6,3** |\n| Juges experts : confiance | 5 | **6,3** |\n| Juges experts : compétence | 5,2 | **6,1** |\n\n**Ce qu'il faut en retenir** : après la formation, **toutes les notes montent**, même celles des juges qui ignorent si l'entretien a eu lieu avant ou après.",
+      "notions": [
+        "LIF-C03-N19"
+      ],
+      "sources": [
+        "Psychogérontologie dias 75-86"
+      ],
+      "refs": [
+        "LIF-C03-R11"
+      ]
+    },
+    {
+      "titre": "13. Aidants proches",
+      "texte": "Il y a deux sortes d'aidants :\n\n- les aidants **formels** : les professionnels ;\n- les aidants **informels**, ou **proches** (*caregivers*).\n\n**Aidant proche** : personne **non professionnelle** qui vient en aide, **par défaut ou par choix**, à une personne **dépendante de son entourage** (Charte européenne de l'aidant familial, COFACE).\n\n#### Des acteurs économiques\n\nLes contributions marchandes et non marchandes des **60 ans et plus** représentent **7 à 8 % du PIB** (Bloom et al., 2020) :\n\n- **9 700 €** par personne âgée en Europe ;\n- **17 200 €** par personne âgée aux États-Unis.\n\nElles comprennent la garde des petits-enfants, l'aide à des personnes hors du ménage, le bénévolat et le travail rémunéré.\n\n> **Complément (Bloom et al., 2020)** : l'étude porte sur **tous** les 60 ans et plus, pas seulement sur les aidants. Le total est de 7,3 % du PIB.",
+      "notions": [
+        "LIF-C03-N20"
+      ],
+      "sources": [
+        "Psychogérontologie dias 87-90"
+      ],
+      "refs": [
+        "LIF-C03-R12"
+      ]
+    },
+    {
+      "titre": "14. Modèle ICIM : le burnout de l'aidant",
+      "texte": "**ICIM** : *Informal Caregiving Integrative Model* (Gérain et Zech, 2019). Il explique **comment un aidant proche peut arriver au burnout**, et ce que cela entraîne pour lui et pour la personne aidée.\n\n- « *Informal* » : il s'agit de l'aidant **proche**, pas du professionnel.\n- « *Integrative* » : il réunit les modèles de la « **charge** » et le concept de **burnout**, vu comme un résultat de la charge ressentie.\n\n#### L'idée, en trois temps\n\n1. **Contexte** : la situation « objective ».\n2. **Évaluation subjective** : des « lunettes déformantes ». Chacun voit la même situation à sa façon.\n3. **Résultats** : les conséquences, dont la détresse psychologique.\n\n![Modèle ICIM. Redessiné d'après les dias 94 et 95.](images/LIF-C03-F03.svg)\n\n#### Les quatre étapes\n\n*En italique : définitions et exemples tirés de l'article.*\n\n**1. Déterminants : la situation de départ** (demandes et ressources)\n\n- **Aidant proche** : données socio-démographiques, facteurs psychologiques, état physique. *Exemple : une douleur chronique, le sentiment d'être compétent.*\n- **Éléments contextuels** : stresseurs **primaires**, *ce que l'aide exige (symptômes, perte d'autonomie, heures)*, et stresseurs **secondaires**, *ce qui en découle (moins de temps libre, conflits familiaux)*.\n- **Environnement social**. *Exemple : le soutien des amis, la relation avec les soignants.*\n\n**2. Médiateurs : ce qui se joue entre la situation et le burnout**\n\n- **Évaluation subjective** : *l'aidant juge si ce qu'on lui demande dépasse ses ressources. « Je gère » ou « c'est trop pour moi ».*\n- **Qualité de la relation** avec la personne aidée. *Une relation proche peut aider ; une mauvaise relation va avec plus de charge.*\n- **Coping** : *la façon de faire face*. Il agit sur les effets des déterminants et des deux autres médiateurs.\n\n**3. Conséquences spécifiques : le burnout**, en trois dimensions\n\n1. **Épuisement émotionnel** : *se sentir vidé, ne plus pouvoir continuer*.\n2. **Détachement émotionnel** : *devenir distant avec la personne aidée*.\n3. **Accomplissement personnel** (réduit) : *ne plus trouver de sens à aider*.\n\n**4. Conséquences générales**\n\n- Pour l'**aidant proche** : sa santé mentale et physique (section 15).\n- Pour l'**aidé** : maltraitance, hospitalisation, institutionnalisation (section 16).\n\n#### Les liens à retenir\n\n- Les déterminants agissent sur le burnout **directement** et **par les médiateurs**.\n- Le burnout et ses conséquences **reviennent** sur les déterminants : c'est une **boucle**.\n\n> **Complément (Gérain et Zech, 2019)** : c'est un **cadre théorique**, pas encore testé. L'article range le coping parmi les facteurs psychologiques de l'aidant ; la dia en fait un médiateur.",
+      "notions": [
+        "LIF-C03-N21",
+        "LIF-C03-N22"
+      ],
+      "sources": [
+        "Psychogérontologie dias 91-97"
+      ],
+      "refs": [
+        "LIF-C03-R13"
+      ]
+    },
+    {
+      "titre": "15. Conséquences pour l'aidant",
+      "texte": "**Psychologiques et sociales** :\n\n- **détresse psychologique** (Pinquart et Sörensen, 2003) ;\n- **dépression** (Covinsky et al., 2003) ;\n- **anxiété** (Akkerman et Ostwald, 2004) ;\n- **isolement social** (Schulz et al., 1995) ;\n- moindre **qualité de vie** (Thomas et al., 2006).\n\n**Physiques** :\n\n- plus de **psychotropes** (Mestheneos et Triantafillou, 2005) ;\n- problèmes de **santé** (King et al., 1994) ;\n- plus de **maladies coronariennes** (von Känel et al., 2008) ;\n- **hypertension** (Shaw et al., 1999) ;\n- hyperactivation du **système de coagulation** (von Känel et al., 2001) ;\n- taux de **cortisol** plus élevés et **troubles du sommeil** (Vedhara et al., 1999).\n\n**Risque de décès plus élevé** : jusqu'à **63 %** de plus (Schulz et Beach, 1999).\n\n> **Écart avec la source (Schulz et Beach, 1999)** : ces 63 % concernent les **conjoints âgés** qui aident **et** ressentent une **tension** liée à cette aide, pas tous les aidants.",
+      "notions": [
+        "LIF-C03-N23"
+      ],
+      "sources": [
+        "Psychogérontologie dias 98-110"
+      ],
+      "refs": [
+        "LIF-C03-R14"
+      ]
+    },
+    {
+      "titre": "16. Conséquences pour l'aidé",
+      "texte": "Quand l'aidant est en **burnout** ou en **détresse psychologique**, la personne aidée en subit aussi les effets :\n\n1. **Maltraitance ou négligence** : **33,4 %** dans une étude sur 829 paires aidant-aidé. Elle est liée au **sentiment de charge** et à l'**anxiété** de l'aidant (Orfila et al., 2018).\n2. Risque accru d'**hospitalisation**, puis de **réhospitalisation** (Bonin-Guillaume et al., 2015).\n3. Risque accru d'**institutionnalisation** : entrée en EHPAD ou en maison de repos (Brodaty et al., 1993).\n\n> **Complément (Orfila et al., 2018)** : exemples tirés du questionnaire. **Maltraitance** : avoir souvent envie de crier, se sentir obligé d'être brusque. **Négligence** : être trop épuisé pour répondre aux besoins de la personne.\n\n> **Écart avec la source (Orfila et al., 2018)** : 33,4 % est la part des aidants **à risque** de maltraitance, d'après un questionnaire de dépistage. Ce n'est pas la part de maltraitances constatées. Le facteur le plus lié à ce risque est l'agressivité de la personne aidée, telle que l'aidant la perçoit.",
+      "notions": [
+        "LIF-C03-N24"
+      ],
+      "sources": [
+        "Psychogérontologie dias 111-114"
+      ],
+      "refs": [
+        "LIF-C03-R15",
+        "LIF-C03-R16"
+      ]
+    },
+    {
+      "titre": "17. Soutenir les aidants",
+      "texte": "La **santé mentale** des aidants informels est **trop peu prise en considération**. Pourtant, un **soutien psychologique ou psychoéducatif individuel** est efficace.\n\n#### Mittelman et al. (2006)\n\n| | Services habituels | Services renforcés |\n|---|---|---|\n| **Jours avant l'entrée** en maison de repos | 874 | **1 203** |\n\n- **Coût** : environ **600 €**.\n- **Bénéfice** : environ **24 000 €**.\n\n> **Complément (Mittelman et al., 2006)** : l'étude porte sur les conjoints de malades d'Alzheimer. Quand elle tient compte de tous les facteurs, le délai gagné est de **557 jours**. L'effet passe surtout par le bien-être de l'aidant : soutien social, réaction aux troubles du comportement, humeur.\n\n#### Les rapports du KCE (centre belge d'expertise des soins de santé)\n\n- **2009 (111B)** : dans la maladie d'Alzheimer, l'efficacité de nombreuses interventions, avec ou sans médicaments, est **sujette à caution**, **sauf le soutien aux soignants**.\n- **2011 (160B)** : parmi les interventions non pharmacologiques, le **soutien et la formation des aidants** sont les mieux recommandés. Ils retardent notamment l'**institutionnalisation**.",
+      "notions": [
+        "LIF-C03-N25"
+      ],
+      "sources": [
+        "Psychogérontologie dias 115-118"
+      ],
+      "refs": [
+        "LIF-C03-R17"
+      ]
+    },
+    {
+      "titre": "18. Vieillir avec un handicap ou un trouble psychiatrique",
+      "texte": "#### Trisomie 21 : une situation inédite\n\n| Publié en | Espérance de vie | Pays |\n|---|---|---|\n| 1929 | 9 ans | Royaume-Uni |\n| 1949 | 12 ans | Royaume-Uni |\n| 1963 | 18 ans | Australie |\n| 1973 | 30 ans | États-Unis |\n| 1982 | 35 ans | International |\n| 1991 | 56 ans | États-Unis |\n| 2002 | **60 ans** | Australie |\n\n*(Bittles et Glasson, 2004)*\n\nLa situation est **inédite et non connue**. Elle l'est d'autant plus que ces personnes subissent les effets de l'âge **plus fortement** et **plus tôt** : la **sénescence** débute vers **40-45 ans** (Bittles et al., 2006).\n\n> **Complément (Bittles et al., 2007)** : l'article place cette étape **après 40 ans**. Dans la population générale, elle commence le plus souvent après 65 ans.\n\n#### Schizophrénie\n\n- **1 %** seulement de la littérature sur la schizophrénie parle du vieillissement (Castle et Murray, 1993).\n- **1 personne sur 7** souffrant de schizophrénie a **65 ans ou plus**.\n- Leur nombre devrait **doubler en 20 ans** (Schultz et al., 1997).\n\n**Ce qu'il faut en retenir** : deux populations qui vieillissent, et que la recherche connaît encore mal.",
+      "notions": [
+        "LIF-C03-N26",
+        "LIF-C03-N27"
+      ],
+      "sources": [
+        "Psychogérontologie dias 119-126"
+      ],
+      "refs": [
+        "LIF-C03-R18",
+        "LIF-C03-R19",
+        "LIF-C03-R20"
+      ]
     }
-   ],
-   "longueur": "15 à 20 lignes",
-   "explication": "Ne pas oublier que l'évaluation est subjective : deux aidants vivent la même situation de façon différente.",
-   "difficulte": 3,
-   "source": "Psychogérontologie dias 88-114",
-   "origine": "generee"
-  },
-  {
-   "id": "LIF-C03-Q030",
-   "notion": "LIF-C03-N16",
-   "type": "ouverte",
-   "enonce": "En quoi le cadre clinique du psychologue est-il particulier avec les personnes âgées ?",
-   "reponse_modele": "Quatre particularités ressortent du cours.\n\n① La neutralité.\nEn général, le psychologue ne prend pas parti et ne parle pas de lui, pour développer l'alliance thérapeutique.\nAvec la personne âgée, cette distance est difficile, voire impossible : elle ne reviendrait plus.\nC'est la proximité construite qui la fait revenir.\n\n② Les lieux.\nLa consultation en bureau est l'exception.\nLe psychologue travaille à l'hôpital gériatrique, en maison de repos et de soins, ou au domicile.\n\n③ La relation.\nUn échange réciproque met la personne en confiance, donne accès à elle et permet de commencer la thérapie.\nEn maison de repos, pourtant, la majorité des échanges est fonctionnelle.\nUne bonne communication, qui s'intéresse à l'histoire de vie, va avec une meilleure qualité de vie, moins d'agressivité et moins de dépression.\nCe temps est gagné : gérer un refus prend plus de temps.\n\n④ L'équipe.\nLe psychologue forme et sensibilise les professionnels, souvent démunis face aux comportements difficiles.\nIl les aide à connaître la personne, à observer, à communiquer sans âgisme et à prendre le temps de la relation.",
-   "criteres": [
+  ],
+  "references": [
     {
-     "texte": "Explique que la neutralité est difficile, voire impossible, et pourquoi il faut de la proximité",
-     "points": 2
+      "id": "LIF-C03-R01",
+      "citation": "Amieva, H., Bergua, V. & Adam, S. (dir.) (2018). *Psychogérontologie : 5 leçons fondées sur des cas cliniques*. De Boeck Supérieur.",
+      "lien": "https://oskar-bordeaux.fr/handle/20.500.12278/187438",
+      "note": "Livre de référence du cours ; notice seulement"
     },
     {
-     "texte": "Cite plusieurs lieux, le bureau étant l'exception",
-     "points": 2
+      "id": "LIF-C03-R02",
+      "citation": "Bouisson, J. (2018). Émergence et développement de la psychogérontologie en France. De Boeck Supérieur.",
+      "note": "Texte source de la partie historique ; page non trouvée"
     },
     {
-     "texte": "Explique à quoi sert une relation réciproque, avec ses effets",
-     "points": 3
+      "id": "LIF-C03-R03",
+      "citation": "Alzheimer's Disease International. *Our history*.",
+      "lien": "https://www.alzint.org/about-us/our-history/",
+      "note": "Complément : non cité au cours ; page de l'association"
     },
     {
-     "texte": "Décrit le rôle du psychologue auprès des professionnels",
-     "points": 3
+      "id": "LIF-C03-R04",
+      "citation": "Poulain, M., Herm, A. & Pes, G. (2013). The Blue Zones: Areas of exceptional longevity around the world. *Vienna Yearbook of Population Research*, 11, 87-108.",
+      "lien": "https://ideas.repec.org/a/vid/yearbk/v11y2013i1p87-108.html",
+      "note": "Résumé en ligne"
+    },
+    {
+      "id": "LIF-C03-R05",
+      "citation": "Shiba, K., et al. (2021). Associations between purpose in life and mortality by SES. *American Journal of Preventive Medicine*, 61(2), e53-e61.",
+      "lien": "https://hrs.isr.umich.edu/bibcite/reference/15988",
+      "note": "Résumé en ligne"
+    },
+    {
+      "id": "LIF-C03-R06",
+      "citation": "Shiba, K., et al. (2022). Purpose in life and 8-year mortality by gender and race/ethnicity among older adults in the U.S. *Preventive Medicine*, 164, 107310.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11044184",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C03-R07",
+      "citation": "Burgio, L. D., Engel, B. T., Hawkins, A., McCormick, K. & Scheve, A. (1990). A descriptive analysis of nursing staff behaviors in a teaching nursing home: Differences among NAs, LPNs, and RNs. *The Gerontologist*, 30(1), 107-112.",
+      "lien": "https://doi.org/10.1093/geront/30.1.107"
+    },
+    {
+      "id": "LIF-C03-R08",
+      "citation": "Mallidou, A. A., et al. (2013). Health care aides use of time in a residential long-term care unit: A time and motion study. *International Journal of Nursing Studies*, 50(9), 1229-1239.",
+      "lien": "https://doi.org/10.1016/j.ijnurstu.2012.12.009"
+    },
+    {
+      "id": "LIF-C03-R09",
+      "citation": "Knopp-Sihota, J. A., Niehaus, L., Squires, J. E., Norton, P. G. & Estabrooks, C. A. (2015). Factors associated with rushed and missed resident care in western Canadian nursing homes: A cross-sectional survey of health care aides. *Journal of Clinical Nursing*, 24(19-20), 2815-2825.",
+      "lien": "https://doi.org/10.1111/jocn.12887"
+    },
+    {
+      "id": "LIF-C03-R10",
+      "citation": "Zimmerman, S., Sloane, P. D., Williams, C. S., Reed, P. S., Preisser, J. S., Eckert, J. K., Boustani, M. & Dobbs, D. (2005). Dementia care and quality of life in assisted living and nursing homes. *The Gerontologist*, 45(Spec. 1), 133-146.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/16230760/"
+    },
+    {
+      "id": "LIF-C03-R11",
+      "citation": "Deprez et al. (en préparation). Challenging behaviors in nursing homes: Impact of a staff training on laypeople's perceptions of staff competence.",
+      "note": "Pas encore publié"
+    },
+    {
+      "id": "LIF-C03-R12",
+      "citation": "Bloom, D. E., Khoury, A., Algur, E. & Sevilla, J. P. (2020). Valuing productive non-market activities of older adults in Europe and the US. *De Economist*, 168(2), 153-181.",
+      "lien": "https://ideas.repec.org/a/kap/decono/v168y2020i2d10.1007_s10645-020-09362-1.html",
+      "note": "Résumé en ligne"
+    },
+    {
+      "id": "LIF-C03-R13",
+      "citation": "Gérain, P. & Zech, E. (2019). Informal caregiver burnout? Development of a theoretical framework to understand the impact of caregiving. *Frontiers in Psychology*, 10, 1748.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689954",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C03-R14",
+      "citation": "Schulz, R. & Beach, S. R. (1999). Caregiving as a risk factor for mortality: The Caregiver Health Effects Study. *JAMA*, 282(23), 2215-2219.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/10605972/",
+      "note": "Le cours indique une autre revue"
+    },
+    {
+      "id": "LIF-C03-R15",
+      "citation": "Orfila, F., Coma-Solé, M., Cabanas, M., Cegri-Lombardo, F., Moleras-Serra, A. & Pujol-Ribera, E. (2018). Family caregiver mistreatment of the elderly: Prevalence of risk and associated factors. *BMC Public Health*, 18, 167.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778739",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C03-R16",
+      "citation": "Brodaty, H., McGilchrist, C., Harris, L. & Peters, K. E. (1993). Time until institutionalization and death in patients with dementia: Role of caregiver training and risk factors. *Archives of Neurology*, 50(6), 643-650.",
+      "lien": "https://www.qxmd.com/r/8503802",
+      "note": "Le cours indique « JAMA »"
+    },
+    {
+      "id": "LIF-C03-R17",
+      "citation": "Mittelman, M. S., et al. (2006). Improving caregiver well-being delays nursing home placement of patients with Alzheimer disease. *Neurology*, 67(9), 1592-1599.",
+      "lien": "https://www.qxmd.com/r/17101889",
+      "note": "Résumé en ligne"
+    },
+    {
+      "id": "LIF-C03-R18",
+      "citation": "Bittles, A. H. & Glasson, E. J. (2004). Clinical, social, and ethical implications of changing life expectancy in Down syndrome. *Developmental Medicine & Child Neurology*, 46(4), 282-286.",
+      "lien": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Clinical-social-and-ethical-implications-of/991005543206607891",
+      "note": "Notice seulement"
+    },
+    {
+      "id": "LIF-C03-R19",
+      "citation": "Bittles, A. H., Bower, C., Hussain, R. & Glasson, E. J. (2007). The four ages of Down syndrome. *European Journal of Public Health*, 17(2), 221-225.",
+      "lien": "https://hdl.handle.net/1959.11/3009",
+      "note": "En ligne en 2006, paru en 2007"
+    },
+    {
+      "id": "LIF-C03-R20",
+      "citation": "Schultz, S. K., et al. (1997). The life course of schizophrenia: Age and symptom dimensions. *Schizophrenia Research*, 23(1), 15-23.",
+      "lien": "https://iro.uiowa.edu/esploro/outputs/journalArticle/The-life-course-of-schizophrenia-age/9984003415302771",
+      "note": "Résumé en ligne"
     }
-   ],
-   "longueur": "12 à 15 lignes",
-   "explication": "Neutralité ne veut pas dire froideur.\nUn exemple concret par point rend la réponse plus solide.",
-   "difficulte": 2,
-   "source": "Psychogérontologie dias 61-77 ; notes de cours",
-   "origine": "generee"
-  }
- ]
+  ],
+  "notions": [
+    {
+      "id": "LIF-C03-N01",
+      "titre": "Psychogérontologie",
+      "definition": "Discipline spécifique, consacrée à la psychologie du vieillissement :\n① contextes différents\n② enjeux cliniques spécifiques\n③ modèles et théories spécifiques\n④ méthodologie propre",
+      "idee_cle": "Une discipline à part, comme la psychologie de l'enfant.",
+      "auteurs": [
+        "Amieva, Bergua et Adam (2018)"
+      ],
+      "sources": [
+        "Psychogérontologie dia 2"
+      ],
+      "refs": [
+        "LIF-C03-R01"
+      ],
+      "liens": [
+        "LIF-C03-N07"
+      ]
+    },
+    {
+      "id": "LIF-C03-N02",
+      "titre": "Vieillesse vue comme une maladie",
+      "definition": "Préjugé d'une vieillesse « naufrage » et « maladie », qui en fait l'affaire des médecins plutôt que des psychologues.",
+      "idee_cle": "Ce préjugé explique en partie le retard de la recherche en psychologie.",
+      "auteurs": [
+        "Aristote",
+        "Térence",
+        "Freud (1904)",
+        "Ferenczi (1921)"
+      ],
+      "pieges": [
+        "Simone de Beauvoir (1970) dénonce ce regard, elle ne le partage pas."
+      ],
+      "sources": [
+        "Psychogérontologie dias 6-12"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N03",
+        "LIF-C03-N12"
+      ]
+    },
+    {
+      "id": "LIF-C03-N03",
+      "titre": "Développement après 60 ans, un oubli",
+      "definition": "Le développement s'arrêterait :\n① à l'enfance (Freud)\n② à l'âge adulte (Levinson, Frieze, Gilligan)\n③ vers 60 ans (Bühler, Erikson)",
+      "idee_cle": "La vie psychique au-delà de 65 ans semble délaissée par tous.",
+      "auteurs": [
+        "Freud (1904)",
+        "Levinson (1978)",
+        "Erikson (1968, 1980)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 13-14"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N02",
+        "LIF-C03-N04"
+      ]
+    },
+    {
+      "id": "LIF-C03-N04",
+      "titre": "Solitude du psychologue de terrain (1960-1980)",
+      "definition": "① Pas de support théorique\n② Pas de formation sur la personne âgée\n③ Pas de collègues\n④ Outils inutilisables",
+      "idee_cle": "La psychologie entre dans la gérontologie, mais le clinicien reste seul.",
+      "auteurs": [
+        "S. Pacaud (1965)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 15-17"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N03",
+        "LIF-C03-N15"
+      ]
+    },
+    {
+      "id": "LIF-C03-N05",
+      "titre": "Tournant de 1985",
+      "definition": "Moment à partir duquel les travaux sur le vieillissement augmentent nettement, dans tous les domaines.\nL'actrice Rita Hayworth a la maladie d'Alzheimer, et sa fille Yasmin Aga Khan se mobilise.\nLe cours y associe Alzheimer's Disease International (1985).",
+      "idee_cle": "Une personne célèbre fait connaître la maladie, et la recherche s'accélère.",
+      "sources": [
+        "Psychogérontologie dia 18"
+      ],
+      "refs": [
+        "LIF-C03-R03"
+      ],
+      "liens": [
+        "LIF-C03-N06",
+        "LIF-C03-N11",
+        "LIF-C03-N28"
+      ]
+    },
+    {
+      "id": "LIF-C03-N06",
+      "titre": "Approches plurielles (1981-1999)",
+      "definition": "Recherche : psychophysiologie, vieillissement cognitif, comparaisons jeunes / âgés.\nClinique : démences, familles, métier de psychologue, épreuves projectives.",
+      "idee_cle": "Le psychologue reste seul, mais mieux outillé.",
+      "pieges": [
+        "Les études vont rarement au-delà de 75-80 ans."
+      ],
+      "sources": [
+        "Psychogérontologie dias 19-23"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N05",
+        "LIF-C03-N07"
+      ]
+    },
+    {
+      "id": "LIF-C03-N07",
+      "titre": "Discipline intégrative",
+      "definition": "Discipline qui intègre des données multiples et complexes, issues de disciplines proches ou distantes par leurs méthodes et leurs objectifs.",
+      "idee_cle": "Le psychogérontologue réunit les apports de plusieurs psychologies.",
+      "auteurs": [
+        "Bouisson (2018)"
+      ],
+      "exemple": "TCC, systémique, neuropsychologie, psychologie de la santé.",
+      "sources": [
+        "Psychogérontologie dias 24-26"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N01",
+        "LIF-C03-N06"
+      ]
+    },
+    {
+      "id": "LIF-C03-N08",
+      "titre": "Vieillissement de la population",
+      "definition": "Hausse forte de la part des personnes âgées dans les pays de l'OCDE et en Wallonie.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La part des 80 ans et plus fait plus que doubler.",
+      "auteurs": [
+        "OCDE (2019)",
+        "IWEPS (2020)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 29-35"
+      ],
+      "liens": [
+        "LIF-C03-N09",
+        "LIF-C03-N10",
+        "LIF-C03-N26",
+        "LIF-C03-N28"
+      ]
+    },
+    {
+      "id": "LIF-C03-N09",
+      "titre": "Famille à quatre étages",
+      "definition": "Famille où coexistent jeunes, adultes, 3e âge et 4e âge, parce que l'espérance de vie augmente.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Les retraités du 3e âge sont à la fois aidants d'un parent et grands-parents.",
+      "auteurs": [
+        "Bouisson (2018)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 36-37"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N08",
+        "LIF-C03-N20"
+      ]
+    },
+    {
+      "id": "LIF-C03-N10",
+      "titre": "Jeunisme et tyrannie du bien-vieillir",
+      "definition": "Culpabilité à se laisser aller à vieillir, dans une société qui fait du « bien-vieillir » un culte, voire une tyrannie.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Les mots s'adoucissent (seniors, aînés), mais vieillir reste mal vu.",
+      "auteurs": [
+        "Bouisson (2018)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 35, 38"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N08",
+        "LIF-C03-N12"
+      ]
+    },
+    {
+      "id": "LIF-C03-N11",
+      "titre": "Canicule de 2003",
+      "definition": "Vague de chaleur où 15 000 personnes âgées sont mortes de déshydratation.",
+      "idee_cle": "Elle a réveillé les consciences sur la prise en charge médico-sociale des aînés.",
+      "sources": [
+        "Psychogérontologie dias 39-40"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N05",
+        "LIF-C03-N28"
+      ]
+    },
+    {
+      "id": "LIF-C03-N12",
+      "titre": "Vision défectologique du vieillissement",
+      "definition": "Tendance des études à chercher surtout ce qui est perdu avec l'âge : déclin cognitif, deuil, dépendance.",
+      "idee_cle": "De nouvelles études cherchent ce que les aînés peuvent nous apprendre.",
+      "auteurs": [
+        "Bouisson (2018)"
+      ],
+      "exemple": "À l'inverse : bonheur qui augmente avec l'âge, bénévolat, zones bleues.",
+      "sources": [
+        "Psychogérontologie dias 41-42"
+      ],
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "liens": [
+        "LIF-C03-N02",
+        "LIF-C03-N10",
+        "LIF-C03-N13"
+      ]
+    },
+    {
+      "id": "LIF-C03-N13",
+      "titre": "Zone bleue",
+      "definition": "Zone limitée où les centenaires sont beaucoup plus concentrés qu'autour.\nLeur répartition est non aléatoire, avec une « poche de longévité ».\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "On cherche pourquoi on y vit plus longtemps : génétique et style de vie.",
+      "auteurs": [
+        "Poulain et al. (2013)"
+      ],
+      "exemple": "La Sardaigne, au sud-est de la province de Nuoro.",
+      "pieges": [
+        "Une forte prévalence ne suffit pas : il faut une concentration dans une zone."
+      ],
+      "sources": [
+        "Psychogérontologie dias 44-53"
+      ],
+      "refs": [
+        "LIF-C03-R04"
+      ],
+      "liens": [
+        "LIF-C03-N12",
+        "LIF-C03-N14"
+      ]
+    },
+    {
+      "id": "LIF-C03-N14",
+      "titre": "Caractéristiques des zones bleues",
+      "definition": "① Éviter le stress : rythme calme, bon sommeil\n② Famille : forte cohésion, proximité\n③ Communauté : convivialité, respect mutuel\n④ But dans la vie : sens, utilité, religiosité\n⑤ Manger sagement : circuit court\n⑥ Bouger naturellement : le relief fait marcher\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un mode de vie autant relationnel que physique.",
+      "auteurs": [
+        "Poulain et al. (2013)",
+        "Shiba et al. (2021)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 54-55",
+        "Notes de cours"
+      ],
+      "refs": [
+        "LIF-C03-R04",
+        "LIF-C03-R05"
+      ],
+      "liens": [
+        "LIF-C03-N13"
+      ]
+    },
+    {
+      "id": "LIF-C03-N15",
+      "titre": "Isolement et formation des psychologues",
+      "definition": "Situation relevée par une enquête de 2014 : la plupart des psychologues en gérontologie se sentent seuls, et moins de la moitié ont un cursus spécialisé.",
+      "idee_cle": "Il faut développer des formations structurées.",
+      "sources": [
+        "Psychogérontologie dias 57-59"
+      ],
+      "liens": [
+        "LIF-C03-N04"
+      ]
+    },
+    {
+      "id": "LIF-C03-N16",
+      "titre": "Neutralité thérapeutique",
+      "definition": "Position où le psychologue ne prend pas parti et ne parle pas de lui, pour développer l'alliance thérapeutique.",
+      "idee_cle": "Avec la personne âgée, elle est à oublier : c'est la proximité construite qui la fait revenir.",
+      "pieges": [
+        "Neutralité ne veut pas dire froideur."
+      ],
+      "sources": [
+        "Psychogérontologie dias 61-62",
+        "Notes de cours"
+      ],
+      "liens": [
+        "LIF-C03-N17",
+        "LIF-C03-N18"
+      ]
+    },
+    {
+      "id": "LIF-C03-N17",
+      "titre": "Lieux de consultation",
+      "definition": "① Hôpital gériatrique\n② Maison de repos et de soins\n③ Domicile privé",
+      "idee_cle": "La consultation en bureau est l'exception.",
+      "sources": [
+        "Psychogérontologie dias 63-65"
+      ],
+      "liens": [
+        "LIF-C03-N16"
+      ]
+    },
+    {
+      "id": "LIF-C03-N18",
+      "titre": "Relation réciproque avec la personne âgée",
+      "definition": "Relation où le professionnel s'investit, avec un échange dans les deux sens.\nElle met en confiance, donne accès à la personne et permet de commencer la thérapie.\nEn maison de repos, elle va avec :\n① une meilleure qualité de vie\n② moins d'agressivité\n③ moins de dépression",
+      "idee_cle": "Le temps « perdu » à la relation est du temps gagné : gérer un refus prend plus de temps.",
+      "auteurs": [
+        "Burgio et al. (1990)",
+        "Zimmerman et al. (2005)"
+      ],
+      "pieges": [
+        "En maison de repos, la majorité des échanges est fonctionnelle, et non relationnelle.",
+        "L'uniforme peut suffire à créer une distance."
+      ],
+      "sources": [
+        "Psychogérontologie dias 66-74",
+        "Notes de cours"
+      ],
+      "refs": [
+        "LIF-C03-R07",
+        "LIF-C03-R08",
+        "LIF-C03-R09",
+        "LIF-C03-R10"
+      ],
+      "liens": [
+        "LIF-C03-N16",
+        "LIF-C03-N19"
+      ]
+    },
+    {
+      "id": "LIF-C03-N19",
+      "titre": "Gestion des comportements difficiles",
+      "definition": "① Connaître le résident et son histoire de vie : intérêts, habitudes\n② Observer et consigner le comportement, avec objectivité et rigueur\n③ Communiquer sans âgisme, en se centrant sur la personne\n④ Prendre le temps de construire une relation",
+      "idee_cle": "Le psychologue forme et soutient aussi les professionnels.",
+      "auteurs": [
+        "Deprez et al. (en préparation)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 75-86"
+      ],
+      "refs": [
+        "LIF-C03-R11"
+      ],
+      "liens": [
+        "LIF-C03-N18"
+      ]
+    },
+    {
+      "id": "LIF-C03-N20",
+      "titre": "Aidant proche",
+      "definition": "Personne non professionnelle qui vient en aide, par défaut ou par choix, à une personne dépendante de son entourage.",
+      "idee_cle": "On l'appelle aussi aidant informel, par opposition aux professionnels.",
+      "auteurs": [
+        "COFACE"
+      ],
+      "exemple": "Un conjoint qui aide son épouse à se laver et à manger.",
+      "pieges": [
+        "On peut être aidant sans l'avoir choisi."
+      ],
+      "sources": [
+        "Psychogérontologie dias 88-89"
+      ],
+      "liens": [
+        "LIF-C03-N09",
+        "LIF-C03-N21",
+        "LIF-C03-N25"
+      ]
+    },
+    {
+      "id": "LIF-C03-N21",
+      "titre": "Modèle ICIM",
+      "definition": "Modèle qui explique le burnout de l'aidant proche, en quatre étapes :\n① déterminants (situation de départ) : aidant, éléments contextuels, environnement social\n② médiateurs : évaluation subjective, qualité de la relation, coping\n③ burnout : épuisement, détachement, accomplissement réduit\n④ conséquences générales : pour l'aidant et pour l'aidé\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une même situation ne pèse pas pareil sur tous : l'évaluation de l'aidant compte.",
+      "auteurs": [
+        "Gérain et Zech (2019)"
+      ],
+      "pieges": [
+        "Il concerne l'aidant proche (« informal »), pas le professionnel.",
+        "L'évaluation subjective est un médiateur, pas un déterminant."
+      ],
+      "sources": [
+        "Psychogérontologie dias 94-95, 97"
+      ],
+      "refs": [
+        "LIF-C03-R13"
+      ],
+      "liens": [
+        "LIF-C03-N20",
+        "LIF-C03-N22"
+      ],
+      "exemple": "Pour la même aide, l'un se dit « je gère », l'autre « c'est trop pour moi »."
+    },
+    {
+      "id": "LIF-C03-N22",
+      "titre": "Burnout de l'aidant",
+      "definition": "① Épuisement émotionnel\n② Détachement émotionnel\n③ Accomplissement personnel réduit\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Conséquence spécifique de la charge ressentie, dans le modèle ICIM.",
+      "auteurs": [
+        "Gérain et Zech (2019)"
+      ],
+      "sources": [
+        "Psychogérontologie dia 96"
+      ],
+      "refs": [
+        "LIF-C03-R13"
+      ],
+      "liens": [
+        "LIF-C03-N21",
+        "LIF-C03-N23",
+        "LIF-C03-N24"
+      ]
+    },
+    {
+      "id": "LIF-C03-N23",
+      "titre": "Conséquences pour l'aidant",
+      "definition": "Psychologiques et sociales : détresse, dépression, anxiété, isolement.\nPhysiques : problèmes cardiaques, hypertension, cortisol, sommeil.\nRisque de décès plus élevé.",
+      "idee_cle": "L'aide pèse sur la santé mentale et sur la santé physique.",
+      "auteurs": [
+        "Schulz et Beach (1999)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 98-110"
+      ],
+      "refs": [
+        "LIF-C03-R14"
+      ],
+      "liens": [
+        "LIF-C03-N22"
+      ]
+    },
+    {
+      "id": "LIF-C03-N24",
+      "titre": "Conséquences pour l'aidé",
+      "definition": "① Maltraitance (être brusque) ou négligence (ne plus répondre aux besoins)\n② Hospitalisation, puis réhospitalisation, plus probables\n③ Institutionnalisation : entrée en maison de repos plus probable",
+      "idee_cle": "La détresse de l'aidant retentit sur la personne aidée.",
+      "auteurs": [
+        "Orfila et al. (2018)",
+        "Brodaty et al. (1993)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 111-114"
+      ],
+      "refs": [
+        "LIF-C03-R15",
+        "LIF-C03-R16"
+      ],
+      "liens": [
+        "LIF-C03-N22",
+        "LIF-C03-N25"
+      ]
+    },
+    {
+      "id": "LIF-C03-N25",
+      "titre": "Soutien aux aidants",
+      "definition": "Aide psychologique ou psychoéducative individuelle pour l'aidant proche, qui retarde l'entrée en maison de repos.",
+      "idee_cle": "Elle coûte peu et rapporte beaucoup : environ 600 € contre 24 000 €.",
+      "auteurs": [
+        "Mittelman et al. (2006)",
+        "KCE (2009, 2011)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 115-118"
+      ],
+      "refs": [
+        "LIF-C03-R17"
+      ],
+      "liens": [
+        "LIF-C03-N20",
+        "LIF-C03-N24"
+      ]
+    },
+    {
+      "id": "LIF-C03-N26",
+      "titre": "Vieillissement et trisomie 21",
+      "definition": "Situation inédite : l'espérance de vie atteint environ 60 ans, et la sénescence débute vers 40-45 ans.",
+      "idee_cle": "Les effets de l'âge sont plus forts et plus précoces.",
+      "auteurs": [
+        "Bittles et Glasson (2004)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 121-123"
+      ],
+      "refs": [
+        "LIF-C03-R18",
+        "LIF-C03-R19"
+      ],
+      "liens": [
+        "LIF-C03-N08",
+        "LIF-C03-N27"
+      ]
+    },
+    {
+      "id": "LIF-C03-N27",
+      "titre": "Vieillissement et schizophrénie",
+      "definition": "Population âgée qui grandit : 1 personne sur 7 souffrant de schizophrénie a 65 ans ou plus.",
+      "idee_cle": "Seulement 1 % de la littérature sur la schizophrénie parle du vieillissement.",
+      "auteurs": [
+        "Castle et Murray (1993)",
+        "Schultz et al. (1997)"
+      ],
+      "sources": [
+        "Psychogérontologie dias 124-125"
+      ],
+      "refs": [
+        "LIF-C03-R20"
+      ],
+      "liens": [
+        "LIF-C03-N26"
+      ]
+    },
+    {
+      "id": "LIF-C03-N28",
+      "titre": "Trois moments qui ont mis en lumière les personnes âgées",
+      "definition": "① 1985 : la maladie d'Alzheimer devient connue, autour de Rita Hayworth et de sa fille\n② Années 2000 : la population vieillit, la part des 80 ans et plus va plus que doubler\n③ 2003 : la canicule, 15 000 personnes âgées mortes de déshydratation",
+      "idee_cle": "À chaque fois, un événement rend les aînés visibles et fait avancer la recherche.",
+      "sources": [
+        "Psychogérontologie dias 18, 28-40"
+      ],
+      "refs": [
+        "LIF-C03-R02",
+        "LIF-C03-R03"
+      ],
+      "liens": [
+        "LIF-C03-N05",
+        "LIF-C03-N08",
+        "LIF-C03-N11"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "LIF-C03-Q001",
+      "notion": "LIF-C03-N13",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qu'une zone bleue ?",
+      "choix": [
+        "Une forte prévalence de centenaires, répartis au hasard",
+        "Une faible prévalence de centenaires, répartis au hasard",
+        "Une répartition non aléatoire de centenaires, avec une poche de longévité",
+        "Une région isolée, où tous les habitants ont les mêmes gènes",
+        "Une région où l'espérance de vie moyenne dépasse 100 ans"
+      ],
+      "bonne": 2,
+      "explication": "Les centenaires y sont concentrés dans une zone.\nUne forte prévalence ne suffit pas : ils pourraient être nombreux mais répartis au hasard.\nExemple : la Sardaigne.\nCes zones ont été étudiées par Michel Poulain, démographe belge.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 21 ; Psychogérontologie dias 48-49",
+      "refs": [
+        "LIF-C03-R04"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "LIF-C03-Q002",
+      "notion": "LIF-C03-N13",
+      "type": "qcm",
+      "enonce": "Dans l'étude des zones bleues, par quoi cherche-t-on à expliquer la longévité ?",
+      "choix": [
+        "Par la génétique seule, car on vit longtemps de génération en génération",
+        "Par l'alimentation surtout, les autres habitudes étant secondaires",
+        "Par le lieu de vie seul, car la montagne oblige à bouger",
+        "Par la génétique et le style de vie, dans un même environnement"
+      ],
+      "bonne": 3,
+      "explication": "La dia relie la longévité à deux pistes : la génétique et le style de vie.\nOn se demande pourquoi certains vivent plus longtemps que leurs voisins, dans le même environnement et la même société.\nL'alimentation et l'activité physique comptent, mais parmi d'autres habitudes de vie.",
+      "difficulte": 3,
+      "source": "BDQ janvier 2026, QCM 15 ; Psychogérontologie dias 46, 54",
+      "refs": [
+        "LIF-C03-R04"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "LIF-C03-Q003",
+      "notion": "LIF-C03-N28",
+      "type": "flash",
+      "enonce": "Cite trois moments historiques qui ont mis en lumière les personnes âgées et fait avancer la recherche.",
+      "reponse": "① 1985 : l'actrice Rita Hayworth et sa fille font connaître la maladie d'Alzheimer\n② Années 2000 : la population vieillit fortement\n③ 2003 : la canicule tue 15 000 personnes âgées",
+      "explication": "1985 : les travaux sur le vieillissement augmentent dans tous les domaines.\nLe cours cite aussi Alzheimer's Disease International.\nAnnées 2000 : la part des 80 ans et plus va plus que doubler.\n2003 : ces morts par déshydratation réveillent les consciences sur la prise en charge des aînés.",
+      "difficulte": 2,
+      "source": "BDQ janvier 2025, question 12 ; Psychogérontologie dias 18, 28-39",
+      "refs": [
+        "LIF-C03-R02",
+        "LIF-C03-R03"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "LIF-C03-Q004",
+      "notion": "LIF-C03-N13",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'une zone bleue ?",
+      "reponse": "Une zone où les centenaires sont répartis de façon non aléatoire, avec une poche de longévité.",
+      "explication": "Exemple : la Sardaigne, au sud-est de la province de Nuoro.\nMichel Poulain, démographe belge, a étudié ces zones.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dias 48-50",
+      "refs": [
+        "LIF-C03-R04"
+      ],
+      "origine": "generee",
+      "retiree": true
+    },
+    {
+      "id": "LIF-C03-Q005",
+      "notion": "LIF-C03-N14",
+      "type": "flash",
+      "enonce": "Quelles sont les six caractéristiques des zones bleues ?",
+      "reponse": "① Éviter le stress\n② Famille\n③ Communauté\n④ But dans la vie\n⑤ Manger sagement\n⑥ Bouger naturellement",
+      "explication": "Trois touchent aux relations et au sens (famille, communauté, but).\nTrois touchent aux habitudes (stress, alimentation, mouvement).",
+      "difficulte": 2,
+      "source": "Psychogérontologie dia 54",
+      "refs": [
+        "LIF-C03-R04"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q006",
+      "notion": "LIF-C03-N01",
+      "type": "flash",
+      "enonce": "Pourquoi la psychogérontologie est-elle une discipline spécifique ? (quatre raisons)",
+      "reponse": "① Contextes différents\n② Enjeux cliniques spécifiques\n③ Modèles et théories spécifiques\n④ Méthodologie propre",
+      "explication": "Le cours la compare à la psychologie de l'enfant.\nElle exige une spécialisation.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dia 2",
+      "refs": [
+        "LIF-C03-R01"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q007",
+      "notion": "LIF-C03-N07",
+      "type": "flash",
+      "enonce": "Pourquoi dit-on que la psychogérontologie est une discipline intégrative ?",
+      "reponse": "Elle intègre des données multiples et complexes, issues de disciplines proches ou distantes par leurs méthodes et leurs objectifs.",
+      "explication": "Idée de Jean Bouisson (2018).\nNeuropsychologie, TCC, systémique et psychologie de la santé y contribuent.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 24-26",
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q008",
+      "notion": "LIF-C03-N02",
+      "type": "flash",
+      "enonce": "Quel préjugé explique que la psychologie ait longtemps délaissé la vieillesse ?",
+      "reponse": "La vieillesse était vue comme une maladie, donc comme l'affaire des médecins.",
+      "explication": "On retrouve cette idée chez Aristote et Térence.\nFreud (1904) jugeait la psychanalyse inadaptée après 50 ans.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 6-11",
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q009",
+      "notion": "LIF-C03-N09",
+      "type": "flash",
+      "enonce": "Quel nouvel enjeu clinique crée la famille à quatre étages ?",
+      "reponse": "Les retraités du 3e âge se retrouvent au milieu : aidants d'un parent du 4e âge, et grands-parents.",
+      "explication": "La famille est passée de trois à quatre étages avec la hausse de l'espérance de vie.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 36-37",
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q010",
+      "notion": "LIF-C03-N12",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la vision « défectologique » du vieillissement ?",
+      "reponse": "La tendance à chercher surtout ce qui est perdu avec l'âge.",
+      "explication": "Exemples : déclin cognitif, deuil, dépendance.\nDe nouvelles études cherchent au contraire ce que les aînés peuvent nous apprendre.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dias 41-42",
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q011",
+      "notion": "LIF-C03-N16",
+      "type": "flash",
+      "enonce": "Avec une personne âgée, pourquoi investir la relation plutôt que garder ses distances ?",
+      "reponse": "① Avec de la distance, elle ne revient plus\n② La relation la met en confiance et donne accès à elle\n③ Elle fait gagner du temps : gérer un refus en prend plus",
+      "explication": "En général, on préconise la neutralité : ne pas prendre parti et ne pas parler de soi.\nAvec la personne âgée, elle est difficile, voire impossible.\nC'est la proximité construite qui la fait revenir.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 61-72 ; notes de cours",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q012",
+      "notion": "LIF-C03-N18",
+      "type": "flash",
+      "enonce": "En maison de repos, quels sont les trois effets d'une bonne communication avec les résidents ?",
+      "reponse": "① Meilleure qualité de vie\n② Moins d'agressivité\n③ Moins de dépression",
+      "explication": "Il s'agit de s'intéresser à la personne et à son histoire de vie.\nÉcart avec la source : Zimmerman et al. (2005) ne confirme que la qualité de vie.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dia 71",
+      "refs": [
+        "LIF-C03-R10"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q013",
+      "notion": "LIF-C03-N19",
+      "type": "flash",
+      "enonce": "Que doivent faire les professionnels pour gérer les « comportements difficiles » d'un résident ? (quatre points)",
+      "reponse": "① Connaître le résident et son histoire de vie\n② Observer et consigner le comportement\n③ Communiquer sans âgisme, en se centrant sur la personne\n④ Prendre le temps de construire une relation",
+      "explication": "On note le comportement de façon objective et rigoureuse.\nLe psychologue peut former et sensibiliser l'équipe, souvent démunie.",
+      "difficulte": 3,
+      "source": "Psychogérontologie dias 75-77",
+      "refs": [
+        "LIF-C03-R11"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q014",
+      "notion": "LIF-C03-N20",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'un aidant proche ?",
+      "reponse": "Une personne non professionnelle qui aide, par défaut ou par choix, une personne dépendante de son entourage.",
+      "explication": "On parle aussi d'aidant informel.\nLes aidants formels sont les professionnels.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dias 88-89",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q015",
+      "notion": "LIF-C03-N21",
+      "type": "flash",
+      "enonce": "Le modèle ICIM explique le burnout de l'aidant proche. Quelles sont ses quatre étapes, et que contient chacune ?",
+      "reponse": "① Déterminants : aidant, éléments contextuels, environnement social\n② Médiateurs : évaluation subjective, qualité de la relation, coping\n③ Conséquence spécifique : le burnout\n④ Conséquences générales : pour l'aidant et pour l'aidé",
+      "explication": "Déterminants : la situation de départ, avec ses demandes et ses ressources.\nMédiateurs : ce qui se joue entre la situation et le burnout.\nL'aidant se dit « je gère » ou « c'est trop pour moi ».\nBurnout : épuisement, détachement, accomplissement réduit.\nLe burnout et ses conséquences reviennent sur les déterminants : c'est une boucle.\nModèle de Gérain et Zech (2019).",
+      "difficulte": 3,
+      "source": "Psychogérontologie dias 94-95",
+      "refs": [
+        "LIF-C03-R13"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q016",
+      "notion": "LIF-C03-N22",
+      "type": "flash",
+      "enonce": "Quelles sont les trois dimensions du burnout de l'aidant ?",
+      "reponse": "① Épuisement émotionnel\n② Détachement émotionnel\n③ Accomplissement personnel réduit",
+      "explication": "Dans le modèle ICIM, le burnout est un résultat de la charge ressentie.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dia 96",
+      "refs": [
+        "LIF-C03-R13"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q017",
+      "notion": "LIF-C03-N23",
+      "type": "flash",
+      "enonce": "Aider un proche dépendant peut nuire à la santé de l'aidant. Cite deux conséquences psychologiques ou sociales, et deux conséquences physiques.",
+      "reponse": "Psychologiques ou sociales : détresse, dépression, anxiété, isolement.\nPhysiques : maladies coronariennes, hypertension, cortisol élevé, troubles du sommeil.",
+      "explication": "Deux de chaque suffisent.\nS'y ajoutent une moindre qualité de vie, plus de psychotropes et un risque de décès plus élevé.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 98-110",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q018",
+      "notion": "LIF-C03-N24",
+      "type": "flash",
+      "enonce": "Quand l'aidant proche est en détresse, quels sont les trois risques pour la personne aidée ?",
+      "reponse": "① Maltraitance (être brusque) ou négligence (ne plus répondre aux besoins)\n② Hospitalisation, puis réhospitalisation\n③ Institutionnalisation : entrée en maison de repos",
+      "explication": "La maltraitance est liée au sentiment de charge et à l'anxiété de l'aidant (Orfila et al., 2018).",
+      "difficulte": 3,
+      "source": "Psychogérontologie dias 112-114",
+      "refs": [
+        "LIF-C03-R15",
+        "LIF-C03-R16"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q019",
+      "notion": "LIF-C03-N14",
+      "type": "qcm",
+      "enonce": "Laquelle de ces propositions n'est pas une caractéristique des zones bleues citée au cours ?",
+      "choix": [
+        "Éviter le stress",
+        "Bouger naturellement",
+        "Avoir un but dans la vie",
+        "Entretenir des liens familiaux proches",
+        "Bénéficier d'un suivi médical renforcé",
+        "Vivre dans une communauté solidaire",
+        "Manger sagement"
+      ],
+      "bonne": 4,
+      "explication": "Le suivi médical n'est pas cité.\nLes six autres forment la liste du cours : stress, mouvement, but, famille, communauté, alimentation.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dia 54",
+      "refs": [
+        "LIF-C03-R04"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q020",
+      "notion": "LIF-C03-N06",
+      "type": "qcm",
+      "enonce": "À propos des recherches sur le vieillissement entre 1981 et 1999, quelle proposition est fausse ?",
+      "choix": [
+        "Elles augmentent nettement après 1985",
+        "Elles comparent des jeunes et des personnes âgées",
+        "Elles portent sur le vieillissement cognitif",
+        "Elles portent surtout sur les plus de 80 ans",
+        "Elles restent modestes en France"
+      ],
+      "bonne": 3,
+      "explication": "Elles vont rarement au-delà de 75-80 ans.\nLes quatre autres propositions sont dans le cours.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 18-20",
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q021",
+      "notion": "LIF-C03-N03",
+      "type": "qcm",
+      "enonce": "Selon les auteurs cités au cours pour 1960-1980, jusqu'à quand, au plus tard, se poursuit le développement ?",
+      "choix": [
+        "Jusqu'à la fin de l'enfance",
+        "Jusqu'à l'âge adulte",
+        "Jusqu'à 60 ans environ",
+        "Tout au long de la vie"
+      ],
+      "bonne": 2,
+      "explication": "Bühler et Erikson vont le plus loin : 60 ans environ.\nPour Freud, la personnalité se fixe à l'enfance.\nPour Levinson, Frieze et Gilligan, le développement s'arrête à l'âge adulte.\nLa vie psychique après 65 ans semble donc délaissée par tous.",
+      "difficulte": 3,
+      "source": "Psychogérontologie dias 13-14",
+      "refs": [
+        "LIF-C03-R02"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q022",
+      "notion": "LIF-C03-N08",
+      "type": "qcm",
+      "enonce": "Dans les pays de l'OCDE, comment évolue la part des 80 ans et plus entre 2017 et 2050 ?",
+      "choix": [
+        "Elle reste à peu près stable",
+        "Elle augmente d'environ un quart",
+        "Elle augmente d'environ la moitié",
+        "Elle fait plus que doubler",
+        "Elle est multipliée par quatre"
+      ],
+      "bonne": 3,
+      "explication": "Elle passe de 4,6 % à 10,1 %.\nEn Wallonie, la hausse est du même ordre : de 5,1 % en 2021 à 11,3 % en 2071.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dias 33-34",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q023",
+      "notion": "LIF-C03-N18",
+      "type": "qcm",
+      "enonce": "À propos du travail avec les personnes âgées, quelle proposition est juste ?",
+      "choix": [
+        "Le psychologue les reçoit surtout dans son bureau",
+        "Garder ses distances les met en confiance",
+        "En maison de repos, la majorité des échanges est fonctionnelle",
+        "L'uniforme rapproche le soignant du résident"
+      ],
+      "bonne": 2,
+      "explication": "Ces échanges servent aux soins plus qu'à la relation.\nLe bureau est l'exception : on voit la personne à l'hôpital gériatrique, en maison de repos ou à domicile.\nAvec de la distance, elle ne revient plus.\nL'uniforme crée, à lui seul, une distance.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 63-74 ; notes de cours",
+      "origine": "generee",
+      "refs": [
+        "LIF-C03-R07"
+      ]
+    },
+    {
+      "id": "LIF-C03-Q024",
+      "notion": "LIF-C03-N21",
+      "type": "qcm",
+      "enonce": "Dans le modèle ICIM (burnout de l'aidant proche), quel est le rôle de l'évaluation subjective ?",
+      "choix": [
+        "Un déterminant : elle fait partie de la situation de départ",
+        "Un médiateur : elle se place entre la situation et le burnout",
+        "Une conséquence spécifique : c'est une dimension du burnout",
+        "Une conséquence générale : elle touche la santé de l'aidant"
+      ],
+      "bonne": 1,
+      "explication": "L'aidant juge si ce qu'on lui demande dépasse ses ressources.\nLa qualité de la relation et le coping sont aussi des médiateurs.\nLes déterminants décrivent la situation : aidant, stresseurs, environnement social.",
+      "difficulte": 3,
+      "source": "Psychogérontologie dias 94-95",
+      "refs": [
+        "LIF-C03-R13"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q025",
+      "notion": "LIF-C03-N22",
+      "type": "qcm",
+      "enonce": "Karim aide son père dépendant depuis trois ans. Il fait les gestes machinalement, sans plus rien ressentir pour lui. Quelle dimension du burnout cela illustre-t-il ?",
+      "choix": [
+        "L'épuisement émotionnel",
+        "Le détachement émotionnel",
+        "La réduction de l'accomplissement personnel"
+      ],
+      "bonne": 1,
+      "explication": "Karim met son père à distance.\nL'épuisement serait le sentiment d'être vidé, de ne plus pouvoir continuer.\nLa perte d'accomplissement serait de ne plus trouver de sens à ce qu'il fait.",
+      "difficulte": 3,
+      "source": "Psychogérontologie dia 96",
+      "refs": [
+        "LIF-C03-R13"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q026",
+      "notion": "LIF-C03-N20",
+      "type": "qcm",
+      "enonce": "Laquelle de ces personnes est un aidant proche ?",
+      "choix": [
+        "Une infirmière qui passe chaque jour au domicile d'une patiente dépendante",
+        "Un fils qui aide chaque jour sa mère dépendante, faute d'autre solution",
+        "Une bénévole qui anime un atelier de lecture dans une maison de repos",
+        "Une psychologue qui reçoit une famille épuisée par la maladie d'un parent"
+      ],
+      "bonne": 1,
+      "explication": "Il n'est pas professionnel, et sa mère fait partie de son entourage.\nIl aide « par défaut » : on peut être aidant sans l'avoir choisi.\nL'infirmière est une aidante formelle.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 88-89",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q027",
+      "notion": "LIF-C03-N25",
+      "type": "qcm",
+      "enonce": "À propos du soutien psychologique ou psychoéducatif des aidants proches, quelle réponse est juste ?",
+      "choix": [
+        "Il retarde l'entrée de la personne aidée en maison de repos",
+        "Il rapporte bien plus qu'il ne coûte",
+        "Le KCE recommande le soutien et la formation des aidants",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 3,
+      "fin_fixe": 2,
+      "explication": "Mittelman et al. (2006) : 1 203 jours avant l'entrée, contre 874 avec les services habituels.\nLe coût est d'environ 600 €, pour un bénéfice d'environ 24 000 €.\nLe rapport du KCE de 2011 en fait l'intervention non pharmacologique la mieux recommandée.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 115-118",
+      "refs": [
+        "LIF-C03-R17"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q028",
+      "notion": "LIF-C03-N26",
+      "type": "qcm",
+      "enonce": "Comment les personnes avec une trisomie 21 vivent-elles les effets de l'âge ?",
+      "choix": [
+        "Au même âge que les autres, mais plus fortement",
+        "Plus tôt, dès 40-45 ans, et plus fortement",
+        "Plus tôt, dès 40-45 ans, mais moins fortement que les autres",
+        "Plus tard, grâce à la hausse de leur espérance de vie"
+      ],
+      "bonne": 1,
+      "explication": "La sénescence débute vers 40-45 ans.\nLeur espérance de vie est passée de 9 ans (1929) à 60 ans (2002) : la situation est inédite.",
+      "difficulte": 1,
+      "source": "Psychogérontologie dias 121-123",
+      "refs": [
+        "LIF-C03-R18",
+        "LIF-C03-R19"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q029",
+      "notion": "LIF-C03-N21",
+      "type": "ouverte",
+      "enonce": "Expliquez le modèle ICIM (Gérain et Zech, 2019), puis les conséquences de la détresse de l'aidant proche pour lui-même et pour la personne aidée.",
+      "reponse_modele": "Le modèle ICIM explique le burnout des aidants proches : des personnes non professionnelles qui aident, par défaut ou par choix, une personne dépendante de leur entourage.\nIl réunit les modèles de la charge et le concept de burnout.\n\n① Déterminants.\nCe sont les demandes et les ressources : l'aidant (données socio-démographiques, facteurs psychologiques, état physique), les éléments contextuels (stresseurs primaires et secondaires) et l'environnement social.\n\n② Médiateurs.\nL'aidant évalue sa situation de façon subjective : il juge si elle dépasse ses ressources.\nLa qualité de la relation et le coping jouent aussi un rôle.\n\n③ Burnout.\nIl a trois dimensions : épuisement émotionnel, détachement émotionnel, accomplissement personnel réduit.\n\n④ Conséquences pour l'aidant.\nElles sont psychologiques et sociales (détresse, dépression, anxiété, isolement) et physiques (maladies coronariennes, hypertension, troubles du sommeil).\nLe risque de décès est plus élevé.\n\n⑤ Conséquences pour l'aidé.\nLe risque de maltraitance ou de négligence, d'hospitalisation et d'institutionnalisation augmente.\n\nCes conséquences reviennent sur les déterminants : c'est une boucle.\nD'où l'intérêt de soutenir les aidants.",
+      "criteres": [
+        {
+          "texte": "Cite les déterminants : aidant, éléments contextuels, environnement social",
+          "points": 2
+        },
+        {
+          "texte": "Cite les médiateurs, dont l'évaluation subjective",
+          "points": 2
+        },
+        {
+          "texte": "Donne les trois dimensions du burnout",
+          "points": 2
+        },
+        {
+          "texte": "Donne des conséquences psychologiques et physiques pour l'aidant",
+          "points": 2
+        },
+        {
+          "texte": "Donne des conséquences pour l'aidé : maltraitance, hospitalisation, institutionnalisation",
+          "points": 2
+        }
+      ],
+      "longueur": "15 à 20 lignes",
+      "explication": "Ne pas oublier que l'évaluation est subjective : deux aidants vivent la même situation de façon différente.",
+      "difficulte": 3,
+      "source": "Psychogérontologie dias 88-114",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C03-Q030",
+      "notion": "LIF-C03-N16",
+      "type": "ouverte",
+      "enonce": "En quoi le cadre clinique du psychologue est-il particulier avec les personnes âgées ?",
+      "reponse_modele": "Quatre particularités ressortent du cours.\n\n① La neutralité.\nEn général, le psychologue ne prend pas parti et ne parle pas de lui, pour développer l'alliance thérapeutique.\nAvec la personne âgée, cette distance est difficile, voire impossible : elle ne reviendrait plus.\nC'est la proximité construite qui la fait revenir.\n\n② Les lieux.\nLa consultation en bureau est l'exception.\nLe psychologue travaille à l'hôpital gériatrique, en maison de repos et de soins, ou au domicile.\n\n③ La relation.\nUn échange réciproque met la personne en confiance, donne accès à elle et permet de commencer la thérapie.\nEn maison de repos, pourtant, la majorité des échanges est fonctionnelle.\nUne bonne communication, qui s'intéresse à l'histoire de vie, va avec une meilleure qualité de vie, moins d'agressivité et moins de dépression.\nCe temps est gagné : gérer un refus prend plus de temps.\n\n④ L'équipe.\nLe psychologue forme et sensibilise les professionnels, souvent démunis face aux comportements difficiles.\nIl les aide à connaître la personne, à observer, à communiquer sans âgisme et à prendre le temps de la relation.",
+      "criteres": [
+        {
+          "texte": "Explique que la neutralité est difficile, voire impossible, et pourquoi il faut de la proximité",
+          "points": 2
+        },
+        {
+          "texte": "Cite plusieurs lieux, le bureau étant l'exception",
+          "points": 2
+        },
+        {
+          "texte": "Explique à quoi sert une relation réciproque, avec ses effets",
+          "points": 3
+        },
+        {
+          "texte": "Décrit le rôle du psychologue auprès des professionnels",
+          "points": 3
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Neutralité ne veut pas dire froideur.\nUn exemple concret par point rend la réponse plus solide.",
+      "difficulte": 2,
+      "source": "Psychogérontologie dias 61-77 ; notes de cours",
+      "origine": "generee"
+    }
+  ]
 }
