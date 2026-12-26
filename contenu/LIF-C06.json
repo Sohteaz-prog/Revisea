@@ -1674,14 +1674,14 @@
       "type": "qcm",
       "enonce": "Solitude et santé : quelle affirmation est fausse, selon le cours ?",
       "choix": [
-        "Le sommeil est de moins bonne qualité",
+        "Le sommeil est plus court et moins réparateur",
         "Le déclin cognitif semble plus rapide",
         "Les régions du cerveau qui détectent la menace sont plus actives",
         "La hausse de la mortalité est la plus forte chez les plus âgés",
         "Le taux de cortisol est plus élevé"
       ],
       "bonne": 3,
-      "explication": "C'est l'inverse : l'effet sur la mortalité est plus fort à l'âge moyen et diminue avec l'avancée en âge.\nLes quatre autres figurent parmi les corrélats de santé du cours.",
+      "explication": "C'est l'inverse : l'effet sur la mortalité est plus fort à l'âge moyen et diminue avec l'avancée en âge.\nLes quatre autres figurent parmi les corrélats de santé du cours.\nPour le sommeil, l'article de Lim et al. (2020) parle de qualité, pas de durée : voir l'écart signalé en section 14.",
       "difficulte": 3,
       "source": "Solitude dias 33, 36-37 ; podcast 39:22-48:54",
       "refs": [
