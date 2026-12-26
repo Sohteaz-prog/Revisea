@@ -4,7 +4,7 @@
   "chapitre": "LIF-C02",
   "ordre": 2,
   "titre": "Douleur",
-  "mise_a_jour": "2026-12-25",
+  "mise_a_jour": "2026-12-26",
   "dernier_id": {
     "notion": 23,
     "question": 32,
@@ -452,7 +452,7 @@
     {
       "id": "LIF-C02-N09",
       "titre": "Modèle de McGrath et Hillier : variables en jeu dans la douleur",
-      "definition": "① Variables individuelles et sociales : âge, sexe, tempérament, expériences antérieures, famille, culture\n② Quatre processus, influencés par ces variables : perceptivo-sensoriels, cognitifs, affectifs, comportements\n③ De la lésion à la douleur ressentie : les quatre processus modulent ce passage\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Variables individuelles et sociales : âge, sexe, tempérament, expériences antérieures, famille, culture\n② Quatre processus, influencés par ces variables :\n– perceptivo-sensoriels : maturation du système nerveux\n– cognitifs : attention, mémoire, interprétation, contrôle\n– affectifs : émotions négatives et positives\n– comportements : par exemple, l'évitement\n③ De la lésion à la douleur ressentie : les quatre processus modulent ce passage\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La lésion ne détermine pas, à elle seule, la douleur.",
       "auteurs": [
         "McGrath et Hillier (2003)"
@@ -742,8 +742,7 @@
       "refs": [
         "LIF-C02-R01"
       ],
-      "origine": "generee",
-      "retiree": true
+      "origine": "generee"
     },
     {
       "id": "LIF-C02-Q003",
@@ -790,7 +789,7 @@
       "type": "flash",
       "enonce": "Modèle de McGrath et Hillier (2003), « variables en jeu dans la douleur » : quels sont ses éléments, et comment sont-ils reliés ?",
       "reponse": "① Des variables individuelles et sociales influencent quatre processus.\n② Ces processus sont perceptivo-sensoriels, cognitifs, affectifs et comportementaux.\n③ Ils modulent le passage de la lésion à la douleur ressentie.",
-      "explication": "Variables : âge, sexe, tempérament, expériences antérieures, famille, culture.\nLa même lésion ne fait donc pas mal de la même façon à tout le monde.",
+      "explication": "Les quatre processus :\n① Perceptivo-sensoriels : maturation du système nerveux\n② Cognitifs : attention, mémoire, interprétation, perception de contrôle\n③ Affectifs : émotions négatives (anxiété, colère) et positives\n④ Comportements : par exemple, l'évitement\nVariables : âge, sexe, tempérament, expériences antérieures, famille, culture.",
       "difficulte": 3,
       "source": "Douleur dia 13",
       "refs": [
