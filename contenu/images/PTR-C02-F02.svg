@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 558" width="560" height="558" role="img" aria-label="PTSD complexe : deux ensembles de symptômes liés (Brewin et al., 2017)">
+<title>PTSD complexe : deux ensembles de symptômes liés (Brewin et al., 2017)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="558" fill="#FFFFFF"/>
+<rect x="130" y="12" width="300" height="48" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="280" y="43" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">PTSD complexe</text>
+<path d="M210,62 L140,98" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M350,62 L420,98" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="10" y="102" width="250" height="70" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="135" y="144" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">PTSD</text>
+<rect x="300" y="102" width="250" height="70" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="425" y="131" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Organisation de soi</text>
+<text x="425" y="155" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">perturbée</text>
+<path d="M264,137 L296,137" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M135,174 L135,198" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="10" y="202" width="250" height="342" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="135" y="242" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Revivre</text>
+<text x="135" y="268" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Rêves</text>
+<text x="135" y="292" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Flashbacks</text>
+<path d="M30,320 L240,320" stroke="#C4551A" stroke-width="1.5"/>
+<text x="135" y="354" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Éviter</text>
+<text x="135" y="380" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Des pensées</text>
+<text x="135" y="404" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Des comportements</text>
+<path d="M30,432 L240,432" stroke="#C4551A" stroke-width="1.5"/>
+<text x="135" y="466" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sentiment de menace</text>
+<text x="135" y="492" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Hyperactivation</text>
+<text x="135" y="516" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sursaut</text>
+<path d="M425,174 L425,198" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="202" width="250" height="342" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="425" y="242" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Affects dérégulés</text>
+<text x="425" y="268" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Hyperactivation</text>
+<text x="425" y="292" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Hypoactivation</text>
+<path d="M320,320 L530,320" stroke="#C4551A" stroke-width="1.5"/>
+<text x="425" y="354" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Image de soi négative</text>
+<text x="425" y="380" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Échec</text>
+<text x="425" y="404" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sans valeur</text>
+<path d="M320,432 L530,432" stroke="#C4551A" stroke-width="1.5"/>
+<text x="425" y="466" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Relations perturbées</text>
+<text x="425" y="492" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Coupé des autres</text>
+<text x="425" y="516" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évite les autres</text>
+</svg>
