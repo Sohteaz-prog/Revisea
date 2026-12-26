@@ -1,0 +1,631 @@
+{
+  "format": 1,
+  "approche": "PTR",
+  "chapitre": "PTR-C01",
+  "ordre": 1,
+  "titre": "Historique du psychotraumatisme",
+  "mise_a_jour": "2026-12-26",
+  "dernier_id": {
+    "notion": 15,
+    "question": 12,
+    "reference": 12
+  },
+  "cours": [
+    {
+      "titre": "1. Trauma vu selon l'époque",
+      "texte": "La façon de concevoir le trauma change **à travers les âges**. Elle dépend de quatre contextes :\n\n- **culturel** ;\n- **social** ;\n- **historique** ;\n- **politique**.\n\n**Exemple : l'inceste.** En **1986**, le premier témoignage télévisé d'une victime d'inceste, en France, suscite des réactions aujourd'hui « sidérantes ».\n\n**À l'inverse, les attentats** de Paris, Bruxelles et Nice ont provoqué de grands hommages publics : fleurs, rassemblements. Les médias donnent la parole aux victimes. Exemple : l'émission *Devoirs d'enquête* de la RTBF, « 13 novembre, vivre avec », et ses témoignages inédits.\n\n**Ce qu'il faut en retenir** : une même souffrance peut être ignorée à une époque et reconnue à une autre.",
+      "notions": [
+        "PTR-C01-N01"
+      ],
+      "sources": [
+        "Historique dias 1-4"
+      ]
+    },
+    {
+      "titre": "2. Fin du XIXe siècle : les premières questions",
+      "texte": "Les premières études portent sur les victimes d'**accidents de chemin de fer**.\n\nLa question de l'**étiologie** (la cause) se pose alors sous trois formes :\n\n1. Est-ce **organique** ou **psychologique** ?\n2. Est-ce **l'événement lui-même** ou **son interprétation** qui provoque les symptômes ?\n3. Certains individus présentent-ils des **vulnérabilités** ?\n\nCes trois questions traversent toute l'histoire du trauma.",
+      "notions": [
+        "PTR-C01-N02"
+      ],
+      "sources": [
+        "Historique dia 5"
+      ]
+    },
+    {
+      "titre": "3. Oppenheim et Myers : cerveau ou émotion ?",
+      "texte": "#### Herman Oppenheim (1889) : la névrose traumatique\n\n- Il étudie, selon le cours, une population de **soldats**.\n- Il crée le terme de **névrose traumatique**.\n- Sa position est **organiciste** : les symptômes traumatiques sont le produit de **changements moléculaires** dans le système nerveux central.\n- Les problèmes **cardio-vasculaires** sont fréquents : on parle de « **cœurs irritables** ».\n\n> **Écart avec la source (Crocq et Crocq, 2000 ; Holdorff, 2011)** : les patients d'Oppenheim étaient des victimes d'accidents de chemin de fer ou du travail, pas des soldats. Le lien avec la guerre vient plus tard, pendant la Première Guerre mondiale.\n\n#### Charles Samuel Myers (1915) : le shell shock\n\n- **Shell shock** se traduit par « choc des tranchées » ou « obusite ».\n- Myers trouve un PTSD chez des soldats **non exposés directement aux tirs**.\n\nIl en tire trois conclusions :\n\n1. Il **réfute** la théorie **exclusivement organiciste**.\n2. Les **perturbations émotionnelles seules** suffisent à expliquer l'apparition des symptômes.\n3. Il rapproche la **névrose de guerre** de l'**hystérie**.\n\n> **Complément (Jones, Fear et Wessely, 2007)** : les trois premiers cas de Myers avaient, eux, été pris de près dans des explosions. C'est en 1915-1916, avec d'autres soldats, que l'hypothèse émotionnelle s'impose.",
+      "notions": [
+        "PTR-C01-N03",
+        "PTR-C01-N04"
+      ],
+      "sources": [
+        "Historique dias 6-7"
+      ],
+      "refs": [
+        "PTR-C01-R01",
+        "PTR-C01-R02",
+        "PTR-C01-R03",
+        "PTR-C01-R04",
+        "PTR-C01-R05"
+      ]
+    },
+    {
+      "titre": "4. Auteurs français : de l'hystérie à la simulation",
+      "texte": "#### Briquet (1859)\n\nIl fait le lien entre **hystérie** et **traumatisme infantile**.\n\n#### Charcot (1887)\n\n- Il parle de **choc nerveux** : un état comparable à l'**hypnose**.\n- Il souligne l'importance des manifestations **dissociatives**.\n\n#### Janet (1889, en lien avec Putnam, 1881)\n\nLes souvenirs traumatiques sont **dissociés** :\n\n- mis **à l'écart de la conscience** ;\n- hors du **contrôle volontaire**.\n\nLa **dissociation** connaît un très grand succès international.\n\n#### Babinski (1905) : le retournement\n\nBabinski et Gilles de la Tourette sont des élèves de Charcot. Babinski **rejette l'étiologie** proposée par son maître. Il parle d'**hystérie de guerre**, avec deux notions : **simulation** et **suggestibilité**. Pour lui, les soldats simulent pour éviter de **retourner au front** (notes d'une étudiante).\n\nLes conséquences pour les soldats :\n\n- on cherche à **détecter les simulateurs** ;\n- le soldat traumatisé est vu comme **faible**, manquant de **volonté** ;\n- les **compensations financières** sont supprimées ;\n- des **exercices physiologiques** servent de thérapie.\n\n**Ce qu'il faut en retenir** : avec Janet, la personne souffre d'un souvenir. Avec Babinski, le soldat devient suspect.",
+      "notions": [
+        "PTR-C01-N05",
+        "PTR-C01-N06",
+        "PTR-C01-N07"
+      ],
+      "sources": [
+        "Historique dias 8-10",
+        "Notes d'une étudiante, p. 5"
+      ],
+      "refs": [
+        "PTR-C01-R06",
+        "PTR-C01-R07",
+        "PTR-C01-R08"
+      ]
+    },
+    {
+      "titre": "5. Psychanalyse : Freud change d'avis, Ferenczi résiste",
+      "texte": "#### Première théorie de Freud (*Études sur l'hystérie*, 1895)\n\n- Le **subconscient** contient des événements à **forte charge affective**, encodés dans un **état de conscience modifié**.\n- Le **Moi réprime** activement les souvenirs traumatiques douloureux.\n- La **dissociation** est un **mécanisme de défense** : elle protège la conscience.\n\nIci, l'événement est **réel**.\n\n#### Deuxième théorie de Freud (*L'étiologie de l'hystérie*, 1896)\n\n- L'origine de la névrose n'est **plus** le souvenir de faits réels.\n- Ce sont les **désirs réprimés**, sexuels et agressifs, qui **menacent le Moi**.\n- **Pourquoi ce changement ?** Beaucoup de femmes rapportent un inceste ou une agression sexuelle. Freud juge impossible qu'il y en ait autant : il y voit donc des **fantasmes** (notes d'une étudiante).\n\n> **Écart avec la source (Freud, 1896)** : ce texte défend encore la première idée, des abus réels dans l'enfance. Freud y renonce ensuite, dans une lettre à Fliess du 21 septembre 1897. Le passage du réel au fantasme est juste ; c'est le titre et la date de la dia qui ne vont pas.\n\n#### L'effet sur la psychiatrie\n\nLa psychiatrie tend à **ignorer les traumas réels** au profit de la **théorie du fantasme**. Entre **1895 et 1980**, il n'y a **quasiment aucune étude** sur les effets des traumatismes sexuels chez l'enfant, **à l'exception de Ferenczi**.\n\n#### Ferenczi (1932)\n\n- Il introduit le concept d'**identification à l'agresseur**.\n- La communauté psychanalytique le **rejette**.\n- Son article ne paraît en anglais qu'en **1949**, soit 17 ans après son décès selon le cours.\n\n> **Écart avec la source (Ferenczi, 1949)** : les 17 ans se comptent depuis l'exposé, fait en 1932. Ferenczi est mort en mai 1933, donc 16 ans plus tôt.",
+      "notions": [
+        "PTR-C01-N08",
+        "PTR-C01-N09",
+        "PTR-C01-N10"
+      ],
+      "sources": [
+        "Historique dias 11-14",
+        "Notes d'une étudiante, p. 5"
+      ],
+      "refs": [
+        "PTR-C01-R09",
+        "PTR-C01-R10",
+        "PTR-C01-R11"
+      ]
+    },
+    {
+      "titre": "6. De la Seconde Guerre mondiale à 1980",
+      "texte": "#### Après la 2e guerre mondiale, puis le Vietnam\n\nBeaucoup de personnes ont été exposées au trauma : **combattants** et **survivants des camps de concentration**. S'y ajoute le Vietnam : plus de 3,5 millions de jeunes Américains envoyés au front entre 1965 et 1972.\n\n**Premières études sur les facteurs de protection** :\n\n- l'**entraînement** : être préparé à ce qui attend. Les jeunes Américains ne l'étaient pas ;\n- la **cohésion du groupe** : rester avec son groupe limite le risque ; les conflits l'augmentent ;\n- le **leadership** : pouvoir faire confiance à un chef ;\n- la **morale**.\n\nLes explications viennent des notes d'une étudiante.\n\n**Thérapies mises en place** : hypnose, narcosynthèse, thérapies de groupe.\n\n> **Complément** : la narcosynthèse consiste à faire revivre et raconter l'événement sous l'effet d'un sédatif.\n\n#### Années 70 : les enfants et les femmes\n\n- Premières études chez les **enfants** et les **femmes**.\n- **1974** : première étude sur le viol, le **syndrome traumatique du viol**.\n- On étudie les enfants battus ou kidnappés, et les effets du trauma sur le **développement psychique**.\n\n#### 1980 : la création du PTSD\n\nOn croit encore que l'inceste touche moins d'une femme sur un million, et que ce type de trauma n'est pas néfaste.\n\nLe **PTSD** (trouble de stress post-traumatique) entre dans le **DSM-III** en **1980**. Le cours cite **Sarah Haley**. Le PTSD **synthétise tous les syndromes traumatiques** : viol, femmes battues, vétérans du Vietnam. Les recherches deviennent de plus en plus nombreuses.",
+      "notions": [
+        "PTR-C01-N11",
+        "PTR-C01-N12",
+        "PTR-C01-N13"
+      ],
+      "sources": [
+        "Historique dias 15-17",
+        "Notes d'une étudiante, p. 6"
+      ],
+      "refs": [
+        "PTR-C01-R12"
+      ]
+    },
+    {
+      "titre": "7. Histoire en trois ou quatre périodes",
+      "texte": "Le cours propose deux découpages.\n\n#### Trois périodes : qui étudie-t-on ?\n\n1. **Fin du XIXe, début du XXe siècle** : début des études, lien avec l'**hystérie**.\n2. **2e guerre mondiale et Vietnam** : anciens **combattants** et **survivants**.\n3. **Années 70** : **femmes** et **enfants**.\n\n#### Quatre périodes : comment interprète-t-on ?\n\n| Période | Auteurs et notions |\n|---|---|\n| **1. Précurseurs** | Pinel (1808) : « névrose de la circulation ». Briquet (1848) : « conversion hystérique » |\n| **2. Fondateurs** | Oppenheim (1889) : « névrose traumatique ». Charcot, Freud, Janet : « névrose hystérique » |\n| **3. Continuateurs** | Psychiatrie militaire, jusqu'en 1980 : « traumatophobie », « névrose de guerre », « choc des tranchées » |\n| **4. Novateurs** | De 1980 à nos jours. Les Américains remplacent la **névrose** par le **stress** : « Post-traumatic stress disorder » |\n\nLa date de Briquet varie dans le cours : 1859 plus haut, 1848 ici.",
+      "notions": [
+        "PTR-C01-N14"
+      ],
+      "sources": [
+        "Historique dias 18-19"
+      ]
+    },
+    {
+      "titre": "8. Aujourd'hui, en France et en Belgique",
+      "texte": "**En France**, les théories **analytiques**, **neuropsychologiques** et **comportementales** se sont complétées et mutuellement stimulées. **Deux extrêmes cohabitent** :\n\n- les techniques **cognitivo-comportementales** (débriefing, etc.) ;\n- la **tradition psychanalytique**.\n\n**En Belgique et en France**, plusieurs approches existent : psychanalyse, cognitivo-comportementalisme, systémique…\n\n#### « Vivre encore » ne va pas de soi\n\nLe cours se termine par un article du 7 mai 2024 sur **Fred Dewilde**, dessinateur et rescapé des attentats du 13 novembre, qui a mis fin à ses jours. Il y racontait la suite :\n\n- les gestes de base perdent leur sens : se laver, manger ;\n- la peur du bruit, « la peur tout court » ;\n- l'incapacité à rester concentré plus de quelques minutes.\n\n**Ce qu'il faut en retenir** : les effets d'un trauma peuvent durer des années.",
+      "notions": [
+        "PTR-C01-N15"
+      ],
+      "sources": [
+        "Historique dias 20-21"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "PTR-C01-R01",
+      "citation": "Crocq, M.-A. & Crocq, L. (2000). From shell shock and war neurosis to posttraumatic stress disorder: A history of psychotraumatology. *Dialogues in Clinical Neuroscience*, 2(1), 47-55.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181586",
+      "note": "Accès libre. Bonne synthèse de tout le chapitre"
+    },
+    {
+      "id": "PTR-C01-R02",
+      "citation": "Holdorff, B. (2011). The fight for « traumatic neurosis », 1889-1916: Hermann Oppenheim and his opponents in Berlin. *History of Psychiatry*, 22(4), 465-476."
+    },
+    {
+      "id": "PTR-C01-R03",
+      "citation": "Oppenheim, H. (1889). *Die traumatischen Neurosen*. Berlin : Hirschwald.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C01-R04",
+      "citation": "Myers, C. S. (1915). A contribution to the study of shell shock. *The Lancet*, 185(4772), 316-320.",
+      "lien": "https://www.psychol.cam.ac.uk/node/689",
+      "note": "Le lien mène à une présentation de l'article par l'université de Cambridge"
+    },
+    {
+      "id": "PTR-C01-R05",
+      "citation": "Jones, E., Fear, N. T. & Wessely, S. (2007). Shell shock and mild traumatic brain injury: A historical review. *American Journal of Psychiatry*, 164(11), 1641-1645.",
+      "lien": "https://psychiatryonline.org/doi/10.1176/appi.ajp.2007.07071180"
+    },
+    {
+      "id": "PTR-C01-R06",
+      "citation": "Briquet, P. (1859). *Traité clinique et thérapeutique de l'hystérie*. Paris : Baillière.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C01-R07",
+      "citation": "Charcot, J.-M. (1887). *Leçons sur les maladies du système nerveux*, tome III. Paris : Delahaye et Lecrosnier.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C01-R08",
+      "citation": "Janet, P. (1889). *L'automatisme psychologique*. Paris : Alcan.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C01-R09",
+      "citation": "Breuer, J. & Freud, S. (1895). *Études sur l'hystérie*.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C01-R10",
+      "citation": "Freud, S. (1896). *L'étiologie de l'hystérie*.",
+      "note": "Sans lien"
+    },
+    {
+      "id": "PTR-C01-R11",
+      "citation": "Ferenczi, S. (1949). Confusion of the tongues between the adults and the child. *International Journal of Psycho-Analysis*, 30, 225-230.",
+      "note": "Exposé de 1932, paru en allemand en 1933"
+    },
+    {
+      "id": "PTR-C01-R12",
+      "citation": "Burgess, A. W. & Holmstrom, L. L. (1974). Rape trauma syndrome. *American Journal of Psychiatry*, 131(9), 981-986.",
+      "lien": "https://psychiatryonline.org/doi/full/10.1176/ajp.131.9.981"
+    }
+  ],
+  "notions": [
+    {
+      "id": "PTR-C01-N01",
+      "titre": "Trauma et contexte",
+      "definition": "La façon de concevoir le trauma dépend de quatre contextes :\n① Culturel\n② Social\n③ Historique\n④ Politique",
+      "idee_cle": "Une époque peut ignorer ce qu'une autre reconnaît.",
+      "exemple": "En 1986, le premier témoignage télévisé d'une victime d'inceste suscite des réactions aujourd'hui sidérantes.",
+      "sources": [
+        "Historique dia 2"
+      ],
+      "liens": [
+        "PTR-C01-N09",
+        "PTR-C01-N14"
+      ]
+    },
+    {
+      "id": "PTR-C01-N02",
+      "titre": "Trois questions sur la cause du trauma",
+      "definition": "Posées à la fin du XIXe siècle :\n① Organique ou psychologique ?\n② L'événement ou son interprétation ?\n③ Des individus plus vulnérables ?",
+      "idee_cle": "Tout commence avec les accidents de chemin de fer.",
+      "sources": [
+        "Historique dia 5"
+      ],
+      "liens": [
+        "PTR-C01-N03",
+        "PTR-C01-N04"
+      ]
+    },
+    {
+      "id": "PTR-C01-N03",
+      "titre": "Névrose traumatique (Oppenheim)",
+      "definition": "Terme d'Oppenheim (1889).\nPosition organiciste : les symptômes viennent de changements moléculaires dans le système nerveux central.",
+      "idee_cle": "Pour Oppenheim, c'est le système nerveux qui est touché.",
+      "auteurs": [
+        "Oppenheim (1889)"
+      ],
+      "sources": [
+        "Historique dia 6"
+      ],
+      "liens": [
+        "PTR-C01-N02",
+        "PTR-C01-N04",
+        "PTR-C01-N14"
+      ],
+      "pieges": "Ne pas confondre avec le shell shock, qui est de Myers.",
+      "refs": [
+        "PTR-C01-R01",
+        "PTR-C01-R02",
+        "PTR-C01-R03"
+      ]
+    },
+    {
+      "id": "PTR-C01-N04",
+      "titre": "Shell shock (Myers)",
+      "definition": "Choc des tranchées, ou obusite.\nMyers le trouve chez des soldats non exposés directement aux tirs.\nLes perturbations émotionnelles seules suffisent donc à expliquer les symptômes.",
+      "idee_cle": "L'émotion suffit : la théorie exclusivement organiciste tombe.",
+      "auteurs": [
+        "Myers (1915)"
+      ],
+      "sources": [
+        "Historique dia 7"
+      ],
+      "liens": [
+        "PTR-C01-N02",
+        "PTR-C01-N03",
+        "PTR-C01-N07"
+      ],
+      "pieges": "Question déjà tombée deux fois : l'auteur est Myers, pas Oppenheim.",
+      "refs": [
+        "PTR-C01-R04",
+        "PTR-C01-R05"
+      ]
+    },
+    {
+      "id": "PTR-C01-N05",
+      "titre": "Hystérie et choc nerveux (Briquet, Charcot)",
+      "definition": "Briquet (1859) : lien entre hystérie et traumatisme infantile.\nCharcot (1887) : choc nerveux, état comparable à l'hypnose, avec des manifestations dissociatives.",
+      "idee_cle": "Avec Briquet et Charcot, le trauma entre par la porte de l'hystérie.",
+      "auteurs": [
+        "Briquet (1859)",
+        "Charcot (1887)"
+      ],
+      "sources": [
+        "Historique dias 8-9"
+      ],
+      "liens": [
+        "PTR-C01-N06",
+        "PTR-C01-N07",
+        "PTR-C01-N08"
+      ],
+      "refs": [
+        "PTR-C01-R06",
+        "PTR-C01-R07"
+      ]
+    },
+    {
+      "id": "PTR-C01-N06",
+      "titre": "Souvenirs traumatiques dissociés (Janet)",
+      "definition": "Souvenirs mis à l'écart de la conscience.\nIls échappent au contrôle volontaire.",
+      "idee_cle": "La dissociation, selon Janet : le souvenir existe, mais à part.",
+      "auteurs": [
+        "Janet (1889)"
+      ],
+      "sources": [
+        "Historique dia 9"
+      ],
+      "liens": [
+        "PTR-C01-N05",
+        "PTR-C01-N08"
+      ],
+      "refs": [
+        "PTR-C01-R08"
+      ]
+    },
+    {
+      "id": "PTR-C01-N07",
+      "titre": "Hystérie de guerre (Babinski)",
+      "definition": "Babinski rejette l'étiologie de Charcot.\nIl met en avant la simulation et la suggestibilité.\nLe soldat traumatisé est vu comme faible, sans volonté.",
+      "idee_cle": "Le soldat qui souffre devient un simulateur possible.",
+      "auteurs": [
+        "Babinski (1905)"
+      ],
+      "exemple": "On soupçonne un soldat de simuler pour ne pas retourner au front.",
+      "sources": [
+        "Historique dia 10"
+      ],
+      "liens": [
+        "PTR-C01-N04",
+        "PTR-C01-N05"
+      ]
+    },
+    {
+      "id": "PTR-C01-N08",
+      "titre": "Première théorie de Freud",
+      "definition": "Les souvenirs d'événements réels, à forte charge affective, sont réprimés par le Moi.\nLa dissociation est un mécanisme de défense qui protège la conscience.",
+      "idee_cle": "L'événement est réel, mais le Moi le repousse.",
+      "auteurs": [
+        "Freud (1895)"
+      ],
+      "sources": [
+        "Historique dia 11"
+      ],
+      "liens": [
+        "PTR-C01-N05",
+        "PTR-C01-N06",
+        "PTR-C01-N09"
+      ],
+      "refs": [
+        "PTR-C01-R09"
+      ]
+    },
+    {
+      "id": "PTR-C01-N09",
+      "titre": "Deuxième théorie de Freud",
+      "definition": "L'origine de la névrose n'est plus un fait réel.\nCe sont des désirs réprimés, sexuels et agressifs, qui menacent le Moi.",
+      "idee_cle": "Le fantasme remplace l'événement.",
+      "auteurs": [
+        "Freud"
+      ],
+      "sources": [
+        "Historique dias 12-13"
+      ],
+      "liens": [
+        "PTR-C01-N01",
+        "PTR-C01-N08",
+        "PTR-C01-N10"
+      ],
+      "pieges": "Son effet est un recul des études sur les traumas réels, pas leur début.",
+      "refs": [
+        "PTR-C01-R10"
+      ]
+    },
+    {
+      "id": "PTR-C01-N10",
+      "titre": "Identification à l'agresseur (Ferenczi)",
+      "definition": "Concept introduit par Ferenczi en 1932.\nIl s'intéresse aux traumatismes sexuels réels de l'enfant, à contre-courant.\nLa communauté psychanalytique le rejette.",
+      "idee_cle": "L'exception, entre 1895 et 1980.",
+      "auteurs": [
+        "Ferenczi (1932)"
+      ],
+      "sources": [
+        "Historique dias 13-14"
+      ],
+      "liens": [
+        "PTR-C01-N09",
+        "PTR-C01-N12"
+      ],
+      "refs": [
+        "PTR-C01-R11"
+      ]
+    },
+    {
+      "id": "PTR-C01-N11",
+      "titre": "Combattants et survivants",
+      "definition": "Après la 2e guerre mondiale, puis le Vietnam :\n① Études des combattants et des survivants des camps\n② Facteurs de protection : entraînement, cohésion du groupe, leadership, morale\n③ Thérapies : hypnose, narcosynthèse, groupe",
+      "idee_cle": "On commence à chercher ce qui protège.",
+      "sources": [
+        "Historique dia 15"
+      ],
+      "liens": [
+        "PTR-C01-N12",
+        "PTR-C01-N13",
+        "PTR-C01-N14"
+      ]
+    },
+    {
+      "id": "PTR-C01-N12",
+      "titre": "Années 70 : femmes et enfants",
+      "definition": "Premières études chez les enfants et les femmes.\n1974 : syndrome traumatique du viol.\nOn étudie les effets du trauma sur le développement psychique.",
+      "idee_cle": "Le trauma sort du champ de bataille.",
+      "auteurs": [
+        "Burgess et Holmstrom (1974)"
+      ],
+      "sources": [
+        "Historique dia 16"
+      ],
+      "liens": [
+        "PTR-C01-N10",
+        "PTR-C01-N11",
+        "PTR-C01-N13"
+      ],
+      "refs": [
+        "PTR-C01-R12"
+      ]
+    },
+    {
+      "id": "PTR-C01-N13",
+      "titre": "Création du PTSD (1980)",
+      "definition": "Le PTSD entre dans le DSM-III en 1980.\nIl synthétise tous les syndromes traumatiques : viol, femmes battues, vétérans du Vietnam.",
+      "idee_cle": "Un seul diagnostic pour des traumas étudiés à part.",
+      "auteurs": [
+        "Sarah Haley"
+      ],
+      "sources": [
+        "Historique dias 17, 19"
+      ],
+      "liens": [
+        "PTR-C01-N11",
+        "PTR-C01-N12",
+        "PTR-C01-N14"
+      ]
+    },
+    {
+      "id": "PTR-C01-N14",
+      "titre": "Quatre périodes de l'histoire",
+      "definition": "① Précurseurs : Pinel, Briquet\n② Fondateurs : Oppenheim, Charcot, Freud, Janet\n③ Continuateurs : psychiatrie militaire, jusqu'en 1980\n④ Novateurs : le stress remplace la névrose, avec le PTSD",
+      "idee_cle": "De la névrose au stress.",
+      "sources": [
+        "Historique dias 18-19"
+      ],
+      "liens": [
+        "PTR-C01-N01",
+        "PTR-C01-N03",
+        "PTR-C01-N11",
+        "PTR-C01-N13",
+        "PTR-C01-N15"
+      ],
+      "pieges": "Autre découpage du cours, selon les personnes étudiées : hystérie, puis combattants, puis femmes et enfants."
+    },
+    {
+      "id": "PTR-C01-N15",
+      "titre": "Approches actuelles",
+      "definition": "En France et en Belgique, plusieurs approches cohabitent :\n① Psychanalyse\n② Cognitivo-comportementale\n③ Systémique",
+      "idee_cle": "En France, deux extrêmes cohabitent : les TCC et la tradition psychanalytique.",
+      "sources": [
+        "Historique dia 20"
+      ],
+      "liens": [
+        "PTR-C01-N14"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "PTR-C01-Q001",
+      "notion": "PTR-C01-N04",
+      "type": "qcm",
+      "enonce": "Quel auteur a théorisé le shell shock ?",
+      "choix": [
+        "Oppenheim",
+        "Charcot",
+        "Babinski",
+        "Freud",
+        "Ferenczi",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 6,
+      "fin_fixe": 2,
+      "explication": "C'est Myers (1915), absent de la liste.\nOppenheim : névrose traumatique. C'est le piège le plus probable.\nCharcot : choc nerveux. Babinski : hystérie de guerre et simulation.\nFreud : souvenirs réprimés, puis désirs réprimés. Ferenczi : identification à l'agresseur.\nEn janvier 2026, Myers figurait parmi les propositions.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 34 ; BDQ janvier 2026, QCM 33",
+      "origine": "examen",
+      "refs": [
+        "PTR-C01-R04"
+      ]
+    },
+    {
+      "id": "PTR-C01-Q002",
+      "notion": "PTR-C01-N09",
+      "type": "qcm",
+      "enonce": "Quel a été le rôle de la psychanalyse dans l'évolution de l'étude du traumatisme ?",
+      "choix": [
+        "Un déclin : l'étude des traumas réels s'arrête au profit des fantasmes",
+        "Aucun rôle : Ferenczi a poursuivi l'étude des traumas réels de l'enfant",
+        "Une émergence : elle fait débuter l'étude du trauma par l'hystérie"
+      ],
+      "bonne": 0,
+      "explication": "Après la 2e théorie de Freud, la psychiatrie ignore les traumas réels au profit du fantasme.\nLe cours nuance : « quasiment aucune étude », à l'exception de Ferenczi.\nL'émergence est un piège : le lien avec l'hystérie existait avant, avec Briquet et Charcot.",
+      "difficulte": 3,
+      "source": "BDQ janvier 2026, QCM 16",
+      "origine": "examen"
+    },
+    {
+      "id": "PTR-C01-Q003",
+      "notion": "PTR-C01-N09",
+      "type": "flash",
+      "enonce": "Selon Freud, d'où vient la névrose dans sa première théorie, puis dans la deuxième ?",
+      "reponse": "Première : de souvenirs traumatiques réels, réprimés par le Moi.\nDeuxième : de désirs réprimés, qui menacent le Moi.",
+      "explication": "Ce passage du réel au fantasme explique le recul des études sur les traumas réels.",
+      "difficulte": 2,
+      "source": "Historique dias 11-12",
+      "origine": "generee",
+      "refs": [
+        "PTR-C01-R09"
+      ]
+    },
+    {
+      "id": "PTR-C01-Q004",
+      "notion": "PTR-C01-N02",
+      "type": "flash",
+      "enonce": "Quelles trois questions sur la cause du trauma se posent à la fin du XIXe siècle ?",
+      "reponse": "① Organique ou psychologique ?\n② L'événement lui-même ou son interprétation ?\n③ Des individus plus vulnérables ?",
+      "explication": "Elles naissent de l'étude des victimes d'accidents de chemin de fer.",
+      "difficulte": 2,
+      "source": "Historique dia 5",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q005",
+      "notion": "PTR-C01-N04",
+      "type": "flash",
+      "enonce": "Quelle observation de Myers réfute la théorie exclusivement organiciste ?",
+      "reponse": "Des soldats non exposés directement aux tirs ont aussi les symptômes.",
+      "explication": "Sans choc physique direct, ce sont les perturbations émotionnelles qui expliquent les symptômes.",
+      "difficulte": 2,
+      "source": "Historique dia 7",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q006",
+      "notion": "PTR-C01-N03",
+      "type": "flash",
+      "enonce": "Comment Oppenheim explique-t-il les symptômes de la névrose traumatique ?",
+      "reponse": "Par des changements moléculaires dans le système nerveux central.",
+      "explication": "C'est une position organiciste.\nMyers montrera ensuite que l'émotion seule peut suffire.",
+      "difficulte": 1,
+      "source": "Historique dia 6",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q007",
+      "notion": "PTR-C01-N06",
+      "type": "flash",
+      "enonce": "Que deviennent les souvenirs traumatiques, selon Janet ?",
+      "reponse": "Ils sont dissociés : à l'écart de la conscience et hors du contrôle volontaire.",
+      "explication": "C'est la dissociation, une notion au très grand succès international.",
+      "difficulte": 1,
+      "source": "Historique dia 9",
+      "origine": "generee",
+      "refs": [
+        "PTR-C01-R08"
+      ]
+    },
+    {
+      "id": "PTR-C01-Q008",
+      "notion": "PTR-C01-N07",
+      "type": "qcm",
+      "enonce": "Quelle conséquence les idées de Babinski ont-elles eue pour les soldats traumatisés ?",
+      "choix": [
+        "Des thérapies de groupe et une hypnose leur sont proposées",
+        "Leurs compensations financières sont supprimées",
+        "Leurs souvenirs dissociés sont étudiés sous hypnose",
+        "Leur entraînement est renforcé pour mieux les protéger"
+      ],
+      "bonne": 1,
+      "explication": "Vus comme faibles ou simulateurs, les soldats perdent leurs compensations financières.\nL'hypnose et les thérapies de groupe sont citées pour l'après-Seconde Guerre mondiale.",
+      "difficulte": 2,
+      "source": "Historique dias 10, 15",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q009",
+      "notion": "PTR-C01-N10",
+      "type": "flash",
+      "enonce": "Quel concept Ferenczi introduit-il en 1932, et comment est-il reçu ?",
+      "reponse": "L'identification à l'agresseur. La communauté psychanalytique le rejette.",
+      "explication": "Il fait exception : presque personne n'étudie alors les traumatismes sexuels de l'enfant.",
+      "difficulte": 2,
+      "source": "Historique dias 13-14",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q010",
+      "notion": "PTR-C01-N11",
+      "type": "flash",
+      "enonce": "Quels facteurs de protection étudie-t-on chez les combattants après la 2e guerre mondiale ?",
+      "reponse": "① L'entraînement\n② La cohésion du groupe\n③ Le leadership\n④ La morale",
+      "explication": "Être préparé, rester avec son groupe et faire confiance à un chef limitent le risque.",
+      "difficulte": 2,
+      "source": "Historique dia 15",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q011",
+      "notion": "PTR-C01-N14",
+      "type": "flash",
+      "enonce": "Si l'on découpe l'histoire du trauma selon les personnes étudiées, quelles sont les trois périodes ?",
+      "reponse": "① Fin du XIXe, début du XXe siècle : lien avec l'hystérie\n② 2e guerre mondiale et Vietnam : combattants et survivants\n③ Années 70 : femmes et enfants",
+      "explication": "L'autre découpage du cours suit les interprétations : précurseurs, fondateurs, continuateurs, novateurs.",
+      "difficulte": 2,
+      "source": "Historique dia 18",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q012",
+      "notion": "PTR-C01-N13",
+      "type": "qcm",
+      "enonce": "Que change la création du PTSD, en 1980 ?",
+      "choix": [
+        "Il réserve le diagnostic aux vétérans du Vietnam",
+        "Il remplace la notion de stress par celle de névrose",
+        "Il fait entrer le shell shock dans le DSM-III",
+        "Il réunit en un diagnostic des syndromes étudiés à part",
+        "Il ouvre les premières études sur le viol"
+      ],
+      "bonne": 3,
+      "explication": "Le PTSD réunit viol, femmes battues et vétérans du Vietnam, et la notion de stress remplace celle de névrose.\nLe shell shock (1915) et le syndrome traumatique du viol (1974) existaient déjà.",
+      "difficulte": 2,
+      "source": "Historique dias 17, 19",
+      "origine": "generee"
+    }
+  ]
+}
