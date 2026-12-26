@@ -1,0 +1,1933 @@
+{
+  "format": 1,
+  "approche": "LIF",
+  "chapitre": "LIF-C06",
+  "ordre": 6,
+  "titre": "Solitude des personnes âgées",
+  "mise_a_jour": "2026-12-26",
+  "dernier_id": {
+    "notion": 36,
+    "question": 33,
+    "reference": 31
+  },
+  "cours": [
+    {
+      "titre": "1. Un cours en podcast",
+      "texte": "Cours de **Sarah Schroyen**. Les dias sont très courtes : les explications viennent surtout de son **podcast** (1 h 25).\n\nElle a travaillé deux ans sur la solitude dans le projet européen **PROFILE** (Interreg : Belgique, Pays-Bas, Allemagne). Le but : former des professionnels et des non-professionnels. Le site du projet propose de courtes vidéos et un guide plus complet, avec l'âgisme, la façon d'aborder la solitude et des outils concrets en français.\n\nLe cours s'ouvre sur une petite vidéo. Son message : pris dans une vie très active, on oublie parfois ceux qui souffrent de solitude.\n\nLe chapitre suit quatre temps :\n\n1. **Comprendre** : définitions, chiffres, rôle de l'âge (sections 2 à 10).\n2. **Repérer** : mesures et facteurs associés (sections 11 à 17).\n3. **Expliquer** les conséquences : deux hypothèses (sections 18 et 19).\n4. **Agir** : quatre niveaux d'intervention (sections 20 à 24).",
+      "notions": [],
+      "sources": [
+        "Solitude dias 1-2",
+        "Podcast 0:00-3:30"
+      ],
+      "refs": [
+        "LIF-C06-R01",
+        "LIF-C06-R02"
+      ]
+    },
+    {
+      "titre": "2. Solitude, isolement social, solitaire",
+      "texte": "**Sujet déjà tombé (août 2026).**\n\n**Solitude** : un sentiment **négatif** et **subjectif**. Elle a deux formes :\n\n1. **Relationnelle** : je perçois un **manque de contacts** sociaux.\n2. **Émotionnelle** : il me manque un **compagnon spécifique**, quelqu'un à qui me confier.\n\n**Isolement social** : une situation **objective**. La personne a peu de contacts sociaux. On peut les compter, par exemple par semaine.\n\n**Solitaire** : un isolement social **volontaire**. La personne prend ses distances avec son réseau. Elle l'a choisi et n'en souffre pas.\n\n#### Les deux ne vont pas toujours ensemble\n\n- **Très entouré et seul** : beaucoup d'amis avec qui parler de tout et de rien, mais aucun vrai confident. C'est une solitude émotionnelle.\n- **Peu de visites, sans se sentir seul** : isolement social, sans solitude.\n\n**Piège** : même la littérature mélange parfois les deux. Certaines études parlent de solitude, mais mesurent l'isolement social.\n\n*(Valtorta et Hanratty, 2012 ; Ong et al., 2016)*\n\n**Ce qu'il faut en retenir** : la solitude se **ressent**, l'isolement se **constate**.",
+      "notions": [
+        "LIF-C06-N01",
+        "LIF-C06-N02",
+        "LIF-C06-N03"
+      ],
+      "sources": [
+        "Solitude dias 3, 22",
+        "Podcast 3:32-6:09, 32:18-33:02"
+      ],
+      "refs": [
+        "LIF-C06-R03",
+        "LIF-C06-R04"
+      ]
+    },
+    {
+      "titre": "3. Contacts sociaux : un besoin fondamental",
+      "texte": "L'être humain est d'abord un être **social**.\n\n![Pyramide de Maslow. Redessiné d'après la dia 4.](images/LIF-C06-F01.svg)\n\nDe bas en haut : ① survie et besoins physiques ; ② sécurité et protection ; ③ **socialisation et liens** ; ④ estime ; ⑤ accomplissement.\n\nPour Maslow, il fallait combler un étage avant de passer au suivant. **Cet ordre est remis en question** :\n\n- certains s'accomplissent dans leur travail en négligeant le sommeil ou les repas ;\n- en temps de **guerre**, le besoin de lien passait parfois avant la protection ;\n- pendant le **Covid**, des personnes connaissaient le risque et voulaient quand même voir les autres.\n\nIl reste assez largement admis que **tous** ces besoins sont humains. Le besoin de socialisation se retrouve dans toutes les cultures.\n\n#### Deux témoignages du Covid (La Libre)\n\n- **Myriam Tonus** : on protège sa vie **biologique**, qui finira de toute façon. Elle veut « mourir vivante », nourrie par les **liens**, les rencontres et les paroles échangées.\n- **Isabelle Meeus Michiels** : en protégeant les aînés de la mort **physique**, on les expose à une mort **« existentielle »**, la perte du goût de vivre. On risque une mort lente, en les privant de l'essentiel.\n\nLes maisons de repos ont dû isoler les résidents, sans toujours leur laisser le choix. Cela a posé des questions **éthiques** et de gros problèmes de santé mentale.",
+      "notions": [
+        "LIF-C06-N04"
+      ],
+      "sources": [
+        "Solitude dias 4-6",
+        "Podcast 6:09-12:13"
+      ]
+    },
+    {
+      "titre": "4. Solitude des 65 ans et plus en Belgique",
+      "texte": "Enquête de la **Fondation Roi Baudouin** (FRB, 2012) : **1 507 personnes**, dont 58 % de femmes.\n\n- **Région** : Flandre 60 %, Bruxelles 8 %, Wallonie 31 %.\n- **Âge** : 65-74 ans 50 %, 75-84 ans 38 %, 85 ans et plus 11 %.\n\n#### « Vous sentez-vous seul ? »\n\n| Réponse | Part |\n|---|---|\n| Jamais | **61 %** |\n| Parfois | **30 %** |\n| Souvent | **9 %** |\n\n#### Les deux formes de solitude\n\nDe 0 (pas seul) à 5 ou 6 (sérieusement seul). É = émotionnelle, R = relationnelle, en %.\n\n| Score | É | R |\n|---|---|---|\n| 0 | **43** | **42** |\n| 1 | 17 | 20 |\n| 2 | 10 | 13 |\n| 3 | 11 | 10 |\n| 4 | 8 | 7 |\n| 5 | 6 | **8** (maximum) |\n| 6 | **6** (maximum) | – |\n\nUn exemple de réponse « sérieusement seul » :\n\n- **É** : tout à fait d'accord avec « je ressens en général un grand sentiment de vide » ;\n- **R** : pas du tout d'accord avec « il y a assez de personnes dont je me sens proche ».\n\n**Ce qu'il faut en retenir** : la plupart des aînés **ne se sentent pas seuls**. Une minorité souffre d'une solitude sérieuse : 6 % (émotionnelle) et 8 % (relationnelle).",
+      "notions": [
+        "LIF-C06-N05"
+      ],
+      "sources": [
+        "Solitude dias 7-10",
+        "Podcast 12:13-15:29"
+      ],
+      "refs": [
+        "LIF-C06-R05"
+      ]
+    },
+    {
+      "titre": "5. Solitude selon les pays et pendant le Covid",
+      "texte": "Schroyen et al. (2023) ont comparé des études faites entre **2010 et 2019**, donc avant le Covid. Elles portent seulement sur les **personnes âgées**.\n\n![Solitude des personnes âgées dans le monde. Vert : 0-10 % ; jaune : 11-20 % ; orange : 21-30 % ; rouge : 31-40 % ; blanc : pas de données. Carte de la dia 11.](images/LIF-C06-F02.jpg)\n\n- **Le plus élevé** : Chine (35,3 %) et Nigeria (46 %).\n- **Le plus bas** : Australie (5 %).\n- **En Europe** : moins de solitude dans le **Nord**.\n\n> **Écart entre la dia 11 et le podcast** : la carte met le Nigeria dans la tranche 31-40 %. Le podcast donne 46 %, comme l'article (Schroyen et al., 2023).\n\n#### Pourquoi ces différences ?\n\nAucune raison n'explique tout. Trois pistes :\n\n1. **Culture, histoire, politique** : la solitude est plus élevée dans les pays d'Europe où l'on fait peu **confiance** aux autres. Ce sont surtout d'anciens pays totalitaires, marqués par la délation. Peu de confiance → peu d'engagement social → plus de solitude.\n2. **Démographie** : par exemple, un pays compte plus de femmes, plus à risque.\n3. **Attentes** : en Italie, on s'attend à être entouré par sa famille. Dans le Nord, les distances sont grandes et on s'attend à être seul. Avec les mêmes visites, on souffre plus si l'on **attendait plus**.\n\n#### Covid-19\n\n- La solitude a fortement augmenté : de **22 à 59,3 %** selon les pays.\n- Les personnes les plus seules sont aussi les plus à risque de **dépression**.\n- La solitude **d'avant** la pandémie était un **facteur de risque** pour la santé mentale pendant la pandémie.",
+      "notions": [
+        "LIF-C06-N06",
+        "LIF-C06-N07"
+      ],
+      "sources": [
+        "Solitude dia 11",
+        "Podcast 15:29-21:48"
+      ],
+      "refs": [
+        "LIF-C06-R06"
+      ]
+    },
+    {
+      "titre": "6. Solitude et âge : une courbe en U",
+      "texte": "Étude au **Danemark** : 33 285 personnes de **16 à 102 ans**, échelle UCLA à 3 items (Lasgaard et al., 2016).\n\n![Prévalence de la solitude selon l'âge, en %. Gris : modérément seul ; noir : sévèrement seul. Graphique de la dia 26.](images/LIF-C06-F03.jpg)\n\nValeurs lues sur le graphique (environ), solitude **modérée** :\n\n1. **Jeunes** (16-29 ans) : 21 à 22 %, le niveau le plus haut.\n2. **65-74 ans** : 10 %, le niveau le **plus bas**.\n3. **85 ans et plus** : 19 %. La remontée commence vers 75 ans.\n\nLa solitude **sévère** suit la même forme, plus aplatie : 6 à 7 % aux deux bouts, 2 à 3 % entre 65 et 74 ans.\n\n> **Écart entre deux sources du cours** : la dia 25 suit Lim et al. (2020), qui placent la remontée dès **65 ans**. L'étude danoise (Lasgaard et al., 2016) et le podcast disent autre chose : la solitude est au plus bas entre 60 et 74 ans et remonte ensuite, surtout chez les **« oldest old »** (85 ans et plus). Lim et al. notent eux-mêmes que les résultats varient : dans une enquête australienne, les 65-89 ans sont les moins seuls.\n\n**Ce qu'il faut en retenir** : les personnes âgées **ne sont pas** le groupe le plus seul. Deux questions se posent : pourquoi **moins** de solitude entre 65 et 85 ans (sections 7 à 9) ? Pourquoi **plus** chez les plus âgés (section 10) ?",
+      "notions": [
+        "LIF-C06-N08"
+      ],
+      "sources": [
+        "Solitude dias 12, 25-26",
+        "Podcast 21:48-23:06, 34:03-34:41"
+      ],
+      "refs": [
+        "LIF-C06-R07",
+        "LIF-C06-R09"
+      ]
+    },
+    {
+      "titre": "7. Moins de solitude : la sélectivité socio-émotionnelle",
+      "texte": "**Sujet déjà tombé (janvier 2024).** Théorie de **Carstensen** (1995, 2006).\n\n![Sentiment de finitude et rapport au temps. Redessiné d'après les dias 14 à 16.](images/LIF-C06-F04.svg)\n\n#### Deux rapports au temps\n\nOn est souvent entre les deux, avec une tendance dominante.\n\n1. **Préparer le futur** : j'élargis mon réseau social, j'apprends de nouvelles choses, je prends plus de risques.\n2. **Se focaliser sur le présent** : je sais ce que j'aime et avec qui je me sens bien. Mon réseau est plus **petit**.\n\n#### Ce qui fait passer de l'un à l'autre\n\nLe **sentiment de finitude** : l'**impression subjective** du temps qu'il me reste à vivre.\n\n- Il augmente avec l'âge, surtout à partir de **60 ans**.\n- Plus il est fort, plus on est en mode **présent**.\n- On se tourne alors vers les informations **émotionnellement positives** et vers un petit réseau.\n\n**Lien avec la solitude** : avoir peu de contacts pèse moins, puisqu'on garde ceux qui **comptent**.\n\n> **Complément (Carstensen, 2006)** : c'est le temps **perçu** qui compte, pas l'âge lui-même. De jeunes hommes atteints du VIH, avant les traitements efficaces, voyaient leurs relations comme des personnes très âgées.",
+      "notions": [
+        "LIF-C06-N09",
+        "LIF-C06-N10"
+      ],
+      "sources": [
+        "Solitude dias 13-16",
+        "Podcast 23:06-26:07"
+      ],
+      "refs": [
+        "LIF-C06-R10",
+        "LIF-C06-R11"
+      ]
+    },
+    {
+      "titre": "8. Modèle SOC : bien vieillir malgré les pertes",
+      "texte": "**Sujet déjà tombé (janvier 2024).** Modèle de **Baltes et Baltes (1990)**.\n\n*Source : synthèse d'Amel ; absent des dias, mentionné en cours, tombé en janvier 2024.*\n\nLe point de départ est le **« paradoxe du bien-être »**. Malgré les pertes physiques, cognitives et sociales, les personnes âgées rapportent souvent un bien-être élevé. Deux modèles l'expliquent : la sélectivité socio-émotionnelle (section 7) et le modèle SOC.\n\n#### Trois stratégies\n\nL'exemple est le pianiste **Arthur Rubinstein** :\n\n1. **Sélection** : se concentrer sur moins d'activités, celles qui comptent ou qu'on fait le mieux. *Il joue moins de morceaux.*\n2. **Optimisation** : y mettre plus de temps et d'efforts. *Il travaille davantage ces morceaux.*\n3. **Compensation** : trouver des moyens de pallier ses limites. *Il ralentit les passages lents, pour que les passages rapides paraissent plus rapides.*\n\n**Ce qui distingue les deux modèles** : le modèle **SOC** explique comment on s'adapte à ses **pertes**, la **sélectivité** explique avec qui et pour quoi on utilise le **temps** qu'il reste.\n\n> **Complément (Max Planck Research, 2003)** : l'institut de Paul Baltes raconte le même exemple. Il précise une limite : chez les plus âgés, ces stratégies ne suffisent plus à empêcher le déclin.",
+      "notions": [
+        "LIF-C06-N11"
+      ],
+      "sources": [
+        "Synthèse d'Amel Govaerts 2025-2026 p. 188"
+      ],
+      "refs": [
+        "LIF-C06-R12",
+        "LIF-C06-R13"
+      ]
+    },
+    {
+      "titre": "9. Moins de solitude : l'effet de cohorte",
+      "texte": "Seconde explication : l'**effet de cohorte** (Pinquart et Sörensen, 2001). Il tient à la **génération**, pas à l'âge. Il joue de deux façons :\n\n1. **On relativise** : ces personnes ont grandi dans l'ambiance de l'**après-guerre**, où l'on pouvait tout perdre facilement. Manquer de contacts aujourd'hui leur paraît peut-être moins grave.\n2. **On n'en parle pas** : toutes n'ont pas appris à parler de leurs **sentiments**. Elles se sentent peut-être seules, mais ne disent pas « je me sens seul ».\n\n**Conséquence** : la solitude des 65-85 ans est peut-être en partie **sous-déclarée**.",
+      "notions": [
+        "LIF-C06-N12"
+      ],
+      "sources": [
+        "Solitude dia 17",
+        "Podcast 26:07-27:35"
+      ],
+      "refs": [
+        "LIF-C06-R08"
+      ]
+    },
+    {
+      "titre": "10. Plus de solitude chez les plus âgés",
+      "texte": "Les « oldest old » ont plus souvent grandi pendant la guerre. Ils ont peut-être encore moins l'habitude de parler de leurs sentiments. Pourtant, ils déclarent **plus** de solitude. Pourquoi ?\n\n![Les pertes l'emportent. Redessiné d'après la dia 18 ; les phrases viennent du podcast.](images/LIF-C06-F05.svg)\n\nHypothèse la plus courante : une **balance** qui bascule (Pinquart et Sörensen, 2001).\n\n- D'un côté, les **pertes sociales** et les **limitations physiques** deviennent trop lourdes.\n- De l'autre, les **besoins sociaux** se font d'autant plus sentir, car on n'arrive plus à **compenser**.\n\nDeux exemples :\n\n- je ne peux plus sortir voir la seule voisine avec qui je m'entends bien ;\n- à cause de mes problèmes d'audition, je ne suis plus la conversation quand mes petits-enfants viennent.",
+      "notions": [
+        "LIF-C06-N13"
+      ],
+      "sources": [
+        "Solitude dia 18",
+        "Podcast 27:35-29:03"
+      ],
+      "refs": [
+        "LIF-C06-R08"
+      ]
+    },
+    {
+      "titre": "11. Identifier la solitude",
+      "texte": "#### 1. La question directe : « Vous sentez-vous seul ? »\n\nC'est la plus utilisée. On répond par oui ou non, ou par jamais, parfois, souvent. Deux biais :\n\n- **Compréhension** : la personne ne sait pas forcément ce qu'on entend par « solitude ».\n- **Genre** : les femmes répondent plus souvent oui, les hommes non. Avec une mesure **indirecte**, on trouve **plus d'hommes seuls**.\n\n> **Complément (Ong et al., 2016)** : la question directe sous-estime sans doute la solitude, parce qu'elle est mal vue.\n\n#### 2. L'échelle UCLA (20 ou 3 items)\n\nDes **questions**, de « jamais » à « toujours ». À quelle fréquence :\n\n1. avez-vous l'impression de manquer de compagnie ?\n2. vous sentez-vous mis de côté ?\n3. vous sentez-vous isolé des autres ?\n\n#### 3. L'échelle de De Jong Gierveld (11 ou 6 items)\n\nDes **affirmations**, de « jamais » à « toujours ». Par exemple :\n\n- il y a toujours quelqu'un à qui je peux parler de mes problèmes quotidiens ;\n- avoir un ami très proche me manque ;\n- je ressens un sentiment général de vide.\n\n**Sa particularité** : elle distingue la solitude **émotionnelle** et la solitude **relationnelle**.\n\n#### 4. L'observation, avec prudence\n\nPasser du temps seul ne veut **pas forcément** dire ressentir de la solitude.\n\n*(Penning et al., 2014 ; Lim et al., 2020)*",
+      "notions": [
+        "LIF-C06-N14",
+        "LIF-C06-N15"
+      ],
+      "sources": [
+        "Solitude dias 19-22",
+        "Podcast 29:03-33:02"
+      ],
+      "refs": [
+        "LIF-C06-R04",
+        "LIF-C06-R09",
+        "LIF-C06-R14"
+      ]
+    },
+    {
+      "titre": "12. Corrélats de la solitude : trois groupes",
+      "texte": "![Trois groupes de corrélats. Redessiné d'après la dia 41 ; les deux phrases du bas viennent du podcast.](images/LIF-C06-F06.svg)\n\nUn **corrélat** est un facteur **associé** à la solitude (Lim et al., 2020). C'est l'histoire de l'œuf et de la poule : souvent, on ne sait pas s'il est une **cause** ou une **conséquence**. Le lien va parfois dans les deux sens.\n\n1. **Démographie** (section 13) : âge, genre, statut marital, mode de vie, statut socio-économique, statut migratoire.\n2. **Santé** (sections 14 et 15) : physique, comportements à risque, mentale, cognitive, et « cerveau, biologie, génétique ».\n3. **Socio-environnemental** (section 16) : communication numérique, lieu de travail.\n\nLa liste n'est pas complète : ce sont les facteurs les plus cités.",
+      "notions": [
+        "LIF-C06-N16"
+      ],
+      "sources": [
+        "Solitude dias 23-24, 32, 38, 41",
+        "Podcast 33:02-34:03, 53:57-54:16"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ]
+    },
+    {
+      "titre": "13. Facteurs démographiques",
+      "texte": "| Facteur | Plus de solitude si… |\n|---|---|\n| **Âge** | on est **jeune** ou **très âgé** (courbe en U) |\n| **Genre** | on est une **femme**. Attention à la **mesure** : l'écart est plus petit avec une mesure indirecte |\n| **Statut marital** | on n'est **pas marié** : surtout les veufs, puis les divorcés, puis les célibataires |\n| **Mode de vie** | on vit **seul** à domicile |\n| **Statut socio-économique** | on a **moins d'argent**, moins d'études ou un quartier pauvre (peu de preuves) |\n| **Statut migratoire** | on a **migré**, surtout vers une culture différente |\n\n#### Nuance : la maison de repos\n\nC'est là qu'on rapporte **le plus** de solitude, plus que chez les personnes qui vivent seules chez elles. Pourtant, on y est entouré.\n\n- On espérait peut-être ne plus se sentir seul en y entrant.\n- Les contacts sont nombreux, mais souvent sans **lien de qualité**.\n- Se sentir seul **au milieu des autres** est d'autant plus dur.",
+      "notions": [
+        "LIF-C06-N17",
+        "LIF-C06-N18"
+      ],
+      "sources": [
+        "Solitude dias 25-31",
+        "Podcast 34:03-39:22"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ]
+    },
+    {
+      "titre": "14. Santé physique et comportements à risque",
+      "texte": "#### Santé physique\n\nLa solitude est associée à :\n\n1. des **troubles du sommeil** : plus court, moins réparateur ;\n2. un **fonctionnement altéré en journée** : fatigue, moins d'efficacité ;\n3. **moins d'activité physique**, dans les deux sens ;\n4. un **bien-être subjectif** plus faible ;\n5. une **moins bonne santé physique** : par exemple cancer du sein, cancer colorectal, sclérose en plaques ;\n6. une **mortalité** plus élevée : **+ 26 %** de risque de décès (Holt-Lunstad et al., 2015).\n\nÀ âge, sexe et santé comparables, le risque de décès reste plus élevé. L'effet sur la mortalité est **plus fort à l'âge moyen** que chez les plus âgés.\n\n> **Complément (Holt-Lunstad et al., 2015)** : l'isolement social (+ 29 %) et le fait de vivre seul (+ 32 %) sont aussi liés à un risque plus élevé.\n\n> **Écart avec la source (Lim et al., 2020)** : le podcast parle d'un sommeil plus court. L'article décrit un sommeil de **moins bonne qualité** et plus **fragmenté**. Une étude qu'il cite ne trouve pas d'effet sur la durée (Hawkley et al., 2010).\n\n#### Comportements de santé à risque\n\nLes personnes seules ont plus tendance à **fumer**, à **boire de l'alcool**, à mal manger et à peu bouger (Ong et al., 2016 ; Sutin et al., 2018).",
+      "notions": [
+        "LIF-C06-N19",
+        "LIF-C06-N20"
+      ],
+      "sources": [
+        "Solitude dias 33-34",
+        "Podcast 39:22-42:59"
+      ],
+      "refs": [
+        "LIF-C06-R04",
+        "LIF-C06-R09",
+        "LIF-C06-R15",
+        "LIF-C06-R16",
+        "LIF-C06-R17"
+      ]
+    },
+    {
+      "titre": "15. Santé mentale, cognition et cerveau",
+      "texte": "#### Santé mentale\n\nLa solitude est associée à :\n\n1. **anxiété sociale** : la peur du contact augmente ;\n2. **dépression**, dans les deux sens : elle isole, et la solitude déprime ;\n3. **symptômes psychotiques**, dont la paranoïa ;\n4. **régulation émotionnelle** plus faible ;\n5. **bien-être subjectif** plus faible ;\n6. **idées et tentatives de suicide** : une raison de plus de repérer ces personnes.\n\n*(Lim et al., 2020 ; Leigh-Hunt et al., 2017)*\n\n> **Écart avec la source (Lim et al., 2020)** : pour la **dépression**, l'étude de suivi qu'ils citent trouve un seul sens. Chez des personnes de 50 à 68 ans, la solitude annonce la dépression, pas l'inverse. Pour l'**anxiété sociale**, le lien va bien dans les deux sens.\n\n#### Santé cognitive\n\n- Le déclin cognitif semble **plus rapide** : capacités générales, vitesse de traitement.\n- Le risque de **maladie neurodégénérative** est plus élevé.\n- Le sens n'est pas clair : une personne qui ne suit plus les conversations s'isole aussi d'elle-même.\n\n> **Complément (Sutin et al., 2018)** : chez 12 030 personnes suivies jusqu'à dix ans, la solitude est associée à un risque de démence augmenté de 40 %.\n\n#### Cerveau, biologie, génétique\n\n1. **Détection de la menace** : ces régions sont plus actives, on est plus vigilant.\n2. **Attention** : on guette davantage les signaux.\n3. **Traitement des émotions** : moins efficace.\n4. **Matière grise et blanche** : des changements de structure.\n5. **Connectivité** fonctionnelle et structurelle : altérée.\n6. **Cortisol** : il augmente.\n7. **Origine génétique** : des études de jumeaux suggèrent une part de prédisposition.\n\nL'explication va sans doute **dans les deux sens** : le cerveau influence la solitude, et la solitude le cerveau.",
+      "notions": [
+        "LIF-C06-N21",
+        "LIF-C06-N22"
+      ],
+      "sources": [
+        "Solitude dias 35-37",
+        "Podcast 42:59-48:54"
+      ],
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R16",
+        "LIF-C06-R18"
+      ]
+    },
+    {
+      "titre": "16. Facteurs socio-environnementaux",
+      "texte": "#### Communication numérique : un effet double\n\nTout dépend de **pourquoi** et **comment** on l'utilise.\n\n- **Elle aide** si elle sert à **créer** ou à garder des liens.\n- **Elle nuit** si elle **remplace** des rencontres possibles. Écrire à son amie n'est pas prendre un café avec elle. Pendant le Covid, c'était différent : on n'avait pas le choix.\n\n**Exemple** : une dame très seule adore le jardinage.\n\n1. Son psychologue lui propose des groupes Facebook. Elle y poste une photo chaque matin et reçoit des réactions : sa solitude **diminue**.\n2. Puis les membres se voient **en vrai**. Sa santé l'empêche de sortir. Ils interagissent moins avec elle : elle se sent **exclue**.\n\nL'effet était bon à court terme, mauvais à long terme.\n\n#### Lieu de travail\n\nLa personne qui se sent seule au travail est moins **productive**, moins **satisfaite** et moins **créative**. Ce facteur compte peu pour les personnes âgées.",
+      "notions": [
+        "LIF-C06-N23",
+        "LIF-C06-N24"
+      ],
+      "sources": [
+        "Solitude dias 39-40",
+        "Podcast 48:54-53:57"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ]
+    },
+    {
+      "titre": "17. Du corrélat au signal d'alarme",
+      "texte": "Ces facteurs servent de **sonnette d'alarme** en clinique. Exemple : une femme de plus de 85 ans, qui vit seule, dans un milieu pauvre. Elle a immigré, a des problèmes de santé, fume, se plaint de sa mémoire et aimerait savoir utiliser une tablette.\n\nRien ne prouve qu'elle se sent seule, mais on **pose la question** : « Vous sentez-vous seule ? Comment vivez-vous le fait de vivre seule ? »\n\n#### Aussi nocive que 15 cigarettes par jour\n\nSe sentir seul serait **aussi létal** que fumer environ **15 cigarettes par jour**.\n\n> **Écart avec la source (Holt-Lunstad et al., 2010)** : cette comparaison a été tirée d'une méta-analyse sur les **relations sociales** en général (réseau, soutien, isolement…). La solitude n'en est qu'une partie.",
+      "notions": [
+        "LIF-C06-N16",
+        "LIF-C06-N19"
+      ],
+      "sources": [
+        "Solitude dia 42",
+        "Podcast 54:16-55:49"
+      ],
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R19"
+      ]
+    },
+    {
+      "titre": "18. Hypothèse du contrôle social",
+      "texte": "Première explication des conséquences sur la santé (Cacioppo et al., 2014) :\n\n**Solitude → comportements de santé à risque → morbidité et mortalité**\n\nQuand je me sens seul, je bouge moins, je fume et je bois plus. Le risque de maladie et de décès augmente.\n\n#### L'expérience de Baumeister et al. (2005)\n\nDes étudiants passent un **faux** test de personnalité. On leur annonce ensuite l'un de ces trois avenirs :\n\n- **Isolement futur** : tes amitiés cesseront vers 25 ans, ton mariage durera sans doute peu, tu risques de finir seul.\n- **Connexions sociales** : ton mariage sera sans doute long et heureux, tes amis resteront.\n- **Malchance générale** : tu auras probablement des accidents. C'est le groupe **contrôle** : une mauvaise nouvelle, sans lien avec la solitude.\n\nOn leur propose alors une boisson **mauvaise au goût, mais bonne pour la santé**. Ils reçoivent une pièce par verre bu et choisissent la quantité.\n\n| Avenir annoncé | Quantité bue |\n|---|---|\n| **Isolement futur** | **2,31** |\n| Connexions sociales | 7,91 |\n| Malchance générale | 7,5 |\n\n**Ce qu'il faut en retenir** : s'imaginer **seul** plus tard fait **moins** prendre soin de sa santé. Une mauvaise nouvelle ordinaire n'a pas cet effet.\n\n> **Écart avec les sources (Luo et al., 2012 ; Cacioppo et al., 2014)** : à l'origine, le « contrôle social » désigne l'influence des **proches**, qui poussent à prendre soin de soi. Dans l'étude de Luo, citée à la dia 33, la solitude reste liée à la mortalité **même en tenant compte** des comportements de santé. Cette hypothèse n'explique donc pas tout.",
+      "notions": [
+        "LIF-C06-N25",
+        "LIF-C06-N26"
+      ],
+      "sources": [
+        "Solitude dias 43-49",
+        "Podcast 55:49-61:06"
+      ],
+      "refs": [
+        "LIF-C06-R17",
+        "LIF-C06-R20",
+        "LIF-C06-R21"
+      ]
+    },
+    {
+      "titre": "19. Prophétie auto-réalisatrice",
+      "texte": "**Sujet déjà tombé (août 2026).** Seconde explication (Cacioppo et Hawkley, 2009).\n\n![La solitude s'entretient. Redessiné d'après la dia 50 ; les précisions viennent du podcast.](images/LIF-C06-F07.svg)\n\n1. **Solitude** : la personne se sent en insécurité.\n2. **Hypervigilance aux menaces sociales** : elle guette ce qui pourrait mal se passer. Une hypothèse de l'évolution : un animal seul est une proie facile, il doit rester sur ses gardes. Son sommeil est haché. Chez l'humain, les personnes seules repèrent mieux la **douleur** sur un visage.\n3. **Biais cognitif** : le monde paraît menaçant. Sur dix échanges, elle retient le seul qui s'est mal passé.\n4. **Comportement confirmatoire** : elle se met en **retrait**, se montre froide et méfiante.\n5. **Interactions sociales négatives** : l'autre devient froid à son tour. La solitude est **renforcée**, et le cercle repart.\n\n**Ce qu'il faut en retenir** : en s'attendant au rejet, la personne **provoque** en partie ce qu'elle craint. Elle perçoit plus de menaces et se retire.\n\nL'**anxiété sociale** aggrave ce cercle : on perd l'habitude des contacts, donc on en a de plus en plus peur.",
+      "notions": [
+        "LIF-C06-N27"
+      ],
+      "sources": [
+        "Solitude dia 50",
+        "Podcast 43:18-43:50, 61:06-64:13"
+      ],
+      "refs": [
+        "LIF-C06-R22"
+      ]
+    },
+    {
+      "titre": "20. Interventions : quatre niveaux",
+      "texte": "![Quatre niveaux d'intervention. Redessiné d'après la dia 51 ; les précisions viennent du podcast.](images/LIF-C06-F08.svg)\n\n1. **Individuel** : la personne, ses compétences et ses pensées (sections 21 et 22).\n2. **Relationnel** : mettre en contact avec d'autres (section 23).\n3. **Communautaire** : agir avec un quartier, un groupe (section 23).\n4. **Sociétal** : sensibiliser le public (section 24).\n\nLes niveaux **interagissent** : on peut agir sur plusieurs à la fois (Lim et al., 2020).\n\n**Il n'y a pas de réponse simple** : la solitude est complexe. Il faut trouver la bonne intervention pour la bonne personne.",
+      "notions": [
+        "LIF-C06-N28"
+      ],
+      "sources": [
+        "Solitude dia 51",
+        "Podcast 64:13-65:40"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ]
+    },
+    {
+      "titre": "21. Niveau individuel",
+      "texte": "#### D'abord comprendre\n\n- Que veut dire la solitude **pour cette personne** ? L'a-t-elle toujours ressentie ?\n- Quels sont les **obstacles** ? Ne plus pouvoir sortir, n'avoir plus personne, ou être entouré mais avec un biais cognitif.\n\n#### Deux stratégies (Masi et al., 2011)\n\n1. **Améliorer les compétences sociales** : engager une conversation, savoir quoi dire. On peut utiliser des **jeux de rôle**.\n2. **Changer la cognition sociale inadaptée** : « Je ne peux pas faire confiance aux gens » est une **pensée**, pas un **fait**. En thérapie cognitivo-comportementale (**TCC**), on repère ces pensées automatiques et on les traite comme des **hypothèses**.\n\n> **Écart avec la source (Masi et al., 2011)** : le podcast présente les deux stratégies comme les plus efficaces. Dans les études les plus rigoureuses de cette méta-analyse, c'est le travail sur la **cognition sociale** qui réussit le mieux.\n\n**Autre voie, la troisième vague des TCC** : la thérapie d'acceptation et d'engagement (**ACT**). On prend de la distance avec ses pensées sans les discuter et on **accepte** le sentiment de solitude, pour qu'il ne bloque plus les activités. La **pleine conscience** peut aider. La personne se sent plus en contrôle et dépend moins des autres.\n\n#### Nouvelles technologies (Choi et al., 2012)\n\nApprendre à s'en servir peut réduire la solitude, surtout pour **renforcer un lien qui existe déjà** quand on ne peut plus se voir. Elles ne remplacent pas le contact.\n\n> **Complément (Choi et al., 2012)** : six études sur des formations à l'ordinateur et à Internet. La solitude diminue ; l'effet sur la dépression n'est pas significatif.",
+      "notions": [
+        "LIF-C06-N29",
+        "LIF-C06-N30"
+      ],
+      "sources": [
+        "Solitude dias 52-53",
+        "Podcast 65:40-70:39"
+      ],
+      "refs": [
+        "LIF-C06-R23",
+        "LIF-C06-R24"
+      ]
+    },
+    {
+      "titre": "22. « Qui est-ce que je rassure ? »",
+      "texte": "#### L'erreur courante : proposer tout de suite une solution\n\n« Allez aux activités du quartier », « la Croix-Rouge peut passer »… La personne **refuse** souvent. On la croit alors de mauvaise volonté. Lui dire de voir le bon côté des choses est bienveillant, mais rarement efficace.\n\n#### Rassurer trop vite peut nuire\n\n« Vos enfants viennent souvent, ils tiennent à vous. » La personne peut entendre : « Tu exagères, ce n'est pas si grave. »\n\n**La question clé** : qui est-ce que je rassure ? **Elle**, ou **moi**, mal à l'aise devant sa détresse et ne sachant pas quoi faire ?\n\n#### Que faire ?\n\n1. Créer une relation **authentique**.\n2. Comprendre **vraiment** le problème et sa souffrance, pas en surface.\n3. Lui montrer qu'on croit en ses **capacités**.\n4. L'amener à trouver **ses propres** solutions.\n\nRassurer n'est pas interdit : c'est utile si la personne se sent réellement comprise.",
+      "notions": [
+        "LIF-C06-N31"
+      ],
+      "sources": [
+        "Solitude dia 54",
+        "Podcast 70:39-75:28"
+      ]
+    },
+    {
+      "titre": "23. Niveaux relationnel et communautaire",
+      "texte": "Ici, on ne travaille plus surtout sur les pensées. On met la personne **en contact** : initiatives de quartier ou de famille, réseaux existants, appels téléphoniques ou visites à domicile organisés par la commune.\n\nLe contact n'aide que si la relation est **positive**.\n\n#### Trois principes (Yates, 2015)\n\n1. **Égalité** : personne ne se sent inférieur ou supérieur.\n2. **Communauté** : un projet **commun**, qu'on a aidé à construire.\n3. **Inclusion** : ouvert à plusieurs groupes, jeunes compris, et aux personnes à mobilité réduite.\n\n#### Programmes intergénérationnels (Hatton-Yeo et Ohsako, 2000)\n\nLes plus développés et les plus étudiés. Bien faits, ils profitent **aux deux générations** : bien-être, estime de soi. Même les personnes avec une maladie neurodégénérative peuvent en bénéficier.\n\n**Exemples** : lire des livres aux enfants, monter une pièce de théâtre, mener un projet commun.\n\n**Trois conditions** :\n\n1. des rencontres **régulières et fréquentes** ;\n2. des participants qui se sentent **utiles et compétents** ;\n3. une aide **dans les deux sens** : le jeune explique l'ordinateur, l'aîné aide pour un projet scolaire.\n\n#### Groupes de parole\n\nOn y parle de la solitude, par exemple dans un quartier. L'outil **Isolitude** (Cultures & Santé, Bruxelles) contient un guide et des cartes illustrées, pour des séances d'environ deux heures.",
+      "notions": [
+        "LIF-C06-N32",
+        "LIF-C06-N33",
+        "LIF-C06-N34"
+      ],
+      "sources": [
+        "Solitude dias 55-57",
+        "Podcast 75:28-81:02"
+      ],
+      "refs": [
+        "LIF-C06-R25",
+        "LIF-C06-R26",
+        "LIF-C06-R27"
+      ]
+    },
+    {
+      "titre": "24. Niveau sociétal et individualisation",
+      "texte": "#### Campagnes éducatives\n\nElles font **prendre conscience** de la solitude et encouragent à **accroître et maintenir le réseau social**. La vidéo du début du cours en est un exemple. Aux Pays-Bas, une grande campagne nationale semble avoir eu un effet (Lim et al., 2020 ; Cohen-Mansfield et Perach, 2015).\n\n#### Pas de solution standard : individualiser\n\nLa solitude est **hétérogène** : elle n'est pas la même pour tout le monde. On adapte (Fakoya et al., 2020) :\n\n- au **contexte** : domicile ou maison de repos ;\n- à la **population** : âgée, très âgée, avec des problèmes de santé ;\n- au **degré de solitude** : faible ou sévère, avec ou sans dépression.\n\n#### Deux leviers à combiner\n\n**Rassembler les gens** ↔ **expérience émotionnelle**. Rassembler ne suffit pas, si on ignore ce que la personne ressent.\n\n#### La règle des trois « bons »\n\n1. La **bonne solution** : individuelle, relationnelle ou sociétale.\n2. Pour la **bonne personne**.\n3. Au **bon moment** : on n'inscrit pas une personne dans un groupe de rencontre juste après la mort de son conjoint. La même idée peut convenir des mois ou des années plus tard.\n\n*(Robertson, 2009 ; Akhter-Khan et Au, 2020)*",
+      "notions": [
+        "LIF-C06-N35",
+        "LIF-C06-N36"
+      ],
+      "sources": [
+        "Solitude dias 58-61",
+        "Podcast 81:02-84:52"
+      ],
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R28",
+        "LIF-C06-R29",
+        "LIF-C06-R30",
+        "LIF-C06-R31"
+      ]
+    },
+    {
+      "titre": "25. Deux questions déjà tombées",
+      "texte": "Les examens ne donnent pas de corrigé. Voici une réponse possible, construite à partir du cours.\n\n#### Août 2026 : différencier solitude et isolement, et ce que cela change en clinique\n\n> **Proposition (à partir du cours, pas une correction)** :\n>\n> 1. **Repérer** : l'isolement se mesure (nombre de contacts). La solitude se **demande** (question directe, UCLA, De Jong Gierveld).\n> 2. **Ne pas déduire** l'une de l'autre : une personne isolée ne souffre pas toujours, une personne entourée peut se sentir seule.\n> 3. **Agir** : contre l'isolement, on crée des contacts. Contre la solitude, cela ne suffit pas : on travaille aussi l'expérience de la personne, ses pensées et la **qualité** du lien.\n\n#### Janvier 2024, question 7 : trois points de vigilance\n\nLa question : face à une personne âgée anxieuse ou déprimée, que surveiller d'après les zones bleues, le modèle SOC ou la sélectivité ?\n\n**Rappel des zones bleues** (chapitre « Introduction à la psychogérontologie », section 8) : on y vit longtemps, avec une famille proche, une communauté qui soutient et un but dans la vie.\n\n> **Proposition (à partir du cours, pas une correction)** :\n>\n> 1. **Les liens** (sélectivité, zones bleues) : « Qui compte pour vous ? Vous sentez-vous seul ? » Un petit réseau **choisi** est normal. Un retrait **subi** alerte.\n> 2. **Le sens et le temps qui reste** (sélectivité, zones bleues) : « Qu'est-ce qui vous donne envie de vous lever le matin ? Comment voyez-vous l'avenir ? » La finitude peut recentrer sur l'essentiel, ou s'accompagner d'une perte d'envie.\n> 3. **L'adaptation aux pertes** (SOC) : « Qu'avez-vous arrêté, gardé, adapté ? » Garder moins d'activités, mais les soigner, est une adaptation. **Tout** abandonner, par perte d'envie ou par peur, est un signe d'alerte.",
+      "notions": [
+        "LIF-C06-N01",
+        "LIF-C06-N02",
+        "LIF-C06-N09",
+        "LIF-C06-N11"
+      ],
+      "sources": [
+        "Examen de janvier 2024, question 7",
+        "BDQ août 2026, question ouverte Lifespan",
+        "Podcast 82:43-83:55"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "LIF-C06-R01",
+      "citation": "Schroyen, S. Solitude (cours 5). Podcast, Université de Liège, PSYC5911-B-a.",
+      "lien": "https://my.unicast.uliege.be/mes_cours/PSYC5911-B-a/d0a4e092-3397-40b8-9952-9ab7ac1b8dd6/",
+      "note": "Connexion ULiège ; 1 h 25, publié le 11 décembre 2025"
+    },
+    {
+      "id": "LIF-C06-R02",
+      "citation": "euPrevent PROFILE. Module de formation sur la solitude des personnes âgées.",
+      "lien": "https://profiletm.winkapp.nl/tm/",
+      "note": "Site du projet, disponible en français"
+    },
+    {
+      "id": "LIF-C06-R03",
+      "citation": "Valtorta, N. & Hanratty, B. (2012). Loneliness, isolation and the health of older adults: Do we need a new research agenda? *Journal of the Royal Society of Medicine*, 105(12), 518-522.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536512",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R04",
+      "citation": "Ong, A. D., Uchino, B. N. & Wethington, E. (2016). Loneliness and health in older adults: A mini-review and synthesis. *Gerontology*, 62(4), 443-449.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6162046",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R05",
+      "citation": "Vandenbroucke, S., Lebrun, J.-M., Vermeulen, B., Declercq, A., Maggi, P., Delye, S. & Gosset, C. (2012). *Vieillir, mais pas tout seul. Une enquête sur la solitude et l'isolement social des personnes âgées en Belgique*. Fondation Roi Baudouin.",
+      "lien": "https://orbi.uliege.be/handle/2268/121048",
+      "note": "Notice ; rapport sur demande"
+    },
+    {
+      "id": "LIF-C06-R06",
+      "citation": "Schroyen, S., Janssen, N., Dufner, L. A., Veenstra, M., Pyrovolaki, E., Salmon, E. & Adam, S. (2023). Prevalence of loneliness in older adults: A scoping review. *Health & Social Care in the Community*, 2023, 7726692.",
+      "lien": "https://orbi.uliege.be/handle/2268/306584",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R07",
+      "citation": "Lasgaard, M., Friis, K. & Shevlin, M. (2016). “Where are all the lonely people?” A population-based study of high-risk groups across the life span. *Social Psychiatry and Psychiatric Epidemiology*, 51(10), 1373-1384.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/27571769/",
+      "note": "Résumé"
+    },
+    {
+      "id": "LIF-C06-R08",
+      "citation": "Pinquart, M. & Sörensen, S. (2001). Influences on loneliness in older adults: A meta-analysis. *Basic and Applied Social Psychology*, 23(4), 245-266.",
+      "lien": "https://katalog.hszg.de/Record/ai-49-aHR0cDovL2R4LmRvaS5vcmcvMTAuMTIwNy8xNTMyNDgzMDE3NTMyMjU3MDI",
+      "note": "Notice de bibliothèque"
+    },
+    {
+      "id": "LIF-C06-R09",
+      "citation": "Lim, M. H., Eres, R. & Vasan, S. (2020). Understanding loneliness in the twenty-first century: An update on correlates, risk factors, and potential solutions. *Social Psychiatry and Psychiatric Epidemiology*, 55(7), 793-810.",
+      "lien": "https://link.springer.com/doi/10.1007/s00127-020-01889-7",
+      "note": "Article payant"
+    },
+    {
+      "id": "LIF-C06-R10",
+      "citation": "Carstensen, L. L. (1995). Evidence for a life-span theory of socioemotional selectivity. *Current Directions in Psychological Science*, 4(5), 151-156.",
+      "lien": "https://www.psychologicalscience.org/journals/current-directions/1467-8721.ep11512261/",
+      "note": "Notice"
+    },
+    {
+      "id": "LIF-C06-R11",
+      "citation": "Carstensen, L. L. (2006). The influence of a sense of time on human development. *Science*, 312(5782), 1913-1915.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2790864",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R12",
+      "citation": "Baltes, P. B. & Baltes, M. M. (1990). Psychological perspectives on successful aging: The model of selective optimization with compensation. Dans *Successful aging: Perspectives from the behavioral sciences* (p. 1-34). Cambridge University Press.",
+      "lien": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EAE9389C90617AE014260735DFFCEF82",
+      "note": "Résumé ; ajoutée : absente des dias"
+    },
+    {
+      "id": "LIF-C06-R13",
+      "citation": "Extending longevity: Dignity gain – or dignity drain? (2003). *Max Planck Research*, 3, 14-19.",
+      "lien": "https://pure.mpg.de/pubman/item/item_2101618_8/component/file_2101617/PB_Extending_2003.pdf",
+      "note": "Ajoutée : exemple de Rubinstein ; accès libre"
+    },
+    {
+      "id": "LIF-C06-R14",
+      "citation": "Penning, M., Liu, G. & Chou, P. (2014). Measuring loneliness among middle-aged and older adults: The UCLA and de Jong Gierveld loneliness scales. *Social Indicators Research*, 118(3), 1147-1166.",
+      "lien": "https://ideas.repec.org/a/spr/soinre/v118y2014i3p1147-1166.html",
+      "note": "Résumé"
+    },
+    {
+      "id": "LIF-C06-R15",
+      "citation": "Holt-Lunstad, J., Smith, T. B., Baker, M., Harris, T. & Stephenson, D. (2015). Loneliness and social isolation as risk factors for mortality: A meta-analytic review. *Perspectives on Psychological Science*, 10(2), 227-237.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/25910392/",
+      "note": "Résumé"
+    },
+    {
+      "id": "LIF-C06-R16",
+      "citation": "Sutin, A. R., Stephan, Y., Luchetti, M. & Terracciano, A. (2018). Loneliness and risk of dementia. *The Journals of Gerontology: Series B*, 75(7), 1414-1422.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7424267",
+      "note": "Accès libre ; en ligne en 2018, volume de 2020"
+    },
+    {
+      "id": "LIF-C06-R17",
+      "citation": "Luo, Y., Hawkley, L. C., Waite, L. J. & Cacioppo, J. T. (2012). Loneliness, health, and mortality in old age: A national longitudinal study. *Social Science & Medicine*, 74(6), 907-914.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303190",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R18",
+      "citation": "Leigh-Hunt, N., Bagguley, D., Bash, K., Turner, V., Turnbull, S., Valtorta, N. & Caan, W. (2017). An overview of systematic reviews on the public health consequences of social isolation and loneliness. *Public Health*, 152, 157-171.",
+      "lien": "https://read.qxmd.com/read/28915435/an-overview-of-systematic-reviews-on-the-public-health-consequences-of-social-isolation-and-loneliness",
+      "note": "Résumé"
+    },
+    {
+      "id": "LIF-C06-R19",
+      "citation": "Holt-Lunstad, J., Smith, T. B. & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. *PLoS Medicine*, 7(7), e1000316.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2910600",
+      "note": "Ajoutée : origine probable des « 15 cigarettes » ; accès libre"
+    },
+    {
+      "id": "LIF-C06-R20",
+      "citation": "Cacioppo, J. T., Cacioppo, S., Capitanio, J. P. & Cole, S. W. (2014). The neuroendocrinology of social isolation. *Annual Review of Psychology*, 66, 733-767.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5130104",
+      "note": "Accès libre ; article le plus probable derrière « Cacioppo et al., 2014 »"
+    },
+    {
+      "id": "LIF-C06-R21",
+      "citation": "Baumeister, R. F., DeWall, C. N., Ciarocco, N. J. & Twenge, J. M. (2005). Social exclusion impairs self-regulation. *Journal of Personality and Social Psychology*, 88(4), 589-604.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/15796662/",
+      "note": "Résumé"
+    },
+    {
+      "id": "LIF-C06-R22",
+      "citation": "Cacioppo, J. T. & Hawkley, L. C. (2009). Perceived social isolation and cognition. *Trends in Cognitive Sciences*, 13(10), 447-454.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752489",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R23",
+      "citation": "Masi, C. M., Chen, H.-Y., Hawkley, L. C. & Cacioppo, J. T. (2011). A meta-analysis of interventions to reduce loneliness. *Personality and Social Psychology Review*, 15(3), 219-266.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865701",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R24",
+      "citation": "Choi, M., Kong, S. & Jung, D. (2012). Computer and internet interventions for loneliness and depression in older adults: A meta-analysis. *Healthcare Informatics Research*, 18(3), 191-198.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3483477",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R25",
+      "citation": "Yates (2015).",
+      "note": "Mention de la dia 55 ; référence introuvable"
+    },
+    {
+      "id": "LIF-C06-R26",
+      "citation": "Hatton-Yeo, A. & Ohsako, T. (dir.) (2000). *Intergenerational programmes: Public policy and research implications. An international perspective*. UNESCO Institute for Education et Beth Johnson Foundation.",
+      "lien": "https://www.youthpolicy.org/uploads/documents/1999_Intergenerational_Programmes_Public_Policy_Research_Implications_International.pdf",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R27",
+      "citation": "Cultures & Santé (2017). *Isolitude. Guide d'animation*. Bruxelles.",
+      "lien": "https://cultures-sante.be/wp-content/uploads/2023/11/ep2017-isolitude-guide.pdf",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R28",
+      "citation": "Cohen-Mansfield, J. & Perach, R. (2015). Interventions for alleviating loneliness among older persons: A critical review. *American Journal of Health Promotion*, 29(3), e109-e125.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/24575725/",
+      "note": "Résumé"
+    },
+    {
+      "id": "LIF-C06-R29",
+      "citation": "Fakoya, O. A., McCorry, N. K. & Donnelly, M. (2020). Loneliness and social isolation interventions for older adults: A scoping review of reviews. *BMC Public Health*, 20, 129.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7020371",
+      "note": "Accès libre"
+    },
+    {
+      "id": "LIF-C06-R30",
+      "citation": "Robertson (2009).",
+      "note": "Mention de la dia 60 (« Roberston ») ; référence introuvable"
+    },
+    {
+      "id": "LIF-C06-R31",
+      "citation": "Akhter-Khan, S. C. & Au, R. (2020). Why loneliness interventions are unsuccessful: A call for precision health. *Advances in Geriatric Medicine and Research*. DOI 10.20900/agmr20200016.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9410567",
+      "note": "Accès libre"
+    }
+  ],
+  "notions": [
+    {
+      "id": "LIF-C06-N01",
+      "titre": "Solitude",
+      "definition": "Sentiment négatif et subjectif.\nRelationnelle : je perçois un manque de contacts.\nÉmotionnelle : il me manque un compagnon spécifique.",
+      "idee_cle": "La solitude se ressent, elle ne se compte pas.",
+      "auteurs": [
+        "Valtorta et Hanratty (2012)"
+      ],
+      "exemple": "Beaucoup d'amis, mais aucun vrai confident : solitude émotionnelle.",
+      "pieges": [
+        "On peut être très entouré et se sentir seul."
+      ],
+      "sources": [
+        "Solitude dia 3",
+        "Podcast 3:32"
+      ],
+      "refs": [
+        "LIF-C06-R03"
+      ],
+      "liens": [
+        "LIF-C06-N02",
+        "LIF-C06-N03",
+        "LIF-C06-N04",
+        "LIF-C06-N05",
+        "LIF-C06-N15"
+      ]
+    },
+    {
+      "id": "LIF-C06-N02",
+      "titre": "Isolement social",
+      "definition": "Situation objective : la personne a peu de contacts sociaux avec d'autres.",
+      "idee_cle": "L'isolement se constate, la solitude se ressent.",
+      "auteurs": [
+        "Valtorta et Hanratty (2012)"
+      ],
+      "pieges": [
+        "Une personne isolée ne souffre pas forcément de solitude."
+      ],
+      "sources": [
+        "Solitude dia 3",
+        "Podcast 4:59"
+      ],
+      "refs": [
+        "LIF-C06-R03"
+      ],
+      "liens": [
+        "LIF-C06-N01",
+        "LIF-C06-N03",
+        "LIF-C06-N18"
+      ]
+    },
+    {
+      "id": "LIF-C06-N03",
+      "titre": "Solitaire",
+      "definition": "Isolement social volontaire : la personne prend ses distances avec son réseau.",
+      "idee_cle": "Elle l'a choisi et n'en souffre pas.",
+      "sources": [
+        "Solitude dia 3",
+        "Podcast 5:23"
+      ],
+      "refs": [
+        "LIF-C06-R04"
+      ],
+      "liens": [
+        "LIF-C06-N01",
+        "LIF-C06-N02"
+      ]
+    },
+    {
+      "id": "LIF-C06-N04",
+      "titre": "Contacts sociaux et pyramide de Maslow",
+      "definition": "① Survie\n② Sécurité\n③ Socialisation, liens\n④ Estime\n⑤ Accomplissement\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Le lien social est un besoin fondamental ; l'ordre des étages est remis en question.",
+      "auteurs": [
+        "Maslow"
+      ],
+      "exemple": "Pendant le Covid, certains faisaient passer le lien avant la protection.",
+      "sources": [
+        "Solitude dias 4-6",
+        "Podcast 6:09-9:18"
+      ],
+      "liens": [
+        "LIF-C06-N01",
+        "LIF-C06-N07"
+      ]
+    },
+    {
+      "id": "LIF-C06-N05",
+      "titre": "Solitude des 65 ans et plus en Belgique",
+      "definition": "1 507 personnes interrogées en 2012.\nSe sentent seules : jamais 61 %, parfois 30 %, souvent 9 %.",
+      "idee_cle": "La plupart des aînés ne se sentent pas seuls.",
+      "auteurs": [
+        "Fondation Roi Baudouin (2012)"
+      ],
+      "sources": [
+        "Solitude dias 7-10"
+      ],
+      "refs": [
+        "LIF-C06-R05"
+      ],
+      "liens": [
+        "LIF-C06-N01",
+        "LIF-C06-N08"
+      ]
+    },
+    {
+      "id": "LIF-C06-N06",
+      "titre": "Solitude selon les pays",
+      "definition": "① Culture, histoire, politique : la confiance dans les autres\n② Démographie\n③ Attentes envers les relations\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Avec les mêmes visites, on souffre plus si l'on attendait plus.",
+      "auteurs": [
+        "Schroyen et al. (2023)"
+      ],
+      "exemple": "Italie : on s'attend à être entouré. Suède : on s'attend à vivre loin de ses enfants.",
+      "sources": [
+        "Solitude dia 11",
+        "Podcast 15:29-21:02"
+      ],
+      "refs": [
+        "LIF-C06-R06"
+      ],
+      "liens": [
+        "LIF-C06-N07",
+        "LIF-C06-N08"
+      ]
+    },
+    {
+      "id": "LIF-C06-N07",
+      "titre": "Solitude et Covid-19",
+      "definition": "La solitude a fortement augmenté : de 22 à 59,3 % selon les pays.",
+      "idee_cle": "La solitude d'avant la pandémie était un facteur de risque pour la santé mentale.",
+      "sources": [
+        "Podcast 20:37-21:48"
+      ],
+      "refs": [
+        "LIF-C06-R06"
+      ],
+      "liens": [
+        "LIF-C06-N04",
+        "LIF-C06-N06",
+        "LIF-C06-N21"
+      ]
+    },
+    {
+      "id": "LIF-C06-N08",
+      "titre": "Courbe en U de la solitude",
+      "definition": "Solitude élevée chez les jeunes, basse vers 65-74 ans, à nouveau élevée chez les plus âgés.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Les personnes âgées ne sont pas le groupe le plus seul.",
+      "auteurs": [
+        "Lasgaard et al. (2016)"
+      ],
+      "pieges": [
+        "La remontée concerne surtout les « oldest old » (85 ans et plus), pas tous les plus de 65 ans."
+      ],
+      "sources": [
+        "Solitude dias 12, 26",
+        "Podcast 21:48-23:06"
+      ],
+      "refs": [
+        "LIF-C06-R07"
+      ],
+      "liens": [
+        "LIF-C06-N05",
+        "LIF-C06-N06",
+        "LIF-C06-N09",
+        "LIF-C06-N12",
+        "LIF-C06-N13",
+        "LIF-C06-N17"
+      ]
+    },
+    {
+      "id": "LIF-C06-N09",
+      "titre": "Sélectivité socio-émotionnelle",
+      "definition": "① Préparer le futur : élargir son réseau, apprendre, prendre des risques\n② Se focaliser sur le présent : petit réseau, informations positives\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Avec l'âge, on garde les relations qui comptent, ce qui protège de la solitude.",
+      "auteurs": [
+        "Carstensen (1995, 2006)"
+      ],
+      "exemple": "Préférer deux amies proches à un nouveau club.",
+      "sources": [
+        "Solitude dias 13-16",
+        "Podcast 23:06-26:07"
+      ],
+      "refs": [
+        "LIF-C06-R10",
+        "LIF-C06-R11"
+      ],
+      "liens": [
+        "LIF-C06-N08",
+        "LIF-C06-N10",
+        "LIF-C06-N11"
+      ]
+    },
+    {
+      "id": "LIF-C06-N10",
+      "titre": "Sentiment de finitude",
+      "definition": "Impression subjective du temps qu'il me reste à vivre.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Il augmente vers 60 ans et fait passer en mode « présent ».",
+      "auteurs": [
+        "Carstensen (2006)"
+      ],
+      "pieges": [
+        "C'est une impression : elle dépend du temps perçu, pas seulement de l'âge."
+      ],
+      "sources": [
+        "Solitude dias 15-16",
+        "Podcast 24:37-25:41"
+      ],
+      "refs": [
+        "LIF-C06-R11"
+      ],
+      "liens": [
+        "LIF-C06-N09"
+      ]
+    },
+    {
+      "id": "LIF-C06-N11",
+      "titre": "Modèle SOC",
+      "definition": "① Sélection : moins d'activités, celles qui comptent\n② Optimisation : y mettre plus de temps et d'efforts\n③ Compensation : trouver des moyens de pallier ses limites",
+      "idee_cle": "On vieillit bien en s'adaptant à ses pertes.",
+      "auteurs": [
+        "Baltes et Baltes (1990)"
+      ],
+      "exemple": "Le pianiste Rubinstein : moins de morceaux, plus travaillés, des contrastes de tempo.",
+      "sources": [
+        "Synthèse d'Amel Govaerts 2025-2026 p. 188"
+      ],
+      "refs": [
+        "LIF-C06-R12",
+        "LIF-C06-R13"
+      ],
+      "liens": [
+        "LIF-C06-N09",
+        "LIF-C06-N13"
+      ]
+    },
+    {
+      "id": "LIF-C06-N12",
+      "titre": "Effet de cohorte sur la solitude",
+      "definition": "① On relativise : éducation dans l'ambiance d'après-guerre\n② On n'en parle pas : peu d'habitude de dire ses sentiments",
+      "idee_cle": "La solitude des 65-85 ans est peut-être sous-déclarée.",
+      "auteurs": [
+        "Pinquart et Sörensen (2001)"
+      ],
+      "sources": [
+        "Solitude dia 17",
+        "Podcast 26:07-27:35"
+      ],
+      "refs": [
+        "LIF-C06-R08"
+      ],
+      "liens": [
+        "LIF-C06-N08",
+        "LIF-C06-N14"
+      ]
+    },
+    {
+      "id": "LIF-C06-N13",
+      "titre": "Solitude des plus âgés",
+      "definition": "Les pertes sociales et les limitations physiques deviennent trop lourdes : on n'arrive plus à combler ses besoins sociaux.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La balance bascule quand on ne peut plus compenser.",
+      "auteurs": [
+        "Pinquart et Sörensen (2001)"
+      ],
+      "exemple": "Ne plus suivre la conversation de ses petits-enfants, faute d'entendre.",
+      "sources": [
+        "Solitude dia 18",
+        "Podcast 27:35-29:03"
+      ],
+      "refs": [
+        "LIF-C06-R08"
+      ],
+      "liens": [
+        "LIF-C06-N08",
+        "LIF-C06-N11"
+      ]
+    },
+    {
+      "id": "LIF-C06-N14",
+      "titre": "Question directe et ses biais",
+      "definition": "« Vous sentez-vous seul ? »\nBiais de compréhension : la personne ne sait pas forcément ce que le mot veut dire.\nBiais de genre : les hommes répondent moins souvent oui.",
+      "idee_cle": "C'est la mesure la plus courante, mais elle est frontale.",
+      "sources": [
+        "Solitude dia 19",
+        "Podcast 29:03-30:18"
+      ],
+      "refs": [
+        "LIF-C06-R04",
+        "LIF-C06-R09"
+      ],
+      "liens": [
+        "LIF-C06-N12",
+        "LIF-C06-N15",
+        "LIF-C06-N17"
+      ]
+    },
+    {
+      "id": "LIF-C06-N15",
+      "titre": "Échelles UCLA et De Jong Gierveld",
+      "definition": "UCLA : 20 ou 3 questions.\nDe Jong Gierveld : 11 ou 6 affirmations ; distingue solitude émotionnelle et relationnelle.",
+      "idee_cle": "Elles mesurent la solitude de façon plus indirecte.",
+      "auteurs": [
+        "Penning et al. (2014)"
+      ],
+      "sources": [
+        "Solitude dias 20-21",
+        "Podcast 30:18-32:18"
+      ],
+      "refs": [
+        "LIF-C06-R14"
+      ],
+      "liens": [
+        "LIF-C06-N01",
+        "LIF-C06-N14"
+      ]
+    },
+    {
+      "id": "LIF-C06-N16",
+      "titre": "Corrélats de la solitude",
+      "definition": "① Démographie\n② Santé\n③ Facteurs socio-environnementaux\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un corrélat est associé à la solitude : cause ou conséquence, souvent on ne sait pas.",
+      "auteurs": [
+        "Lim et al. (2020)"
+      ],
+      "sources": [
+        "Solitude dias 23, 41",
+        "Podcast 33:02-34:03"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "liens": [
+        "LIF-C06-N17",
+        "LIF-C06-N19",
+        "LIF-C06-N20",
+        "LIF-C06-N21",
+        "LIF-C06-N22",
+        "LIF-C06-N23",
+        "LIF-C06-N24"
+      ]
+    },
+    {
+      "id": "LIF-C06-N17",
+      "titre": "Facteurs démographiques de la solitude",
+      "definition": "① Âge : jeune ou très âgé\n② Genre : femme\n③ Statut marital : non marié\n④ Mode de vie : vivre seul\n⑤ Moins d'argent\n⑥ Avoir migré",
+      "idee_cle": "Plusieurs facteurs réunis invitent à poser la question de la solitude.",
+      "auteurs": [
+        "Lim et al. (2020)"
+      ],
+      "sources": [
+        "Solitude dias 25-31",
+        "Podcast 34:03-39:22"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "liens": [
+        "LIF-C06-N08",
+        "LIF-C06-N14",
+        "LIF-C06-N16",
+        "LIF-C06-N18"
+      ]
+    },
+    {
+      "id": "LIF-C06-N18",
+      "titre": "Solitude en maison de repos",
+      "definition": "C'est là qu'on rapporte le plus de solitude, plus que chez les personnes seules à domicile.",
+      "idee_cle": "Beaucoup de contacts, mais peu de liens de qualité.",
+      "pieges": [
+        "Être entouré ne protège pas de la solitude."
+      ],
+      "sources": [
+        "Podcast 35:52-37:34"
+      ],
+      "liens": [
+        "LIF-C06-N02",
+        "LIF-C06-N17"
+      ]
+    },
+    {
+      "id": "LIF-C06-N19",
+      "titre": "Solitude, santé physique et mortalité",
+      "definition": "Sommeil et journées perturbés, moins d'activité, moins bonne santé.\nRisque de décès : + 26 %.",
+      "idee_cle": "L'effet sur la mortalité est plus fort à l'âge moyen que chez les plus âgés.",
+      "auteurs": [
+        "Holt-Lunstad et al. (2015)"
+      ],
+      "sources": [
+        "Solitude dias 33, 42",
+        "Podcast 39:22-42:25"
+      ],
+      "refs": [
+        "LIF-C06-R15"
+      ],
+      "liens": [
+        "LIF-C06-N16",
+        "LIF-C06-N20",
+        "LIF-C06-N25"
+      ]
+    },
+    {
+      "id": "LIF-C06-N20",
+      "titre": "Solitude et comportements de santé à risque",
+      "definition": "Fumer, boire de l'alcool, mal manger, peu bouger.",
+      "idee_cle": "C'est le maillon central de l'hypothèse du contrôle social.",
+      "auteurs": [
+        "Ong et al. (2016)",
+        "Sutin et al. (2018)"
+      ],
+      "sources": [
+        "Solitude dia 34",
+        "Podcast 42:25-42:59"
+      ],
+      "refs": [
+        "LIF-C06-R04",
+        "LIF-C06-R16"
+      ],
+      "liens": [
+        "LIF-C06-N16",
+        "LIF-C06-N19",
+        "LIF-C06-N25"
+      ]
+    },
+    {
+      "id": "LIF-C06-N21",
+      "titre": "Solitude et santé mentale",
+      "definition": "① Anxiété sociale\n② Dépression\n③ Symptômes psychotiques\n④ Régulation émotionnelle plus faible\n⑤ Bien-être plus faible\n⑥ Idées et tentatives de suicide",
+      "idee_cle": "Repérer la solitude, c'est aussi repérer un risque suicidaire.",
+      "auteurs": [
+        "Lim et al. (2020)",
+        "Leigh-Hunt et al. (2017)"
+      ],
+      "sources": [
+        "Solitude dia 35",
+        "Podcast 42:59-45:25"
+      ],
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R18"
+      ],
+      "liens": [
+        "LIF-C06-N07",
+        "LIF-C06-N16",
+        "LIF-C06-N27"
+      ]
+    },
+    {
+      "id": "LIF-C06-N22",
+      "titre": "Solitude, cognition et cerveau",
+      "definition": "Déclin cognitif plus rapide, risque neurodégénératif plus élevé.\nCerveau : menace, attention, émotions, structure, connectivité, cortisol, génétique.",
+      "idee_cle": "L'influence va sans doute dans les deux sens.",
+      "auteurs": [
+        "Lim et al. (2020)"
+      ],
+      "sources": [
+        "Solitude dias 36-37",
+        "Podcast 45:25-48:54"
+      ],
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R16"
+      ],
+      "liens": [
+        "LIF-C06-N16",
+        "LIF-C06-N27"
+      ]
+    },
+    {
+      "id": "LIF-C06-N23",
+      "titre": "Communication numérique et solitude",
+      "definition": "Elle aide si elle crée ou garde des liens.\nElle nuit si elle remplace des rencontres possibles.",
+      "idee_cle": "Tout dépend de pourquoi et comment on l'utilise.",
+      "exemple": "La dame passionnée de jardinage : aidée par un groupe Facebook, puis exclue quand les autres se voient en vrai.",
+      "sources": [
+        "Solitude dia 39",
+        "Podcast 48:54-53:32"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "liens": [
+        "LIF-C06-N16",
+        "LIF-C06-N30"
+      ]
+    },
+    {
+      "id": "LIF-C06-N24",
+      "titre": "Solitude et lieu de travail",
+      "definition": "Moins de productivité, de satisfaction et de créativité.",
+      "idee_cle": "Ce facteur compte peu pour les personnes âgées.",
+      "sources": [
+        "Solitude dia 40",
+        "Podcast 53:32-53:57"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "liens": [
+        "LIF-C06-N16"
+      ]
+    },
+    {
+      "id": "LIF-C06-N25",
+      "titre": "Hypothèse du contrôle social",
+      "definition": "① Solitude\n② Comportements de santé à risque\n③ Morbidité et mortalité",
+      "idee_cle": "La personne seule prend moins soin de sa santé.",
+      "auteurs": [
+        "Cacioppo et al. (2014)"
+      ],
+      "pieges": [
+        "Ne pas confondre avec la prophétie auto-réalisatrice, qui passe par la perception des autres."
+      ],
+      "sources": [
+        "Solitude dia 43",
+        "Podcast 55:49-56:59"
+      ],
+      "refs": [
+        "LIF-C06-R17",
+        "LIF-C06-R20"
+      ],
+      "liens": [
+        "LIF-C06-N19",
+        "LIF-C06-N20",
+        "LIF-C06-N26",
+        "LIF-C06-N27"
+      ]
+    },
+    {
+      "id": "LIF-C06-N26",
+      "titre": "Expérience de Baumeister",
+      "definition": "Après un faux test annonçant un avenir seul, les étudiants boivent trois fois moins d'une boisson mauvaise au goût mais bonne pour la santé.",
+      "idee_cle": "S'imaginer seul fait moins prendre soin de soi.",
+      "auteurs": [
+        "Baumeister et al. (2005)"
+      ],
+      "sources": [
+        "Solitude dias 44-49",
+        "Podcast 56:59-61:06"
+      ],
+      "refs": [
+        "LIF-C06-R21"
+      ],
+      "liens": [
+        "LIF-C06-N25"
+      ]
+    },
+    {
+      "id": "LIF-C06-N27",
+      "titre": "Prophétie auto-réalisatrice",
+      "definition": "① Solitude\n② Hypervigilance aux menaces sociales\n③ Biais cognitif\n④ Comportement confirmatoire : retrait, froideur\n⑤ Interactions négatives, puis solitude renforcée\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "En s'attendant au rejet, la personne provoque en partie ce qu'elle craint.",
+      "auteurs": [
+        "Cacioppo et Hawkley (2009)"
+      ],
+      "sources": [
+        "Solitude dia 50",
+        "Podcast 61:06-64:13"
+      ],
+      "refs": [
+        "LIF-C06-R22"
+      ],
+      "liens": [
+        "LIF-C06-N21",
+        "LIF-C06-N22",
+        "LIF-C06-N25",
+        "LIF-C06-N29"
+      ]
+    },
+    {
+      "id": "LIF-C06-N28",
+      "titre": "Quatre niveaux d'intervention",
+      "definition": "① Individuel\n② Relationnel\n③ Communautaire\n④ Sociétal\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Les niveaux interagissent : on peut agir sur plusieurs à la fois.",
+      "auteurs": [
+        "Lim et al. (2020)"
+      ],
+      "sources": [
+        "Solitude dia 51",
+        "Podcast 64:13-65:40"
+      ],
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "liens": [
+        "LIF-C06-N29",
+        "LIF-C06-N32",
+        "LIF-C06-N35",
+        "LIF-C06-N36"
+      ]
+    },
+    {
+      "id": "LIF-C06-N29",
+      "titre": "Intervention individuelle",
+      "definition": "① Améliorer les compétences sociales : jeux de rôle\n② Changer la cognition sociale inadaptée : TCC",
+      "idee_cle": "« Je ne peux pas faire confiance aux gens » est une pensée, pas un fait.",
+      "auteurs": [
+        "Masi et al. (2011)"
+      ],
+      "sources": [
+        "Solitude dia 52",
+        "Podcast 65:40-69:50"
+      ],
+      "refs": [
+        "LIF-C06-R23"
+      ],
+      "liens": [
+        "LIF-C06-N27",
+        "LIF-C06-N28",
+        "LIF-C06-N30",
+        "LIF-C06-N31"
+      ]
+    },
+    {
+      "id": "LIF-C06-N30",
+      "titre": "Nouvelles technologies contre la solitude",
+      "definition": "Apprendre à les utiliser peut réduire la solitude, surtout pour renforcer un lien qui existe déjà.",
+      "idee_cle": "Elles ne remplacent pas le contact.",
+      "auteurs": [
+        "Choi et al. (2012)"
+      ],
+      "sources": [
+        "Solitude dia 53",
+        "Podcast 69:50-70:39"
+      ],
+      "refs": [
+        "LIF-C06-R24"
+      ],
+      "liens": [
+        "LIF-C06-N23",
+        "LIF-C06-N29"
+      ]
+    },
+    {
+      "id": "LIF-C06-N31",
+      "titre": "« Qui est-ce que je rassure ? »",
+      "definition": "Avant de rassurer ou de proposer une solution : est-ce pour la personne, ou pour calmer mon propre malaise ?",
+      "idee_cle": "D'abord une relation authentique, puis ses propres solutions.",
+      "pieges": [
+        "Rassurer trop vite peut faire entendre : « Tu exagères. »"
+      ],
+      "sources": [
+        "Solitude dia 54",
+        "Podcast 70:39-75:28"
+      ],
+      "liens": [
+        "LIF-C06-N29",
+        "LIF-C06-N36"
+      ]
+    },
+    {
+      "id": "LIF-C06-N32",
+      "titre": "Égalité, communauté, inclusion",
+      "definition": "① Égalité : personne n'est inférieur ou supérieur\n② Communauté : un projet commun, qu'on a aidé à construire\n③ Inclusion : ouvert à plusieurs groupes",
+      "idee_cle": "Mettre en contact n'aide que si la relation est positive.",
+      "auteurs": [
+        "Yates (2015)"
+      ],
+      "sources": [
+        "Solitude dia 55",
+        "Podcast 75:28-77:36"
+      ],
+      "refs": [
+        "LIF-C06-R25"
+      ],
+      "liens": [
+        "LIF-C06-N28",
+        "LIF-C06-N33",
+        "LIF-C06-N34"
+      ]
+    },
+    {
+      "id": "LIF-C06-N33",
+      "titre": "Programmes intergénérationnels",
+      "definition": "① Rencontres régulières et fréquentes\n② Participants utiles et compétents\n③ Aide dans les deux sens",
+      "idee_cle": "Bien faits, ils profitent aux deux générations.",
+      "auteurs": [
+        "Hatton-Yeo et Ohsako (2000)"
+      ],
+      "exemple": "Le jeune explique l'ordinateur, l'aîné aide pour un projet scolaire.",
+      "sources": [
+        "Solitude dia 56",
+        "Podcast 77:36-79:56"
+      ],
+      "refs": [
+        "LIF-C06-R26"
+      ],
+      "liens": [
+        "LIF-C06-N32"
+      ]
+    },
+    {
+      "id": "LIF-C06-N34",
+      "titre": "Groupes de parole sur la solitude",
+      "definition": "Des adultes parlent de la solitude, par exemple dans un quartier, avec un outil comme Isolitude.",
+      "idee_cle": "Des cartes et un guide facilitent la discussion.",
+      "sources": [
+        "Solitude dia 57",
+        "Podcast 79:56-81:02"
+      ],
+      "refs": [
+        "LIF-C06-R27"
+      ],
+      "liens": [
+        "LIF-C06-N32"
+      ]
+    },
+    {
+      "id": "LIF-C06-N35",
+      "titre": "Campagnes éducatives",
+      "definition": "Sensibiliser le public pour accroître et maintenir le réseau social.",
+      "idee_cle": "C'est l'action du niveau sociétal.",
+      "auteurs": [
+        "Lim et al. (2020)",
+        "Cohen-Mansfield et Perach (2015)"
+      ],
+      "sources": [
+        "Solitude dia 58",
+        "Podcast 81:02-81:55"
+      ],
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R28"
+      ],
+      "liens": [
+        "LIF-C06-N28",
+        "LIF-C06-N36"
+      ]
+    },
+    {
+      "id": "LIF-C06-N36",
+      "titre": "Individualiser l'intervention",
+      "definition": "① Bonne solution\n② Bonne personne\n③ Bon moment",
+      "idee_cle": "Rassembler les gens ne suffit pas : l'expérience émotionnelle compte aussi.",
+      "auteurs": [
+        "Fakoya et al. (2020)",
+        "Akhter-Khan et Au (2020)"
+      ],
+      "exemple": "Ne pas inscrire une personne à un groupe de rencontre juste après son veuvage.",
+      "sources": [
+        "Solitude dias 59-60",
+        "Podcast 81:55-84:40"
+      ],
+      "refs": [
+        "LIF-C06-R29",
+        "LIF-C06-R31"
+      ],
+      "liens": [
+        "LIF-C06-N28",
+        "LIF-C06-N31",
+        "LIF-C06-N35"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "LIF-C06-Q001",
+      "notion": "LIF-C06-N27",
+      "type": "qcm",
+      "enonce": "Dans la solitude des personnes âgées, que décrit la prophétie auto-réalisatrice ?",
+      "choix": [
+        "La personne seule fume et bouge peu, ce qui abîme sa santé et l'isole encore davantage",
+        "La personne seule perçoit plus de menaces et se met en retrait, ce qui renforce sa solitude",
+        "La personne seule repère mieux les menaces, ce qui l'aide à mieux choisir ses relations",
+        "La personne qui s'imagine bien entourée finit par l'être, car elle va plus vers les autres"
+      ],
+      "bonne": 1,
+      "explication": "La solitude augmente la perception de la menace et le retrait social : la personne provoque en partie ce qu'elle craint.\nLes comportements de santé relèvent de l'hypothèse du contrôle social.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 45 ; Solitude dia 50 ; podcast 61:06",
+      "refs": [
+        "LIF-C06-R22"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "LIF-C06-Q002",
+      "notion": "LIF-C06-N27",
+      "type": "flash",
+      "enonce": "Quelles sont les cinq étapes de la prophétie auto-réalisatrice ?",
+      "reponse": "① Solitude\n② Hypervigilance aux menaces sociales\n③ Biais cognitif\n④ Comportement confirmatoire\n⑤ Interactions sociales négatives",
+      "explication": "Le retrait et la froideur rendent les échanges négatifs : la solitude est renforcée, et le cercle repart.",
+      "difficulte": 3,
+      "source": "Solitude dia 50 ; podcast 61:06",
+      "refs": [
+        "LIF-C06-R22"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q003",
+      "notion": "LIF-C06-N02",
+      "type": "flash",
+      "enonce": "Comment distinguer solitude, isolement social et personne solitaire ?",
+      "reponse": "① Solitude : sentiment négatif et subjectif\n② Isolement social : situation objective, peu de contacts\n③ Solitaire : isolement choisi, sans souffrance",
+      "explication": "On peut être entouré et se sentir seul, ou avoir peu de contacts sans en souffrir.",
+      "difficulte": 1,
+      "source": "Solitude dia 3 ; podcast 3:32",
+      "refs": [
+        "LIF-C06-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q004",
+      "notion": "LIF-C06-N01",
+      "type": "flash",
+      "enonce": "Quelles sont les deux formes de solitude ?",
+      "reponse": "Relationnelle : manque perçu de contacts sociaux.\nÉmotionnelle : absence d'un compagnon spécifique, à qui se confier.",
+      "explication": "L'échelle de De Jong Gierveld permet de les distinguer.",
+      "difficulte": 1,
+      "source": "Solitude dia 3 ; podcast 4:14",
+      "refs": [
+        "LIF-C06-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q005",
+      "notion": "LIF-C06-N01",
+      "type": "qcm",
+      "enonce": "Georges voit des amis presque tous les jours. Depuis la mort de sa femme, il n'a plus personne à qui se confier, et il en souffre. De quoi s'agit-il ?",
+      "choix": [
+        "Un isolement social",
+        "Une solitude relationnelle",
+        "Une solitude émotionnelle",
+        "Une personnalité solitaire"
+      ],
+      "bonne": 2,
+      "explication": "Il ne manque pas de contacts : il lui manque une personne précise.\nL'isolement social suppose peu de contacts, et le solitaire choisit de s'éloigner.",
+      "difficulte": 2,
+      "source": "Solitude dia 3 ; podcast 4:34",
+      "refs": [
+        "LIF-C06-R03"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q006",
+      "notion": "LIF-C06-N09",
+      "type": "flash",
+      "enonce": "Selon la théorie de la sélectivité socio-émotionnelle, quels sont les deux rapports au temps, et de quoi dépendent-ils ?",
+      "reponse": "Préparer le futur : élargir son réseau, apprendre.\nSe focaliser sur le présent : petit réseau, informations positives.\nCela dépend du sentiment de finitude.",
+      "explication": "Le sentiment de finitude est l'impression subjective du temps qu'il me reste à vivre.\nIl augmente à partir de 60 ans.",
+      "difficulte": 2,
+      "source": "Solitude dias 14-16 ; podcast 23:06",
+      "refs": [
+        "LIF-C06-R10",
+        "LIF-C06-R11"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q007",
+      "notion": "LIF-C06-N09",
+      "type": "qcm",
+      "enonce": "Hélène, 72 ans, va bien. Elle refuse un nouveau club et préfère passer du temps avec ses deux amies de toujours. Comment la sélectivité socio-émotionnelle l'explique-t-elle ?",
+      "choix": [
+        "Elle se protège des menaces sociales, car elle s'attend à être rejetée",
+        "Elle a perdu l'envie de sortir, ce qui évoque une dépression débutante",
+        "Elle compense ses pertes physiques en réduisant ses déplacements",
+        "Elle se concentre sur le présent et sur les relations qui comptent",
+        "Elle prépare son avenir en évitant les dépenses qui sont inutiles"
+      ],
+      "bonne": 3,
+      "explication": "En mode « présent », on garde les personnes avec qui on se sait bien.\nCe petit réseau choisi n'est ni un symptôme, ni un isolement subi.",
+      "difficulte": 2,
+      "source": "Solitude dias 14-16 ; podcast 24:12",
+      "refs": [
+        "LIF-C06-R10",
+        "LIF-C06-R11"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q008",
+      "notion": "LIF-C06-N10",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le sentiment de finitude, et que change-t-il quand il augmente ?",
+      "reponse": "C'est l'impression subjective du temps qu'il me reste à vivre.\nPlus il est fort, plus on se focalise sur le présent et sur les informations positives.",
+      "explication": "Il est plus important à partir de 60 ans.\nC'est une impression : elle dépend du temps perçu, pas seulement de l'âge.",
+      "difficulte": 2,
+      "source": "Solitude dias 15-16 ; podcast 24:37-25:41",
+      "refs": [
+        "LIF-C06-R11"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q009",
+      "notion": "LIF-C06-N11",
+      "type": "flash",
+      "enonce": "Quelles sont les trois stratégies du modèle SOC (Baltes et Baltes, 1990) ?",
+      "reponse": "① Sélection : moins d'activités, celles qui comptent\n② Optimisation : y mettre plus de temps et d'efforts\n③ Compensation : pallier ses limites autrement",
+      "explication": "Exemple de Rubinstein : moins de morceaux, plus travaillés, des passages lents ralentis pour que les rapides paraissent plus rapides.",
+      "difficulte": 2,
+      "source": "Synthèse d'Amel Govaerts 2025-2026 p. 188",
+      "refs": [
+        "LIF-C06-R12"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q010",
+      "notion": "LIF-C06-N11",
+      "type": "qcm",
+      "enonce": "Une ancienne couturière voit moins bien. Elle installe une lampe-loupe pour continuer à coudre. Dans le modèle SOC, quelle stratégie utilise-t-elle ?",
+      "choix": [
+        "La sélection",
+        "L'optimisation",
+        "La compensation"
+      ],
+      "bonne": 2,
+      "explication": "Elle trouve un moyen de pallier une limite.\nLa sélection serait de garder seulement ses ouvrages préférés, l'optimisation de s'y exercer davantage.",
+      "difficulte": 2,
+      "source": "Synthèse d'Amel Govaerts 2025-2026 p. 188",
+      "refs": [
+        "LIF-C06-R12"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q011",
+      "notion": "LIF-C06-N08",
+      "type": "flash",
+      "enonce": "Quelle forme prend le lien entre l'âge et la solitude ?",
+      "reponse": "Une courbe en U : élevée chez les jeunes, plus basse ensuite, à nouveau élevée chez les plus âgés (« oldest old »).",
+      "explication": "Au Danemark, le creux se situe vers 65-74 ans et la remontée est nette à 85 ans et plus.\nLa dia 25 (Lim et al., 2020) place la remontée dès 65 ans : voir l'écart signalé en section 6.",
+      "difficulte": 1,
+      "source": "Solitude dias 12, 26 ; podcast 21:48",
+      "refs": [
+        "LIF-C06-R07"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q012",
+      "notion": "LIF-C06-N12",
+      "type": "qcm",
+      "enonce": "Pourquoi les 65-85 ans déclarent-ils moins de solitude que les jeunes ? Quelle explication n'est pas donnée au cours ?",
+      "choix": [
+        "Ils relativisent, car ils ont grandi dans l'ambiance de l'après-guerre",
+        "Ils ont peu l'habitude de parler de leurs sentiments",
+        "Ils se concentrent sur les relations qui comptent pour eux",
+        "Ils élargissent leur réseau social grâce au temps libre de la retraite"
+      ],
+      "bonne": 3,
+      "explication": "Au contraire, le réseau devient plus petit, mais mieux choisi.\nLe cours donne deux explications : la sélectivité socio-émotionnelle et l'effet de cohorte.",
+      "difficulte": 3,
+      "source": "Solitude dias 13-17 ; podcast 23:06-27:35",
+      "refs": [
+        "LIF-C06-R08",
+        "LIF-C06-R11"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q013",
+      "notion": "LIF-C06-N13",
+      "type": "flash",
+      "enonce": "Pourquoi la solitude augmente-t-elle chez les plus âgés (« oldest old ») ?",
+      "reponse": "Les pertes sociales et les limitations physiques deviennent trop lourdes : la personne n'arrive plus à compenser pour combler ses besoins sociaux.",
+      "explication": "Exemple : une perte d'audition empêche de suivre la conversation de ses petits-enfants.",
+      "difficulte": 2,
+      "source": "Solitude dia 18 ; podcast 27:35",
+      "refs": [
+        "LIF-C06-R08"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q014",
+      "notion": "LIF-C06-N15",
+      "type": "flash",
+      "enonce": "Quelles sont les deux échelles de solitude du cours, et laquelle distingue solitude émotionnelle et relationnelle ?",
+      "reponse": "UCLA (20 ou 3 items).\nDe Jong Gierveld (11 ou 6 items) : c'est elle qui distingue les deux formes.",
+      "explication": "L'UCLA pose des questions, la De Jong Gierveld propose des affirmations.",
+      "difficulte": 2,
+      "source": "Solitude dias 20-21 ; podcast 30:18",
+      "refs": [
+        "LIF-C06-R14"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q015",
+      "notion": "LIF-C06-N14",
+      "type": "qcm",
+      "enonce": "Avec la question « Vous sentez-vous seul ? », les femmes paraissent bien plus seules que les hommes. Quelle prudence s'impose, selon le cours ?",
+      "choix": [
+        "L'écart vient en partie de la mesure : avec une échelle indirecte, il est plus petit",
+        "L'écart vient de la mesure seule : avec une échelle indirecte, il s'inverse toujours",
+        "L'écart est sous-estimé : avec une échelle indirecte, il est beaucoup plus grand"
+      ],
+      "bonne": 0,
+      "explication": "Les hommes répondent moins souvent oui à une question directe.\nAvec une mesure indirecte, l'écart diminue, mais les femmes restent plus à risque.",
+      "difficulte": 2,
+      "source": "Solitude dia 27 ; podcast 29:44, 34:41",
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q016",
+      "notion": "LIF-C06-N16",
+      "type": "flash",
+      "enonce": "Quels sont les trois groupes de corrélats de la solitude (Lim et al., 2020) ?",
+      "reponse": "① Facteurs démographiques\n② Facteurs de santé\n③ Facteurs socio-environnementaux",
+      "explication": "Santé : physique, comportements à risque, mentale, cognitive, cerveau et biologie.\nSocio-environnemental : communication numérique, lieu de travail.",
+      "difficulte": 1,
+      "source": "Solitude dias 23, 41 ; podcast 33:26",
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q017",
+      "notion": "LIF-C06-N16",
+      "type": "qcm",
+      "enonce": "Pourquoi le cours parle-t-il de « corrélats » de la solitude, et non de causes ?",
+      "choix": [
+        "Ils apparaissent tous après la solitude : ce sont ses conséquences sur la santé",
+        "Ils sont liés à la solitude, comme cause ou conséquence : souvent, on ne sait pas",
+        "Ils précèdent tous la solitude, mais aucun ne suffit seul à la faire apparaître",
+        "Ils sont liés à la solitude chez les jeunes, mais pas chez les personnes âgées"
+      ],
+      "bonne": 1,
+      "explication": "Exemple : la solitude augmente la peur du contact, et cette peur isole. Le lien va dans les deux sens.\nUn corrélat est donc associé à la solitude, sans qu'on puisse dire qu'il la provoque.",
+      "difficulte": 2,
+      "source": "Solitude dias 23, 35 ; podcast 33:02, 43:18",
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q018",
+      "notion": "LIF-C06-N17",
+      "type": "flash",
+      "enonce": "Quels sont les six facteurs démographiques associés à la solitude ?",
+      "reponse": "① Âge\n② Genre\n③ Statut marital\n④ Mode de vie\n⑤ Statut socio-économique\n⑥ Statut migratoire",
+      "explication": "Plus de solitude si l'on est jeune ou très âgé, femme, non marié, seul à domicile, avec moins d'argent, ou migrant.",
+      "difficulte": 3,
+      "source": "Solitude dias 25-31 ; podcast 38:41",
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q019",
+      "notion": "LIF-C06-N17",
+      "type": "qcm",
+      "enonce": "Laquelle de ces situations est associée à plus de solitude, selon le cours ?",
+      "choix": [
+        "Être une femme",
+        "Ne pas être marié",
+        "Vivre seul à son domicile",
+        "Avoir peu d'argent",
+        "Avoir migré",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 5,
+      "fin_fixe": 2,
+      "explication": "Les cinq figurent parmi les facteurs démographiques.\nLes veufs sont les plus touchés, puis les divorcés et les célibataires.\nPour l'argent, le cours signale peu de preuves.",
+      "difficulte": 1,
+      "source": "Solitude dias 27-31 ; podcast 34:41-38:41",
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q020",
+      "notion": "LIF-C06-N21",
+      "type": "flash",
+      "enonce": "Quels sont les six liens entre solitude et santé mentale cités au cours ?",
+      "reponse": "① Anxiété sociale\n② Dépression\n③ Symptômes psychotiques\n④ Régulation émotionnelle plus faible\n⑤ Bien-être plus faible\n⑥ Idées et tentatives de suicide",
+      "explication": "Les symptômes psychotiques comprennent la paranoïa.\nLe risque suicidaire est une raison de plus de repérer les personnes seules.",
+      "difficulte": 3,
+      "source": "Solitude dia 35 ; podcast 42:59-45:25",
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R18"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q021",
+      "notion": "LIF-C06-N19",
+      "type": "qcm",
+      "enonce": "Solitude et santé : quelle affirmation est fausse, selon le cours ?",
+      "choix": [
+        "Le sommeil est de moins bonne qualité",
+        "Le déclin cognitif semble plus rapide",
+        "Les régions du cerveau qui détectent la menace sont plus actives",
+        "La hausse de la mortalité est la plus forte chez les plus âgés",
+        "Le taux de cortisol est plus élevé"
+      ],
+      "bonne": 3,
+      "explication": "C'est l'inverse : l'effet sur la mortalité est plus fort à l'âge moyen et diminue avec l'avancée en âge.\nLes quatre autres figurent parmi les corrélats de santé du cours.",
+      "difficulte": 3,
+      "source": "Solitude dias 33, 36-37 ; podcast 39:22-48:54",
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R15"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q022",
+      "notion": "LIF-C06-N18",
+      "type": "qcm",
+      "enonce": "Où rapporte-t-on le plus de solitude chez les personnes âgées, et pourquoi ?",
+      "choix": [
+        "À domicile, quand on vit seul, car les contacts y sont les plus rares",
+        "En maison de repos, car les contacts y manquent souvent de qualité",
+        "À domicile, quand on vit en couple, car on voit moins ses amis",
+        "En maison de repos, car on y rencontre très peu de monde"
+      ],
+      "bonne": 1,
+      "explication": "On y est entouré, mais souvent sans lien de qualité.\nVivre seul chez soi augmente la solitude par rapport à vivre à plusieurs, mais moins que la maison de repos.",
+      "difficulte": 2,
+      "source": "Podcast 35:52-37:34",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q023",
+      "notion": "LIF-C06-N25",
+      "type": "flash",
+      "enonce": "Selon l'hypothèse du contrôle social présentée au cours, comment la solitude augmente-t-elle la mortalité ?",
+      "reponse": "Solitude → comportements de santé à risque (tabac, alcool, inactivité) → plus de maladies et de décès.",
+      "explication": "D'où vient le nom (complément) : nos proches nous « contrôlent » un peu, par exemple « arrête de fumer ». Sans eux, on se néglige plus facilement.\nÀ comportements égaux, les personnes seules meurent quand même plus tôt (Luo et al., 2012) : l'hypothèse n'explique pas tout.\nÀ ne pas confondre avec la prophétie auto-réalisatrice, qui passe par la perception des autres.",
+      "difficulte": 2,
+      "source": "Solitude dia 43 ; podcast 56:13",
+      "refs": [
+        "LIF-C06-R20"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q024",
+      "notion": "LIF-C06-N26",
+      "type": "qcm",
+      "enonce": "Dans l'expérience de Baumeister et al. (2005), que font les étudiants à qui on annonce un avenir solitaire ?",
+      "choix": [
+        "Ils boivent beaucoup moins de la boisson saine que les deux autres groupes",
+        "Ils boivent autant que le groupe malchance, et moins que le groupe connexions",
+        "Ils boivent plus de la boisson saine que les autres, pour garder leurs amis",
+        "Ils boivent autant que les autres, mais ils refusent la pièce qui est promise"
+      ],
+      "bonne": 0,
+      "explication": "Ils boivent 2,31 en moyenne, contre 7,91 (connexions sociales) et 7,5 (malchance).\nLe groupe malchance sert de contrôle : une mauvaise nouvelle seule n'a pas cet effet.",
+      "difficulte": 2,
+      "source": "Solitude dias 44-49 ; podcast 57:14",
+      "refs": [
+        "LIF-C06-R21"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q025",
+      "notion": "LIF-C06-N28",
+      "type": "flash",
+      "enonce": "Quels sont les quatre niveaux d'intervention contre la solitude ?",
+      "reponse": "① Individuel\n② Relationnel\n③ Communautaire\n④ Sociétal",
+      "explication": "Les niveaux interagissent : on peut agir sur plusieurs à la fois.",
+      "difficulte": 1,
+      "source": "Solitude dia 51 ; podcast 65:02",
+      "refs": [
+        "LIF-C06-R09"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q026",
+      "notion": "LIF-C06-N29",
+      "type": "flash",
+      "enonce": "Quelles sont les deux stratégies d'intervention au niveau individuel ? (avec un exemple)",
+      "reponse": "Améliorer les compétences sociales : jeux de rôle.\nChanger la cognition sociale inadaptée : traiter ses pensées comme des hypothèses (TCC).",
+      "explication": "« Je ne peux pas faire confiance aux gens » est une pensée, pas un fait.",
+      "difficulte": 2,
+      "source": "Solitude dia 52 ; podcast 66:30",
+      "refs": [
+        "LIF-C06-R23"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q027",
+      "notion": "LIF-C06-N29",
+      "type": "qcm",
+      "enonce": "Paul, 78 ans, pense : « Personne n'a envie de me parler. » Sa psychologue l'aide à traiter cette pensée comme une hypothèse, et à la vérifier. De quelle intervention s'agit-il ?",
+      "choix": [
+        "Niveau individuel : améliorer les compétences sociales",
+        "Niveau individuel : changer la cognition sociale inadaptée",
+        "Niveau individuel : accepter le sentiment de solitude (ACT)",
+        "Niveau relationnel : mettre en contact avec d'autres personnes",
+        "Niveau sociétal : sensibiliser le public à la solitude"
+      ],
+      "bonne": 1,
+      "explication": "On remet la pensée en question : c'est la TCC.\nL'ACT prend de la distance avec la pensée sans la discuter, et accepte le sentiment de solitude.",
+      "difficulte": 2,
+      "source": "Solitude dias 51-52, 55, 58 ; podcast 66:30-69:50",
+      "refs": [
+        "LIF-C06-R09",
+        "LIF-C06-R23"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q028",
+      "notion": "LIF-C06-N31",
+      "type": "qcm",
+      "enonce": "Une résidente dit se sentir très seule. Le psychologue a envie de répondre : « Mais vos enfants viennent souvent ! » Pourquoi le cours invite-t-il à la prudence ?",
+      "choix": [
+        "Il risque de créer une dépendance de la résidente envers ses enfants",
+        "Il devrait d'abord lui proposer une activité, plus efficace que la parole",
+        "Il ne doit jamais rassurer une personne âgée qui exprime sa souffrance",
+        "Il risque de minimiser sa détresse, et peut-être de se rassurer lui-même"
+      ],
+      "bonne": 3,
+      "explication": "La personne peut entendre qu'elle exagère.\nLa question clé est : « Qui est-ce que je rassure ? »\nRassurer reste utile si la relation est authentique et la souffrance comprise.",
+      "difficulte": 2,
+      "source": "Solitude dia 54 ; podcast 72:43-75:28",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q029",
+      "notion": "LIF-C06-N32",
+      "type": "flash",
+      "enonce": "Quels sont les trois principes d'une intervention relationnelle ou communautaire ?",
+      "reponse": "① Égalité : personne n'est inférieur ou supérieur\n② Communauté : un projet commun\n③ Inclusion : ouvert à plusieurs groupes",
+      "explication": "Mettre en contact n'aide que si la relation est positive.",
+      "difficulte": 2,
+      "source": "Solitude dia 55 ; podcast 76:33",
+      "refs": [
+        "LIF-C06-R25"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q030",
+      "notion": "LIF-C06-N33",
+      "type": "qcm",
+      "enonce": "Que faut-il pour qu'un programme intergénérationnel aide vraiment, selon le cours ?",
+      "choix": [
+        "Une grande rencontre par an, bien préparée",
+        "Des jeunes qui aident et des aînés qui reçoivent",
+        "Un groupe réservé aux aînés sans trouble cognitif",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 3,
+      "fin_fixe": 1,
+      "explication": "Il faut des rencontres régulières et fréquentes, une aide dans les deux sens et un groupe ouvert.\nMême les personnes avec une maladie neurodégénérative peuvent en bénéficier.",
+      "difficulte": 3,
+      "source": "Solitude dia 56 ; podcast 77:11-79:31",
+      "refs": [
+        "LIF-C06-R26"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q031",
+      "notion": "LIF-C06-N36",
+      "type": "flash",
+      "enonce": "Pour individualiser une intervention contre la solitude, quels sont les trois « bons » à réunir ?",
+      "reponse": "① La bonne solution\n② Pour la bonne personne\n③ Au bon moment",
+      "explication": "Exemple : on n'inscrit pas une personne à un groupe de rencontre juste après son veuvage.\nOn tient compte du contexte, de la population et du degré de solitude.\nRassembler les gens ne suffit pas : l'expérience émotionnelle compte aussi.",
+      "difficulte": 1,
+      "source": "Solitude dias 59-60 ; podcast 81:55-84:40",
+      "refs": [
+        "LIF-C06-R29",
+        "LIF-C06-R31"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C06-Q032",
+      "notion": "LIF-C06-N02",
+      "type": "ouverte",
+      "enonce": "Différenciez la solitude de l'isolement social. Quelles sont les implications cliniques ?",
+      "reponse_modele": "① La solitude.\nC'est un sentiment négatif et subjectif.\nElle est relationnelle (manque perçu de contacts) ou émotionnelle (absence d'un compagnon spécifique).\n\n② L'isolement social.\nC'est une situation objective : la personne a peu de contacts.\nS'il est volontaire, on parle d'une personne solitaire, qui n'en souffre pas.\n\n③ Les deux ne vont pas toujours ensemble.\nUne personne peut avoir peu de visites sans se sentir seule.\nUne autre peut être entourée et souffrir de solitude, par exemple en maison de repos, faute de liens de qualité.\n\n④ Implications pour l'évaluation.\nOn ne déduit pas la solitude du nombre de contacts : on interroge la personne.\nOn utilise la question directe, l'UCLA ou l'échelle de De Jong Gierveld, qui distingue les deux formes.\n\n⑤ Implications pour l'intervention.\nContre l'isolement, on crée des contacts : quartier, visites, programmes intergénérationnels.\nContre la solitude, rassembler ne suffit pas.\nOn comprend d'abord l'expérience de la personne, puis on travaille ses compétences sociales et ses pensées.\nOn cherche la bonne solution, pour la bonne personne, au bon moment.",
+      "criteres": [
+        {
+          "texte": "Définit la solitude comme un sentiment négatif et subjectif, avec ses deux formes",
+          "points": 3
+        },
+        {
+          "texte": "Définit l'isolement social comme une situation objective, et le solitaire comme un choix",
+          "points": 2
+        },
+        {
+          "texte": "Montre que l'un peut exister sans l'autre, avec un exemple",
+          "points": 1
+        },
+        {
+          "texte": "Évaluation : interroger le ressenti, avec une question ou une échelle",
+          "points": 2
+        },
+        {
+          "texte": "Intervention : créer des contacts ne suffit pas, il faut travailler l'expérience de la personne et individualiser",
+          "points": 2
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "La distinction subjectif / objectif donne la structure.\nLes implications suivent : on n'évalue pas et on n'intervient pas de la même façon.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, question ouverte ; Solitude dias 3, 19-22, 52-60",
+      "refs": [
+        "LIF-C06-R03"
+      ],
+      "origine": "examen"
+    },
+    {
+      "id": "LIF-C06-Q033",
+      "notion": "LIF-C06-N09",
+      "type": "ouverte",
+      "enonce": "À partir de notions comme les zones bleues, le modèle SOC ou la sélectivité socio-émotionnelle, donnez trois points de vigilance, ou questions centrales à poser, face à une personne âgée anxieuse et/ou déprimée.",
+      "reponse_modele": "① Les liens.\nSelon la sélectivité socio-émotionnelle, on garde avec l'âge un petit réseau de personnes qui comptent.\nDans les zones bleues, la famille et la communauté soutiennent.\nQuestions : « Qui compte pour vous ? Vous sentez-vous seul ? »\nVigilance : un petit réseau choisi est normal, un retrait subi alerte.\n\n② Le sens et le temps qui reste.\nLe sentiment de finitude recentre sur le présent et sur ce qui est positif.\nDans les zones bleues, on garde un but dans la vie.\nQuestions : « Qu'est-ce qui vous donne envie de vous lever ? Comment voyez-vous l'avenir ? »\nVigilance : une perte d'envie ou une peur envahissante de l'avenir ne s'expliquent pas par l'âge.\n\n③ L'adaptation aux pertes.\nLe modèle SOC décrit trois stratégies : sélection, optimisation, compensation.\nQuestions : « Qu'avez-vous arrêté ? Qu'avez-vous gardé ? Comment vous adaptez-vous ? »\nVigilance : garder moins d'activités et les soigner est une adaptation.\nTout abandonner, par perte d'envie ou par peur, est un signe d'alerte.",
+      "criteres": [
+        {
+          "texte": "Utilise la sélectivité : petit réseau choisi, rapport au temps, sentiment de finitude",
+          "points": 3
+        },
+        {
+          "texte": "Utilise le modèle SOC : sélection, optimisation, compensation",
+          "points": 3
+        },
+        {
+          "texte": "Formule trois points de vigilance ou questions claires à poser",
+          "points": 2
+        },
+        {
+          "texte": "Distingue l'adaptation normale (choix) du signe d'alerte (retrait subi, perte d'envie, peur)",
+          "points": 2
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "L'examen ne donne pas de corrigé : cette réponse est construite à partir du cours.\nLes zones bleues sont dans le chapitre LIF-C03 (section 8).",
+      "difficulte": 3,
+      "source": "Examen de janvier 2024, question 7 ; Solitude dias 13-16 ; synthèse d'Amel Govaerts p. 188",
+      "refs": [
+        "LIF-C06-R11",
+        "LIF-C06-R12"
+      ],
+      "origine": "examen"
+    }
+  ]
+}
