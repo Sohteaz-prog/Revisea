@@ -1,0 +1,1703 @@
+{
+  "format": 1,
+  "approche": "PTR",
+  "chapitre": "PTR-C02",
+  "ordre": 2,
+  "titre": "Définitions et diagnostic du trauma",
+  "mise_a_jour": "2026-12-26",
+  "dernier_id": {
+    "notion": 40,
+    "question": 34,
+    "reference": 16
+  },
+  "cours": [
+    {
+      "titre": "1. Psychotraumatologie : objet et questions",
+      "texte": "La **psychotraumatologie** étudie les psychotraumatismes : les processus et les facteurs qui **précèdent**, **accompagnent** ou **suivent** un traumatisme psychologique.\n\n#### Les questions qu'elle pose\n\n- **Le trauma** : quelles propriétés particulières ? Intensité, caractère unique, répétition ?\n- **Le lien** : quelle relation entre la nature et l'intensité de l'événement, et les troubles ?\n- **L'origine** : un phénomène naturel, une négligence humaine et un acte intentionnel ont-ils les mêmes répercussions ?\n- **La personne** : quels facteurs de vulnérabilité et de protection ? Sont-ils individuels ou situationnels ?\n- **Les mécanismes** : comment les troubles s'installent-ils, se fixent-ils et se résolvent-ils, sur le plan biopsychologique ?\n- **Les soins** : quels traitements, quels modèles théoriques, quelle efficacité ?\n\n**Trois sigles, un seul trouble** : PTSD (anglais), ESPT (état de stress post-traumatique) et TSPT (trouble de stress post-traumatique).",
+      "notions": [
+        "PTR-C02-N01"
+      ],
+      "sources": [
+        "Diagnostic dias 1-3"
+      ]
+    },
+    {
+      "titre": "2. Fréquence, puis évolution après le trauma",
+      "texte": "#### Fréquence\n\n- Près de **90 %** de la population vivra au moins un événement traumatisant (Brillon, 2004 ; Breslau et al., 1998).\n- **9,2 %** des personnes exposées présenteront un TSPT à un moment de leur vie (Breslau et al., 1998).\n- **40 %** des personnes ayant connu un état de stress aigu développeront un état de stress post-traumatique.\n- Les femmes ont presque le **double** de risques.\n\n> **Hors examen (réponse de la titulaire)** : ces taux sont des indications, pour estimer l'ampleur du problème. Ils varient selon la méthode et l'événement étudié.\n\n#### Évolution\n\n1. Face au traumatisme, l'organisme **s'adapte**. L'**hypervigilance** et la **suractivation physiologique** servent à réagir et à prévenir un autre danger.\n2. Le risque de développer un état de stress post-traumatique est **subjectif**. Il peut être lié à la **sensibilité** et à l'**histoire** de la personne.\n\n**Ce qu'il faut en retenir** : beaucoup de personnes vivent un événement traumatisant, peu développent un PTSD.",
+      "notions": [
+        "PTR-C02-N05"
+      ],
+      "sources": [
+        "Diagnostic dias 4-5"
+      ],
+      "refs": [
+        "PTR-C02-R01"
+      ]
+    },
+    {
+      "titre": "3. CIM et DSM : comment le trauma y entre",
+      "texte": "#### CIM (ou ICD), la classification de l'OMS\n\n| Version | Ce qu'elle dit |\n|---|---|\n| **CIM-6** (1948) | réactions psychologiques au traumatisme |\n| **CIM-9** | « réaction aiguë au stress » : réponse d'un individu **sain** à un événement stressant, voire traumatisant |\n| **CIM-10** (1992) | **ESPT**, réaction à un facteur de stress important et troubles de l'adaptation |\n\nLa CIM-10 contient **trois concepts** :\n\n1. la réaction **aiguë** à un facteur de stress ;\n2. l'**état de stress post-traumatique** ;\n3. la **modification durable de la personnalité**.\n\nLe cours en tire une équation : **névrose traumatique = ESPT + modification durable de la personnalité**.\n\n#### DSM, la classification américaine\n\n- **DSM-I** : trouble anxieux.\n- **DSM-II** : supprimé.\n- **DSM-III** : trouble anxieux résultant de l'exposition à un événement stressant.\n\n> **Écart avec la source (Crocq et Crocq, 2000)** : le DSM-I parlait de « réaction majeure au stress » (*gross stress reaction*), et non d'un trouble anxieux. La suppression dans le DSM-II est confirmée.\n\n#### DSM-IV (1994) et CIM-10 : ce qu'on leur reproche\n\n- La définition est **descriptive et a-théorique**.\n- Elle ne couvre pas **tous les champs** de l'observation clinique.\n- La démarche est **diagnostique**, pas **étiologique** : elle nomme, sans expliquer la cause.",
+      "notions": [
+        "PTR-C02-N12",
+        "PTR-C02-N15"
+      ],
+      "sources": [
+        "Diagnostic dias 6-9"
+      ],
+      "refs": [
+        "PTR-C02-R02"
+      ]
+    },
+    {
+      "titre": "4. Événement et traumatisme : à ne pas confondre",
+      "texte": "**Traumatisme** : ensemble de troubles provoqués par un **agent extérieur**. Au départ, le mot désigne une lésion locale.\n\n**Événement** : agent **possible**, responsable d'un trauma.\n\n**Événement ≠ traumatisme.** Il n'y a pas de lien obligé ni inflexible entre les deux. C'est la raison des **expertises** en matière de dommages. Une convention **informelle** relie pourtant le trauma à la gravité, à la violence et à l'intensité.\n\n#### La définition de l'événement a changé\n\n| D'abord : la guerre | Ensuite : la vie civile |\n|---|---|\n| Événement **brutal** | **Menace** contre la vie ou l'intégrité physique |\n| **Hors de l'expérience habituelle** | Sentiment d'**horreur**, d'**effroi**, d'**impuissance** |\n| Provoque une détresse intense | |\n| **Confronte à la mort** | Mort pas nécessairement présente, mais **implicite** (viol) |\n\n#### Exemples\n\n- **Catastrophes collectives**.\n- **Agressions individuelles** : agression, viol, agression sexuelle avec ou sans menace de mort, violence conjugale, prise d'otage…\n- **Accidents de la route** et **du travail**.\n- **Maltraitance** d'enfants ou de personnes invalides : coups, privation de nourriture, insultes, humiliations…\n- **Harcèlement** moral ou sexuel.\n\n**Attention** : un événement stressant n'entraîne **pas automatiquement** un PTSD. Exemples : mariage, divorce, deuil.",
+      "notions": [
+        "PTR-C02-N02",
+        "PTR-C02-N03"
+      ],
+      "sources": [
+        "Diagnostic dias 10-12"
+      ]
+    },
+    {
+      "titre": "5. Une définition plus large, une personne vulnérable",
+      "texte": "La définition du DSM-5 est critiquée : elle serait **trop restreinte**.\n\n#### Définition élargie (Briere et Scott, 2014 ; Nirit et Alpert, 2012)\n\nUn événement est traumatique s'il :\n\n1. est vécu comme **bouleversant** : il dépasse ou submerge les **capacités développementales** de la personne à composer avec cette expérience ;\n2. porte atteinte à l'**intégrité physique ou psychologique** ;\n3. produit des **symptômes psychologiques qui perdurent** dans le temps.\n\n**La différence** : le critère n'est plus seulement la mort ou la blessure. C'est aussi le **vécu**.\n\n#### De quoi dépend la vulnérabilité au stress ? (Lyons-Ruth et al., 1999)\n\n- des caractéristiques de l'**événement** ;\n- des **ressources de la personne** : sensibilité, capacités ;\n- de son **environnement**.",
+      "notions": [
+        "PTR-C02-N04",
+        "PTR-C02-N05"
+      ],
+      "sources": [
+        "Diagnostic dias 13-14"
+      ],
+      "refs": [
+        "PTR-C02-R03",
+        "PTR-C02-R04"
+      ]
+    },
+    {
+      "titre": "6. Premières réactions au stress",
+      "texte": "Une situation inhabituelle ou menaçante a un impact sur **quatre plans** : somatique, émotionnel, cognitif et comportemental.\n\nCe sont des **réactions normales à une situation anormale**. Elles sont immédiates et post-immédiates, et durent de **quelques jours à un mois au plus**. Leur nature, leur intensité, leur durée et leur évolution varient.\n\n**Péritraumatique** : ce qui se passe au moment de l'événement et dans les **24 à 72 heures** qui suivent (notes d'une étudiante).\n\n#### Des réponses transitoires d'alerte et de mobilisation\n\n- **Deux sens opposés** : inhibition, voire sédation, **ou** agitation, panique, états confusionnels, réactions délirantes.\n- **Vécu** : angoisse, détresse, abandon, culpabilité, insécurité, désespoir.\n- **Doute** sur la réalité de l'événement.\n- **Dissociation**.\n- **Colère** : sentiment d'injustice, revendication, agressivité.\n- **Fixation** sur l'événement.\n- **Troubles** de l'attention, de la concentration, de la mémoire et du sommeil.\n- **Perturbation** de l'appétit, de la libido, de l'élan vital, des sentiments et des relations.",
+      "notions": [
+        "PTR-C02-N06"
+      ],
+      "sources": [
+        "Diagnostic dias 15-17",
+        "Notes d'une étudiante, p. 11 et 40"
+      ]
+    },
+    {
+      "titre": "7. Aigu ou chronique : la limite d'un mois",
+      "texte": "| Traumatisme aigu | Traumatisme chronique (plus d'un mois) |\n|---|---|\n| **Réaction aiguë à un facteur de stress** (CIM-10) ou **état de stress aigu** (DSM-IV) | **Psychopathologie post-traumatique** |\n| Peut disparaître **spontanément**, avec la suppression de l'agent stressant et/ou dans les jours qui suivent | PTSD, névrose traumatique, troubles anxieux, dépression, modification de la personnalité, addiction (alcoolisme, toxicomanie…) |\n\n#### Après un mois, que regarder ?\n\n- Les symptômes **diminuent** : évolution normale.\n- Les symptômes **stagnent ou augmentent** : on parle de PTSD.\n\nCe repère vient des notes d'une étudiante.\n\n**Ce qu'il faut en retenir** : le chronique ne se réduit pas au PTSD.",
+      "notions": [
+        "PTR-C02-N07"
+      ],
+      "sources": [
+        "Diagnostic dia 18",
+        "Notes d'une étudiante, p. 11"
+      ]
+    },
+    {
+      "titre": "8. Réaction aiguë à un facteur de stress (CIM-10)",
+      "texte": "#### Ses caractéristiques\n\n- Trouble **transitoire**, sans aucun autre trouble mental manifeste.\n- Survenue et gravité dépendent de la **vulnérabilité** du sujet.\n- Disparaît en **quelques heures ou quelques jours**.\n- Si les symptômes persistent, le **diagnostic change**.\n\n#### Ses symptômes : mixtes et variables\n\n- **Hébétude** : champ de la conscience et de l'attention rétréci, désorientation.\n- **Retrait** vis-à-vis de l'environnement, pouvant aller jusqu'à la **stupeur dissociative**, **ou agitation** avec hyperactivité (fuite ou fugue).\n- **Symptômes neurovégétatifs** d'une attaque de panique : tachycardie, transpiration, bouffées de chaleur.\n- **Amnésie** partielle ou complète de l'épisode, possible.",
+      "notions": [
+        "PTR-C02-N08"
+      ],
+      "sources": [
+        "Diagnostic dias 19-20"
+      ]
+    },
+    {
+      "titre": "9. État de stress aigu selon le DSM-5",
+      "texte": "#### Les cinq critères\n\n- **A.** Événement traumatique : **quatre formes** d'exposition.\n- **B.** Au moins **9 symptômes sur 14**, dans cinq catégories.\n- **C.** Durée : **de 3 jours à 1 mois**.\n- **D.** Détresse cliniquement significative, ou altération du fonctionnement social, professionnel ou autre.\n- **E.** Pas d'autres facteurs explicatifs.\n\n#### Critère A : l'exposition\n\nL'exposition concerne la **mort** effective ou la menace de mort, une **blessure grave** ou des **violences sexuelles**. Elle prend quatre formes :\n\n1. exposition **directe** ;\n2. **témoin** direct ;\n3. **apprendre** qu'un événement a touché un **proche** ;\n4. exposition **répétée ou extrême** à des caractéristiques aversives de l'événement.\n\n> **Complément (National Center for PTSD)** : la quatrième forme concerne surtout les professionnels, comme les premiers intervenants et les soignants d'urgence.\n\n#### Critère B : les 14 symptômes\n\n**Symptômes envahissants (4)**\n\n- Souvenirs répétitifs et envahissants. Chez l'enfant de plus de 6 ans : jeux répétitifs.\n- Rêves répétitifs, cauchemars en lien avec l'événement.\n- Réactions dissociatives, flashbacks.\n- Détresse psychique face à des indices internes ou externes qui rappellent l'événement.\n\n**Humeur négative (1)**\n\n- Incapacité persistante à éprouver des **émotions positives**.\n\n**Symptômes dissociatifs (2)**\n\n- Altération de la perception de la **réalité** ou de **soi-même**.\n- Incapacité de se rappeler un aspect important de l'événement : **amnésie dissociative**.\n\n**Symptômes d'évitement (2)**\n\n- Efforts pour éviter les souvenirs, pensées ou sentiments liés à l'événement, qui provoquent de la détresse.\n- Efforts pour éviter les rappels externes.\n\n**Symptômes d'éveil (5)**\n\n- Sommeil perturbé.\n- Irritabilité, accès de colère.\n- Hypervigilance.\n- Difficultés de concentration.\n- Réaction de sursaut exagérée.",
+      "notions": [
+        "PTR-C02-N09",
+        "PTR-C02-N16"
+      ],
+      "sources": [
+        "Diagnostic dias 22-27"
+      ],
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "titre": "10. État de stress aigu : ce qui vient du DSM-IV",
+      "texte": "#### Les huit critères du DSM-IV\n\n- **A.** Événement traumatique, avec **deux éléments**. Une **menace** : mort, blessure grave, menace de mort ou d'atteinte à l'intégrité physique, pour soi ou pour autrui. Et une **réaction** : peur intense, sentiment d'**impuissance** ou d'**horreur**.\n- **B.** Au moins **3 symptômes dissociatifs** : torpeur, détachement ou absence de réactivité émotionnelle ; conscience réduite de l'environnement ; déréalisation ; dépersonnalisation ; amnésie dissociative.\n- **C.** **Reviviscence** : événement constamment revécu (images, pensées, rêves, flash-back), sentiment de revivre l'expérience, souffrance face aux rappels.\n- **D.** **Évitement** persistant des stimuli qui éveillent la mémoire du traumatisme : pensées, sentiments, conversations, activités, endroits, gens…\n- **E.** **Symptômes anxieux** persistants ou activité neurovégétative : sommeil difficile, irritabilité, concentration difficile, hypervigilance, sursaut exagéré, agitation motrice.\n- **F.** Détresse significative ou **altération du fonctionnement** social, professionnel ou autre, ou de la capacité à mener à bien certaines obligations.\n- **G.** Durée : **de 2 jours à 4 semaines**, dans les 4 semaines qui suivent l'événement.\n- **H.** Pas d'autres facteurs explicatifs.\n\n#### Ce qui change\n\n| DSM-IV | DSM-5 |\n|---|---|\n| Événement : menace **et** peur, impuissance ou horreur | Événement : **quatre formes** d'exposition |\n| 3 symptômes **dissociatifs** obligatoires | **9 symptômes sur 14**, sans catégorie obligatoire |\n| De 2 jours à 4 semaines | De 3 jours à 1 mois |\n\n**Attention** : dans le DSM-5, on peut donc avoir un état de stress aigu **sans** symptôme dissociatif.",
+      "notions": [
+        "PTR-C02-N10",
+        "PTR-C02-N09"
+      ],
+      "sources": [
+        "Diagnostic dias 21, 28-33"
+      ]
+    },
+    {
+      "titre": "11. Un diagnostic qui reste discutable",
+      "texte": "L'état de stress aigu est un diagnostic **récent** et **discutable**.\n\n- Il n'est **pas nécessairement prédicteur** d'un PTSD.\n- Il oblige à différencier réactions **normales** et **pathologiques**. C'est très complexe.\n- Il faut éviter de **psychiatriser** des réponses normales à des situations anormales.\n- Il faut éviter de confondre les « **bobos psychologiques** » et le « stress traumatique ».",
+      "notions": [
+        "PTR-C02-N11"
+      ],
+      "sources": [
+        "Diagnostic dia 34"
+      ]
+    },
+    {
+      "titre": "12. Psychopathologie post-traumatique : le syndrome",
+      "texte": "#### Une distinction disparue, « pourtant utile »\n\n| Névrose traumatique | Névrose post-traumatique |\n|---|---|\n| Accent sur le **trauma**, qui reste **actuel** | **Troubles secondaires** au trauma, et non sa rémanence |\n| Reviviscence, évitement… | Troubles dépressifs, anxieux, phobiques, TS… |\n\n*TS : le cours ne développe pas ce sigle. Il s'agit sans doute des tentatives de suicide.*\n\n#### Symptôme ou syndrome ?\n\nUn **syndrome** est un ensemble stéréotypé de signes et de symptômes, qui correspond au diagnostic. Le syndrome central a **trois champs** :\n\n1. **reviviscence** : retour de l'expérience traumatisante ;\n2. **évitement** ;\n3. **réactions physiologiques** : activation du système neurovégétatif.\n\nMais le tableau varie :\n\n- tous les sujets n'ont **pas un syndrome complet** ;\n- certains ont des troubles **atypiques** ;\n- des **troubles secondaires** sont souvent présents : dépression majeure, toxicomanie…\n\n#### Poser le diagnostic de PTSD\n\n- C'est un état de stress **après** un événement potentiellement traumatisant, **sans raison actuelle** d'avoir une réaction de stress.\n- C'est une **sommation structurée** de symptômes.\n- Les autres troubles, qui n'appartiennent pas au PTSD, sont des **comorbidités**.",
+      "notions": [
+        "PTR-C02-N12",
+        "PTR-C02-N13"
+      ],
+      "sources": [
+        "Diagnostic dias 35-38"
+      ]
+    },
+    {
+      "titre": "13. ESPT selon la CIM-10",
+      "texte": "**Définition** : réponse **différée ou prolongée** à une situation ou à un événement stressant, **exceptionnellement menaçant**.\n\n**Facteurs prédisposants** : traits de personnalité, antécédents de type névrotique. Ils favorisent l'apparition du trouble ou aggravent son évolution. Ils ne sont **ni nécessaires ni suffisants**.\n\n#### Symptômes typiques\n\n- **Reviviscence** répétée : souvenirs envahissants, rêves, cauchemars.\n- **Anesthésie psychique**, émoussement émotionnel : détachement des autres, insensibilité à l'environnement, anhédonie (perte de plaisir), restriction des affects.\n- **Peur et évitement** des stimuli associés : activités ou situations pouvant réveiller le souvenir.\n- **Si un stimulus réveille le souvenir** : crise d'angoisse, attaque de panique ou réaction agressive.\n- **Hyperactivité neurovégétative** : hypervigilance, état de qui-vive, insomnie.\n- **Anxiété**, dépression, idées suicidaires.\n- **Abus** d'alcool ou d'une autre substance psychoactive.\n\n#### Évolution : fluctuante\n\n- Début de **quelques semaines à quelques mois** après l'événement.\n- **Guérison dans la plupart des cas**.\n- Parfois, évolution **chronique**, avec **modification durable de la personnalité**.",
+      "notions": [
+        "PTR-C02-N14"
+      ],
+      "sources": [
+        "Diagnostic dias 39-41"
+      ]
+    },
+    {
+      "titre": "14. ESPT : sa place dans les DSM",
+      "texte": "| Version | Changement |\n|---|---|\n| **DSM-III** (1980) | PTSD dans les **troubles anxieux** ; événement « hors du commun » |\n| **DSM-III-R** | Retrait de la « **culpabilité du survivant** » ; ajout du PTSD de l'**enfant** |\n| **DSM-IV-TR** | Toujours un trouble anxieux ; ajout du **sentiment vécu** |\n| **DSM-5** (2013) | Nouvelle catégorie : **troubles liés à des stress ou à des traumatismes** ; événement défini avec plus de précision |\n\nLe changement de 2013 est lié à l'**intérêt du public et des professionnels** pour ce thème.\n\n#### Trois éléments fondamentaux\n\n1. Un **événement** potentiellement traumatisant.\n2. La **persistance** des troubles.\n3. Une **souffrance** ou une **altération du fonctionnement** social, professionnel…",
+      "notions": [
+        "PTR-C02-N15"
+      ],
+      "sources": [
+        "Diagnostic dias 42-43"
+      ]
+    },
+    {
+      "titre": "15. ESPT selon le DSM-5 : les huit critères",
+      "texte": "- **A.** Exposition à un **événement traumatique**.\n- **B.** **Symptômes envahissants**.\n- **C.** **Évitement** persistant des stimuli associés.\n- **D.** **Altérations négatives des cognitions et de l'humeur**.\n- **E.** Altération de l'**éveil** et de la **réactivité**.\n- **F.** Durée : **plus d'un mois**.\n- **G.** Souffrance significative ou altération du fonctionnement social, professionnel ou autre.\n- **H.** Pas imputable à une affection médicale ou à une substance.\n\n> **Complément (National Center for PTSD)** : il faut au moins 1 symptôme en B, 1 en C, 2 en D et 2 en E.\n\n#### A. Événement : les mêmes quatre formes que pour le stress aigu\n\nMort, menace de mort, blessure grave ou violences sexuelles, par : exposition **directe** ; **témoin** direct ; nouvelle concernant un **proche** ; exposition **répétée ou extrême** à des caractéristiques aversives.\n\n#### B. Symptômes envahissants\n\n- Souvenirs répétitifs, involontaires et envahissants.\n- Rêves répétitifs, avec sentiment de détresse.\n- Réactions dissociatives : flashbacks, impression que la scène va se reproduire.\n- Détresse psychique intense ou prolongée face à des indices internes ou externes.\n- Réactions physiologiques.\n\n#### C. Évitement (ou efforts pour éviter)\n\n- Souvenirs, pensées ou sentiments associés à l'événement.\n- Rappels externes : personnes, endroits, conversations, activités, objets, situations.\n\n#### D. Cognitions et humeur\n\n- Incapacité de se rappeler un aspect important de l'événement.\n- Croyances négatives, persistantes et exagérées, sur soi, les autres ou le monde.\n- Distorsions sur les **causes** de l'événement : le sujet se blâme ou blâme d'autres personnes.\n- État émotionnel négatif persistant : crainte, colère, honte, culpabilité.\n- Nette réduction de l'intérêt pour des activités importantes, et/ou de la participation.\n- Sentiment de détachement par rapport à autrui.\n- Incapacité persistante d'éprouver des émotions positives.\n\n#### E. Éveil et réactivité\n\n- Irritabilité ou accès de colère : agressivité verbale et/ou physique.\n- Comportement **irréfléchi ou autodestructeur**.\n- Hypervigilance.\n- Sursaut exagéré.\n- Problèmes de concentration.\n- Sommeil perturbé : endormissement difficile, sommeil interrompu ou agité.",
+      "notions": [
+        "PTR-C02-N16",
+        "PTR-C02-N17",
+        "PTR-C02-N18",
+        "PTR-C02-N19",
+        "PTR-C02-N20"
+      ],
+      "sources": [
+        "Diagnostic dias 45-50"
+      ],
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "titre": "16. Du DSM-IV-TR au DSM-5 : l'évolution",
+      "texte": "**Pour l'examen** : connaître les critères du **DSM-5**. Pour le DSM-IV, savoir seulement reconnaître l'évolution entre les deux (notes d'une étudiante).\n\n#### L'ESPT dans le DSM-IV-TR\n\n- **A.** Événement, avec **deux éléments** : une **menace** (mort, blessure grave, intégrité physique, pour soi ou autrui) et une **réaction** de peur intense, d'impuissance ou d'horreur.\n- **B.** **Reviviscence** : souvenirs, rêves, impression ou agissements comme si l'événement allait se reproduire, détresse et réactivité physiologique face aux indices.\n- **C.** **Évitement et émoussement**, au moins 3 symptômes : éviter les pensées, sentiments et conversations ; éviter les activités, endroits et gens ; oubli d'un aspect important ; perte d'intérêt ; détachement d'autrui ; restriction des affects ; sentiment d'**avenir bouché**.\n- **D.** **Activation neurovégétative**, au moins 2 symptômes : sommeil, irritabilité ou colère, concentration, hypervigilance, sursaut exagéré.\n- **E.** Durée : **plus d'un mois**.\n- **F.** Souffrance ou altération du fonctionnement.\n\nIl précise aussi le **décours** :\n\n- **aigu** : symptômes de moins de 3 mois ;\n- **chronique** : symptômes de plus de 3 mois ;\n- **survenue différée** : 6 mois après l'événement.\n\n#### Ce qui change\n\n| DSM-IV-TR | DSM-5 |\n|---|---|\n| **Classé** dans les troubles anxieux | **Classé** dans les troubles liés à des stress ou à des traumatismes |\n| **Événement** : menace **et** peur, impuissance ou horreur | **Événement** : quatre formes d'exposition ; les **violences sexuelles** sont citées ; la réaction n'est plus demandée |\n| **3 groupes** de symptômes | **4 groupes** de symptômes |\n| **Évitement et émoussement** réunis | **Évitement** seul ; le reste passe en **D**, cognitions et humeur |\n| — | **Nouveaux** : croyances négatives, blâme, état émotionnel négatif, comportement autodestructeur |\n| **Aigu**, **chronique**, différé | Durée : plus d'un mois |\n\n#### Deux versants : anxieux, puis dépressif\n\n| Versant anxieux | Versant dépressif |\n|---|---|\n| Domine en **phase aiguë** | Souvent absent au début, **augmente avec le temps** |\n| **Diminue** si la personne dépasse l'événement | Domine souvent en **phase chronique**, par exemple après un trauma de l'enfance |\n\nLes anciens DSM étaient centrés sur l'**anxiété**. Le DSM-5 sort l'ESPT des troubles anxieux et ajoute le critère **D**, cognitions et humeur : le versant **dépressif** devient visible. Cette lecture vient des notes d'une étudiante ; les dias donnent la nouvelle catégorie et le critère D.\n\n> **Complément (National Center for PTSD)** : le DSM-5 garde une forme « à expression différée ». Il ajoute une forme « avec symptômes dissociatifs » : **dépersonnalisation** ou **déréalisation** (voir la section sur la dissociation).",
+      "notions": [
+        "PTR-C02-N21",
+        "PTR-C02-N22",
+        "PTR-C02-N40"
+      ],
+      "sources": [
+        "Diagnostic dias 44, 51-54",
+        "Notes d'une étudiante, p. 10, 12, 15 et 16"
+      ],
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "titre": "17. Cercle vicieux du PTSD",
+      "texte": "Les symptômes **s'entretiennent** les uns les autres.\n\n![Cercle vicieux du PTSD, avec l'exemple du sommeil](images/PTR-C02-F01.svg)\n\n| Étape | Exemple du sommeil |\n|---|---|\n| 1. **Reviviscences** | Cauchemars |\n| 2. État d'**alerte** et de vigilance permanent | Insomnie, peur de dormir, besoin de contrôler |\n| 3. **Évitements** et comportements de **contrôle**, dans les actes et les pensées | Besoin de dormir |\n| 4. **Rigidité** dans les actions et les pensées | Somnifères, alcool, drogues |\n| 5. **Adaptation empêchée**, troubles maintenus | Sommeil toujours perturbé |\n\nPuis les reviviscences, ou les cauchemars, reviennent.\n\n**Ce qu'il faut en retenir** : ce que la personne fait pour se protéger finit par **maintenir** le trouble.",
+      "notions": [
+        "PTR-C02-N23"
+      ],
+      "sources": [
+        "Diagnostic dias 55-60"
+      ]
+    },
+    {
+      "titre": "18. Stress ou trauma ?",
+      "texte": "#### Une question de mots\n\nPTSD signifie *Post-Traumatic Stress Disorder*. En français, on dit « **état** de stress post-traumatique ». Il aurait mieux valu parler de « **trouble** de stress post-traumatique ».\n\n#### Traumatisme psychique\n\n- Il est vécu dans la **frayeur**, l'**horreur**, le sentiment d'**impuissance**, l'**absence de secours**.\n- C'est une confrontation **soudaine** avec le **réel de la mort**.\n- C'est l'aperception inopinée du **néant** : la personne perçoit, sans s'y attendre, qu'elle peut disparaître.\n\n#### Stress\n\n- C'est un concept **biopsychologique** : la réaction de l'organisme face à une agression ou à une menace.\n- C'est un **syndrome général d'adaptation** : il met l'organisme en capacité de défense.\n- Il mobilise les ressources nécessaires, puis favorise le retour à l'**homéostasie** (l'équilibre interne).\n- S'il est **trop intense, prolongé ou répété**, le stress adapté devient un **stress dépassé**.\n\n#### Quand une situation est-elle stressante ? CINÉ (Lupien, 2010)\n\nIl faut **au moins une** de ces quatre caractéristiques :\n\n- **C** : perte de **contrôle** ;\n- **I** : **imprévisibilité** ;\n- **N** : **nouveauté** ;\n- **É** : **ego** ou personnalité menacés.\n\nLe stress vient d'**agents externes** (parler devant un groupe, conduire dans le trafic) ou de **processus internes**.\n\n#### Combattre, fuir ou figer (Baldwin, 2013 ; Lupien, 2010)\n\n- Ces trois réponses au danger sont des **vestiges de l'évolution**, sélectionnés pour leur potentiel adaptatif.\n- Elles ne sont **pas sans conséquences**. Elles orientent le **développement** de l'individu : sa façon de penser, de réagir et d'interagir avec les autres.\n- Adaptatives à **court terme**, elles peuvent devenir **pathologiques** à long terme et/ou quand l'agent stressant a disparu.",
+      "notions": [
+        "PTR-C02-N24",
+        "PTR-C02-N25",
+        "PTR-C02-N26",
+        "PTR-C02-N27"
+      ],
+      "sources": [
+        "Diagnostic dias 61-66"
+      ],
+      "refs": [
+        "PTR-C02-R06",
+        "PTR-C02-R07"
+      ]
+    },
+    {
+      "titre": "19. Souvenir, reviviscence, victime",
+      "texte": "#### Souvenir ou reviviscence ?\n\n« Les personnes traumatisées ont des symptômes à la place de souvenirs » (Harvey, cité par Fisher, 2012).\n\n**Autrement dit** : un souvenir se raconte au passé. Une reviviscence se **revit** au présent.\n\n**La reviviscence est multisensorielle** : elle touche les **cinq sens**, pas seulement la vue. Exemple : une personne qui a touché un corps mort ne supporte plus de toucher une peau froide, même pour serrer une main (notes d'une étudiante).\n\n#### Traumatisé ou victime ?\n\n| Traumatisme | Victime |\n|---|---|\n| **Souffrance interne**, symptômes | Besoin de **reconnaissance**, de **sanction**, d'**indemnisation** |\n| **Objectif** : soulager la personne, diminuer ses angoisses | Implique la **société** et la **justice** |\n\n- On est victime **de quelque chose**, et non victime « **tout court** ».\n- On peut être **victime sans être traumatisé**.\n- On peut aussi être **traumatisé sans se sentir victime** (notes d'une étudiante).\n\nLe cours cite un article sur le procès des attentats du 13 novembre : « Jusqu'à quel point est-on victime d'un attentat ? »\n\n#### Pour la prise en charge\n\nLe positionnement n'est pas le même. Deux questions à se poser :\n\n1. Y a-t-il un sens à **pousser** une victime à porter plainte ?\n2. La personne ira-t-elle **mieux** après un dépôt de plainte ?\n\n« Le psy n'est pas l'avocat » (notes d'une étudiante) : son objectif est la souffrance, pas le procès.",
+      "notions": [
+        "PTR-C02-N28",
+        "PTR-C02-N29"
+      ],
+      "sources": [
+        "Diagnostic dias 67-69",
+        "Notes d'une étudiante, p. 14, 16 et 17"
+      ]
+    },
+    {
+      "titre": "20. Limites du DSM",
+      "texte": "- La définition de l'événement traumatique est **trop restreinte**.\n- Le DSM ne rend pas compte de la **diversité des symptômes** observés chez les victimes (Finkelhor et Browne, 1985).\n- Il ne suffit pas à montrer la **multiplicité** et la **persévérance** des effets de traumas **répétés et prolongés**.\n- Utilisé de façon stricte, il peut **porter préjudice** aux victimes qui ne remplissent pas tous les critères.\n\n**D'où** la recherche d'autres classifications : types I et II, puis trauma complexe.",
+      "notions": [
+        "PTR-C02-N30"
+      ],
+      "sources": [
+        "Diagnostic dia 70"
+      ],
+      "refs": [
+        "PTR-C02-R08"
+      ]
+    },
+    {
+      "titre": "21. Traumas de type I et de type II (Terr, 1991)",
+      "texte": "| Type I | Type II |\n|---|---|\n| Événement **isolé**, **imprévu**, **limité** dans le temps | Exposition **répétée**, **prolongée** et **multiple** à des événements extrêmes |\n| — | Le plus souvent **interpersonnel** |\n| **Exemple** : un accident de voiture | **Exemple** : des violences conjugales répétées |\n\n#### Conséquences du type I\n\nDes réponses comportementales et physiologiques **conditionnées** à l'événement :\n\n- souvenirs **détaillés** ;\n- **peurs spécifiques** à l'événement ;\n- hallucinations, ou **recherche de sens** pour expliquer ce qui est arrivé.\n\nCe tableau est proche de celui du **DSM**.\n\n#### Conséquences du type II\n\nLes symptômes du type I, **plus** de puissants **mécanismes de défense**. Ils protègent l'intégrité psychologique et le soi :\n\n1. **déni** ;\n2. **refoulement** ;\n3. **dissociation** ;\n4. **rage** détournée vers soi.\n\nIls conduisent à d'importants **changements dans la personnalité**.\n\n**Aucun type n'est plus grave que l'autre** : tout dépend de la façon dont la personne le vit (notes d'une étudiante).\n\n> **Complément (Terr, 1991)** : cette classification a d'abord été proposée pour les traumatismes de l'**enfance**.",
+      "notions": [
+        "PTR-C02-N31",
+        "PTR-C02-N32"
+      ],
+      "sources": [
+        "Diagnostic dias 71-72",
+        "Notes d'une étudiante, p. 17"
+      ],
+      "refs": [
+        "PTR-C02-R09"
+      ]
+    },
+    {
+      "titre": "22. Trauma complexe",
+      "texte": "#### Une double réalité (Cook et al., 2005 ; NCTSN, 2003)\n\n1. Une **exposition prolongée** à des situations traumatiques particulièrement **envahissantes**, comme la violence familiale.\n2. La **multiplicité des effets négatifs** et leur **effet durable** sur le fonctionnement.\n\nSes caractéristiques :\n\n- impacts **sévères et durables** ;\n- nature **interpersonnelle**, et généralement relationnelle ;\n- survenue à des **périodes-clés du développement**.\n\n#### Définition de Courtois et Ford (2013)\n\nDes expériences interpersonnelles qui :\n\n- impliquent souvent la **trahison** ;\n- sont **répétées ou prolongées** ;\n- font un **tort direct** : abus psychologique ou émotif, physique, sexuel, négligence ou abandon ;\n- viennent de personnes **chargées** des soins, de la protection ou de l'encadrement des victimes, généralement des jeunes ou leurs propres enfants ;\n- surviennent à des **périodes vulnérables** du développement ;\n- **ébranlent** significativement les acquis développementaux.\n\n#### Le syndrome de Herman (1992)\n\nIl s'observe chez les survivants d'événements prolongés et répétés. On y trouve des **altérations** :\n\n1. de la **régulation des affects** ;\n2. de la **conscience** ;\n3. de la **perception de soi** ;\n4. des **relations**.\n\n#### Type II ou trauma complexe ?\n\nLes deux sont répétés et souvent interpersonnels. Le trauma complexe y ajoute la **période-clé du développement**, la **trahison** par une personne chargée de protéger, et l'**effet durable** sur le fonctionnement.\n\nCertains auteurs le rangent dans le type II, d'autres en font un **type III**. Il est **absent du DSM** (notes d'une étudiante).",
+      "notions": [
+        "PTR-C02-N33",
+        "PTR-C02-N34"
+      ],
+      "sources": [
+        "Diagnostic dias 73-75",
+        "Notes d'une étudiante, p. 17"
+      ],
+      "refs": [
+        "PTR-C02-R10",
+        "PTR-C02-R11",
+        "PTR-C02-R12"
+      ]
+    },
+    {
+      "titre": "23. Dissociation",
+      "texte": "#### Le témoignage de Sylvie, lors d'un attentat\n\nElle voit de la fumée et pense à une bombe. Au lieu de fuir, elle reste **debout, figée**, « tétanisée ». Elle ne sait plus bouger. À la deuxième détonation, elle a l'impression de voir **plusieurs** explosions, alors qu'il n'y en a qu'une. Elle se recroqueville, se dit qu'elle va mourir et pense à ses enfants.\n\n#### Ce que c'est\n\nUn **mécanisme de défense**, de protection : « **être là sans être là** ».\n\n- Mise à distance **émotionnelle**, **corporelle**, et par rapport à la **réalité**.\n- **Automatique**.\n- **Perte des repères** temporels et spatiaux.\n- Sert à éviter l'**effondrement**.\n- **Pas nécessairement pathologique**.\n- A un impact sur la **mémoire**.\n\n#### Ses formes\n\n- **Coupure émotionnelle** : se couper de ses émotions. Exemples : un pompier en intervention ; une victime qui raconte son agression froidement (notes d'une étudiante).\n- **Décorporation** : impression de sortir de son corps et de regarder la scène de l'extérieur. Elle anesthésie la douleur ; fréquente dans les agressions sexuelles (notes d'une étudiante).\n- **Dépersonnalisation** : ne pas se reconnaître dans le miroir, ne pas reconnaître certaines parties de son corps.\n- **Déréalisation** : se vivre à l'extérieur de la réalité, comme si le monde n'était pas vrai (*The Truman Show*). Sentiment d'étrangeté, d'être bizarre, en dehors du monde.\n\n> **Complément (National Center for PTSD)** : dans le DSM-5, se sentir observateur extérieur de soi-même relève de la **dépersonnalisation**. La déréalisation porte sur le **monde**, perçu comme irréel, lointain ou déformé.\n\n#### Dissociation structurelle et trinité du trauma\n\n> **Hors examen (réponse de la titulaire)** : les PAN et PE, et la distinction entre dissociation et dissociation structurelle, ne feront pas l'objet de question.\n\n- **Dissociation** : processus ou symptôme **ponctuel**, une déconnexion de la conscience, du corps ou de l'environnement.\n- **Dissociation structurelle** : organisation **durable** de la personnalité, divisée en sous-systèmes à la suite d'un traumatisme.\n\nLa **trinité du trauma** (Nijenhuis, 2015) : **ignorance**, **fragilité**, **contrôle**. La personnalité se morcelle en **trois parties**, qu'on ne veut pas réveiller :\n\n1. la partie **émotionnelle fragile** (PE fragile) ;\n2. la partie **émotionnelle contrôlante** (PE contrôle) ;\n3. la partie **normale** (PAN, ignorance), qui évite les deux autres : « si on touche à ces parties, je vais péter les plombs ».\n\nLa partie normale ne se connecte pas aux émotions : elle travaille, consomme des substances, etc., et maintient la fragmentation. Dans un monde dangereux, il est **normal de se compartimenter** (Nijenhuis, Van der Hart et Steele, 2006).",
+      "notions": [
+        "PTR-C02-N35",
+        "PTR-C02-N36"
+      ],
+      "sources": [
+        "Diagnostic dias 76-80",
+        "Notes d'une étudiante, p. 18"
+      ],
+      "refs": [
+        "PTR-C02-R05",
+        "PTR-C02-R13",
+        "PTR-C02-R14"
+      ]
+    },
+    {
+      "titre": "24. Trauma complexe : le modèle de Brewin",
+      "texte": "Brewin et al. (2017) distinguent **deux ensembles liés** : le PTSD, et les perturbations de l'**organisation de soi**. Réunis, ils forment le **PTSD complexe**.\n\n![PTSD complexe : deux ensembles de symptômes liés (Brewin et al., 2017)](images/PTR-C02-F02.svg)\n\n**PTSD**\n\n- **Revivre** : rêves, flashbacks.\n- **Éviter** : éviter des pensées, éviter des comportements.\n- **Sentiment de menace** : hyperactivation, sursaut.\n\n**Perturbations de l'organisation de soi**\n\n- **Affects dérégulés** : hyperactivation ou hypoactivation.\n- **Image de soi négative** : sentiment d'échec, sentiment de ne rien valoir.\n- **Relations perturbées** : se sentir coupé des autres, éviter les autres.\n\n> **Complément (Brewin et al., 2017)** : c'est la structure retenue par la CIM-11, qui reconnaît le PTSD complexe.",
+      "notions": [
+        "PTR-C02-N37"
+      ],
+      "sources": [
+        "Diagnostic dia 81"
+      ],
+      "refs": [
+        "PTR-C02-R15"
+      ]
+    },
+    {
+      "titre": "25. Trauma complexe ou trouble borderline ?",
+      "texte": "Le PTSD complexe et le trouble de la personnalité limite (**TPL**, ou borderline) se ressemblent. Cloitre et al. (2014) les ont comparés chez **280 femmes** abusées dans l'enfance, qui demandaient un traitement pour un PTSD.\n\n#### Élevé dans les deux\n\n- Dysrégulation des affects : colère, sensibilité.\n- Se sentir sans valeur, se sentir coupable.\n- Se sentir détaché des autres, seul.\n- Se sentir vide.\n\n#### Quatre symptômes distinguent le TPL\n\n1. **Efforts démesurés pour éviter l'abandon**.\n2. **Sens de soi instable**.\n3. **Relations instables**.\n4. **Impulsivité**.\n\nLe graphique montre aussi, plus élevés dans le TPL : instabilité de l'humeur, symptômes paranoïdes ou dissociatifs, automutilation et conduites suicidaires, accès de colère.\n\n**L'idée** : dans le PTSD complexe, l'image de soi est **négative**. Dans le TPL, elle est **instable**.\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages. Dans le groupe PTSD complexe, 7,8 % remplissent les critères du TPL. Dans le groupe TPL, 44,6 % remplissent ceux du PTSD complexe et 54,9 % ceux du PTSD.",
+      "notions": [
+        "PTR-C02-N38"
+      ],
+      "sources": [
+        "Diagnostic dia 82"
+      ],
+      "refs": [
+        "PTR-C02-R16"
+      ]
+    },
+    {
+      "titre": "26. Trois phases de la psychiatrie francophone",
+      "texte": "La psychiatrie francophone parle de **syndrome post-traumatique**, en trois phases.\n\n#### 1. Phase immédiate\n\n- Réaction émotionnelle immédiate, qui peut être qualifiée de **stress** : pâleur, sueur, tachycardie, tension anxieuse…\n- Stress **adapté** ou **dépassé** : sidération, agitation, fuite panique, action automatique.\n- **Pas de correspondance** avec le développement d'un état pathologique durable.\n\n#### 2. Phase post-immédiate\n\n- Phase d'**évolution** et de **surveillance**.\n- Le stress **s'éteint** (« queue de stress »).\n- **Charges émotionnelles différées**, psychiques ou neurovégétatives.\n- Ou signes d'installation d'une **névrose traumatique durable**.\n\n#### 3. Phase différée\n\n- Séquelles **différées**, voire **chronicisées**.\n- Ce n'est **plus du stress**.\n- **Syndrome post-traumatique différé** : transitoire, ou chronique et durable.",
+      "notions": [
+        "PTR-C02-N39"
+      ],
+      "sources": [
+        "Diagnostic dias 83-86"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "PTR-C02-R01",
+      "citation": "Breslau, N., Kessler, R. C., Chilcoat, H. D., Schultz, L. R., Davis, G. C. & Andreski, P. (1998). Trauma and posttraumatic stress disorder in the community: The 1996 Detroit Area Survey of Trauma. *Archives of General Psychiatry*, 55(7), 626-632.",
+      "lien": "https://hcp.hms.harvard.edu/publication/trauma-and-posttraumatic-stress-disorder-community-1996-detroit-area-survey-trauma",
+      "note": "Résumé"
+    },
+    {
+      "id": "PTR-C02-R02",
+      "citation": "Crocq, M.-A. & Crocq, L. (2000). From shell shock and war neurosis to posttraumatic stress disorder: A history of psychotraumatology. *Dialogues in Clinical Neuroscience*, 2(1), 47-55.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181586",
+      "note": "Accès libre"
+    },
+    {
+      "id": "PTR-C02-R03",
+      "citation": "Briere, J. & Scott, C. (2014). *Principles of trauma therapy: A guide to symptoms, evaluation, and treatment* (2e éd.). Thousand Oaks : Sage.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C02-R04",
+      "citation": "Lyons-Ruth, K., Bronfman, E. & Atwood, G. (1999). A relational diathesis model of hostile-helpless states of mind. Dans J. Solomon & C. George (dir.), *Attachment disorganization*. New York : Guilford Press.",
+      "note": "Référence probable : le cours ne donne que les auteurs et l'année"
+    },
+    {
+      "id": "PTR-C02-R05",
+      "citation": "National Center for PTSD. *PTSD and DSM-5*. U.S. Department of Veterans Affairs.",
+      "lien": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp",
+      "note": "Page de synthèse, accès libre. Source des compléments sur le DSM-5"
+    },
+    {
+      "id": "PTR-C02-R06",
+      "citation": "Lupien, S. (2010). *Par amour du stress*. Montréal : Éditions au Carré.",
+      "note": "Livre ; sans lien"
+    },
+    {
+      "id": "PTR-C02-R07",
+      "citation": "Baldwin, D. V. (2013). Primitive mechanisms of trauma response: An evolutionary perspective on trauma-related disorders. *Neuroscience & Biobehavioral Reviews*, 37(8), 1549-1566.",
+      "note": "Sans lien"
+    },
+    {
+      "id": "PTR-C02-R08",
+      "citation": "Finkelhor, D. & Browne, A. (1985). The traumatic impact of child sexual abuse: A conceptualization. *American Journal of Orthopsychiatry*, 55(4), 530-541.",
+      "note": "Sans lien"
+    },
+    {
+      "id": "PTR-C02-R09",
+      "citation": "Terr, L. C. (1991). Childhood traumas: An outline and overview. *American Journal of Psychiatry*, 148(1), 10-20.",
+      "lien": "https://doi.org/10.1176/ajp.148.1.10",
+      "note": "Résumé"
+    },
+    {
+      "id": "PTR-C02-R10",
+      "citation": "Cook, A., Spinazzola, J., Ford, J., Lanktree, C., Blaustein, M., Cloitre, M., et al. (2005). Complex trauma in children and adolescents. *Psychiatric Annals*, 35(5), 390-398.",
+      "lien": "https://calio.dspacedirect.org/handle/11212/3468?show=full",
+      "note": "Notice"
+    },
+    {
+      "id": "PTR-C02-R11",
+      "citation": "Courtois, C. A. & Ford, J. D. (2013). *Treatment of complex trauma: A sequenced, relationship-based approach*. New York : Guilford Press.",
+      "lien": "https://www.guilford.com/books/Treatment-of-Complex-Trauma/Courtois-Ford/9781462524600",
+      "note": "Page de l'éditeur"
+    },
+    {
+      "id": "PTR-C02-R12",
+      "citation": "Herman, J. L. (1992). Complex PTSD: A syndrome in survivors of prolonged and repeated trauma. *Journal of Traumatic Stress*, 5(3), 377-391.",
+      "note": "Sans lien"
+    },
+    {
+      "id": "PTR-C02-R13",
+      "citation": "Nijenhuis, E. R. S. (2015). *The trinity of trauma: Ignorance, fragility, and control*. Göttingen : Vandenhoeck & Ruprecht.",
+      "note": "Livre ; hors examen"
+    },
+    {
+      "id": "PTR-C02-R14",
+      "citation": "Van der Hart, O., Nijenhuis, E. R. S. & Steele, K. (2006). *The haunted self: Structural dissociation and the treatment of chronic traumatization*. New York : Norton.",
+      "note": "Livre ; hors examen"
+    },
+    {
+      "id": "PTR-C02-R15",
+      "citation": "Brewin, C. R., Cloitre, M., Hyland, P., Shevlin, M., Maercker, A., Bryant, R. A., et al. (2017). A review of current evidence regarding the ICD-11 proposals for diagnosing PTSD and complex PTSD. *Clinical Psychology Review*, 58, 1-15.",
+      "lien": "https://discovery-pp.ucl.ac.uk/id/eprint/10026096",
+      "note": "Accès libre"
+    },
+    {
+      "id": "PTR-C02-R16",
+      "citation": "Cloitre, M., Garvert, D. W., Weiss, B., Carlson, E. B. & Bryant, R. A. (2014). Distinguishing PTSD, Complex PTSD, and Borderline Personality Disorder: A latent class analysis. *European Journal of Psychotraumatology*, 5, 25097.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4165723",
+      "note": "Accès libre"
+    }
+  ],
+  "notions": [
+    {
+      "id": "PTR-C02-N01",
+      "titre": "Psychotraumatologie",
+      "definition": "Étude des psychotraumatismes : processus et facteurs qui précèdent, accompagnent ou suivent un traumatisme psychologique.",
+      "idee_cle": "Avant, pendant, après.",
+      "sources": [
+        "Diagnostic dias 2-3"
+      ],
+      "liens": [
+        "PTR-C02-N02",
+        "PTR-C02-N05"
+      ]
+    },
+    {
+      "id": "PTR-C02-N02",
+      "titre": "Événement et traumatisme",
+      "definition": "Événement : agent possible, responsable d'un trauma.\nTraumatisme : ensemble de troubles provoqués par un agent extérieur.\nPas de lien obligé ni inflexible entre les deux.",
+      "idee_cle": "L'événement arrive ; le traumatisme, pas toujours.",
+      "exemple": "Deux passagers vivent le même accident ; un seul développe un PTSD.",
+      "sources": [
+        "Diagnostic dias 10, 12"
+      ],
+      "liens": [
+        "PTR-C02-N01",
+        "PTR-C02-N03",
+        "PTR-C02-N05",
+        "PTR-C02-N24",
+        "PTR-C02-N29"
+      ]
+    },
+    {
+      "id": "PTR-C02-N03",
+      "titre": "Événement : de la guerre à la vie civile",
+      "definition": "① D'abord la guerre : brutal, hors de l'expérience habituelle, confronte à la mort\n② Ensuite la vie civile : menace contre la vie ou l'intégrité physique, horreur, effroi, impuissance\n③ La mort peut être seulement implicite",
+      "idee_cle": "On passe de la mort présente à la mort possible.",
+      "exemple": "Viol : la mort n'est pas nécessairement présente, mais implicite.",
+      "sources": [
+        "Diagnostic dia 11"
+      ],
+      "liens": [
+        "PTR-C02-N02",
+        "PTR-C02-N04",
+        "PTR-C02-N16"
+      ]
+    },
+    {
+      "id": "PTR-C02-N04",
+      "titre": "Définition élargie de l'événement",
+      "definition": "① Vécu comme bouleversant : dépasse ou submerge les capacités développementales\n② Porte atteinte à l'intégrité physique ou psychologique\n③ Produit des symptômes psychologiques qui perdurent",
+      "idee_cle": "Le vécu compte, pas seulement la menace de mort.",
+      "auteurs": [
+        "Briere et Scott (2014)",
+        "Nirit et Alpert (2012)"
+      ],
+      "sources": [
+        "Diagnostic dia 13"
+      ],
+      "liens": [
+        "PTR-C02-N03",
+        "PTR-C02-N16",
+        "PTR-C02-N30"
+      ],
+      "refs": [
+        "PTR-C02-R03"
+      ]
+    },
+    {
+      "id": "PTR-C02-N05",
+      "titre": "Vulnérabilité face au stress",
+      "definition": "Elle dépend de :\n① L'événement\n② Les ressources de la personne : sensibilité, capacités\n③ L'environnement",
+      "idee_cle": "Trois sources, pas seulement la personne.",
+      "auteurs": [
+        "Lyons-Ruth et al. (1999)"
+      ],
+      "sources": [
+        "Diagnostic dias 5, 14"
+      ],
+      "liens": [
+        "PTR-C02-N01",
+        "PTR-C02-N02",
+        "PTR-C02-N14"
+      ],
+      "refs": [
+        "PTR-C02-R04"
+      ]
+    },
+    {
+      "id": "PTR-C02-N06",
+      "titre": "Premières réactions au stress",
+      "definition": "Réactions normales à une situation anormale.\nImmédiates et post-immédiates, transitoires.\nDurée : quelques jours à un mois au plus.\nPéritraumatique : pendant l'événement et dans les 24 à 72 heures.",
+      "idee_cle": "C'est la situation qui est anormale, pas la réaction.",
+      "exemple": "Angoisse, colère, doute sur la réalité, dissociation, sommeil perturbé.",
+      "sources": [
+        "Diagnostic dias 15-17"
+      ],
+      "liens": [
+        "PTR-C02-N07",
+        "PTR-C02-N11",
+        "PTR-C02-N39"
+      ]
+    },
+    {
+      "id": "PTR-C02-N07",
+      "titre": "Traumatisme aigu et chronique",
+      "definition": "Aigu : peut disparaître spontanément.\nChronique : plus d'un mois, avec PTSD, dépression, troubles anxieux, addiction, modification de la personnalité.\nSi les symptômes diminuent après un mois : évolution normale.",
+      "idee_cle": "La limite : un mois.",
+      "sources": [
+        "Diagnostic dia 18"
+      ],
+      "liens": [
+        "PTR-C02-N06",
+        "PTR-C02-N08",
+        "PTR-C02-N09",
+        "PTR-C02-N13",
+        "PTR-C02-N17",
+        "PTR-C02-N40"
+      ]
+    },
+    {
+      "id": "PTR-C02-N08",
+      "titre": "Réaction aiguë à un facteur de stress (CIM-10)",
+      "definition": "Trouble transitoire, sans autre trouble mental manifeste.\nDisparaît en quelques heures ou quelques jours.\nSymptômes mixtes : hébétude, retrait ou agitation, signes neurovégétatifs, amnésie possible.",
+      "idee_cle": "Si les symptômes persistent, le diagnostic change.",
+      "sources": [
+        "Diagnostic dias 19-20"
+      ],
+      "liens": [
+        "PTR-C02-N07",
+        "PTR-C02-N09",
+        "PTR-C02-N14"
+      ]
+    },
+    {
+      "id": "PTR-C02-N09",
+      "titre": "État de stress aigu (DSM-5)",
+      "definition": "Au moins 9 symptômes sur 14, dans cinq catégories :\n① Symptômes envahissants\n② Humeur négative\n③ Symptômes dissociatifs\n④ Évitement\n⑤ Éveil\nDurée : de 3 jours à 1 mois.",
+      "idee_cle": "Neuf sur quatorze, sans catégorie obligatoire.",
+      "sources": [
+        "Diagnostic dias 22-27"
+      ],
+      "liens": [
+        "PTR-C02-N07",
+        "PTR-C02-N08",
+        "PTR-C02-N10",
+        "PTR-C02-N11",
+        "PTR-C02-N16",
+        "PTR-C02-N17"
+      ],
+      "pieges": "Après un mois, on ne parle plus de stress aigu, mais de PTSD si les critères sont remplis."
+    },
+    {
+      "id": "PTR-C02-N10",
+      "titre": "État de stress aigu (DSM-IV)",
+      "definition": "Au moins 3 symptômes dissociatifs, plus reviviscence, évitement et symptômes anxieux.\nDurée : de 2 jours à 4 semaines.",
+      "idee_cle": "La dissociation y était obligatoire.",
+      "sources": [
+        "Diagnostic dias 21, 28-33"
+      ],
+      "liens": [
+        "PTR-C02-N09",
+        "PTR-C02-N21",
+        "PTR-C02-N22",
+        "PTR-C02-N35"
+      ]
+    },
+    {
+      "id": "PTR-C02-N11",
+      "titre": "Limites du diagnostic de stress aigu",
+      "definition": "① Pas nécessairement prédicteur d'un PTSD\n② Risque de psychiatriser des réponses normales\n③ Risque de confondre bobos psychologiques et stress traumatique",
+      "idee_cle": "Un diagnostic récent et discutable.",
+      "sources": [
+        "Diagnostic dia 34"
+      ],
+      "liens": [
+        "PTR-C02-N06",
+        "PTR-C02-N09",
+        "PTR-C02-N30"
+      ]
+    },
+    {
+      "id": "PTR-C02-N12",
+      "titre": "Névrose traumatique et post-traumatique",
+      "definition": "Névrose traumatique : accent sur le trauma, qui reste actuel.\nNévrose post-traumatique : troubles secondaires au trauma, dépressifs, anxieux, phobiques.",
+      "idee_cle": "Le trauma toujours là, ou ses suites ?",
+      "exemple": "Reviviscence : névrose traumatique. Dépression après le trauma : névrose post-traumatique.",
+      "sources": [
+        "Diagnostic dias 8, 35"
+      ],
+      "liens": [
+        "PTR-C02-N13",
+        "PTR-C02-N14",
+        "PTR-C02-N39"
+      ],
+      "pieges": "Autre définition du cours, à partir de la CIM-10 : névrose traumatique = ESPT + modification durable de la personnalité."
+    },
+    {
+      "id": "PTR-C02-N13",
+      "titre": "Syndrome post-traumatique central",
+      "definition": "① Reviviscence\n② Évitement\n③ Réactions physiologiques, par activation neurovégétative",
+      "idee_cle": "Un syndrome est un ensemble de signes, souvent incomplet en pratique.",
+      "sources": [
+        "Diagnostic dias 35-38"
+      ],
+      "liens": [
+        "PTR-C02-N07",
+        "PTR-C02-N12",
+        "PTR-C02-N17",
+        "PTR-C02-N23"
+      ]
+    },
+    {
+      "id": "PTR-C02-N14",
+      "titre": "ESPT (CIM-10)",
+      "definition": "Réponse différée ou prolongée à un événement exceptionnellement menaçant.\nReviviscence, anesthésie psychique, évitement, hyperactivité neurovégétative.\nÉvolution fluctuante, guérison dans la plupart des cas.",
+      "idee_cle": "Les prédispositions ne sont ni nécessaires ni suffisantes.",
+      "sources": [
+        "Diagnostic dias 39-41"
+      ],
+      "liens": [
+        "PTR-C02-N05",
+        "PTR-C02-N08",
+        "PTR-C02-N12",
+        "PTR-C02-N17"
+      ]
+    },
+    {
+      "id": "PTR-C02-N15",
+      "titre": "PTSD dans les versions du DSM",
+      "definition": "① DSM-III et DSM-IV : trouble anxieux\n② DSM-III-R : retrait de la culpabilité du survivant, ajout du PTSD de l'enfant\n③ DSM-IV-TR : ajout du sentiment vécu\n④ DSM-5 : troubles liés à des stress ou à des traumatismes",
+      "idee_cle": "En 2013, le PTSD quitte les troubles anxieux.",
+      "sources": [
+        "Diagnostic dias 9, 42-43"
+      ],
+      "liens": [
+        "PTR-C02-N17",
+        "PTR-C02-N21",
+        "PTR-C02-N22",
+        "PTR-C02-N40"
+      ],
+      "refs": [
+        "PTR-C02-R02"
+      ]
+    },
+    {
+      "id": "PTR-C02-N16",
+      "titre": "Événement traumatique (critère A, DSM-5)",
+      "definition": "Mort, menace de mort, blessure grave ou violences sexuelles, par :\n① Exposition directe\n② Témoin direct\n③ Nouvelle concernant un proche\n④ Exposition répétée ou extrême à des caractéristiques aversives",
+      "idee_cle": "Quatre portes d'entrée.",
+      "exemple": "Quatrième forme : un secouriste, intervention après intervention.",
+      "sources": [
+        "Diagnostic dias 23, 46"
+      ],
+      "liens": [
+        "PTR-C02-N03",
+        "PTR-C02-N04",
+        "PTR-C02-N09",
+        "PTR-C02-N17",
+        "PTR-C02-N22"
+      ],
+      "pieges": "La réaction de peur, d'impuissance ou d'horreur n'est plus demandée : c'était le DSM-IV.",
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-N17",
+      "titre": "ESPT (DSM-5)",
+      "definition": "Après un événement (A) :\n① B : symptômes envahissants\n② C : évitement\n③ D : cognitions et humeur\n④ E : éveil et réactivité\nPlus d'un mois, avec souffrance ou altération du fonctionnement.",
+      "idee_cle": "Quatre groupes de symptômes, plus d'un mois.",
+      "sources": [
+        "Diagnostic dias 45-50"
+      ],
+      "liens": [
+        "PTR-C02-N07",
+        "PTR-C02-N09",
+        "PTR-C02-N13",
+        "PTR-C02-N14",
+        "PTR-C02-N15",
+        "PTR-C02-N16",
+        "PTR-C02-N18",
+        "PTR-C02-N19",
+        "PTR-C02-N20",
+        "PTR-C02-N22",
+        "PTR-C02-N30"
+      ],
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-N18",
+      "titre": "Symptômes envahissants (critère B)",
+      "definition": "① Souvenirs involontaires\n② Rêves répétitifs\n③ Réactions dissociatives, flashbacks\n④ Détresse face aux indices\n⑤ Réactions physiologiques",
+      "idee_cle": "Le trauma revient sans être invité.",
+      "sources": [
+        "Diagnostic dia 47"
+      ],
+      "liens": [
+        "PTR-C02-N17",
+        "PTR-C02-N23",
+        "PTR-C02-N28"
+      ]
+    },
+    {
+      "id": "PTR-C02-N19",
+      "titre": "Cognitions et humeur (critère D)",
+      "definition": "① Oubli d'un aspect important\n② Croyances négatives sur soi, les autres, le monde\n③ Blâme de soi ou d'autrui\n④ État émotionnel négatif\n⑤ Perte d'intérêt\n⑥ Détachement\n⑦ Plus d'émotions positives",
+      "idee_cle": "Le groupe créé par le DSM-5.",
+      "sources": [
+        "Diagnostic dia 49"
+      ],
+      "liens": [
+        "PTR-C02-N17",
+        "PTR-C02-N22",
+        "PTR-C02-N40"
+      ]
+    },
+    {
+      "id": "PTR-C02-N20",
+      "titre": "Éveil et réactivité (critère E)",
+      "definition": "① Irritabilité, colère\n② Comportement irréfléchi ou autodestructeur\n③ Hypervigilance\n④ Sursaut exagéré\n⑤ Concentration difficile\n⑥ Sommeil perturbé",
+      "idee_cle": "Le corps reste en alerte.",
+      "sources": [
+        "Diagnostic dia 50"
+      ],
+      "liens": [
+        "PTR-C02-N17",
+        "PTR-C02-N22",
+        "PTR-C02-N23"
+      ],
+      "pieges": "La dia 50 est titrée « D » : c'est le critère E de la dia 45."
+    },
+    {
+      "id": "PTR-C02-N21",
+      "titre": "ESPT (DSM-IV-TR)",
+      "definition": "① A : menace et réaction de peur, d'impuissance ou d'horreur\n② B : reviviscence\n③ C : évitement et émoussement\n④ D : activation neurovégétative\nPlus d'un mois. Aigu avant 3 mois, chronique après.",
+      "idee_cle": "Trois groupes de symptômes, et un vécu exigé.",
+      "sources": [
+        "Diagnostic dias 44, 51-54"
+      ],
+      "liens": [
+        "PTR-C02-N10",
+        "PTR-C02-N15",
+        "PTR-C02-N22"
+      ]
+    },
+    {
+      "id": "PTR-C02-N22",
+      "titre": "Du DSM-IV au DSM-5",
+      "definition": "① Sort des troubles anxieux\n② Quatre formes d'exposition ; réaction plus demandée\n③ Évitement séparé des cognitions et de l'humeur\n④ Quatre groupes de symptômes au lieu de trois",
+      "idee_cle": "Moins de vécu exigé, plus de place à l'humeur.",
+      "sources": [
+        "Diagnostic dias 43-54"
+      ],
+      "liens": [
+        "PTR-C02-N10",
+        "PTR-C02-N15",
+        "PTR-C02-N16",
+        "PTR-C02-N17",
+        "PTR-C02-N19",
+        "PTR-C02-N20",
+        "PTR-C02-N21",
+        "PTR-C02-N40"
+      ],
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-N23",
+      "titre": "Cercle vicieux du PTSD",
+      "definition": "① Reviviscences\n② État d'alerte permanent\n③ Évitements et contrôle\n④ Rigidité\n⑤ Adaptation empêchée, troubles maintenus\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Se protéger entretient le trouble.",
+      "exemple": "Cauchemars, peur de dormir, somnifères ou alcool, sommeil toujours perturbé, cauchemars.",
+      "sources": [
+        "Diagnostic dias 55-60"
+      ],
+      "liens": [
+        "PTR-C02-N13",
+        "PTR-C02-N18",
+        "PTR-C02-N20"
+      ]
+    },
+    {
+      "id": "PTR-C02-N24",
+      "titre": "Traumatisme psychique",
+      "definition": "Vécu dans la frayeur, l'horreur, l'impuissance, l'absence de secours.\nConfrontation soudaine avec le réel de la mort.",
+      "idee_cle": "La personne se voit mourir.",
+      "sources": [
+        "Diagnostic dia 62"
+      ],
+      "liens": [
+        "PTR-C02-N02",
+        "PTR-C02-N25",
+        "PTR-C02-N28"
+      ]
+    },
+    {
+      "id": "PTR-C02-N25",
+      "titre": "Stress adapté et stress dépassé",
+      "definition": "Stress : réaction de l'organisme face à une agression ou à une menace, qui favorise l'adaptation.\nTrop intense, prolongé ou répété, il devient dépassé.",
+      "idee_cle": "Le stress aide, jusqu'à un certain point.",
+      "sources": [
+        "Diagnostic dias 63, 66"
+      ],
+      "liens": [
+        "PTR-C02-N24",
+        "PTR-C02-N26",
+        "PTR-C02-N27",
+        "PTR-C02-N39"
+      ]
+    },
+    {
+      "id": "PTR-C02-N26",
+      "titre": "CINÉ (Lupien)",
+      "definition": "Une situation est stressante avec au moins une caractéristique :\n① Contrôle perdu\n② Imprévisibilité\n③ Nouveauté\n④ Ego menacé",
+      "idee_cle": "Une seule suffit.",
+      "auteurs": [
+        "Lupien (2010)"
+      ],
+      "exemple": "Parler devant un groupe : ego menacé.",
+      "sources": [
+        "Diagnostic dias 64-65"
+      ],
+      "liens": [
+        "PTR-C02-N25"
+      ],
+      "refs": [
+        "PTR-C02-R06"
+      ]
+    },
+    {
+      "id": "PTR-C02-N27",
+      "titre": "Combattre, fuir ou figer",
+      "definition": "Trois réponses au danger, vestiges de l'évolution.\nAdaptatives à court terme.\nPathologiques à long terme et/ou quand l'agent stressant a disparu.",
+      "idee_cle": "Utile sur le moment, coûteux si cela dure.",
+      "auteurs": [
+        "Baldwin (2013)",
+        "Lupien (2010)"
+      ],
+      "sources": [
+        "Diagnostic dia 66"
+      ],
+      "liens": [
+        "PTR-C02-N25",
+        "PTR-C02-N35"
+      ],
+      "refs": [
+        "PTR-C02-R06",
+        "PTR-C02-R07"
+      ]
+    },
+    {
+      "id": "PTR-C02-N28",
+      "titre": "Souvenir et reviviscence",
+      "definition": "« Les personnes traumatisées ont des symptômes à la place de souvenirs. »\nLa reviviscence est multisensorielle : elle touche les cinq sens.",
+      "idee_cle": "Le souvenir se raconte, la reviviscence se revit.",
+      "auteurs": [
+        "Harvey, cité par Fisher (2012)"
+      ],
+      "sources": [
+        "Diagnostic dia 67"
+      ],
+      "liens": [
+        "PTR-C02-N18",
+        "PTR-C02-N24",
+        "PTR-C02-N35"
+      ]
+    },
+    {
+      "id": "PTR-C02-N29",
+      "titre": "Traumatisé et victime",
+      "definition": "Traumatisme : souffrance interne, à soulager.\nVictime : besoin de reconnaissance, de sanction, d'indemnisation, par la société et la justice.",
+      "idee_cle": "On est victime de quelque chose, pas victime tout court.",
+      "exemple": "On peut être victime sans être traumatisé.",
+      "sources": [
+        "Diagnostic dias 68-69"
+      ],
+      "liens": [
+        "PTR-C02-N02"
+      ]
+    },
+    {
+      "id": "PTR-C02-N30",
+      "titre": "Limites du DSM face au trauma",
+      "definition": "① Événement défini de façon trop restreinte\n② Diversité des symptômes mal prise en compte\n③ Insuffisant pour les traumas répétés et prolongés\n④ Préjudice possible si tous les critères ne sont pas remplis",
+      "idee_cle": "Taillé pour l'événement unique.",
+      "auteurs": [
+        "Finkelhor et Browne (1985)"
+      ],
+      "sources": [
+        "Diagnostic dia 70"
+      ],
+      "liens": [
+        "PTR-C02-N04",
+        "PTR-C02-N11",
+        "PTR-C02-N17",
+        "PTR-C02-N31",
+        "PTR-C02-N33"
+      ],
+      "refs": [
+        "PTR-C02-R08"
+      ]
+    },
+    {
+      "id": "PTR-C02-N31",
+      "titre": "Trauma de type I",
+      "definition": "Événement isolé, imprévu et limité dans le temps.\nSouvenirs détaillés, peurs spécifiques, recherche de sens.\nTableau proche du DSM.",
+      "idee_cle": "Une fois, sans prévenir.",
+      "auteurs": [
+        "Terr (1991)"
+      ],
+      "exemple": "Un accident de voiture.",
+      "sources": [
+        "Diagnostic dias 71-72"
+      ],
+      "liens": [
+        "PTR-C02-N30",
+        "PTR-C02-N32"
+      ],
+      "refs": [
+        "PTR-C02-R09"
+      ]
+    },
+    {
+      "id": "PTR-C02-N32",
+      "titre": "Trauma de type II",
+      "definition": "Exposition répétée, prolongée et multiple, le plus souvent interpersonnelle.\nSymptômes du type I, plus :\n① Déni\n② Refoulement\n③ Dissociation\n④ Rage détournée vers soi",
+      "idee_cle": "Le répété oblige à se défendre, et change la personnalité.",
+      "auteurs": [
+        "Terr (1991)"
+      ],
+      "exemple": "Des violences conjugales répétées.",
+      "sources": [
+        "Diagnostic dias 71-72"
+      ],
+      "liens": [
+        "PTR-C02-N31",
+        "PTR-C02-N33",
+        "PTR-C02-N35"
+      ],
+      "refs": [
+        "PTR-C02-R09"
+      ]
+    },
+    {
+      "id": "PTR-C02-N33",
+      "titre": "Trauma complexe",
+      "definition": "Double réalité :\n① Exposition prolongée à des situations envahissantes, interpersonnelles\n② Effets multiples et durables sur le fonctionnement\nIl survient à des périodes-clés du développement, souvent avec trahison.",
+      "idee_cle": "Celui qui devait protéger est celui qui fait mal.",
+      "auteurs": [
+        "Cook et al. (2005)",
+        "Courtois et Ford (2013)"
+      ],
+      "exemple": "Un enfant maltraité pendant des années par un parent.",
+      "sources": [
+        "Diagnostic dias 73-74"
+      ],
+      "liens": [
+        "PTR-C02-N30",
+        "PTR-C02-N32",
+        "PTR-C02-N34",
+        "PTR-C02-N37",
+        "PTR-C02-N38"
+      ],
+      "pieges": "Répété et interpersonnel ne suffisent pas à le distinguer du type II : ajouter la période du développement et l'effet durable.",
+      "refs": [
+        "PTR-C02-R10",
+        "PTR-C02-R11"
+      ]
+    },
+    {
+      "id": "PTR-C02-N34",
+      "titre": "Syndrome de Herman",
+      "definition": "Altérations, après des événements prolongés et répétés :\n① De la régulation des affects\n② De la conscience\n③ De la perception de soi\n④ Des relations",
+      "idee_cle": "Affects, conscience, soi, relations.",
+      "auteurs": [
+        "Herman (1992)"
+      ],
+      "sources": [
+        "Diagnostic dia 75"
+      ],
+      "liens": [
+        "PTR-C02-N33",
+        "PTR-C02-N37"
+      ],
+      "refs": [
+        "PTR-C02-R12"
+      ]
+    },
+    {
+      "id": "PTR-C02-N35",
+      "titre": "Dissociation",
+      "definition": "Mécanisme de défense automatique : être là sans être là.\nMise à distance émotionnelle, corporelle et par rapport à la réalité.\nPas nécessairement pathologique, avec un impact sur la mémoire.",
+      "idee_cle": "Se couper pour ne pas s'effondrer.",
+      "exemple": "Sylvie, dans un attentat, reste figée au lieu de fuir.",
+      "sources": [
+        "Diagnostic dias 77-78"
+      ],
+      "liens": [
+        "PTR-C02-N10",
+        "PTR-C02-N27",
+        "PTR-C02-N28",
+        "PTR-C02-N32",
+        "PTR-C02-N36"
+      ]
+    },
+    {
+      "id": "PTR-C02-N36",
+      "titre": "Dépersonnalisation et déréalisation",
+      "definition": "Dépersonnalisation : ne pas reconnaître son corps, ou se sentir extérieur à soi.\nDéréalisation : le monde ne semble pas vrai.",
+      "idee_cle": "Dépersonnalisation : moi. Déréalisation : le monde.",
+      "exemple": "Ne pas se reconnaître dans le miroir : dépersonnalisation. Vivre comme dans un film : déréalisation.",
+      "sources": [
+        "Diagnostic dia 79"
+      ],
+      "liens": [
+        "PTR-C02-N35"
+      ],
+      "pieges": "Décorporation : impression de sortir de son corps, citée à part dans le cours. Dans le DSM-5, elle relève de la dépersonnalisation.",
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-N37",
+      "titre": "Modèle de Brewin",
+      "definition": "PTSD complexe = deux ensembles liés :\n① PTSD : revivre, éviter, sentiment de menace\n② Organisation de soi perturbée : affects dérégulés, image de soi négative, relations perturbées\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Le PTSD, plus une atteinte du soi.",
+      "auteurs": [
+        "Brewin et al. (2017)"
+      ],
+      "sources": [
+        "Diagnostic dia 81"
+      ],
+      "liens": [
+        "PTR-C02-N33",
+        "PTR-C02-N34",
+        "PTR-C02-N38"
+      ],
+      "refs": [
+        "PTR-C02-R15"
+      ]
+    },
+    {
+      "id": "PTR-C02-N38",
+      "titre": "Trauma complexe et TPL",
+      "definition": "Quatre symptômes distinguent le TPL :\n① Efforts démesurés pour éviter l'abandon\n② Sens de soi instable\n③ Relations instables\n④ Impulsivité",
+      "idee_cle": "Soi négatif dans le PTSD complexe, soi instable dans le TPL.",
+      "auteurs": [
+        "Cloitre et al. (2014)"
+      ],
+      "sources": [
+        "Diagnostic dia 82"
+      ],
+      "liens": [
+        "PTR-C02-N33",
+        "PTR-C02-N37"
+      ],
+      "pieges": "Le vide, la culpabilité et la dysrégulation des affects sont élevés dans les deux.",
+      "refs": [
+        "PTR-C02-R16"
+      ]
+    },
+    {
+      "id": "PTR-C02-N39",
+      "titre": "Trois phases du syndrome post-traumatique",
+      "definition": "① Immédiate : stress adapté ou dépassé\n② Post-immédiate : évolution et surveillance, le stress s'éteint ou la névrose s'installe\n③ Différée : séquelles, ce n'est plus du stress",
+      "idee_cle": "La réaction immédiate ne prédit pas la suite.",
+      "sources": [
+        "Diagnostic dias 83-86"
+      ],
+      "liens": [
+        "PTR-C02-N06",
+        "PTR-C02-N12",
+        "PTR-C02-N25"
+      ]
+    },
+    {
+      "id": "PTR-C02-N40",
+      "titre": "Versants anxieux et dépressif",
+      "definition": "Versant anxieux : domine en phase aiguë, puis diminue si la personne dépasse l'événement.\nVersant dépressif : augmente avec le temps, domine souvent en phase chronique.",
+      "idee_cle": "D'abord l'anxiété, puis la dépression.",
+      "exemple": "Un trauma ancien, de l'enfance, donne souvent un tableau surtout dépressif.",
+      "sources": [
+        "Diagnostic dias 43, 49",
+        "Notes d'une étudiante, p. 10, 15 et 16"
+      ],
+      "liens": [
+        "PTR-C02-N07",
+        "PTR-C02-N15",
+        "PTR-C02-N19",
+        "PTR-C02-N22"
+      ],
+      "pieges": "Dans le DSM-5, le versant dépressif apparaît dans le critère D, cognitions et humeur."
+    }
+  ],
+  "questions": [
+    {
+      "id": "PTR-C02-Q001",
+      "notion": "PTR-C02-N33",
+      "type": "ouverte",
+      "enonce": "Définissez le trauma de type I, le trauma de type II et le trauma complexe. Donnez un exemple pour chacun.",
+      "reponse_modele": "① Type I (Terr, 1991).\nUn événement isolé, imprévu et limité dans le temps.\nIl laisse des souvenirs détaillés et des peurs spécifiques, proches du tableau du DSM.\nExemple : un accident de voiture.\n\n② Type II (Terr, 1991).\nUne exposition répétée, prolongée et multiple à des événements extrêmes, le plus souvent interpersonnels.\nAux symptômes du type I s'ajoutent des mécanismes de défense : déni, refoulement, dissociation, rage détournée vers soi.\nLa personnalité change.\nExemple : des violences conjugales répétées.\n\n③ Trauma complexe (Cook, 2005 ; Courtois et Ford, 2013).\nUne double réalité : une exposition prolongée à des situations envahissantes, et des effets multiples et durables.\nIl est interpersonnel, implique souvent la trahison et survient à des périodes-clés du développement.\nExemple : un enfant maltraité pendant des années par le parent qui devait le protéger.",
+      "criteres": [
+        {
+          "texte": "Type I : isolé, imprévu, limité dans le temps",
+          "points": 2
+        },
+        {
+          "texte": "Type II : répété, prolongé, le plus souvent interpersonnel",
+          "points": 2
+        },
+        {
+          "texte": "Type II : mécanismes de défense et personnalité",
+          "points": 1
+        },
+        {
+          "texte": "Complexe : exposition prolongée et effets durables",
+          "points": 2
+        },
+        {
+          "texte": "Complexe : développement, trahison",
+          "points": 1.5
+        },
+        {
+          "texte": "Un exemple juste pour chacun",
+          "points": 1.5
+        }
+      ],
+      "longueur": "12 lignes environ",
+      "explication": "Pour ne pas confondre type II et trauma complexe, ajoutez la période du développement, la trahison et l'effet durable.",
+      "difficulte": 2,
+      "source": "BDQ janvier 2024, question 8 ; BDQ janvier 2025, question 7",
+      "origine": "examen",
+      "refs": [
+        "PTR-C02-R09",
+        "PTR-C02-R10",
+        "PTR-C02-R11"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q002",
+      "notion": "PTR-C02-N31",
+      "type": "qcm",
+      "enonce": "Un événement imprévisible et isolé correspond à :",
+      "choix": [
+        "Un trauma de type I",
+        "Un trauma de type II",
+        "Un trauma primaire",
+        "Un trauma complexe"
+      ],
+      "bonne": 0,
+      "explication": "Type I : isolé, imprévu, limité dans le temps.\nLe type II est répété ou prolongé.\nUn trauma « primaire » dit qui est touché, pas combien de fois.",
+      "difficulte": 1,
+      "source": "BDQ janvier 2026, QCM 6",
+      "origine": "examen",
+      "refs": [
+        "PTR-C02-R09"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q003",
+      "notion": "PTR-C02-N36",
+      "type": "qcm",
+      "enonce": "En consultation, une personne parle d'un événement, puis s'arrête soudain, le regard fixe. Elle dit avoir l'impression de sortir de son corps et de voir la scène de l'extérieur. De quoi s'agit-il ?",
+      "choix": [
+        "Déréalisation",
+        "Dépersonnalisation"
+      ],
+      "bonne": 1,
+      "explication": "L'étrangeté porte sur elle-même et son corps : c'est une dépersonnalisation.\nLe cours cite aussi la décorporation (sortir de son corps), absente des propositions.\nDans la déréalisation, c'est le monde qui ne semble pas vrai.\nLe corrigé officiel est inconnu : en août 2026, les étudiants étaient partagés. La réponse suit la définition du DSM-5.",
+      "difficulte": 3,
+      "source": "BDQ août 2026, QCM 35",
+      "origine": "examen",
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q004",
+      "notion": "PTR-C02-N40",
+      "type": "flash",
+      "enonce": "Quels sont les deux versants des symptômes du traumatisme, et comment évoluent-ils dans le temps ?",
+      "reponse": "Anxieux : domine en phase aiguë, puis diminue.\nDépressif : augmente et domine en phase chronique.",
+      "explication": "Le DSM-5 rend le versant dépressif visible : l'ESPT sort des troubles anxieux et le critère D apparaît.\nL'évolution dans le temps vient des notes d'une étudiante ; les dias ne la donnent pas.",
+      "difficulte": 2,
+      "source": "BDQ janvier 2024, question 10 ; BDQ janvier 2025, question 11 ; Diagnostic dias 43, 49 ; notes d'une étudiante, p. 10 et 16",
+      "origine": "examen"
+    },
+    {
+      "id": "PTR-C02-Q005",
+      "notion": "PTR-C02-N22",
+      "type": "ouverte",
+      "enonce": "Comment le diagnostic d'ESPT a-t-il évolué entre le DSM-IV et le DSM-5 ?",
+      "reponse_modele": "① La catégorie.\nDans le DSM-IV, l'ESPT est un trouble anxieux.\nLe DSM-5 crée une catégorie propre : les troubles liés à des stress ou à des traumatismes.\n\n② L'événement (critère A).\nLe DSM-IV demande deux éléments : une menace et une réaction de peur, d'impuissance ou d'horreur.\nLe DSM-5 ne demande plus cette réaction.\nIl précise quatre formes d'exposition : directe, témoin, proche, répétée ou extrême.\nIl cite les violences sexuelles.\n\n③ Les groupes de symptômes.\nOn passe de trois à quatre groupes.\nL'évitement et l'émoussement étaient réunis.\nLe DSM-5 isole l'évitement (C) et crée les altérations négatives des cognitions et de l'humeur (D).\n\n④ Des symptômes nouveaux.\nCroyances négatives, blâme de soi ou d'autrui, état émotionnel négatif, comportement autodestructeur.\n\n⑤ Ce qui ne change pas.\nPlus d'un mois, avec souffrance ou altération du fonctionnement.",
+      "criteres": [
+        {
+          "texte": "Sort des troubles anxieux, nouvelle catégorie",
+          "points": 2
+        },
+        {
+          "texte": "Critère A : réaction de peur, d'impuissance ou d'horreur supprimée",
+          "points": 2
+        },
+        {
+          "texte": "Critère A : quatre formes d'exposition",
+          "points": 2
+        },
+        {
+          "texte": "Quatre groupes au lieu de trois, évitement isolé, groupe D",
+          "points": 3
+        },
+        {
+          "texte": "Durée inchangée : plus d'un mois",
+          "points": 1
+        }
+      ],
+      "longueur": "12 lignes environ",
+      "explication": "Le plus important : la réaction de peur disparaît du critère A, et un groupe « cognitions et humeur » apparaît.",
+      "difficulte": 3,
+      "source": "Diagnostic dias 43-54",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q006",
+      "notion": "PTR-C02-N02",
+      "type": "flash",
+      "enonce": "Pourquoi un même événement ne traumatise-t-il pas tout le monde ?",
+      "reponse": "L'événement n'est qu'un agent possible : pas de lien obligé ni inflexible avec le trauma.",
+      "explication": "C'est aussi pourquoi il existe des expertises en matière de dommages.",
+      "difficulte": 1,
+      "source": "Diagnostic dias 10, 12, 14",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q007",
+      "notion": "PTR-C02-N05",
+      "type": "flash",
+      "enonce": "De quels trois éléments dépend la vulnérabilité face au stress ?",
+      "reponse": "① Les caractéristiques de l'événement\n② Les ressources de la personne\n③ Son environnement",
+      "explication": "Lyons-Ruth et al. (1999).\nOn oublie souvent l'environnement.",
+      "difficulte": 1,
+      "source": "Diagnostic dia 14",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q008",
+      "notion": "PTR-C02-N16",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre formes d'exposition du critère A, dans le DSM-5 ?",
+      "reponse": "① Directe\n② Témoin direct\n③ Nouvelle concernant un proche\n④ Exposition répétée ou extrême à des caractéristiques aversives",
+      "explication": "Elles valent pour l'état de stress aigu et pour l'ESPT.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 23, 46",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q009",
+      "notion": "PTR-C02-N17",
+      "type": "flash",
+      "enonce": "Quels sont les quatre groupes de symptômes de l'ESPT, dans le DSM-5 ?",
+      "reponse": "① Symptômes envahissants\n② Évitement\n③ Altérations négatives des cognitions et de l'humeur\n④ Altération de l'éveil et de la réactivité",
+      "explication": "Ce sont les critères B, C, D et E.\nLe DSM-IV en avait trois.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 45-50",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q010",
+      "notion": "PTR-C02-N09",
+      "type": "flash",
+      "enonce": "Dans le DSM-5, combien de symptômes et quelle durée pour un état de stress aigu ?",
+      "reponse": "Au moins 9 symptômes sur 14, de 3 jours à 1 mois.",
+      "explication": "Les cinq catégories : envahissants, humeur négative, dissociatifs, évitement, éveil.\nAucune n'est obligatoire.",
+      "difficulte": 3,
+      "source": "Diagnostic dias 22-27",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q011",
+      "notion": "PTR-C02-N19",
+      "type": "qcm",
+      "enonce": "Lequel de ces symptômes appartient au critère D de l'ESPT (DSM-5) ?",
+      "choix": [
+        "Avoir des flashbacks de la scène",
+        "Se blâmer pour ce qui est arrivé",
+        "Éviter les endroits qui rappellent l'événement",
+        "Avoir un comportement autodestructeur"
+      ],
+      "bonne": 1,
+      "explication": "Se blâmer est une distorsion cognitive : critère D, cognitions et humeur.\nLe comportement autodestructeur piège souvent : il relève du critère E, éveil et réactivité.\nLes flashbacks relèvent du critère B, les rappels évités du critère C.",
+      "difficulte": 3,
+      "source": "Diagnostic dias 47-50",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q012",
+      "notion": "PTR-C02-N21",
+      "type": "flash",
+      "enonce": "Quelle réaction le DSM-IV exigeait-il dans le critère A, supprimée par le DSM-5 ?",
+      "reponse": "Une peur intense, un sentiment d'impuissance ou d'horreur.",
+      "explication": "Dans le DSM-IV, il fallait une menace et cette réaction.\nLe DSM-5 précise plutôt les formes d'exposition.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 46, 51",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R05"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q013",
+      "notion": "PTR-C02-N15",
+      "type": "qcm",
+      "enonce": "Où le DSM-5 classe-t-il l'ESPT ?",
+      "choix": [
+        "Dans les troubles anxieux",
+        "Dans les troubles dissociatifs",
+        "Dans les troubles liés à des stress ou traumas",
+        "Dans les troubles somatiques et apparentés",
+        "Dans les troubles de l'adaptation"
+      ],
+      "bonne": 2,
+      "explication": "En 2013, l'ESPT quitte les troubles anxieux, où il était depuis le DSM-III.\nLe cours relie ce changement à l'intérêt du public et des professionnels.",
+      "difficulte": 1,
+      "source": "Diagnostic dias 42-43",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q014",
+      "notion": "PTR-C02-N07",
+      "type": "qcm",
+      "enonce": "Six semaines après une agression, une femme a toujours des flashbacks, évite sa rue, se blâme, dort mal et sursaute. Elle ne travaille plus. Quel diagnostic du DSM-5 envisager ?",
+      "choix": [
+        "Un état de stress aigu",
+        "Une réaction normale, sans diagnostic",
+        "Une réaction aiguë à un facteur de stress",
+        "Un état de stress post-traumatique"
+      ],
+      "bonne": 3,
+      "explication": "Après un mois, l'état de stress aigu n'est plus possible.\nDes symptômes des quatre groupes, plus d'un mois et une altération du fonctionnement : l'ESPT est à envisager.\nLa réaction aiguë (CIM-10) dure quelques heures ou quelques jours.",
+      "difficulte": 3,
+      "source": "Diagnostic dias 18-19, 22, 45",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q015",
+      "notion": "PTR-C02-N11",
+      "type": "qcm",
+      "enonce": "À propos de l'état de stress aigu, quelle affirmation est fausse ?",
+      "choix": [
+        "Il annonce nécessairement un PTSD",
+        "Il peut comporter des symptômes dissociatifs",
+        "Il est discuté, car il risque de psychiatriser le normal",
+        "Il oblige à distinguer réactions normales et pathologiques"
+      ],
+      "bonne": 0,
+      "explication": "Il n'est pas nécessairement prédicteur d'un PTSD : certaines personnes vont bien ensuite.\nLes trois autres affirmations viennent du cours.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 25, 34",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q016",
+      "notion": "PTR-C02-N12",
+      "type": "flash",
+      "enonce": "Névrose traumatique et névrose post-traumatique : quelle différence ?",
+      "reponse": "La première met l'accent sur le trauma, resté actuel.\nLa seconde, sur les troubles secondaires au trauma.",
+      "explication": "Reviviscence et évitement d'un côté.\nTroubles dépressifs, anxieux ou phobiques de l'autre.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 35",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q017",
+      "notion": "PTR-C02-N23",
+      "type": "qcm",
+      "enonce": "Un homme fait des cauchemars depuis un accident. Il a peur de dormir, puis boit pour y arriver. Selon le cercle vicieux du PTSD, que se passe-t-il ensuite ?",
+      "choix": [
+        "Le sommeil revient et les cauchemars s'éteignent",
+        "L'alcool efface le souvenir de l'accident",
+        "Le sommeil reste perturbé et les cauchemars reviennent",
+        "L'alerte baisse, ce qui permet l'adaptation",
+        "La peur de dormir disparaît avec l'habitude"
+      ],
+      "bonne": 2,
+      "explication": "L'alcool vise à soulager, mais empêche l'adaptation et maintient le trouble.\nLe soulagement est un piège : le problème de sommeil reste présent.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 55-60",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q018",
+      "notion": "PTR-C02-N24",
+      "type": "flash",
+      "enonce": "À quoi le traumatisme psychique confronte-t-il soudainement la personne ?",
+      "reponse": "Au réel de la mort.",
+      "explication": "Il est vécu dans la frayeur, l'horreur, l'impuissance et l'absence de secours.",
+      "difficulte": 1,
+      "source": "Diagnostic dia 62",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q019",
+      "notion": "PTR-C02-N25",
+      "type": "qcm",
+      "enonce": "Quand un stress adapté devient-il un stress dépassé ?",
+      "choix": [
+        "Dès qu'il touche le corps",
+        "Quand il est trop intense, prolongé ou répété",
+        "Quand il vient de processus internes et non externes"
+      ],
+      "bonne": 1,
+      "explication": "Le stress est d'abord utile : il mobilise les ressources.\nIl devient dépassé s'il est trop intense, prolongé ou répété.\nUn stress interne ou nouveau peut rester adapté.",
+      "difficulte": 1,
+      "source": "Diagnostic dias 63-66",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q020",
+      "notion": "PTR-C02-N26",
+      "type": "flash",
+      "enonce": "Que signifie CINÉ, pour une situation stressante ?",
+      "reponse": "① Contrôle perdu\n② Imprévisibilité\n③ Nouveauté\n④ Ego menacé",
+      "explication": "Lupien (2010).\nUne seule de ces caractéristiques suffit.",
+      "difficulte": 1,
+      "source": "Diagnostic dia 64",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R06"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q021",
+      "notion": "PTR-C02-N28",
+      "type": "flash",
+      "enonce": "Complétez : « Les personnes traumatisées ont des … à la place de … »",
+      "reponse": "Des symptômes à la place de souvenirs.",
+      "explication": "Harvey, cité par Fisher (2012).\nLa reviviscence se revit ; elle ne se raconte pas comme un souvenir.",
+      "difficulte": 1,
+      "source": "Diagnostic dia 67",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q022",
+      "notion": "PTR-C02-N29",
+      "type": "qcm",
+      "enonce": "Quelle affirmation distingue bien victime et traumatisme ?",
+      "choix": [
+        "Toute victime d'un acte grave est traumatisée",
+        "Le trauma demande une sanction, la victime un soulagement",
+        "Déposer plainte est la première étape du soin",
+        "On peut être victime sans être traumatisé"
+      ],
+      "bonne": 3,
+      "explication": "Le statut de victime implique la société et la justice : reconnaissance, sanction, indemnisation.\nLe traumatisme est une souffrance interne.\nOn peut donc être victime sans être traumatisé.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 68-69",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q023",
+      "notion": "PTR-C02-N30",
+      "type": "qcm",
+      "enonce": "Quelle limite du DSM le cours relève-t-il à propos du trauma ?",
+      "choix": [
+        "L'événement traumatique est défini de façon trop restreinte",
+        "Il rend mal compte de la diversité des symptômes des victimes",
+        "Il ne suffit pas à décrire les effets de traumas répétés",
+        "Un usage strict peut porter préjudice à certaines victimes",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 2,
+      "explication": "Toutes viennent de la même dia.\nElles préparent les autres classifications : type I, type II et trauma complexe.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 70",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R08"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q024",
+      "notion": "PTR-C02-N31",
+      "type": "flash",
+      "enonce": "Quelles sont les conséquences typiques d'un trauma de type I ?",
+      "reponse": "① Souvenirs détaillés\n② Peurs spécifiques à l'événement\n③ Hallucinations ou recherche de sens",
+      "explication": "Terr (1991) : des réponses conditionnées à l'événement, proches du tableau du DSM.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 72",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R09"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q025",
+      "notion": "PTR-C02-N32",
+      "type": "flash",
+      "enonce": "Quels quatre mécanismes de défense s'ajoutent dans le trauma de type II ?",
+      "reponse": "① Déni\n② Refoulement\n③ Dissociation\n④ Rage détournée vers soi",
+      "explication": "Ils protègent le soi, mais conduisent à d'importants changements de la personnalité.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 72",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R09"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q026",
+      "notion": "PTR-C02-N33",
+      "type": "qcm",
+      "enonce": "Un trauma répété et interpersonnel peut être de type II ou complexe. Qu'est-ce qui oriente vers le trauma complexe ?",
+      "choix": [
+        "Il est imprévu et limité dans le temps",
+        "Il provoque des peurs spécifiques à l'événement",
+        "Il survient à une période-clé du développement",
+        "Il touche plusieurs victimes à la fois",
+        "Il est causé par un inconnu"
+      ],
+      "bonne": 2,
+      "explication": "Répété et interpersonnel : les deux le sont le plus souvent.\nLe trauma complexe y ajoute la période-clé du développement et l'effet durable.\nEn août 2026, une question proche a partagé les étudiants (« interpersonnel et dure dans le temps »).",
+      "difficulte": 3,
+      "source": "Diagnostic dias 71-74",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R10",
+        "PTR-C02-R11"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q027",
+      "notion": "PTR-C02-N34",
+      "type": "flash",
+      "enonce": "Quelles quatre altérations Herman décrit-elle après des événements prolongés et répétés ?",
+      "reponse": "① Régulation des affects\n② Conscience\n③ Perception de soi\n④ Relations",
+      "explication": "Herman (1992).\nTrois d'entre elles se retrouvent dans l'organisation de soi, chez Brewin : affects, soi, relations.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 75",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R12"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q028",
+      "notion": "PTR-C02-N35",
+      "type": "flash",
+      "enonce": "À quoi sert la dissociation pendant un événement traumatique ?",
+      "reponse": "C'est une défense : mettre à distance émotions, corps et réalité pour éviter l'effondrement.",
+      "explication": "Elle est automatique et n'est pas nécessairement pathologique.\nElle a un impact sur la mémoire.",
+      "difficulte": 1,
+      "source": "Diagnostic dia 78",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q029",
+      "notion": "PTR-C02-N37",
+      "type": "qcm",
+      "enonce": "Dans le modèle de Brewin, lequel de ces symptômes relève de l'organisation de soi, et non du PTSD ?",
+      "choix": [
+        "Sursauter au moindre bruit",
+        "Avoir des flashbacks",
+        "Se sentir sans valeur",
+        "Faire des rêves de l'événement",
+        "Éviter des pensées liées à l'événement",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 2,
+      "fin_fixe": 1,
+      "explication": "Se sentir sans valeur : image de soi négative, donc organisation de soi.\nSursaut et hyperactivation relèvent du sentiment de menace, dans le PTSD.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 81",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R15"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q030",
+      "notion": "PTR-C02-N38",
+      "type": "flash",
+      "enonce": "Quels quatre symptômes distinguent le trouble borderline du trauma complexe ?",
+      "reponse": "① Efforts démesurés pour éviter l'abandon\n② Sens de soi instable\n③ Relations instables\n④ Impulsivité",
+      "explication": "Cloitre et al. (2014).\nSe sentir vide ou coupable ne suffit pas : c'est élevé dans les deux.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 82",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R16"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q031",
+      "notion": "PTR-C02-N39",
+      "type": "qcm",
+      "enonce": "Juste après un accident, un homme reste sidéré. Que peut-on en conclure, selon la psychiatrie francophone ?",
+      "choix": [
+        "Il développera une névrose traumatique durable",
+        "Son stress est adapté à la situation",
+        "Il est déjà en phase différée",
+        "Il n'a pas été exposé à un vrai trauma",
+        "Son stress est dépassé, sans pronostic possible",
+        "Il faut poser un diagnostic de PTSD",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 1,
+      "explication": "La phase immédiate ne correspond pas à un état pathologique durable.\nC'est pendant la phase post-immédiate que l'on surveille l'évolution.\nLa sidération est un signe de stress dépassé, pas adapté.",
+      "difficulte": 3,
+      "source": "Diagnostic dias 83-86",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q032",
+      "notion": "PTR-C02-N04",
+      "type": "flash",
+      "enonce": "Quels sont les trois critères de la définition élargie d'un événement traumatique ?",
+      "reponse": "① Vécu comme bouleversant, dépassant les capacités de la personne\n② Atteinte à l'intégrité physique ou psychologique\n③ Symptômes psychologiques qui perdurent",
+      "explication": "Briere et Scott (2014) ; Nirit et Alpert (2012).\nElle répond à une critique : la définition du DSM-5 serait trop restreinte.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 13",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R03"
+      ]
+    },
+    {
+      "id": "PTR-C02-Q033",
+      "notion": "PTR-C02-N14",
+      "type": "qcm",
+      "enonce": "Que dit la CIM-10 de l'ESPT ?",
+      "choix": [
+        "Il commence toujours juste après l'événement",
+        "Il exige des antécédents de type névrotique",
+        "Il guérit dans la plupart des cas",
+        "Il devient le plus souvent chronique"
+      ],
+      "bonne": 2,
+      "explication": "La guérison est la règle, mais l'évolution fluctue et peut devenir chronique.\nLes traits de personnalité et les antécédents favorisent le trouble, sans être nécessaires ni suffisants.\nLa réponse peut être différée : quelques semaines à quelques mois.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 39-41",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q034",
+      "notion": "PTR-C02-N27",
+      "type": "flash",
+      "enonce": "Combattre, fuir ou figer : quand ces réponses deviennent-elles pathologiques ?",
+      "reponse": "À long terme et/ou quand l'agent stressant a disparu.",
+      "explication": "Vestiges de l'évolution, elles sont adaptatives à court terme.",
+      "difficulte": 2,
+      "source": "Diagnostic dia 66",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R06",
+        "PTR-C02-R07"
+      ]
+    }
+  ]
+}
