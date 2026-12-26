@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Quatre niveaux d&#x27;intervention emboîtés : individuel, relationnel, communautaire, sociétal">
+<title>Quatre niveaux d&#x27;intervention emboîtés : individuel, relationnel, communautaire, sociétal</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="400" fill="#FFFFFF"/>
+<ellipse cx="280" cy="200" rx="272" ry="192" fill="#FFF9E6" stroke="#B58A12" stroke-width="2"/>
+<ellipse cx="280" cy="168" rx="218" ry="150" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<ellipse cx="280" cy="136" rx="168" ry="108" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<ellipse cx="280" cy="100" rx="116" ry="62" fill="#FFFFFF" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="92" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Individuel</text>
+<text x="280" y="114" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">compétences, pensées</text>
+<text x="280" y="196" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Relationnel</text>
+<text x="280" y="217" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">contacts avec les autres</text>
+<text x="280" y="276" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Communautaire</text>
+<text x="280" y="297" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">quartier, groupes</text>
+<text x="280" y="350" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sociétal</text>
+<text x="280" y="371" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">campagnes, tout le public</text>
+</svg>
