@@ -4,10 +4,10 @@
   "chapitre": "LIF-C05",
   "ordre": 5,
   "titre": "Troubles anxieux dans le vieillissement",
-  "mise_a_jour": "2026-12-25",
+  "mise_a_jour": "2026-12-26",
   "dernier_id": {
     "notion": 38,
-    "question": 30,
+    "question": 32,
     "reference": 40
   },
   "cours": [
@@ -1772,19 +1772,19 @@
     },
     {
       "id": "LIF-C05-Q023",
-      "notion": "LIF-C05-N26",
+      "notion": "LIF-C05-N36",
       "type": "qcm",
-      "enonce": "Quand les lignes directrices canadiennes acceptent-elles une benzodiazépine ?",
+      "enonce": "Que recommandent les lignes directrices canadiennes (2024) pour traiter l'anxiété des aînés ?",
       "choix": [
-        "En première intention, dès les premiers symptômes, pour soulager vite",
-        "Après l'échec des autres options, ou en attendant l'effet du traitement",
-        "À long terme, si la personne dort mieux et se dit moins anxieuse",
-        "Jamais, quelle que soit la situation"
+        "Une benzodiazépine en première intention, car elle soulage vite",
+        "Une TCC avant tout, et une benzodiazépine seulement par exception",
+        "Un ISRS d'abord, puis une TCC si le médicament ne suffit pas",
+        "L'ACT ou la pleine conscience, avec la même force que la TCC"
       ],
       "bonne": 1,
-      "explication": "Deux exceptions : l'échec des autres options, ou 2 à 4 semaines en attendant l'effet du traitement.\nAu-delà de six mois de prise, le risque d'Alzheimer est presque doublé.",
+      "explication": "TCC : recommandation forte.\nACT, pleine conscience et exercice : recommandation conditionnelle.\nBenzodiazépine : seulement après l'échec des autres options, ou 2 à 4 semaines en attendant l'effet du traitement.\nAu-delà de six mois de prise, le risque d'Alzheimer est presque doublé.",
       "difficulte": 2,
-      "source": "Troubles anxieux dias 67, 96",
+      "source": "Troubles anxieux dias 67, 94, 96",
       "refs": [
         "LIF-C05-R18",
         "LIF-C05-R26"
@@ -1950,6 +1950,40 @@
       "explication": "Un bon plan suit le parcours : mesurer, nommer, demander, soigner.",
       "difficulte": 2,
       "source": "Troubles anxieux dias 16-19, 27, 46-48, 98-108",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C05-Q031",
+      "notion": "LIF-C05-N03",
+      "type": "qcm",
+      "enonce": "Dans l'étude européenne MentDis (65-84 ans), quels troubles mentaux sont les plus fréquents sur 12 mois ?",
+      "choix": [
+        "Les troubles de l'humeur",
+        "Les troubles liés aux substances",
+        "Les troubles somatoformes",
+        "Les troubles anxieux"
+      ],
+      "bonne": 3,
+      "explication": "Troubles anxieux : 17,2 %, contre 13,7 % pour les troubles de l'humeur.\nParmi les troubles anxieux, les phobies arrivent en tête, surtout la phobie simple.",
+      "difficulte": 1,
+      "source": "Troubles anxieux dias 7-12, 15",
+      "refs": [
+        "LIF-C05-R01"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C05-Q032",
+      "notion": "LIF-C05-N09",
+      "type": "flash",
+      "enonce": "Qu'est-ce que l'anxiété « sous le seuil », et pourquoi compte-t-elle ?",
+      "reponse": "Des symptômes anxieux marquants, sans tous les critères d'un trouble.\nElle compte : mêmes limitations, et quatre personnes concernées pour une diagnostiquée.",
+      "explication": "Les critères du DSM ne montrent donc que la pointe de l'iceberg.",
+      "difficulte": 2,
+      "source": "Troubles anxieux dia 27",
+      "refs": [
+        "LIF-C05-R10"
+      ],
       "origine": "generee"
     }
   ]

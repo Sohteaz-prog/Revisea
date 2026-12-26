@@ -4,10 +4,10 @@
   "chapitre": "LIF-C04",
   "ordre": 4,
   "titre": "Dépression de la personne âgée",
-  "mise_a_jour": "2026-12-25",
+  "mise_a_jour": "2026-12-26",
   "dernier_id": {
     "notion": 29,
-    "question": 30,
+    "question": 32,
     "reference": 11
   },
   "cours": [
@@ -961,11 +961,11 @@
         "La présentation est centrée sur le corps",
         "L'humeur dépressive est peu verbalisée",
         "Les maladies et les traitements sont nombreux",
-        "Les symptômes disparaissent sans traitement"
+        "Les critères du DSM-5 changent après 65 ans"
       ],
       "bonne": 4,
-      "explication": "Le cours ne le dit pas.\nIl cite quatre raisons : attribution au vieillissement, présentation somatique, humeur peu verbalisée, maladies et traitements multiples.",
-      "difficulte": 1,
+      "explication": "Les critères restent les mêmes : c'est la présentation qui peut être moins typique.\nLe cours cite quatre raisons : attribution au vieillissement, présentation somatique, humeur peu verbalisée, maladies et traitements multiples.",
+      "difficulte": 2,
       "source": "Anxiété et dépression dia 22",
       "origine": "generee"
     },
@@ -1080,7 +1080,8 @@
       "explication": "L'échelle de Cornell combine les informations de la personne et d'un informant.\nLa GDS-15 repose sur les seules réponses de la personne.",
       "difficulte": 1,
       "source": "Anxiété et dépression dias 31-32",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "LIF-C04-Q021",
@@ -1153,14 +1154,14 @@
       "choix": [
         "Participer aux décisions",
         "Faire une activité physique adaptée",
-        "Éviter les activités qui fatiguent",
+        "Limiter ses déplacements pour éviter une chute",
         "Avoir des activités porteuses de sens",
         "Se sentir utile et compétent",
         "Avoir des relations sociales significatives"
       ],
       "bonne": 2,
-      "explication": "Éviter ses activités mène plutôt à l'isolement, et la sédentarité est un facteur de risque.\nLes cinq autres sont des facteurs de protection.",
-      "difficulte": 1,
+      "explication": "Limiter ses déplacements mène plutôt au retrait, et la sédentarité est un facteur de risque.\nLes cinq autres sont des facteurs de protection.",
+      "difficulte": 2,
       "source": "Anxiété et dépression dia 10",
       "refs": [
         "LIF-C04-R06"
@@ -1265,6 +1266,43 @@
       "explication": "Un exemple aide : une résidente qui se retire, devient irritable et se dit un poids.",
       "difficulte": 2,
       "source": "Anxiété et dépression dias 18-22, 29-32, 44",
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C04-Q031",
+      "notion": "LIF-C04-N04",
+      "type": "qcm",
+      "enonce": "Selon le cours, quelle part des dépressions de la personne âgée les médecins généralistes identifient-ils bien ?",
+      "choix": [
+        "Moins d'une sur dix",
+        "Un peu moins de la moitié",
+        "Environ trois sur quatre",
+        "Presque toutes"
+      ],
+      "bonne": 1,
+      "explication": "Le cours donne 47,3 %, un chiffre qui vient de Mitchell et al. (2010).\nLa dépression de la personne âgée est donc sous-diagnostiquée, et elle l'était déjà avant le Covid-19.",
+      "difficulte": 2,
+      "source": "Anxiété et dépression dia 8",
+      "refs": [
+        "LIF-C04-R10"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C04-Q032",
+      "notion": "LIF-C04-N09",
+      "type": "qcm",
+      "enonce": "En maison de repos, Gaston appuie sans cesse sur la sonnette, sans demande précise. Selon le cours, que traduit souvent ce comportement ?",
+      "choix": [
+        "Un désengagement par perte d'intérêt",
+        "Une opposition volontaire aux soignants",
+        "Un besoin de réassurance et de sécurité",
+        "Un effet normal du vieillissement"
+      ],
+      "bonne": 2,
+      "explication": "Les questions et les gestes répétés font partie des manifestations de l'anxiété.\nLes autres : inquiétudes persistantes, peur de tomber, hypervigilance corporelle, signes physiques, évitement.",
+      "difficulte": 1,
+      "source": "Anxiété et dépression dia 12",
       "origine": "generee"
     }
   ]
