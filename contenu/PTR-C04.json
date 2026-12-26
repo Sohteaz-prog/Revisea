@@ -1,0 +1,1173 @@
+{
+  "format": 1,
+  "approche": "PTR",
+  "chapitre": "PTR-C04",
+  "ordre": 4,
+  "titre": "Types d'événements traumatiques",
+  "mise_a_jour": "2026-12-26",
+  "dernier_id": {
+    "notion": 29,
+    "question": 29,
+    "reference": 5
+  },
+  "cours": [
+    {
+      "titre": "1. Quels événements, et comment les classer",
+      "texte": "Sept types d'événements :\n\n- accidents **collectifs** ou **catastrophes** ;\n- accidents de la **route** ;\n- **agressions sexuelles** ;\n- **harcèlement** ;\n- **maltraitance infantile** ;\n- **torture** et violences d'État ;\n- **violences conjugales**.\n\n#### Trois distinctions (notes de cours)\n\n1. **Collectif** ou **individuel**.\n2. Cause **humaine** ou **naturelle**.\n3. **Intentionnel** ou **accidentel**.\n\nDeux repères (notes d'une étudiante) : plus l'**intention** de faire du mal est forte, plus l'événement est **traumatogène** ; le fait d'être **plusieurs** protège.\n\n#### Type I ou type II ? (notes de cours)\n\n| Type I : unique, soudain | Type II : répété |\n|---|---|\n| Catastrophe, accident de la route | Harcèlement : le type II **typique** |\n| Agression sexuelle **unique et soudaine** | Agression sexuelle **répétée**, dans la famille ou la sphère proche (club de sport…) |\n\n**Ce qu'il faut en retenir** : le type dépend de la répétition, pas de la nature de l'événement.",
+      "notions": [
+        "PTR-C04-N01",
+        "PTR-C04-N02"
+      ],
+      "sources": [
+        "Types d'événements dias 1-2",
+        "Notes de cours, p. 7-8 et 10",
+        "Notes d'une étudiante, p. 26"
+      ]
+    },
+    {
+      "titre": "2. Fréquence du PTSD",
+      "texte": "Les données sont **très variables**, selon la méthode et l'événement étudié.\n\n- Être exposé à un événement traumatique au cours de la vie est très fréquent : de **50 à 90 %** des personnes.\n- **25 %** développeront un PTSD ; **50 %** après un viol.\n- Dans la population générale : **1,5 à 3 %**.\n- Après un accident de la route : **25 à 30 %**.\n- Après un naufrage : **51 %**, dès les premières semaines. Le début différé est rare. Les troubles anxieux ou dépressifs associés sont fréquents.\n\n> **Hors examen (réponse de la titulaire)** : ces taux donnent seulement un ordre de grandeur. Les 25 % concernent les personnes **exposées à un événement** ; les 1,5 à 3 %, **toute la population**.\n\n**Ce qu'il faut en retenir** : le risque dépend du type d'événement, et le viol est l'un des plus traumatogènes. La **dissociation** y contribue (notes de cours).",
+      "notions": [
+        "PTR-C04-N02"
+      ],
+      "sources": [
+        "Types d'événements dias 3-4",
+        "Notes de cours, p. 7"
+      ]
+    },
+    {
+      "titre": "3. Catastrophes : définition et types",
+      "texte": "#### Définition\n\nRenversement **destructeur et brutal** de l'ordre établi d'un ensemble **naturel et humain**.\n\n#### Trois faits destructeurs\n\n1. Des **dégâts matériels** très importants. Ils donnent une impression de « **fin du monde** » (notes de cours).\n2. Des **masses de victimes** : blessés, tués, sinistrés.\n3. La **disparition des moyens** pour lutter, secourir et soigner, plus ou moins totale.\n\n#### Typologie\n\n- Accidents **routiers, ferroviaires, aériens, maritimes**.\n- **Précipitations** : inondations, glissements de terrain.\n- **Incendies**, explosions.\n- **Effondrements**.\n- Accidents **technologiques, chimiques**.\n- Catastrophes **écologiques** : pollutions, marées noires, sécheresse.\n- Catastrophes **humanitaires** : guerres, génocides, terrorisme.",
+      "notions": [
+        "PTR-C04-N03"
+      ],
+      "sources": [
+        "Types d'événements dias 5-6",
+        "Notes de cours, p. 7"
+      ]
+    },
+    {
+      "titre": "4. Catastrophes : les victimes en quatre phases",
+      "texte": "| Phase | Ce qui se passe |\n|---|---|\n| **1. Alerte** : juste avant | Comportements dissociatifs : **hyperactivité** ou **prostration** |\n| **2. Impact** : l'événement | **80 %** de troubles dissociatifs (comportement automatique, sidération…) ; **20 %** de comportements « adaptés » (porter secours, mais aussi piller) |\n| **3. Réaction** : après le choc | **Émotions intenses** : pleurs, colère, tristesse. Les secours arrivent, on s'organise et on se rassemble |\n| **4. Résolution** : c'est fini | **Revendications irrationnelles**, actes de violence. Mécanisme de résolution groupale **stéréotypé** |\n\nLe moment de chaque phase vient des notes de cours.\n\n> **Hors examen (réponse de la titulaire)** : les deux pourcentages. À retenir : la **plupart** des gens se dissocient.\n\n#### Les « 4 B » : quatre états après une catastrophe\n\n- **Blessés** : chutes, écrasements, noyades, polytraumatismes.\n- **Brûlés**.\n- **Blastés** : ondes de choc des explosions, tympans déchirés, œdèmes aigus des poumons.\n- **Bouleversés** : décharges motrices désordonnées, lésions graves, bouffées d'agressivité envers soi ou les autres.",
+      "notions": [
+        "PTR-C04-N04",
+        "PTR-C04-N05"
+      ],
+      "sources": [
+        "Types d'événements dias 7-11",
+        "Notes de cours, p. 7-8"
+      ]
+    },
+    {
+      "titre": "5. Panique collective : cinq phases",
+      "texte": "1. **Préparation, ou alerte** : les émotions s'emballent (« surfusion »), nourries par des **rumeurs**. Cette phase n'existe pas toujours ; elle est brève ou longue (notes de cours).\n2. **Choc** : le jugement et la censure sont **inhibés**. Comportement dissociatif **grégaire** : tout le monde suit tout le monde (notes d'une étudiante).\n3. **Réactions régressives très archaïques** : comportements automatiques, agitation **stérile**, voire suicides.\n4. **Résolution** : la peur diminue, l'**entraide** apparaît.\n5. **Complications** : recherche d'un **bouc émissaire**, sidération de la foule, forme de **déni**.\n\n**Attention** : l'entraide apparaît en phase 4, le bouc émissaire en phase 5.",
+      "notions": [
+        "PTR-C04-N06"
+      ],
+      "sources": [
+        "Types d'événements dias 12-13",
+        "Notes de cours, p. 8",
+        "Notes d'une étudiante, p. 28"
+      ]
+    },
+    {
+      "titre": "6. Accidents de la route",
+      "texte": "C'est l'événement traumatique le plus fréquent chez les **hommes** (25 %), et le deuxième chez les **femmes** (13,8 %).\n\n#### Pourquoi c'est traumatisant\n\n**Brutalité**, **soudaineté**, **imprévisibilité** et **peur de mourir**.\n\n#### Ce qui aggrave\n\n- Présence et gravité des **blessures**.\n- Existence de **décès**.\n- Sentiment d'**impuissance**.\n- Intensité de la **menace de mort** perçue.\n- Sentiment d'**injustice** dans les démarches judiciaires.\n- Persistance de troubles **somatiques** : la douleur rappelle l'accident (notes d'une étudiante).\n- Problèmes **financiers**.\n\n#### Séquelles et symptômes\n\nPTSD, phobies et dépression touchent 20 à 25 % des victimes. La plupart gardent une forte **appréhension de la conduite**.\n\n- **Intrusions** : cauchemars, souvenirs du bruit de freinage, du choc, des sirènes, de la vue et de l'odeur du sang.\n- **Évitements** partiels ou complets : ne plus monter en voiture, ne plus conduire, éviter certains trajets ou certaines conditions. C'est souvent ce qui amène à consulter (notes de cours).\n- **Agressivité** au volant.\n- **Hypervigilance**, hyperactivité neurovégétative.\n\n#### Troubles associés\n\n- **Troubles anxieux** : évitement de certains trajets (18,7 %), puis phobie spécifique de la conduite (77 %).\n- **Douleurs** et troubles somatoformes (9 à 29 %), puis **dépression chronique** (11 à 44 %), liée à l'isolement (notes de cours).\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages. Le cours donne aussi 2 % de « réelle phobie » : il ne s'accorde pas avec les 77 % de phobie spécifique, et les dias n'expliquent pas l'écart. Ces deux chiffres ne portent sans doute pas sur les mêmes personnes.",
+      "notions": [
+        "PTR-C04-N07",
+        "PTR-C04-N08"
+      ],
+      "sources": [
+        "Types d'événements dias 14-17",
+        "Notes de cours, p. 8-9",
+        "Notes d'une étudiante, p. 28"
+      ]
+    },
+    {
+      "titre": "7. Agressions sexuelles : définition et silence",
+      "texte": "#### Définition\n\nActivité sexuelle à laquelle la victime est **incitée ou contrainte** de participer :\n\n- **contre son gré**, ou par manipulation affective, physique ou matérielle, ou par usage d'**autorité** ;\n- de manière évidente **ou non** ;\n- **quelle que soit la relation** entre l'agresseur et la victime ;\n- **avec ou sans** lésion ou traumatisme visible ;\n- quel que soit le **sexe** des personnes.\n\n#### Un acte de pouvoir\n\nL'agression sexuelle est un acte de **pouvoir et de domination** : elle **assujettit** l'autre à ses propres désirs. C'est une atteinte aux **droits fondamentaux**, une expérience **déshumanisante**, avec un risque de mort.\n\nLe **viol** est l'agression la plus grave. Chez les adultes, il touche presque exclusivement des **femmes**. Des hommes agressés dans l'enfance portent plainte à l'âge adulte (notes de cours).\n\n#### Pourquoi si peu de plaintes ?\n\n- **Structures d'accueil** et de prise en charge insuffisantes.\n- **Accès difficile** à la justice.\n- **Peur** de l'agresseur et des représailles.\n- **Honte** et **culpabilité**, malgré un besoin d'être reconnue comme victime.\n\nLes faits sont donc **sous-estimés** : 10 % de plaintes pour une agression, 12 % pour un viol. Hors ménage, plus de 75 % des victimes ne portent pas plainte. Après une plainte, peu de suites (0,03 % des cas) : faits **requalifiés**, affaires **classées sans suite**.\n\n**Pourtant**, la reconnaissance et la sanction **favorisent la reconstruction**.\n\nEn Belgique, les **CPVS** (centres de prise en charge des violences sexuelles) réunissent soins, suivi psychologique et possibilité de porter plainte. Le but : limiter la victimisation secondaire (notes d'une étudiante).\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages de cette section et des deux suivantes.",
+      "notions": [
+        "PTR-C04-N09",
+        "PTR-C04-N10"
+      ],
+      "sources": [
+        "Types d'événements dias 18-21, 24",
+        "Notes de cours, p. 9",
+        "Notes d'une étudiante, p. 29"
+      ]
+    },
+    {
+      "titre": "8. Agressions sexuelles : les conséquences",
+      "texte": "Elles **changent la personne** :\n\n- **estime de soi** en baisse ;\n- **humeur** perturbée : irritabilité, agressivité ;\n- **relations** familiales, sociales et professionnelles perturbées ;\n- **sexualité** problématique : baisse, ou au contraire hypersexualisation (notes de cours) ;\n- **relation amoureuse stable** difficile à engager et à maintenir.\n\n#### Tableau clinique\n\n- **PTSD** dans 90 % des cas.\n- Symptômes **dépressifs**, angoisses.\n- Troubles **somatoformes**.\n- Conduites **addictives**.\n- Conduites **autodestructrices** : tentatives de suicide, troubles de l'alimentation, automutilation…\n\n> **Complément (Rothbaum et al., 1992)** : le cours donne 50 % de PTSD après un viol (dia 3), puis 90 % (dia 23). Le moment de la mesure l'explique peut-être : dans cette étude, 94 % des victimes avaient les symptômes environ deux semaines après, 47 % trois mois après.",
+      "notions": [
+        "PTR-C04-N11"
+      ],
+      "sources": [
+        "Types d'événements dias 22-23",
+        "Notes de cours, p. 9"
+      ],
+      "refs": [
+        "PTR-C04-R01"
+      ]
+    },
+    {
+      "titre": "9. Agressions sexuelles : dans le couple, et le soin",
+      "texte": "#### Dans le couple\n\n- **30 %** des agressions sexuelles viennent du conjoint ou de l'ex-conjoint.\n- Fréquence déclarée : **14 %** (Bécour et al., 2014).\n- En une année, **19,4 %** des femmes subissent une **pression** pour avoir des relations sexuelles avec leur conjoint (Boucher, Lemelin et McNicol, 2009).\n- Le viol y est **répétitif** dans **62,5 %** des cas (Bécour et al., 2014).\n\nBeaucoup de victimes n'y voient pas une violence, mais un « **devoir** » **conjugal** (Logan, Cole et Shannon, 2007).\n\n#### La prise en charge : l'exposition prolongée (TCC)\n\nLa personne est confrontée, **de façon répétée**, aux images et aux souvenirs de l'événement.\n\n- Elle peut être **très mal vécue** : anxiété de la victime, colère de l'entourage.\n- C'est **intime**, difficile à raconter (notes de cours).\n- Elle demande une **alliance thérapeutique forte**.\n- Elle est **éprouvante pour tous**, thérapeute compris : risque de **traumatisme vicariant**.",
+      "notions": [
+        "PTR-C04-N12",
+        "PTR-C04-N13"
+      ],
+      "sources": [
+        "Types d'événements dias 25-27",
+        "Notes de cours, p. 10"
+      ]
+    },
+    {
+      "titre": "10. Harcèlement",
+      "texte": "**Définition** : il vise la **destruction progressive** d'un individu ou d'un groupe, par des **pressions répétées**. Il a lieu en famille ou au travail.\n\n**Trois types** : **physique**, **moral** et **sexuel**.\n\nAu travail, on parle de *mobbing* (de « molester »), une persécution. Son existence **juridique** est récente.\n\n#### Harcèlement moral : le contraire du stress aigu\n\n- Les symptômes apparaissent **progressivement**, parfois de façon **imperceptible**.\n- Au début : **fatigue** progressive, difficulté à faire face au travail, à s'organiser, à se concentrer.\n- On les découvre à la suite d'un **incident anodin**, au travail ou en famille.\n\n#### Ses effets : une destruction psychique\n\n- **Culpabilité**, honte, perte de l'**estime de soi**.\n- **Anxiété** permanente.\n- Impuissance, échec, tristesse, **dépression**.\n- Perte des **repères**, de la mémoire et de la concentration.\n\nLes conséquences dépendent du **passé** et de la **fragilité** de la personne. Le harcèlement peut **réactiver des traumatismes anciens** et provoquer des troubles **somatiques**.",
+      "notions": [
+        "PTR-C04-N14",
+        "PTR-C04-N15"
+      ],
+      "sources": [
+        "Types d'événements dias 28-31",
+        "Notes de cours, p. 10"
+      ]
+    },
+    {
+      "titre": "11. Emprise psychologique",
+      "texte": "#### Définition\n\nUne certaine forme de **torture psychologique**. Elle **neutralise le désir** de l'autre et **abolit l'altérité** : l'autre n'est plus reconnu comme différent.\n\n- **Par la séduction ou par la force** : promesses, menaces, torture morale, disqualification, chantage.\n- **L'agresseur** est toujours plus dans l'**offensive**.\n- **La victime** est sur la **défensive** : négation de soi, capacités de penser et de ressentir **anesthésiées**, incorporation de l'autre.\n\n#### Quatre phases\n\nLe début est difficile à cerner. L'emprise avance par **paliers**, de façon **circulaire**, avec des allers-retours.\n\n1. **Appropriation** : l'agresseur montre les bienfaits de la relation, la victime s'accroche.\n2. **Dépossession** : il lui retire ses ressources, comme l'entourage ou l'argent.\n3. **Domination** : elle comprend qu'il y a un problème, mais elle est déjà isolée.\n4. **Soumission** : elle tolère l'intolérable. C'est la **dépersonnalisation**.\n\nLes explications des phases viennent des notes d'une étudiante.\n\n#### Ce qui fait la gravité\n\n- La **durée**, l'**intensité**, le **statut** des protagonistes.\n- L'**intention** compte aussi : sectes, politique, mafia ; travail, couple, inceste. Dans les deux cas, les résultats sont **dévastateurs**.\n\n#### Ce que vit la victime\n\n- **Ambivalence** et **confusion** : « le type est entré dans mon cerveau ».\n- Un « **consentement** » qui n'en est pas un, et la loi du silence (**omerta**).\n- **Peur de mal faire**, cadre très strict : se conformer, obéir, ne pas donner son avis, ne pas se révolter.\n- **Sentiment d'appartenance** à un groupe ou à une famille.\n- **Défenses affaiblies**.\n- **Dépersonnalisation** : vide, plus d'émotions, incapacité de penser par soi-même.",
+      "notions": [
+        "PTR-C04-N16",
+        "PTR-C04-N17"
+      ],
+      "sources": [
+        "Types d'événements dias 32-36",
+        "Notes d'une étudiante, p. 31-32"
+      ]
+    },
+    {
+      "titre": "12. Sac de nœuds et dénouement (Jamoulle, 2021)",
+      "texte": "L'emprise est un **sac de nœuds**, plus ou moins serrés. En thérapie, on **choisit** par quel nœud commencer, par exemple les vulnérabilités biographiques.\n\n#### Six nœuds\n\n1. **Vulnérabilités**.\n2. **Mauvaise rencontre** : séduction et charisme, qui cachent toute-puissance et domination.\n3. **Machinerie de l'emprise** : contrôler, épuiser, isoler, désinformer, disloquer, inférioriser, terrifier, chosifier, endoctriner, exclure les dissidents.\n4. **Dépendance** socio-affective et **secret** : confusion, sidération, silence, robotisation, absence mentale.\n5. **Absence de recours**, perçue ou réelle, dans la famille et la société : la famille peut être dans le déni.\n6. **Risque de répétition** : effets du psychotraumatisme (dépersonnalisation, dissociation) et ressources affaiblies.\n\n#### Le dénouement, antidote à la disqualification\n\nSe **disqualifier**, c'est prendre pour soi l'avis négatif de l'autre (notes d'une étudiante). Les nœuds se défont **mutuellement** :\n\n- **Imaginer une autre vie**, en s'appuyant sur des transmissions et des pulsions de vie.\n- **Se réveiller** : déployer ses facultés rebelles.\n- **Se détacher et comprendre** : se déconditionner (sevrage), penser à nouveau, s'émanciper.\n- **Se réanimer et en parler** : se libérer, élucider, se déculpabiliser, exprimer sa rage.\n- **Trouver de l'aide**.\n- **Faire de son expérience un savoir**.",
+      "notions": [
+        "PTR-C04-N18",
+        "PTR-C04-N19"
+      ],
+      "sources": [
+        "Types d'événements dias 36-40",
+        "Notes d'une étudiante, p. 33"
+      ],
+      "refs": [
+        "PTR-C04-R02"
+      ]
+    },
+    {
+      "titre": "13. Violence conjugale : ce n'est pas un conflit",
+      "texte": "#### Ce qui la distingue\n\nC'est un **processus évolutif**. Ce n'est ni l'expression d'un conflit, ni une simple querelle. Trois éléments la caractérisent :\n\n1. l'**intensité** et la **fréquence** ;\n2. la **mise en danger** de l'intégrité de l'autre ;\n3. la **domination** d'un partenaire sur l'autre.\n\nElle peut commencer dès le début de la relation, ou après des années.\n\n#### Quatre formes\n\n- **Psychologique** : dénigrer l'autre, nier son identité. Reproches, humiliations, indifférence, mépris ; violence **verbale** (insultes, cris, menaces, ordres qui terrorisent) ; **chantage** pour garder la pression et le contrôle.\n- **Physique**.\n- **Sexuelle**.\n- **Économique** : priver d'autonomie matérielle et financière.\n\n#### Un contrôle absolu\n\nIl porte sur **toute l'existence** de l'autre : moral, psychologique, physique, sexuel, économique. Il renforce un sentiment d'**impuissance** et de **vulnérabilité paralysant**. S'échapper semble impossible.\n\n#### Chiffres du cours\n\n- 1 femme sur 10 est victime ; en Belgique, 1 femme sur 4 en subit ou en a subi.\n- « 1/3 en décède tous les 3 jours » : la phrase de la dia n'est pas claire. Il faut sans doute lire **une femme** tous les 3 jours. Un homme en meurt tous les 14 jours, et 2 enfants par jour. Le pays n'est pas précisé.\n- Plaintes en Belgique, 2012 : physique 20 263, psychique 19 530, économique 1 429, sexuelle 112.\n- Belgique, 2017 : 39 femmes et 7 enfants tués ; « 1 femme meurt par semaine » ; 36 889 plaintes à la police locale, soit 100 par jour ; 16 % des femmes victimes portent plainte.\n- La violence conjugale serait, en Belgique, la première cause de mortalité des femmes, loin devant les accidents de la route.\n\n> **Hors examen (réponse de la titulaire)** : les taux et les pourcentages.\n\n> **Écart avec la source (OMS)** : au niveau mondial, les maladies cardiovasculaires sont la première cause de décès des femmes. Le chiffre belge n'a pas été vérifié : l'affirmation du cours est à prendre avec prudence.",
+      "notions": [
+        "PTR-C04-N20",
+        "PTR-C04-N21"
+      ],
+      "sources": [
+        "Types d'événements dias 41-47"
+      ],
+      "refs": [
+        "PTR-C04-R03"
+      ]
+    },
+    {
+      "titre": "14. Cycle de la violence conjugale",
+      "texte": "![Cycle de la violence conjugale](images/PTR-C04-F01.svg)\n\n#### 1. Tensions\n\n- **Agresseur** : reproches, querelles. Il ne cherche ni solution ni compromis. Le conflit est un **prétexte pour dominer**.\n- **Victime** : elle a peur, s'ajuste à ses désirs pour faire baisser la tension, croit à une solution. Elle **ne se voit pas comme victime**.\n\n#### 2. Passage à l'acte\n\n- **Agresseur** : violences physiques, au moindre incident, avec perte totale de contrôle.\n- **Victime** : trahie, démunie, en danger, impuissante. Elle **commence à se définir comme victime** et remet la relation en question.\n\n#### 3. Invalidation de la violence\n\n- **Agresseur** : il **minimise**, trouve des excuses et des alibis, nie, accuse l'autre de dramatiser.\n- **Victime** : elle se sent à nouveau **responsable**. Elle croit que tout ira bien si elle se conduit « comme il faut ».\n\n#### 4. Lune de miel\n\n- **Agresseur** : il craint de la perdre. Regrets, pardon, promesses, « j'ai besoin de toi ».\n- **Victime** : apaisement et **espoir**, mais perte d'autonomie physique, psychique et économique.\n\nPuis les tensions reviennent.\n\nLes **regrets** figurent à deux endroits du cours : avec les justifications dans le schéma, dans la lune de miel dans le texte.\n\n**Ce qu'il faut en retenir** : à chaque tour, l'**emprise augmente**. L'agresseur a moins peur de perdre sa partenaire, donc moins besoin de prouver ses « bonnes résolutions ».",
+      "notions": [
+        "PTR-C04-N22"
+      ],
+      "sources": [
+        "Types d'événements dias 48-52"
+      ]
+    },
+    {
+      "titre": "15. Signaux d'alarme de la violence",
+      "texte": "#### Rabaisser\n\nCrier, insulter, injurier, accuser, humilier. Tourner en ridicule en public. Dire du mal de la famille ou des amis. Traiter l'autre de façon déshonorante et avilissante.\n\n#### Contrôler\n\nJalousie excessive. Contrôler les appels, surveiller, arriver à l'improviste ou appeler sans cesse. Empêcher de voir des proches. Exiger une autorisation pour sortir, interdire certains lieux. S'opposer à un travail à l'extérieur. Donner peu ou pas d'argent, reprocher les dépenses. Forcer l'autre à prendre des décisions contre son gré.\n\n#### Menacer et faire pression\n\nAttitudes menaçantes, culpabilisation. Menacer de se suicider, de faire du mal, ou de dire et faire des choses aux conséquences fâcheuses. Menacer le partenaire ou d'autres personnes. Manipuler les enfants. Refuser de s'en aller quand on le demande.\n\n#### Fuir sa responsabilité\n\nMentir. Ne pas respecter ce qui a été décidé. Ne pas assumer sa part. Nier ou minimiser les actes violents, prétendre que c'est la faute de l'autre. Consommer des drogues, boire trop d'alcool.\n\n#### Agresser\n\nUtiliser sa supériorité physique pour faire peur. Contraindre à des relations sexuelles, violer. Utiliser des armes ou en porter constamment.\n\n#### Pendant les disputes\n\nBloquer le passage, crier, conduire brutalement. S'attaquer à ce à quoi l'autre tient, frapper ou jeter des objets. Être violent contre l'autre, les enfants ou les animaux. Battre, donner des coups de poing, immobiliser, mordre.",
+      "notions": [
+        "PTR-C04-N21"
+      ],
+      "sources": [
+        "Types d'événements dias 53-55"
+      ]
+    },
+    {
+      "titre": "16. Victime de violence conjugale : attitudes et réponses de la société",
+      "texte": "#### L'attitude de la victime\n\n- Elle **dénie** la violence, ou l'attribue à des éléments **extérieurs**.\n- Reconnaître la violence, c'est reconnaître un **échec** dans le choix du partenaire, et se sentir **coupable** envers les enfants.\n- Elle peut **disculper** l'agresseur : il redevient un bon partenaire et un bon père.\n- **Dissociation**.\n- **Mensonges, dissimulation** : pour échapper au contrôle permanent, ou pour résister.\n\n#### Théorie du monde juste (Lerner et Miller, 1978)\n\nDes intervenants accordent plus d'attention à un épisode **isolé** qu'à une violence **répétée**. Explication : ils pourraient **blâmer inconsciemment** la victime de violences répétées, et donc y prêter moins attention.\n\n> **Complément (Lerner et Miller, 1978)** : les gens ont besoin de croire que chacun reçoit, en général, ce qu'il mérite. Le cours écrit « Lenner » : l'auteur est Lerner.\n\n#### La réponse de la justice\n\nEn Belgique, **70 %** des plaintes sont classées sans suite (hors examen, comme les autres taux). Témoignage de Françoise (RTBF, 2018) : sans certificat médical ni trace visible, sa plainte est classée. Elle parle d'une « **double meurtrissure** ».",
+      "notions": [
+        "PTR-C04-N23",
+        "PTR-C04-N24"
+      ],
+      "sources": [
+        "Types d'événements dias 56-59"
+      ],
+      "refs": [
+        "PTR-C04-R04"
+      ]
+    },
+    {
+      "titre": "17. Torture et violence d'État : définition",
+      "texte": "Elle touche des **réfugiés**, mais aussi d'autres personnes.\n\n**Définition** : tout acte qui inflige **intentionnellement** une douleur ou une souffrance **aiguë**, physique ou mentale, pour obtenir des aveux, punir, intimider, faire pression, ou pour tout motif fondé sur la **discrimination**.\n\n#### Quatre éléments (Amnesty International)\n\n1. Au moins **deux personnes** impliquées.\n2. Une **souffrance** ou une douleur aiguë.\n3. L'**intention de briser la volonté** de la victime.\n4. Une **activité systématique**, avec un objectif rationnel.\n\n#### Un traumatisme à part\n\nC'est une forme **unique** de traumatisme : l'**identité** même est atteinte, voire détruite, et **toutes les ressources** sont submergées. Le cours cite aussi un cas belge : un enfant de deux ans et demi, originaire de Mouscron.\n\nLa thérapie aide donc à **reconstruire l'identité** (notes d'une étudiante).",
+      "notions": [
+        "PTR-C04-N25"
+      ],
+      "sources": [
+        "Types d'événements dias 60-62, 79",
+        "Notes d'une étudiante, p. 36"
+      ]
+    },
+    {
+      "titre": "18. Torture : quatre traits et tableau clinique",
+      "texte": "#### Quatre traits qui créent le traumatisme\n\n1. **Incompréhension** : terreur, environnement qui n'a plus de sens, confusion, imprévisibilité, peur chronique. Une réorganisation presque hallucinatoire tente de gérer le chaos.\n2. **Séparation et isolement** : rupture du lien d'attachement, perte de la personnalité. Le tortionnaire reste le **seul lien**.\n3. **Lien au tortionnaire** : dépendance totale, dans un couple asymétrique **dominant et dominé**. L'ennemi peut devenir un **objet fascinant**.\n4. **Perte de contrôle** : à la merci de l'autre, plus de maîtrise de sa vie, conviction que cela ne s'arrêtera pas.\n\n#### Tableau clinique\n\n**PTSD** :\n\n- troubles du **comportement**, de la **pensée**, de l'**identité** ;\n- **évitement**, détresse incontrôlable ;\n- **reviviscences**, cauchemars intenses, sommeil et concentration perturbés, sursauts ;\n- troubles intenses et complexes : **DESNOS**.\n\n**Atteinte de soi et des liens** :\n\n- déchéance, **honte** (liée au viol et à l'isolement), **culpabilité** ;\n- perte des liens sociaux et des **repères narcissiques** ;\n- impuissance, idées récurrentes de suicide ;\n- abandon, avec **régression** vers des comportements d'enfant ;\n- troubles de la sexualité ;\n- peur de mourir, **effroi**.\n\n**Le corps et la parole** :\n\n- **identification à la souffrance** ; la « compulsion » des symptômes empêche toute restructuration ;\n- le **corps** est un témoin permanent : les cicatrices sont des preuves ;\n- **langage pauvre**, réactions neurovégétatives.",
+      "notions": [
+        "PTR-C04-N26"
+      ],
+      "sources": [
+        "Types d'événements dias 63-70"
+      ]
+    },
+    {
+      "titre": "19. DESNOS, ou trauma complexe",
+      "texte": "**DESNOS** : *Disorder of Extreme Stress Not Otherwise Specified*.\n\n#### Définition\n\n- Un trouble de l'**âge adulte**, avec un **déficit chronique**.\n- La personne n'arrive pas à **intégrer** ses expériences ni à **réguler ses affects**, à cause de traumatismes vécus dans l'**enfance**.\n- Deux explications : l'**immaturité du cerveau** au moment des faits, et des parents **absents** ou incapables de protéger.\n\n#### Sa place par rapport au PTSD\n\n- Pour le DSM-IV : une **sous-catégorie** du PTSD.\n- Pour d'autres auteurs : un **véritable syndrome**, à reconnaître.\n\n> **Écart avec la source (Sar, 2011)** : le DSM-IV citait le DESNOS parmi les **caractéristiques associées** au PTSD, sans en faire un diagnostic à part.\n\n#### Six systèmes altérés\n\n1. Modulation des **affects**.\n2. **Identité** et sentiment de soi.\n3. **Conscience et mémoire**.\n4. **Relation avec autrui**, y compris l'agresseur.\n5. Relation au **corps**.\n6. Systèmes cognitifs de **compréhension**.\n\n#### Symptômes\n\n- Dérégulation de la **conscience** et des **émotions**.\n- Comportements **impulsifs et dangereux**.\n- Troubles **somatoformes**.\n- Représentation de soi **altérée**, de façon chronique et permanente.\n- Relations marquées par la **dépendance**.\n- **Absence de croyance** dans le sens de la vie.\n\n#### Ce qui soutient sa validité\n\n- **Modifications développementales et neurobiologiques** : la maltraitance laisse des traces dans les structures cérébrales.\n- **Théories de l'attachement** et psychopathologie développementale, en parallèle avec **Harlow** et **Bowlby**.",
+      "notions": [
+        "PTR-C04-N27",
+        "PTR-C04-N28"
+      ],
+      "sources": [
+        "Types d'événements dias 71-75"
+      ],
+      "refs": [
+        "PTR-C04-R05"
+      ]
+    },
+    {
+      "titre": "20. DESNOS ou état limite ?",
+      "texte": "#### Ce qu'ils ont en commun\n\n- **Traumatisation précoce** et **attachement désorganisé**.\n- Dérèglement des **affects**.\n- Troubles de l'**identité**.\n- Idées suicidaires, automutilation, substances addictives.\n- États **dissociatifs**.\n- Un **traitement similaire**.\n\nCertains auteurs veulent même refondre DESNOS, état limite et troubles dissociatifs.\n\nL'**état limite** se reconnaît aussi à l'**hypersensibilité**, à la **rigidité défensive** et au **peu d'estime de soi**.\n\n#### Ce qui les sépare : l'histoire et le regard\n\n| État limite | DESNOS |\n|---|---|\n| Né de la **psychanalyse** | Né d'une perspective **sociale et militante** |\n\nLe DESNOS veut **sortir la psychiatrie** d'une position « purement intrapsychique ». Il montre la conséquence psychique d'**événements réels**.\n\nLes représentations des **thérapeutes** diffèrent aussi.\n\n**Ce qu'il faut en retenir** : des symptômes proches, mais pas la même question. « Qui êtes-vous ? » d'un côté, « que vous est-il arrivé ? » de l'autre.\n\nOn peut avoir l'un **sans l'autre** ; il faut explorer l'histoire de la personne (notes d'une étudiante).",
+      "notions": [
+        "PTR-C04-N29"
+      ],
+      "sources": [
+        "Types d'événements dias 76-78",
+        "Notes d'une étudiante, p. 38"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "PTR-C04-R01",
+      "citation": "Rothbaum, B. O., Foa, E. B., Riggs, D. S., Murdock, T. & Walsh, W. (1992). A prospective examination of post-traumatic stress disorder in rape victims. *Journal of Traumatic Stress*, 5(3), 455-475.",
+      "lien": "https://researchdiscovery.drexel.edu/esploro/outputs/journalArticle/A-prospective-examination-of-post-traumatic-stress/991021894435904721",
+      "note": "Résumé. Source d'un complément, non citée par le cours"
+    },
+    {
+      "id": "PTR-C04-R02",
+      "citation": "Jamoulle, P. (2021). *Je n'existais plus : Les mondes de l'emprise et de la déprise*. Paris : La Découverte.",
+      "lien": "https://www.santementale.fr/2021/03/je-n-existais-plus-les-mondes-de-l-emprise-et-de-la-deprise/",
+      "note": "Présentation du livre"
+    },
+    {
+      "id": "PTR-C04-R03",
+      "citation": "Organisation mondiale de la santé. *Santé des femmes* (aide-mémoire 334).",
+      "lien": "https://www.who.int/mediacentre/factsheets/fs334/fr/",
+      "note": "Source d'un écart, non citée par le cours"
+    },
+    {
+      "id": "PTR-C04-R04",
+      "citation": "Lerner, M. J. & Miller, D. T. (1978). Just world research and the attribution process: Looking back and ahead. *Psychological Bulletin*, 85(5), 1030-1051.",
+      "lien": "https://www.gsb.stanford.edu/faculty-research/publications/just-world-research-attribution-process-looking-back-ahead",
+      "note": "Résumé"
+    },
+    {
+      "id": "PTR-C04-R05",
+      "citation": "Sar, V. (2011). Developmental trauma, complex PTSD, and the current proposal of DSM-5. *European Journal of Psychotraumatology*, 2, 5622.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3402152",
+      "note": "Accès libre. Source d'un écart, non citée par le cours"
+    }
+  ],
+  "notions": [
+    {
+      "id": "PTR-C04-N01",
+      "titre": "Trois distinctions entre événements",
+      "definition": "① Collectif ou individuel\n② Cause humaine ou naturelle\n③ Intentionnel ou accidentel",
+      "idee_cle": "L'intention de nuire aggrave, le groupe protège.",
+      "sources": [
+        "Types d'événements dia 2",
+        "Notes de cours, p. 7",
+        "Notes d'une étudiante, p. 26"
+      ],
+      "liens": [
+        "PTR-C04-N02",
+        "PTR-C04-N03"
+      ]
+    },
+    {
+      "id": "PTR-C04-N02",
+      "titre": "Type I ou type II selon l'événement",
+      "definition": "Type I : catastrophe, accident, agression unique et soudaine.\nType II : harcèlement, agressions répétées dans la famille ou la sphère proche.",
+      "idee_cle": "Le type suit la répétition.",
+      "exemple": "Un viol par un inconnu : type I. Des viols répétés par un conjoint : type II.",
+      "sources": [
+        "Types d'événements dia 2",
+        "Notes de cours, p. 7-8 et 10",
+        "Notes d'une étudiante, p. 30"
+      ],
+      "liens": [
+        "PTR-C04-N01",
+        "PTR-C04-N07",
+        "PTR-C04-N09",
+        "PTR-C04-N14"
+      ]
+    },
+    {
+      "id": "PTR-C04-N03",
+      "titre": "Catastrophe",
+      "definition": "Renversement destructeur et brutal de l'ordre établi d'un ensemble naturel et humain :\n① Dégâts matériels très importants\n② Masses de victimes\n③ Moyens de secours disparus",
+      "idee_cle": "Tout ce qui aide disparaît avec le reste.",
+      "exemple": "Une inondation qui coupe les routes et l'hôpital.",
+      "sources": [
+        "Types d'événements dias 5-6"
+      ],
+      "liens": [
+        "PTR-C04-N01",
+        "PTR-C04-N04",
+        "PTR-C04-N05",
+        "PTR-C04-N06"
+      ]
+    },
+    {
+      "id": "PTR-C04-N04",
+      "titre": "Quatre phases d'une catastrophe",
+      "definition": "① Alerte : hyperactivité ou prostration\n② Impact : dissociation chez la plupart\n③ Réaction : émotions intenses, secours, rassemblement\n④ Résolution : revendications, actes de violence",
+      "idee_cle": "La plupart se dissocient ; peu agissent.",
+      "sources": [
+        "Types d'événements dias 7-10",
+        "Notes de cours, p. 7"
+      ],
+      "liens": [
+        "PTR-C04-N03",
+        "PTR-C04-N05",
+        "PTR-C04-N06"
+      ],
+      "pieges": "« Adapté » est entre guillemets dans le cours : porter secours, mais aussi piller."
+    },
+    {
+      "id": "PTR-C04-N05",
+      "titre": "Quatre B",
+      "definition": "① Blessés\n② Brûlés\n③ Blastés, par l'onde de choc\n④ Bouleversés",
+      "idee_cle": "Le psychisme compte comme une blessure.",
+      "sources": [
+        "Types d'événements dia 11"
+      ],
+      "liens": [
+        "PTR-C04-N03",
+        "PTR-C04-N04"
+      ]
+    },
+    {
+      "id": "PTR-C04-N06",
+      "titre": "Cinq phases de la panique",
+      "definition": "① Préparation ou alerte : rumeurs\n② Choc : jugement inhibé, comportement grégaire\n③ Réactions régressives très archaïques\n④ Résolution : entraide\n⑤ Complications : bouc émissaire, déni",
+      "idee_cle": "De la rumeur au bouc émissaire.",
+      "sources": [
+        "Types d'événements dias 12-13"
+      ],
+      "liens": [
+        "PTR-C04-N03",
+        "PTR-C04-N04"
+      ],
+      "pieges": "Quatre phases pour la catastrophe, cinq pour la panique."
+    },
+    {
+      "id": "PTR-C04-N07",
+      "titre": "Accident de la route : ce qui traumatise",
+      "definition": "Brutalité, soudaineté, imprévisibilité, peur de mourir.\nAggravent : blessures, décès, impuissance, menace perçue, injustice, douleurs, problèmes d'argent.",
+      "idee_cle": "Soudain, et la mort en face.",
+      "sources": [
+        "Types d'événements dias 14-15"
+      ],
+      "liens": [
+        "PTR-C04-N02",
+        "PTR-C04-N08"
+      ]
+    },
+    {
+      "id": "PTR-C04-N08",
+      "titre": "Accident de la route : tableau clinique",
+      "definition": "① Intrusions\n② Évitements partiels ou complets\n③ Agressivité au volant\n④ Hypervigilance\nTroubles associés : phobie de la conduite, douleurs, dépression.",
+      "idee_cle": "L'évitement amène souvent à consulter.",
+      "exemple": "Ne plus conduire la nuit : évitement partiel.",
+      "sources": [
+        "Types d'événements dias 16-17",
+        "Notes de cours, p. 8"
+      ],
+      "liens": [
+        "PTR-C04-N07"
+      ]
+    },
+    {
+      "id": "PTR-C04-N09",
+      "titre": "Agression sexuelle",
+      "definition": "Activité sexuelle à laquelle la victime est incitée ou contrainte de participer, quelle que soit la relation.\nActe de pouvoir et de domination, expérience déshumanisante.",
+      "idee_cle": "Une question de pouvoir.",
+      "sources": [
+        "Types d'événements dias 18-21"
+      ],
+      "liens": [
+        "PTR-C04-N02",
+        "PTR-C04-N10",
+        "PTR-C04-N11",
+        "PTR-C04-N12"
+      ]
+    },
+    {
+      "id": "PTR-C04-N10",
+      "titre": "Peu de plaintes",
+      "definition": "① Accueil et prise en charge insuffisants\n② Accès difficile à la justice\n③ Peur des représailles\n④ Honte et culpabilité",
+      "idee_cle": "Le silence cache l'ampleur du problème.",
+      "sources": [
+        "Types d'événements dias 19-20, 24"
+      ],
+      "liens": [
+        "PTR-C04-N09",
+        "PTR-C04-N12"
+      ],
+      "pieges": "Reconnaissance et sanction favorisent pourtant la reconstruction."
+    },
+    {
+      "id": "PTR-C04-N11",
+      "titre": "Conséquences d'une agression sexuelle",
+      "definition": "Elle change la personne :\n① Estime de soi en baisse\n② Humeur perturbée\n③ Relations perturbées\n④ Sexualité problématique\nSouvent : PTSD, dépression, addictions, conduites autodestructrices.",
+      "idee_cle": "Toute la vie est touchée.",
+      "sources": [
+        "Types d'événements dias 22-23"
+      ],
+      "liens": [
+        "PTR-C04-N09",
+        "PTR-C04-N13"
+      ],
+      "refs": [
+        "PTR-C04-R01"
+      ]
+    },
+    {
+      "id": "PTR-C04-N12",
+      "titre": "Agression sexuelle dans le couple",
+      "definition": "Souvent répétée, et peu perçue comme une violence : elle passe pour un « devoir » conjugal.",
+      "idee_cle": "Le couple n'efface pas la contrainte.",
+      "sources": [
+        "Types d'événements dias 25-26"
+      ],
+      "liens": [
+        "PTR-C04-N09",
+        "PTR-C04-N10",
+        "PTR-C04-N21"
+      ]
+    },
+    {
+      "id": "PTR-C04-N13",
+      "titre": "Exposition prolongée",
+      "definition": "TCC : confronter de façon répétée la personne aux images et souvenirs de l'événement.\nDemande une alliance forte.\nRisque de traumatisme vicariant pour le thérapeute.",
+      "idee_cle": "Utile, mais éprouvante pour tous.",
+      "sources": [
+        "Types d'événements dia 27"
+      ],
+      "liens": [
+        "PTR-C04-N11"
+      ],
+      "pieges": "L'entourage peut réagir par la colère."
+    },
+    {
+      "id": "PTR-C04-N14",
+      "titre": "Harcèlement",
+      "definition": "Vise la destruction progressive d'un individu ou d'un groupe par des pressions répétées.\nTrois types : physique, moral, sexuel.",
+      "idee_cle": "Peu à peu, sans relâche.",
+      "sources": [
+        "Types d'événements dia 28"
+      ],
+      "liens": [
+        "PTR-C04-N02",
+        "PTR-C04-N15",
+        "PTR-C04-N16"
+      ]
+    },
+    {
+      "id": "PTR-C04-N15",
+      "titre": "Harcèlement moral",
+      "definition": "Contraire du stress aigu : symptômes progressifs, parfois imperceptibles.\nDécouvert après un incident anodin.\nAboutit à une destruction psychique.",
+      "idee_cle": "On ne le voit pas venir.",
+      "exemple": "Un arrêt pour une grippe, puis l'impossibilité de retourner au travail.",
+      "sources": [
+        "Types d'événements dias 29-31"
+      ],
+      "liens": [
+        "PTR-C04-N14"
+      ],
+      "pieges": "Il peut réactiver des traumatismes anciens."
+    },
+    {
+      "id": "PTR-C04-N16",
+      "titre": "Emprise psychologique",
+      "definition": "Neutralise le désir de l'autre et abolit l'altérité, par la séduction ou par la force.\nLa victime ne pense et ne ressent plus par elle-même.",
+      "idee_cle": "« Le type est entré dans mon cerveau. »",
+      "sources": [
+        "Types d'événements dias 32, 34-36"
+      ],
+      "liens": [
+        "PTR-C04-N14",
+        "PTR-C04-N17",
+        "PTR-C04-N18",
+        "PTR-C04-N20"
+      ]
+    },
+    {
+      "id": "PTR-C04-N17",
+      "titre": "Quatre phases de l'emprise",
+      "definition": "① Appropriation\n② Dépossession\n③ Domination\n④ Soumission, avec dépersonnalisation",
+      "idee_cle": "Séduire, isoler, dominer, soumettre.",
+      "sources": [
+        "Types d'événements dia 33",
+        "Notes d'une étudiante, p. 32"
+      ],
+      "liens": [
+        "PTR-C04-N16",
+        "PTR-C04-N18"
+      ],
+      "pieges": "La progression est circulaire, avec des allers-retours."
+    },
+    {
+      "id": "PTR-C04-N18",
+      "titre": "Sac de nœuds",
+      "definition": "① Vulnérabilités\n② Mauvaise rencontre\n③ Machinerie de l'emprise\n④ Dépendance et secret\n⑤ Absence de recours\n⑥ Risque de répétition",
+      "idee_cle": "On choisit par quel nœud commencer.",
+      "auteurs": [
+        "Jamoulle (2021)"
+      ],
+      "sources": [
+        "Types d'événements dias 36-38"
+      ],
+      "liens": [
+        "PTR-C04-N16",
+        "PTR-C04-N17",
+        "PTR-C04-N19"
+      ],
+      "refs": [
+        "PTR-C04-R02"
+      ]
+    },
+    {
+      "id": "PTR-C04-N19",
+      "titre": "Dénouement de l'emprise",
+      "definition": "Antidote à la disqualification. Les nœuds se défont mutuellement : imaginer une autre vie, se réveiller, se détacher, en parler, trouver de l'aide, faire de son expérience un savoir.",
+      "idee_cle": "Penser à nouveau par soi-même.",
+      "auteurs": [
+        "Jamoulle (2021)"
+      ],
+      "sources": [
+        "Types d'événements dias 39-40"
+      ],
+      "liens": [
+        "PTR-C04-N18"
+      ],
+      "refs": [
+        "PTR-C04-R02"
+      ]
+    },
+    {
+      "id": "PTR-C04-N20",
+      "titre": "Violence conjugale",
+      "definition": "Processus évolutif, différent d'un conflit :\n① Intensité et fréquence\n② Mise en danger de l'autre\n③ Domination d'un partenaire",
+      "idee_cle": "Dans un conflit, on discute ; ici, on domine.",
+      "sources": [
+        "Types d'événements dias 42, 47"
+      ],
+      "liens": [
+        "PTR-C04-N16",
+        "PTR-C04-N21",
+        "PTR-C04-N22",
+        "PTR-C04-N23"
+      ],
+      "pieges": "Elle peut commencer après des années de vie commune."
+    },
+    {
+      "id": "PTR-C04-N21",
+      "titre": "Quatre formes de violence conjugale",
+      "definition": "① Psychologique, verbale comprise\n② Physique\n③ Sexuelle\n④ Économique",
+      "idee_cle": "Frapper n'est qu'une des formes.",
+      "exemple": "Priver l'autre de son compte bancaire : violence économique.",
+      "sources": [
+        "Types d'événements dias 43, 53-55"
+      ],
+      "liens": [
+        "PTR-C04-N12",
+        "PTR-C04-N20"
+      ]
+    },
+    {
+      "id": "PTR-C04-N22",
+      "titre": "Cycle de la violence conjugale",
+      "definition": "① Tensions\n② Passage à l'acte\n③ Invalidation, justifications\n④ Lune de miel\nPuis les tensions reviennent.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "À chaque tour, l'emprise augmente.",
+      "sources": [
+        "Types d'événements dias 48-52"
+      ],
+      "liens": [
+        "PTR-C04-N20",
+        "PTR-C04-N23"
+      ]
+    },
+    {
+      "id": "PTR-C04-N23",
+      "titre": "Attitude de la victime de violence conjugale",
+      "definition": "① Déni, ou cause extérieure\n② Culpabilité et sentiment d'échec\n③ Agresseur disculpé\n④ Dissociation\n⑤ Mensonges, pour échapper au contrôle ou résister",
+      "idee_cle": "Rester n'est pas consentir.",
+      "sources": [
+        "Types d'événements dia 56"
+      ],
+      "liens": [
+        "PTR-C04-N20",
+        "PTR-C04-N22",
+        "PTR-C04-N24"
+      ]
+    },
+    {
+      "id": "PTR-C04-N24",
+      "titre": "Théorie du monde juste",
+      "definition": "On croit que chacun reçoit ce qu'il mérite.\nLes intervenants pourraient donc blâmer, sans le savoir, la victime de violences répétées, et lui prêter moins d'attention.",
+      "idee_cle": "Plus la violence se répète, moins on l'écoute.",
+      "auteurs": [
+        "Lerner et Miller (1978)"
+      ],
+      "sources": [
+        "Types d'événements dia 57"
+      ],
+      "liens": [
+        "PTR-C04-N23"
+      ],
+      "refs": [
+        "PTR-C04-R04"
+      ]
+    },
+    {
+      "id": "PTR-C04-N25",
+      "titre": "Torture",
+      "definition": "Acte qui inflige intentionnellement une souffrance aiguë.\nQuatre éléments, selon Amnesty International :\n① Au moins deux personnes\n② Souffrance aiguë\n③ Intention de briser la volonté\n④ Activité systématique",
+      "idee_cle": "Elle atteint l'identité même.",
+      "sources": [
+        "Types d'événements dias 60-62"
+      ],
+      "liens": [
+        "PTR-C04-N26",
+        "PTR-C04-N27"
+      ]
+    },
+    {
+      "id": "PTR-C04-N26",
+      "titre": "Quatre traits de la torture",
+      "definition": "① Incompréhension\n② Séparation et isolement\n③ Lien au tortionnaire\n④ Perte de contrôle",
+      "idee_cle": "Le tortionnaire devient le seul lien.",
+      "sources": [
+        "Types d'événements dias 63-67"
+      ],
+      "liens": [
+        "PTR-C04-N25"
+      ],
+      "pieges": "Le tortionnaire peut devenir un objet fascinant : c'est un effet de la dépendance totale."
+    },
+    {
+      "id": "PTR-C04-N27",
+      "titre": "DESNOS",
+      "definition": "Trouble de l'âge adulte dû à des traumatismes de l'enfance.\nDéficit chronique : expériences non intégrées, affects mal régulés.\nAppelé aussi trauma complexe.",
+      "idee_cle": "L'enfance maltraitée se voit à l'âge adulte.",
+      "sources": [
+        "Types d'événements dias 71-72, 75"
+      ],
+      "liens": [
+        "PTR-C04-N25",
+        "PTR-C04-N28",
+        "PTR-C04-N29"
+      ],
+      "pieges": "Signifie : Disorder of Extreme Stress Not Otherwise Specified.",
+      "refs": [
+        "PTR-C04-R05"
+      ]
+    },
+    {
+      "id": "PTR-C04-N28",
+      "titre": "Systèmes altérés dans le DESNOS",
+      "definition": "① Affects\n② Identité\n③ Conscience et mémoire\n④ Relation avec autrui\n⑤ Relation au corps\n⑥ Systèmes de compréhension",
+      "idee_cle": "Rien n'est épargné.",
+      "sources": [
+        "Types d'événements dias 73-74"
+      ],
+      "liens": [
+        "PTR-C04-N27"
+      ]
+    },
+    {
+      "id": "PTR-C04-N29",
+      "titre": "DESNOS et état limite",
+      "definition": "Points communs : trauma précoce, attachement désorganisé, affects, identité, dissociation, traitement.\nDifférence : l'état limite vient de la psychanalyse, le DESNOS d'une perspective sociale et militante.",
+      "idee_cle": "Le DESNOS insiste sur des événements réels.",
+      "sources": [
+        "Types d'événements dias 76-78"
+      ],
+      "liens": [
+        "PTR-C04-N27"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "PTR-C04-Q001",
+      "notion": "PTR-C04-N22",
+      "type": "ouverte",
+      "enonce": "En quoi la violence conjugale diffère-t-elle d'un conflit de couple ? Décrivez les quatre phases de son cycle.",
+      "reponse_modele": "① La différence.\nLa violence conjugale est un processus évolutif, pas un désaccord.\nElle se reconnaît à son intensité, à sa fréquence, à la mise en danger de l'autre et surtout à la domination.\n\n② Phase 1 : les tensions.\nL'agresseur cherche un prétexte pour dominer.\nLa victime a peur et s'ajuste. Elle ne se voit pas comme victime.\n\n③ Phase 2 : le passage à l'acte.\nLa violence physique éclate au moindre incident.\nLa victime se sent trahie et en danger. Elle remet la relation en question.\n\n④ Phase 3 : l'invalidation.\nL'agresseur minimise et accuse l'autre de dramatiser.\nLa victime se sent à nouveau responsable.\n\n⑤ Phase 4 : la lune de miel.\nL'agresseur demande pardon et promet de changer.\nLa victime espère, mais perd en autonomie.\nPuis les tensions reviennent, et l'emprise a augmenté.",
+      "criteres": [
+        {
+          "texte": "Domination, intensité, fréquence, mise en danger",
+          "points": 2.5
+        },
+        {
+          "texte": "Quatre phases nommées dans l'ordre",
+          "points": 3
+        },
+        {
+          "texte": "Vécu de la victime à chaque phase",
+          "points": 2.5
+        },
+        {
+          "texte": "Répétition du cycle et emprise croissante",
+          "points": 2
+        }
+      ],
+      "longueur": "12 lignes environ",
+      "explication": "Pour chaque phase, dites ce que fait l'agresseur et ce que vit la victime.\nLe cycle recommence, et l'emprise augmente à chaque tour.",
+      "difficulte": 3,
+      "source": "Types d'événements dias 42, 48-52",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q002",
+      "notion": "PTR-C04-N29",
+      "type": "ouverte",
+      "enonce": "Comparez le DESNOS et la personnalité état limite : points communs et différences.",
+      "reponse_modele": "① Le DESNOS.\nTrouble de l'âge adulte lié à des traumatismes de l'enfance : expériences non intégrées, affects mal régulés.\n\n② Les points communs.\nTraumatisation précoce et attachement désorganisé.\nDérèglement des affects et troubles de l'identité.\nIdées suicidaires, automutilation, substances.\nÉtats dissociatifs et traitement similaire.\n\n③ Les différences.\nL'état limite est né de la psychanalyse.\nLe DESNOS est né d'une perspective sociale et militante.\nIl veut sortir la psychiatrie du purement intrapsychique et montre la conséquence d'événements réels.\n\n④ Le débat.\nCertains auteurs veulent refondre DESNOS, état limite et troubles dissociatifs.",
+      "criteres": [
+        {
+          "texte": "DESNOS défini : adulte, traumatismes de l'enfance",
+          "points": 2.5
+        },
+        {
+          "texte": "Au moins trois points communs",
+          "points": 3
+        },
+        {
+          "texte": "Origines : psychanalyse, perspective sociale et militante",
+          "points": 3
+        },
+        {
+          "texte": "DESNOS : accent sur des événements réels",
+          "points": 1.5
+        }
+      ],
+      "longueur": "12 lignes environ",
+      "explication": "Les symptômes se ressemblent ; ce sont l'histoire du concept et le regard porté qui diffèrent.",
+      "difficulte": 3,
+      "source": "Types d'événements dias 71-78",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q003",
+      "notion": "PTR-C04-N01",
+      "type": "flash",
+      "enonce": "Selon quelles trois distinctions classe-t-on les événements traumatiques ?",
+      "reponse": "① Collectif ou individuel\n② Cause humaine ou naturelle\n③ Intentionnel ou accidentel",
+      "explication": "Une cause humaine et intentionnelle est plus traumatogène.\nCette classification vient des notes de cours, pas des dias.",
+      "difficulte": 1,
+      "source": "Notes de cours, p. 7 ; notes d'une étudiante, p. 26",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q004",
+      "notion": "PTR-C04-N02",
+      "type": "qcm",
+      "enonce": "Lequel de ces événements est un trauma de type II typique ?",
+      "choix": [
+        "Un accident de la route",
+        "Un tremblement de terre",
+        "Une agression sexuelle par un inconnu",
+        "Un harcèlement au travail"
+      ],
+      "bonne": 3,
+      "explication": "Le harcèlement repose sur des pressions répétées : c'est le type II par définition.\nUne agression sexuelle peut être de type I ou II, selon qu'elle est unique ou répétée.",
+      "difficulte": 1,
+      "source": "Types d'événements dia 28 ; notes de cours, p. 10",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q005",
+      "notion": "PTR-C04-N04",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre phases vécues par les victimes d'une catastrophe ?",
+      "reponse": "① Alerte\n② Impact\n③ Réaction\n④ Résolution",
+      "explication": "La panique collective, elle, en compte cinq.",
+      "difficulte": 2,
+      "source": "Types d'événements dias 7-10",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q006",
+      "notion": "PTR-C04-N04",
+      "type": "qcm",
+      "enonce": "Pendant la phase d'impact d'une catastrophe, comment réagit la plupart des gens ?",
+      "choix": [
+        "Ils portent secours aux blessés",
+        "Ils ont un comportement dissociatif",
+        "Ils expriment des émotions intenses",
+        "Ils cherchent un responsable"
+      ],
+      "bonne": 1,
+      "explication": "La plupart ont un trouble dissociatif : comportement automatique, sidération.\nPorter secours est minoritaire. Les émotions intenses viennent ensuite, en phase de réaction.",
+      "difficulte": 2,
+      "source": "Types d'événements dias 8-10",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q007",
+      "notion": "PTR-C04-N05",
+      "type": "flash",
+      "enonce": "Que sont les « 4 B » ?",
+      "reponse": "① Blessés\n② Brûlés\n③ Blastés\n④ Bouleversés",
+      "explication": "Les bouleversés rappellent que l'atteinte psychique compte autant.",
+      "difficulte": 1,
+      "source": "Types d'événements dia 11",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q008",
+      "notion": "PTR-C04-N06",
+      "type": "flash",
+      "enonce": "Quelles sont les cinq phases d'une panique collective ?",
+      "reponse": "① Préparation ou alerte\n② Choc\n③ Réactions régressives très archaïques\n④ Résolution\n⑤ Complications",
+      "explication": "Pendant le choc, le jugement est inhibé et la foule se suit elle-même.",
+      "difficulte": 3,
+      "source": "Types d'événements dias 12-13",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q009",
+      "notion": "PTR-C04-N06",
+      "type": "qcm",
+      "enonce": "À quelle phase de la panique apparaît le phénomène de bouc émissaire ?",
+      "choix": [
+        "La préparation",
+        "Le choc",
+        "Les réactions régressives",
+        "La résolution",
+        "Les complications"
+      ],
+      "bonne": 4,
+      "explication": "Le bouc émissaire fait partie des complications, avec la sidération de la foule et le déni.\nEn phase de résolution, c'est l'entraide qui apparaît.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 13",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q010",
+      "notion": "PTR-C04-N07",
+      "type": "qcm",
+      "enonce": "Quel élément aggrave le traumatisme après un accident de la route ?",
+      "choix": [
+        "Le sentiment d'impuissance",
+        "L'injustice ressentie dans les démarches judiciaires",
+        "La persistance de troubles somatiques",
+        "Les problèmes financiers",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 2,
+      "explication": "Tous figurent dans la liste du cours.\nS'y ajoutent les blessures, les décès et la menace de mort perçue.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 15",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q011",
+      "notion": "PTR-C04-N09",
+      "type": "flash",
+      "enonce": "Selon le cours, que vise l'agresseur dans une agression sexuelle ?",
+      "reponse": "Le pouvoir et la domination : assujettir l'autre à ses désirs.",
+      "explication": "C'est une atteinte aux droits fondamentaux et une expérience déshumanisante.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 21",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q012",
+      "notion": "PTR-C04-N10",
+      "type": "qcm",
+      "enonce": "Pourquoi les agressions sexuelles donnent-elles lieu à peu de plaintes ? Trouvez la proposition fausse.",
+      "choix": [
+        "La victime craint des représailles de l'agresseur",
+        "La victime ressent de la honte et de la culpabilité",
+        "L'accès à la justice est difficile",
+        "La sanction freine la reconstruction"
+      ],
+      "bonne": 3,
+      "explication": "La reconnaissance et la sanction favorisent au contraire la reconstruction.\nPeur, honte et accès difficile à la justice expliquent le silence.",
+      "difficulte": 2,
+      "source": "Types d'événements dias 19-20",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q013",
+      "notion": "PTR-C04-N11",
+      "type": "flash",
+      "enonce": "Quels changements une agression sexuelle entraîne-t-elle chez la personne ?",
+      "reponse": "① Estime de soi en baisse\n② Humeur perturbée\n③ Relations perturbées\n④ Sexualité problématique\n⑤ Couple stable difficile",
+      "explication": "Le cours dit qu'elle « change la personne ».\nLe PTSD est très fréquent ensuite.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 22",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q014",
+      "notion": "PTR-C04-N12",
+      "type": "qcm",
+      "enonce": "Comment les relations sexuelles forcées dans le couple sont-elles souvent perçues, selon Logan et al. (2007) ?",
+      "choix": [
+        "Comme un devoir conjugal",
+        "Comme une violence reconnue",
+        "Comme un signe de jalousie"
+      ],
+      "bonne": 0,
+      "explication": "Elles sont vues comme un « devoir » conjugal, et non comme une violence.\nC'est une des raisons pour lesquelles elles restent cachées.",
+      "difficulte": 1,
+      "source": "Types d'événements dia 25",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q015",
+      "notion": "PTR-C04-N13",
+      "type": "qcm",
+      "enonce": "À propos de l'exposition prolongée après une agression sexuelle, quelle affirmation est juste ?",
+      "choix": [
+        "Elle évite de parler de l'événement",
+        "Elle fonctionne sans alliance forte",
+        "Elle expose aussi le thérapeute",
+        "Elle apaise aussitôt l'entourage"
+      ],
+      "bonne": 2,
+      "explication": "Elle est éprouvante pour la victime, l'entourage et le thérapeute, exposé au traumatisme vicariant.\nElle confronte aux souvenirs au lieu de les éviter, et demande une alliance forte.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 27",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q016",
+      "notion": "PTR-C04-N14",
+      "type": "flash",
+      "enonce": "Quel est le but du harcèlement, et par quel moyen ?",
+      "reponse": "Détruire progressivement une personne ou un groupe, par des pressions répétées.",
+      "explication": "Trois types : physique, moral et sexuel.",
+      "difficulte": 1,
+      "source": "Types d'événements dia 28",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q017",
+      "notion": "PTR-C04-N15",
+      "type": "qcm",
+      "enonce": "Pourquoi le cours oppose-t-il harcèlement moral et stress aigu ?",
+      "choix": [
+        "Il ne provoque aucun symptôme",
+        "Ses symptômes apparaissent progressivement",
+        "Il ne touche que des personnes fragiles",
+        "Il suit un événement unique et brutal"
+      ],
+      "bonne": 1,
+      "explication": "Les symptômes s'installent peu à peu, parfois sans qu'on les remarque.\nDans le stress aigu, ils suivent de près un événement précis.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 29",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q018",
+      "notion": "PTR-C04-N16",
+      "type": "flash",
+      "enonce": "Qu'est-ce que l'emprise psychologique ?",
+      "reponse": "Une neutralisation du désir de l'autre et une abolition de l'altérité.",
+      "explication": "Elle passe par la séduction ou par la force.\nLa victime n'arrive plus à penser ni à ressentir par elle-même.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 32",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q019",
+      "notion": "PTR-C04-N17",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre phases de l'emprise ?",
+      "reponse": "① Appropriation\n② Dépossession\n③ Domination\n④ Soumission",
+      "explication": "La progression est circulaire, avec des allers-retours.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 33",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q020",
+      "notion": "PTR-C04-N18",
+      "type": "qcm",
+      "enonce": "Dans le « sac de nœuds » de Jamoulle, à quoi correspondent « contrôler, épuiser, isoler, terrifier » ?",
+      "choix": [
+        "À la mauvaise rencontre",
+        "À l'absence de recours",
+        "À la machinerie de l'emprise",
+        "Au risque de répétition",
+        "À la dépendance et au secret"
+      ],
+      "bonne": 2,
+      "explication": "C'est le troisième nœud, la machinerie de l'emprise.\nLa mauvaise rencontre vient avant : séduction et charisme.",
+      "difficulte": 3,
+      "source": "Types d'événements dias 37-38",
+      "origine": "generee",
+      "refs": [
+        "PTR-C04-R02"
+      ]
+    },
+    {
+      "id": "PTR-C04-Q021",
+      "notion": "PTR-C04-N20",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui distingue la violence conjugale d'un conflit de couple ?",
+      "choix": [
+        "La présence de reproches",
+        "La domination d'un partenaire",
+        "Le début de la relation",
+        "Le désaccord sur l'argent"
+      ],
+      "bonne": 1,
+      "explication": "La domination d'un partenaire sur l'autre, avec l'intensité, la fréquence et la mise en danger.\nDes reproches existent aussi dans un conflit ordinaire.",
+      "difficulte": 1,
+      "source": "Types d'événements dia 42",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q022",
+      "notion": "PTR-C04-N21",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre formes de violence conjugale ?",
+      "reponse": "① Psychologique\n② Physique\n③ Sexuelle\n④ Économique",
+      "explication": "La violence verbale fait partie de la violence psychologique.",
+      "difficulte": 1,
+      "source": "Types d'événements dia 43",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q023",
+      "notion": "PTR-C04-N22",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre phases du cycle de la violence conjugale ?",
+      "reponse": "① Tensions\n② Passage à l'acte\n③ Invalidation de la violence\n④ Lune de miel",
+      "explication": "Pendant la troisième, l'agresseur minimise et se justifie.",
+      "difficulte": 2,
+      "source": "Types d'événements dias 48-52",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q024",
+      "notion": "PTR-C04-N22",
+      "type": "qcm",
+      "enonce": "« Tu exagères, je t'ai à peine touchée. Et puis, tu m'avais énervé. » À quelle phase du cycle cette phrase correspond-elle ?",
+      "choix": [
+        "Les tensions",
+        "Le passage à l'acte",
+        "L'invalidation",
+        "La lune de miel"
+      ],
+      "bonne": 2,
+      "explication": "L'agresseur minimise et rejette la faute sur l'autre : c'est l'invalidation.\nDans la lune de miel, il demande pardon et promet de changer.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 50",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q025",
+      "notion": "PTR-C04-N22",
+      "type": "qcm",
+      "enonce": "Que devient l'emprise pendant la lune de miel ?",
+      "choix": [
+        "Elle augmente",
+        "Elle diminue",
+        "Elle disparaît jusqu'à la crise suivante"
+      ],
+      "bonne": 0,
+      "explication": "Elle augmente : la victime reprend espoir et perd en autonomie.\nL'apaisement est trompeur : l'agresseur a de moins en moins besoin de prouver ses bonnes résolutions.",
+      "difficulte": 3,
+      "source": "Types d'événements dia 51",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q026",
+      "notion": "PTR-C04-N24",
+      "type": "flash",
+      "enonce": "Selon la théorie du monde juste, pourquoi une violence répétée attire-t-elle moins l'attention ?",
+      "reponse": "Les intervenants pourraient blâmer inconsciemment la victime.",
+      "explication": "Lerner et Miller (1978).\nUn épisode isolé reçoit, lui, plus d'attention.",
+      "difficulte": 3,
+      "source": "Types d'événements dia 57",
+      "origine": "generee",
+      "refs": [
+        "PTR-C04-R04"
+      ]
+    },
+    {
+      "id": "PTR-C04-Q027",
+      "notion": "PTR-C04-N26",
+      "type": "flash",
+      "enonce": "Quels sont les quatre traits de la torture qui créent le traumatisme ?",
+      "reponse": "① Incompréhension\n② Séparation et isolement\n③ Lien au tortionnaire\n④ Perte de contrôle",
+      "explication": "Le tortionnaire reste le seul lien de la victime.",
+      "difficulte": 2,
+      "source": "Types d'événements dias 63-67",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q028",
+      "notion": "PTR-C04-N27",
+      "type": "flash",
+      "enonce": "À quel âge et à cause de quoi le DESNOS apparaît-il ?",
+      "reponse": "À l'âge adulte, à cause de traumatismes vécus dans l'enfance.",
+      "explication": "DESNOS : Disorder of Extreme Stress Not Otherwise Specified, ou trauma complexe.\nLe cerveau était immature et les parents n'ont pas protégé.",
+      "difficulte": 2,
+      "source": "Types d'événements dia 71",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q029",
+      "notion": "PTR-C04-N29",
+      "type": "qcm",
+      "enonce": "Lequel de ces éléments n'est pas commun au DESNOS et à l'état limite ?",
+      "choix": [
+        "Une traumatisation précoce",
+        "Des états dissociatifs",
+        "Des troubles de l'identité",
+        "Un dérèglement des affects",
+        "Une origine psychanalytique",
+        "Un traitement similaire",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 1,
+      "explication": "Leur origine diffère : l'état limite est né de la psychanalyse, le DESNOS d'une perspective sociale et militante.\nTraumatisation précoce, dissociation et troubles de l'identité leur sont communs.",
+      "difficulte": 3,
+      "source": "Types d'événements dias 76, 78",
+      "origine": "generee"
+    }
+  ]
+}
