@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Appareil psychique : menace externe et menace interne (Lebigot, 2006)">
+<title>Appareil psychique : menace externe et menace interne (Lebigot, 2006)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="400" fill="#FFFFFF"/>
+<path d="M70,170 C60,70 120,60 170,110 C205,150 235,150 262,108 C300,50 370,90 360,190 C350,310 290,350 215,350 C130,350 80,290 70,170 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="4"/>
+<text x="165" y="92" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="190" y="118" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="218" y="126" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="246" y="112" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="268" y="82" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="300" y="70" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="335" y="72" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="362" y="96" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<path d="M216,30 L216,94" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="236" y="20" font-size="18" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Menace externe : le stress</text>
+<text x="236" y="42" font-size="17" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">déforme l&#x27;enveloppe</text>
+<circle cx="216" cy="256" r="11" fill="#C4551A"/>
+<path d="M216,240 L216,150" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M400,256 L234,256" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="406" y="240" font-size="18" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Menace interne :</text>
+<text x="406" y="262" font-size="17" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;effraction,</text>
+<text x="406" y="283" font-size="17" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">le trauma</text>
+<text x="216" y="292" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Image traumatique</text>
+<text x="216" y="384" font-size="17" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Appareil psychique</text>
+</svg>
