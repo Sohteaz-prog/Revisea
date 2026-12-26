@@ -78,19 +78,19 @@
     },
     {
       "titre": "6. Évolution avec l'âge",
-      "texte": "#### Après 55 ans : ça baisse, sans disparaître\n\nAux États-Unis, 12 312 personnes de 55 ans et plus, à domicile, en 2004-2005 (Reynolds et al., 2015). Trouble dans l'année :\n\n| Âge | Tout trouble anxieux | Phobie spécifique | TAG |\n|---|---|---|---|\n| 55-64 ans | 14,8 % | 7,7 % | 3,7 % |\n| 65-74 ans | 9,5 % | 4,9 % | 2,3 % |\n| 75-84 ans | 8,4 % | 3,8 % | 1,8 % |\n| 85 ans et plus | 7,2 % | 3,1 % | 2,2 % |\n\n#### Après 65 ans : ça ne baisse plus, sauf la phobie spécifique\n\nMéta-analyse des études chez les 65 ans et plus (Grenier et al., 2019), sur 12 mois :\n\n| Trouble | 65-74 ans | 75-84 ans | 85 ans et plus |\n|---|---|---|---|\n| **Phobie spécifique** | **4,0 %** | **2,8 %** | **3,5 %** |\n| TAG | 1,6 % | 1,5 % | 2,1 % |\n| Trouble panique | 1,1 % | 0,8 % | 0,7 % |\n| Phobie sociale | 0,6 % | 0,8 % | 0,5 % |\n\nLe **TAG remonte** même après 85 ans. Il est plus fréquent chez les **femmes**, à tous les âges. C'est aussi le cas de l'**humeur dépressive** (notes de cours).\n\n#### Pourquoi ça baisse ? Trois pistes, plus une\n\n1. **Génération** : on compare des cohortes, pas des âges.\n2. **Survivants** : les anxieux meurent plus tôt ou entrent en institution.\n3. **Mesure** : oubli, honte, symptômes mis sur le compte du corps.\n4. **Vraie baisse ?** Moins de réactivité émotionnelle, plus de contrôle, « immunisation » aux stress.",
+      "texte": "#### Après 55 ans : ça baisse, sans disparaître\n\nAux États-Unis, 12 312 personnes de 55 ans et plus, à domicile, en 2004-2005 (Reynolds et al., 2015). Trouble dans l'année :\n\n| Âge | Tout trouble anxieux | Phobie spécifique | TAG |\n|---|---|---|---|\n| 55-64 ans | 14,8 % | 7,7 % | 3,7 % |\n| 65-74 ans | 9,5 % | 4,9 % | 2,3 % |\n| 75-84 ans | 8,4 % | 3,8 % | 1,8 % |\n| 85 ans et plus | 7,2 % | 3,1 % | 2,2 % |\n\n#### Après 65 ans : ça ne baisse plus, sauf la phobie spécifique\n\nMéta-analyse des études chez les 65 ans et plus (Grenier et al., 2019), sur 12 mois :\n\n| Trouble | 65-74 ans | 75-84 ans | 85 ans et plus |\n|---|---|---|---|\n| **Phobie spécifique** | **4,0 %** | **2,8 %** | **3,5 %** |\n| TAG | 1,6 % | 1,5 % | 2,1 % |\n| Trouble panique | 1,1 % | 0,8 % | 0,7 % |\n| Phobie sociale | 0,6 % | 0,8 % | 0,5 % |\n\nLe **TAG remonte** même après 85 ans. Il est plus fréquent chez les **femmes**, à tous les âges. C'est aussi le cas de l'**humeur dépressive** (notes de cours).\n\n**Et les phobies ?** En vieillissant, elles **baissent** (depuis l'enfance), tandis que la **peur de tomber apparaît** dans la vieillesse (schéma en section 18). Le cours ne donne pas d'âge précis pour cette peur, et n'explique pas la remontée des phobies après 85 ans (de 2,8 % à 3,5 %).\n\n#### Pourquoi ça baisse ? Trois pistes, plus une\n\nL'anxiété **en général** change avec les étapes de la vie. Le cours donne ces pistes :\n\n1. **Génération** : on compare des cohortes, pas des âges.\n2. **Survivants** : les anxieux meurent plus tôt ou entrent en institution.\n3. **Mesure** : oubli, honte, symptômes mis sur le compte du corps.\n4. **Vraie baisse ?** Moins de réactivité émotionnelle, plus de contrôle, « immunisation » aux stress.",
       "notions": [
         "LIF-C05-N06",
         "LIF-C05-N07"
       ],
       "sources": [
-        "Troubles anxieux dias 20-22, 26",
-        "Notes de cours"
+        "Troubles anxieux dias 20-22, 26, 53"
       ],
       "refs": [
         "LIF-C05-R04",
         "LIF-C05-R06",
-        "LIF-C05-R07"
+        "LIF-C05-R07",
+        "LIF-C05-R21"
       ]
     },
     {
@@ -773,19 +773,21 @@
     {
       "id": "LIF-C05-N06",
       "titre": "Évolution de l'anxiété avec l'âge",
-      "definition": "Après 55 ans : elle baisse, sans disparaître.\nAprès 65 ans : elle ne baisse plus, sauf la phobie spécifique.",
+      "definition": "Anxiété en général : elle baisse après 55 ans, sans disparaître, et ne baisse plus après 65 ans.\nException, la phobie spécifique :\n① 65-74 ans : le niveau le plus haut\n② 75-84 ans : elle baisse\n③ 85 ans et plus : elle remonte un peu\nEn vieillissant, les phobies baissent (depuis l'enfance), tandis que la peur de tomber apparaît",
       "idee_cle": "Le TAG remonte même après 85 ans.",
       "auteurs": [
         "Reynolds et al. (2015)",
-        "Grenier et al. (2019)"
+        "Grenier et al. (2019)",
+        "Lenze et Wetherell (2011)"
       ],
-      "exemple": "Phobie spécifique : 4,0 %, puis 2,8 %, puis 3,5 % après 85 ans.",
+      "exemple": "Phobie spécifique : 4,0 % à 65-74 ans, 2,8 % à 75-84 ans, 3,5 % à 85 ans et plus.",
       "sources": [
-        "Troubles anxieux dias 20-22"
+        "Troubles anxieux dias 20-22, 26, 53"
       ],
       "refs": [
         "LIF-C05-R06",
-        "LIF-C05-R07"
+        "LIF-C05-R07",
+        "LIF-C05-R21"
       ],
       "liens": [
         "LIF-C05-N03",
@@ -1475,13 +1477,13 @@
       "notion": "LIF-C05-N06",
       "type": "flash",
       "enonce": "Comment évoluent les phobies spécifiques chez les 65-74 ans, les 75-84 ans et les 85 ans et plus ? Comment l'expliquer ?",
-      "reponse": "Elles baissent de 65 à 84 ans, puis remontent un peu après 85 ans.\nQuatre pistes : effet de génération, survivants, façon de mesurer, vraie baisse.",
-      "explication": "Repères chiffrés : 4,0 %, puis 2,8 %, puis 3,5 %.\nLes autres troubles anxieux ne baissent plus après 65 ans.\nLe TAG remonte même après 85 ans.",
+      "reponse": "Évolution des phobies :\n① 65-74 ans : le niveau le plus haut\n② 75-84 ans : elles baissent\n③ 85 ans et plus : elles remontent un peu\nEn vieillissant, les phobies baissent (depuis l'enfance), tandis que la peur de tomber apparaît\nL'anxiété en général change avec les étapes de la vie. Quatre pistes : génération, survivants, mesure, peut-être une vraie baisse (moins de réactivité émotionnelle)",
+      "explication": "65-74 ans : 4,0 %.\n75-84 ans : 2,8 %.\n85 ans et plus : 3,5 %.\nLe cours situe la peur de tomber dans la vieillesse, sans âge précis.\nIl n'explique pas la remontée après 85 ans, et l'examen n'a pas de corrigé.",
       "difficulte": 3,
-      "source": "BDQ janvier 2025, question 13 ; Troubles anxieux dias 22, 26",
+      "source": "BDQ janvier 2025, question 13 ; Troubles anxieux dias 22, 26, 53",
       "refs": [
         "LIF-C05-R07",
-        "LIF-C05-R04"
+        "LIF-C05-R21"
       ],
       "origine": "examen"
     },
