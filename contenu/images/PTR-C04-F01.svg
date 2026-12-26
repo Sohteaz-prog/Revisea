@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="Cycle de la violence conjugale">
+<title>Cycle de la violence conjugale</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="520" fill="#FFFFFF"/>
+<rect x="165" y="10" width="230" height="112" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="280" y="40" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Tensions</text>
+<text x="280" y="68" font-size="17" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur de la victime</text>
+<rect x="320" y="200" width="230" height="112" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="435" y="230" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Explosion</text>
+<text x="435" y="251" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la violence</text>
+<text x="435" y="280" font-size="17" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">La victime se sent trahie</text>
+<rect x="165" y="392" width="230" height="112" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="280" y="422" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Justifications</text>
+<text x="280" y="443" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et regrets</text>
+<text x="280" y="472" font-size="17" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Culpabilisation</text>
+<text x="280" y="493" font-size="17" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la victime</text>
+<rect x="10" y="200" width="230" height="112" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="230" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4. Lune de miel</text>
+<text x="125" y="258" font-size="17" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Espoir de la victime</text>
+<path d="M398,70 C450,84 464,130 452,196" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M452,316 C464,380 450,430 400,448" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M162,448 C100,430 90,380 104,316" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M104,196 C92,130 110,84 162,70" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>
