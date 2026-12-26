@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-version="1.0-e2p">
+<html lang="fr" data-version="1.0-e2q">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -738,8 +738,10 @@ p { margin: 0; }
 .texte-cours { font-family: var(--police-lecture); font-size: var(--t-lecture); line-height: var(--l-lecture); display: flex; flex-direction: column; gap: 14px; }
 .texte-cours p, .texte-cours ul, .texte-cours ol, .texte-cours h3, .texte-cours h4 { margin: 0; }
 .texte-cours ul, .texte-cours ol { padding-left: 22px; }
-.texte-cours h3, .texte-cours h4 { font-family: var(--police); font-size: 17px; line-height: 24px; font-weight: 600; }
-.texte-cours h4 { font-size: 16px; }
+/* D109 : sous-titres plus grands que le texte (17 px) ; couleur du texte, héritée */
+.texte-cours h3, .texte-cours h4 { font-family: var(--police); font-size: 19px; line-height: 26px; font-weight: 700; }
+.texte-cours h3 { font-size: 21px; line-height: 28px; }
+.texte-cours h3:not(:first-child) { margin-top: 10px; }
 .texte-cours blockquote { margin: 0; padding: 4px 0 4px 14px; border-left: 3px solid var(--app); color: var(--texte-2); display: flex; flex-direction: column; gap: 10px; }
 .tableau-defile { overflow-x: auto; }
 .texte-cours table { border-collapse: collapse; font-size: 15px; line-height: 22px; min-width: 100%; }
@@ -979,7 +981,7 @@ p { margin: 0; }
   }
 
   // src/app/version.js
-  var VERSION = "1.0-e2p";
+  var VERSION = "1.0-e2q";
   var MODE_TEST = false;
 
   // src/app/journal.js
@@ -3904,7 +3906,7 @@ p { margin: 0; }
       },
       {
         titre: "2. Se tester",
-        texte: "Se tester vaut mieux que relire (Essai & Modèle, 2023).\n\nUne capture recadrée d'une dia (inventée, en WebP) :\n\n![Capture d'exemple : courbe d'oubli inventée, d'après une dia fictive](images/EXE-C03-F02.webp)\n\nEt une image citée mais absente de l'appli, remplacée par sa légende :\n\n![Image d'exemple jamais déposée : sa légende s'affiche à la place](images/EXE-C03-F09.png)",
+        texte: "Se tester vaut mieux que relire (Essai & Modèle, 2023).\n\nUne capture recadrée d'une dia (inventée, en WebP) :\n\n![Capture d'exemple : courbe d'oubli inventée, d'après une dia fictive](images/EXE-C03-F02.webp)\n\nEt une image citée mais absente de l'appli, remplacée par sa légende :\n\n![Image d'exemple jamais déposée : sa légende s'affiche à la place](images/EXE-C03-F09.png)\n\n### De la relecture au rappel : pourquoi l'effort de mémoire compte (sous-titre de niveau 3)\n\nUn sous-titre de niveau 3 ouvre une grande partie d'une section. Il est plus grand que le texte.\n\n#### Ce que cela change pour réviser un chapitre long (sous-titre de niveau 4)\n\nUn sous-titre de niveau 4 annonce un point plus précis. C'est le plus utilisé dans les chapitres.",
         notions: [
           "EXE-C03-N02"
         ],
