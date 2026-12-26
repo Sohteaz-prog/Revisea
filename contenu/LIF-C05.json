@@ -7,13 +7,13 @@
   "mise_a_jour": "2026-12-26",
   "dernier_id": {
     "notion": 38,
-    "question": 32,
-    "reference": 40
+    "question": 33,
+    "reference": 41
   },
   "cours": [
     {
       "titre": "1. Six questions sur l'anxiété après 65 ans",
-      "texte": "Le cours suit six questions :\n\n1. **Combien ?** Prévalence et facteurs étiologiques (sections 3 à 12).\n2. **Fond et forme** : en quoi est-ce différent de l'adulte plus jeune ? (sections 13 à 18)\n3. **Vigilance** : ce qu'il ne faut pas rater (sections 19 à 21).\n4. **Anxiété ou dépression ?** Distinguer sans confondre, ni séparer (sections 22 à 24).\n5. **Que faire ?** Interventions non médicamenteuses et efficacité (sections 25 à 27).\n6. **Le psy, c'est pour les fous ?** L'accès aux soins psychologiques (section 28).\n\n#### Deux questions de départ\n\n- **L'anxiété augmente-t-elle avec l'âge ?** Certains disent oui : le corps lâche, les pertes s'accumulent. D'autres disent non : on apprend à relativiser. Réponse en section 6.\n- **Combien d'aînés anxieux voient un psychologue ?** Réponse en sections 7 et 28.",
+      "texte": "Le cours suit six questions :\n\n1. **Combien ?** Prévalence et facteurs étiologiques (sections 3 à 12). Beaucoup de chiffres : l'essentiel est réuni en section 13.\n2. **Fond et forme** : en quoi est-ce différent de l'adulte plus jeune ? (sections 14 à 19)\n3. **Vigilance** : ce qu'il ne faut pas rater (sections 20 à 22).\n4. **Anxiété ou dépression ?** Distinguer sans confondre, ni séparer (sections 23 à 25).\n5. **Que faire ?** Interventions non médicamenteuses et efficacité (sections 26 à 28).\n6. **Le psy, c'est pour les fous ?** L'accès aux soins psychologiques (section 29).\n\n#### Deux questions de départ\n\n- **L'anxiété augmente-t-elle avec l'âge ?** Certains disent oui : le corps lâche, les pertes s'accumulent. D'autres disent non : on apprend à relativiser. Réponse en section 6.\n- **Combien d'aînés anxieux voient un psychologue ?** Réponse en sections 7 et 29.",
       "notions": [
         "LIF-C05-N03"
       ],
@@ -23,18 +23,18 @@
     },
     {
       "titre": "2. Lire les chiffres : risque et taille d'effet",
-      "texte": "#### « Combien de fois plus ? »\n\nExemple : 10 % de cancers chez les fumeurs, 5 % chez les non-fumeurs.\n\n| Mesure | On compare | Résultat |\n|---|---|---|\n| **Risque relatif (RR)** | des **risques** : la part de personnes touchées | 10 ÷ 5 = **2** |\n| **Odds ratio (OR)** | des **cotes** : touchés contre non touchés | (10 ÷ 90) ÷ (5 ÷ 95) = **2,1** |\n| **Hazard ratio (HR)** | des **vitesses** de survenue : le temps compte | **2**, à chaque instant du suivi |\n\n- **RR** : cohortes, essais randomisés.\n- **OR** : études cas-témoins, régression logistique. Proche du RR si l'événement est rare.\n- **HR** : suivis dans le temps, modèle de Cox.\n\n**Lecture** : 1 = pas de différence ; plus de 1 = plus de risque ; moins de 1 = protège. Si l'**intervalle de confiance** contient 1, rien n'est démontré.\n\n#### « De combien le groupe traité fait-il mieux ? »\n\n**Taille d'effet** (d de Cohen, g de Hedges) : écart entre la moyenne des traités et celle du groupe de comparaison, divisé par l'écart-type.\n\n| Valeur | Effet | La personne traitée moyenne fait mieux que |\n|---|---|---|\n| **0,2** | petit | 58 % du groupe de comparaison |\n| **0,5** | moyen | 69 % |\n| **0,8** | grand | 79 % |\n\n**Piège** : **contre quoi** compare-t-on ? Liste d'attente, soins usuels ou contrôle actif : plus le contrôle aide, plus g **rétrécit**.",
+      "texte": "#### L'essentiel\n\nCes repères servent seulement à **lire les résultats** des sections suivantes.\n\n1. **Risque** (RR, OR, HR) : 1 = pas de différence ; plus de 1 = plus de risque ; moins de 1 = protège. *Exemple* : 4,06 pour l'antécédent de TAG (section 11), c'est environ quatre fois plus de risque.\n2. **Taille d'effet** (d, g) : de combien le groupe traité fait mieux. 0,2 = petit ; 0,5 = moyen ; 0,8 = grand.\n3. **Contre quoi** compare-t-on ? Plus le groupe de comparaison est aidé, plus g **rétrécit**.\n\n#### Les groupes de comparaison\n\n- **Liste d'attente** : des personnes inscrites pour le traitement, qui ne l'ont **pas encore reçu**. Comparer à elles, c'est comparer à « **rien** ».\n- **Soins usuels** : le suivi habituel, sans le traitement étudié.\n- **Contrôle actif** : une **autre** prise en charge structurée, comme un soutien ou une discussion.\n\nLes deux premiers sont des contrôles **passifs**.\n\n#### Pour comprendre : « Combien de fois plus ? »\n\nExemple : 10 % de cancers chez les fumeurs, 5 % chez les non-fumeurs.\n\n| Mesure | On compare | Résultat |\n|---|---|---|\n| **Risque relatif (RR)** | des **risques** : la part de personnes touchées | 10 ÷ 5 = **2** |\n| **Odds ratio (OR)** | des **cotes** : touchés contre non touchés | (10 ÷ 90) ÷ (5 ÷ 95) = **2,1** |\n| **Hazard ratio (HR)** | des **vitesses** de survenue : le temps compte | **2**, à chaque instant du suivi |\n\n- **RR** : cohortes, essais randomisés.\n- **OR** : études cas-témoins, régression logistique. Proche du RR si l'événement est rare.\n- **HR** : suivis dans le temps, modèle de Cox.\n\n**Attention** : si l'**intervalle de confiance** contient 1, rien n'est démontré.\n\n#### Pour comprendre : « De combien le groupe traité fait-il mieux ? »\n\n**Taille d'effet** (d de Cohen, g de Hedges) : écart entre la moyenne des traités et celle du groupe de comparaison, divisé par l'écart-type.\n\n| Valeur | Effet | La personne traitée moyenne fait mieux que |\n|---|---|---|\n| **0,2** | petit | 58 % du groupe de comparaison |\n| **0,5** | moyen | 69 % |\n| **0,8** | grand | 79 % |",
       "notions": [
         "LIF-C05-N01",
         "LIF-C05-N02"
       ],
       "sources": [
-        "Troubles anxieux dias 4-6, 80"
+        "Troubles anxieux dias 4-6, 80, 84"
       ]
     },
     {
       "titre": "3. Prévalence : l'étude européenne MentDis",
-      "texte": "#### Méthode (Andreas et al., 2017)\n\n- **3 142 personnes** de **65 à 84 ans**, tirées au sort, autant de femmes que d'hommes.\n- **Six villes** : Hambourg, Ferrare, Londres-Canterbury, Madrid, Genève, Jérusalem.\n- Lettre, puis appel. Entretien **à domicile**, en face à face, avec le **CIDI65+** : c'est l'entretien structuré de l'OMS, en version 65+.\n- Critères du **DSM-IV**. Questions sur le TAG, les **phobies** (peur forte et déraisonnable d'une situation précise), la **panique** (crise de peur soudaine, cœur qui bat, souffle court). Puis datation : début, 12 derniers mois, dernier mois, gêne, médecin consulté.\n\n#### Au moins un trouble mental\n\n- **47 %** au cours de la vie ;\n- **35 %** dans les 12 derniers mois ;\n- **23 %** aujourd'hui.\n\nDans les trois cas, les **troubles anxieux arrivent en tête**.\n\n#### Sur 12 mois\n\n| Troubles | % |\n|---|---|\n| **Anxieux** | **17,2** (environ 540 personnes) |\n| De l'humeur | 13,7 |\n| Liés aux substances | 8,9 |\n| Somatoformes | 4,1 |\n\n#### Lesquels ? Les phobies d'abord\n\n| Trouble anxieux | Vie entière | 12 mois |\n|---|---|---|\n| Tous | 25,6 % | 17,2 % |\n| **Phobie simple** (animaux, hauteur, sang) | **16,7 %** | **9,2 %** |\n| Agoraphobie | 9,3 % | 4,9 % |\n| Trouble panique | 4,5 % | 3,8 % |\n| Stress post-traumatique | 2,5 % | 1,4 % |\n\n**Attention** : le TAG n'est pas détaillé dans l'article.\n\n> **Complément (Andreas et al., 2017)** : seulement 20 % des personnes contactées ont participé.",
+      "texte": "#### Méthode (Andreas et al., 2017)\n\n- **3 142 personnes** de **65 à 84 ans**, tirées au sort, autant de femmes que d'hommes.\n- **Six villes** : Hambourg, Ferrare, Londres-Canterbury, Madrid, Genève, Jérusalem.\n- Lettre, puis appel. Entretien **à domicile**, en face à face, avec le **CIDI65+** : c'est l'entretien structuré de l'OMS, en version 65+.\n- Critères du **DSM-IV**. Questions sur le TAG, les **phobies** (peur forte et déraisonnable d'une situation précise), la **panique** (crise de peur soudaine, cœur qui bat, souffle court). Puis datation : début, 12 derniers mois, dernier mois, gêne, médecin consulté.\n\n#### Combien ont au moins un trouble mental ?\n\nPart des **3 142 personnes de 65 à 84 ans** qui ont eu au moins un trouble mental, **quel qu'il soit** (anxieux, de l'humeur, lié aux substances…) :\n\n- **47 %** au cours de la vie ;\n- **35 %** dans les 12 derniers mois ;\n- **23 %** aujourd'hui.\n\nDans les trois cas, les **troubles anxieux arrivent en tête**.\n\n#### Quels troubles mentaux, sur 12 mois ?\n\n| Troubles | % |\n|---|---|\n| **Anxieux** | **17,2** (environ 540 personnes) |\n| De l'humeur | 13,7 |\n| Liés aux substances | 8,9 |\n| Somatoformes | 4,1 |\n\n#### Quels troubles anxieux ? Les phobies d'abord\n\n| Trouble anxieux | Vie entière | 12 mois |\n|---|---|---|\n| Tous | 25,6 % | 17,2 % |\n| **Phobie simple** (animaux, hauteur, sang) | **16,7 %** | **9,2 %** |\n| Agoraphobie | 9,3 % | 4,9 % |\n| Trouble panique | 4,5 % | 3,8 % |\n| Stress post-traumatique | 2,5 % | 1,4 % |\n\n**Attention** : le **TAG** n'est pas détaillé dans cet article. Ses chiffres viennent d'autres études : sections 6 et 8 pour la fréquence, sections 10 et 11 pour le TAG qui commence après 65 ans.\n\n> **Complément (Andreas et al., 2017)** : seulement 20 % des personnes contactées ont participé.",
       "notions": [
         "LIF-C05-N03"
       ],
@@ -48,12 +48,13 @@
     },
     {
       "titre": "4. Biais de réponse : adapter l'entretien",
-      "texte": "Une question du CIDI standard sur le TAG : trois conditions, quarante mots. Le « **non** » est d'autant plus fréquent que la personne est âgée, **indépendamment de son état** (Knäuper et Wittchen, 1994).\n\n**Pourquoi ce « non » ?**\n\n1. **Mémoire de travail** : la fin de la question efface le début.\n2. **Rappel** : retrouver un épisode d'il y a trente ans.\n3. **Attribution au corps** : « c'est mon cœur, pas mes nerfs ».\n4. **Retenue** : on ne se plaint pas, on ne dérange pas.\n\n#### Du CIDI au CIDI65+ : cinq transformations\n\nLes critères DSM-IV restent les mêmes. C'est la **manière de demander** qui change.\n\n| CIDI standard | CIDI65+ |\n|---|---|\n| Une question longue, à conditions emboîtées | Plusieurs questions **courtes**, une idée chacune |\n| On entre dans le thème sans prévenir | Une **introduction** annonce chaque section |\n| Mots abstraits : « anxiété », « panique » | Mots du **quotidien**, synonymes, exemples |\n| Échelle de réponse récitée à la fin | Échelle **montrée** et expliquée d'abord |\n| Fatigue, sommeil, douleurs : mis sur le compte de la maladie, donc écartés | Santé physique et médicaments interrogés ; plaintes somatiques explorées **à part** |\n\n**Exemple** : « Beaucoup de gens se font du souci pour leur santé, leur famille, l'argent… Vous est-il arrivé de vous faire beaucoup de souci, presque tous les jours ? » Puis : six mois d'affilée ? Plusieurs choses à la fois ? Du mal à arrêter ? (formulation approchée)\n\n#### Un outil adapté trouve plus\n\n| Prévalence actuelle | CIDI standard | CIDI65+ |\n|---|---|---|\n| Dépression majeure | 3,3 % | **6,0 %** |\n| Agoraphobie | 0,5 % | **3,4 %** |\n| Troubles liés à l'alcool | 1,0 % | **1,4 %** |\n\nLes chiffres du CIDI standard viennent d'études **antérieures**.",
+      "texte": "#### Un « non » plus fréquent avec l'âge\n\nUne question du CIDI standard sur le TAG : trois conditions, quarante mots. Le « **non** » est d'autant plus fréquent que la personne est âgée, **indépendamment de son état** (Knäuper et Wittchen, 1994).\n\n**À surveiller** : question d'examen possible sur Knäuper et Wittchen (notes de cours).\n\n#### Pourquoi ce « non » ?\n\n1. **Mémoire de travail** : la fin de la question efface le début.\n2. **Rappel** : retrouver un épisode d'il y a trente ans.\n3. **Attribution au corps** : « c'est mon cœur, pas mes nerfs ».\n4. **Retenue** : on ne se plaint pas, on ne dérange pas.\n\n#### Du CIDI au CIDI65+ : cinq transformations\n\nLes critères DSM-IV restent les mêmes. C'est la **manière de demander** qui change.\n\n| CIDI standard | CIDI65+ |\n|---|---|\n| Une question longue, à conditions emboîtées | Plusieurs questions **courtes**, une idée chacune |\n| On entre dans le thème sans prévenir | Une **introduction** annonce chaque section |\n| Mots abstraits : « anxiété », « panique » | Mots du **quotidien**, synonymes, exemples |\n| Échelle de réponse récitée à la fin | Échelle **montrée** et expliquée d'abord |\n| Fatigue, sommeil, douleurs : mis sur le compte de la maladie, donc écartés | Santé physique et médicaments interrogés ; plaintes somatiques explorées **à part** |\n\n**Exemple** : « Beaucoup de gens se font du souci pour leur santé, leur famille, l'argent… Vous est-il arrivé de vous faire beaucoup de souci, presque tous les jours ? » Puis : six mois d'affilée ? Plusieurs choses à la fois ? Du mal à arrêter ? (formulation approchée)\n\n#### Un outil adapté trouve plus\n\n| Prévalence actuelle | CIDI standard | CIDI65+ |\n|---|---|---|\n| Dépression majeure | 3,3 % | **6,0 %** |\n| Agoraphobie | 0,5 % | **3,4 %** |\n| Troubles liés à l'alcool | 1,0 % | **1,4 %** |\n\nLes chiffres du CIDI standard viennent d'études **antérieures**.",
       "notions": [
         "LIF-C05-N04"
       ],
       "sources": [
-        "Troubles anxieux dias 16-19"
+        "Troubles anxieux dias 16-19",
+        "Notes de cours"
       ],
       "refs": [
         "LIF-C05-R01",
@@ -77,13 +78,14 @@
     },
     {
       "titre": "6. Évolution avec l'âge",
-      "texte": "#### Après 55 ans : ça baisse, sans disparaître\n\nAux États-Unis, 12 312 personnes de 55 ans et plus, à domicile, en 2004-2005 (Reynolds et al., 2015). Trouble dans l'année :\n\n| Âge | Tout trouble anxieux | Phobie spécifique | TAG |\n|---|---|---|---|\n| 55-64 ans | 14,8 % | 7,7 % | 3,7 % |\n| 65-74 ans | 9,5 % | 4,9 % | 2,3 % |\n| 75-84 ans | 8,4 % | 3,8 % | 1,8 % |\n| 85 ans et plus | 7,2 % | 3,1 % | 2,2 % |\n\n#### Après 65 ans : ça ne baisse plus, sauf la phobie spécifique\n\nMéta-analyse des études chez les 65 ans et plus (Grenier et al., 2019), sur 12 mois :\n\n| Trouble | 65-74 ans | 75-84 ans | 85 ans et plus |\n|---|---|---|---|\n| **Phobie spécifique** | **4,0 %** | **2,8 %** | **3,5 %** |\n| TAG | 1,6 % | 1,5 % | 2,1 % |\n| Trouble panique | 1,1 % | 0,8 % | 0,7 % |\n| Phobie sociale | 0,6 % | 0,8 % | 0,5 % |\n\nLe **TAG remonte** même après 85 ans. Il est plus fréquent chez les **femmes**, à tous les âges.\n\n#### Pourquoi ça baisse ? Trois pistes, plus une\n\n1. **Génération** : on compare des cohortes, pas des âges.\n2. **Survivants** : les anxieux meurent plus tôt ou entrent en institution.\n3. **Mesure** : oubli, honte, symptômes mis sur le compte du corps.\n4. **Vraie baisse ?** Moins de réactivité émotionnelle, plus de contrôle, « immunisation » aux stress.",
+      "texte": "#### Après 55 ans : ça baisse, sans disparaître\n\nAux États-Unis, 12 312 personnes de 55 ans et plus, à domicile, en 2004-2005 (Reynolds et al., 2015). Trouble dans l'année :\n\n| Âge | Tout trouble anxieux | Phobie spécifique | TAG |\n|---|---|---|---|\n| 55-64 ans | 14,8 % | 7,7 % | 3,7 % |\n| 65-74 ans | 9,5 % | 4,9 % | 2,3 % |\n| 75-84 ans | 8,4 % | 3,8 % | 1,8 % |\n| 85 ans et plus | 7,2 % | 3,1 % | 2,2 % |\n\n#### Après 65 ans : ça ne baisse plus, sauf la phobie spécifique\n\nMéta-analyse des études chez les 65 ans et plus (Grenier et al., 2019), sur 12 mois :\n\n| Trouble | 65-74 ans | 75-84 ans | 85 ans et plus |\n|---|---|---|---|\n| **Phobie spécifique** | **4,0 %** | **2,8 %** | **3,5 %** |\n| TAG | 1,6 % | 1,5 % | 2,1 % |\n| Trouble panique | 1,1 % | 0,8 % | 0,7 % |\n| Phobie sociale | 0,6 % | 0,8 % | 0,5 % |\n\nLe **TAG remonte** même après 85 ans. Il est plus fréquent chez les **femmes**, à tous les âges. C'est aussi le cas de l'**humeur dépressive** (notes de cours).\n\n#### Pourquoi ça baisse ? Trois pistes, plus une\n\n1. **Génération** : on compare des cohortes, pas des âges.\n2. **Survivants** : les anxieux meurent plus tôt ou entrent en institution.\n3. **Mesure** : oubli, honte, symptômes mis sur le compte du corps.\n4. **Vraie baisse ?** Moins de réactivité émotionnelle, plus de contrôle, « immunisation » aux stress.",
       "notions": [
         "LIF-C05-N06",
         "LIF-C05-N07"
       ],
       "sources": [
-        "Troubles anxieux dias 20-22, 26"
+        "Troubles anxieux dias 20-22, 26",
+        "Notes de cours"
       ],
       "refs": [
         "LIF-C05-R04",
@@ -93,12 +95,13 @@
     },
     {
       "titre": "7. Paradoxe belge",
-      "texte": "#### L'Enquête de santé 2023-2024 (Gisle, 2025)\n\n- **4 767 répondants** de 15 ans et plus, à domicile. Questionnaire papier, rempli seul.\n- **GAD-7** : sept questions sur les deux dernières semaines, cotées de 0 (jamais) à 3 (presque tous les jours). Score de 0 à 21.\n- À partir de **10**, on parle d'anxiété modérée à sévère. C'est un **score**, pas un diagnostic.\n\n**Les sept questions** : être nerveux ou à cran ; ne pas réussir à arrêter de s'inquiéter ; s'inquiéter trop, de choses différentes ; avoir du mal à se détendre ; être agité ; être facilement irritable ; avoir peur que quelque chose d'affreux arrive (Spitzer et al., 2006).\n\n![Anxiété, médicaments et consultations selon l'âge, en Belgique. Redessiné d'après les dias 25, 65 et 101.](images/LIF-C05-F04.svg)\n\n#### Les 75 ans et plus : trois chiffres de la même enquête\n\n1. **6,7 %** ont un score d'anxiété élevé : la tranche la **moins anxieuse**.\n2. **24,2 %** ont pris un calmant ou un somnifère dans les deux dernières semaines : la **plus médicamentée**.\n3. **4,3 %** ont consulté pour un problème psychique dans l'année, environ un sur vingt-cinq : la **moins aidée**.\n\n**Ce qu'il faut en retenir** : moins de troubles déclarés, plus de molécules, moins de parole. Et pas seulement en Belgique.\n\n> **Complément (Gisle, 2025)** : la dia 101 demande « Avez-vous déjà consulté… ? ». Dans les tableaux de l'enquête, 4,3 % correspond bien aux **12 derniers mois**.",
+      "texte": "#### L'Enquête de santé 2023-2024 (Gisle, 2025)\n\n- **4 767 répondants** de 15 ans et plus, à domicile. Questionnaire papier, rempli seul.\n- **GAD-7** : sept questions sur les deux dernières semaines, cotées de 0 (jamais) à 3 (presque tous les jours). Score de 0 à 21.\n- À partir de **10**, on parle d'anxiété modérée à sévère. C'est un **score**, pas un diagnostic.\n\n**Les sept questions** (Spitzer et al., 2006) :\n\n- être nerveux, anxieux ou à cran ;\n- ne pas réussir à arrêter de s'inquiéter ;\n- s'inquiéter trop, à propos de choses différentes ;\n- avoir du mal à se détendre ;\n- être si agité qu'il est difficile de rester en place ;\n- devenir facilement contrarié ou irritable ;\n- avoir peur que quelque chose d'affreux arrive.\n\n![Anxiété, médicaments et consultations selon l'âge, en Belgique. Redessiné d'après les dias 25, 65 et 101.](images/LIF-C05-F04.svg)\n\n#### Les 75 ans et plus : trois chiffres de la même enquête\n\n1. **6,7 %** ont un score d'anxiété élevé : la tranche la **moins anxieuse**.\n2. **24,2 %** ont pris un calmant ou un somnifère dans les deux dernières semaines : la **plus médicamentée**.\n3. **4,3 %** ont consulté pour un problème psychique dans l'année, environ un sur vingt-cinq : la **moins aidée**.\n\n**Ce qu'il faut en retenir** : moins de troubles déclarés, plus de **molécules** (médicaments), moins de « non-médicamenteux » (de **parole**). Et pas seulement en Belgique.\n\n#### Comment comprendre ce score plus bas ?\n\nD'après les notes de cours :\n\n- Chez les aînés, les troubles anxieux sont plutôt la **phobie spécifique** et le **TAG**, mais en proportion moindre que chez les jeunes.\n- Deux explications possibles : soit les **critères** sont à revoir, soit ces troubles sont **vraiment moins fréquents**.\n- **Exception** : la **peur de tomber**, plus importante chez les aînés.\n\n> **Complément (Gisle, 2025)** : la dia 101 demande « Avez-vous déjà consulté… ? ». Dans les tableaux de l'enquête, 4,3 % correspond bien aux **12 derniers mois**.",
       "notions": [
         "LIF-C05-N08"
       ],
       "sources": [
-        "Troubles anxieux dias 23-25, 65-66, 101-104"
+        "Troubles anxieux dias 23-25, 65-66, 101-104",
+        "Notes de cours"
       ],
       "refs": [
         "LIF-C05-R08",
@@ -123,12 +126,13 @@
     },
     {
       "titre": "9. Peur de tomber",
-      "texte": "Une peur qui n'est dans **aucun manuel**.\n\n- **3 à 85 %** des aînés à domicile ont peur de tomber, **selon la question posée** (Scheffer et al., 2008, 28 études).\n- Jusqu'à **60 %** à domicile (Bahat Öztürk, 2021), **80 %** en clinique de chutes (Gaxatte et al., 2011).\n- **Souvent adaptative** : c'est une prudence qui **protège**.\n- **Mais elle fait chuter** : plus de chutes chez ceux qui n'étaient **jamais tombés** (Zijlstra et al., 2007).\n\n**Piège** : on peut avoir peur de tomber sans être jamais tombé.\n\n> **Complément (Friedman et al., 2002)** : le lien va dans les deux sens. Celui qui développe l'un, la chute ou la peur, risque de développer l'autre. Une spirale peut s'installer, avec un déclin fonctionnel.\n\n> **Écart avec la source (Zijlstra et al., 2007)** : cette étude interroge les personnes à un seul moment. Elle mesure la fréquence de la peur (54,3 % des 70 ans et plus) et l'évitement, pas les chutes qui suivent.",
+      "texte": "#### Une peur fréquente, dans aucun manuel\n\n- **3 à 85 %** des aînés à domicile ont peur de tomber, **selon la question posée** (Scheffer et al., 2008, 28 études).\n- Jusqu'à **60 %** à domicile (Bahat Öztürk, 2021), **80 %** en clinique de chutes (Gaxatte et al., 2011).\n\n#### Elle protège, mais elle peut faire chuter\n\n- **Souvent adaptative** : c'est une prudence qui **protège**.\n- **Mais elle fait chuter** : on bouge moins, on se **déconditionne** (le corps perd l'habitude de l'effort), et le risque augmente. Le cours cite plus de chutes chez ceux qui n'étaient **jamais tombés** (Zijlstra et al., 2007).\n\n**Piège** : on peut avoir peur de tomber sans être jamais tombé.\n\n> **Complément (Friedman et al., 2002)** : le lien va dans les **deux sens**. Celui qui développe l'un, la chute ou la peur, risque de développer l'autre. Une spirale peut s'installer, avec un déclin fonctionnel.\n\n> **Écart avec la source (Zijlstra et al., 2007)** : cette étude interroge les personnes à un seul moment. Elle mesure la fréquence de la peur (54,3 % des 70 ans et plus) et l'évitement, pas les chutes qui suivent.\n\n#### Le cercle vicieux de la chute (année passée)\n\n> **Complément (année passée, synthèse d'Amel, pas vu cette année)** : la chute peut lancer un **cercle vicieux**. La **peur de chuter** perturbe la marche et l'équilibre, la personne perd confiance et réduit ses activités. Ses muscles s'affaiblissent, et le risque de chute **augmente**.\n>\n> Chute et peur de chuter forment le **syndrome post-chute**. L'activité physique réduite (sédentarité, alitement) correspond au **syndrome d'immobilisation**. L'ensemble diminue la qualité de vie et peut mener à la dépression.\n\n![Cercle de la chute, de la peur de chuter et de l'immobilisation. Année passée, redessiné d'après la synthèse d'Amel.](images/LIF-C05-F05.svg)",
       "notions": [
         "LIF-C05-N10"
       ],
       "sources": [
-        "Troubles anxieux dia 30"
+        "Troubles anxieux dias 30, 54",
+        "Synthèse d'Amel, p. 193-195 (année passée)"
       ],
       "refs": [
         "LIF-C05-R13",
@@ -151,7 +155,7 @@
     },
     {
       "titre": "11. Facteurs de risque du TAG après 65 ans",
-      "texte": "Hazard ratios ajustés (Zhang et al., 2015) :\n\n| Facteur | HR | Famille |\n|---|---|---|\n| **Antécédent de TAG** | **4,06** | santé mentale |\n| **Dépression actuelle** | **3,55** | santé mentale |\n| **Être une femme** | **3,17** | sexe |\n| **Troubles respiratoires** | **3,02** | santé physique |\n| Phobie actuelle | 1,93 | santé mentale |\n| Arythmie, insuffisance cardiaque | 1,72 | santé physique |\n| Événements de vie récents | 1,64 | contexte |\n| Psychotropes | 1,64 | santé physique, contexte |\n| Fluence verbale basse | 1,50 | cognition |\n\n**Événements de vie récents** : décès (conjoint, proche ou ami), maladie grave ou hospitalisation (soi-même ou un proche), difficultés financières, déménagement ou entrée en institution, conflit ou séparation dans la famille.\n\nLe cours ajoute les **aidants proches**.\n\n#### Prédisposants et précipitants\n\n- **Prédisposants** (ou « distaux ») : l'antécédent de TAG, et l'enfance.\n- **Précipitants** (ou « proximaux ») : tous les autres facteurs du tableau.\n\n#### Ce qui s'est joué 60 ans plus tôt\n\n1. **Faible soutien affectif** : 1,77.\n2. **Parents avec troubles mentaux** : 1,75.\n3. **Pauvreté, difficultés financières** : 1,65.\n4. **Perte ou séparation parentale** : 1,58.\n\n> **Complément (Zhang et al., 2015)** : l'article parle de facteurs distaux et proximaux, sans classer chacun. Il n'étudie pas les aidants proches.",
+      "texte": "#### Ce qui augmente le risque\n\nHazard ratios ajustés (Zhang et al., 2015). *Lecture* : 4,06 = environ quatre fois plus de risque.\n\n| Facteur | HR | Famille |\n|---|---|---|\n| **Antécédent de TAG** | **4,06** | santé mentale |\n| **Dépression actuelle** | **3,55** | santé mentale |\n| **Être une femme** | **3,17** | sexe |\n| **Troubles respiratoires** | **3,02** | santé physique |\n| Phobie actuelle | 1,93 | santé mentale |\n| Arythmie, insuffisance cardiaque | 1,72 | santé physique |\n| Événements de vie récents | 1,64 | contexte |\n| Psychotropes | 1,64 | santé physique, contexte |\n| Fluence verbale basse | 1,50 | cognition |\n\n**Événements de vie récents** : décès (conjoint, proche ou ami), maladie grave ou hospitalisation (soi-même ou un proche), difficultés financières, déménagement ou entrée en institution, conflit ou séparation dans la famille.\n\n**Aidants proches** : le cours les ajoute à cette liste. S'occuper d'un proche malade ou dépendant expose aussi à ce risque.\n\n#### Prédisposants et précipitants\n\n- **Prédisposants** (ou « distaux ») : l'antécédent de TAG, et l'enfance.\n- **Précipitants** (ou « proximaux ») : tous les autres facteurs du tableau.\n\n#### Ce qui s'est joué 60 ans plus tôt\n\n1. **Faible soutien affectif** : 1,77.\n2. **Parents avec troubles mentaux** : 1,75.\n3. **Pauvreté, difficultés financières** : 1,65.\n4. **Perte ou séparation parentale** : 1,58.\n\n> **Complément (Zhang et al., 2015)** : l'article parle de facteurs distaux et proximaux, sans classer chacun. Il n'étudie pas les aidants proches.",
       "notions": [
         "LIF-C05-N12"
       ],
@@ -164,25 +168,46 @@
     },
     {
       "titre": "12. Vulnérabilité, stress et protection",
-      "texte": "#### Modèle vulnérabilité-stress\n\n![Modèle vulnérabilité-stress. Redessiné d'après la dia 40.](images/LIF-C05-F02.svg)\n\nOn lit les facteurs par leur **distance dans le temps**.\n\n1. **Distal** (loin dans le temps) : héritabilité du TAG d'environ 30 %, tempérament et névrosisme, adversité précoce, lieu de contrôle externe.\n2. **Proximal** (récent) : maladies chroniques, pertes et deuils, limitations fonctionnelles, déclin cognitif, dépression, phobie, psychotropes.\n3. **Trouble anxieux** : stress chronique, axe du stress (cortisol), système nerveux autonome.\n\n**Lieu de contrôle externe** : penser que ce qui arrive dépend surtout de l'extérieur, pas de soi.\n\n#### Trois vulnérabilités, trois rythmes (Le Rouzo, 2008)\n\n![Trois vulnérabilités selon l'âge. Redessiné d'après la dia 41.](images/LIF-C05-F01.svg)\n\n1. **Le corps** : la vulnérabilité **biologique** monte sans cesse (maladies, cerveau, sommeil).\n2. **Le psychisme** : la vulnérabilité **psychologique** culmine chez le **jeune adulte**, puis s'apaise.\n3. **Le social** : les **stress sociaux** reviennent en **fin de vie** (pertes, isolement, dépendance).\n\n#### Ce qui protège\n\n1. Un bon **soutien social**.\n2. Un engagement **religieux ou spirituel**.\n3. De l'**exercice physique**.\n4. De bonnes **stratégies d'adaptation**.\n5. Une **stimulation cognitive** entretenue.",
+      "texte": "#### Modèle vulnérabilité-stress\n\n![Modèle vulnérabilité-stress. Redessiné d'après la dia 40.](images/LIF-C05-F02.svg)\n\nOn lit les facteurs par leur **distance dans le temps**.\n\n1. **Distal** (loin dans le temps) : héritabilité du TAG d'environ 30 %, tempérament et névrosisme, adversité précoce, lieu de contrôle externe.\n2. **Proximal** (récent) : maladies chroniques, pertes et deuils, limitations fonctionnelles, déclin cognitif, dépression, phobie, psychotropes.\n3. **Trouble anxieux** : stress chronique, axe du stress (cortisol), système nerveux autonome.\n\n**Lieu de contrôle externe** : penser que ce qui arrive dépend surtout de l'extérieur, pas de soi.\n\n#### Trois vulnérabilités, trois rythmes (Le Rouzo, 2008)\n\n![Trois vulnérabilités selon l'âge. Redessiné d'après la dia 41.](images/LIF-C05-F01.svg)\n\n1. **Le corps** : la vulnérabilité **biologique** monte sans cesse (maladies, cerveau, sommeil).\n2. **Le psychisme** : la vulnérabilité **psychologique** culmine chez le **jeune adulte**, puis s'apaise.\n3. **Le social** : les **stress sociaux** reviennent en **fin de vie** (pertes, isolement, dépendance).\n\n#### Ce qui protège\n\n1. Un bon **soutien social**.\n2. Un engagement **religieux ou spirituel**.\n3. De l'**exercice physique**.\n4. De bonnes **stratégies d'adaptation**.\n5. Une **stimulation cognitive** entretenue.\n\n#### Lien avec le modèle SOC\n\nLe cours relie ce qui protège au **modèle SOC** : « comment je m'adapte dans la vie » (notes de cours).\n\n- **Sélection** : garder moins d'activités, celles qui comptent.\n- **Optimisation** : y mettre plus de temps et d'efforts.\n- **Compensation** : trouver des moyens de pallier ses limites.\n\nModèle de Baltes et Baltes (1990), expliqué en LIF-C06 (section 8).",
       "notions": [
         "LIF-C05-N13",
         "LIF-C05-N14",
         "LIF-C05-N15"
       ],
       "sources": [
-        "Troubles anxieux dias 40-42"
+        "Troubles anxieux dias 40-42",
+        "Notes de cours",
+        "LIF-C06 section 8"
       ],
       "refs": [
         "LIF-C05-R16",
         "LIF-C05-R17",
         "LIF-C05-R18",
-        "LIF-C05-R21"
+        "LIF-C05-R21",
+        "LIF-C05-R41"
       ]
     },
     {
-      "titre": "13. Peur, stress, anxiété, trouble anxieux",
-      "texte": "| | Ce que c'est | Exemple ou repère |\n|---|---|---|\n| **Peur** | Danger **réel** | « Je vois un ours. » Le stress monte et permet d'affronter ou de fuir |\n| **Stress** | Réponse du **corps** : cœur, muscles, attention | Réaction **normale** à un stresseur. Aigu, il est utile ; chronique, il use (sommeil, cœur, immunité, mémoire) |\n| **Anxiété** | Danger **perçu**, grossi, imaginé : une fausse alarme | « Il pourrait y avoir un ours. » |\n\n**Courbe en U inversé** (Yerkes et Dodson, 1908) : trop peu de stress, on s'ennuie ; trop, on se désorganise et la performance chute.\n\n#### Quand le stress devient anxiété (Grenier)\n\n1. **Stress** : réaction normale à un stresseur.\n2. **Anxiété** : les symptômes deviennent **disproportionnés** par rapport au stresseur, **persistent**, et font **éviter** des situations sans danger.\n3. **Trouble anxieux** : ça **dure**, ça **envahit** et ça coûte du **fonctionnement**. Ce sont les critères du DSM.\n\n**Piège** : le vieillissement en soi **n'est pas** un facteur de risque d'anxiété, **sauf** pour la peur de tomber.",
+      "titre": "13. À retenir des chiffres (sections 3 à 12)",
+      "texte": "#### Dix idées\n\n1. Chez les 65-84 ans, les **troubles anxieux** sont les troubles mentaux **les plus fréquents**, devant ceux de l'humeur (sections 3 et 5).\n2. La **phobie spécifique** arrive en tête. Le **TAG** vient ensuite dans la plupart des études (sections 6 et 8).\n3. L'anxiété **baisse** après 55 ans, sans disparaître. Après 65 ans, elle ne baisse plus, **sauf** la phobie spécifique (section 6).\n4. Une partie de la baisse peut venir de la **mesure** : un outil adapté trouve plus de troubles (sections 4 et 6).\n5. Anxiété et dépression vont **souvent ensemble** (section 5).\n6. En **Belgique**, les 75 ans et plus sont les **moins anxieux** au score, les **plus médicamentés** et les **moins aidés** (section 7).\n7. Beaucoup d'aînés souffrent **sous le seuil** du diagnostic (section 8).\n8. La **peur de tomber** protège, mais peut aussi faire chuter (section 9).\n9. Un TAG après 65 ans est le plus souvent un **premier épisode** (section 10).\n10. Les quatre facteurs de risque les plus forts : **antécédent de TAG, dépression, être une femme, troubles respiratoires** (section 11).\n\n#### Quelques chiffres repères\n\n| Chiffre | Ce qu'il dit |\n|---|---|\n| **17,2 %** | des 65-84 ans ont eu un trouble anxieux dans l'année |\n| **Environ 1 sur 2** | des aînés déprimés a aussi un trouble anxieux (47,5 %) |\n| **Environ 1 sur 4** | des aînés anxieux a aussi une dépression majeure (26,1 %) |\n| **4 pour 1** | quatre personnes sous le seuil pour une diagnostiquée |\n| **80 %** | des TAG diagnostiqués après 65 ans sont des premiers épisodes |\n| **3 à 85 %** | des aînés à domicile ont peur de tomber, selon la question posée |\n\n#### Déjà tombé à l'examen\n\n- L'évolution des **phobies spécifiques** selon l'âge, et comment l'expliquer (janvier 2025) : section 6.\n- Les liens entre **peur de tomber** et chute (janvier 2025 et janvier 2026) : section 9.\n- Les **trois vulnérabilités** selon l'âge (août 2026) : section 12.",
+      "notions": [
+        "LIF-C05-N03",
+        "LIF-C05-N05",
+        "LIF-C05-N06",
+        "LIF-C05-N08",
+        "LIF-C05-N09",
+        "LIF-C05-N10",
+        "LIF-C05-N11",
+        "LIF-C05-N12"
+      ],
+      "sources": [
+        "Troubles anxieux dias 7-41 (récapitulatif)",
+        "Examens de janvier 2025 à août 2026"
+      ]
+    },
+    {
+      "titre": "14. Peur, stress, anxiété, trouble anxieux",
+      "texte": "| | Ce que c'est | Exemple ou repère |\n|---|---|---|\n| **Peur** | Danger **réel** | « Je vois un ours. » Le stress monte et permet d'affronter ou de fuir |\n| **Stress** | Réponse du **corps** : cœur, muscles, attention | Réaction **normale** à un stresseur. Aigu, il est utile ; chronique, il use (sommeil, cœur, immunité, mémoire) |\n| **Anxiété** | Danger **perçu**, grossi, imaginé : une fausse alarme | « Il pourrait y avoir un ours. » |\n\n#### Courbe en U inversé (Yerkes et Dodson, 1908)\n\n![Courbe en U inversé. Redessiné d'après la dia 44.](images/LIF-C05-F06.svg)\n\n- **Pas assez** de stress : on s'ennuie.\n- **Équilibre** : un peu de stress est utile.\n- **Trop** de stress : on se désorganise et la performance chute.\n\n#### Quand le stress devient anxiété (Grenier)\n\n1. **Stress** : réaction normale à un stresseur.\n2. **Anxiété** : les symptômes deviennent **disproportionnés** par rapport au stresseur, **persistent**, et font **éviter** des situations sans danger.\n3. **Trouble anxieux** : ça **dure**, ça **envahit** et ça coûte du **fonctionnement**. Ce sont les critères du DSM.\n\n**Piège** : le vieillissement en soi **n'est pas** un facteur de risque d'anxiété, **sauf** pour la peur de tomber.",
       "notions": [
         "LIF-C05-N16"
       ],
@@ -195,7 +220,7 @@
       ]
     },
     {
-      "titre": "14. La forme : comment les aînés en parlent",
+      "titre": "15. La forme : comment les aînés en parlent",
       "texte": "#### Ils ne se disent pas « anxieux »\n\n- **Leurs mots** : souci, stress, nervosité, « tracas », plutôt que peur ou anxiété.\n- **Le corps d'abord** : palpitations, souffle, vertiges, douleurs, sommeil. « C'est mon cœur qui s'emballe, pas ma tête. »\n- **Minimisation**, et attribution à l'âge ou à la maladie. « À mon âge, c'est normal. »\n\n#### On reconnaît mal l'anxiété, surtout en vieillissant\n\nWetherell et al. (2009) ont donné des exemples de symptômes à **374 adultes** de 18 à 93 ans. Pour chacun : anxiété, dépression, ou ni l'un ni l'autre ?\n\n- Les **aînés** classent moins bien les symptômes. Ils répondent plus souvent « ni anxiété ni dépression ».\n- **À tout âge**, on reconnaît mieux la dépression que l'anxiété.\n\n**Ce qu'il faut en retenir** : on ne consulte pas pour ce qu'on ne **nomme** pas.",
       "notions": [
         "LIF-C05-N17"
@@ -209,8 +234,8 @@
       ]
     },
     {
-      "titre": "15. Le fond : de quoi s'inquiètent-ils ?",
-      "texte": "Diefenbach et al. (2001) ont comparé **44 aînés avec TAG** et **44 aînés sans TAG** (appariés par âge, sexe et origine), puis des jeunes adultes (données déjà publiées).\n\n| Comparaison | Résultat |\n|---|---|\n| **Aînés avec TAG et aînés sans TAG** | **Plus** de sujets d'inquiétude, mais les **mêmes** : santé, famille, sécurité |\n| **Aînés et jeunes adultes** | Moins de travail, de finances et de relations ; plus de **santé** et de **proches** |\n\n**Ce qui fait la pathologie** n'est pas le contenu. C'est :\n\n1. l'**ampleur** ;\n2. le caractère **incontrôlable** ;\n3. le **retentissement**.\n\n#### Dix inquiétudes répandues (Grenier, 2023)\n\n1. Perdre son autonomie.\n2. Tomber malade, être hospitalisé.\n3. Perdre la **mémoire**, « devenir sénile ».\n4. Perdre la vue ou l'ouïe.\n5. Être placé en maison de repos.\n6. Être victime d'un vol ou d'une agression.\n7. L'eau, les animaux.\n8. L'isolement.\n9. Être abandonné par ses enfants.\n10. **Chuter** et se blesser.",
+      "titre": "16. Le fond : de quoi s'inquiètent-ils ?",
+      "texte": "#### Mêmes sujets, mais plus de sujets\n\nDiefenbach et al. (2001) ont comparé **44 aînés avec TAG** et **44 aînés sans TAG** (appariés par âge, sexe et origine), puis des jeunes adultes (données déjà publiées).\n\n| Comparaison | Résultat |\n|---|---|\n| **Aînés avec TAG et aînés sans TAG** | **Plus** de sujets d'inquiétude, mais les **mêmes** : santé, famille, sécurité |\n| **Aînés et jeunes adultes** | Moins de travail, de finances et de relations ; plus de **santé** et de **proches** |\n\n#### Ce qui fait la pathologie\n\nCe n'est pas le contenu. C'est :\n\n1. l'**ampleur** ;\n2. le caractère **incontrôlable** ;\n3. le **retentissement**.\n\n#### Dix inquiétudes répandues (Grenier, 2023)\n\n1. Perdre son autonomie.\n2. Tomber malade, être hospitalisé.\n3. Perdre la **mémoire**, « devenir sénile ».\n4. Perdre la vue ou l'ouïe.\n5. Être placé en maison de repos.\n6. Être victime d'un vol ou d'une agression.\n7. L'eau, les animaux.\n8. L'isolement.\n9. Être abandonné par ses enfants.\n10. **Chuter** et se blesser.",
       "notions": [
         "LIF-C05-N18"
       ],
@@ -222,8 +247,8 @@
       ]
     },
     {
-      "titre": "16. Quand le corps parle à la place",
-      "texte": "Palpitations, souffle court, vertiges, sommeil, douleurs : le **même symptôme** a **deux lectures**.\n\n- L'anxiété est « cachée » derrière la **maladie**, donc derrière le corps.\n- La maladie est « cachée » derrière l'**anxiété**.\n\n#### À éliminer avant de conclure\n\n| **Maladies** | **Substances** |\n|---|---|\n| Thyroïde | Corticoïdes |\n| Cœur : infarctus, arythmie | Bronchodilatateurs |\n| BPCO, apnée du sommeil | Caféine |\n| Hypoglycémie, carence en B12 | Alcool |\n| Delirium, Parkinson, début de démence | **Sevrage** de benzodiazépines ou d'opioïdes |\n\n**BPCO** : maladie chronique des bronches.",
+      "titre": "17. Quand le corps parle à la place",
+      "texte": "#### Un symptôme, deux lectures\n\nPalpitations, souffle court, vertiges, sommeil, douleurs : le **même symptôme** a **deux lectures**.\n\n- L'anxiété est « cachée » derrière la **maladie**, donc derrière le corps.\n- La maladie est « cachée » derrière l'**anxiété**.\n\n#### À éliminer avant de conclure\n\n| **Maladies** | **Substances** |\n|---|---|\n| Thyroïde | Corticoïdes |\n| Cœur : infarctus, arythmie | Bronchodilatateurs |\n| BPCO, apnée du sommeil | Caféine |\n| Hypoglycémie, carence en B12 | Alcool |\n| Delirium, Parkinson, début de démence | **Sevrage** de benzodiazépines ou d'opioïdes |\n\n**BPCO** : maladie chronique des bronches.",
       "notions": [
         "LIF-C05-N19"
       ],
@@ -236,7 +261,7 @@
       ]
     },
     {
-      "titre": "17. Une vie d'anxiété et ses formes tardives",
+      "titre": "18. Une vie d'anxiété et ses formes tardives",
       "texte": "#### Des troubles qui changent avec l'âge\n\n![Troubles anxieux au cours de la vie. Redessiné d'après la dia 53.](images/LIF-C05-F03.svg)\n\n- Les **phobies** dominent dans l'enfance, puis baissent.\n- L'**inquiétude** (TAG) baisse jusqu'à l'âge adulte, puis **remonte** dans la vieillesse.\n- La **peur de tomber** n'apparaît vraiment que dans la vieillesse, et monte alors le plus haut.\n- Le **stress post-traumatique** et la **panique** sont au plus haut à l'âge adulte.\n\n*(schéma d'après Lenze et Wetherell, 2011)*\n\n#### Hors des cases du DSM, mais bien réelles\n\n1. **Peur de tomber** : jusqu'à 85 %. On bouge moins, on se **déconditionne**.\n2. **Anxiété et démence** : surtout aux stades **légers**. Agitation, questions répétées.\n3. **Accumulation compulsive** : s'aggrave avec l'âge. Isolement, insalubrité.\n4. **Anxiété de santé, insomnie** : ruminations la nuit, consultations répétées.",
       "notions": [
         "LIF-C05-N20",
@@ -251,7 +276,7 @@
       ]
     },
     {
-      "titre": "18. Mesurer sans se tromper d'outil",
+      "titre": "19. Mesurer sans se tromper d'outil",
       "texte": "Ce que recommandent les lignes directrices canadiennes (CCSMPA, 2024) :\n\n| Outil | À savoir |\n|---|---|\n| **GAI-20** | 20 phrases en oui / non, **sans items somatiques**. Seuil : 9 (anxiété cliniquement significative), 11 à 14 pour le TAG. Version courte GAI-SF : 5 items, seuil 3 |\n| **RAID** | En cas de **trouble neurocognitif majeur**. Rempli avec un proche ou un soignant. Seuil : 11 |\n| **STAI-Y** | Normes françaises après 65 ans, état et trait. Versions courtes de 10 items : seuil 23, 88 % bien classés |\n| **HADS-A** (seuil 8), **GAD-7**, **PSWQ** | Utilisables **faute de mieux** : moins précis ou moins validés chez les aînés |\n| **Peur de tomber** | **Deux questions** : « Avez-vous peur de tomber ? », puis « Avez-vous limité vos activités à cause de cette peur ? ». FES-I pour approfondir |\n| **BAI seul** | **À éviter** : items somatiques (« cœur qui bat », « vertiges »). Il confond anxiété et maladie |\n\n#### Pourquoi le GAI marche mieux chez les aînés\n\n1. Réponses en **oui / non**, pas d'échelle à 4 ou 5 degrés.\n2. Phrases **courtes**.\n3. **Peu de symptômes physiques**, pour ne pas confondre avec une maladie.\n4. Lisible même avec un **début de troubles cognitifs**.\n\nIl porte sur la **dernière semaine**. Exemples : « Je me fais beaucoup de souci, la plupart du temps. » « J'ai du mal à prendre une décision. »\n\n#### En résumé : jeune adulte et aîné\n\n| **Adulte plus jeune** | **Aîné** |\n|---|---|\n| Travail, argent, relations | Santé, proches, sécurité |\n| Dit « anxiété », « panique » | Dit « souci », « nerfs », « c'est le cœur » |\n| Début précoce, le plus souvent | Début tardif **possible** (TAG, agoraphobie) |\n| Peu de comorbidité somatique | Maladies chroniques, dépression, déclin cognitif |\n| Consulte plus volontiers un psy | Passe par le généraliste… ou par rien |",
       "notions": [
         "LIF-C05-N22",
@@ -267,13 +292,14 @@
       ]
     },
     {
-      "titre": "19. Anxiété, mémoire et démence",
-      "texte": "#### Le stress rogne la mémoire, à trois étapes\n\n1. **Encodage** (mémoire de travail) : la consigne n'entre pas.\n2. **Consolidation** (mémoire à long terme) : rien ne se fixe.\n3. **Récupération** : aller chercher ce qui est stocké. Le mot reste au bout de la langue.\n\nPlus de stress, plus d'oublis et, à la longue, plus de risque de démence.\n\n#### Un signal précoce du déclin ?\n\n- **+ 53 %** de risque de démence chez les aînés anxieux, à sexe, âge, éducation et dépression égaux (Becker et al., 2018 : 7 études, 26 193 personnes).\n- Risques relatifs (Gulpers et al., 2016) : **1,77** pour un déficit cognitif, **1,57** pour une démence, **1,21** pour le passage du trouble cognitif léger (MCI) à la démence.\n\n**Ce qu'il faut en retenir** : une anxiété tardive mérite un regard sur la **cognition**, et **inversement**.\n\n> **Écart avec la source (Becker et al., 2018)** : les 53 % concernent la maladie d'**Alzheimer**, pas toutes les démences. Pour la démence vasculaire, l'article donne un autre chiffre (odds ratio de 1,88, deux études).",
+      "titre": "20. Anxiété, mémoire et démence",
+      "texte": "#### Le stress gêne la mémoire, à trois étapes\n\nC'est un **point de vigilance** (notes de cours).\n\n1. **Encodage** (mémoire de travail) : l'information n'entre pas. *Exemple* : la consigne.\n2. **Consolidation** (mémoire à long terme) : l'information ne se fixe pas.\n3. **Récupération** : aller chercher ce qui est stocké. *Exemple* : le mot reste au bout de la langue.\n\nPlus de stress, plus d'oublis et, à la longue, plus de risque de démence.\n\n#### Un signal précoce du déclin ?\n\n- **+ 53 %** de risque de démence chez les aînés anxieux, à sexe, âge, éducation et dépression égaux (Becker et al., 2018 : 7 études, 26 193 personnes).\n- Risques relatifs (Gulpers et al., 2016) : **1,77** pour un déficit cognitif, **1,57** pour une démence, **1,21** pour le passage du trouble cognitif léger (MCI) à la démence.\n\n**Ce qu'il faut en retenir** : une anxiété tardive mérite un regard sur la **cognition**, et **inversement**.\n\n> **Écart avec la source (Becker et al., 2018)** : les 53 % concernent la maladie d'**Alzheimer**, pas toutes les démences. Pour la démence vasculaire, l'article donne un autre chiffre (odds ratio de 1,88, deux études).",
       "notions": [
         "LIF-C05-N24"
       ],
       "sources": [
-        "Troubles anxieux dias 59-61"
+        "Troubles anxieux dias 59-61",
+        "Notes de cours"
       ],
       "refs": [
         "LIF-C05-R23",
@@ -281,7 +307,7 @@
       ]
     },
     {
-      "titre": "20. Mortalité et conséquences",
+      "titre": "21. Mortalité et conséquences",
       "texte": "#### Mortalité à dix ans (Carrière et al., 2013)\n\nCohorte ESPRIT, 1 764 aînés de 65 ans et plus. Deux outils : le MINI (**trouble** anxieux) et le STAI (**symptômes** anxieux).\n\n- Chez les **femmes** avec un trouble anxieux : risque de décès **× 1,5**.\n- Chez les **femmes** avec un TAG : **× 2**.\n- Chez les **hommes** : rien de significatif.\n\n**Piège** : les **symptômes** (STAI) perdent leur effet une fois la dépression prise en compte. Le **trouble** diagnostiqué, non.\n\n#### Ce que l'anxiété coûte\n\n1. Qualité de vie en baisse.\n2. Plus d'alcool.\n3. Isolement, solitude.\n4. Maladies cardiaques.\n5. Dépression.\n6. Troubles du sommeil.\n7. Parkinson, Alzheimer.\n8. Plus de soins, plus chers : **26 à 61 millions de dollars** par an et par million d'aînés, pour le seul TAG, au Québec (Vasiliadis et al., 2013).",
       "notions": [
         "LIF-C05-N25"
@@ -294,8 +320,8 @@
       ]
     },
     {
-      "titre": "21. Benzodiazépines et check-list de vigilance",
-      "texte": "#### Le réflexe benzo\n\nEn Belgique, près d'un quart des 75 ans et plus ont pris un calmant ou un somnifère dans les deux dernières semaines (section 7).\n\n**Benzodiazépines et Alzheimer** (Billioti de Gage et al., 2014), odds ratios ajustés :\n\n| Exposition | OR |\n|---|---|\n| Jamais exposé | 1,00 |\n| 1 à 90 doses | 1,09 |\n| 91 à 180 doses | **1,32** |\n| Plus de 180 doses (**plus de 6 mois**) | **1,84** |\n\nAu-delà de six mois, le risque est **presque doublé**.\n\n> **Complément (Billioti de Gage et al., 2014)** : c'est une étude cas-témoins. Elle montre une **association**, pas une cause.\n\n#### Devant un aîné anxieux, vérifier\n\n1. **Dépression** comorbide.\n2. **Déclin cognitif**.\n3. **Cœur, poumons, thyroïde**.\n4. **Chutes**, peur de tomber.\n5. **Benzodiazépines, alcool**.\n6. **Idées suicidaires**.\n7. **Isolement**, aidant épuisé.\n8. Symptômes **sous le seuil**, mais invalidants.",
+      "titre": "22. Benzodiazépines et check-list de vigilance",
+      "texte": "#### Le réflexe benzo\n\nEn Belgique, près d'un quart des 75 ans et plus ont pris un calmant ou un somnifère dans les deux dernières semaines (section 7).\n\n**Benzodiazépines et Alzheimer** (Billioti de Gage et al., 2014), odds ratios ajustés :\n\n| Exposition | OR |\n|---|---|\n| Jamais exposé | 1,00 |\n| 1 à 90 doses | 1,09 |\n| 91 à 180 doses | **1,32** |\n| Plus de 180 doses (**plus de 6 mois**) | **1,84** |\n\nAu-delà de six mois de benzodiazépines, le risque de **maladie d'Alzheimer** est **presque doublé**.\n\n> **Complément (Billioti de Gage et al., 2014)** : c'est une étude cas-témoins. Elle montre une **association**, pas une cause.\n\n#### Devant un aîné anxieux, vérifier\n\n1. **Dépression** comorbide.\n2. **Déclin cognitif**.\n3. **Cœur, poumons, thyroïde**.\n4. **Chutes**, peur de tomber.\n5. **Benzodiazépines, alcool**.\n6. **Idées suicidaires**.\n7. **Isolement**, aidant épuisé.\n8. Symptômes **sous le seuil**, mais invalidants.",
       "notions": [
         "LIF-C05-N26",
         "LIF-C05-N27"
@@ -309,8 +335,8 @@
       ]
     },
     {
-      "titre": "22. Dépression du sujet âgé : chiffres et visage",
-      "texte": "Le cours pose **quatre questions pièges** (Grenier, 2023) : anxiété ou dépression ? dépression ou deuil ? dépression ou apathie ? anxio-dépressif, avec ou sans démence ?\n\n#### En chiffres\n\n- **1 à 7 %** de trouble dépressif caractérisé sur 12 mois à domicile (rarement plus de 3 %).\n- **14 à 15 %** de symptômes dépressifs sous le seuil clinique.\n- Troubles anxieux **et** dépressifs ensemble : **8 %** au seuil, plus de **25 %** en symptômes.\n- **20 à 25 %** à l'hôpital, **10 à 40 %** en maison de repos.\n- Taux **plus bas** que chez les 18-64 ans : même pente que l'anxiété.\n\n#### Même diagnostic, autre visage (Hegeman et al., 2012)\n\n**Plus souvent chez les adultes** :\n\n- tristesse apparente, pleurs ;\n- culpabilité ;\n- douleur morale exprimée ;\n- se sentir perdant, moins performant ;\n- baisse de libido ;\n- idées suicidaires.\n\n**Partagés** :\n\n- désespoir, pessimisme ;\n- perte d'intérêt, anhédonie ;\n- faible estime de soi ;\n- perte de poids ;\n- troubles du sommeil ;\n- ralentissement psychomoteur.\n\n**Plus souvent chez les aînés** :\n\n- **symptômes somatiques, anxiété** ;\n- irritabilité, colère ;\n- sentiment d'inutilité ;\n- isolement, repli ;\n- réveil nocturne précoce ;\n- confusion, plaintes de mémoire ;\n- dépendance, refus de s'alimenter ou de se soigner.\n\n**Piège** : « plus souvent chez les adultes » ne veut pas dire **absent** chez les aînés. Les idées suicidaires restent dans la check-list (section 21).",
+      "titre": "23. Dépression du sujet âgé : chiffres et visage",
+      "texte": "Le cours pose **quatre questions pièges** (Grenier, 2023) : anxiété ou dépression ? dépression ou deuil ? dépression ou apathie ? anxio-dépressif, avec ou sans démence ?\n\n#### En chiffres\n\n- **1 à 7 %** de trouble dépressif caractérisé sur 12 mois à domicile (rarement plus de 3 %).\n- **14 à 15 %** de symptômes dépressifs sous le seuil clinique.\n- Troubles anxieux **et** dépressifs ensemble : **8 %** au seuil, plus de **25 %** en symptômes.\n- **20 à 25 %** à l'hôpital, **10 à 40 %** en maison de repos.\n- Taux **plus bas** que chez les 18-64 ans : même pente que l'anxiété.\n\n#### Même diagnostic, autre visage (Hegeman et al., 2012)\n\n**Plus souvent chez les adultes** :\n\n- tristesse apparente, pleurs ;\n- culpabilité ;\n- douleur morale exprimée ;\n- se sentir perdant, moins performant ;\n- baisse de libido ;\n- idées suicidaires.\n\n**Partagés** :\n\n- désespoir, pessimisme ;\n- perte d'intérêt, anhédonie ;\n- faible estime de soi ;\n- perte de poids ;\n- troubles du sommeil ;\n- ralentissement psychomoteur.\n\n**Plus souvent chez les aînés** :\n\n- **symptômes somatiques, anxiété** ;\n- irritabilité, colère ;\n- sentiment d'inutilité ;\n- isolement, repli ;\n- réveil nocturne précoce ;\n- confusion, plaintes de mémoire ;\n- dépendance, refus de s'alimenter ou de se soigner.\n\n**Piège** : « plus souvent chez les adultes » ne veut pas dire **absent** chez les aînés. Les idées suicidaires restent dans la check-list (section 22).",
       "notions": [
         "LIF-C05-N28"
       ],
@@ -322,7 +348,7 @@
       ]
     },
     {
-      "titre": "23. Anxiété ou dépression ? Le futur contre le passé",
+      "titre": "24. Anxiété ou dépression ? Le futur contre le passé",
       "texte": "| **Anxiété** | **Dépression** |\n|---|---|\n| **Temps** : le **futur** : prévoir le pire, anticiper | **Temps** : le **passé** : ruminations |\n| **Mots** : « Quelque chose de grave pourrait m'arriver, ou à quelqu'un que j'aime. » | **Mots** : « J'étais capable autrefois. » « Je ne suis pas bon. » « Je suis un fardeau. » |\n| **Signes** : Hypervigilance, nervosité, agitation, tensions musculaires | **Signes** : Perte de motivation et d'intérêt, impuissance, ralentissement |\n| **Nuit** : Insomnie d'**endormissement** | **Nuit** : **Réveil précoce** |\n\n**Piège** : dans la dépression, la tristesse n'est **pas toujours présente**.\n\n**En commun, donc trompeurs** : fatigabilité, irritabilité et agressivité, difficultés de concentration, insomnie.\n\n#### Trois familles de symptômes\n\n- **Anxiété seule** : palpitations, souffle court, inquiétudes excessives, évitement des situations qui font peur.\n- **Dépression seule** : tristesse, pleurs.\n\n| Famille | Dans **les deux** |\n|---|---|\n| **Physiques** | Tensions, douleurs chroniques, problèmes digestifs, insomnie, fatigue |\n| **Cognitifs et émotionnels** | Perte de concentration, irritabilité, indécision, faible estime de soi |\n| **Comportementaux** | Difficultés relationnelles, isolement, sédentarité, journées désorganisées, agitation ; sucre, tabac, café, alcool |\n\n*(d'après Grenier, 2023)*",
       "notions": [
         "LIF-C05-N29"
@@ -332,7 +358,7 @@
       ]
     },
     {
-      "titre": "24. Dépression, apathie, deuil, démence",
+      "titre": "25. Dépression, apathie, deuil, démence",
       "texte": "#### Dépression ou apathie ? Qui souffre ? (Ishii et al., 2009)\n\n| **Apathie** | **Dépression** |\n|---|---|\n| Réponses émotionnelles émoussées, indifférence | Dysphorie, pessimisme |\n| Faible engagement social | Idéation suicidaire |\n| Manque d'initiative, peu de persévérance | Auto-dévalorisation, culpabilité, impuissance, insomnie |\n| **Sans** souffrance | **Avec** souffrance |\n| Problème de **démarrage**, mais plaisir possible une fois lancé | Problème de démarrage **et** de maintien |\n\n**La question qui tranche** : qui souffre ? La **personne** (dépression) ou l'**entourage** (apathie) ?\n\n#### Dépression ou deuil ?\n\n1. Après un décès, la tristesse est **d'abord un deuil**, pas une maladie.\n2. Dans le deuil, les émotions **fluctuent**, de la tristesse aux souvenirs heureux. Dans la dépression, le négatif **ne lâche pas**.\n3. L'endeuillé garde **confiance en lui**. Le déprimé se **dévalorise**.\n4. **Idées suicidaires** = dépression, jusqu'à preuve du contraire.\n5. Les deux peuvent **coexister** : un deuil peut déclencher une dépression. On pose alors les deux.\n\n#### Anxio-dépressif : avec ou sans démence ?\n\n| **Sans démence** | **Avec démence** |\n|---|---|\n| **Début** : Précoce, antécédents familiaux | **Début** : Récent, peu d'antécédents |\n| **Mémoire** : Concentration en baisse, mémoire **intacte** | **Mémoire** : Problèmes de mémoire plus sévères, surtout à **court terme** |\n| **Plainte** : La personne se **préoccupe** de ses symptômes | **Plainte** : Elle s'en préoccupe **peu**, et de moins en moins |\n| **Énergie** : Perte **marquée**, qui explique le retrait | **Énergie** : **Normale** ; le retrait vient des fonctions exécutives ou de l'apathie |\n\n*(deuil et démence : d'après Grenier, 2023)*",
       "notions": [
         "LIF-C05-N30",
@@ -347,13 +373,14 @@
       ]
     },
     {
-      "titre": "25. TCC du TAG : efficace, mais contre quoi ?",
-      "texte": "#### Ce qui a été testé chez les aînés\n\n- **TCC** : individuelle, en groupe, par téléphone, par internet.\n- **Relaxation** : entraînement progressif, respiration.\n- **Pleine conscience, ACT** : MBSR, acceptation.\n- **Activité physique** : programmes d'exercice.\n- **Soins collaboratifs** : gestionnaire de cas en soins primaires.\n- **Bibliothérapie, auto-soins guidés** : manuels, e-santé.\n\n#### La méta-analyse de Hall et al. (2016)\n\n- **985 aînés** avec un TAG, âge moyen 68 ans, **14 essais** randomisés (1987-2015).\n- TCC complète : psychoéducation, restructuration, exposition.\n- Mesure : l'inquiétude, avec le **PSWQ**. Ce questionnaire a 16 phrases, cotées de 1 à 5, donc un score de 16 à 80. Un TAG est typiquement au-dessus de 60, une personne sans trouble autour de 40. Une baisse de 10 points est nette. Le PSWQ-A, à 8 items, est utilisé chez les aînés. *Exemple* : « Mes inquiétudes me submergent. »\n\n| En fin de traitement, face à | g | Effet |\n|---|---|---|\n| **Liste d'attente** | **1,10** | grand |\n| **Soins usuels** | **0,67** | moyen : un patient sur trois en bénéfice supplémentaire |\n| **Contrôle actif** | **0,42** | petit, **non significatif** (p = 0,08) |\n| Tous contrôles | 0,66 | |\n\n**Six mois plus tard** (5 essais) : g = **0,83** face aux contrôles passifs, l'avantage tient ; g = **0,06** face à un contrôle actif, donc égalité.\n\n**Ce qu'il faut en retenir** : la TCC fait mieux que **rien**, durablement. Qu'elle fasse mieux qu'une **autre prise en charge structurée** (soutien, discussion, ACT) reste à démontrer.\n\n#### Moins bien que chez les plus jeunes ? (Kishita et Laidlaw, 2017)\n\n- 15 essais, 770 patients : g = **0,94** chez les adultes d'âge actif, **0,55** chez les aînés.\n- Les protocoles n'étaient **jamais adaptés à l'âge** : rien des acquis de la gérontologie (mémoire, pertes, santé, forces).\n\n> **Complément (Kishita et Laidlaw, 2017)** : l'écart entre les deux âges n'est **pas statistiquement significatif**.",
+      "titre": "26. TCC du TAG : efficace, mais contre quoi ?",
+      "texte": "#### Ce qui a été testé chez les aînés\n\n- **TCC** : individuelle, en groupe, par téléphone, par internet.\n- **Relaxation** : entraînement progressif, respiration.\n- **Pleine conscience, ACT** : MBSR (programme de pleine conscience contre le stress), acceptation.\n- **Activité physique** : programmes d'exercice.\n- **Soins collaboratifs** : gestionnaire de cas (il suit la personne et relie les soignants) en soins primaires.\n- **Bibliothérapie, auto-soins guidés** : manuels, e-santé.\n\n#### Contre quoi compare-t-on ? (rappel)\n\n- **Liste d'attente** : des personnes qui n'ont **pas encore** reçu le traitement, donc « rien ».\n- **Soins usuels** : le suivi habituel.\n- **Contrôle actif** : une autre prise en charge structurée.\n\n#### La méta-analyse de Hall et al. (2016)\n\n- **985 aînés** avec un TAG, âge moyen 68 ans, **14 essais** randomisés (1987-2015).\n- TCC complète : psychoéducation, restructuration, exposition.\n- Mesure : l'inquiétude, avec le **PSWQ**. Ce questionnaire a 16 phrases, cotées de 1 à 5, donc un score de 16 à 80. Un TAG est typiquement au-dessus de 60, une personne sans trouble autour de 40. Une baisse de 10 points est nette. Le PSWQ-A, à 8 items, est utilisé chez les aînés. *Exemple* : « Mes inquiétudes me submergent. »\n\n| En fin de traitement, face à | g | Effet |\n|---|---|---|\n| **Liste d'attente** | **1,10** | grand |\n| **Soins usuels** | **0,67** | moyen : un patient sur trois en bénéfice supplémentaire |\n| **Contrôle actif** | **0,42** | petit, **non significatif** (p = 0,08) |\n| Tous contrôles | 0,66 | |\n\n**Six mois plus tard** (5 essais) : g = **0,83** face aux contrôles passifs, l'avantage tient ; g = **0,06** face à un contrôle actif, donc égalité.\n\n**Ce qu'il faut en retenir** : la TCC fait mieux que **rien**, durablement. Autrement dit, **faire quelque chose vaut mieux que ne rien faire** (notes de cours). Qu'elle fasse mieux qu'une **autre prise en charge structurée** (soutien, discussion, ACT) reste à démontrer.\n\n#### Moins bien que chez les plus jeunes ? (Kishita et Laidlaw, 2017)\n\n- 15 essais, 770 patients : g = **0,94** chez les adultes d'âge actif, **0,55** chez les aînés.\n- Les protocoles n'étaient **jamais adaptés à l'âge** : rien des acquis de la gérontologie (mémoire, pertes, santé, forces).\n\n> **Complément (Kishita et Laidlaw, 2017)** : l'écart entre les deux âges n'est **pas statistiquement significatif**.",
       "notions": [
         "LIF-C05-N33"
       ],
       "sources": [
-        "Troubles anxieux dias 78-85"
+        "Troubles anxieux dias 78-85",
+        "Notes de cours"
       ],
       "refs": [
         "LIF-C05-R29",
@@ -361,8 +388,8 @@
       ]
     },
     {
-      "titre": "26. Autres formats : téléphone, relaxation, ACT",
-      "texte": "#### Par téléphone (Brenes et al., 2015)\n\n**141 aînés ruraux** avec TAG, 60 ans et plus. TCC par téléphone (9 à 11 séances) contre soutien non directif par téléphone.\n\n- **Répondeurs** à 4 mois (inquiétude en baisse d'au moins 5,5 points) : **72 %** contre **43 %**.\n- La TCC fait mieux pour l'**inquiétude**, les symptômes de **TAG** et les symptômes **dépressifs**.\n- Pas de différence significative pour l'**anxiété générale** cotée par l'évaluateur (HAMA, p = 0,24).\n\n| À 4 mois | TCC | Soutien | Écart |\n|---|---|---|---|\n| Inquiétude (PSWQ-A, départ 31,0) | 21,6 | 25,6 | − 4,1 (p = 0,004) |\n| TAG (GAD-7, départ 11,7) | 6,1 | 8,4 | − 2,4 (p = 0,005) |\n| Dépression (BDI, départ 23,0) | 12,2 | 15,5 | − 3,2 (p = 0,02) |\n| Anxiété générale (HAMA, départ 21,0) | 14,0 | 15,5 | − 1,5 (p = 0,24) |\n\n#### Qui peut délivrer ? Pas que des psys\n\n- **Intervenants non spécialisés**, formés et supervisés (Stanley et al., 2014) : 223 aînés avec TAG, TCC contre soins usuels, **29 % contre 18 %**.\n- **TCC par internet** (Hobbs et al., 2017) : 942 patients, dont 111 de 60 ans et plus. Effets modérés à grands, **indépendants de l'âge**. Les aînés terminent plus souvent le programme.\n\n#### La relaxation, parent pauvre efficace (Thorp et al., 2009)\n\n- 19 essais comparés : l'entraînement à la relaxation fait **aussi bien que la TCC**, sur l'anxiété comme sur la dépression (relaxation musculaire progressive, respiration, imagerie).\n- Ajouter la TCC à la relaxation n'apporte **rien de clair**. Prudence : les contrôles sont hétérogènes.\n- **Peu coûteuse**, facile à transmettre : en groupe, en maison de repos, par un soignant formé.\n\n#### ACT : accepter, pas contrôler (Witlox et al., 2021)\n\n- **314 personnes** de 55 à 75 ans, symptômes anxieux légers à modérément sévères. ACT « mixte » (modules en ligne et séances) contre TCC en face à face.\n- **Grand effet** dans les deux groupes (d = 0,96 en fin de traitement), maintenu à 12 mois. **Aucune différence** sur l'anxiété.\n- **Satisfaction** plus élevée avec l'ACT (d = 0,78). Santé mentale positive un peu meilleure à long terme (d = 0,29).",
+      "titre": "27. Autres formats : téléphone, relaxation, ACT",
+      "texte": "#### Par téléphone (Brenes et al., 2015)\n\n**141 aînés ruraux** avec TAG, 60 ans et plus. TCC par téléphone (9 à 11 séances) contre soutien non directif par téléphone.\n\n- **Répondeurs** (personnes nettement améliorées) à 4 mois (inquiétude en baisse d'au moins 5,5 points) : **72 %** contre **43 %**.\n- La TCC fait mieux pour l'**inquiétude**, les symptômes de **TAG** et les symptômes **dépressifs**.\n- Pas de différence significative pour l'**anxiété générale** cotée par l'évaluateur (HAMA, p = 0,24).\n\n| À 4 mois | TCC | Soutien | Écart |\n|---|---|---|---|\n| Inquiétude (PSWQ-A, départ 31,0) | 21,6 | 25,6 | − 4,1 (p = 0,004) |\n| TAG (GAD-7, départ 11,7) | 6,1 | 8,4 | − 2,4 (p = 0,005) |\n| Dépression (BDI, départ 23,0) | 12,2 | 15,5 | − 3,2 (p = 0,02) |\n| Anxiété générale (HAMA, départ 21,0) | 14,0 | 15,5 | − 1,5 (p = 0,24) |\n\n#### Qui peut délivrer ? Pas que des psys\n\n- **Intervenants non spécialisés**, formés et supervisés (Stanley et al., 2014) : 223 aînés avec TAG, TCC contre soins usuels, **29 % contre 18 %**.\n- **TCC par internet** (Hobbs et al., 2017) : 942 patients, dont 111 de 60 ans et plus. Effets modérés à grands, **indépendants de l'âge**. Les aînés terminent plus souvent le programme.\n\n#### La relaxation, parent pauvre efficace (Thorp et al., 2009)\n\n- 19 essais comparés : l'entraînement à la relaxation fait **aussi bien que la TCC**, sur l'anxiété comme sur la dépression (relaxation musculaire progressive, respiration, imagerie).\n- Ajouter la TCC à la relaxation n'apporte **rien de clair**. Prudence : les groupes de comparaison sont hétérogènes (très différents d'une étude à l'autre).\n- **Peu coûteuse**, facile à transmettre : en groupe, en maison de repos, par un soignant formé.\n\n#### ACT : accepter, pas contrôler (Witlox et al., 2021)\n\n- **314 personnes** de 55 à 75 ans, symptômes anxieux légers à modérément sévères. ACT « mixte » (modules en ligne et séances) contre TCC en face à face.\n- **Grand effet** dans les deux groupes (d = 0,96 en fin de traitement), maintenu à 12 mois. **Aucune différence** sur l'anxiété.\n- **Satisfaction** plus élevée avec l'ACT (d = 0,78). Santé mentale positive un peu meilleure à long terme (d = 0,29).",
       "notions": [
         "LIF-C05-N34"
       ],
@@ -378,8 +405,8 @@
       ]
     },
     {
-      "titre": "27. Médicaments, adaptation et recommandations",
-      "texte": "#### Psychothérapie ou médicament ? (Carl et al., 2020, tous âges)\n\nTaille d'effet (g) :\n\n- **Anxiété** (principal) : psychothérapie **0,76**, médicament **0,38** ;\n- **Dépression** (secondaire) : psychothérapie 0,64, médicament 0,59.\n\n**Piège** : ne pas lire « deux fois mieux ».\n\n- Les médicaments sont comparés à un **placebo**, les psychothérapies surtout à une **liste d'attente** (g = 0,90). Face à un placebo psychologique, g = 0,47.\n- Il y a un **biais de publication** côté psychothérapie.\n- La psychothérapie a **moins d'effet après 60 ans** : 0,47 contre 0,87. L'âge ne change rien à l'effet des médicaments.\n\n#### Adapter, pas réinventer\n\n1. Rythme, répétition, supports écrits.\n2. Tenir compte de la mémoire et de l'attention.\n3. Intégrer la maladie somatique au modèle.\n4. Mobiliser l'expérience et les forces.\n5. Domicile, téléphone.\n6. Impliquer le généraliste et l'entourage.\n\n#### Ce qui marche, en une page\n\n| Intervention | Bilan du cours |\n|---|---|\n| **TCC** | Efficace contre rien ; égalité probable avec d'autres soins structurés ; effet un peu plus petit que chez les jeunes |\n| **Relaxation** | Aussi efficace que la TCC dans les comparaisons disponibles |\n| **Téléphone, internet, intervenants formés** | Accès élargi, sans perte d'effet |\n| **ACT, pleine conscience, exercice** | Prometteurs ; un bon essai pour l'ACT, le reste encore mince |\n| **Benzodiazépines** | Soulagent vite, coûtent cher à long terme |\n\n#### Lignes directrices canadiennes (CCSMPA, 2024)\n\n1. **Le non-médicamenteux d'abord**, sauf préférence du patient, gravité ou risque. Soins par étapes : bibliothérapie, psychoéducation, TCC autoguidée.\n2. **TCC : recommandation forte**. Individuelle ou en groupe, brève ou complète, à distance. Exposition, relaxation, respiration ou restructuration seules : possibles aussi.\n3. **Pleine conscience, ACT, exercice** : recommandation conditionnelle. Certitude faible à très faible, mais peu de risques. **Tai-chi et yoga** contre la peur de tomber.\n4. **Si médicament** : ISRS ou IRSN en première intention, à dose faible au départ. Effet attendu à 4-8 semaines.\n5. **Benzodiazépines : non**, sauf échec des autres options, ou 2 à 4 semaines en attendant l'effet du traitement. Quétiapine et prégabaline : non plus.",
+      "titre": "28. Médicaments, adaptation et recommandations",
+      "texte": "#### Psychothérapie ou médicament ? (Carl et al., 2020, tous âges)\n\nTaille d'effet (g) :\n\n- **Anxiété** (principal) : psychothérapie **0,76**, médicament **0,38** ;\n- **Dépression** (secondaire) : psychothérapie 0,64, médicament 0,59.\n\n**Piège** : ne pas lire « deux fois mieux ».\n\n- Les médicaments sont comparés à un **placebo**, les psychothérapies surtout à une **liste d'attente**, donc à « rien » (g = 0,90). Face à un placebo psychologique (une fausse psychothérapie, sans la technique étudiée), g = 0,47.\n- Il y a un **biais de publication** côté psychothérapie : les études sans effet sont moins souvent publiées.\n- La psychothérapie a **moins d'effet après 60 ans** : 0,47 contre 0,87. L'âge ne change rien à l'effet des médicaments.\n\n#### Adapter, pas réinventer\n\n1. Rythme, répétition, supports écrits.\n2. Tenir compte de la mémoire et de l'attention.\n3. Intégrer la maladie somatique au modèle.\n4. Mobiliser l'expérience et les forces.\n5. Domicile, téléphone.\n6. Impliquer le généraliste et l'entourage.\n\n#### Ce qui marche, en une page\n\n| Intervention | Bilan du cours |\n|---|---|\n| **TCC** | Efficace contre rien ; égalité probable avec d'autres soins structurés ; effet un peu plus petit que chez les jeunes |\n| **Relaxation** | Aussi efficace que la TCC dans les comparaisons disponibles |\n| **Téléphone, internet, intervenants formés** | Accès élargi, sans perte d'effet |\n| **ACT, pleine conscience, exercice** | Prometteurs ; un bon essai pour l'ACT, le reste encore mince |\n| **Benzodiazépines** | Soulagent vite, coûtent cher à long terme |\n\n#### Lignes directrices canadiennes (CCSMPA, 2024)\n\n1. **Le non-médicamenteux d'abord**, sauf préférence du patient, gravité ou risque. Soins par étapes, du plus léger au plus lourd : bibliothérapie (lire un livre d'aide), psychoéducation, TCC autoguidée.\n2. **TCC : recommandation forte**. Individuelle ou en groupe, brève ou complète, à distance. Exposition, relaxation, respiration ou restructuration seules : possibles aussi.\n3. **Pleine conscience, ACT, exercice** : recommandation conditionnelle. Certitude faible à très faible, mais peu de risques. **Tai-chi et yoga** contre la peur de tomber.\n4. **Si médicament** : ISRS ou IRSN (deux familles d'antidépresseurs) en première intention, à dose faible au départ. Effet attendu à 4-8 semaines.\n5. **Benzodiazépines : non**, sauf échec des autres options, ou 2 à 4 semaines en attendant l'effet du traitement. Quétiapine et prégabaline : non plus.",
       "notions": [
         "LIF-C05-N35",
         "LIF-C05-N36"
@@ -394,8 +421,8 @@
       ]
     },
     {
-      "titre": "28. Accès aux soins : freins et leviers",
-      "texte": "#### Sept sur dix sans aide\n\nParmi 348 personnes de 55 ans et plus avec un trouble anxieux ou de l'humeur, **70 %** n'ont utilisé **aucun** service de santé mentale dans l'année (Byers et al., 2012).\n\n**Ce qui prédit le non-recours** :\n\n1. ne pas percevoir de **besoin** ;\n2. être **mal à l'aise** d'en parler à un soignant ;\n3. un trouble jugé « **léger** » ;\n4. pas de **douleur chronique**.\n\n#### Les freins, côté aîné (Wuthrich et Frei, 2015)\n\n1. **Ne pas voir le besoin** : « C'est normal à mon âge » (**50 %**, le premier frein). Symptômes mis sur le compte du corps, vocabulaire absent.\n2. **Se débrouiller seul** : génération de la retenue, honte de ne pas « faire face », peur d'être un poids.\n3. **Coût, transport, médicaments** : craindre qu'on prescrive, ne pas pouvoir se déplacer, ne pas savoir ce qui est remboursé.\n4. **Pendant la thérapie** : ne pas se sentir compris par un thérapeute plus jeune ou non formé, abandonner si l'aide tarde à se faire sentir.\n\n**Et chez les professionnels** : la croyance qu'une psychothérapie marche moins bien passé un certain âge.\n\n#### Première porte : le généraliste\n\n- Les aînés anxieux consultent **d'abord leur médecin traitant**. Il prescrit souvent en première intention, en particulier des **benzodiazépines** (Klap et al., 2003).\n- Un symptôme somatique, dix minutes, une ordonnance : l'anxiété derrière le corps est **rarement nommée**.\n- **En Belgique**, le recours aux psychologues de première ligne conventionnés est élevé chez les 20-29 ans, chute après 65 ans et est quasi nul après 80 ans.\n- L'**INAMI** cible désormais les 65 ans et plus : campagne 2024, séances en maison de repos, en groupe, à domicile.\n\n#### Pourtant, ils préfèrent parler\n\nParmi 1 602 aînés **déprimés** en soins primaires, **57 %** préfèrent l'accompagnement psychologique, **43 %** le médicament (Gum et al., 2006).\n\n#### Des leviers qui ont fait leurs preuves\n\n1. **Dépister avec le bon outil** : GAI, deux questions sur la peur de tomber, en soins primaires et en institution.\n2. **Soins collaboratifs** : gestionnaire de cas, psychologue dans le cabinet.\n3. **Formats sans déplacement** : téléphone, internet, domicile.\n4. **Former généralistes et soignants** : nommer l'anxiété, proposer avant de prescrire.\n5. **Aller là où ils sont** : maisons de repos, groupes, centres de jour.\n6. **Parler le langage de l'aîné** : « souci », « nerfs », « tension », plutôt que « trouble ».\n\n**Ce qu'il faut en retenir** : « Normal à mon âge » n'est **pas un diagnostic**.",
+      "titre": "29. Accès aux soins : freins et leviers",
+      "texte": "**La question du cours** : « Le psy, c'est pour les fous ? »\n\n#### Sept sur dix sans aide\n\nParmi 348 personnes de 55 ans et plus avec un trouble anxieux ou de l'humeur, **70 %** n'ont utilisé **aucun** service de santé mentale dans l'année (Byers et al., 2012).\n\n**Ce qui prédit le non-recours** :\n\n1. ne pas percevoir de **besoin** ;\n2. être **mal à l'aise** d'en parler à un soignant ;\n3. un trouble jugé « **léger** » ;\n4. pas de **douleur chronique**.\n\n#### Les freins, côté aîné (Wuthrich et Frei, 2015)\n\n1. **Ne pas voir le besoin** : « C'est normal à mon âge » (**50 %**, le premier frein). Symptômes mis sur le compte du corps, vocabulaire absent.\n2. **Se débrouiller seul** : génération de la retenue, honte de ne pas « faire face », peur d'être un poids.\n3. **Coût, transport, médicaments** : craindre qu'on prescrive, ne pas pouvoir se déplacer, ne pas savoir ce qui est remboursé.\n4. **Pendant la thérapie** : ne pas se sentir compris par un thérapeute plus jeune ou non formé, abandonner si l'aide tarde à se faire sentir.\n\n**Et chez les professionnels** : la croyance qu'une psychothérapie marche moins bien passé un certain âge.\n\n#### Première porte : le généraliste\n\n- Les aînés anxieux consultent **d'abord leur médecin traitant**. Il prescrit souvent en première intention, en particulier des **benzodiazépines** (Klap et al., 2003).\n- Un symptôme somatique, dix minutes, une ordonnance : l'anxiété derrière le corps est **rarement nommée**.\n- **En Belgique**, le recours aux psychologues de première ligne conventionnés est élevé chez les 20-29 ans, chute après 65 ans et est quasi nul après 80 ans.\n- L'**INAMI** cible désormais les 65 ans et plus : campagne 2024, séances en maison de repos, en groupe, à domicile.\n\n#### Pourtant, ils préfèrent parler\n\nParmi 1 602 aînés **déprimés** en soins primaires, **57 %** préfèrent l'accompagnement psychologique, **43 %** le médicament (Gum et al., 2006).\n\n#### Des leviers qui ont fait leurs preuves\n\n1. **Dépister avec le bon outil** : GAI, deux questions sur la peur de tomber, en soins primaires et en institution.\n2. **Soins collaboratifs** : gestionnaire de cas, psychologue dans le cabinet.\n3. **Formats sans déplacement** : téléphone, internet, domicile.\n4. **Former généralistes et soignants** : nommer l'anxiété, proposer avant de prescrire.\n5. **Aller là où ils sont** : maisons de repos, groupes, centres de jour.\n6. **Parler le langage de l'aîné** : « souci », « nerfs », « tension », plutôt que « trouble ».\n\n**Ce qu'il faut en retenir** : « Normal à mon âge » n'est **pas un diagnostic**.",
       "notions": [
         "LIF-C05-N37",
         "LIF-C05-N38"
@@ -630,6 +657,12 @@
       "id": "LIF-C05-R40",
       "citation": "Klap et al. (2003). *The American Journal of Geriatric Psychiatry*, 11(5), 517-524.",
       "note": "Citation de la dia ; sans lien"
+    },
+    {
+      "id": "LIF-C05-R41",
+      "citation": "Baltes, P. B. & Baltes, M. M. (1990). Psychological perspectives on successful aging: The model of selective optimization with compensation. Dans *Successful aging: Perspectives from the behavioral sciences* (p. 1-34). Cambridge University Press.",
+      "lien": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EAE9389C90617AE014260735DFFCEF82",
+      "note": "Résumé ; ajoutée : absente des dias"
     }
   ],
   "notions": [
@@ -655,7 +688,7 @@
       "definition": "Écart entre le groupe traité et le groupe de comparaison, en écarts-types.\n① 0,2 : petit\n② 0,5 : moyen\n③ 0,8 : grand",
       "idee_cle": "Plus le groupe contrôle est aidé, plus g rétrécit.",
       "pieges": [
-        "Toujours demander : contre quoi compare-t-on ?"
+        "Toujours demander : contre quoi compare-t-on ? Une liste d'attente, ce sont des personnes qui n'ont pas encore reçu le traitement."
       ],
       "sources": [
         "Troubles anxieux dias 6, 80"
@@ -692,7 +725,7 @@
     {
       "id": "LIF-C05-N04",
       "titre": "Biais de réponse et CIDI65+",
-      "definition": "Un aîné répond plus souvent « non », indépendamment de son état :\n① mémoire de travail\n② rappel\n③ attribution au corps\n④ retenue",
+      "definition": "Un aîné répond plus souvent « non » à une longue question, indépendamment de son état :\n① Mémoire de travail : à la fin de la question, il a oublié le début\n② Rappel : il doit retrouver un épisode ancien\n③ Attribution au corps : « c'est mon cœur, pas mes nerfs »\n④ Retenue : il ne veut ni se plaindre ni déranger",
       "idee_cle": "Le CIDI65+ garde les mêmes critères, mais change la manière de demander.",
       "auteurs": [
         "Knäuper et Wittchen (1994)",
@@ -763,7 +796,7 @@
     {
       "id": "LIF-C05-N07",
       "titre": "Quatre pistes pour expliquer la baisse",
-      "definition": "① Génération\n② Survivants\n③ Mesure\n④ Vraie baisse",
+      "definition": "① Génération : on compare des cohortes, pas des âges\n② Survivants : les anxieux meurent plus tôt ou entrent en institution\n③ Mesure : oubli, honte, symptômes attribués au corps\n④ Vraie baisse ? Moins de réactivité, plus de contrôle",
       "idee_cle": "Une partie de la baisse peut venir de la façon de mesurer.",
       "auteurs": [
         "Byers et al. (2010)"
@@ -783,7 +816,7 @@
       "id": "LIF-C05-N08",
       "titre": "Paradoxe belge",
       "definition": "Les 75 ans et plus sont la tranche :\n① la moins anxieuse au score (6,7 %)\n② la plus médicamentée (24,2 %)\n③ la moins aidée (4,3 %)\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Moins de troubles déclarés, plus de molécules, moins de parole.",
+      "idee_cle": "Moins de troubles déclarés, plus de molécules (médicaments), moins de parole.",
       "auteurs": [
         "Gisle (2025)"
       ],
@@ -804,8 +837,8 @@
     {
       "id": "LIF-C05-N09",
       "titre": "Anxiété sous le seuil",
-      "definition": "Symptômes anxieux marquants, sans tous les critères d'un trouble.",
-      "idee_cle": "Pour une personne diagnostiquée, quatre autres souffrent de symptômes comparables, avec les mêmes limitations.",
+      "definition": "Des symptômes anxieux marquants, mais pas tous les critères d'un trouble selon le DSM.\nPourquoi elle compte :\n① Mêmes limitations dans la vie que les personnes diagnostiquées\n② Très fréquente : quatre personnes sous le seuil pour une diagnostiquée",
+      "idee_cle": "Le DSM ne voit que la pointe de l'iceberg.",
       "auteurs": [
         "Grenier et al. (2011)"
       ],
@@ -823,15 +856,16 @@
     {
       "id": "LIF-C05-N10",
       "titre": "Peur de tomber",
-      "definition": "Peur fréquente chez les aînés (3 à 85 % selon la question), absente des manuels.\n① Souvent adaptative : une prudence qui protège\n② Mais elle fait chuter",
-      "idee_cle": "Elle peut exister sans aucune chute.",
+      "definition": "Peur fréquente chez les aînés (3 à 85 % selon la question posée), absente des manuels.\n① Souvent adaptative : une prudence qui protège\n② Elle peut faire chuter : par peur, on bouge moins, on se déconditionne, et le risque de chute augmente\n③ La chute peut faire peur : après une chute, la peur de tomber apparaît ou se renforce\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Peur et chute se renforcent l'une l'autre : c'est un cercle vicieux.",
       "auteurs": [
         "Scheffer et al. (2008)",
-        "Zijlstra et al. (2007)"
+        "Zijlstra et al. (2007)",
+        "Friedman et al. (2002)"
       ],
-      "exemple": "On bouge moins, donc on se déconditionne.",
+      "exemple": "Par peur, une personne ne sort plus : ses muscles s'affaiblissent et le risque de chute augmente.",
       "pieges": [
-        "Elle n'est pas toujours la suite d'une chute."
+        "On peut avoir peur de tomber sans être jamais tombé."
       ],
       "sources": [
         "Troubles anxieux dias 30, 54"
@@ -929,15 +963,18 @@
       "id": "LIF-C05-N15",
       "titre": "Facteurs protecteurs contre l'anxiété",
       "definition": "① Soutien social\n② Engagement religieux ou spirituel\n③ Exercice physique\n④ Stratégies d'adaptation\n⑤ Stimulation cognitive\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Ce sont des appuis à chercher en entretien.",
+      "idee_cle": "S'adapter à ses pertes : c'est l'idée du modèle SOC (sélection, optimisation, compensation).",
       "auteurs": [
-        "Lenze et Wetherell (2011)"
+        "Lenze et Wetherell (2011)",
+        "Baltes et Baltes (1990)"
       ],
       "sources": [
-        "Troubles anxieux dia 42"
+        "Troubles anxieux dia 42",
+        "Notes de cours"
       ],
       "refs": [
-        "LIF-C05-R21"
+        "LIF-C05-R21",
+        "LIF-C05-R41"
       ],
       "liens": [
         "LIF-C05-N14"
@@ -946,7 +983,7 @@
     {
       "id": "LIF-C05-N16",
       "titre": "Peur, stress, anxiété, trouble anxieux",
-      "definition": "Peur : danger réel.\nStress : réponse normale du corps.\nAnxiété : danger perçu, grossi, imaginé.\nTrouble anxieux : ça dure, envahit et coûte du fonctionnement.",
+      "definition": "Peur : danger réel.\nStress : réponse normale du corps.\nAnxiété : danger perçu, grossi, imaginé.\nTrouble anxieux : ça dure, envahit et coûte du fonctionnement.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'anxiété est une fausse alarme.",
       "auteurs": [
         "Grenier (2023)",
@@ -1051,7 +1088,7 @@
     {
       "id": "LIF-C05-N21",
       "titre": "Formes d'anxiété propres à la vieillesse",
-      "definition": "① Peur de tomber\n② Anxiété et démence\n③ Accumulation compulsive\n④ Anxiété de santé, insomnie\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Peur de tomber : on bouge moins, on se déconditionne\n② Anxiété et démence : agitation, questions répétées\n③ Accumulation compulsive : isolement, insalubrité\n④ Anxiété de santé, insomnie : ruminations la nuit, consultations répétées\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Elles sont hors des cases du DSM, mais bien réelles.",
       "auteurs": [
         "Mohlman et al. (2012)"
@@ -1108,7 +1145,7 @@
     {
       "id": "LIF-C05-N24",
       "titre": "Anxiété et cognition",
-      "definition": "Le stress gêne la mémoire à trois étapes :\n① encodage\n② consolidation\n③ récupération",
+      "definition": "Le stress peut gêner la mémoire à trois étapes :\n① Encodage : l'information n'entre pas\n② Consolidation : elle ne se fixe pas\n③ Récupération : on ne la retrouve pas",
       "idee_cle": "Une anxiété tardive mérite un regard sur la cognition, et inversement.",
       "auteurs": [
         "Becker et al. (2018)",
@@ -1127,7 +1164,8 @@
       "liens": [
         "LIF-C05-N25",
         "LIF-C05-N32"
-      ]
+      ],
+      "exemple": "Le mot reste au bout de la langue (récupération)."
     },
     {
       "id": "LIF-C05-N25",
@@ -1155,7 +1193,7 @@
       "id": "LIF-C05-N26",
       "titre": "Benzodiazépines chez l'aîné",
       "definition": "Médicaments souvent prescrits, qui soulagent vite et coûtent cher à long terme.",
-      "idee_cle": "Plus de six mois de prise : risque d'Alzheimer presque doublé.",
+      "idee_cle": "Plus de six mois de prise : risque de maladie d'Alzheimer presque doublé.",
       "auteurs": [
         "Billioti de Gage et al. (2014)",
         "CCSMPA (2024)"
@@ -1261,13 +1299,13 @@
     {
       "id": "LIF-C05-N31",
       "titre": "Dépression ou deuil",
-      "definition": "Deuil : les émotions fluctuent, la confiance en soi reste.\nDépression : le négatif ne lâche pas, la personne se dévalorise.",
-      "idee_cle": "Idées suicidaires : dépression, jusqu'à preuve du contraire.",
+      "definition": "① Après un décès, la tristesse est d'abord un deuil, pas une maladie\n② Émotions : elles fluctuent dans le deuil ; dans la dépression, le négatif ne lâche pas\n③ Confiance en soi : gardée dans le deuil ; la personne déprimée se dévalorise\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
+      "idee_cle": "Deuil : ça fluctue et la confiance reste. Dépression : ça ne lâche pas et on se dévalorise.",
       "auteurs": [
         "Grenier (2023)"
       ],
       "pieges": [
-        "Les deux peuvent coexister : on pose alors les deux."
+        "Un deuil peut déclencher une dépression : on pose alors les deux."
       ],
       "sources": [
         "Troubles anxieux dia 76"
@@ -1280,8 +1318,8 @@
     {
       "id": "LIF-C05-N32",
       "titre": "Anxio-dépressif, avec ou sans démence",
-      "definition": "Quatre repères :\n① début\n② mémoire\n③ préoccupation pour ses symptômes\n④ énergie",
-      "idee_cle": "Sans démence : début précoce, mémoire intacte, personne préoccupée, perte d'énergie marquée.",
+      "definition": "Sans démence :\n① début précoce, antécédents familiaux\n② concentration en baisse, mémoire intacte\n③ la personne se préoccupe de ses symptômes\n④ perte d'énergie marquée, qui explique le retrait\nAvec démence :\n① début récent, peu d'antécédents\n② mémoire plus touchée, surtout à court terme\n③ la personne s'en préoccupe peu, et de moins en moins\n④ énergie normale : le retrait vient des fonctions exécutives ou de l'apathie",
+      "idee_cle": "On compare quatre repères : début, mémoire, préoccupation pour ses symptômes, énergie.",
       "auteurs": [
         "Grenier (2023)"
       ],
@@ -1297,8 +1335,8 @@
     {
       "id": "LIF-C05-N33",
       "titre": "TCC du TAG chez l'aîné",
-      "definition": "Efficacité selon la comparaison :\n① liste d'attente : grand effet\n② soins usuels : effet moyen\n③ contrôle actif : petit, non significatif",
-      "idee_cle": "Elle fait mieux que rien, durablement.",
+      "definition": "Efficacité selon la comparaison :\n① Liste d'attente (pas encore de traitement) : grand effet\n② Soins usuels (suivi habituel) : effet moyen\n③ Contrôle actif (autre prise en charge) : petit effet, non significatif",
+      "idee_cle": "Faire quelque chose vaut mieux que ne rien faire, et l'effet dure.",
       "auteurs": [
         "Hall et al. (2016)",
         "Kishita et Laidlaw (2017)"
@@ -1346,8 +1384,8 @@
     {
       "id": "LIF-C05-N35",
       "titre": "Psychothérapie ou médicament pour le TAG",
-      "definition": "Psychothérapie : g de 0,76.\nMédicament : g de 0,38.",
-      "idee_cle": "Les deux ne sont pas comparés au même type de contrôle.",
+      "definition": "Tous âges confondus, la psychothérapie semble avoir plus d'effet (g de 0,76) que le médicament (g de 0,38).\nMais les deux ne sont pas comparés à la même chose :\n① Psychothérapie : surtout à une liste d'attente, donc à « rien »\n② Médicament : à un placebo",
+      "idee_cle": "La comparaison favorise la psychothérapie.",
       "auteurs": [
         "Carl et al. (2020)"
       ],
@@ -1437,8 +1475,8 @@
       "notion": "LIF-C05-N06",
       "type": "flash",
       "enonce": "Comment évoluent les phobies spécifiques chez les 65-74 ans, les 75-84 ans et les 85 ans et plus ? Comment l'expliquer ?",
-      "reponse": "① 65-74 ans : 4,0 %\n② 75-84 ans : 2,8 %\n③ 85 ans et plus : 3,5 %\nQuatre pistes : génération, survivants, mesure, vraie baisse",
-      "explication": "Selon cette méta-analyse, il n'y a pas de baisse après 65 ans, sauf pour la phobie spécifique.\nLe TAG remonte même après 85 ans.",
+      "reponse": "Elles baissent de 65 à 84 ans, puis remontent un peu après 85 ans.\nQuatre pistes : effet de génération, survivants, façon de mesurer, vraie baisse.",
+      "explication": "Repères chiffrés : 4,0 %, puis 2,8 %, puis 3,5 %.\nLes autres troubles anxieux ne baissent plus après 65 ans.\nLe TAG remonte même après 85 ans.",
       "difficulte": 3,
       "source": "BDQ janvier 2025, question 13 ; Troubles anxieux dias 22, 26",
       "refs": [
@@ -1452,7 +1490,7 @@
       "notion": "LIF-C05-N10",
       "type": "flash",
       "enonce": "Quels liens de causalité y a-t-il entre la peur de tomber et le risque de chute ?",
-      "reponse": "Un lien dans les deux sens.\nLa peur peut faire chuter : on bouge moins, on se déconditionne.\nLa chute peut faire naître ou renforcer la peur.",
+      "reponse": "Le lien va dans les deux sens :\n① La peur peut faire chuter : par peur, on bouge moins, on se déconditionne, et le risque de chute augmente\n② La chute peut faire peur : après une chute, la peur de tomber apparaît ou se renforce\nC'est un cercle vicieux.",
       "explication": "La peur peut exister sans chute antérieure.\nElle est aussi souvent adaptative : c'est une prudence qui protège.\nLe sens « chute vers peur » vient du complément (Friedman et al., 2002).",
       "difficulte": 3,
       "source": "BDQ janvier 2025, question 14 ; Troubles anxieux dias 30, 54",
@@ -1482,13 +1520,13 @@
       "type": "qcm",
       "enonce": "À propos de la peur de tomber, quelle proposition est juste ?",
       "choix": [
-        "Elle vient uniquement à la suite d'une chute",
-        "Elle est toujours nocive et doit disparaître",
-        "Elle peut protéger, mais aussi faire chuter",
-        "Elle est décrite comme un trouble dans le DSM"
+        "Elle vient uniquement à la suite d'une chute, jamais avant une première chute",
+        "Elle est toujours nocive, et il faut chercher à la faire disparaître",
+        "Elle est souvent adaptative (une prudence qui protège), mais elle peut aussi faire chuter",
+        "Elle est décrite comme un trouble anxieux à part entière dans le DSM"
       ],
       "bonne": 2,
-      "explication": "Elle est souvent adaptative : c'est une prudence.\nMais on bouge moins et on se déconditionne.\nElle existe aussi chez ceux qui ne sont jamais tombés, et elle n'est dans aucun manuel.",
+      "explication": "Elle est souvent adaptative : c'est une prudence.\nMais quand on bouge moins, on se déconditionne, et le risque de chute augmente.\nElle existe aussi chez ceux qui ne sont jamais tombés, et elle n'est dans aucun manuel.",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 25 ; Troubles anxieux dias 30, 54",
       "refs": [
@@ -1500,12 +1538,12 @@
       "id": "LIF-C05-Q005",
       "notion": "LIF-C05-N14",
       "type": "qcm",
-      "enonce": "Selon Le Rouzo (2008), comment évoluent les vulnérabilités avec l'âge ?",
+      "enonce": "Selon Le Rouzo (2008), comment évoluent les trois vulnérabilités avec l'âge ?",
       "choix": [
-        "La biologique culmine chez le jeune, la psychologique chez l'aîné",
-        "La biologique monte, la psychologique culmine chez le jeune adulte",
-        "Les trois montent ensemble tout au long de la vie, au même rythme",
-        "Les stress sociaux disparaissent presque complètement après 65 ans"
+        "Biologique : culmine chez le jeune adulte ; psychologique : monte sans cesse ; sociale : revient en fin de vie",
+        "Biologique : monte sans cesse ; psychologique : culmine chez le jeune adulte ; sociale : revient en fin de vie",
+        "Biologique : monte sans cesse ; psychologique : culmine en fin de vie ; sociale : s'apaise avec l'âge",
+        "Biologique : s'apaise avec l'âge ; psychologique : culmine chez le jeune adulte ; sociale : monte sans cesse"
       ],
       "bonne": 1,
       "explication": "La vulnérabilité biologique monte sans cesse.\nLa psychologique culmine chez le jeune adulte, puis s'apaise.\nLes stress sociaux reviennent en fin de vie : pertes, isolement, dépendance.",
@@ -1569,8 +1607,8 @@
       "id": "LIF-C05-Q009",
       "notion": "LIF-C05-N31",
       "type": "flash",
-      "enonce": "Dépression ou deuil : quels sont les cinq repères du cours ?",
-      "reponse": "① La tristesse est d'abord un deuil\n② Émotions qui fluctuent, ou négatif qui ne lâche pas\n③ Confiance en soi gardée, ou dévalorisation\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
+      "enonce": "Deuil ou dépression : quels sont les cinq repères du cours pour les distinguer ?",
+      "reponse": "① Après un décès, la tristesse est d'abord un deuil, pas une maladie\n② Émotions : elles fluctuent dans le deuil ; dans la dépression, le négatif ne lâche pas\n③ Confiance en soi : gardée dans le deuil ; la personne déprimée se dévalorise\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
       "explication": "Un deuil peut déclencher une dépression.\nOn pose alors les deux.",
       "difficulte": 3,
       "source": "Troubles anxieux dia 76",
@@ -1582,7 +1620,7 @@
       "type": "flash",
       "enonce": "Trouble anxio-dépressif : que montrent les quatre repères quand il n'y a pas de démence ?",
       "reponse": "① Début précoce, antécédents familiaux\n② Mémoire intacte, concentration en baisse\n③ Personne préoccupée par ses symptômes\n④ Perte d'énergie marquée, qui explique le retrait",
-      "explication": "Avec une démence : début récent, mémoire à court terme touchée, peu de préoccupation, énergie normale.\nLe retrait vient alors des fonctions exécutives ou de l'apathie.",
+      "explication": "Avec une démence, le tableau change.\nDébut : récent, peu d'antécédents.\nMémoire : plus touchée, surtout à court terme.\nSymptômes : la personne s'en préoccupe peu.\nÉnergie : normale, et le retrait vient des fonctions exécutives ou de l'apathie.",
       "difficulte": 3,
       "source": "Troubles anxieux dia 77",
       "origine": "generee"
@@ -1611,7 +1649,7 @@
       "notion": "LIF-C05-N07",
       "type": "flash",
       "enonce": "Quelles sont les quatre pistes pour expliquer la baisse de l'anxiété avec l'âge ?",
-      "reponse": "① Génération : on compare des cohortes\n② Survivants : les anxieux meurent plus tôt ou entrent en institution\n③ Mesure : oubli, honte, corps\n④ Vraie baisse : moins de réactivité, plus de contrôle",
+      "reponse": "① Génération : on compare des cohortes, pas des âges\n② Survivants : les anxieux meurent plus tôt ou entrent en institution\n③ Mesure : oubli, honte, symptômes attribués au corps\n④ Vraie baisse ? Moins de réactivité, plus de contrôle",
       "explication": "La quatrième est présentée comme une question, en plus des trois premières.",
       "difficulte": 2,
       "source": "Troubles anxieux dia 26",
@@ -1625,7 +1663,7 @@
       "notion": "LIF-C05-N04",
       "type": "flash",
       "enonce": "Pourquoi un aîné répond-il plus souvent « non » à une longue question sur l'anxiété ?",
-      "reponse": "① Mémoire de travail : la fin efface le début\n② Rappel d'un épisode ancien\n③ Attribution au corps\n④ Retenue",
+      "reponse": "① Mémoire de travail : à la fin de la question, il a oublié le début\n② Rappel : il doit retrouver un épisode ancien\n③ Attribution au corps : « c'est mon cœur, pas mes nerfs »\n④ Retenue : il ne veut ni se plaindre ni déranger",
       "explication": "Ce « non » est indépendant de son état.\nLe CIDI65+ pose des questions courtes, avec des mots du quotidien.",
       "difficulte": 2,
       "source": "Troubles anxieux dias 16-17",
@@ -1659,7 +1697,7 @@
       "notion": "LIF-C05-N11",
       "type": "flash",
       "enonce": "« Le TAG du sujet âgé, c'est un vieux TAG qui traîne. » Que répond la cohorte ESPRIT ?",
-      "reponse": "C'est une idée reçue : 80 % des nouveaux cas après 65 ans sont des premiers épisodes.",
+      "reponse": "Non, c'est une idée reçue : 80 % des nouveaux cas après 65 ans sont des premiers épisodes.",
       "explication": "Sur 1 711 personnes suivies 12 ans, 8,4 % ont développé un TAG.\nL'âge médian au diagnostic était de 75 ans.",
       "difficulte": 1,
       "source": "Troubles anxieux dias 32-33",
@@ -1720,10 +1758,10 @@
         "Écarter l'anxiété, puisqu'elle dit ne pas être anxieuse",
         "Conclure à l'anxiété, puisque les palpitations en sont un signe",
         "Prescrire une benzodiazépine, puis revoir la personne dans six mois",
-        "Explorer l'anxiété avec ses mots, et éliminer une cause médicale"
+        "Explorer l'anxiété avec ses mots, et rechercher aussi une cause médicale"
       ],
       "bonne": 3,
-      "explication": "Les aînés parlent de souci et du corps, et minimisent.\nMais le même symptôme peut cacher une maladie : thyroïde, cœur, caféine.\nOn cherche dans les deux directions.",
+      "explication": "Elle parle de souci et trouve cela normal à son âge : une anxiété est possible.\nMais les palpitations peuvent aussi venir de la thyroïde, du cœur ou de la caféine.\nLe cours demande donc d'écarter ces causes avant de conclure à l'anxiété.",
       "difficulte": 2,
       "source": "Troubles anxieux dias 46, 52",
       "refs": [
@@ -1763,9 +1801,9 @@
       "id": "LIF-C05-Q022",
       "notion": "LIF-C05-N24",
       "type": "flash",
-      "enonce": "À quelles trois étapes le stress gêne-t-il la mémoire ?",
-      "reponse": "① Encodage : la consigne n'entre pas\n② Consolidation : rien ne se fixe\n③ Récupération : le mot reste au bout de la langue",
-      "explication": "Une anxiété tardive mérite un regard sur la cognition, et inversement.",
+      "enonce": "Le stress peut gêner la mémoire à trois étapes. Lesquelles, et que se passe-t-il à chacune ?",
+      "reponse": "① Encodage : l'information n'entre pas\n② Consolidation : elle ne se fixe pas\n③ Récupération : on ne la retrouve pas",
+      "explication": "Exemples du cours : la consigne n'entre pas, le mot reste au bout de la langue.\nUne anxiété tardive mérite un regard sur la cognition, et inversement.",
       "difficulte": 1,
       "source": "Troubles anxieux dia 60",
       "origine": "generee"
@@ -1803,7 +1841,7 @@
         "La TCC perd tout son avantage en six mois, même face à une liste d'attente"
       ],
       "bonne": 2,
-      "explication": "Grand effet face à la liste d'attente (1,10), moyen face aux soins usuels (0,67), petit et non significatif face à un contrôle actif (0,42).\nÀ six mois, l'avantage tient face aux contrôles passifs.",
+      "explication": "La liste d'attente, ce sont des personnes qui n'ont pas encore reçu le traitement.\nGrand effet face à elle (1,10), moyen face aux soins usuels (0,67), petit et non significatif face à un contrôle actif (0,42).\nÀ six mois, l'avantage tient face aux contrôles passifs.",
       "difficulte": 3,
       "source": "Troubles anxieux dias 83-84",
       "refs": [
@@ -1839,10 +1877,10 @@
       "id": "LIF-C05-Q026",
       "notion": "LIF-C05-N35",
       "type": "flash",
-      "enonce": "Psychothérapie : g = 0,76. Médicament : g = 0,38. Pourquoi ne pas en conclure « deux fois mieux » ?",
-      "reponse": "① Les groupes de comparaison diffèrent : liste d'attente surtout, contre placebo\n② Il y a un biais de publication côté psychothérapie",
-      "explication": "Face à un placebo psychologique, la psychothérapie tombe à 0,47.\nPlus le contrôle aide, plus la taille d'effet rétrécit.",
-      "difficulte": 3,
+      "enonce": "Contre le TAG, une méta-analyse trouve un effet deux fois plus grand pour la psychothérapie que pour le médicament. Pourquoi rester prudent ?",
+      "reponse": "① Les comparaisons diffèrent : la psychothérapie surtout à une liste d'attente (« rien »), le médicament à un placebo\n② Les études de psychothérapie sans effet sont moins souvent publiées",
+      "explication": "Le deuxième point s'appelle un biais de publication.\nFace à un placebo psychologique, l'avantage de la psychothérapie se réduit.",
+      "difficulte": 2,
       "source": "Troubles anxieux dias 80, 93",
       "refs": [
         "LIF-C05-R36"
@@ -1956,7 +1994,7 @@
       "id": "LIF-C05-Q031",
       "notion": "LIF-C05-N03",
       "type": "qcm",
-      "enonce": "Dans l'étude européenne MentDis (65-84 ans), quels troubles mentaux sont les plus fréquents sur 12 mois ?",
+      "enonce": "Chez les 65-84 ans en Europe, quels troubles mentaux sont les plus fréquents sur un an ? (étude MentDis)",
       "choix": [
         "Les troubles de l'humeur",
         "Les troubles liés aux substances",
@@ -1964,7 +2002,7 @@
         "Les troubles anxieux"
       ],
       "bonne": 3,
-      "explication": "Troubles anxieux : 17,2 %, contre 13,7 % pour les troubles de l'humeur.\nParmi les troubles anxieux, les phobies arrivent en tête, surtout la phobie simple.",
+      "explication": "L'anxiété passe devant la dépression.\nParmi les troubles anxieux, les phobies arrivent en tête.\nPiège : les aînés parlent beaucoup du corps, mais les troubles somatoformes arrivent derniers.",
       "difficulte": 1,
       "source": "Troubles anxieux dias 7-12, 15",
       "refs": [
@@ -1977,12 +2015,26 @@
       "notion": "LIF-C05-N09",
       "type": "flash",
       "enonce": "Qu'est-ce que l'anxiété « sous le seuil », et pourquoi compte-t-elle ?",
-      "reponse": "Des symptômes anxieux marquants, sans tous les critères d'un trouble.\nElle compte : mêmes limitations, et quatre personnes concernées pour une diagnostiquée.",
-      "explication": "Les critères du DSM ne montrent donc que la pointe de l'iceberg.",
+      "reponse": "Des symptômes anxieux marquants, mais pas tous les critères d'un trouble selon le DSM.\nElle compte pour deux raisons :\n① Mêmes limitations dans la vie que les personnes diagnostiquées\n② Très fréquente : quatre personnes sous le seuil pour une diagnostiquée",
+      "explication": "Le DSM ne voit que la pointe de l'iceberg.",
       "difficulte": 2,
       "source": "Troubles anxieux dia 27",
       "refs": [
         "LIF-C05-R10"
+      ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C05-Q033",
+      "notion": "LIF-C05-N26",
+      "type": "flash",
+      "enonce": "Prendre des benzodiazépines pendant plus de six mois : à quel risque est-ce associé chez l'aîné ?",
+      "reponse": "Un risque de maladie d'Alzheimer presque doublé.",
+      "explication": "C'est une association, pas une preuve de cause.\nElles soulagent vite, mais coûtent cher à long terme.",
+      "difficulte": 1,
+      "source": "Troubles anxieux dias 67, 95",
+      "refs": [
+        "LIF-C05-R26"
       ],
       "origine": "generee"
     }
