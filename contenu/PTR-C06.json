@@ -4,7 +4,7 @@
   "chapitre": "PTR-C06",
   "ordre": 6,
   "titre": "Trauma de l'enfant",
-  "mise_a_jour": "2026-12-27",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 36,
     "question": 32,
@@ -841,7 +841,7 @@
         "PTR-C06-N07",
         "PTR-C06-N27"
       ],
-      "pieges": "Intrafamilial : c'est un membre de la famille qui provoque le trauma."
+      "pieges": "Intrafamilial : ce sont un ou plusieurs membres de la famille qui provoquent le trauma."
     },
     {
       "id": "PTR-C06-N29",
@@ -1358,7 +1358,7 @@
       "type": "flash",
       "enonce": "Quelles sont les quatre formes de contamination du trauma dans la famille, selon Figley (1995) ?",
       "reponse": "① Simultané\n② Vicariant\n③ Intrafamilial\n④ Chiasmal ou secondaire",
-      "explication": "Simultané : tous en même temps.\nIntrafamilial : un membre provoque le trauma d'un autre.",
+      "explication": "Simultané : tous en même temps.\nIntrafamilial : un ou plusieurs membres provoquent le trauma d'un autre.",
       "difficulte": 3,
       "source": "Enfant dia 58",
       "origine": "generee"
@@ -1375,7 +1375,7 @@
         "Chiasmale ou secondaire"
       ],
       "bonne": 2,
-      "explication": "Un membre de la famille provoque le traumatisme chez les autres : c'est l'intrafamilial.\nSimultané voudrait dire que toute la famille subit le même événement.",
+      "explication": "Un ou plusieurs membres de la famille provoquent le traumatisme chez les autres : c'est l'intrafamilial.\nSimultané voudrait dire que toute la famille subit le même événement.",
       "difficulte": 2,
       "source": "Enfant dia 58",
       "origine": "generee"

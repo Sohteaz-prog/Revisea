@@ -4,7 +4,7 @@
   "chapitre": "PTR-C04",
   "ordre": 4,
   "titre": "Types d'événements traumatiques",
-  "mise_a_jour": "2026-12-27",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 29,
     "question": 29,
@@ -1159,12 +1159,10 @@
         "Des troubles de l'identité",
         "Un dérèglement des affects",
         "Une origine psychanalytique",
-        "Un traitement similaire",
-        "Aucune de ces réponses n'est correcte"
+        "Un traitement similaire"
       ],
       "bonne": 4,
-      "fin_fixe": 1,
-      "explication": "Leur origine diffère : l'état limite est né de la psychanalyse, le DESNOS d'une perspective sociale et militante.\nTraumatisation précoce, dissociation et troubles de l'identité leur sont communs.",
+      "explication": "Leur origine diffère : l'état limite est né de la psychanalyse, le DESNOS d'une perspective sociale et militante.\nTraumatisation précoce, dérèglement des affects, troubles de l'identité, états dissociatifs et traitement similaire leur sont communs.",
       "difficulte": 3,
       "source": "Types d'événements dias 76, 78",
       "origine": "generee"
