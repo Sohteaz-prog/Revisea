@@ -4,11 +4,11 @@
  "chapitre": "TRV-C06",
  "ordre": 6,
  "titre": "Aspects culturels",
- "mise_a_jour": "2026-12-22",
+ "mise_a_jour": "2026-12-27",
  "dernier_id": {
-  "notion": 40,
+  "notion": 42,
   "question": 35,
-  "reference": 36
+  "reference": 37
  },
  "cours": [
   {
@@ -64,7 +64,7 @@
   },
   {
    "titre": "5. Hofstede : l'individualisme et le collectivisme",
-   "texte": "Dans les années 1970, **Hofstede** étudie les valeurs liées au travail chez IBM. Il en tire **quatre dimensions** (questionnaire VSM 80) :\n\n| Dimension | Exemple de question |\n|---|---|\n| **Distance hiérarchique** | Les employés ont-ils souvent peur de dire à leur chef qu'ils ne sont pas d'accord ? |\n| **Contrôle de l'incertitude** | Faut-il respecter les règles de l'entreprise même quand on pense que les enfreindre serait mieux ? |\n| **Individualisme** | Est-il important d'avoir un travail qui laisse du temps pour soi et sa famille, et de la liberté ? |\n| **Féminité / masculinité** | Est-il plus important de bien s'entendre et de coopérer, ou de gagner beaucoup et d'être reconnu ? |\n\nDeux dimensions s'y ajoutent plus tard : l'**orientation à long terme** et l'**indulgence** (dia 47).\n\n#### La dimension la plus utilisée\n\n| | Individualisme | Collectivisme |\n|---|---|---|\n| **C'est** | se sentir **indépendant** ; les choix et décisions **personnels** sont attendus | se sentir **interdépendant** ; « **connaître sa place** » dans la vie, fixée socialement |\n| **Ce n'est pas** | de l'égoïsme | de la proximité affective |\n\n**Sur la carte du monde** : les pays les plus individualistes sont en Amérique du Nord, en Europe de l'Ouest et du Nord, en Australie et en Nouvelle-Zélande. La Chine et beaucoup de pays d'Afrique sont plus collectivistes. Pour une bonne partie de l'Afrique, on n'a pas de données.",
+   "texte": "Dans les années 1970, **Hofstede** étudie les valeurs liées au travail chez IBM. Il en tire **quatre dimensions** (questionnaire VSM 80) :\n\n| Dimension | Exemple de question |\n|---|---|\n| **Distance hiérarchique** | Les employés ont-ils souvent peur de dire à leur chef qu'ils ne sont pas d'accord ? |\n| **Contrôle de l'incertitude** | Faut-il respecter les règles de l'entreprise même quand on pense que les enfreindre serait mieux ? |\n| **Individualisme** | Est-il important d'avoir un travail qui laisse du temps pour soi et sa famille, et de la liberté ? |\n| **Féminité / masculinité** | Est-il plus important de bien s'entendre et de coopérer, ou de gagner beaucoup et d'être reconnu ? |\n\nDeux dimensions s'y ajoutent plus tard : l'**orientation à long terme** et l'**indulgence** (dia 47).\n\n#### La dimension la plus utilisée\n\n| Individualisme | Collectivisme |\n|---|---|\n| **C'est** se sentir **indépendant** ; les choix et décisions **personnels** sont attendus | **C'est** se sentir **interdépendant** ; « **connaître sa place** » dans la vie, fixée socialement |\n| **Ce n'est pas** de l'égoïsme | **Ce n'est pas** de la proximité affective |\n\n**Sur la carte du monde** : les pays les plus individualistes sont en Amérique du Nord, en Europe de l'Ouest et du Nord, en Australie et en Nouvelle-Zélande. La Chine et beaucoup de pays d'Afrique sont plus collectivistes. Pour une bonne partie de l'Afrique, on n'a pas de données.",
    "notions": [
     "TRV-C06-N05",
     "TRV-C06-N06"
@@ -92,7 +92,7 @@
   },
   {
    "titre": "7. Vertical ou horizontal",
-   "texte": "Triandis et Gelfand (1998) croisent l'individualisme et le collectivisme avec le rapport à la **hiérarchie** :\n\n| | Exemple de question | Exemples donnés en podcast |\n|---|---|---|\n| **Individualisme vertical** (compétition, statut) | « Il est important que je fasse mon travail **mieux que les autres** » | États-Unis, France |\n| **Individualisme horizontal** (autonomie, égalité) | « Je **compte sur moi-même** la plupart du temps, rarement sur les autres » | Australie, Norvège |\n| **Collectivisme vertical** (devoir, autorité) | « Il est important de **respecter les décisions** de mes groupes » | Inde, Chine |\n| **Collectivisme horizontal** (coopération, égalité) | « Je me sens bien quand je **coopère** avec les autres » | Rare : tribus d'Amazonie, kibboutz, kolkhozes |\n\nLa Belgique est toujours classée comme individualiste, mais elle passe du vertical à l'horizontal selon les études.",
+   "texte": "Triandis et Gelfand (1998) croisent l'individualisme et le collectivisme avec le rapport à la **hiérarchie** :\n\n| Type | Exemple de question et pays |\n|---|---|\n| **Individualisme vertical** (compétition, statut) | « Il est important que je fasse mon travail **mieux que les autres** ». États-Unis, France |\n| **Individualisme horizontal** (autonomie, égalité) | « Je **compte sur moi-même** la plupart du temps, rarement sur les autres ». Australie, Norvège |\n| **Collectivisme vertical** (devoir, autorité) | « Il est important de **respecter les décisions** de mes groupes ». Inde, Chine |\n| **Collectivisme horizontal** (coopération, égalité) | « Je me sens bien quand je **coopère** avec les autres ». Rare : tribus d'Amazonie, kibboutz, kolkhozes |\n\nLes pays sont les exemples donnés dans le podcast.\n\nLa Belgique est toujours classée comme individualiste, mais elle passe du vertical à l'horizontal selon les études.",
    "notions": [
     "TRV-C06-N09"
    ],
@@ -106,7 +106,7 @@
   },
   {
    "titre": "8. La carte culturelle d'Inglehart et Welzel",
-   "texte": "Inglehart, politologue, classe les pays sur **deux axes** (Inglehart et Welzel, 2005) :\n\n| Axe | Un pôle | L'autre pôle |\n|---|---|---|\n| **1** | **Valeurs traditionnelles** : religion, liens parents-enfants, respect de l'autorité, famille traditionnelle, fierté nationale ; rejet du divorce, de l'avortement, de l'euthanasie et du suicide | **Valeurs séculières-rationnelles** : l'inverse ; moins de religion et d'autorité, ces pratiques sont relativement acceptées |\n| **2** | **Valeurs de survie** : sécurité économique et physique, ethnocentrisme, peu de confiance et de tolérance | **Valeurs d'expression de soi** : environnement, tolérance envers les étrangers et les personnes homosexuelles, égalité des genres, participation aux décisions |\n\nL'apport intéressant ici est l'axe de la **survie** : dans une partie du monde, la vie quotidienne est réellement en danger.\n\n**Sur la carte de 2022** :\n- **Europe protestante** (Suède, Norvège, Danemark) : séculière et tournée vers l'expression de soi.\n- **Pays africains et islamiques** (Yémen, Jordanie, Libye, Ghana) : traditionnels et tournés vers la survie.\n- La **Belgique** est du côté de l'expression de soi ; le **Maroc**, premier pays d'origine des immigrés non européens, est de l'autre côté.\n\n#### Hofstede et Inglehart réunis\n\nBeugelsdijk et Welzel (2018) combinent les deux modèles. Leur première dimension reste **collectivisme-individualisme**. Du côté collectiviste : foi religieuse, obéissance, sécurité, tradition, respect. Du côté individualiste : religion peu importante, sens des responsabilités, réussite, égalité entre femmes et hommes.",
+   "texte": "Inglehart, politologue, classe les pays sur **deux axes** (Inglehart et Welzel, 2005) :\n\n| Un pôle | L'autre pôle |\n|---|---|\n| **Axe 1. Valeurs traditionnelles** : religion, liens parents-enfants, respect de l'autorité, famille traditionnelle, fierté nationale ; rejet du divorce, de l'avortement, de l'euthanasie et du suicide | **Valeurs séculières-rationnelles** : l'inverse ; moins de religion et d'autorité, ces pratiques sont relativement acceptées |\n| **Axe 2. Valeurs de survie** : sécurité économique et physique, ethnocentrisme, peu de confiance et de tolérance | **Valeurs d'expression de soi** : environnement, tolérance envers les étrangers et les personnes homosexuelles, égalité des genres, participation aux décisions |\n\nL'apport intéressant ici est l'axe de la **survie** : dans une partie du monde, la vie quotidienne est réellement en danger.\n\n![Carte culturelle du monde d'Inglehart et Welzel, simplifiée : zones et positions approximatives. Redessiné d'après les dias 10 à 12 du podcast.](images/TRV-S34.svg)\n\n**Sur la carte de 2022** :\n- **Europe protestante** (Suède, Norvège, Danemark) : séculière et tournée vers l'expression de soi.\n- **Pays africains et islamiques** (Yémen, Jordanie, Libye, Ghana) : traditionnels et tournés vers la survie.\n- La **Belgique** est du côté de l'expression de soi ; le **Maroc**, premier pays d'origine des immigrés non européens, est de l'autre côté.\n\n#### Hofstede et Inglehart réunis\n\nBeugelsdijk et Welzel (2018) combinent les deux modèles. Leur première dimension reste **collectivisme-individualisme**. Du côté collectiviste : foi religieuse, obéissance, sécurité, tradition, respect. Du côté individualiste : religion peu importante, sens des responsabilités, réussite, égalité entre femmes et hommes.",
    "notions": [
     "TRV-C06-N10"
    ],
@@ -121,7 +121,7 @@
   },
   {
    "titre": "9. Cultures de la dignité, de l'honneur et de la face",
-   "texte": "Cette partie est dans le podcast, mais **pas dans le PDF** (Smith et al., 2021 ; Uskul et Cross, 2019). La question est : **d'où vient la valeur d'une personne ?**\n\n| Culture | Valeur de la personne | Ce qui compte |\n|---|---|---|\n| **Dignité** : Nord des États-Unis, Europe du Nord et de l'Ouest | **Inhérente** : personne ne la donne ni ne la retire | Être fidèle à soi-même, sans se régler sur l'avis des autres |\n| **Face** (apparence) : Asie de l'Est, Thaïlande | **Donnée socialement**, selon sa place dans une hiérarchie **stable** | Humilité, harmonie du groupe, ne pas embarrasser les autres |\n| **Honneur** : Sud des États-Unis, Italie du Sud | **Donnée socialement**, facile à **perdre**, gagnée par la compétition ou l'agression ; hiérarchie instable | Défendre la réputation de sa famille ; être fort, mais aussi fiable et hospitalier |\n\nUne insulte n'a donc pas la même cible : la **personne** dans une culture de la dignité, sa **famille** dans une culture de l'honneur.\n\nUn pays n'entre pas toujours dans sa case : on attendait la Turquie du côté de l'honneur, elle a été classée du côté de la face.\n\n#### Quatre façons de distinguer les cultures (Kitayama et Salvador, 2024)\n\n1. **Individualisme** ou **collectivisme**.\n2. Orientation **indépendante** ou **interdépendante** du soi.\n3. **Normes strictes** ou **souples** : exigence des normes sociales, et punition de ceux qui les enfreignent.\n4. **Mobilité relationnelle** : on choisit et on quitte ses relations, ou elles sont fixées d'avance.\n\nElles se recoupent. Le cours garde l'individualisme-collectivisme comme fil conducteur.",
+   "texte": "Cette partie est dans le podcast, mais **pas dans le PDF** (Smith et al., 2021 ; Uskul et Cross, 2019). La question est : **d'où vient la valeur d'une personne ?**\n\n| Culture | Valeur de la personne, et ce qui compte |\n|---|---|\n| **Dignité** : Nord des États-Unis, Europe du Nord et de l'Ouest | **Inhérente** : personne ne la donne ni ne la retire. Compte : être fidèle à soi-même, sans se régler sur l'avis des autres |\n| **Face** (apparence, au sens de « garder la face ») : Asie de l'Est, Thaïlande | **Donnée socialement**, selon sa place dans une hiérarchie **stable**. Comptent : humilité, harmonie du groupe, ne pas embarrasser les autres |\n| **Honneur** : Sud des États-Unis, Italie du Sud | **Donnée socialement**, facile à **perdre**, gagnée par la compétition ou l'agression ; hiérarchie instable. Compte : défendre la réputation de sa famille ; être fort, mais aussi fiable et hospitalier |\n\nUne insulte n'a donc pas la même cible : la **personne** dans une culture de la dignité, sa **famille** dans une culture de l'honneur.\n\nUn pays n'entre pas toujours dans sa case : on attendait la Turquie du côté de l'honneur, elle a été classée du côté de la face.\n\n#### Quatre façons de distinguer les cultures (Kitayama et Salvador, 2024)\n\n1. **Individualisme** ou **collectivisme**.\n2. Orientation **indépendante** ou **interdépendante** du soi.\n3. **Normes strictes** ou **souples** : exigence des normes sociales, et punition de ceux qui les enfreignent.\n4. **Mobilité relationnelle** : on choisit et on quitte ses relations, ou elles sont fixées d'avance.\n\nElles se recoupent. Le cours garde l'individualisme-collectivisme comme fil conducteur.",
    "notions": [
     "TRV-C06-N11"
    ],
@@ -135,9 +135,10 @@
   },
   {
    "titre": "10. Soi indépendant et soi interdépendant",
-   "texte": "La culture va jusqu'à façonner **l'idée qu'on se fait de soi** (Markus et Kitayama, 1991).\n\n![Les deux vues du soi, d'après Markus et Kitayama, 1991 (dia 16)](images/TRV-C06-F02.svg)\n\n**Lecture du schéma** : dans le soi **indépendant**, la frontière est fermée et ce qui définit la personne est **en elle**. Dans le soi **interdépendant**, la frontière est ouverte et ce qui la définit est **dans ses liens** avec ses proches.\n\n| | Indépendant | Interdépendant |\n|---|---|---|\n| **Définition** | séparé du contexte social | relié au contexte social |\n| **Structure** | délimitée, unitaire, **stable** | **flexible**, variable |\n| **Traits importants** | internes, privés (capacités, pensées, sentiments) | externes, publics (statuts, rôles, relations) |\n| **Tâches** | être unique, s'exprimer, poursuivre ses buts, être **direct** | appartenir, trouver sa place, aider les buts des autres, être **indirect** (« lire dans l'esprit de l'autre ») |\n| **Rôle des autres** | se comparer à eux, s'évaluer | la relation **définit** le soi |\n| **Base de l'estime de soi** | s'exprimer, valider ses qualités | s'ajuster, se retenir, garder l'**harmonie** |\n\n**Point d'attention** : l'**estime de soi** est peut-être surtout un phénomène occidental. Ailleurs, on parlerait plutôt de la satisfaction d'avoir rempli la tâche que la culture attend.\n\nEn neuro-imagerie, penser à soi et penser à sa mère activent des structures différentes chez les individualistes, et en partie les mêmes chez les collectivistes (podcast).\n\n#### Sept domaines, plutôt que deux blocs\n\nVignoles et al. (2016) dépassent l'opposition « Est-Ouest ». Une même culture peut être indépendante dans un domaine et interdépendante dans un autre.\n\n| Domaine | Indépendant | Interdépendant |\n|---|---|---|\n| Se définir | différence | similitude |\n| Se vivre | soi fermé sur lui-même | lien aux autres |\n| Décider | se diriger soi-même | être réceptif à l'influence |\n| Prendre soin de soi | compter sur soi | dépendre des autres |\n| Changer de contexte | constance | variabilité |\n| Parler | expression de soi | harmonie |\n| Gérer un conflit d'intérêts | intérêt personnel | engagement envers les autres |\n\nIl n'y a donc **pas un seul** individualisme ni un seul collectivisme. Un collectivisme peut éviter le conflit (Asie de l'Est), un autre peut s'affirmer pour protéger son groupe.",
+   "texte": "La culture va jusqu'à façonner **l'idée qu'on se fait de soi** (Markus et Kitayama, 1991).\n\n![Les deux vues du soi, d'après Markus et Kitayama, 1991 (dia 16)](images/TRV-C06-F02.svg)\n\n**Lecture du schéma** : dans le soi **indépendant**, la frontière est fermée et ce qui définit la personne est **en elle**. Dans le soi **interdépendant**, la frontière est ouverte et ce qui la définit est **dans ses liens** avec ses proches.\n\n| Indépendant | Interdépendant |\n|---|---|\n| **Définition** : séparé du contexte social | **Définition** : relié au contexte social |\n| **Structure** : délimitée, unitaire, **stable** | **Structure** : **flexible**, variable |\n| **Traits importants** : internes, privés (capacités, pensées, sentiments) | **Traits importants** : externes, publics (statuts, rôles, relations) |\n| **Tâches** : être unique, s'exprimer, poursuivre ses buts, être **direct** | **Tâches** : appartenir, trouver sa place, aider les buts des autres, être **indirect** (« lire dans l'esprit de l'autre ») |\n| **Rôle des autres** : se comparer à eux, s'évaluer | **Rôle des autres** : la relation **définit** le soi |\n| **Base de l'estime de soi** : s'exprimer, valider ses qualités | **Base de l'estime de soi** : s'ajuster, se retenir, garder l'**harmonie** |\n\n« Flexible » qualifie le soi lui-même : il varie selon le contexte et les personnes présentes.\n\n**Point d'attention** : l'**estime de soi** est peut-être surtout un phénomène occidental. Ailleurs, on parlerait plutôt de la satisfaction d'avoir rempli la tâche que la culture attend.\n\nEn neuro-imagerie, penser à soi et penser à sa mère activent des structures différentes chez les individualistes, et en partie les mêmes chez les collectivistes (podcast).\n\n#### Sept domaines, plutôt que deux blocs\n\nVignoles et al. (2016) dépassent l'opposition « Est-Ouest ». Une même culture peut être indépendante dans un domaine et interdépendante dans un autre.\n\n| Indépendant | Interdépendant |\n|---|---|\n| **Se définir** : différence | similitude |\n| **Se vivre** : soi fermé sur lui-même | lien aux autres |\n| **Décider** : se diriger soi-même | être réceptif à l'influence |\n| **Prendre soin de soi** : compter sur soi | dépendre des autres |\n| **Changer de contexte** : constance | variabilité |\n| **Parler** : expression de soi | harmonie |\n| **Conflit d'intérêts** : intérêt personnel | engagement envers les autres |\n\nIl n'y a donc **pas un seul** individualisme ni un seul collectivisme. Un collectivisme peut éviter le conflit (Asie de l'Est), un autre peut s'affirmer pour protéger son groupe.\n\n#### Récapitulatif : qui propose quoi ?\n\n| Auteurs | Ce qu'ils distinguent |\n|---|---|\n| **Hofstede** (années 1970) | Distance hiérarchique, contrôle de l'incertitude, individualisme, féminité / masculinité ; puis orientation à long terme, indulgence (section 5) |\n| **Triandis et Gelfand** (1998) | Individualisme et collectivisme, **verticaux** ou **horizontaux** (section 7) |\n| **Inglehart et Welzel** (2005) | Traditionnel ou séculier-rationnel ; **survie** ou **expression de soi** (section 8) |\n| **Beugelsdijk et Welzel** (2018) | Hofstede et Inglehart **réunis** (section 8) |\n| **Smith et al.** (2021) ; Uskul et Cross (2019) | **Dignité, face, honneur** (section 9) |\n| **Kitayama et Salvador** (2024) | Individualisme, soi, normes strictes ou souples, mobilité relationnelle (section 9) |\n| **Markus et Kitayama** (1991) | Soi **indépendant** ou **interdépendant** (section 10) |\n| **Vignoles et al.** (2016) | **Sept domaines** du soi (section 10) |\n\n*Ce tableau rassemble les sections 5 à 10 ; il n'est pas dans les dias.*",
    "notions": [
-    "TRV-C06-N12"
+    "TRV-C06-N12",
+    "TRV-C06-N41"
    ],
    "sources": [
     "Podcast culture dias 16-18",
@@ -150,7 +151,7 @@
   },
   {
    "titre": "11. Ce que la culture change dans l'esprit",
-   "texte": "Exemples du podcast, dont les dias ne sont pas dans le PDF (sauf Asch, dia 56) :\n\n| Domaine | Individualistes | Collectivistes |\n|---|---|---|\n| **Attention** | l'objet central | le contexte |\n| **Catégories** (vache, poule, herbe) | vache + poule (même catégorie) | vache + herbe (la relation : elle la mange) |\n| **Émotions** | dans les langues indo-européennes, « heureux » est proche de « joie » | dans une famille de langues d'Asie du Sud-Est, il est proche de « fierté » |\n| **Motivation** (Kitayama et al., 1997) | un **succès** (19/20) rend très heureux, un échec touche peu | un **échec** (2/20) rend très triste, un succès touche peu |\n| **Conformité** (Bond et Smith, 1996) | effet Asch déjà net | effet **plus fort**, jusqu'à près de trois fois |\n\n**Ce qu'il faut en retenir** : le **même événement** n'a pas le même impact selon la culture. C'est important pour la suite, puisque la dépression touche aux émotions négatives et à l'échec.\n\n*Dans l'expérience d'Asch, on compare la longueur de lignes, pendant que des complices donnent exprès une mauvaise réponse. Se conformer, c'est les suivre.*\n\n> **Complément (Bond et Smith, 1996, résumé)** : méta-analyse de 133 études dans 17 pays. La conformité est plus forte dans les pays collectivistes.",
+   "texte": "Exemples du podcast, dont les dias ne sont pas dans le PDF (sauf Asch, dia 56) :\n\n| Individualistes | Collectivistes |\n|---|---|\n| **Attention** : l'objet central | le contexte |\n| **Catégories** (vache, poule, herbe) : vache + poule (même catégorie) | vache + herbe (la relation : elle la mange) |\n| **Émotions** : dans les langues indo-européennes, « heureux » est proche de « joie » | dans une famille de langues d'Asie du Sud-Est, il est proche de « fierté » |\n| **Motivation** (Kitayama et al., 1997) : un **succès** (19/20) rend très heureux, un échec touche peu | un **échec** (2/20) rend très triste, un succès touche peu |\n| **Conformité** (Bond et Smith, 1996) : effet Asch déjà net | effet **plus fort**, jusqu'à près de trois fois |\n\n**Ce qu'il faut en retenir** : le **même événement** n'a pas le même impact selon la culture. C'est important pour la suite, puisque la dépression touche aux émotions négatives et à l'échec.\n\n*Dans l'expérience d'Asch, on compare la longueur de lignes, pendant que des complices donnent exprès une mauvaise réponse. Se conformer, c'est les suivre.*\n\n> **Complément (Bond et Smith, 1996, résumé)** : méta-analyse de 133 études dans 17 pays. La conformité est plus forte dans les pays collectivistes.",
    "notions": [
     "TRV-C06-N13",
     "TRV-C06-N14"
@@ -176,7 +177,7 @@
   },
   {
    "titre": "13. D'où viennent ces différences ?",
-   "texte": "De l'**environnement**, à **trois échelles de temps** :\n\n| Échelle | Exemples |\n|---|---|\n| **Historique** (très long terme) | climat, eau fraîche, parasites |\n| **Moyen terme** | religion, parenté, économie |\n| **Immédiat** | éducation, COVID-19 |\n\n#### À long terme\n\n| Facteur | Résultat |\n|---|---|\n| **Latitude** (podcast) | plus on s'éloigne de l'équateur, plus les cultures sont individualistes |\n| **Eau fraîche** (*cool water*) : accès facile à l'eau, dans un climat frais | plus il y en a, plus la culture est **individualiste**. C'est le facteur le plus lourd du modèle de Beugelsdijk et Welzel (2018) : bêta = 0,51 |\n| **Stress parasitaire** (Fincher et al., 2008) | plus il y a eu d'agents pathogènes, plus la culture est **collectiviste** (r = −0,69 avec l'individualisme, 68 pays) |\n\n**Pourquoi les parasites ?** Se conformer et rester avec son groupe limite la transmission des maladies.\n\n#### À moyen terme\n\n| Facteur | Résultat |\n|---|---|\n| **Église d'Occident** (Schulz et al., 2019) | plus l'exposition a été longue, plus la population est **individualiste** (0,61). Pas de lien net pour l'Église d'Orient (0,26, non significatif) |\n| **Intensité de la parenté** (*kinship*) | plus elle est forte, moins il y a d'individualisme (−0,28) |\n| **Mariages entre cousins** | plus ils sont fréquents, moins il y a d'individualisme (−0,47) |\n| **Développement économique** | la richesse va avec l'expression de soi et les valeurs séculières |\n\n**Le lien entre Église et parenté** : l'Église d'Occident a diffusé un programme du mariage et de la famille (*Marriage and Family Program*). Il a remplacé les grands réseaux de parenté par cinq traits qui nous semblent « normaux » :\n1. filiation par les **deux** parents ;\n2. peu ou pas de mariages entre cousins ;\n3. monogamie ;\n4. famille **nucléaire** ;\n5. nouveau logement pour le nouveau couple.\n\nCes traits sont pourtant **minoritaires** dans les 1 200 sociétés décrites avant l'industrialisation : 28 % pour la filiation par les deux parents, 25 % pour l'absence de mariage entre cousins (chiffres donnés oralement).\n\n#### À court terme : l'éducation\n\nQuestion « **Qui suis-je ?** » (Ma et Schoeneman, 1997 ; valeurs lues sur le graphique) :\n\n| Groupe | Rôles et relations | Qualités et aspirations personnelles |\n|---|---|---|\n| Étudiants américains | environ 12 % | environ 64 % |\n| **Étudiants de Nairobi** | environ 17 % | environ 56 % |\n| Travailleurs de Nairobi | environ 58 % | environ 19 % |\n| Massaïs | environ 80 % | environ 10 % |\n| Samburus | environ 84 % | environ 2 % |\n\n**Ce qu'il faut en retenir** : au Kenya, les étudiants se décrivent comme les étudiants américains, pas comme les travailleurs de la même ville. L'**éducation transforme** la culture.\n\n#### À court terme : le COVID-19\n\nEn Corée, 9 322 personnes ont été suivies pendant 14 semaines. Après les premiers cas, le **collectivisme a augmenté** ; l'individualisme n'a pas bougé (Na et al., 2021). C'est ce que prédit la théorie du stress parasitaire.\n\n**Prudence** : ce sont surtout des **corrélations** entre pays. Elles ne prouvent pas la cause.",
+   "texte": "De l'**environnement**, à **trois échelles de temps** :\n\n| Échelle | Exemples |\n|---|---|\n| **Historique** (très long terme) | climat, eau fraîche, parasites |\n| **Moyen terme** | religion, parenté, économie |\n| **Immédiat** | éducation, COVID-19 |\n\n#### À long terme\n\n| Facteur | Résultat |\n|---|---|\n| **Latitude** (podcast) | plus on s'éloigne de l'équateur, plus les cultures sont individualistes |\n| **Eau fraîche** (*cool water*) : accès facile à l'eau, dans un climat frais | plus il y en a, plus la culture est **individualiste**. C'est le facteur le plus lourd du modèle de Beugelsdijk et Welzel (2018) : bêta = 0,51 |\n| **Stress parasitaire** (Fincher et al., 2008) | plus il y a eu d'agents pathogènes, plus la culture est **collectiviste** (r = −0,69 avec l'individualisme, 68 pays) |\n\n**Pourquoi les parasites ?** Se conformer et rester avec son groupe limite la transmission des maladies.\n\n#### À moyen terme\n\n| Facteur | Résultat |\n|---|---|\n| **Église d'Occident** (Schulz et al., 2019) | plus l'exposition a été longue, plus la population est **individualiste** (0,61). Pas de lien net pour l'Église d'Orient (0,26, non significatif) |\n| **Intensité de la parenté** (*kinship*) | plus elle est forte, moins il y a d'individualisme (−0,28) |\n| **Mariages entre cousins** | plus ils sont fréquents, moins il y a d'individualisme (−0,47) |\n| **Développement économique** | la richesse va avec l'expression de soi et les valeurs séculières |\n\n**Le lien entre Église et parenté** : l'Église d'Occident a diffusé un programme du mariage et de la famille (*Marriage and Family Program*). Il a remplacé les grands réseaux de parenté par cinq traits qui nous semblent « normaux » :\n1. filiation par les **deux** parents ;\n2. peu ou pas de mariages entre cousins ;\n3. monogamie ;\n4. famille **nucléaire** ;\n5. nouveau logement pour le nouveau couple.\n\nCes traits sont pourtant **minoritaires** dans les 1 200 sociétés décrites avant l'industrialisation : 28 % pour la filiation par les deux parents, 25 % pour l'absence de mariage entre cousins (chiffres donnés oralement).\n\n#### À court terme : l'éducation\n\nQuestion « **Qui suis-je ?** » (Ma et Schoeneman, 1997 ; valeurs lues sur le graphique) :\n\n| Groupe | Rôles et relations | Qualités et aspirations personnelles |\n|---|---|---|\n| Étudiants américains | environ 12 % | environ 64 % |\n| **Étudiants de Nairobi** | environ 17 % | environ 56 % |\n| Travailleurs de Nairobi | environ 58 % | environ 19 % |\n| Massaïs | environ 80 % | environ 10 % |\n| Samburus | environ 84 % | environ 2 % |\n\n**Ce qu'il faut en retenir** : au Kenya, les étudiants se décrivent comme les étudiants américains, pas comme les travailleurs de la même ville. L'**éducation transforme** la culture.\n\n#### À court terme : le COVID-19\n\nEn Corée, 9 322 personnes ont été suivies pendant 14 semaines. Après les premiers cas, le **collectivisme a augmenté** ; l'individualisme n'a pas bougé (Na et al., 2021). C'est ce que prédit la théorie du stress parasitaire.\n\n**Prudence** : ce sont surtout des **corrélations** entre pays. Elles ne prouvent pas la cause.\n\n#### En résumé : les sociétés non-WEIRD\n\n1. Peu d'eau fraîche.\n2. Beaucoup de parasites et d'agents pathogènes, donc un environnement menaçant.\n3. Peu d'exposition à l'Église d'Occident.\n4. Une parenté intense et des mariages entre cousins.\n5. Peu d'éducation scolaire (alphabétisation).\n6. Un État de droit faible et des autorités peu efficaces.",
    "notions": [
     "TRV-C06-N16",
     "TRV-C06-N17",
@@ -197,7 +198,7 @@
   },
   {
    "titre": "14. Allons-nous tous nous ressembler ?",
-   "texte": "**Non, d'après les données** : les différences entre cultures **ne se réduisent pas**.\n\n- Au 20e siècle, l'individualisme a nettement augmenté dans les démocraties riches et presque pas dans les pays à faible revenu. L'**écart grandit** (Beugelsdijk et Welzel, 2018).\n- Il n'y a donc pas de mondialisation des **valeurs**.\n\n> **Complément (Beugelsdijk et Welzel, 2018)** : la hausse de l'individualisme est bien plus rapide dans les démocraties riches. Le **classement** des pays, lui, reste assez stable. Que « l'écart grandit » est la lecture du prof : les auteurs ne l'écrivent pas en ces termes.\n\n#### Les valeurs émancipatrices (Welzel, 2013)\n\n| Valeur | Contenu |\n|---|---|\n| **Autonomie** | l'indépendance et l'imagination plutôt que l'obéissance, comme qualités des enfants |\n| **Égalité** | des chances égales entre les genres |\n| **Choix** | liberté sexuelle, acceptation de l'homosexualité, de l'avortement, du divorce |\n| **Voix** | liberté d'expression, vote populaire |\n\nElles sont proches des valeurs de l'**article 2 du traité sur l'Union européenne** : dignité, liberté, démocratie, égalité, État de droit, droits humains… Elles sont plus fortes dans l'Union européenne que dans l'Union économique eurasienne.\n\n#### Les conditions de vie restent très différentes\n\n| Indicateur | Afrique subsaharienne | Europe (et Amérique du Nord) |\n|---|---|---|\n| Ménages avec famille élargie | 32 % | 10 % |\n| Personnes vivant seules (part des ménages) | 13 % | 27 % |\n| Part des décès de femmes en âge de procréer dus à la maternité (2017) | 18,2 % | 0,6 % |\n\nS'y ajoutent, dans certaines régions, des mariages et des naissances avant 15 ans, et une mortalité infantile élevée : 80 pour 1 000 en Sierra Leone en 2020. Les valeurs de survie y ont tout leur sens.",
+   "texte": "**Non, d'après les données** : les différences entre cultures **ne se réduisent pas**.\n\n- Au 20e siècle, l'individualisme a nettement augmenté dans les démocraties riches et presque pas dans les pays à faible revenu. L'**écart grandit** (Beugelsdijk et Welzel, 2018).\n- Il n'y a donc pas de mondialisation des **valeurs**.\n\n> **Complément (Beugelsdijk et Welzel, 2018)** : la hausse de l'individualisme est bien plus rapide dans les démocraties riches. Le **classement** des pays, lui, reste assez stable. Que « l'écart grandit » est la lecture du prof : les auteurs ne l'écrivent pas en ces termes.\n\n#### Les valeurs émancipatrices (Welzel, 2013)\n\n| Valeur | Contenu |\n|---|---|\n| **Autonomie** | l'indépendance et l'imagination plutôt que l'obéissance, comme qualités des enfants |\n| **Égalité** | des chances égales entre les genres |\n| **Choix** | liberté sexuelle, acceptation de l'homosexualité, de l'avortement, du divorce |\n| **Voix** | liberté d'expression, vote populaire |\n\nElles sont proches des valeurs de l'**article 2 du traité sur l'Union européenne** : dignité, liberté, démocratie, égalité, État de droit, droits humains… Elles sont plus fortes dans l'Union européenne que dans l'Union économique eurasienne.\n\n#### Les conditions de vie restent très différentes\n\n| Indicateur | Chiffres |\n|---|---|\n| Ménages avec famille élargie | Afrique subsaharienne **32 %** ; Europe (et Amérique du Nord) **10 %** |\n| Personnes vivant seules (part des ménages) | Afrique subsaharienne **13 %** ; Europe (et Amérique du Nord) **27 %** |\n| Part des décès de femmes en âge de procréer dus à la maternité (2017) | Afrique subsaharienne **18,2 %** ; Europe (et Amérique du Nord) **0,6 %** |\n\nS'y ajoutent, dans certaines régions, des mariages et des naissances avant 15 ans, et une mortalité infantile élevée : 80 pour 1 000 en Sierra Leone en 2020. Les valeurs de survie y ont tout leur sens.",
    "notions": [
     "TRV-C06-N20",
     "TRV-C06-N21"
@@ -239,7 +240,7 @@
   },
   {
    "titre": "17. Les fausses pistes : solitude et soutien social",
-   "texte": "L'explication qui vient à l'esprit : les collectivistes vivent entourés, donc ils sont protégés. Le prof la teste, et elle **ne tient pas**.\n\n| Hypothèse | Étude | Résultat |\n|---|---|---|\n| La solitude pèse moins (ou plus) selon la culture : **modérateur** | Beller et Wagner (2020), 40 797 personnes, 14 pays | La solitude est liée à la dépression, mais **pas** l'individualisme, ni l'interaction des deux |\n| Le collectivisme donne plus de soutien, et ce soutien protège : **médiateur** | Bartucz, Matu et David (2022), 5 310 personnes, Roumanie, COVID | Plus de collectivisme va avec moins de dépression, mais aussi avec **moins** de soutien social déclaré |\n\n*Modérateur : il change la force d'un lien. Médiateur : il explique par où passe le lien.*\n\n**Pourquoi moins de soutien déclaré ?** Dans une culture collectiviste, on ne dit pas ses problèmes : on ne veut pas inquiéter les autres, perdre la face ou abîmer la réputation de la famille. On garde pour soi, pour **préserver l'harmonie**.\n\n> **Complément (Beller et Wagner, 2020, résumé)** : pour la plupart des autres indicateurs de santé, la solitude fait **plus** de dégâts dans les pays collectivistes.\n\nD'où une autre hypothèse : dans ces sociétés, la dépression est peut-être **moins rapportée**, ou elle **s'exprime autrement**. Quatre pistes suivent : honte, somatisation, stigmatisation, suppression.",
+   "texte": "#### La solitude, un vrai facteur de risque\n\nLa solitude est liée aux **idées et aux conduites suicidaires**, directement et peut-être en passant par la **dépression** (McClelland et al., 2020). Sur la dia, un « ? » accompagne le lien entre solitude et dépression.\n\n![Solitude, dépression, idées et conduites suicidaires. Redessiné d'après la dia 61 du podcast.](images/TRV-S36.svg)\n\n#### Les collectivistes sont-ils protégés ?\n\nL'explication qui vient à l'esprit : les collectivistes vivent entourés, donc ils sont protégés. Le prof la teste, et elle **ne tient pas**.\n\n| Hypothèse et étude | Résultat |\n|---|---|\n| **Modérateur** : la solitude pèse moins (ou plus) selon la culture. Beller et Wagner (2020), 40 797 personnes, 14 pays | La solitude est liée à la dépression, mais **pas** l'individualisme, ni l'interaction des deux |\n| **Médiateur** : le collectivisme donne plus de soutien, et ce soutien protège. Bartucz, Matu et David (2022), 5 310 personnes, Roumanie, COVID | Plus de collectivisme va avec moins de dépression, mais aussi avec **moins** de soutien social déclaré |\n\n*Modérateur : il change la force d'un lien. Médiateur : il explique par où passe le lien.*\n\n**Pourquoi moins de soutien déclaré ?** Dans une culture collectiviste, on ne dit pas ses problèmes : on ne veut pas inquiéter les autres, perdre la face ou abîmer la réputation de la famille. On garde pour soi, pour **préserver l'harmonie**.\n\n> **Complément (Beller et Wagner, 2020, résumé)** : pour la plupart des autres indicateurs de santé, la solitude fait **plus** de dégâts dans les pays collectivistes.\n\nD'où une autre hypothèse : dans ces sociétés, la dépression est peut-être **moins rapportée**, ou elle **s'exprime autrement**. Quatre pistes suivent : honte, somatisation, stigmatisation, suppression.",
    "notions": [
     "TRV-C06-N25"
    ],
@@ -249,7 +250,8 @@
    ],
    "refs": [
     "TRV-C06-R19",
-    "TRV-C06-R20"
+    "TRV-C06-R20",
+    "TRV-C06-R37"
    ]
   },
   {
@@ -271,7 +273,7 @@
   },
   {
    "titre": "19. Piste 2 : la somatisation",
-   "texte": "**Somatiser** : exprimer sa détresse par des plaintes **corporelles** plutôt que par des émotions ou des pensées. Le cours parle de « plus de somatisation, moins de *cognitivisation* ».\n\nParker et al. (2001) comparent 50 patients australiens et 50 patients chinois de **Malaisie**, tous suivis pour une dépression majeure :\n\n| | Australie | Malaisie |\n|---|---|---|\n| Plaintes mises en avant par les **patients** | anxiété, humeur dépressive | problème de santé, insomnie |\n| Motif principal à l'arrivée au **service psychiatrique** | surtout l'humeur et les pensées | surtout le corps (insomnie, souffle court, vertiges, maux de tête…) |\n\n**Ce qu'il faut en retenir** : la dépression est la même au départ, mais une personne qui parle de son corps risque d'être soignée pour un problème physique et de ne **pas être repérée**.\n\n> **Complément (Parker et al., 2001, résumé)** : 60 % des patients chinois de Malaisie donnent un symptôme corporel comme motif principal, contre 13 % des Australiens.",
+   "texte": "**Somatiser** : exprimer sa détresse par des plaintes **corporelles** plutôt que par des émotions ou des pensées. Le cours parle de « plus de somatisation, moins de *cognitivisation* ».\n\nParker et al. (2001) comparent 50 patients australiens et 50 patients chinois de **Malaisie**, tous suivis pour une dépression majeure :\n\n| Australie | Malaisie |\n|---|---|\n| **Plaintes mises en avant par les patients** : anxiété, humeur dépressive | problème de santé, insomnie |\n| **Motif principal au service psychiatrique** : surtout l'humeur et les pensées | surtout le corps (insomnie, souffle court, vertiges, maux de tête…) |\n\n**Ce qu'il faut en retenir** : la dépression est la même au départ, mais une personne qui parle de son corps risque d'être soignée pour un problème physique et de ne **pas être repérée**.\n\n> **Complément (Parker et al., 2001, résumé)** : 60 % des patients chinois de Malaisie donnent un symptôme corporel comme motif principal, contre 13 % des Australiens.",
    "notions": [
     "TRV-C06-N28"
    ],
@@ -285,7 +287,7 @@
   },
   {
    "titre": "20. Piste 3 : la stigmatisation",
-   "texte": "Être stigmatisé, c'est porter une marque aux yeux des autres. Les troubles mentaux et la demande d'aide psychologique sont stigmatisés, dépression comprise.\n\n| Forme | Définition | Exemple |\n|---|---|---|\n| **Perçue** | ce que je crois que **le public pense** des personnes avec un trouble mental grave | « Les gens pensent que c'est de la faiblesse » |\n| **Vécue** | la **discrimination** que j'ai réellement subie | on m'a refusé un emploi |\n| **Anticipée** | je m'**attends** à être discriminé | je n'en parle pas, on me rejettera |\n| **Internalisée** (auto-stigmatisation) | je suis **d'accord** avec le stigmate et je me l'**applique** | « Je suis faible, je suis un malade » |\n\nL'**auto-stigmatisation** remplace peu à peu l'identité sociale (fils, amie, employé, partenaire) par une **« identité de malade »**, dévalorisée. C'est la forme la plus importante ici.\n\n#### Comment la mesurer ?\n\n- **Stigmate internalisé** (Boyd Ritsher et al., 2003) : se sentir étranger au monde (aliénation), adhérer aux stéréotypes, se retirer socialement.\n- **Stigmate envers la dépression** (Yang et al., 2020, Chine) : « ils pourraient s'en sortir s'ils le voulaient », « c'est un signe de faiblesse », « je ne le dirais à personne ».\n\n#### Ses effets\n\nDans la psychose, plus l'auto-stigmatisation est forte, **moins** il y a de fonctionnement, de qualité de vie, d'estime de soi, de rétablissement et de suivi du traitement, et **plus** il y a d'hospitalisations (Eliasson et al., 2021).\n\n#### Le rôle de la culture\n\n- Pour la dépression majeure, l'auto-stigmatisation est plus faible en **Europe** qu'en **Asie du Sud et du Sud-Est** (Dubreucq et al., 2021). Le collectivisme n'y est pas mesuré directement.\n- Yu et al. (2021) testent le modèle complet dans une méta-analyse :\n\n![Du stigmate vécu et perçu à l'auto-stigmatisation, puis au bien-être (Yu et al., 2021, dia 76)](images/TRV-C06-F03.svg)\n\n**Lecture du modèle** :\n1. Les stigmates **vécu** et **perçu** vont ensemble (0,34).\n2. Tous deux nourrissent l'**auto-stigmatisation**, surtout le stigmate vécu (0,55 contre 0,12).\n3. L'auto-stigmatisation dégrade le **bien-être et le rétablissement** (personnel, clinique, fonctionnel). Les stigmates vécu et perçu ont aussi un effet direct.\n4. **Plus la culture est collectiviste, plus le passage vers l'auto-stigmatisation est fort** (étape 2).\n\n> **Complément (Dubreucq et al., 2021, résumé)** : tous troubles mentaux graves réunis, environ 31 % des patients ont une forte auto-stigmatisation. Les taux les plus hauts sont en Asie du Sud-Est et au Moyen-Orient (environ 39 %).\n\n> **Complément (Yu et al., 2021, résumé)** : 108 échantillons, 22 cultures. L'auto-stigmatisation est un médiateur significatif, et l'effet du collectivisme est réel mais petit (0,06 et 0,11).",
+   "texte": "Être stigmatisé, c'est porter une marque aux yeux des autres. Les troubles mentaux et la demande d'aide psychologique sont stigmatisés, dépression comprise.\n\n| Forme | Définition et exemple |\n|---|---|\n| **Perçue** | Ce que je crois que **le public pense** des personnes avec un trouble mental grave. *« Les gens pensent que c'est de la faiblesse »* |\n| **Vécue** | La **discrimination** que j'ai réellement subie. *On m'a refusé un emploi* |\n| **Anticipée** | Je m'**attends** à être discriminé. *Je n'en parle pas, on me rejettera* |\n| **Internalisée** (auto-stigmatisation) | Je suis **d'accord** avec le stigmate et je me l'**applique**. *« Je suis faible, je suis un malade »* |\n\nL'**auto-stigmatisation** remplace peu à peu l'identité sociale (fils, amie, employé, partenaire) par une **« identité de malade »**, dévalorisée. C'est la forme la plus importante ici.\n\n#### Comment la mesurer ?\n\n- **Stigmate internalisé** (Boyd Ritsher et al., 2003) : se sentir étranger au monde (aliénation), adhérer aux stéréotypes, se retirer socialement.\n- **Stigmate envers la dépression** (Yang et al., 2020, Chine) : « ils pourraient s'en sortir s'ils le voulaient », « c'est un signe de faiblesse », « je ne le dirais à personne ».\n\n#### Ses effets\n\nDans la psychose, plus l'auto-stigmatisation est forte, **moins** il y a de fonctionnement, de qualité de vie, d'estime de soi, de rétablissement et de suivi du traitement, et **plus** il y a d'hospitalisations (Eliasson et al., 2021).\n\n#### Le rôle de la culture\n\n- Pour la dépression majeure, l'auto-stigmatisation est plus faible en **Europe** qu'en **Asie du Sud et du Sud-Est** (Dubreucq et al., 2021). Le collectivisme n'y est pas mesuré directement.\n- Yu et al. (2021) testent le modèle complet dans une méta-analyse :\n\n![Du stigmate vécu et perçu à l'auto-stigmatisation, puis au bien-être (Yu et al., 2021, dia 76)](images/TRV-C06-F03.svg)\n\n**Lecture du modèle** :\n1. Les stigmates **vécu** et **perçu** vont ensemble (0,34).\n2. Tous deux nourrissent l'**auto-stigmatisation**, surtout le stigmate vécu (0,55 contre 0,12).\n3. L'auto-stigmatisation dégrade le **bien-être et le rétablissement** (personnel, clinique, fonctionnel). Les stigmates vécu et perçu ont aussi un effet direct.\n4. **Plus la culture est collectiviste, plus le passage vers l'auto-stigmatisation est fort** (étape 2).\n\n> **Complément (Dubreucq et al., 2021, résumé)** : tous troubles mentaux graves réunis, environ 31 % des patients ont une forte auto-stigmatisation. Les taux les plus hauts sont en Asie du Sud-Est et au Moyen-Orient (environ 39 %).\n\n> **Complément (Yu et al., 2021, résumé)** : 108 échantillons, 22 cultures. L'auto-stigmatisation est un médiateur significatif, et l'effet du collectivisme est réel mais petit (0,06 et 0,11).",
    "notions": [
     "TRV-C06-N29",
     "TRV-C06-N30"
@@ -322,7 +324,7 @@
   },
   {
    "titre": "22. Toujours ? Le rôle de l'identification à la culture",
-   "texte": "Chang et al. (2017, étude 1) demandent à 37 Chinois et 29 Australiens d'imaginer un mois de dépression, puis d'écrire ce qu'ils diraient à un médecin.\n\n| Moyenne | Chinois | Australiens |\n|---|---|---|\n| Somatiser | **2,07** | 1,48 |\n| Minimiser sa détresse | **2,19** | 1,46 |\n| Supprimer ses émotions | **1,56** | 1,14 |\n\n**Mais pas tous** : les symptômes corporels n'augmentent que chez les Chinois **fortement attachés aux valeurs collectivistes**. Chez ceux qui y adhèrent peu, l'écart avec les Australiens disparaît.\n\n**Ce qu'il faut en retenir** : l'origine ne suffit pas. C'est l'**identification à la norme culturelle** qui compte.\n\n> **Complément (Chang et al., 2017, résumé)** : deux autres études le confirment. Le collectivisme ne prédit les symptômes corporels que chez les personnes qui s'identifient fortement à la culture asiatique.\n\n#### Suppression, ou autre sens donné aux émotions ?\n\nLe prof met « suppression » entre guillemets. Une autre lecture est possible : dans les cultures collectivistes, les émotions négatives auraient un **autre sens**. Elles seraient mieux **acceptées**, et peuvent coexister avec des émotions positives. Chez les WEIRD, une émotion est positive **ou** négative.",
+   "texte": "Chang et al. (2017, étude 1) demandent à 37 Chinois et 29 Australiens d'imaginer un mois de dépression, puis d'écrire ce qu'ils diraient à un médecin.\n\n| Moyenne | Chinois | Australiens |\n|---|---|---|\n| Somatiser | **2,07** | 1,48 |\n| Minimiser sa détresse | **2,19** | 1,46 |\n| Supprimer ses émotions | **1,56** | 1,14 |\n\n**Mais pas tous** : les symptômes corporels n'augmentent que chez les Chinois **fortement attachés aux valeurs collectivistes**. Chez ceux qui y adhèrent peu, l'écart avec les Australiens disparaît.\n\n![Symptômes corporels selon l'attachement aux valeurs collectivistes, chez des Chinois et des Australiens (Chang et al., 2017). Points lus sur le graphique de la dia 81.](images/TRV-S40.svg)\n\n**Ce qu'il faut en retenir** : l'origine ne suffit pas. C'est l'**identification à la norme culturelle** qui compte.\n\n> **Complément (Chang et al., 2017, résumé)** : deux autres études le confirment. Le collectivisme ne prédit les symptômes corporels que chez les personnes qui s'identifient fortement à la culture asiatique.\n\n#### Suppression, ou autre sens donné aux émotions ?\n\nLe prof met « suppression » entre guillemets. Une autre lecture est possible : dans les cultures collectivistes, les émotions négatives auraient un **autre sens**. Elles seraient mieux **acceptées**, et peuvent coexister avec des émotions positives. Chez les WEIRD, une émotion est positive **ou** négative.",
    "notions": [
     "TRV-C06-N34"
    ],
@@ -367,7 +369,7 @@
   },
   {
    "titre": "25. Facultatif : culture et diagnostic",
-   "texte": "*Cette section et la suivante viennent du fichier « Culture (facultatif) ». Ce cours **n'a pas été donné** cette année : c'est le **podcast** qui est matière d'examen. Mais des questions sur ces sujets sont tombées en 2026 : à lire au moins une fois.*\n\n**La culture** y est définie comme un système de savoir, de conceptions, de règles et de pratiques, appris et transmis entre générations, **ouvert et dynamique**.\n\n#### Les troubles mentaux sont-ils universels ?\n\n| Position | Idée |\n|---|---|\n| **Universalisme** | Les troubles sont les mêmes partout |\n| **Relativisme culturel** | La psychopathologie ne se comprend qu'**à travers la culture** |\n| **Position intégrative** | Certaines dimensions sont universelles, mais l'interprétation et la prise en charge sont façonnées par la culture |\n\n#### Deux erreurs\n\n| Sous-estimer la culture | Surestimer la culture |\n|---|---|\n| Croire à une façon universelle d'être et de penser | Tout expliquer par la culture |\n| Mène à la **pathologisation** : entendre la voix d'un défunt = psychose | Mène à l'**exotisation** : « c'est culturel », alors qu'un trouble psychotique se développe |\n\n#### Les concepts culturels de détresse (DSM-5)\n\n1. **Idiomes culturels** de la détresse : « avoir le cafard », « avoir le cœur lourd ».\n2. **Explications culturelles** : la cause attribuée au problème (malédiction, volonté divine, stress au travail…).\n3. **Syndromes culturels** : un ensemble de symptômes reconnu dans un groupe (*ataque de nervios*, *hikikomori*, *khyal attacks*).\n\n#### L'entretien de formulation culturelle (DSM-5)\n\nIl sert à comprendre le problème du point de vue de la personne, **pas** à confirmer une croyance ou un diagnostic. Quatre questions :\n1. Comment décrivez-vous votre problème ?\n2. Quelles en sont les causes, selon vous ?\n3. Quels sont les principaux facteurs de stress ou de soutien ?\n4. Quel type d'aide vous semble le plus utile ?\n\n#### Le cas d'Amina\n\nAmina, 24 ans, dort mal, s'isole et entend parfois la voix de sa grand-mère décédée. Sa famille y voit un phénomène spirituel ; elle craint une schizophrénie. Trois scénarios restent ouverts : un **deuil** sans trouble, un trouble **anxieux**, un premier épisode **psychotique**. Percevoir un défunt est fréquent pendant un deuil : 30 à 60 % des endeuillés (Sabucedo et al., 2020).\n\n**À retenir** : la culture n'indique pas si Amina est psychotique ou non. Elle aide à comprendre **ce que son expérience signifie**, sans jamais remplacer le raisonnement clinique.",
+   "texte": "*Cette section et la suivante viennent du fichier « Culture (facultatif) ». Ce cours **n'a pas été donné** cette année : c'est le **podcast** qui est matière d'examen. Mais des questions sur ces sujets sont tombées en 2026 : à lire au moins une fois.*\n\n**La culture** y est définie comme un système de savoir, de conceptions, de règles et de pratiques, appris et transmis entre générations, **ouvert et dynamique**.\n\n#### Les troubles mentaux sont-ils universels ?\n\n| Position | Idée |\n|---|---|\n| **Universalisme** | Les troubles sont les mêmes partout |\n| **Relativisme culturel** | La psychopathologie ne se comprend qu'**à travers la culture** |\n| **Position intégrative** | Certaines dimensions sont universelles, mais l'interprétation et la prise en charge sont façonnées par la culture |\n\n![Universalisme, relativisme culturel et position intégrative. Redessiné d'après la dia 4 du cours facultatif.](images/TRV-S42.svg)\n\n#### Deux erreurs\n\n| Sous-estimer la culture | Surestimer la culture |\n|---|---|\n| Croire à une façon universelle d'être et de penser | Tout expliquer par la culture |\n| Mène à la **pathologisation** : entendre la voix d'un défunt = psychose | Mène à l'**exotisation** : « c'est culturel », alors qu'un trouble psychotique se développe |\n\n#### Les concepts culturels de détresse (DSM-5)\n\n1. **Idiomes culturels** de la détresse : « avoir le cafard », « avoir le cœur lourd ».\n2. **Explications culturelles** : la cause attribuée au problème (malédiction, volonté divine, stress au travail…).\n3. **Syndromes culturels** : un ensemble de symptômes reconnu dans un groupe (*ataque de nervios*, *hikikomori*, *khyal attacks*).\n\n#### L'entretien de formulation culturelle (DSM-5)\n\nIl sert à comprendre le problème du point de vue de la personne, **pas** à confirmer une croyance ou un diagnostic. Quatre questions :\n1. Comment décrivez-vous votre problème ?\n2. Quelles en sont les causes, selon vous ?\n3. Quels sont les principaux facteurs de stress ou de soutien ?\n4. Quel type d'aide vous semble le plus utile ?\n\n#### Le cas d'Amina\n\nAmina, 24 ans, dort mal, s'isole et entend parfois la voix de sa grand-mère décédée. Sa famille y voit un phénomène spirituel ; elle craint une schizophrénie. Trois scénarios restent ouverts : un **deuil** sans trouble, un trouble **anxieux**, un premier épisode **psychotique**. Percevoir un défunt est fréquent pendant un deuil : 30 à 60 % des endeuillés (Sabucedo et al., 2020).\n\n**Un même symptôme, quatre interprétations** :\n\n1. **Biomédicale** : une hallucination auditive.\n2. **Liée au deuil** : une manifestation normale d'un processus d'adaptation.\n3. **Familiale** : un message ou une protection spirituelle.\n4. **Religieuse** : un contact avec un défunt.\n\n![Entendre la voix de sa grand-mère : quatre interprétations. Redessiné d'après la dia 10 du cours facultatif.](images/TRV-S43.svg)\n\nLe psychologue n'est **pas obligé d'y adhérer**, mais il doit les **connaître** : elles orientent la façon dont la personne comprend sa souffrance.\n\n**À retenir** : la culture n'indique pas si Amina est psychotique ou non. Elle aide à comprendre **ce que son expérience signifie**, sans jamais remplacer le raisonnement clinique.",
    "notions": [
     "TRV-C06-N37",
     "TRV-C06-N38",
@@ -384,7 +386,8 @@
    "titre": "26. Facultatif : la posture du psychologue",
    "texte": "#### Les trois attitudes de base, appliquées à la culture\n\n| Attitude | Apport face à la culture |\n|---|---|\n| **Authenticité** (congruence) | Prendre conscience de **ses propres** valeurs, croyances et culture |\n| **Empathie** | Essayer de comprendre la perspective de la personne |\n| **Considération positive inconditionnelle** | L'accepter en entier : croyances, valeurs, rapport aux normes, culture |\n\nCe sont les mêmes que dans l'entretien motivationnel et dans les facteurs communs.\n\n*Exemple : « Ma grand-mère essaie de communiquer avec moi. » Répondre « Non, vous avez des hallucinations » met l'alliance en danger. Mieux : « J'aimerais comprendre ce que cette expérience signifie pour vous et pour votre famille. »* On n'est pas obligé d'**adhérer** à l'explication de la personne, mais il faut la **connaître**.\n\n#### L'humilité culturelle\n\n« Un processus d'ouverture, de conscience de soi, de mise de côté de l'égo, suivi de réflexivité et d'un recul critique », après s'être engagé volontairement dans l'interaction avec des personnes différentes de soi (Foronda et al., 2016). On reconnaît qu'on **ne peut pas tout savoir** de la culture de l'autre, et on apprend de lui sans figer son identité.\n\n#### La réflexivité\n\nRéfléchir à la façon dont des facteurs personnels ou relationnels influencent ses interprétations et ses décisions, pour **corriger ses biais** :\n- **en action** : s'adapter pendant la séance ;\n- **sur l'action** : y revenir après, seul (journal), en supervision ou en intervision.\n\n> **Complément (Foronda et al., 2016, résumé)** : l'humilité culturelle est décrite comme un processus de toute une vie, qui part de la diversité et d'un rapport de pouvoir déséquilibré.",
    "notions": [
-    "TRV-C06-N40"
+    "TRV-C06-N40",
+    "TRV-C06-N42"
    ],
    "sources": [
     "Culture (facultatif) dias 14-17 et 20-22",
@@ -584,6 +587,11 @@
    "citation": "Podcast",
    "lien": "https://www.ecampus.uliege.be/ultra/courses/_63898_1/document/_2454411_1?view=content&state=view",
    "note": "Connexion à eCampus nécessaire"
+  },
+  {
+   "id": "TRV-C06-R37",
+   "citation": "McClelland, H., Evans, J. J., Nowland, R., Ferguson, E. & O'Connor, R. C. (2020). Loneliness as a predictor of suicidal ideation and behaviour: A systematic review and meta-analysis of prospective studies. *Journal of Affective Disorders*, 274, 880-896.",
+   "lien": "https://doi.org/10.1016/j.jad.2020.05.004"
   }
  ],
  "notions": [
@@ -601,24 +609,32 @@
    ],
    "refs": [
     "TRV-C06-R01"
+   ],
+   "liens": [
+    "TRV-C06-N15",
+    "TRV-C06-N24"
    ]
   },
   {
    "id": "TRV-C06-N02",
    "titre": "La compétence multiculturelle",
-   "definition": "Trois composantes :\n① Conscience culturelle (son arrière-plan et ses biais)\n② Connaissances culturelles (normes d'un groupe)\n③ Compétences culturelles (adapter le traitement)",
+   "definition": "① Conscience culturelle : reconnaître son propre arrière-plan culturel et celui de ses clients, avec les présupposés et les biais qui influencent la thérapie\n② Connaissances culturelles : comprendre des groupes culturels précis, leurs normes et leurs expériences propres\n③ Compétences culturelles : adapter le traitement (langue, buts, méthodes)",
    "idee_cle": "Conscience → connaissances → compétences.",
    "pieges": [
     "La conscience culturelle porte aussi sur la culture du thérapeute, pas seulement sur celle du patient."
    ],
    "sources": [
     "Podcast culture dia 3"
+   ],
+   "liens": [
+    "TRV-C06-N42",
+    "TRV-C06-N35"
    ]
   },
   {
    "id": "TRV-C06-N03",
    "titre": "Le cadre socio-écologique",
-   "definition": "L'écologie sociale façonne la culture et l'esprit ; la culture façonne l'esprit. Chaque lien existe aussi en retour, plus faible.",
+   "definition": "① Écologie sociale : environnements physique, sociétal et interpersonnel\n② Culture : symboles, sens, rituels\n③ Esprit humain et comportement (un seul pôle)\nLiens : ① façonne ② et ③ ; ② façonne ③. Chaque lien existe aussi en retour, plus faible.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Trois pôles : écologie sociale, culture, esprit et comportement.",
    "auteurs": [
     "Markus et Kitayama (1991)",
@@ -629,12 +645,16 @@
    ],
    "refs": [
     "TRV-C06-R09"
+   ],
+   "liens": [
+    "TRV-C06-N04",
+    "TRV-C06-N16"
    ]
   },
   {
    "id": "TRV-C06-N04",
    "titre": "La culture",
-   "definition": "Les valeurs dominantes d'une société : des conceptions partagées de ce qui est bon et désirable, qui façonnent et justifient croyances, normes, actions et institutions.",
+   "definition": "Les valeurs dominantes d'une société : ce que ses membres considèrent ensemble comme bon et désirable (des « conceptions partagées »). Elles façonnent et justifient les croyances, les normes, les actions et les politiques des institutions.",
    "idee_cle": "La culture est à la société ce que la mémoire est à l'individu.",
    "auteurs": [
     "Kluckhohn (1954)",
@@ -642,6 +662,10 @@
    ],
    "sources": [
     "Podcast culture dia 5"
+   ],
+   "liens": [
+    "TRV-C06-N03",
+    "TRV-C06-N06"
    ]
   },
   {
@@ -657,12 +681,17 @@
    ],
    "sources": [
     "Podcast culture dias 6 et 47"
+   ],
+   "liens": [
+    "TRV-C06-N06",
+    "TRV-C06-N07",
+    "TRV-C06-N41"
    ]
   },
   {
    "id": "TRV-C06-N06",
    "titre": "Individualisme et collectivisme",
-   "definition": "Individualisme : se sentir indépendant, décider par soi-même. Collectivisme : se sentir interdépendant, « connaître sa place », fixée socialement.",
+   "definition": "① Individualisme : se sentir indépendant ; des choix et décisions personnels sont attendus\n② Collectivisme : se sentir interdépendant ; « connaître sa place » dans la vie, fixée socialement",
    "idee_cle": "Qui décide de ma place : moi ou le groupe ?",
    "auteurs": [
     "Hofstede"
@@ -672,6 +701,11 @@
    ],
    "sources": [
     "Podcast culture dia 7"
+   ],
+   "liens": [
+    "TRV-C06-N05",
+    "TRV-C06-N09",
+    "TRV-C06-N12"
    ]
   },
   {
@@ -687,6 +721,11 @@
    ],
    "refs": [
     "TRV-C06-R02"
+   ],
+   "liens": [
+    "TRV-C06-N05",
+    "TRV-C06-N08",
+    "TRV-C06-N23"
    ]
   },
   {
@@ -702,12 +741,16 @@
    ],
    "refs": [
     "TRV-C06-R06"
+   ],
+   "liens": [
+    "TRV-C06-N07",
+    "TRV-C06-N06"
    ]
   },
   {
    "id": "TRV-C06-N09",
    "titre": "Vertical et horizontal",
-   "definition": "Individualisme et collectivisme se croisent avec le rapport à la hiérarchie : vertical (compétition, autorité) ou horizontal (égalité).",
+   "definition": "Individualisme et collectivisme se croisent avec le rapport à la hiérarchie.\n① Individualisme vertical : compétition, statut\n② Individualisme horizontal : autonomie, égalité\n③ Collectivisme vertical : devoir, autorité\n④ Collectivisme horizontal : coopération, égalité",
    "idee_cle": "Vertical = statut ; horizontal = égalité.",
    "auteurs": [
     "Triandis et Gelfand (1998)"
@@ -718,12 +761,16 @@
    ],
    "refs": [
     "TRV-C06-R05"
+   ],
+   "liens": [
+    "TRV-C06-N06",
+    "TRV-C06-N41"
    ]
   },
   {
    "id": "TRV-C06-N10",
    "titre": "La carte culturelle d'Inglehart et Welzel",
-   "definition": "Deux axes : valeurs traditionnelles ou séculières-rationnelles ; valeurs de survie ou d'expression de soi.",
+   "definition": "① Valeurs traditionnelles (religion, autorité, famille traditionnelle) ou séculières-rationnelles (l'inverse)\n② Valeurs de survie (sécurité économique et physique, peu de confiance) ou d'expression de soi (tolérance, égalité des genres, participation)\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "L'axe de la survie est son apport principal pour le cours.",
    "auteurs": [
     "Inglehart et Welzel (2005)"
@@ -734,13 +781,17 @@
    ],
    "refs": [
     "TRV-C06-R03"
+   ],
+   "liens": [
+    "TRV-C06-N21",
+    "TRV-C06-N41"
    ]
   },
   {
    "id": "TRV-C06-N11",
    "titre": "Cultures de la dignité, de l'honneur et de la face",
-   "definition": "① Dignité : valeur inhérente à la personne\n② Face : valeur donnée par sa place, humilité et harmonie\n③ Honneur : valeur donnée par les autres, à défendre car on peut la perdre",
-   "idee_cle": "D'où vient la valeur d'une personne ?",
+   "definition": "D'où vient la valeur d'une personne ?\n① Dignité : elle est inhérente ; personne ne la donne ni ne la retire\n② Face (« garder la face ») : donnée socialement, selon sa place dans une hiérarchie stable ; humilité et harmonie du groupe\n③ Honneur : donnée socialement, facile à perdre ; elle se gagne et se défend, avec la réputation de la famille",
+   "idee_cle": "Inhérente, donnée par sa place, ou à défendre.",
    "auteurs": [
     "Smith et al. (2021)"
    ],
@@ -750,12 +801,17 @@
    ],
    "refs": [
     "TRV-C06-R07"
+   ],
+   "liens": [
+    "TRV-C06-N26",
+    "TRV-C06-N27",
+    "TRV-C06-N41"
    ]
   },
   {
    "id": "TRV-C06-N12",
    "titre": "Soi indépendant et soi interdépendant",
-   "definition": "Indépendant : séparé, stable, défini par ses qualités internes. Interdépendant : relié, flexible, défini par ses rôles et relations.",
+   "definition": "① Indépendant : séparé du contexte social, délimité et stable, défini par des traits internes (capacités, pensées, sentiments)\n② Interdépendant : relié au contexte social, flexible (le soi lui-même change selon le contexte), défini par des traits externes (statuts, rôles, relations)\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Ce qui me définit est en moi, ou dans mes liens.",
    "auteurs": [
     "Markus et Kitayama (1991)",
@@ -770,6 +826,11 @@
    "refs": [
     "TRV-C06-R09",
     "TRV-C06-R10"
+   ],
+   "liens": [
+    "TRV-C06-N06",
+    "TRV-C06-N15",
+    "TRV-C06-N41"
    ]
   },
   {
@@ -786,6 +847,10 @@
    ],
    "refs": [
     "TRV-C06-R11"
+   ],
+   "liens": [
+    "TRV-C06-N14",
+    "TRV-C06-N12"
    ]
   },
   {
@@ -802,6 +867,10 @@
    ],
    "refs": [
     "TRV-C06-R12"
+   ],
+   "liens": [
+    "TRV-C06-N13",
+    "TRV-C06-N06"
    ]
   },
   {
@@ -811,6 +880,11 @@
    "idee_cle": "Les notions en « self- » deviennent sociales ou collectives.",
    "sources": [
     "Podcast culture dias 19 et 36"
+   ],
+   "liens": [
+    "TRV-C06-N01",
+    "TRV-C06-N12",
+    "TRV-C06-N11"
    ]
   },
   {
@@ -820,6 +894,11 @@
    "idee_cle": "L'individualisme et le collectivisme viennent de l'environnement.",
    "sources": [
     "Podcast culture dia 20"
+   ],
+   "liens": [
+    "TRV-C06-N17",
+    "TRV-C06-N18",
+    "TRV-C06-N19"
    ]
   },
   {
@@ -838,6 +917,10 @@
    "refs": [
     "TRV-C06-R04",
     "TRV-C06-R13"
+   ],
+   "liens": [
+    "TRV-C06-N16",
+    "TRV-C06-N19"
    ]
   },
   {
@@ -857,6 +940,9 @@
    ],
    "refs": [
     "TRV-C06-R14"
+   ],
+   "liens": [
+    "TRV-C06-N16"
    ]
   },
   {
@@ -875,6 +961,10 @@
    "refs": [
     "TRV-C06-R15",
     "TRV-C06-R16"
+   ],
+   "liens": [
+    "TRV-C06-N16",
+    "TRV-C06-N17"
    ]
   },
   {
@@ -891,6 +981,10 @@
    ],
    "refs": [
     "TRV-C06-R04"
+   ],
+   "liens": [
+    "TRV-C06-N21",
+    "TRV-C06-N19"
    ]
   },
   {
@@ -903,6 +997,10 @@
    ],
    "sources": [
     "Podcast culture dias 38-39"
+   ],
+   "liens": [
+    "TRV-C06-N10",
+    "TRV-C06-N20"
    ]
   },
   {
@@ -912,6 +1010,9 @@
    "idee_cle": "Un psychologue rencontrera des valeurs différentes des siennes.",
    "sources": [
     "Podcast culture dias 44-54"
+   ],
+   "liens": [
+    "TRV-C06-N06"
    ]
   },
   {
@@ -930,12 +1031,17 @@
    ],
    "refs": [
     "TRV-C06-R17"
+   ],
+   "liens": [
+    "TRV-C06-N24",
+    "TRV-C06-N25",
+    "TRV-C06-N07"
    ]
   },
   {
    "id": "TRV-C06-N24",
    "titre": "Les vulnérabilités cognitives selon la culture",
-   "definition": "Pensées automatiques, attitudes dysfonctionnelles et schémas distinguent moins bien les personnes déprimées des autres dans les cultures collectivistes.",
+   "definition": "① Pensées automatiques négatives\n② Attitudes dysfonctionnelles\n③ Schémas rigides et généralisés\n④ Croyances irrationnelles\nDans les cultures collectivistes, les personnes déprimées et en bonne santé se ressemblent davantage sur les trois premières : elles distinguent moins bien qui est déprimé.",
    "idee_cle": "Un modèle validé chez les WEIRD ne vaut pas forcément ailleurs.",
    "auteurs": [
     "Bartucz, David et Matu (2022)"
@@ -945,12 +1051,16 @@
    ],
    "refs": [
     "TRV-C06-R18"
+   ],
+   "liens": [
+    "TRV-C06-N23",
+    "TRV-C06-N01"
    ]
   },
   {
    "id": "TRV-C06-N25",
    "titre": "Solitude et soutien social : des fausses pistes",
-   "definition": "La solitude est liée à la dépression, mais son effet ne change pas selon l'individualisme. Les collectivistes déclarent moins de soutien social, pas plus.",
+   "definition": "La solitude est liée à la dépression, mais son effet ne change pas selon l'individualisme. Les collectivistes déclarent moins de soutien social, pas plus.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Ils n'en parlent pas, pour préserver l'harmonie.",
    "auteurs": [
     "Beller et Wagner (2020)",
@@ -963,12 +1073,16 @@
    "refs": [
     "TRV-C06-R19",
     "TRV-C06-R20"
+   ],
+   "liens": [
+    "TRV-C06-N23",
+    "TRV-C06-N31"
    ]
   },
   {
    "id": "TRV-C06-N26",
    "titre": "Honte et culpabilité",
-   "definition": "Culpabilité : « j'ai fait quelque chose de mal ». Honte : « j'ai fait quelque chose de mal aux yeux des autres ».",
+   "definition": "① Culpabilité : « j'ai fait quelque chose de mal »\n② Honte : « j'ai fait quelque chose de mal aux yeux des autres »",
    "idee_cle": "La culpabilité est un critère du DSM-5, pas la honte.",
    "auteurs": [
     "Marsella (2003)"
@@ -983,6 +1097,11 @@
    "refs": [
     "TRV-C06-R22",
     "TRV-C06-R21"
+   ],
+   "liens": [
+    "TRV-C06-N27",
+    "TRV-C06-N32",
+    "TRV-C06-N11"
    ]
   },
   {
@@ -998,6 +1117,10 @@
    ],
    "refs": [
     "TRV-C06-R21"
+   ],
+   "liens": [
+    "TRV-C06-N26",
+    "TRV-C06-N11"
    ]
   },
   {
@@ -1014,6 +1137,11 @@
    ],
    "refs": [
     "TRV-C06-R23"
+   ],
+   "liens": [
+    "TRV-C06-N34",
+    "TRV-C06-N33",
+    "TRV-C06-N23"
    ]
   },
   {
@@ -1026,12 +1154,15 @@
    ],
    "sources": [
     "Podcast culture dia 70"
+   ],
+   "liens": [
+    "TRV-C06-N30"
    ]
   },
   {
    "id": "TRV-C06-N30",
    "titre": "L'internalisation du stigmate et la culture",
-   "definition": "Les stigmates vécu et perçu nourrissent l'auto-stigmatisation, qui nuit au bien-être et au rétablissement. Ce passage est plus fort dans les cultures collectivistes.",
+   "definition": "Les stigmates vécu et perçu nourrissent l'auto-stigmatisation, qui nuit au bien-être et au rétablissement. Ce passage est plus fort dans les cultures collectivistes.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "La culture agit sur le passage vers l'auto-stigmatisation.",
    "auteurs": [
     "Yu et al. (2021)"
@@ -1041,6 +1172,9 @@
    ],
    "refs": [
     "TRV-C06-R27"
+   ],
+   "liens": [
+    "TRV-C06-N29"
    ]
   },
   {
@@ -1056,12 +1190,17 @@
    ],
    "refs": [
     "TRV-C06-R29"
+   ],
+   "liens": [
+    "TRV-C06-N32",
+    "TRV-C06-N25",
+    "TRV-C06-N34"
    ]
   },
   {
    "id": "TRV-C06-N32",
    "titre": "De la honte aux symptômes dépressifs",
-   "definition": "Valeurs asiatiques → honte → plus de suppression et de symptômes. Valeurs européennes-américaines → culpabilité → moins de suppression et de symptômes.",
+   "definition": "Valeurs asiatiques → honte → plus de suppression et de symptômes. Valeurs européennes-américaines → culpabilité → moins de suppression et de symptômes.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "La honte est le chemin à risque.",
    "auteurs": [
     "Liw et al. (2022)"
@@ -1071,6 +1210,10 @@
    ],
    "refs": [
     "TRV-C06-R28"
+   ],
+   "liens": [
+    "TRV-C06-N26",
+    "TRV-C06-N31"
    ]
   },
   {
@@ -1088,12 +1231,16 @@
    "refs": [
     "TRV-C06-R30",
     "TRV-C06-R31"
+   ],
+   "liens": [
+    "TRV-C06-N28",
+    "TRV-C06-N31"
    ]
   },
   {
    "id": "TRV-C06-N34",
    "titre": "L'identification à la norme culturelle",
-   "definition": "La somatisation n'augmente que chez les Chinois fortement attachés aux valeurs collectivistes.",
+   "definition": "La somatisation n'augmente que chez les Chinois fortement attachés aux valeurs collectivistes.\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "L'origine ne suffit pas : c'est l'adhésion aux valeurs qui compte.",
    "auteurs": [
     "Chang et al. (2017)"
@@ -1103,6 +1250,11 @@
    ],
    "refs": [
     "TRV-C06-R32"
+   ],
+   "liens": [
+    "TRV-C06-N28",
+    "TRV-C06-N31",
+    "TRV-C06-N36"
    ]
   },
   {
@@ -1119,25 +1271,36 @@
    ],
    "refs": [
     "TRV-C06-R33"
+   ],
+   "liens": [
+    "TRV-C06-N36",
+    "TRV-C06-N42",
+    "TRV-C06-N02"
    ]
   },
   {
    "id": "TRV-C06-N36",
    "titre": "L'erreur écologique",
-   "definition": "Appliquer à un individu ce qui est vrai en moyenne pour son groupe.",
+   "definition": "Croire qu'une personne a forcément les caractéristiques moyennes de son groupe : on applique à un individu ce qui n'est vrai qu'en moyenne.",
    "idee_cle": "Connaître l'origine d'une personne ne dit presque rien d'elle.",
-   "exemple": "« Il est malien, donc il est collectiviste. »",
+   "exemple": "« Il est malien, donc il est collectiviste. » Or certains Suédois sont plus collectivistes que certains Maliens.",
    "sources": [
     "Podcast culture à 107-109 min"
+   ],
+   "liens": [
+    "TRV-C06-N34",
+    "TRV-C06-N35"
    ]
   },
   {
    "id": "TRV-C06-N37",
    "titre": "Facultatif : universalisme, relativisme et deux erreurs",
-   "definition": "Relativisme culturel : la psychopathologie ne se comprend qu'à travers la culture. Deux erreurs : sous-estimer (pathologiser) ou surestimer (exotiser) la culture.",
+   "definition": "① Universalisme : les troubles sont les mêmes partout\n② Relativisme culturel : la psychopathologie ne se comprend qu'à travers la culture\n③ Position intégrative : certaines dimensions sont universelles, mais l'interprétation et la prise en charge sont façonnées par la culture\nDeux erreurs : sous-estimer la culture (pathologiser) ou la surestimer (exotiser).\nSchéma : bouton « Voir dans le cours ».",
    "idee_cle": "Ni ignorer la culture, ni tout expliquer par elle.",
    "liens": [
-    "TRV-C01-N17"
+    "TRV-C01-N17",
+    "TRV-C06-N38",
+    "TRV-C06-N39"
    ],
    "sources": [
     "Culture (facultatif) dias 4 et 6"
@@ -1151,6 +1314,11 @@
    "exemple": "Avoir le cafard ; malédiction ; ataque de nervios.",
    "sources": [
     "Culture (facultatif) dia 8"
+   ],
+   "liens": [
+    "TRV-C06-N37",
+    "TRV-C06-N39",
+    "TRV-C06-N28"
    ]
   },
   {
@@ -1160,12 +1328,17 @@
    "idee_cle": "Comprendre le sens du problème, pas confirmer un diagnostic.",
    "sources": [
     "Culture (facultatif) dia 13"
+   ],
+   "liens": [
+    "TRV-C06-N38",
+    "TRV-C06-N37",
+    "TRV-C06-N42"
    ]
   },
   {
    "id": "TRV-C06-N40",
    "titre": "La posture du psychologue face à la culture",
-   "definition": "① Authenticité\n② Empathie\n③ Considération positive inconditionnelle\n… avec humilité culturelle et réflexivité.",
+   "definition": "① Authenticité : prendre conscience de ses propres valeurs, croyances et culture\n② Empathie : essayer de comprendre la perspective de la personne\n③ Considération positive inconditionnelle : l'accepter en entier, avec ses croyances, ses normes et sa culture\nS'y ajoutent l'humilité culturelle et la réflexivité.",
    "idee_cle": "Reconnaître qu'on ne peut pas tout savoir, et apprendre de l'autre.",
    "auteurs": [
     "Foronda et al. (2016)"
@@ -1173,7 +1346,9 @@
    "liens": [
     "TRV-C02-N15",
     "TRV-C02-N16",
-    "TRV-C02-N17"
+    "TRV-C02-N17",
+    "TRV-C06-N42",
+    "TRV-C06-N39"
    ],
    "pieges": [
     "Comprendre une croyance n'oblige pas à y adhérer."
@@ -1184,6 +1359,53 @@
    ],
    "refs": [
     "TRV-C06-R35"
+   ]
+  },
+  {
+   "id": "TRV-C06-N41",
+   "titre": "Qui propose quoi ? Auteurs et dimensions culturelles",
+   "definition": "① Hofstede : six dimensions, dont l'individualisme\n② Triandis et Gelfand (1998) : vertical ou horizontal\n③ Inglehart et Welzel (2005) : traditionnel ou séculier-rationnel ; survie ou expression de soi\n④ Smith et al. (2021) : dignité, face, honneur\n⑤ Markus et Kitayama (1991) : soi indépendant ou interdépendant\n⑥ Vignoles et al. (2016) : sept domaines du soi\n⑦ Kitayama et Salvador (2024) : quatre façons de distinguer les cultures",
+   "idee_cle": "Hofstede part du travail, Inglehart et Welzel des valeurs, Markus et Kitayama du soi.",
+   "sources": [
+    "Podcast culture dias 6-7, 10-18, 22 et 47",
+    "Podcast culture à 27-34 min"
+   ],
+   "refs": [
+    "TRV-C06-R05",
+    "TRV-C06-R03",
+    "TRV-C06-R07",
+    "TRV-C06-R09",
+    "TRV-C06-R10",
+    "TRV-C06-R08"
+   ],
+   "liens": [
+    "TRV-C06-N05",
+    "TRV-C06-N09",
+    "TRV-C06-N10",
+    "TRV-C06-N11",
+    "TRV-C06-N12"
+   ]
+  },
+  {
+   "id": "TRV-C06-N42",
+   "titre": "L'humilité culturelle",
+   "definition": "Un processus :\n① d'ouverture\n② de conscience de soi\n③ de mise de côté de l'égo\n④ suivi de réflexivité et d'un recul critique,\naprès s'être engagé volontairement dans l'interaction avec des personnes différentes de soi (par leur culture ou leur vécu).",
+   "idee_cle": "Reconnaître qu'on ne peut pas tout savoir de l'autre, et apprendre de lui.",
+   "exemple": "Dire « je ne sais pas, je ne comprends pas ».",
+   "auteurs": [
+    "Foronda et al. (2016)"
+   ],
+   "sources": [
+    "Culture (facultatif) dia 16 et commentaire",
+    "Podcast culture à 105-106 min"
+   ],
+   "refs": [
+    "TRV-C06-R35"
+   ],
+   "liens": [
+    "TRV-C06-N40",
+    "TRV-C06-N35",
+    "TRV-C06-N02"
    ]
   }
  ],
@@ -1281,15 +1503,16 @@
    "explication": "Vrai. Dans les deux cas, elle permet de comprendre la perspective de la personne. S'y ajoutent l'authenticité et la considération positive inconditionnelle.",
    "difficulte": 1,
    "source": "BDQ janvier 2026, QCM 23 ; Culture (facultatif) dia 15",
-   "origine": "examen"
+   "origine": "examen",
+   "retiree": true
   },
   {
    "id": "TRV-C06-Q004",
-   "notion": "TRV-C06-N40",
+   "notion": "TRV-C06-N42",
    "type": "flash",
    "enonce": "Qu'est-ce que l'humilité culturelle ?",
-   "reponse": "Un processus d'ouverture, de conscience de soi et de mise de côté de l'égo, suivi de réflexivité et de recul critique, au contact de personnes différentes de soi.",
-   "explication": "Sujet évoqué à l'examen d'août 2026 (QCM 44). Dans le podcast, le prof la résume par « humilité et respect » : savoir dire « je ne sais pas, je ne comprends pas ».",
+   "reponse": "Un processus :\n① d'ouverture\n② de conscience de soi\n③ de mise de côté de l'égo\n④ suivi de réflexivité et d'un recul critique,\naprès s'être engagé volontairement dans l'interaction avec des personnes différentes de soi, par leur culture ou leur vécu.",
+   "explication": "En bref : reconnaître qu'on ne peut pas tout savoir de l'autre, et apprendre de lui sans figer son identité.\nLa définition du cours dit seulement « personnes différentes de soi » (Foronda et al., 2016). « Culture ou vécu » vient du commentaire de la même dia.\nPodcast : « humilité et respect », savoir dire « je ne sais pas, je ne comprends pas ».\nSujet évoqué à l'examen d'août 2026.",
    "difficulte": 2,
    "source": "Culture (facultatif) dia 16 ; Podcast culture à 105 min",
    "refs": [
@@ -1302,7 +1525,7 @@
    "notion": "TRV-C06-N06",
    "type": "flash",
    "enonce": "Que signifient individualisme et collectivisme, chez Hofstede ?",
-   "reponse": "Individualisme : se sentir indépendant, décider par soi-même. Collectivisme : se sentir interdépendant et « connaître sa place », fixée socialement.",
+   "reponse": "① Individualisme : se sentir indépendant ; des choix et décisions personnels sont attendus\n② Collectivisme : se sentir interdépendant ; « connaître sa place » dans la vie, fixée socialement",
    "explication": "L'individualisme n'est pas l'égoïsme, et le collectivisme n'est pas la proximité affective.",
    "difficulte": 1,
    "source": "Podcast culture dia 7",
@@ -1327,8 +1550,8 @@
    "notion": "TRV-C06-N04",
    "type": "flash",
    "enonce": "Comment le cours définit-il la culture ?",
-   "reponse": "Par les valeurs dominantes d'une société : des conceptions partagées de ce qui est bon et désirable, qui façonnent et justifient croyances, normes et actions.",
-   "explication": "« La culture est à la société ce que la mémoire est à l'individu » (Kluckhohn, 1954).",
+   "reponse": "Par ses valeurs dominantes : ce que les membres d'une société considèrent ensemble comme bon et désirable.\nCes valeurs façonnent et justifient les croyances, les normes, les actions et les politiques des institutions.",
+   "explication": "Mots du cours : des « conceptions partagées de ce qui est bon et désirable » (Sagiv et Schwartz, 2022).\nImage : « La culture est à la société ce que la mémoire est à l'individu » (Kluckhohn, 1954).",
    "difficulte": 1,
    "source": "Podcast culture dia 5",
    "origine": "generee"
@@ -1338,8 +1561,8 @@
    "notion": "TRV-C06-N12",
    "type": "flash",
    "enonce": "Quelle est la différence entre soi indépendant et soi interdépendant (Markus et Kitayama, 1991) ?",
-   "reponse": "Indépendant : séparé, stable, défini par ses qualités internes. Interdépendant : relié, flexible, défini par ses rôles et ses relations.",
-   "explication": "Sur le schéma : frontière fermée contre frontière ouverte. L'estime de soi se base sur l'expression de soi dans le premier cas, sur l'ajustement et l'harmonie dans le second.",
+   "reponse": "① Soi indépendant : séparé du contexte social ; délimité et stable ; défini par des traits internes (capacités, pensées, sentiments)\n② Soi interdépendant : relié au contexte social ; flexible, c'est-à-dire que le soi lui-même change selon le contexte ; défini par des traits externes (statuts, rôles, relations)",
+   "explication": "Sur le schéma : frontière fermée contre frontière ouverte.\nTâches : être unique et s'exprimer (indépendant) ; appartenir et trouver sa place (interdépendant).\nEstime de soi : elle se base sur l'expression de soi dans le premier cas, sur l'ajustement et l'harmonie dans le second.",
    "difficulte": 1,
    "source": "Podcast culture dias 16-17",
    "refs": [
@@ -1351,9 +1574,9 @@
    "id": "TRV-C06-Q009",
    "notion": "TRV-C06-N23",
    "type": "flash",
-   "enonce": "Que montre l'étude de Li et al. (2021) sur la dépression dans le monde ?",
-   "reponse": "Plus une société est individualiste, plus la dépression majeure y est fréquente. C'est le seul facteur qui la prédit.",
-   "explication": "195 pays et territoires. Deux limites : mesure fragile de Hofstede, et résultat inversé pour les symptômes dépressifs légers.",
+   "enonce": "Que sait-on du lien entre l'individualisme d'une société et la dépression majeure dans le monde (Li et al., 2021) ?",
+   "reponse": "Plus une société est individualiste, plus la dépression majeure y est fréquente.\nParmi une longue série de facteurs, l'individualisme est le seul qui la prédit.",
+   "explication": "195 pays et territoires. Deux limites : mesure fragile de Hofstede, et résultat inversé pour les symptômes dépressifs légers.\nLe mot : « dépression majeure » (major depressive disorder) est celui du cours. Le DSM-5 en français dit « trouble dépressif caractérisé » : c'est le même trouble. À l'examen, garde le mot du cours.",
    "difficulte": 2,
    "source": "Podcast culture dia 58",
    "refs": [
@@ -1391,12 +1614,13 @@
    "notion": "TRV-C06-N26",
    "type": "flash",
    "enonce": "Quelle est la différence entre culpabilité et honte ?",
-   "reponse": "Culpabilité : « j'ai fait quelque chose de mal ». Honte : « j'ai fait quelque chose de mal aux yeux des autres ».",
-   "explication": "La culpabilité est dans les critères DSM-5 de la dépression, pas la honte. On les distingue aussi ainsi : la honte porte sur soi en entier, la culpabilité sur un acte. La honte peut aussi porter sur la faute d'un proche : c'est la honte par association.",
+   "reponse": "① Culpabilité : « j'ai fait quelque chose de mal »\n② Honte : « j'ai fait quelque chose de mal aux yeux des autres »",
+   "explication": "La culpabilité est dans les critères DSM-5 de la dépression, pas la honte.\nComplément (Liw et al., 2022) : la culpabilité porte sur un acte, la honte sur soi en entier.\nLa honte peut aussi porter sur la faute d'un proche : c'est la honte par association.",
    "difficulte": 1,
    "source": "Podcast culture dia 65 ; Podcast culture à 80 min",
    "refs": [
-    "TRV-C06-R22"
+    "TRV-C06-R22",
+    "TRV-C06-R28"
    ],
    "origine": "generee"
   },
@@ -1405,8 +1629,8 @@
    "notion": "TRV-C06-N36",
    "type": "flash",
    "enonce": "Qu'est-ce que l'erreur écologique ?",
-   "reponse": "Appliquer à un individu ce qui est vrai en moyenne pour son groupe.",
-   "explication": "Exemple : « il est malien, donc collectiviste ». Les distributions des groupes se chevauchent : certains Suédois sont plus collectivistes que certains Maliens.",
+   "reponse": "Croire qu'une personne a forcément les caractéristiques moyennes de son groupe : on applique à un individu ce qui n'est vrai qu'en moyenne.",
+   "explication": "Vrai en moyenne : les Suédois sont plus individualistes que les Maliens.\nErreur : « il est malien, donc il est collectiviste ». Les deux groupes se chevauchent : certains Suédois sont plus collectivistes que certains Maliens.\nL'origine d'une personne ne dit donc presque rien d'elle.",
    "difficulte": 1,
    "source": "Podcast culture à 107-109 min",
    "origine": "generee"
@@ -1416,8 +1640,8 @@
    "notion": "TRV-C06-N02",
    "type": "flash",
    "enonce": "Quelles sont les trois composantes de la compétence multiculturelle ?",
-   "reponse": "① Conscience culturelle (son arrière-plan et ses biais)\n② Connaissances culturelles (normes d'un groupe)\n③ Compétences culturelles (adapter le traitement)",
-   "explication": "Le cours ne vise que la première. Elle porte aussi sur la culture du thérapeute lui-même.",
+   "reponse": "① Conscience culturelle : reconnaître son propre arrière-plan culturel et celui de ses clients, avec leurs biais\n② Connaissances culturelles : comprendre des groupes culturels précis, leurs normes et leurs expériences\n③ Compétences culturelles : adapter le traitement",
+   "explication": "① Les présupposés et les biais du thérapeute influencent la thérapie : la conscience porte donc aussi sur sa propre culture.\n② Normes et expériences propres à un groupe.\n③ Adapter la langue, les buts ou les méthodes du traitement.\nLe cours ne vise que la première : les deux autres demandent bien plus qu'une séance.",
    "difficulte": 2,
    "source": "Podcast culture dia 3",
    "origine": "generee"
@@ -1435,7 +1659,7 @@
     "Individualisme"
    ],
    "bonne": 2,
-   "explication": "« Survie ou expression de soi » est un axe de la carte d'Inglehart et Welzel. Les quatre autres sont les dimensions de départ de Hofstede ; l'orientation à long terme et l'indulgence sont venues ensuite.",
+   "explication": "« Survie ou expression de soi » est un axe d'Inglehart et Welzel. Qui propose quoi :\n① Hofstede : distance hiérarchique, contrôle de l'incertitude, individualisme, masculinité ou féminité ; puis orientation à long terme et indulgence\n② Inglehart et Welzel (2005) : valeurs traditionnelles ou séculières-rationnelles ; survie ou expression de soi\n③ Triandis et Gelfand (1998) : vertical ou horizontal",
    "difficulte": 2,
    "source": "Podcast culture dias 6 et 10",
    "origine": "generee"
@@ -1445,8 +1669,8 @@
    "notion": "TRV-C06-N10",
    "type": "flash",
    "enonce": "Quels sont les deux axes de la carte culturelle d'Inglehart et Welzel ?",
-   "reponse": "Valeurs traditionnelles ou séculières-rationnelles ; valeurs de survie ou d'expression de soi.",
-   "explication": "Europe protestante : séculière et expression de soi. Pays africains et islamiques : traditionnels et survie.",
+   "reponse": "① Valeurs traditionnelles ou séculières-rationnelles\n② Valeurs de survie ou d'expression de soi",
+   "explication": "① Place de la religion, de l'autorité et de la famille traditionnelle\n② Sécurité économique et physique, peu de confiance ; ou tolérance, égalité des genres, participation aux décisions\nEurope protestante : séculière et expression de soi. Pays africains et islamiques : traditionnels et survie.",
    "difficulte": 2,
    "source": "Podcast culture dias 10-12",
    "refs": [
@@ -1496,8 +1720,8 @@
    "notion": "TRV-C06-N11",
    "type": "flash",
    "enonce": "D'où vient la valeur d'une personne dans une culture de la dignité, de la face et de l'honneur ?",
-   "reponse": "① Dignité : elle est inhérente\n② Face : donnée par sa place dans une hiérarchie stable\n③ Honneur : donnée par les autres, elle peut se perdre et se défend",
-   "explication": "Point absent du PDF, mais expliqué dans le podcast. Une insulte vise la personne (dignité) ou sa famille (honneur).",
+   "reponse": "① Dignité : elle est inhérente à la personne ; personne ne la donne ni ne la retire\n② Face (au sens de « garder la face ») : elle est donnée socialement, selon sa place dans une hiérarchie stable\n③ Honneur : elle est donnée socialement, mais facile à perdre ; elle se gagne et se défend",
+   "explication": "Ce qui compte :\n① Dignité : être fidèle à soi-même, sans se régler sur l'avis des autres\n② Face : humilité, harmonie du groupe, ne pas embarrasser les autres\n③ Honneur : défendre la réputation de sa famille ; hiérarchie instable\nUne insulte vise la personne (dignité) ou sa famille (honneur).\nLe mot du cours est « culture de la face ». Cette partie est dans le podcast, pas dans le PDF.",
    "difficulte": 2,
    "source": "Podcast culture à 27-32 min",
    "refs": [
@@ -1599,16 +1823,14 @@
    "type": "qcm",
    "enonce": "Laquelle de ces caractéristiques ne fait pas partie du portrait des personnes non-WEIRD ?",
    "choix": [
-    "L'importance de la famille et du groupe",
+    "L'importance de la famille, des groupes et des relations",
     "Un soi stable, quel que soit le contexte",
-    "L'importance du passé",
     "Une place attribuée socialement",
     "L'importance de la religion et de la tradition",
-    "Le respect du statut et de l'autorité",
     "L'honneur et la honte"
    ],
    "bonne": 1,
-   "explication": "Chez les personnes non-WEIRD, le soi change selon le contexte. Un soi stable et délimité correspond au soi indépendant.",
+   "explication": "Chez les personnes non-WEIRD, le soi change selon le contexte. Un soi stable et délimité correspond au soi indépendant.\nLe portrait comprend aussi l'importance du passé, le statut, l'autorité et la conformité, et la survie.",
    "difficulte": 2,
    "source": "Podcast culture dia 19",
    "origine": "generee"
@@ -1617,9 +1839,9 @@
    "id": "TRV-C06-Q026",
    "notion": "TRV-C06-N24",
    "type": "flash",
-   "enonce": "Quelles sont les quatre vulnérabilités cognitives de la dépression, et que deviennent-elles dans les cultures collectivistes ?",
-   "reponse": "① Pensées automatiques\n② Attitudes dysfonctionnelles\n③ Schémas\n④ Croyances irrationnelles\nLes trois premières y distinguent moins bien qui est déprimé.",
-   "explication": "Bartucz, David et Matu (2022). Le modèle cognitivo-comportemental a surtout été validé chez les WEIRD.",
+   "enonce": "Le modèle cognitivo-comportemental explique la dépression par quatre vulnérabilités cognitives. Lesquelles, et que deviennent-elles dans les cultures collectivistes (Bartucz, David et Matu, 2022) ?",
+   "reponse": "① Pensées automatiques négatives\n② Attitudes dysfonctionnelles\n③ Schémas rigides et généralisés\n④ Croyances irrationnelles\nDans les cultures collectivistes, les personnes déprimées et en bonne santé se ressemblent davantage sur les trois premières. Elles permettent donc moins bien de distinguer qui est déprimé.",
+   "explication": "Pour les croyances irrationnelles, l'étude ne montre pas cette différence.\nD'après les auteurs, le collectivisme pourrait être un facteur protecteur.\nLe modèle a surtout été validé chez les WEIRD : il ne vaut pas forcément pour les autres.",
    "difficulte": 3,
    "source": "Podcast culture dias 59-60",
    "refs": [
@@ -1755,9 +1977,9 @@
    "id": "TRV-C06-Q034",
    "notion": "TRV-C06-N03",
    "type": "flash",
-   "enonce": "Quels sont les trois pôles du cadre socio-écologique, et comment sont-ils liés ?",
-   "reponse": "L'écologie sociale façonne la culture et l'esprit ; la culture façonne l'esprit et le comportement. Chaque lien existe aussi en retour, plus faible.",
-   "explication": "L'écologie sociale regroupe les environnements physique, sociétal et interpersonnel.",
+   "enonce": "Quels sont les trois pôles du cadre socio-écologique, et comment sont-ils liés ? (L'esprit et le comportement forment un seul pôle.)",
+   "reponse": "① Écologie sociale : environnements physique, sociétal et interpersonnel\n② Culture : symboles, sens, rituels\n③ Esprit humain et comportement\nLiens : ① façonne ② et ③ ; ② façonne ③. Chaque lien existe aussi en retour, plus faible.",
+   "explication": "La psychologie socio-écologique étudie les liens avec l'environnement ; la psychologie culturelle, les liens entre culture et esprit (Markus et Kitayama, 1991 ; Shweder, 1991).",
    "difficulte": 2,
    "source": "Podcast culture dia 4",
    "refs": [
