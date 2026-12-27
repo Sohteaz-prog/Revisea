@@ -4,93 +4,67 @@
   "chapitre": "PTR-C03",
   "ordre": 3,
   "titre": "Modèles explicatifs du PTSD",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-27",
   "dernier_id": {
     "notion": 24,
-    "question": 26,
+    "question": 30,
     "reference": 7
   },
   "cours": [
     {
       "titre": "1. Stress ou trauma : la différence",
-      "texte": "#### Ce qui les distingue\n\n| Stress | Trauma |\n|---|---|\n| On peut **s'y préparer** | **Impossible** de s'y préparer |\n| **Habituation** possible | **Jamais vécu** de situation pareille |\n| **Contrôle** | **Pas de contrôle** |\n| Vécu par de **nombreuses personnes**, possibilité d'en **parler** | **Empreinte pour la vie** |\n| Moins perturbant, moins menaçant | Impact émotionnel **très fort**, aigu et chronique |\n| La menace se **dissipe** aisément | Rétablissement **lent** |\n\nLe **modèle adaptatif du stress** décrit une réaction biologique, physiologique et psychologique. Le stress est **adapté** ou **dépassé**, selon la présence et le type d'événement.\n\n#### Du symptôme utile au symptôme gênant\n\nStress et trauma partagent certains mécanismes (notes de cours). Face à l'événement, la personne met en place des **stratégies d'adaptation** (*coping*) :\n\n- à **court terme**, elles sont adaptées ;\n- à **long terme**, elles ne le sont plus : elles deviennent des **symptômes**, puis une **pathologie**.\n\n**Ce qu'il faut en retenir** : un symptôme est d'abord une solution. Elle a trop duré.",
+      "texte": "#### Ce qui les distingue\n\n| Stress | Trauma |\n|---|---|\n| On peut **s'y préparer** | **Impossible** de s'y préparer |\n| **Habituation** possible | **Jamais vécu** de situation pareille |\n| **Contrôle** | **Pas de contrôle** |\n| Vécu par de **nombreuses personnes**, possibilité d'en **parler** | **Empreinte pour la vie** |\n| Moins perturbant, moins menaçant | Impact émotionnel **très fort**, aigu et chronique |\n| La menace se **dissipe** aisément | Rétablissement **lent** |\n\nLe **modèle adaptatif du stress** décrit une réaction **bio-physio-psychologique**. Le stress est **adapté** ou **dépassé**. La présence d'un événement compte aussi, et son **type**.\n\n#### Des stratégies adaptatives aux symptômes\n\n1. **Face à un événement traumatisant**, la personne met en place des **stratégies adaptatives**, ou stratégies de *coping*. Elle fait de même pour gérer un stress.\n2. **À court terme**, ces stratégies peuvent sembler **adaptées**.\n3. **À long terme**, elles deviennent **inadaptées**. Elles se transforment en **symptômes**, donc en troubles : c'est la pathologie.\n\n**Exemple ajouté** : après un accident, ne plus prendre la route apaise d'abord, puis limite la vie de la personne.\n\n**Ce qu'il faut en retenir** : « adaptation à court terme = symptômes à long terme ».",
       "notions": [
         "PTR-C03-N01",
         "PTR-C03-N02"
       ],
       "sources": [
         "Modèles dias 1-4",
-        "Notes de cours, p. 1"
+        "Notes de cours, p. 1",
+        "Notes d'une étudiante, p. 19",
+        "Synthèse d'une année précédente, p. 70"
       ]
     },
     {
       "titre": "2. Après l'événement : les phases",
-      "texte": "![États psychologiques après un événement potentiellement traumatisant](images/PTR-C03-F01.svg)\n\n1. **Réaction de stress**, au moment de l'événement. Elle peut s'accompagner d'un **état de choc**.\n2. **Stress aigu** : jusqu'à **1 mois**. Un premier repère est placé à **72 heures**.\n3. **PTSD** : à partir d'**1 mois**.\n4. PTSD **actuel** avant **6 mois**, **différé** à partir de 6 mois.\n\nUne **période de latence** peut séparer l'événement et les symptômes : la personne semble aller bien, puis les troubles apparaissent.\n\n#### Une temporalité d'un an\n\nQuand l'événement était **unique**, son **anniversaire** compte dans la prise en charge. Il ramène des **reviviscences**. Il faut donc **prévenir** la personne que ce moment peut être difficile (notes d'une étudiante).\n\n> **Synthèse d'une année précédente** : la temporalité d'un an ressemble à celle du **deuil**. La personne se rappelle : « il y a un an, il s'est passé cela ». Les dias ne font pas ce parallèle, mais il est tombé à l'examen d'août 2026, à propos du trauma de **type I**.",
+      "texte": "*Rappel : cette partie est déjà vue en partie dans le chapitre 2, section « Temporalité du traumatisme ».*\n\n![États psychologiques après un événement potentiellement traumatisant](images/PTR-C03-F01.svg)\n\n1. **Réaction de stress** : au moment de l'événement.\n2. **État de choc** : il part de cette réaction. Il se situe au moment de l'événement et dans les heures qui suivent, avant le repère de **72 heures**.\n3. **Stress aigu** : jusqu'à **1 mois**.\n4. **PTSD** : à partir d'**1 mois**. Il est **actuel** avant **6 mois**, **différé** à partir de 6 mois.\n\nUne **période de latence** peut séparer l'événement et les symptômes : la personne semble aller bien, puis les troubles apparaissent.\n\n#### Une temporalité d'un an\n\nQuand l'événement était **unique**, son **anniversaire** compte dans la prise en charge. Il ramène des **reviviscences**. Il faut donc **prévenir** la personne que ce moment peut être difficile (notes d'une étudiante).\n\n> **Synthèse d'une année précédente** : la temporalité d'un an ressemble à celle du **deuil**. La personne se rappelle : « il y a un an, il s'est passé cela ». Les dias ne font pas ce parallèle, mais il est tombé à l'examen d'août 2026, à propos du trauma de **type I**.",
       "notions": [
         "PTR-C03-N03",
         "PTR-C03-N04"
       ],
       "sources": [
         "Modèles dia 5",
+        "Notes de cours, p. 1",
         "Notes d'une étudiante, p. 19"
       ]
     },
     {
-      "titre": "3. Besoins des victimes",
-      "texte": "#### Cinq besoins\n\n1. **Besoins primaires** : se sentir en sécurité, être bien installé, dormir, aller à la toilette, boire et manger si le médecin le permet.\n2. **Information**.\n3. **Reconnaissance**.\n4. **Partage social**.\n5. **Rituel**.\n\nLes collègues et les responsables hiérarchiques peuvent parfois y participer.\n\n#### Comment y répondre\n\n- Traiter les besoins **dans l'ordre où ils se présentent**.\n- Un besoin non satisfait **revient**, souvent sous une autre forme, plus fréquente et plus intense.\n- Répondre dans le **même registre** que le besoin.\n- Les victimes viennent souvent avec leur demande **et** la solution qu'elles attendent.",
-      "notions": [
-        "PTR-C03-N05"
-      ],
-      "sources": [
-        "Modèles dias 6-7"
-      ]
-    },
-    {
-      "titre": "4. Intervenir selon le moment",
-      "texte": "| Moment | Aide |\n|---|---|\n| **Immédiate** (dans les 48 h) | ① **Defusing**, ② **débriefing**. Approche globale : sécurisation, soutien, psychoéducation |\n| **Légèrement différée** | Soutien **psychothérapeutique**, par exemple pour un deuil « figé » ou « gelé ». Approche globale : soutien, psychoéducation |\n| **Différée** (15, 20 ou 30 ans) | Par exemple, une approche **psychanalytique** |\n\nUne flèche accompagne tout le schéma : **reconnaissance**, puis **recouvrement** du trauma, jusqu'à la **véracité historique**. Le cours ne l'explique pas davantage.\n\n> **Écart entre les dias** : ce schéma place le débriefing dans l'intervention immédiate. D'autres dias du cours le placent **après**, dans les soins **post-immédiats**. Dans l'immédiat, elles prévoient le **defusing**, et pas de débriefing.",
-      "notions": [
-        "PTR-C03-N06"
-      ],
-      "sources": [
-        "Modèles dias 8, 35",
-        "Méthodes d'intervention dias 4, 9"
-      ]
-    },
-    {
-      "titre": "5. Modèles du stress, à l'origine des modèles du trauma",
-      "texte": "Quatre modèles du stress ont **inspiré** ceux du trauma (notes de cours) :\n\n- **Selye** : théorie du **syndrome général d'adaptation**.\n- **Lazarus** : approche **transactionnelle**.\n- **Laborit** : **inhibition de l'action**.\n- **Karasek** : **demande psychologique et latitude décisionnelle**.\n\nLe cours les nomme sans les détailler.",
-      "notions": [
-        "PTR-C03-N07"
-      ],
-      "sources": [
-        "Modèles dias 9-10",
-        "Notes de cours, p. 1"
-      ]
-    },
-    {
-      "titre": "6. Modèles psychodynamiques : l'effraction",
-      "texte": "#### Définition (Morgan, 2012)\n\nLe traumatisme psychique est une **effraction du psychisme** et un **débordement de ses défenses** par des excitations violentes. Elles viennent d'un événement stressant, ou menaçant pour la vie ou pour l'intégrité physique ou psychique.\n\n#### Stress et traumatisme : deux notions distinctes (Lebigot, 2006)\n\n![Appareil psychique : menace externe et menace interne (Lebigot, 2006)](images/PTR-C03-F02.svg)\n\nLe stress est la **partie émergée** du traumatisme. Dans la plupart des événements traumatogènes, la menace est double.\n\n| Stress | Trauma |\n|---|---|\n| Menace **externe** | Menace **interne** |\n| **Déforme** l'appareil psychique pour un temps | Le **traverse** : effraction |\n| Retour à la normale quand le stress disparaît ; déformation **permanente** s'il est prolongé (burnout) | Modifie l'**intérieur** : état de **fragmentation** |\n\nLes deux dernières lignes viennent des notes de cours.\n\n**En thérapie** : remettre les morceaux ensemble, refaire un tout cohérent et lui redonner un **sens** (notes de cours). Le débriefing a le même but : un « puzzle » commun.\n\n**Limites** : le cours n'en donne pas.",
+      "titre": "3. Modèle psychodynamique (Lebigot, 2006)",
+      "texte": "#### Définition du traumatisme psychique (Morgan, 2012)\n\nC'est un phénomène d'**effraction du psychisme** et de **débordement de ses défenses** par des **excitations violentes**. Elles viennent d'un événement stressant, ou menaçant pour la vie ou pour l'intégrité physique ou psychique.\n\n**L'image** : un vase qui **déborde**. La personne ne sait pas faire face (synthèse).\n\n**Mécanismes de défense** : c'est le vocabulaire psychodynamique. En TCC, on parle plutôt de **stratégies de *coping*** (notes de cours).\n\n#### Stress et traumatisme : deux notions bien distinctes (Lebigot, 2006)\n\n![Appareil psychique : menace externe et menace interne (Lebigot, 2006)](images/PTR-C03-F02.svg)\n\nLe stress est la **partie émergée** du traumatisme. Dans la plupart des événements traumatogènes, la menace est **externe**, mais **aussi interne**.\n\n| Stress | Traumatisme |\n|---|---|\n| Menace **externe** sur l'appareil psychique | Menace **interne** |\n| **Déforme** l'appareil psychique pour un temps | **Effraction** : le trauma entre dans le psychisme |\n| Retour à la normale quand le stress disparaît ; déformation **permanente** s'il est prolongé (burnout) | Modifie l'**intérieur** : **état de fragmentation du psychisme**, en plusieurs parties |\n\nLa dernière ligne vient des notes de cours.\n\n#### En thérapie (notes de cours)\n\n- Remettre les **morceaux ensemble** et refaire un **tout cohérent**.\n- Redonner un **sens**, pour aider la personne à **dépasser** l'événement.\n- **Parallèle avec le débriefing** : on y cherche un « **puzzle** » commun, une perception **globale** de l'événement.\n\n**Limites** : le cours n'en donne pas.",
       "notions": [
         "PTR-C03-N08",
         "PTR-C03-N09"
       ],
       "sources": [
         "Modèles dias 11-13",
-        "Notes de cours, p. 1"
+        "Notes de cours, p. 1",
+        "Notes d'une étudiante, p. 19-20",
+        "Synthèse d'une année précédente, p. 72"
       ],
       "refs": [
         "PTR-C03-R01"
       ]
     },
     {
-      "titre": "7. Quatre modèles cognitivo-comportementaux",
-      "texte": "Leur avantage : ils permettent d'**expliquer aux victimes leurs propres réactions**.\n\n1. **Conditionnement** : Mowrer (1960).\n2. **Traitement émotionnel** : Foa, Steketee et Rothbaum (1989).\n3. **Adaptation au stress traumatique**, ou interprétation attributionnelle : Joseph, Williams et Yule (1995).\n4. **Traitement de l'information** : Horowitz (1986).\n\nIls ne s'opposent pas, ils se **complètent** (notes d'une étudiante).",
+      "titre": "4. Quatre modèles cognitivo-comportementaux",
+      "texte": "Leur avantage : ils permettent d'**expliquer aux victimes leurs réactions** lors d'une situation traumatisante.\n\n1. **Modèle du conditionnement** : Mowrer (1960). *Section 5.*\n2. **Modèle de traitement émotionnel** : Foa, Steketee et Rothbaum (1989). *Sections 6 et 7.*\n3. **Modèle de l'interprétation attributionnelle**, ou d'adaptation au stress traumatique : Joseph, Williams et Yule (1995). *Section 8.*\n4. **Modèle du traitement de l'information** : Horowitz (1986). *Section 9.*\n\nLes quatre sont comparés dans la *section 10*.\n\n#### Aucun n'est meilleur que les autres\n\nChaque modèle vient avec sa **grille de lecture** et tente d'expliquer le traumatisme. Ils ne s'opposent pas : ils se **complètent** les uns les autres (synthèse et notes d'une étudiante).\n\n**Deux noms pour le même modèle** : le cours appelle le modèle de Joseph et al. « adaptation au stress traumatique » dans sa liste, puis « **interprétation attributionnelle** » partout ailleurs. À l'examen, écrivez le second.",
       "notions": [
         "PTR-C03-N10"
       ],
       "sources": [
         "Modèles dias 14-15",
-        "Notes d'une étudiante, p. 25"
+        "Notes d'une étudiante, p. 25",
+        "Synthèse d'une année précédente, p. 72"
       ],
       "refs": [
         "PTR-C03-R02",
@@ -100,116 +74,96 @@
       ]
     },
     {
-      "titre": "8. Mowrer (1960) : le conditionnement classique",
-      "texte": "Mowrer reprend ici le conditionnement de **Pavlov** (notes de cours). Il est **aversif** : un stimulus neutre devient un signal de danger.\n\n![Conditionnement classique aversif, avec l'exemple d'un accident](images/PTR-C03-F03.svg)\n\n#### L'exemple de l'accident (notes de cours)\n\n1. **Avant** : la sirène ou l'odeur d'essence sont des stimuli **neutres** (SN). Aucune réaction.\n2. **Pendant** : l'accident est un stimulus **inconditionnel** (SI). Il provoque la peur, réponse **inconditionnelle** (RI). Les SN sont présents **au même moment**.\n3. **Après** : la sirène seule est devenue un stimulus **conditionnel** (SC). Elle provoque la peur et le souvenir, réponse **conditionnelle** (RC).\n\nLa dia illustre le même principe avec le **chien**, la cloche et la nourriture.\n\n#### Trois phénomènes (exemples des notes de cours)\n\n- **Acquisition** : le lien se crée.\n- **Extinction ou maintien** : avec le temps, le SC redevient neutre. Sinon, les symptômes se maintiennent ou s'aggravent.\n- **Généralisation ou discrimination** : la peur s'étend à d'autres stimuli (tous les hommes chauves), ou reste précise (les voitures rouges).\n\n#### Explique\n\nLes **reviviscences**, qui sont **multisensorielles**, et l'**hyperactivité neurovégétative** (notes de cours). Tous les sens peuvent être conditionnés : un bruit, une odeur, une image, un contact, un goût.\n\n**En thérapie** : faire en sorte que le SC **redevienne neutre** (notes de cours).",
+      "titre": "5. Mowrer (1960) : le modèle du conditionnement",
+      "texte": "Le modèle réunit deux mécanismes, qui se **complètent** (notes d'une étudiante) :\n\n| Conditionnement classique | Conditionnement opérant |\n|---|---|\n| La personne **réagit** : elle ne contrôle pas sa réponse | La personne **agit** sur son environnement |\n| Pavlov | Skinner |\n| Explique la **reviviscence** | Explique l'**évitement** |\n\n#### Conditionnement classique aversif (Pavlov)\n\n![Conditionnement classique aversif, avec l'exemple d'un accident](images/PTR-C03-F03.svg)\n\n1. **Avant** : la sirène ou l'odeur d'essence sont des **stimuli neutres** (SN). Aucune réaction.\n2. **Pendant** : l'accident est un **stimulus inconditionnel** (SI). Il provoque la peur, réponse **inconditionnelle** (RI).\n3. **Après** : la sirène seule est devenue un **stimulus conditionnel** (SC). Elle provoque la peur et le souvenir, réponse **conditionnelle** (RC).\n\n**La temporalité est décisive.** Le SN et le SI doivent survenir **en même temps** : c'est cette **simultanéité**, avec le choc émotionnel, qui crée le lien (notes de cours et synthèse).\n\n**Tous les sens peuvent être touchés.** Un bruit, une odeur, une image, un contact ou un goût : chaque SN présent peut devenir un SC. C'est pourquoi la reviviscence est **multisensorielle** (notes de cours).\n\nLa dia illustre le même principe avec le **chien**, la cloche et la nourriture.\n\n#### Ce que devient le lien\n\n**1. Acquisition** : le lien se crée.\n\n**2. Extinction ou maintien**\n\n- **Extinction** : avec le temps, le SC redevient un SN. Les symptômes disparaissent.\n- **Maintien**, voire **aggravation** : le lien reste. Le modèle n'explique pas pourquoi l'un ou l'autre se produit (synthèse).\n\n**3. Quand le lien se maintient : généralisation ou discrimination**\n\n- **Généralisation** : la peur s'étend à **d'autres stimuli neutres**. Exemple : agressée par un homme chauve, une femme a peur de tous les hommes chauves.\n- **Discrimination** : la peur reste **spécifique**. Exemple : percuté par une voiture rouge, un patient a peur des seules voitures rouges.\n\n#### Conditionnement opérant (Skinner)\n\n![Conditionnement négatif : l'évitement soulage, donc il se répète](images/PTR-C03-F04.svg)\n\nLa personne développe des comportements qui sont des **stratégies d'adaptation**. Leur effet les **renforce** : c'est le **mécanisme de renforcement négatif**. L'exemple de l'évitement :\n\n1. La personne s'approche d'un élément conditionnel : l'anxiété **monte**.\n2. Elle **évite** : l'anxiété chute. Le **soulagement** est très prononcé.\n3. Ce soulagement est agréable, donc il **renforce l'évitement** et la peur.\n4. **À court terme**, le stress baisse. **À long terme**, l'évitement **entretient** la pathologie : l'événement n'est pas **élaboré**, donc pas **dépassé** (notes de cours et synthèse).\n\n**« Négatif » ne veut pas dire mauvais** : quelque chose de désagréable, ici l'anxiété, est **retiré**. Le schéma du cours parle de « conditionnement négatif » ; à l'examen, écrivez **renforcement négatif**.\n\n#### Ce que le modèle explique\n\n- **Classique** : les **reviviscences** et l'**hyperactivité neurovégétative** (notes de cours).\n- **Opérant** : l'**évitement** et les **comportements addictifs**.\n\n**En thérapie** : faire en sorte que le SC **redevienne neutre**, et casser l'évitement par l'**exposition** (notes de cours et notes d'une étudiante).\n\n#### Limites du modèle\n\n1. Il **n'explique pas tous les symptômes**, par exemple les aspects **dépressifs** (notes de cours).\n2. Il laisse **peu de place à la subjectivité et à l'expérience phénoménologique** des victimes, c'est-à-dire à leur vécu.",
       "notions": [
         "PTR-C03-N11",
-        "PTR-C03-N12"
-      ],
-      "sources": [
-        "Modèles dias 16-18, 20",
-        "Notes de cours, p. 2"
-      ],
-      "refs": [
-        "PTR-C03-R02"
-      ]
-    },
-    {
-      "titre": "9. Mowrer (1960) : le conditionnement opérant, et les limites",
-      "texte": "Ici, la personne **agit** sur son environnement (Skinner, notes de cours).\n\n![Conditionnement négatif : l'évitement soulage, donc il se répète](images/PTR-C03-F04.svg)\n\n#### Le renforcement négatif\n\n1. La personne s'approche d'un élément conditionnel : l'anxiété **monte**.\n2. Elle **évite** : l'anxiété chute, le soulagement est très fort.\n3. Ce soulagement **renforce l'évitement et la peur**. Les symptômes sont maintenus.\n\nL'évitement est donc efficace à court terme, mais inadapté à long terme : rien n'est **élaboré** (notes de cours).\n\n#### Explique\n\nL'**évitement** et les **comportements addictifs**.\n\n**Les deux conditionnements se complètent** (notes d'une étudiante) : le classique explique la reviviscence, l'opérant explique l'évitement.\n\n#### Limites\n\n1. Il **n'explique pas tous les symptômes**, par exemple les aspects **dépressifs** (notes de cours).\n2. Il laisse **peu de place à la subjectivité** et à l'expérience vécue des victimes.",
-      "notions": [
+        "PTR-C03-N12",
         "PTR-C03-N13",
         "PTR-C03-N14"
       ],
       "sources": [
-        "Modèles dias 19-20",
+        "Modèles dias 16-20",
         "Notes de cours, p. 2",
-        "Notes d'une étudiante, p. 21"
+        "Notes d'une étudiante, p. 20-21",
+        "Synthèse d'une année précédente, p. 72-74"
       ],
       "refs": [
         "PTR-C03-R02"
       ]
     },
     {
-      "titre": "10. Foa et al. (1989) : le traitement émotionnel",
-      "texte": "#### L'idée\n\nUn lien entre un stimulus et une réponse, autrefois **neutre ou sécurisant**, reçoit une **signification de danger**. Exemple : prendre la voiture.\n\nL'**interprétation cognitive** crée ces **liens pathologiques**. Ils forment une **structure de la peur**. Ils restent là, même quand la situation est redevenue **sûre** (notes de cours).\n\n#### Deux structures de peur chez une victime de viol\n\n![Structure de la peur : normale, puis post-traumatique (Foa et Rothbaum, 1998)](images/PTR-C03-F05.svg)\n\n- **Peur normale** : « dangereux » est relié à ce qui l'était vraiment, soit le viol, l'attaque et l'arme.\n- **Peur post-traumatique** : « dangereux » est aussi relié à **être seule**, à la **banlieue**, aux hommes **chauves** ou **grands**.\n- **L'image de soi change** : la victime se voit **confuse** et **incompétente**, parce qu'elle a crié ou a été paralysée.\n\n**Ce qu'il faut en retenir** : la peur est normale. Ce sont les **liens en trop** qui la rendent pathologique.\n\n#### Explique\n\nLa peur pathologique, les **reviviscences**, les **flashbacks**, l'**hyperactivité neurovégétative** et l'**évitement**.\n\nCes liens nourrissent aussi une image et des **croyances négatives** de soi, des autres et du monde (notes de cours).\n\n**En thérapie** : défaire ces liens. C'est difficile si le milieu est **toujours dangereux** (notes de cours).\n\n**Limites** : le cours n'en donne pas.",
+      "titre": "6. Foa et al. (1989) : le modèle de traitement émotionnel",
+      "texte": "#### L'idée\n\nUn **lien stimulus-réponse** (S-R), autrefois **neutre ou sécuritaire**, reçoit une **signification de danger**. Exemple : prendre la voiture.\n\n- C'est l'**interprétation cognitive** qui crée ces **liens pathologiques**. Les notes de cours parlent de **distorsion cognitive** : la réalité est perçue de façon déformée.\n- L'association pathologique est un **nouveau lien**, entre un élément **neutre** et un sentiment de **danger** ou d'insécurité.\n- Ce lien **reste**, même quand la situation est **sécurisée** (notes de cours).\n\nL'ensemble de ces liens forme la **structure de la peur**.\n\n#### Peur normale ou peur pathologique ?\n\n![Structure de la peur : normale, puis post-traumatique (Foa et Rothbaum, 1998)](images/PTR-C03-F05.svg)\n\n| Structure de peur normale | Structure de peur post-traumatique |\n|---|---|\n| La peur est **justifiée** : elle repose sur des associations logiques | Des associations **non fondées** s'ajoutent |\n| « Dangereux » est relié au viol, à l'attaque et à l'arme | « Dangereux » est aussi relié à **être seule**, à la **banlieue**, aux hommes **chauves** ou **grands** |\n| La victime a crié, ou a été paralysée | Elle en conclut qu'elle est **confuse** et **incompétente** |\n\nLe traumatisme ajoute donc deux choses (synthèse) :\n\n1. des **composantes** : la confusion et l'incompétence ;\n2. des **connexions** : le danger relié à d'autres éléments.\n\nLa **perception d'elle-même** change, comme sa vision des autres et du monde : les liens nourrissent des **croyances négatives** (notes de cours).\n\n**Ce qu'il faut en retenir** : la peur est normale. Elle devient pathologique quand elle est structurée avec des **liens pathologiques**.\n\n#### Ce que le modèle explique\n\nLa **peur pathologique**, les **reviviscences**, les **flash-back**, l'**hyperactivité neurovégétative** et les **évitements**.\n\n**En thérapie** : travailler sur ces liens, pour les défaire ou les affaiblir. C'est compliqué si le milieu est **toujours dangereux** (notes de cours et notes d'une étudiante).\n\n**Limites** : le cours n'en donne pas.",
       "notions": [
         "PTR-C03-N15",
         "PTR-C03-N16"
       ],
       "sources": [
         "Modèles dias 21-22",
-        "Notes de cours, p. 3"
+        "Notes de cours, p. 3",
+        "Notes d'une étudiante, p. 22",
+        "Synthèse d'une année précédente, p. 74-75"
       ],
       "refs": [
         "PTR-C03-R03"
       ]
     },
     {
-      "titre": "11. Rauch et Foa (2006) : la structure de peur précisée",
-      "texte": "Les **structures de peur** sont des chaînes d'associations entre des **stimuli**, des **réponses** et des **pensées** liées au trauma. Elles permettent au survivant de **reconnaître le danger** pour l'éviter. Il reste en alerte et anticipe la peur (notes de cours).\n\nDeux systèmes seraient en jeu quand la réponse devient pathologique :\n\n1. des **associations excessives** : stimuli sans rapport avec le danger, réponses inadaptées ;\n2. des **cognitions négatives** sur le **monde** (« le monde est complètement dangereux ») et sur **soi** (« je suis complètement incompétent »).\n\n**Exemple** (notes d'une étudiante) : contourner un parc la nuit n'est pas excessif. Ne plus jamais prendre le bus l'est.",
+      "titre": "7. Rauch et Foa (2006) : les structures de peur",
+      "texte": "Les **structures de peur** sont des **chaînes d'associations** entre des **stimuli**, des **réponses** et des **pensées** liées aux traumas.\n\n#### Le mode survivant\n\nElles permettent au **survivant** de **reconnaître le danger** pour l'éviter. Mais il **continue à chercher** ce danger : « je dois être attentif, au cas où il survient à nouveau ». Il survit en **état d'alerte** et **anticipe** la peur (notes de cours).\n\n#### Deux systèmes en jeu dans les réponses pathologiques\n\n1. Des **associations excessives** : des **stimuli impertinents**, c'est-à-dire sans rapport avec le danger, et des **réponses inadaptées** à ces stimuli.\n2. Une tendance à développer des **cognitions pathologiques négatives** sur le **monde** (« le monde est complètement dangereux ») et sur **soi** (« je suis complètement incompétent »).\n\nCes cognitions sont parfois **très ancrées** dans le fonctionnement de la personne (notes de cours).\n\n**Exemple** (notes d'une étudiante) : contourner un parc la nuit n'est pas excessif. Ne plus jamais prendre le bus l'est.",
       "notions": [
         "PTR-C03-N17"
       ],
       "sources": [
         "Modèles dia 23",
         "Notes de cours, p. 3",
-        "Notes d'une étudiante, p. 23"
+        "Notes d'une étudiante, p. 22-23",
+        "Synthèse d'une année précédente, p. 75"
       ],
       "refs": [
         "PTR-C03-R06"
       ]
     },
     {
-      "titre": "12. Joseph et al. (1995) : les attributions causales",
-      "texte": "La personne cherche à **comprendre** et à donner un **sens** à ce qui lui arrive (notes de cours). Elle **réévalue** (*reappraisal*) les causes, les enjeux et les conséquences.\n\n#### Trois axes d'attribution\n\n| Axe | Exemple |\n|---|---|\n| ① **Interne** ou **externe** | « C'est ma faute » ou « c'est la faute de l'autre » |\n| ② **Stable** ou **temporaire** | « C'est toujours comme ça » ou « mauvais endroit, mauvais moment » |\n| ③ **Globale** ou **spécifique** | « Tous les hommes sont dangereux » ou « cet homme l'était » (exemple ajouté) |\n\n#### Ce que cela change (notes de cours)\n\n| Attribution interne | Attribution externe |\n|---|---|\n| Remise en question, **estime de soi en baisse** | Évitements, reviviscences |\n| Versant plutôt **dépressif** | Versant plutôt **anxieux** |\n\n- Entre interne et externe, **aucune ne protège** du trauma. Seul le tableau change.\n- Les conséquences dépendent de la **personnalité**, c'est-à-dire de la façon d'attribuer de la personne sur les **trois axes**.\n- L'attribution **temporaire** protège **beaucoup**. L'attribution **spécifique** protège **aussi**.\n- **Globale** veut dire généralisation, **spécifique** veut dire discrimination. En se généralisant, une attribution temporaire et spécifique devient stable et globale.\n\n#### Le profil le plus à risque (dias 77-78)\n\n- **Plus de risque** : attribution **interne, stable et globale**. « J'ai quelque chose qui attire les malheurs, et ce sera toujours ainsi. »\n- **Moins de risque** : attribution **externe, temporaire et spécifique**. « Cette situation était risquée et dangereuse, elle ne se reproduira plus. »\n\nPour l'**anxiété**, le profil **externe, stable et globale** est un **lien entre deux idées** du cours : il n'y est pas écrit tel quel.\n\n**Nuance** : l'effet dépend de l'**événement** et du contrôle que la personne pense avoir.\n\n- Après une **agression sexuelle**, l'attribution **interne** augmente le risque de PTSD et de dépression.\n- Après un **accident de voiture**, c'est l'attribution **externe** qui augmente ces deux risques.\n\n**En thérapie** : modèle cognitiviste, utile pour la **restructuration cognitive**. On rééquilibre les attributions (notes d'une étudiante).",
+      "titre": "8. Joseph et al. (1995) : le modèle de l'interprétation attributionnelle",
+      "texte": "La personne a besoin de **comprendre** ce qui lui arrive et de lui donner un **sens**. Elle fait un **reappraisal**, une **réévaluation**, des causes, des enjeux et des conséquences.\n\n#### L'attribution causale de l'événement : trois axes\n\n| Axe | Ce que cela veut dire |\n|---|---|\n| ① **Interne** | La cause, c'est **moi** : « c'est ma faute » |\n| ① ou **externe** | La cause, c'est l'**autre** ou la situation : « c'est la faute de l'autre » |\n| ② **Stable** | **Récurrent et permanent** : « ça m'arrive tout le temps, ça ne changera jamais » |\n| ② ou **temporaire** | **Éphémère** : « mauvais endroit, mauvais moment » |\n| ③ **Globale** | **Généralisation** : « agressée dans un bus, je trouve tous les bus dangereux » |\n| ③ ou **spécifique** | **Discrimination** : « attaqué par un pitbull, je n'ai peur que des pitbulls » |\n\nUne dia plus loin dit « **instable** » au lieu de « temporaire ». C'est la même idée ; à l'examen, écrivez **temporaire**.\n\n#### Interne ou externe : le tableau change (notes de cours)\n\n| Attribution interne | Attribution externe |\n|---|---|\n| Remise en question, **estime de soi en baisse** | Évitements, reviviscences |\n| Versant plutôt **dépressif** | Versant plutôt **anxieux** |\n\n**Aucune des deux ne protège** du trauma. Leurs conséquences dépendent de la **personnalité**, c'est-à-dire de la façon d'attribuer de la personne sur les **trois axes**.\n\n#### Ce qui protège\n\n- **Temporaire** : protège **beaucoup**.\n- **Spécifique** : protège **aussi**.\n- En se **généralisant**, une attribution temporaire et spécifique devient stable et globale (notes de cours).\n\n#### Le profil le plus à risque\n\nLe cours appelle cela le **style attributionnel** de la victime.\n\n- **Plus de risque** : **interne, stable et globale**. « J'ai quelque chose qui attire les malheurs, et ce sera toujours ainsi. »\n- **Moins de risque** : **externe, temporaire et spécifique**. « Cette situation était risquée et dangereuse, elle ne se reproduira plus. »\n\n**Et pour les symptômes anxieux ?** Le cours ne donne pas de profil complet. On le construit en deux temps : l'anxiété va avec **externe** ; le risque augmente avec **stable et globale**. Cela donne **externe, stable et globale**.\n\n**Nuance** : l'effet dépend de l'**événement** et de la **perception de contrôle**.\n\n- Après une **agression sexuelle**, l'attribution **interne** augmente le risque de PTSD et de dépression.\n- Après un **accident de voiture**, c'est l'attribution **externe**.\n\n#### Le schéma du modèle\n\n![Modèle de Joseph, Williams et Yule (1995)](images/PTR-C03-F06.svg)\n\n**Le chemin principal**\n\n1. Les **stimuli de l'événement** **génèrent** des **représentations** de l'événement.\n2. Ces représentations sont **interprétées** par des **attributions causales**, qui amènent des **pensées automatiques** et des **réinterprétations**.\n\n**Quatre éléments influencent l'interprétation**\n\n1. **Contexte et soutien social** : un milieu socio-économique **précaire** est plus à risque.\n2. **Facteurs mentaux et de personnalité** : réseaux cognitifs, styles cognitifs, schémas.\n3. **États émotionnels**.\n4. **Gestion du stress** : stratégies actives, stratégies d'évitement, inhibition, inquiétude. C'est la capacité d'**adaptation au stress traumatique**.\n\n**La relation est réciproque** pour trois d'entre eux : la personnalité, les états émotionnels et la gestion du stress agissent sur l'interprétation, qui agit sur eux en retour. Le contexte social, lui, échange avec la **gestion du stress**.\n\n**Les autres flèches** : la personnalité et le contexte social agissent aussi sur les **représentations** ; les représentations et les états émotionnels agissent aussi sur la **gestion du stress**.\n\n**En une phrase** : l'interprétation part des **attributions causales** et prend en compte tous les éléments du **contexte** du trauma (notes de cours).\n\n#### En thérapie\n\nC'est un **modèle cognitiviste** : il cherche les **causes cognitives** des symptômes. Il est donc utile pour la **restructuration cognitive**. On réévalue les attributions, pour les rendre plus équilibrées (notes d'une étudiante).\n\n**Limites** : le cours n'en donne pas.",
       "notions": [
         "PTR-C03-N18",
         "PTR-C03-N19",
-        "PTR-C03-N20"
-      ],
-      "sources": [
-        "Modèles dias 24, 77-78",
-        "Notes de cours, p. 4",
-        "Notes d'une étudiante, p. 23"
-      ],
-      "refs": [
-        "PTR-C03-R04"
-      ]
-    },
-    {
-      "titre": "13. Joseph et al. (1995) : le schéma du modèle",
-      "texte": "![Modèle de Joseph, Williams et Yule (1995)](images/PTR-C03-F06.svg)\n\n#### Le lire dans l'ordre (notes de cours)\n\n1. Les **stimuli** de l'événement créent des **représentations**.\n2. Ces représentations sont **interprétées** : pensées automatiques, réinterprétations, attributions causales.\n3. L'interprétation agit sur les **états émotionnels** et sur la **gestion du stress**, et les deux agissent sur elle en retour.\n4. La **gestion du stress** prend plusieurs formes : stratégies actives, évitement, inhibition, inquiétude. Elle dépend aussi des représentations et des émotions.\n\n#### Deux influences\n\n- Les **facteurs mentaux et de personnalité** (réseaux et styles cognitifs, schémas) agissent sur les représentations et sur l'interprétation, qui les modifie en retour.\n- Le **contexte et le soutien social** agissent sur les représentations, l'interprétation et la gestion du stress, qui agit sur eux en retour. Un milieu **précaire** augmente le risque (notes de cours).\n\n**Explique** : comment l'interprétation de l'événement part des attributions causales et dépend du contexte (notes de cours).\n\n**Limites** : le cours n'en donne pas.",
-      "notions": [
+        "PTR-C03-N20",
         "PTR-C03-N21"
       ],
       "sources": [
-        "Modèles dia 25",
-        "Notes de cours, p. 5"
+        "Modèles dias 24-25, 76-78",
+        "Notes de cours, p. 4-5",
+        "Notes d'une étudiante, p. 23-24",
+        "Synthèse d'une année précédente, p. 75-76"
       ],
       "refs": [
         "PTR-C03-R04"
       ]
     },
     {
-      "titre": "14. Horowitz (1986) : le traitement de l'information",
-      "texte": "Le modèle compare l'esprit à un **ordinateur** (notes de cours). L'événement crée une **surcharge cognitive** : trop d'informations, impossibles à traiter. Cela expliquerait l'**amnésie traumatique** (notes de cours).\n\n![Modèle d'Horowitz (1986) : réactions normales et pathologiques](images/PTR-C03-F07.svg)\n\n#### Les phases normales\n\n1. **Protestation** : peur, tristesse, rage. La personne se bat contre l'événement, pour **réduire le stress** (notes de cours).\n2. **Évitement**, ou déni : refus de faire face à la mémoire.\n3. **Intrusion** : pensées intrusives, reviviscences.\n4. **Oscillation** : aller-retour entre évitement et intrusion.\n5. **Intégration** : faire face à la réalité de ce qui est arrivé.\n6. **Résolution** : poursuivre sa vie.\n\nAu fil des deux dernières phases, l'événement est « **digéré** » (notes de cours et notes d'une étudiante).\n\nLa dia 26 ne cite pas l'intégration ; le schéma de la dia 27 la montre.\n\n#### Quand le passage se bloque\n\n| Passage difficile vers… | Réaction pathologique |\n|---|---|\n| la **protestation** | **Submersion** : anéanti par la réaction immédiate |\n| le **déni** | **Panique ou épuisement** : les émotions s'intensifient |\n| l'**intrusion** | **Évitement extrême** : drogue ou alcool contre la douleur |\n| l'**intégration** | **États d'immersion** : images et pensées persistantes |\n| la **résolution** | **Réponses psychosomatiques** ; **troubles caractériels**, à long terme (notes de cours) : aimer ou travailler devient difficile |\n\n**Explique** : la **surcharge** au moment de l'événement (notes de cours), puis l'alternance entre évitement et intrusion. Elle fait partie des réactions **normales**. Le modèle rassure les personnes qui ont l'impression de devenir folles (notes d'une étudiante).\n\n**Limites** : le cours n'en donne pas.",
+      "titre": "9. Horowitz (1986) : le modèle du traitement de l'information",
+      "texte": "Le modèle compare le cerveau à un **ordinateur** (notes de cours).\n\n#### Le départ : une surcharge cognitive\n\nL'événement crée une **surcharge cognitive**. Trop d'informations arrivent **en même temps**, par les cinq sens : la personne **ne parvient pas à tout traiter**. Elles ne peuvent pas être **assimilées immédiatement**, mais elles peuvent l'être plus tard. Cela expliquerait l'**amnésie traumatique** (notes de cours et synthèse).\n\n![Modèle d'Horowitz (1986) : réactions normales et pathologiques](images/PTR-C03-F07.svg)\n\n#### Les réactions normales\n\n1. **Protestation** : peur, tristesse, rage. La personne **se bat contre l'événement** et essaie de traiter **tous les stimuli**. Le but : réduire le stress (notes de cours).\n2. **Évitement**, ou **déni** : refus de faire face à la **mémoire de l'événement**.\n3. **Intrusion** : pensées intrusives, reviviscences.\n4. **Intégration** : faire face à la **réalité** de ce qui est arrivé.\n5. **Résolution** : l'événement est **digéré**, intégré. La personne poursuit sa vie.\n\n**L'oscillation** : le cours parle de « phase d'oscillation », mais ce n'est pas une étape de plus. Ce sont des **allers-retours entre l'évitement et l'intrusion**.\n\n#### Les réactions pathologiques\n\nÀ chaque étape, la réaction peut devenir **pathologique** au lieu d'évoluer.\n\n| Au lieu de… | Réaction pathologique |\n|---|---|\n| **Protestation** | **Submersion** : anéantie par la réaction émotive immédiate, la personne est submergée par ses émotions et ses cognitions |\n| **Évitement (déni)** | **Panique ou épuisement** : les émotions s'intensifient, la réaction est disproportionnée |\n| **Intrusion** | **Évitement extrême** : excessif, avec consommation de drogue ou d'alcool pour prévenir la douleur |\n| **Intégration** | **États d'immersion** : reviviscences persistantes, images et pensées perturbantes |\n| **Résolution** | **Réponses psychosomatiques** : plaintes physiques, surtout face à un stimulus qui rappelle l'événement |\n| **Résolution**, à long terme | **Troubles caractériels** : la capacité d'aimer ou de travailler est perturbée |\n\n#### Ce que le modèle explique\n\n- La **surcharge** au moment de l'événement (notes de cours).\n- L'alternance entre **évitement** et **intrusion** : elle est **normale**, si elle diminue peu à peu (synthèse). Cela rassure les personnes qui ont l'impression de devenir folles (notes d'une étudiante).\n\n**Limites** : le cours n'en donne pas.",
       "notions": [
         "PTR-C03-N22",
         "PTR-C03-N23"
       ],
       "sources": [
-        "Modèles dias 26-27",
+        "Modèles dias 26-28",
         "Notes de cours, p. 6",
-        "Notes d'une étudiante, p. 24-25"
+        "Notes d'une étudiante, p. 24-25",
+        "Synthèse d'une année précédente, p. 76-77"
       ],
       "refs": [
         "PTR-C03-R05"
       ]
     },
     {
-      "titre": "15. Résumé : comparer les quatre modèles",
-      "texte": "Tableau du cours, adapté de Brillon et al. (1996). Il ne contient **aucun modèle nouveau**. Il date Foa de **1986**, au lieu de 1989.\n\n#### Mowrer\n\n- **L'événement est vu comme** : un stimulus inconditionnel aversif.\n- **Pourquoi un PTSD** : conditionnement classique et opérant, renforcement négatif de l'évitement.\n- **Explique bien** : détresse et réactions physiologiques face aux rappels ; évitement.\n- **En thérapie** : exposition, en vrai (*in vivo*) et en imagination.\n\n#### Foa et al.\n\n- **L'événement est vu comme** : un stimulus inconditionnel aversif, qui crée une structure de peur.\n- **Pourquoi un PTSD** : un sens de danger donné à des associations neutres. La structure de peur s'élargit.\n- **Ce qui influence** : perception d'incontrôle et d'imprévisibilité, sentiment d'incompétence.\n- **Explique bien** : toutes les reviviscences, l'évitement, l'activation neurovégétative.\n- **En thérapie** : exposition, en vrai et en imagination.\n\n#### Joseph et al.\n\n- **L'événement est vu comme** : impossible à intégrer, cognitivement et émotivement.\n- **Pourquoi un PTSD** : interprétation de la cause, des conséquences et des émotions.\n- **Ce qui influence** : personnalité, contexte et soutien social.\n- **Explique bien** : perte d'intérêt, détachement, restriction des affects, avenir bouché, irritabilité.\n- **En thérapie** : restructuration cognitive des interprétations, des attributions et des croyances fondamentales.\n\n#### Horowitz\n\n- **L'événement est vu comme** : une énorme source d'information, impossible à assimiler tout de suite.\n- **Pourquoi un PTSD** : évitement, face à une tendance naturelle à intégrer l'information.\n- **Ce qui influence** : styles cognitifs, mécanismes de défense.\n- **Explique bien** : souvenirs, rêves, flashbacks, évitement et émoussement.\n- **En thérapie** : restructuration cognitive, et travail sur les significations inconscientes.\n\n#### À savoir sur ce tableau\n\nLa dia donne des codes (B1, C4…). Ce sont ceux du **DSM-IV** (notes d'une étudiante), écrits ici en toutes lettres.\n\nPour **Mowrer**, le tableau retient seulement les réactions face aux **rappels**. Les notes de cours disent plus largement qu'il explique les **reviviscences**.\n\n**Ce qu'il faut en retenir** : Mowrer et Foa expliquent surtout la **peur**, et soignent par l'**exposition**. Joseph explique mieux le versant **dépressif**. Joseph et Horowitz passent par la **restructuration cognitive**.",
+      "titre": "10. Tableau récapitulatif : comparer les quatre modèles",
+      "texte": "Tableau du cours, adapté de **Brillon et al. (1996)**, découpé en cinq questions pour le téléphone.\n\n#### 1. L'événement traumatique est vu comme…\n\n| Modèle | Vu comme… |\n|---|---|\n| **Mowrer** (1960) | Un stimulus inconditionnel **aversif** |\n| **Foa et al.** (1989) | Un stimulus inconditionnel aversif, qui crée une **structure de peur** |\n| **Joseph et al.** (1995) | Un événement qui ne peut pas être **intégré**, cognitivement et émotivement |\n| **Horowitz** (1986) | Une énorme source d'**information**, qui ne peut pas être assimilée immédiatement |\n\n#### 2. La victime souffre d'un PTSD parce qu'il y a…\n\n| Modèle | Parce qu'il y a… |\n|---|---|\n| **Mowrer** (1960) | Conditionnement **classique et opérant**, renforcement négatif de l'évitement |\n| **Foa et al.** (1989) | Attribution d'une **signification de danger** à des associations neutres : la structure de peur s'élargit |\n| **Joseph et al.** (1995) | **Interprétation** de la cause, des conséquences et des émotions liées à l'événement |\n| **Horowitz** (1986) | **Évitement**, et tendance intrinsèque à **intégrer** l'information |\n\n#### 3. Ce qui influence le développement du PTSD\n\n| Modèle | Influence |\n|---|---|\n| **Mowrer** (1960) | Rien d'indiqué |\n| **Foa et al.** (1989) | Perception d'**incontrôle** et d'**imprévisibilité**, sentiment d'**incompétence** |\n| **Joseph et al.** (1995) | Facteurs de **personnalité**, contexte et **soutien social** |\n| **Horowitz** (1986) | **Styles cognitifs**, mécanismes de défense |\n\n#### 4. Les symptômes que le modèle explique bien\n\n| Modèle | Explique bien |\n|---|---|\n| **Mowrer** (1960) | Détresse et réactions physiologiques face aux rappels, évitement |\n| **Foa et al.** (1989) | Reviviscences, évitement, activation neurovégétative |\n| **Joseph et al.** (1995) | Perte d'intérêt, détachement, restriction des affects, avenir bouché, irritabilité |\n| **Horowitz** (1986) | Souvenirs, rêves, flash-back, évitement et émoussement |\n\n#### 5. En thérapie\n\n| Modèle | Prise en charge |\n|---|---|\n| **Mowrer** (1960) | **Exposition** *in vivo* et en imagination |\n| **Foa et al.** (1989) | **Exposition** *in vivo* et en imagination |\n| **Joseph et al.** (1995) | **Restructuration cognitive** des interprétations, des attributions et des croyances fondamentales |\n| **Horowitz** (1986) | **Restructuration cognitive** et travail sur les **significations inconscientes** |\n\n*In vivo* veut dire en situation réelle.\n\n#### À savoir sur ce tableau\n\n- Les symptômes y sont donnés par des codes (B1, C4…). Ce sont ceux du **DSM-IV** (notes d'une étudiante), écrits ici en toutes lettres.\n- Il date Foa de **1986**, au lieu de 1989.\n- Pour **Mowrer**, il retient seulement les réactions face aux **rappels**. Les notes de cours disent plus largement qu'il explique les **reviviscences**.\n\n**Ce qu'il faut en retenir** : Mowrer et Foa expliquent surtout la **peur**, et soignent par l'**exposition**. Joseph et Horowitz passent par la **restructuration cognitive**. Joseph explique mieux le versant **dépressif**.",
       "notions": [
         "PTR-C03-N24"
       ],
@@ -224,6 +178,17 @@
         "PTR-C03-R04",
         "PTR-C03-R05",
         "PTR-C03-R07"
+      ]
+    },
+    {
+      "titre": "11. Facultatif · Modèles du stress",
+      "texte": "> **Facultatif** : ces modèles ne sont pas à revoir. La prof les a cités pour dire que ceux du psychotrauma s'en **inspirent**. Aucune question ne porte dessus.\n\n- **Hans Selye** : théorie du **syndrome général d'adaptation**.\n- **Lazarus** : l'approche **transactionnelle**.\n- **Laborit** : **inhibition de l'action**.\n- **Karasek** : **demande psychologique / latitude décisionnelle**.\n\nLe cours les nomme sans les détailler.",
+      "notions": [
+        "PTR-C03-N07"
+      ],
+      "sources": [
+        "Modèles dias 9-10",
+        "Notes de cours, p. 1"
       ]
     }
   ],
@@ -285,12 +250,13 @@
     {
       "id": "PTR-C03-N02",
       "titre": "Stratégie adaptative et symptôme",
-      "definition": "Adaptée à court terme, la stratégie devient un symptôme si elle dure.",
-      "idee_cle": "Un symptôme est une solution qui a trop duré.",
+      "definition": "Stratégie adaptative (coping) : adaptée à court terme, comme pour gérer un stress.\nInadaptée à long terme, elle devient un symptôme, donc un trouble.",
+      "idee_cle": "Adaptation à court terme = symptômes à long terme.",
       "exemple": "Éviter la route après un accident protège d'abord, puis enferme.",
       "sources": [
         "Modèles dias 2, 4",
-        "Notes de cours, p. 1"
+        "Notes de cours, p. 1",
+        "Synthèse d'une année précédente, p. 70"
       ],
       "liens": [
         "PTR-C03-N01",
@@ -300,7 +266,7 @@
     {
       "id": "PTR-C03-N03",
       "titre": "Phases après l'événement",
-      "definition": "① Réaction de stress, parfois état de choc\n② Stress aigu, jusqu'à 1 mois\n③ PTSD, dès 1 mois : actuel avant 6 mois, différé ensuite\nUne période de latence est possible.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Réaction de stress, au moment de l'événement, avec un état de choc possible dans les heures qui suivent\n② Stress aigu, jusqu'à 1 mois\n③ PTSD, dès 1 mois : actuel avant 6 mois, différé ensuite\nUne période de latence est possible.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Repères : 72 heures, 1 mois, 6 mois.",
       "sources": [
         "Modèles dia 5"
@@ -328,9 +294,8 @@
     {
       "id": "PTR-C03-N05",
       "titre": "Besoins des victimes",
-      "definition": "① Primaires : sécurité, repos, boire, manger\n② Information\n③ Reconnaissance\n④ Partage social\n⑤ Rituel",
+      "definition": "① Besoins primaires : sécurité, repos, boire, manger\n② Information\n③ Reconnaissance\n④ Partage social\n⑤ Rituel\nÀ étudier avec le chapitre sur les méthodes d'intervention.",
       "idee_cle": "Un besoin non satisfait revient plus fort.",
-      "exemple": "Demander à boire appelle un verre d'eau, pas une explication : même registre.",
       "sources": [
         "Modèles dias 6-7"
       ],
@@ -341,7 +306,7 @@
     {
       "id": "PTR-C03-N06",
       "titre": "Intervention selon le moment",
-      "definition": "① Immédiate, dans les 48 h : defusing et débriefing\n② Légèrement différée : soutien psychothérapeutique\n③ Différée, 15 à 30 ans après : par exemple psychanalytique",
+      "definition": "① Immédiate, dans les 48 h\n② Légèrement différée : soutien psychothérapeutique\n③ Différée, 15 à 30 ans après : par exemple psychanalytique\nÀ étudier avec le chapitre sur les méthodes d'intervention.",
       "idee_cle": "Le moment décide de l'aide.",
       "sources": [
         "Modèles dia 8",
@@ -356,8 +321,8 @@
     {
       "id": "PTR-C03-N07",
       "titre": "Quatre modèles du stress",
-      "definition": "① Selye : syndrome général d'adaptation\n② Lazarus : approche transactionnelle\n③ Laborit : inhibition de l'action\n④ Karasek : demande psychologique et latitude décisionnelle",
-      "idee_cle": "Ils ont inspiré les modèles du trauma.",
+      "definition": "Facultatif, pas à revoir :\n① Hans Selye : syndrome général d'adaptation\n② Lazarus : approche transactionnelle\n③ Laborit : inhibition de l'action\n④ Karasek : demande psychologique / latitude décisionnelle",
+      "idee_cle": "Ils ont inspiré les modèles du psychotrauma.",
       "auteurs": [
         "Selye",
         "Lazarus",
@@ -369,13 +334,14 @@
         "Notes de cours, p. 1"
       ],
       "liens": [
-        "PTR-C03-N01"
+        "PTR-C03-N01",
+        "PTR-C03-N10"
       ]
     },
     {
       "id": "PTR-C03-N08",
       "titre": "Traumatisme psychique (vision psychodynamique)",
-      "definition": "Effraction du psychisme et débordement de ses défenses par des excitations violentes.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Phénomène d'effraction du psychisme et de débordement de ses défenses par des excitations violentes.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Quelque chose entre par force.",
       "auteurs": [
         "Morgan (2012)"
@@ -391,8 +357,8 @@
     {
       "id": "PTR-C03-N09",
       "titre": "Menace externe et menace interne",
-      "definition": "Menace externe : le stress, qui déforme l'appareil psychique pour un temps.\nMenace interne : l'effraction, qui le fragmente et expose au traumatisme.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Le stress appuie de l'extérieur, le trauma agit de l'intérieur.",
+      "definition": "Stress : menace externe, qui déforme l'appareil psychique pour un temps.\nTraumatisme : menace interne, par effraction du psychisme. Il en résulte un état de fragmentation.\nEn thérapie : remettre les morceaux ensemble.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Le stress déforme de l'extérieur, le trauma entre par effraction.",
       "auteurs": [
         "Lebigot (2006)"
       ],
@@ -404,6 +370,7 @@
         "PTR-C03-N01",
         "PTR-C03-N08"
       ],
+      "pieges": "Le stress prolongé peut aussi laisser une déformation permanente (burnout).",
       "refs": [
         "PTR-C03-R01"
       ]
@@ -411,12 +378,14 @@
     {
       "id": "PTR-C03-N10",
       "titre": "Quatre modèles TCC du PTSD",
-      "definition": "① Conditionnement : Mowrer (1960)\n② Traitement émotionnel : Foa et al. (1989)\n③ Interprétation attributionnelle : Joseph et al. (1995)\n④ Traitement de l'information : Horowitz (1986)",
-      "idee_cle": "Ils aident les victimes à comprendre leurs réactions.",
+      "definition": "① Conditionnement : Mowrer (1960)\n② Traitement émotionnel : Foa, Steketee et Rothbaum (1989)\n③ Interprétation attributionnelle : Joseph, Williams et Yule (1995)\n④ Traitement de l'information : Horowitz (1986)",
+      "idee_cle": "Aucun n'est meilleur : chacun apporte sa grille de lecture, et ils se complètent.",
       "sources": [
-        "Modèles dia 15"
+        "Modèles dia 15",
+        "Notes d'une étudiante, p. 25"
       ],
       "liens": [
+        "PTR-C03-N07",
         "PTR-C03-N11",
         "PTR-C03-N13",
         "PTR-C03-N15",
@@ -424,6 +393,7 @@
         "PTR-C03-N22",
         "PTR-C03-N24"
       ],
+      "pieges": "« Adaptation au stress traumatique » et « interprétation attributionnelle » désignent le même modèle.",
       "refs": [
         "PTR-C03-R02",
         "PTR-C03-R03",
@@ -434,8 +404,8 @@
     {
       "id": "PTR-C03-N11",
       "titre": "Conditionnement classique aversif",
-      "definition": "Un stimulus neutre, présent en même temps que l'événement, devient conditionnel et provoque la peur à lui seul.\nExplique : reviviscences multisensorielles, hyperactivité neurovégétative.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "La sirène annonce l'accident, encore et encore.",
+      "definition": "Un stimulus neutre (SN), présent en même temps que le stimulus inconditionnel (SI, l'événement), devient un stimulus conditionnel (SC). Il provoque alors la peur à lui seul (RC).\nTous les sens peuvent être touchés.\nExplique : reviviscences, hyperactivité neurovégétative.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La personne réagit, sans contrôler sa réponse.",
       "auteurs": [
         "Mowrer (1960)",
         "Pavlov"
@@ -451,6 +421,7 @@
         "PTR-C03-N13",
         "PTR-C03-N14"
       ],
+      "pieges": "SN et SI doivent survenir en même temps : sans simultanéité, pas de lien.",
       "refs": [
         "PTR-C03-R02"
       ]
@@ -458,11 +429,11 @@
     {
       "id": "PTR-C03-N12",
       "titre": "Extinction, généralisation, discrimination",
-      "definition": "① Extinction : le stimulus redevient neutre. Sinon, maintien\n② Généralisation : la peur s'étend à d'autres stimuli\n③ Discrimination : la peur reste précise\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "S'éteindre, s'étendre ou rester ciblée.",
+      "definition": "① Extinction : le stimulus conditionnel redevient neutre\n② Maintien, voire aggravation : le lien reste\nSi le lien se maintient :\n③ Généralisation : la peur s'étend à d'autres stimuli neutres\n④ Discrimination : la peur reste spécifique\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "S'éteindre, ou se maintenir en s'étendant ou en restant ciblée.",
       "exemple": "Peur de tous les hommes chauves : généralisation. Peur des seules voitures rouges : discrimination.",
       "sources": [
-        "Modèles dia 18",
+        "Modèles dias 16, 18",
         "Notes de cours, p. 2"
       ],
       "liens": [
@@ -473,8 +444,8 @@
     {
       "id": "PTR-C03-N13",
       "titre": "Conditionnement opérant et évitement",
-      "definition": "L'évitement fait chuter l'anxiété.\nCe soulagement est un renforcement négatif : il renforce l'évitement et maintient les symptômes.\nExplique : évitement, comportements addictifs.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Le soulagement est le piège.",
+      "definition": "L'évitement fait chuter l'anxiété. Ce soulagement le renforce : c'est le renforcement négatif.\nÀ court terme, le stress baisse. À long terme, l'événement n'est pas élaboré et la pathologie s'entretient.\nExplique : évitement, comportements addictifs.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La personne agit, et le soulagement est le piège.",
       "auteurs": [
         "Mowrer (1960)",
         "Skinner"
@@ -498,7 +469,7 @@
     {
       "id": "PTR-C03-N14",
       "titre": "Limites du modèle de Mowrer",
-      "definition": "① N'explique pas tous les symptômes, par exemple les aspects dépressifs\n② Peu de place à la subjectivité et à l'expérience vécue\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① N'explique pas tous les symptômes, par exemple les aspects dépressifs\n② Peu de place à la subjectivité et à l'expérience phénoménologique (le vécu)\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La peur, mais pas tout le reste.",
       "auteurs": [
         "Mowrer (1960)"
@@ -516,8 +487,8 @@
     },
     {
       "id": "PTR-C03-N15",
-      "titre": "Modèle du traitement émotionnel",
-      "definition": "Un lien stimulus-réponse neutre reçoit une signification de danger.\nCes liens pathologiques forment une structure de la peur.\nExplique : reviviscences, flashbacks, hyperactivité, évitement.\nSchéma : bouton « Voir dans le cours ».",
+      "titre": "Modèle de traitement émotionnel",
+      "definition": "Un lien stimulus-réponse, autrefois neutre ou sécuritaire, reçoit une signification de danger.\nL'interprétation cognitive crée ces liens pathologiques, qui forment la structure de la peur. Ils restent quand la situation est sécurisée.\nExplique : reviviscences, flash-back, hyperactivité neurovégétative, évitements.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Le danger s'attache à ce qui était neutre.",
       "auteurs": [
         "Foa, Steketee et Rothbaum (1989)"
@@ -539,13 +510,14 @@
     {
       "id": "PTR-C03-N16",
       "titre": "Peur normale et peur post-traumatique",
-      "definition": "Peur normale : « dangereux » reste lié au viol, à l'attaque, à l'arme.\nPeur post-traumatique : des liens en trop (seule, banlieue, chauve, grand), et une image de soi confuse et incompétente.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Ce sont les liens en trop qui rendent la peur pathologique.",
+      "definition": "Peur normale, justifiée : « dangereux » est lié au viol, à l'attaque, à l'arme.\nPeur post-traumatique : liens pathologiques en plus (seule, banlieue, chauve, grand).\nComposantes ajoutées : confuse, incompétente. La perception de soi change.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Ce sont les liens pathologiques qui rendent la peur pathologique.",
       "auteurs": [
         "Foa et Rothbaum (1998)"
       ],
       "sources": [
-        "Modèles dia 22"
+        "Modèles dia 22",
+        "Synthèse d'une année précédente, p. 74-75"
       ],
       "liens": [
         "PTR-C03-N15",
@@ -554,20 +526,22 @@
     },
     {
       "id": "PTR-C03-N17",
-      "titre": "Deux systèmes de Rauch et Foa",
-      "definition": "① Associations excessives : stimuli sans rapport, réponses inadaptées\n② Cognitions négatives sur le monde et sur soi",
-      "idee_cle": "Trop de liens, et des pensées trop noires.",
+      "titre": "Structures de peur (Rauch et Foa)",
+      "definition": "Chaînes d'associations entre stimuli, réponses et pensées liées aux traumas. Elles aident à reconnaître le danger.\nDeux systèmes en jeu quand la réponse est pathologique :\n① Associations excessives : stimuli impertinents, réponses inadaptées\n② Cognitions pathologiques négatives sur le monde et sur soi",
+      "idee_cle": "Le mode survivant : en alerte, à chercher encore le danger.",
       "auteurs": [
         "Rauch et Foa (2006)"
       ],
       "exemple": "« Je suis complètement incompétent. »",
       "sources": [
-        "Modèles dia 23"
+        "Modèles dia 23",
+        "Notes de cours, p. 3"
       ],
       "liens": [
         "PTR-C03-N15",
         "PTR-C03-N16"
       ],
+      "pieges": "Impertinent veut dire ici : sans rapport avec le danger.",
       "refs": [
         "PTR-C03-R06"
       ]
@@ -575,13 +549,14 @@
     {
       "id": "PTR-C03-N18",
       "titre": "Interprétation attributionnelle",
-      "definition": "La personne réévalue les causes, les enjeux et les conséquences.\nTrois axes d'attribution :\n① Interne ou externe\n② Stable ou temporaire\n③ Globale ou spécifique",
+      "definition": "La personne réévalue (reappraisal) les causes, les enjeux et les conséquences.\nTrois axes d'attribution causale :\n① Interne ou externe : moi, ou l'autre\n② Stable ou temporaire : permanent, ou éphémère\n③ Globale ou spécifique : généralisation, ou discrimination\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "À qui la faute, pour combien de temps, partout ?",
       "auteurs": [
         "Joseph, Williams et Yule (1995)"
       ],
       "sources": [
-        "Modèles dia 24"
+        "Modèles dia 24",
+        "Notes de cours, p. 4"
       ],
       "liens": [
         "PTR-C03-N10",
@@ -589,6 +564,7 @@
         "PTR-C03-N20",
         "PTR-C03-N21"
       ],
+      "pieges": "Le cours écrit aussi « instable » pour « temporaire ».",
       "refs": [
         "PTR-C03-R04"
       ]
@@ -596,7 +572,7 @@
     {
       "id": "PTR-C03-N19",
       "titre": "Attribution interne ou externe",
-      "definition": "Interne : estime de soi en baisse, versant plutôt dépressif.\nExterne : évitements et reviviscences, versant plutôt anxieux.\nAucune des deux ne protège du trauma.",
+      "definition": "Interne : estime de soi en baisse, versant plutôt dépressif.\nExterne : évitements et reviviscences, versant plutôt anxieux.\nAucune des deux ne protège du trauma.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Moi : dépression. L'autre : anxiété.",
       "auteurs": [
         "Joseph, Williams et Yule (1995)"
@@ -609,7 +585,8 @@
       ],
       "liens": [
         "PTR-C03-N18",
-        "PTR-C03-N20"
+        "PTR-C03-N20",
+        "PTR-C03-N21"
       ],
       "refs": [
         "PTR-C03-R04"
@@ -618,7 +595,7 @@
     {
       "id": "PTR-C03-N20",
       "titre": "Attributions qui protègent",
-      "definition": "L'attribution temporaire protège beaucoup.\nL'attribution spécifique protège aussi.\nInterne, stable et globale : profil le plus à risque.",
+      "definition": "Temporaire : protège beaucoup. Spécifique : protège aussi.\nNi interne ni externe ne protège.\nProfil le plus à risque : interne, stable et globale. Pour les symptômes anxieux : externe, stable et globale.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Mauvais endroit, mauvais moment : cela protège.",
       "auteurs": [
         "Joseph, Williams et Yule (1995)"
@@ -639,18 +616,21 @@
     },
     {
       "id": "PTR-C03-N21",
-      "titre": "Schéma du modèle de Joseph",
-      "definition": "① Stimuli\n② Représentations\n③ Interprétation\n④ États émotionnels et gestion du stress\nInfluences : personnalité, contexte et soutien social.\nSchéma : bouton « Voir dans le cours ».",
+      "titre": "Schéma du modèle de Joseph, Williams et Yule",
+      "definition": "L'événement génère des représentations, interprétées par des attributions causales (pensées automatiques).\nQuatre éléments influencent l'interprétation :\n① Contexte et soutien social\n② Facteurs mentaux et de personnalité\n③ États émotionnels\n④ Gestion du stress\nLa relation est réciproque avec ②, ③ et ④.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Au centre, l'interprétation.",
       "auteurs": [
         "Joseph, Williams et Yule (1995)"
       ],
+      "exemple": "Un milieu socio-économique précaire est plus à risque.",
       "sources": [
         "Modèles dia 25",
-        "Notes de cours, p. 5"
+        "Notes de cours, p. 5",
+        "Notes d'une étudiante, p. 24"
       ],
       "liens": [
-        "PTR-C03-N18"
+        "PTR-C03-N18",
+        "PTR-C03-N19"
       ],
       "refs": [
         "PTR-C03-R04"
@@ -659,8 +639,8 @@
     {
       "id": "PTR-C03-N22",
       "titre": "Modèle du traitement de l'information",
-      "definition": "L'événement crée une surcharge cognitive. Phases normales :\n① Protestation\n② Évitement, ou déni\n③ Intrusion\n④ Oscillation entre les deux\n⑤ Intégration\n⑥ Résolution\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Trop d'informations, à digérer par étapes.",
+      "definition": "Surcharge cognitive : la personne ne parvient pas à tout traiter. Réactions normales :\n① Protestation\n② Évitement (déni)\n③ Intrusion\n④ Intégration\n⑤ Résolution\nOscillation : allers-retours entre ② et ③.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Trop d'informations d'un coup, à digérer par étapes.",
       "auteurs": [
         "Horowitz (1986)"
       ],
@@ -672,16 +652,16 @@
         "PTR-C03-N10",
         "PTR-C03-N23"
       ],
-      "pieges": "L'intégration manque dans la liste de la dia 26, mais figure dans le schéma de la dia 27.",
+      "pieges": "Le cours écrit « phase d'oscillation » : ce n'est pas une étape de plus, mais un va-et-vient.",
       "refs": [
         "PTR-C03-R05"
       ]
     },
     {
       "id": "PTR-C03-N23",
-      "titre": "Réactions pathologiques d'Horowitz",
-      "definition": "Selon la phase qui se bloque :\n① Submersion\n② Panique ou épuisement\n③ Évitement extrême\n④ États d'immersion\n⑤ Réponses psychosomatiques, troubles caractériels\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Chaque étape peut mal tourner.",
+      "titre": "Réactions pathologiques (Horowitz)",
+      "definition": "La réaction devient pathologique au lieu d'évoluer :\n① Submersion, au lieu de la protestation\n② Panique ou épuisement, au lieu de l'évitement\n③ Évitement extrême, au lieu de l'intrusion\n④ États d'immersion, au lieu de l'intégration\n⑤ Réponses psychosomatiques et troubles caractériels, au lieu de la résolution\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Chaque étape peut devenir pathologique.",
       "auteurs": [
         "Horowitz (1986)"
       ],
@@ -700,7 +680,7 @@
     {
       "id": "PTR-C03-N24",
       "titre": "Comparaison des quatre modèles",
-      "definition": "① Mowrer : conditionnement, exposition\n② Foa : structure de peur, exposition\n③ Joseph : interprétation, restructuration cognitive\n④ Horowitz : information non assimilée, restructuration cognitive et significations inconscientes",
+      "definition": "① Mowrer (1960) : conditionnement ; exposition\n② Foa et al. (1989) : structure de peur ; exposition\n③ Joseph et al. (1995) : interprétation de l'événement ; restructuration cognitive\n④ Horowitz (1986) : information non assimilée ; restructuration cognitive et significations inconscientes",
       "idee_cle": "La peur chez Mowrer et Foa, le sens chez Joseph et Horowitz.",
       "auteurs": [
         "Brillon et al. (1996)"
@@ -734,7 +714,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Interne, stable et globale : le cours l'écrit, c'est le profil le plus à risque. Interne correspond au versant dépressif.\nLe piège, externe, stable et globale, mène plutôt au versant anxieux.\nNuance : après un accident de voiture, une attribution externe augmente aussi le risque de dépression.",
+      "explication": "Le cours écrit le profil complet : interne, stable et globale, c'est le plus à risque. Et interne va avec le versant dépressif.\nLe piège, externe, stable et globale, mène plutôt au versant anxieux.\nNuance : après un accident de voiture, une attribution externe augmente aussi le risque de dépression.",
       "difficulte": 3,
       "source": "BDQ janvier 2026, QCM 9 ; Modèles dias 24, 77-78 ; notes de cours, p. 4",
       "origine": "examen",
@@ -754,7 +734,7 @@
         "Interne, temporaire, globale"
       ],
       "bonne": 0,
-      "explication": "Externe : versant anxieux. Stable et globale : aucun effet protecteur.\nPour l'anxiété, cette combinaison est un lien entre deux idées du cours ; elle n'y est pas écrite telle quelle.\nExterne et temporaire protège davantage : « mauvais endroit, mauvais moment ».",
+      "explication": "Externe va avec le versant anxieux. Stable et globale augmentent le risque.\nLe cours ne donne pas ce profil en une phrase : on le construit avec ces deux idées.\nInterne, stable et globale mène plutôt au versant dépressif. Temporaire protège : « mauvais endroit, mauvais moment ».",
       "difficulte": 3,
       "source": "BDQ août 2026, QCM 36 ; Modèles dias 24, 77-78 ; notes de cours, p. 4",
       "origine": "examen",
@@ -766,15 +746,15 @@
       "id": "PTR-C03-Q003",
       "notion": "PTR-C03-N22",
       "type": "ouverte",
-      "enonce": "Expliquez le modèle d'Horowitz (1986) : le point de départ, les phases normales et les réactions pathologiques.",
-      "reponse_modele": "① Le point de départ.\nL'événement crée une surcharge cognitive : trop d'informations, impossibles à assimiler tout de suite.\n\n② Les phases normales.\nProtestation : peur, tristesse, rage.\nÉvitement, ou déni : refus de faire face à la mémoire.\nIntrusion : pensées intrusives.\nOscillation : aller-retour entre évitement et intrusion.\nIntégration : faire face à la réalité de ce qui est arrivé.\nRésolution : poursuivre sa vie.\n\n③ Les réactions pathologiques.\nÀ chaque passage, la personne peut se bloquer.\nSubmersion, panique ou épuisement, évitement extrême (alcool, drogue), états d'immersion.\nSans résolution : réponses psychosomatiques et troubles caractériels.\n\n④ L'intérêt.\nÉvitement et intrusion font partie des réactions normales.",
+      "enonce": "Expliquez le modèle d'Horowitz (1986) : le point de départ, les réactions normales et les réactions pathologiques.",
+      "reponse_modele": "① Le point de départ.\nL'événement crée une surcharge cognitive : trop d'informations en même temps. La personne ne parvient pas à tout traiter.\n\n② Les réactions normales.\nProtestation : peur, tristesse, rage ; se battre contre l'événement.\nÉvitement (déni) : refus de faire face à la mémoire de l'événement.\nIntrusion : pensées intrusives, reviviscences.\nOscillation : allers-retours entre évitement et intrusion.\nIntégration : faire face à la réalité de ce qui est arrivé.\nRésolution : l'événement est digéré, la personne poursuit sa vie.\n\n③ Les réactions pathologiques.\nÀ chaque étape, la réaction peut devenir pathologique au lieu d'évoluer.\nSubmersion, panique ou épuisement, évitement extrême (alcool, drogue), états d'immersion.\nSans résolution : réponses psychosomatiques, et troubles caractériels à long terme.\n\n④ L'intérêt.\nÉvitement et intrusion font partie des réactions normales, s'ils diminuent peu à peu.",
       "criteres": [
         {
-          "texte": "Surcharge cognitive",
+          "texte": "Surcharge cognitive : la personne ne parvient pas à tout traiter",
           "points": 2
         },
         {
-          "texte": "Phases normales, dans l'ordre",
+          "texte": "Réactions normales, dans l'ordre",
           "points": 3
         },
         {
@@ -787,7 +767,7 @@
         }
       ],
       "longueur": "12 lignes environ",
-      "explication": "Pour l'oscillation, pensez à un aller-retour : fuir le souvenir, puis le voir revenir.",
+      "explication": "Pour l'oscillation, pensez à un aller-retour : fuir le souvenir, puis le voir revenir.\nChaque réaction pathologique remplace une réaction normale.",
       "difficulte": 3,
       "source": "Modèles dias 26-27",
       "origine": "generee",
@@ -799,9 +779,9 @@
       "id": "PTR-C03-Q004",
       "notion": "PTR-C03-N10",
       "type": "flash",
-      "enonce": "Quels sont les quatre modèles cognitivo-comportementaux du PTSD, avec leur auteur ?",
-      "reponse": "① Conditionnement : Mowrer\n② Traitement émotionnel : Foa\n③ Interprétation attributionnelle : Joseph\n④ Traitement de l'information : Horowitz",
-      "explication": "Leur avantage : expliquer aux victimes leurs propres réactions.",
+      "enonce": "Quels sont les quatre modèles cognitivo-comportementaux du PTSD, avec leurs auteurs et leur date ?",
+      "reponse": "① Conditionnement : Mowrer (1960)\n② Traitement émotionnel : Foa, Steketee et Rothbaum (1989)\n③ Interprétation attributionnelle : Joseph, Williams et Yule (1995)\n④ Traitement de l'information : Horowitz (1986)",
+      "explication": "L'idée de chacun :\n① un signal neutre devient un signal de danger, et l'évitement soulage\n② des liens neutres reçoivent une signification de danger\n③ tout dépend de la cause que la personne attribue à l'événement\n④ trop d'informations à traiter d'un coup",
       "difficulte": 2,
       "source": "Modèles dia 15",
       "origine": "generee",
@@ -816,7 +796,7 @@
       "id": "PTR-C03-Q005",
       "notion": "PTR-C03-N11",
       "type": "qcm",
-      "enonce": "Après un accident, l'odeur d'essence suffit à provoquer la peur chez Léa. Dans le modèle de Mowrer, qu'est devenue cette odeur ?",
+      "enonce": "Après un accident, l'odeur d'essence suffit à provoquer la peur chez Léa. Dans le modèle du conditionnement de Mowrer (1960), qu'est devenue cette odeur ?",
       "choix": [
         "Un stimulus inconditionnel",
         "Un stimulus conditionnel",
@@ -836,9 +816,9 @@
       "id": "PTR-C03-Q006",
       "notion": "PTR-C03-N13",
       "type": "flash",
-      "enonce": "Selon Mowrer, pourquoi l'évitement se maintient-il ?",
-      "reponse": "Il soulage aussitôt : ce renforcement négatif le pousse à se répéter.",
-      "explication": "C'est le conditionnement opérant.\nIl explique aussi les comportements addictifs.",
+      "enonce": "Selon Mowrer (1960), pourquoi l'évitement se maintient-il, alors qu'il est inadapté à long terme ?",
+      "reponse": "Par renforcement négatif : l'évitement fait chuter l'anxiété, et ce soulagement le renforce.",
+      "explication": "C'est le conditionnement opérant : la personne agit.\nÀ long terme, l'événement n'est pas élaboré, et la pathologie s'entretient.\nIl explique aussi les comportements addictifs.",
       "difficulte": 2,
       "source": "Modèles dias 19-20",
       "origine": "generee",
@@ -850,9 +830,9 @@
       "id": "PTR-C03-Q007",
       "notion": "PTR-C03-N14",
       "type": "flash",
-      "enonce": "Quelles sont les deux limites du modèle de Mowrer ?",
-      "reponse": "Il n'explique pas tous les symptômes.\nIl laisse peu de place à la subjectivité et au vécu.",
-      "explication": "Les symptômes dépressifs, par exemple, ne sont pas expliqués.\nC'est le seul modèle dont le cours donne les limites.",
+      "enonce": "Quelles sont les deux limites du modèle du conditionnement de Mowrer (1960) ?",
+      "reponse": "Il n'explique pas tous les symptômes.\nIl laisse peu de place à la subjectivité et à l'expérience phénoménologique des victimes.",
+      "explication": "Les symptômes dépressifs, par exemple, ne sont pas expliqués.\nExpérience phénoménologique : le vécu de la personne.\nC'est le seul modèle dont le cours donne les limites.",
       "difficulte": 2,
       "source": "Modèles dia 19",
       "origine": "generee",
@@ -873,7 +853,7 @@
         "Le renforcement négatif"
       ],
       "bonne": 3,
-      "explication": "La peur s'étend à d'autres stimuli qui ressemblent au premier : c'est la généralisation.\nLa discrimination serait l'inverse : une peur limitée à un stimulus précis.",
+      "explication": "La peur se maintient et s'étend à d'autres stimuli neutres : c'est la généralisation.\nLa discrimination serait l'inverse : une peur limitée à un stimulus précis.",
       "difficulte": 1,
       "source": "Modèles dia 18",
       "origine": "generee"
@@ -884,6 +864,7 @@
       "type": "flash",
       "enonce": "Dans le modèle de Foa, que devient un lien neutre entre un stimulus et une réponse ?",
       "reponse": "Il reçoit une signification de danger.",
+      "retiree": true,
       "explication": "Exemple : prendre la voiture.\nCes liens pathologiques forment la structure de la peur.",
       "difficulte": 1,
       "source": "Modèles dia 21",
@@ -896,15 +877,15 @@
       "id": "PTR-C03-Q010",
       "notion": "PTR-C03-N16",
       "type": "qcm",
-      "enonce": "Dans le schéma de Foa, qu'est-ce qui distingue la peur post-traumatique de la peur normale ?",
+      "enonce": "Dans le schéma de Foa et Rothbaum (1998), quel lien est pathologique, donc absent de la structure de peur normale ?",
       "choix": [
-        "Le viol et l'arme y sont associés au danger",
-        "Elle ne contient plus aucune réponse, comme crier",
-        "Des éléments sans danger y sont liés au danger",
-        "Le danger y est attribué au hasard des événements"
+        "Le lien entre « arme » et « dangereux »",
+        "Le lien entre « attaque » et « dangereux »",
+        "Le lien entre « seule » et « dangereux »",
+        "Le lien entre « viol » et « dangereux »"
       ],
       "bonne": 2,
-      "explication": "La peur post-traumatique ajoute des liens : être seule, la banlieue, un homme chauve deviennent dangereux.\nElle ajoute aussi une image de soi confuse et incompétente.\nLe lien entre l'arme et le danger existe déjà dans la peur normale.",
+      "explication": "Être seule n'est pas un danger en soi : ce lien est ajouté par le traumatisme, comme la banlieue, chauve ou grand.\nLe viol, l'attaque et l'arme sont déjà liés au danger dans la peur normale : elle est justifiée.\nLes composantes « confuse » et « incompétente » s'ajoutent aussi.",
       "difficulte": 2,
       "source": "Modèles dia 22",
       "origine": "generee"
@@ -913,9 +894,9 @@
       "id": "PTR-C03-Q011",
       "notion": "PTR-C03-N17",
       "type": "flash",
-      "enonce": "Selon Rauch et Foa, quels deux systèmes rendent la réponse à la peur pathologique ?",
-      "reponse": "Des associations excessives.\nDes cognitions négatives sur le monde et sur soi.",
-      "explication": "« Le monde est complètement dangereux », « je suis complètement incompétent ».",
+      "enonce": "Selon Rauch et Foa (2006), quels deux systèmes seraient en jeu dans les réponses post-traumatiques pathologiques ?",
+      "reponse": "① Associations excessives : stimuli impertinents et réponses inadaptées\n② Cognitions pathologiques négatives sur le monde et sur soi",
+      "explication": "Stimuli impertinents : sans rapport avec le danger.\nCognitions : « le monde est complètement dangereux », « je suis complètement incompétent ».",
       "difficulte": 2,
       "source": "Modèles dia 23",
       "origine": "generee",
@@ -927,7 +908,7 @@
       "id": "PTR-C03-Q012",
       "notion": "PTR-C03-N19",
       "type": "flash",
-      "enonce": "Attribution interne ou externe : quel versant de symptômes chacune favorise-t-elle ?",
+      "enonce": "Attribution causale interne ou externe : quel versant de symptômes chacune favorise-t-elle ?",
       "reponse": "Interne : plutôt dépressif.\nExterne : plutôt anxieux.",
       "explication": "Interne : on se remet en question, l'estime de soi baisse.\nExterne : évitements et reviviscences.\nAucune des deux ne protège du trauma.",
       "difficulte": 2,
@@ -941,9 +922,9 @@
       "id": "PTR-C03-Q013",
       "notion": "PTR-C03-N20",
       "type": "flash",
-      "enonce": "Quelles attributions causales protègent du trauma ?",
-      "reponse": "L'attribution temporaire surtout, et l'attribution spécifique.",
-      "explication": "« J'étais au mauvais endroit, au mauvais moment. »\nEntre interne et externe, aucune ne protège.",
+      "enonce": "Selon Joseph, Williams et Yule (1995), quelles attributions causales protègent du trauma, et lesquelles ne protègent pas ?",
+      "reponse": "Protègent : temporaire surtout, et spécifique.\nNe protègent pas : ni interne, ni externe.",
+      "explication": "« J'étais au mauvais endroit, au mauvais moment. »\nInterne et externe donnent des symptômes différents, plutôt dépressifs ou plutôt anxieux.",
       "difficulte": 2,
       "source": "Modèles dia 24 ; notes de cours, p. 4",
       "origine": "generee",
@@ -955,7 +936,7 @@
       "id": "PTR-C03-Q014",
       "notion": "PTR-C03-N21",
       "type": "qcm",
-      "enonce": "Dans le schéma de Joseph et al., qu'est-ce qui influence l'interprétation de l'événement ?",
+      "enonce": "Dans le schéma de Joseph, Williams et Yule (1995), qu'est-ce qui influence l'interprétation de l'événement ?",
       "choix": [
         "Les facteurs de personnalité",
         "Le contexte et le soutien social",
@@ -966,7 +947,7 @@
       ],
       "bonne": 4,
       "fin_fixe": 2,
-      "explication": "L'interprétation est au centre : tous ces éléments ont une flèche vers elle.",
+      "explication": "L'interprétation est au centre : ces quatre éléments ont une flèche vers elle.\nPour la personnalité, les émotions et la gestion du stress, l'influence est réciproque.",
       "difficulte": 2,
       "source": "Modèles dia 25",
       "origine": "generee",
@@ -978,9 +959,9 @@
       "id": "PTR-C03-Q015",
       "notion": "PTR-C03-N22",
       "type": "flash",
-      "enonce": "Dans l'ordre, quelles sont les phases normales du modèle d'Horowitz ?",
-      "reponse": "① Protestation\n② Évitement (déni)\n③ Intrusion\n④ Oscillation\n⑤ Intégration\n⑥ Résolution",
-      "explication": "L'oscillation est l'aller-retour entre évitement et intrusion.\nL'intégration figure seulement dans le schéma.\nTout part d'une surcharge cognitive.",
+      "enonce": "Dans l'ordre, quelles sont les réactions normales du modèle d'Horowitz (1986) ?",
+      "reponse": "① Protestation\n② Évitement (déni)\n③ Intrusion\n④ Intégration\n⑤ Résolution\nEntre ② et ③ : oscillation",
+      "explication": "Tout part d'une surcharge cognitive.\nLe cours parle aussi de « phase d'oscillation » : ce sont des allers-retours, pas une étape de plus.",
       "difficulte": 3,
       "source": "Modèles dias 26-27",
       "origine": "generee",
@@ -992,9 +973,9 @@
       "id": "PTR-C03-Q016",
       "notion": "PTR-C03-N23",
       "type": "qcm",
-      "enonce": "Depuis l'événement, un homme boit pour ne plus y penser ni souffrir. À quelle réaction pathologique d'Horowitz cela correspond-il ?",
+      "enonce": "Depuis l'événement, un homme boit pour ne plus y penser ni souffrir. À quelle réaction pathologique du modèle d'Horowitz (1986) cela correspond-il ?",
       "choix": [
-        "L'état d'immersion",
+        "Les états d'immersion",
         "La submersion",
         "L'évitement extrême",
         "Les troubles caractériels"
@@ -1012,9 +993,9 @@
       "id": "PTR-C03-Q017",
       "notion": "PTR-C03-N09",
       "type": "flash",
-      "enonce": "En psychodynamique, quelle menace correspond au stress, et laquelle au traumatisme ?",
-      "reponse": "Stress : menace externe.\nTraumatisme : menace interne, par effraction.",
-      "explication": "Le stress déforme l'appareil psychique pour un temps.\nLe trauma y entre et le fragmente.",
+      "enonce": "Dans le modèle psychodynamique (Lebigot, 2006), qu'est-ce qui distingue le stress du traumatisme ?",
+      "reponse": "Stress : menace externe, qui déforme l'appareil psychique.\nTraumatisme : menace interne, par effraction du psychisme.",
+      "explication": "Après le stress, retour à la normale, sauf s'il est prolongé (burnout).\nLe traumatisme laisse un état de fragmentation du psychisme.",
       "difficulte": 2,
       "source": "Modèles dia 13",
       "origine": "generee",
@@ -1034,6 +1015,7 @@
         "À l'approche transactionnelle"
       ],
       "bonne": 1,
+      "retiree": true,
       "explication": "Effraction, psychisme, défenses : c'est le vocabulaire psychodynamique (Morgan, 2012 ; Lebigot, 2006).\nHorowitz parle aussi de débordement, mais d'un débordement d'informations.",
       "difficulte": 1,
       "source": "Modèles dias 12-13",
@@ -1079,6 +1061,7 @@
       "type": "flash",
       "enonce": "Quels sont les cinq besoins des victimes ?",
       "reponse": "① Besoins primaires\n② Information\n③ Reconnaissance\n④ Partage social\n⑤ Rituel",
+      "retiree": true,
       "explication": "À traiter dans l'ordre où ils se présentent.\nUn besoin non satisfait revient plus fort.",
       "difficulte": 2,
       "source": "Modèles dias 6-7",
@@ -1096,6 +1079,7 @@
         "Laborit"
       ],
       "bonne": 3,
+      "retiree": true,
       "explication": "Laborit : inhibition de l'action.\nSelye : syndrome général d'adaptation. Lazarus : approche transactionnelle. Karasek : demande psychologique et latitude décisionnelle.",
       "difficulte": 2,
       "source": "Modèles dia 10",
@@ -1105,15 +1089,15 @@
       "id": "PTR-C03-Q023",
       "notion": "PTR-C03-N24",
       "type": "qcm",
-      "enonce": "Quel modèle explique le mieux la perte d'intérêt, le détachement et l'irritabilité ?",
+      "enonce": "D'après le tableau de Brillon et al. (1996), quel modèle du PTSD explique à la fois la perte d'intérêt, le détachement, l'avenir bouché et l'irritabilité ?",
       "choix": [
-        "Mowrer",
-        "Joseph",
-        "Foa",
-        "Selye"
+        "Le conditionnement : Mowrer (1960)",
+        "L'interprétation attributionnelle : Joseph et al. (1995)",
+        "Le traitement émotionnel : Foa et al. (1989)",
+        "Le traitement de l'information : Horowitz (1986)"
       ],
       "bonne": 1,
-      "explication": "D'après le tableau du cours, Joseph explique ces symptômes, proches du versant dépressif.\nMowrer explique surtout la détresse face aux rappels et l'évitement.",
+      "explication": "Joseph, Williams et Yule (1995) : ces symptômes sont proches du versant dépressif.\nHorowitz explique l'évitement et l'émoussement, mais pas l'irritabilité.\nMowrer et Foa expliquent surtout la peur : rappels, reviviscences, évitement.",
       "difficulte": 3,
       "source": "Modèles dia 28",
       "origine": "generee",
@@ -1125,15 +1109,15 @@
       "id": "PTR-C03-Q024",
       "notion": "PTR-C03-N24",
       "type": "qcm",
-      "enonce": "Quels modèles conduisent à une restructuration cognitive ?",
+      "enonce": "D'après le tableau de Brillon et al. (1996), quels deux modèles conduisent à une restructuration cognitive ?",
       "choix": [
-        "Mowrer et Foa",
-        "Foa et Horowitz",
-        "Joseph et Horowitz",
-        "Mowrer et Joseph"
+        "Mowrer (1960) et Foa et al. (1989)",
+        "Foa et al. (1989) et Horowitz (1986)",
+        "Joseph et al. (1995) et Horowitz (1986)",
+        "Mowrer (1960) et Joseph et al. (1995)"
       ],
       "bonne": 2,
-      "explication": "Joseph vise les interprétations et les attributions ; Horowitz y ajoute les significations inconscientes.\nMowrer et Foa conduisent à l'exposition, en vrai et en imagination.",
+      "explication": "Joseph et al. : restructurer les interprétations, les attributions et les croyances fondamentales.\nHorowitz : restructuration cognitive et travail sur les significations inconscientes.\nMowrer et Foa et al. conduisent à l'exposition, in vivo et en imagination.",
       "difficulte": 2,
       "source": "Modèles dia 28",
       "origine": "generee",
@@ -1188,6 +1172,91 @@
       "difficulte": 2,
       "source": "BDQ août 2026, question ouverte ; synthèse 2025-2026, p. 57 ; notes d'une étudiante, p. 19",
       "origine": "examen"
+    },
+    {
+      "id": "PTR-C03-Q027",
+      "notion": "PTR-C03-N18",
+      "type": "ouverte",
+      "enonce": "Expliquez le modèle de l'interprétation attributionnelle de Joseph, Williams et Yule (1995) : les trois axes, leurs effets et ce qui influence l'interprétation.",
+      "reponse_modele": "① L'idée.\nLa personne cherche à comprendre. Elle réévalue (reappraisal) les causes, les enjeux et les conséquences de l'événement.\n\n② Trois axes d'attribution causale.\nInterne ou externe : c'est ma faute, ou celle de l'autre.\nStable ou temporaire : permanent, ou éphémère.\nGlobale ou spécifique : généralisation, ou discrimination.\n\n③ Leurs effets.\nInterne : estime de soi en baisse, versant plutôt dépressif. Externe : versant plutôt anxieux. Aucune des deux ne protège.\nTemporaire protège beaucoup, spécifique protège aussi.\nLe profil le plus à risque : interne, stable et globale.\n\n④ Ce qui influence l'interprétation.\nContexte et soutien social, facteurs mentaux et de personnalité, états émotionnels, gestion du stress.\n\n⑤ En thérapie.\nModèle cognitiviste, utile pour la restructuration cognitive.",
+      "criteres": [
+        {
+          "texte": "Réévaluation des causes, enjeux et conséquences",
+          "points": 1
+        },
+        {
+          "texte": "Trois axes, avec leurs deux pôles",
+          "points": 3
+        },
+        {
+          "texte": "Interne : dépressif ; externe : anxieux ; aucune ne protège",
+          "points": 2
+        },
+        {
+          "texte": "Temporaire et spécifique protègent ; profil le plus à risque",
+          "points": 2
+        },
+        {
+          "texte": "Au moins trois influences sur l'interprétation, et restructuration cognitive",
+          "points": 2
+        }
+      ],
+      "longueur": "12 lignes environ",
+      "explication": "Pour chaque axe, donnez les deux pôles et dites ce qu'il change.\nLe profil externe, stable et globale (versant anxieux) se construit à partir de deux idées du cours.",
+      "difficulte": 3,
+      "source": "Modèles dias 24-25, 77-78 ; notes de cours, p. 4-5",
+      "origine": "generee",
+      "refs": [
+        "PTR-C03-R04"
+      ]
+    },
+    {
+      "id": "PTR-C03-Q028",
+      "notion": "PTR-C03-N11",
+      "type": "flash",
+      "enonce": "Dans le modèle de Mowrer (1960), que fait la personne dans chacun des deux conditionnements, et quels symptômes chacun explique-t-il ?",
+      "reponse": "Classique (Pavlov) : elle réagit → reviviscences.\nOpérant (Skinner) : elle agit → évitement, comportements addictifs.",
+      "explication": "Les deux se complètent.\nLe classique explique aussi l'hyperactivité neurovégétative.",
+      "difficulte": 2,
+      "source": "Modèles dias 16-20 ; notes de cours, p. 2 ; notes d'une étudiante, p. 21",
+      "origine": "generee",
+      "refs": [
+        "PTR-C03-R02"
+      ]
+    },
+    {
+      "id": "PTR-C03-Q029",
+      "notion": "PTR-C03-N15",
+      "type": "flash",
+      "enonce": "Selon Foa, Steketee et Rothbaum (1989), comment une peur normale devient-elle pathologique ?",
+      "reponse": "① Un lien S-R neutre ou sécuritaire reçoit une signification de danger\n② Ces liens pathologiques s'ajoutent à la structure de la peur\n③ Ils restent, même quand la situation est sécurisée",
+      "explication": "Exemple : prendre la voiture devient dangereux.\nExplique : reviviscences, flash-back, hyperactivité neurovégétative et évitements.",
+      "difficulte": 2,
+      "source": "Modèles dias 21-22 ; notes de cours, p. 3",
+      "origine": "generee",
+      "refs": [
+        "PTR-C03-R03"
+      ]
+    },
+    {
+      "id": "PTR-C03-Q030",
+      "notion": "PTR-C03-N18",
+      "type": "qcm",
+      "enonce": "Une victime répète : « C'est à cause de moi, ça m'arrive tout le temps, et partout. » Quel modèle vise directement ce type de phrase ?",
+      "choix": [
+        "Le conditionnement : Mowrer (1960)",
+        "Le traitement émotionnel : Foa et al. (1989)",
+        "Le traitement de l'information : Horowitz (1986)",
+        "L'interprétation attributionnelle : Joseph et al. (1995)"
+      ],
+      "bonne": 3,
+      "explication": "Interne, stable et globale : ce sont les trois axes de l'attribution causale.\nChez Foa et al., on travaille les liens entre un élément neutre et le danger. Chez Mowrer, le lien entre un stimulus et la peur. Chez Horowitz, l'information non assimilée.",
+      "difficulte": 2,
+      "source": "Modèles dias 24, 77",
+      "origine": "generee",
+      "refs": [
+        "PTR-C03-R04"
+      ]
     }
   ]
 }

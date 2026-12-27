@@ -4,7 +4,7 @@
   "chapitre": "PTR-C04",
   "ordre": 4,
   "titre": "Types d'événements traumatiques",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-27",
   "dernier_id": {
     "notion": 29,
     "question": 29,
@@ -37,7 +37,7 @@
     },
     {
       "titre": "3. Catastrophes : définition et types",
-      "texte": "#### Définition\n\nRenversement **destructeur et brutal** de l'ordre établi d'un ensemble **naturel et humain**.\n\n#### Trois faits destructeurs\n\n1. Des **dégâts matériels** très importants. Ils donnent une impression de « **fin du monde** » (notes de cours).\n2. Des **masses de victimes** : blessés, tués, sinistrés.\n3. La **disparition des moyens** pour lutter, secourir et soigner, plus ou moins totale.\n\n#### Typologie\n\n- Accidents **routiers, ferroviaires, aériens, maritimes**.\n- **Précipitations** : inondations, glissements de terrain.\n- **Incendies**, explosions.\n- **Effondrements**.\n- Accidents **technologiques, chimiques**.\n- Catastrophes **écologiques** : pollutions, marées noires, sécheresse.\n- Catastrophes **humanitaires** : guerres, génocides, terrorisme.",
+      "texte": "#### Définition\n\nRenversement **destructeur et brutal** de l'ordre préétabli d'un ensemble **naturel et humain**.\n\n#### Trois faits destructeurs\n\n1. Des **dégâts matériels** très importants. Ils donnent une impression de « **fin du monde** » (notes de cours).\n2. Des **masses de victimes** : blessés, tués, sinistrés.\n3. La **disparition des moyens** pour lutter, secourir et soigner, plus ou moins totale.\n\n#### Typologie\n\n- Accidents **routiers, ferroviaires, aériens, maritimes**.\n- **Précipitations** : inondations, glissements de terrain.\n- **Incendies**, explosions.\n- **Effondrements**.\n- Accidents **technologiques, chimiques**.\n- Catastrophes **écologiques** : pollutions, marées noires, sécheresse.\n- Catastrophes **humanitaires** : guerres, génocides, terrorisme.",
       "notions": [
         "PTR-C04-N03"
       ],
@@ -48,7 +48,7 @@
     },
     {
       "titre": "4. Catastrophes : les victimes en quatre phases",
-      "texte": "| Phase | Ce qui se passe |\n|---|---|\n| **1. Alerte** : juste avant | Comportements dissociatifs : **hyperactivité** ou **prostration** |\n| **2. Impact** : l'événement | **80 %** de troubles dissociatifs (comportement automatique, sidération…) ; **20 %** de comportements « adaptés » (porter secours, mais aussi piller) |\n| **3. Réaction** : après le choc | **Émotions intenses** : pleurs, colère, tristesse. Les secours arrivent, on s'organise et on se rassemble |\n| **4. Résolution** : c'est fini | **Revendications irrationnelles**, actes de violence. Mécanisme de résolution groupale **stéréotypé** |\n\nLe moment de chaque phase vient des notes de cours. Elles précisent aussi que les troubles dissociatifs forment un **continuum**.\n\n> **Hors examen (réponse de la titulaire)** : les deux pourcentages. À retenir : la **plupart** des gens se dissocient.\n\n#### Les « 4 B » : quatre états après une catastrophe\n\n- **Blessés** : chutes, écrasements, noyades, polytraumatismes.\n- **Brûlés**.\n- **Blastés** : ondes de choc des explosions, tympans déchirés, œdèmes aigus des poumons.\n- **Bouleversés** : décharges motrices désordonnées, lésions graves, bouffées d'agressivité envers soi ou les autres.",
+      "texte": "| Phase | Ce qui se passe |\n|---|---|\n| **1. Alerte** : juste avant | Comportements dissociatifs : **hyperactivité** ou **prostration** |\n| **2. Impact** : l'événement | **80 %** de troubles dissociatifs (comportement automatique, sidération…) ; **20 %** de comportements « adaptés » (porter secours, mais aussi piller) |\n| **3. Réaction** : après le choc | **Émotions intenses** : pleurs, colère, tristesse. Les secours arrivent, on s'organise et on se rassemble |\n| **4. Phase résolutive** : c'est fini | **Revendications irrationnelles**, actes de violence. Mécanisme de résolution groupale **stéréotypé** |\n\nLe moment de chaque phase vient des notes de cours. Elles précisent aussi que les troubles dissociatifs forment un **continuum**.\n\n> **Hors examen (réponse de la titulaire)** : les deux pourcentages. À retenir : la **plupart** des gens se dissocient.\n\n#### Les « 4 B » : quatre états après une catastrophe\n\n- **Blessés** : chutes, écrasements, noyades, polytraumatismes.\n- **Brûlés**.\n- **Blastés** : ondes de choc des explosions, tympans déchirés, œdèmes aigus des poumons.\n- **Bouleversés** : décharges motrices désordonnées, lésions graves, bouffées d'agressivité envers soi ou les autres.",
       "notions": [
         "PTR-C04-N04",
         "PTR-C04-N05"
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "titre": "5. Panique collective : cinq phases",
+      "titre": "5. Phénomènes de panique : cinq phases",
       "texte": "1. **Préparation, ou alerte** : les émotions s'emballent (« surfusion »), nourries par des **rumeurs**. Cette phase n'existe pas toujours ; elle est brève ou longue (notes de cours).\n2. **Choc** : le jugement et la censure sont **inhibés**. Comportement dissociatif **grégaire** : tout le monde suit tout le monde (notes d'une étudiante).\n3. **Réactions régressives très archaïques** : comportements automatiques, agitation **stérile**, voire suicides.\n4. **Résolution** : la peur diminue, l'**entraide** apparaît.\n5. **Complications** : recherche d'un **bouc émissaire**, sidération de la foule, forme de **déni**.\n\n**Attention** : l'entraide apparaît en phase 4, le bouc émissaire en phase 5.",
       "notions": [
         "PTR-C04-N06"
@@ -124,7 +124,7 @@
     },
     {
       "titre": "10. Harcèlement",
-      "texte": "**Définition** : il vise la **destruction progressive** d'un individu ou d'un groupe, par des **pressions répétées**. Il a lieu en famille ou au travail.\n\n**Trois types** : **physique**, **moral** et **sexuel**.\n\nAu travail, on parle de *mobbing* (de « molester »), une persécution. Son existence **juridique** est récente.\n\n#### Harcèlement moral : le contraire du stress aigu\n\n- Les symptômes apparaissent **progressivement**, parfois de façon **imperceptible**.\n- Au début : **fatigue** progressive, difficulté à faire face au travail, à s'organiser, à se concentrer.\n- On les découvre à la suite d'un **incident anodin**, au travail ou en famille.\n\n#### Ses effets : une destruction psychique\n\n- **Culpabilité**, honte, perte de l'**estime de soi**.\n- **Anxiété** permanente.\n- Impuissance, échec, tristesse, **dépression**.\n- Perte des **repères**, de la mémoire et de la concentration.\n\nLes conséquences dépendent du **passé** et de la **fragilité** de la personne. Le harcèlement peut **réactiver des traumatismes anciens** et provoquer des troubles **somatiques**.",
+      "texte": "**Définition** : il vise la **destruction progressive** d'un individu ou d'un groupe, par des **pressions réitérées**, c'est-à-dire répétées. Il a lieu en famille ou au travail.\n\n**Trois types** : **physique**, **moral** et **sexuel**.\n\nAu travail, on parle de *mobbing* (de « molester »), une persécution. Son existence **juridique** est récente.\n\n#### Harcèlement moral : le contraire du stress aigu\n\n- Les symptômes apparaissent **progressivement**, parfois de façon **imperceptible**.\n- Au début : **fatigue** progressive, difficulté à faire face au travail, à s'organiser, à se concentrer.\n- On les découvre à la suite d'un **incident anodin**, au travail ou en famille.\n\n#### Ses effets : une destruction psychique\n\n- **Culpabilité**, honte, perte de l'**estime de soi**.\n- **Anxiété** permanente.\n- Impuissance, échec, tristesse, **dépression**.\n- Perte des **repères**, de la mémoire et de la concentration.\n\nLes conséquences dépendent du **passé** et de la **fragilité** de la personne. Le harcèlement peut **réactiver des traumatismes anciens** et provoquer des troubles **somatiques**.",
       "notions": [
         "PTR-C04-N14",
         "PTR-C04-N15"
@@ -197,7 +197,7 @@
     },
     {
       "titre": "16. Victime de violence conjugale : attitudes et réponses de la société",
-      "texte": "#### L'attitude de la victime\n\n- Elle **dénie** la violence, ou l'attribue à des éléments **extérieurs**.\n- Reconnaître la violence, c'est reconnaître un **échec** dans le choix du partenaire, et se sentir **coupable** envers les enfants.\n- Elle peut **disculper** l'agresseur : il redevient un bon partenaire et un bon père.\n- **Dissociation**.\n- **Mensonges, dissimulation** : pour échapper au contrôle permanent, ou pour résister.\n\n#### Théorie du monde juste (Lerner et Miller, 1978)\n\nDes intervenants accordent plus d'attention à un épisode **isolé** qu'à une violence **répétée**. Explication : ils pourraient **blâmer inconsciemment** la victime de violences répétées, et donc y prêter moins attention.\n\n> **Complément (Lerner et Miller, 1978)** : les gens ont besoin de croire que chacun reçoit, en général, ce qu'il mérite. Le cours écrit « Lenner » : l'auteur est Lerner.\n\n#### La réponse de la justice\n\nEn Belgique, **70 %** des plaintes sont classées sans suite (hors examen, comme les autres taux). Témoignage de Françoise (RTBF, 2018) : sans certificat médical ni trace visible, sa plainte est classée. Elle parle d'une « **double meurtrissure** ».",
+      "texte": "#### L'attitude de la victime\n\n- Elle **dénie** la violence, ou l'attribue à des éléments **extérieurs**.\n- Reconnaître la violence, c'est reconnaître un **échec** dans le choix du partenaire, et se sentir **coupable** envers les enfants.\n- Elle peut **disculper** l'agresseur : il redevient un bon partenaire et un bon père.\n- **Dissociation**.\n- **Mensonges, dissimulation** : pour échapper au contrôle permanent, ou pour résister.\n\n#### Théorie du monde juste, ou *Just World Theory* (Lerner et Miller, 1978)\n\nDes intervenants accordent plus d'attention à un épisode **isolé** qu'à une violence **répétée**. Explication : ils pourraient **blâmer inconsciemment** la victime de violences répétées, et donc y prêter moins attention.\n\n> **Complément (Lerner et Miller, 1978)** : les gens ont besoin de croire que chacun reçoit, en général, ce qu'il mérite. Le cours écrit « Lenner » : l'auteur est Lerner.\n\n#### La réponse de la justice\n\nEn Belgique, **70 %** des plaintes sont classées sans suite (hors examen, comme les autres taux). Témoignage de Françoise (RTBF, 2018) : sans certificat médical ni trace visible, sa plainte est classée. Elle parle d'une « **double meurtrissure** ».",
       "notions": [
         "PTR-C04-N23",
         "PTR-C04-N24"
@@ -246,7 +246,7 @@
     },
     {
       "titre": "20. DESNOS ou état limite ?",
-      "texte": "#### Ce qu'ils ont en commun\n\n- **Traumatisation précoce** et **attachement désorganisé**.\n- Dérèglement des **affects**.\n- Troubles de l'**identité**.\n- Idées suicidaires, automutilation, substances addictives.\n- États **dissociatifs**.\n- Un **traitement similaire**.\n\nCertains auteurs veulent même refondre DESNOS, état limite et troubles dissociatifs.\n\nL'**état limite** se reconnaît aussi à l'**hypersensibilité**, à la **rigidité défensive** et au **peu d'estime de soi**.\n\n#### Ce qui les sépare : l'histoire et le regard\n\n| État limite | DESNOS |\n|---|---|\n| Né de la **psychanalyse** | Né d'une perspective **sociale et militante** |\n\nLe DESNOS veut **sortir la psychiatrie** d'une position « purement intrapsychique ». Il montre la conséquence psychique d'**événements réels**.\n\nLes représentations des **thérapeutes** diffèrent aussi.\n\n**Ce qu'il faut en retenir** : des symptômes proches, mais pas la même question. « Qui êtes-vous ? » d'un côté, « que vous est-il arrivé ? » de l'autre.\n\nOn peut avoir l'un **sans l'autre** ; il faut explorer l'histoire de la personne (notes d'une étudiante).",
+      "texte": "#### Ce qu'ils ont en commun\n\n- **Traumatisation précoce** et **attachement désorganisé**.\n- Dérèglement des **affects**.\n- Troubles de l'**identité**.\n- **Idéation suicidaire** (idées de suicide), automutilation, substances addictives.\n- États **dissociatifs**.\n- Un **traitement similaire**.\n\nCertains auteurs veulent même refondre DESNOS, état limite et troubles dissociatifs.\n\nL'**état limite** se reconnaît aussi à l'**hypersensibilité**, à la **rigidité défensive** et au **peu d'estime de soi**.\n\n#### Ce qui les sépare : l'histoire et le regard\n\n| État limite | DESNOS |\n|---|---|\n| Né de la **psychanalyse** | Né d'une perspective **sociale et militante** |\n\nLe DESNOS veut **sortir la psychiatrie** d'une position « purement intrapsychique ». Il montre la conséquence psychique d'**événements réels**.\n\nLes représentations des **thérapeutes** diffèrent aussi.\n\n**Ce qu'il faut en retenir** : des symptômes proches, mais pas la même question. « Qui êtes-vous ? » d'un côté, « que vous est-il arrivé ? » de l'autre.\n\nOn peut avoir l'un **sans l'autre** ; il faut explorer l'histoire de la personne (notes d'une étudiante).",
       "notions": [
         "PTR-C04-N29"
       ],
@@ -325,7 +325,7 @@
     {
       "id": "PTR-C04-N03",
       "titre": "Catastrophe",
-      "definition": "Renversement destructeur et brutal de l'ordre établi d'un ensemble naturel et humain :\n① Dégâts matériels très importants\n② Masses de victimes\n③ Moyens de secours disparus",
+      "definition": "Renversement destructeur et brutal de l'ordre préétabli d'un ensemble naturel et humain :\n① Dégâts matériels très importants\n② Masses de victimes\n③ Moyens de secours disparus",
       "idee_cle": "Tout ce qui aide disparaît avec le reste.",
       "exemple": "Une inondation qui coupe les routes et l'hôpital.",
       "sources": [
@@ -341,7 +341,7 @@
     {
       "id": "PTR-C04-N04",
       "titre": "Quatre phases d'une catastrophe",
-      "definition": "① Alerte : hyperactivité ou prostration\n② Impact : dissociation chez la plupart\n③ Réaction : émotions intenses, secours, rassemblement\n④ Résolution : revendications, actes de violence",
+      "definition": "① Alerte : hyperactivité ou prostration\n② Impact : dissociation chez la plupart\n③ Réaction : émotions intenses, secours, rassemblement\n④ Phase résolutive : revendications, actes de violence",
       "idee_cle": "La plupart se dissocient ; peu agissent.",
       "sources": [
         "Types d'événements dias 7-10",
@@ -369,7 +369,7 @@
     },
     {
       "id": "PTR-C04-N06",
-      "titre": "Cinq phases de la panique",
+      "titre": "Phénomènes de panique : cinq phases",
       "definition": "① Préparation ou alerte : rumeurs\n② Choc : jugement inhibé, comportement grégaire\n③ Réactions régressives très archaïques\n④ Résolution : entraide\n⑤ Complications : bouc émissaire, déni",
       "idee_cle": "De la rumeur au bouc émissaire.",
       "sources": [
@@ -483,7 +483,7 @@
     {
       "id": "PTR-C04-N14",
       "titre": "Harcèlement",
-      "definition": "Vise la destruction progressive d'un individu ou d'un groupe par des pressions répétées.\nTrois types : physique, moral, sexuel.",
+      "definition": "Vise la destruction progressive d'un individu ou d'un groupe par des pressions réitérées.\nTrois types : physique, moral, sexuel.",
       "idee_cle": "Peu à peu, sans relâche.",
       "sources": [
         "Types d'événements dia 28"
@@ -635,7 +635,7 @@
     },
     {
       "id": "PTR-C04-N24",
-      "titre": "Théorie du monde juste",
+      "titre": "Théorie du monde juste (Just World Theory)",
       "definition": "On croit que chacun reçoit ce qu'il mérite.\nLes intervenants pourraient donc blâmer, sans le savoir, la victime de violences répétées, et lui prêter moins d'attention.",
       "idee_cle": "Plus la violence se répète, moins on l'écoute.",
       "auteurs": [
@@ -756,7 +756,7 @@
       "notion": "PTR-C04-N29",
       "type": "ouverte",
       "enonce": "Comparez le DESNOS et la personnalité état limite : points communs et différences.",
-      "reponse_modele": "① Le DESNOS.\nTrouble de l'âge adulte lié à des traumatismes de l'enfance : expériences non intégrées, affects mal régulés.\n\n② Les points communs.\nTraumatisation précoce et attachement désorganisé.\nDérèglement des affects et troubles de l'identité.\nIdées suicidaires, automutilation, substances.\nÉtats dissociatifs et traitement similaire.\n\n③ Les différences.\nL'état limite est né de la psychanalyse.\nLe DESNOS est né d'une perspective sociale et militante.\nIl veut sortir la psychiatrie du purement intrapsychique et montre la conséquence d'événements réels.\n\n④ Le débat.\nCertains auteurs veulent refondre DESNOS, état limite et troubles dissociatifs.",
+      "reponse_modele": "① Le DESNOS.\nTrouble de l'âge adulte lié à des traumatismes de l'enfance : expériences non intégrées, affects mal régulés.\n\n② Les points communs.\nTraumatisation précoce et attachement désorganisé.\nDérèglement des affects et troubles de l'identité.\nIdéation suicidaire, automutilation, substances.\nÉtats dissociatifs et traitement similaire.\n\n③ Les différences.\nL'état limite est né de la psychanalyse.\nLe DESNOS est né d'une perspective sociale et militante.\nIl veut sortir la psychiatrie du purement intrapsychique et montre la conséquence d'événements réels.\n\n④ Le débat.\nCertains auteurs veulent refondre DESNOS, état limite et troubles dissociatifs.",
       "criteres": [
         {
           "texte": "DESNOS défini : adulte, traumatismes de l'enfance",
@@ -804,7 +804,7 @@
         "Un harcèlement au travail"
       ],
       "bonne": 3,
-      "explication": "Le harcèlement repose sur des pressions répétées : c'est le type II par définition.\nUne agression sexuelle peut être de type I ou II, selon qu'elle est unique ou répétée.",
+      "explication": "Le harcèlement repose sur des pressions réitérées : c'est le type II par définition.\nUne agression sexuelle peut être de type I ou II, selon qu'elle est unique ou répétée.",
       "difficulte": 1,
       "source": "Types d'événements dia 28 ; notes de cours, p. 10",
       "origine": "generee"
@@ -814,8 +814,8 @@
       "notion": "PTR-C04-N04",
       "type": "flash",
       "enonce": "Quelles sont les quatre phases vécues par les victimes d'une catastrophe ?",
-      "reponse": "① Alerte\n② Impact\n③ Réaction\n④ Résolution",
-      "explication": "La panique collective, elle, en compte cinq.",
+      "reponse": "① Phase d'alerte\n② Phase d'impact\n③ Phase de réaction\n④ Phase résolutive",
+      "explication": "Les phénomènes de panique, eux, en comptent cinq.\nÀ ne pas confondre : phase résolutive (catastrophe) et phase de résolution (panique).",
       "difficulte": 2,
       "source": "Types d'événements dias 7-10",
       "origine": "generee"
@@ -827,7 +827,7 @@
       "enonce": "Pendant la phase d'impact d'une catastrophe, comment réagit la plupart des gens ?",
       "choix": [
         "Ils portent secours aux blessés",
-        "Ils ont un comportement dissociatif",
+        "Ils ont un trouble dissociatif",
         "Ils expriment des émotions intenses",
         "Ils cherchent un responsable"
       ],
@@ -852,7 +852,7 @@
       "id": "PTR-C04-Q008",
       "notion": "PTR-C04-N06",
       "type": "flash",
-      "enonce": "Quelles sont les cinq phases d'une panique collective ?",
+      "enonce": "Quelles sont les cinq phases des phénomènes de panique ?",
       "reponse": "① Préparation ou alerte\n② Choc\n③ Réactions régressives très archaïques\n④ Résolution\n⑤ Complications",
       "explication": "Pendant le choc, le jugement est inhibé et la foule se suit elle-même.",
       "difficulte": 3,
@@ -863,7 +863,7 @@
       "id": "PTR-C04-Q009",
       "notion": "PTR-C04-N06",
       "type": "qcm",
-      "enonce": "À quelle phase de la panique apparaît le phénomène de bouc émissaire ?",
+      "enonce": "À quelle phase des phénomènes de panique apparaît le phénomène de bouc émissaire ?",
       "choix": [
         "La préparation",
         "Le choc",
@@ -974,7 +974,7 @@
       "notion": "PTR-C04-N14",
       "type": "flash",
       "enonce": "Quel est le but du harcèlement, et par quel moyen ?",
-      "reponse": "Détruire progressivement une personne ou un groupe, par des pressions répétées.",
+      "reponse": "Détruire progressivement un individu ou un groupe, par des pressions réitérées.",
       "explication": "Trois types : physique, moral et sexuel.",
       "difficulte": 1,
       "source": "Types d'événements dia 28",
