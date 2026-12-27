@@ -1,0 +1,454 @@
+{
+ "format": 1,
+ "approche": "LIF",
+ "mise_a_jour": "2026-12-27",
+ "schemas": [
+  {
+   "id": "LIF-S01",
+   "titre": "Triade du TDAH",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C01",
+   "dias": "Enfant et adolescent, dia 20",
+   "image": "images/LIF-S01.svg",
+   "explication": "Le TDAH associe **trois symptômes**. **Inattention** : du mal à rester concentré, oublis, distraction facile. **Hyperactivité** : agitation visible dès la maternelle, ou agitation interne qui persiste à l'adolescence. **Impulsivité** : réponses trop rapides, attente impossible, décisions précipitées. La dia les place dans un cercle fléché, sans l'expliquer : retenir trois symptômes liés, **pas une chaîne de causes**.",
+   "notions": [
+    "LIF-C01-N12"
+   ]
+  },
+  {
+   "id": "LIF-S02",
+   "titre": "Développement des fonctions exécutives",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C01",
+   "dias": "Enfant et adolescent, dia 38",
+   "image": "images/LIF-S02.svg",
+   "explication": "Les fonctions exécutives se développent en **quatre étapes**. **Petite enfance** : inhibition et mémoire de travail simple. **Enfance** : flexibilité et premières planifications. **Adolescence** : maturation des réseaux fronto-pariétaux. **Âge adulte** : stabilisation, avec une grande variabilité entre personnes. Cette maturation prend **plus de deux décennies**.",
+   "notions": [
+    "LIF-C01-N21",
+    "LIF-C01-N20"
+   ]
+  },
+  {
+   "id": "LIF-S03",
+   "titre": "Déficit exécutif dans le TDAH",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C01",
+   "dias": "Enfant et adolescent, dia 39",
+   "image": "images/LIF-S03.svg",
+   "explication": "Le déficit exécutif du TDAH a **trois volets**. **Cognitif** : inhibition altérée, flexibilité réduite, mémoire de travail fragile. **Motivationnel** : du mal à attendre une récompense différée, recherche de l'immédiateté, effort mal régulé. **Neurobiologique** : régulation anormale de la **dopamine** et de la **noradrénaline**, dans les circuits fronto-striataux et fronto-cérébelleux. Sujet **déjà tombé** : c'est le TDAH, et non le TSA, qui supporte mal les délais.",
+   "notions": [
+    "LIF-C01-N22",
+    "LIF-C01-N19"
+   ]
+  },
+  {
+   "id": "LIF-S04",
+   "titre": "Déficit exécutif dans le TSA",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C01",
+   "dias": "Enfant et adolescent, dia 40",
+   "image": "images/LIF-S04.svg",
+   "explication": "Dans le TSA, le **déficit exécutif** rend le monde **chaotique et incompréhensible**. Cela crée une **anxiété importante**, d'où les **crises de colère**, la **fuite** ou l'**évitement**. Ces réactions semblent excessives, mais elles reflètent un monde perçu comme angoissant. La dia cite les quatre fonctions et entoure la **flexibilité** et la **mémoire de travail**.",
+   "notions": [
+    "LIF-C01-N23",
+    "LIF-C01-N19"
+   ]
+  },
+  {
+   "id": "LIF-S05",
+   "titre": "Modèle biopsychosocial",
+   "auteurs": "Engel, 1977",
+   "chapitre": "LIF-C02",
+   "dias": "Douleur, dia 10",
+   "image": "images/LIF-S05.svg",
+   "explication": "Les facteurs **biologiques**, **psychologiques** et **sociaux** participent **simultanément** au maintien de la santé ou au développement de la maladie. La santé est à leur croisement. C'est à la fois un **modèle théorique** et un **outil clinique**. Il répond au modèle **biomédical**, critiqué par Engel, qui voit le corps comme une machine. En pratique : on élargit les perspectives, et le patient **participe activement**, avec ses proches.",
+   "notions": [
+    "LIF-C02-N07",
+    "LIF-C02-N08"
+   ]
+  },
+  {
+   "id": "LIF-S06",
+   "titre": "Variables en jeu dans la douleur",
+   "auteurs": "McGrath et Hillier, 2003",
+   "chapitre": "LIF-C02",
+   "dias": "Douleur, dia 13",
+   "image": "images/LIF-S06.svg",
+   "explication": "Entre la **lésion** et l'**expérience subjective** de la douleur agissent **quatre processus** : perceptivo-sensoriels, cognitifs, affectifs et comportementaux. Ils **modulent** le trajet de l'une à l'autre. Ils sont eux-mêmes influencés par des **variables individuelles et sociales** : âge, sexe, tempérament, expériences antérieures, famille, culture. L'idée clé : la lésion **ne détermine pas, à elle seule**, la douleur ressentie.",
+   "notions": [
+    "LIF-C02-N09"
+   ]
+  },
+  {
+   "id": "LIF-S07",
+   "titre": "Théorie du portillon",
+   "auteurs": "Melzack et Wall, 1965",
+   "chapitre": "LIF-C02",
+   "dias": "Douleur, dias 16-17",
+   "image": "images/LIF-S07.svg",
+   "explication": "La perception de la douleur est un **processus interprétatif**, influencé par des facteurs psychologiques. Les signaux passent par des « **portes nerveuses** ». **Ouvrent la porte** : étendue des lésions, anxiété, tension, ennui, colère, tristesse, attention portée à la douleur. **Ferment la porte** : médication, émotion positive, relaxation, distraction. Porte ouverte : la stimulation est **douloureuse**. Porte fermée : aucune stimulation, ou une stimulation non douloureuse.",
+   "notions": [
+    "LIF-C02-N10",
+    "LIF-C02-N12",
+    "LIF-C02-N11"
+   ]
+  },
+  {
+   "id": "LIF-S08",
+   "titre": "Comportement d'évitement",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C02",
+   "dias": "Douleur, dia 31",
+   "image": "images/LIF-S08.svg",
+   "explication": "Éviter fait **baisser vite** la peur, mais elle **ne redescend plus à 0**. À la confrontation suivante, elle **remonte d'un niveau**. Sans confrontation à la réalité, les **croyances se maintiennent** et la peur se renforce. La confiance en soi et le sentiment de pouvoir faire face diminuent. L'évitement soulage donc **tout de suite**, mais entretient la peur **à long terme**.",
+   "notions": [
+    "LIF-C02-N21",
+    "LIF-C02-N20"
+   ]
+  },
+  {
+   "id": "LIF-S09",
+   "titre": "Modèle peur-évitement (facultatif)",
+   "auteurs": "Asmundson et al., 2012",
+   "chapitre": "LIF-C02",
+   "dias": "Absent des dias de cette année ; repris des synthèses",
+   "image": "images/LIF-S09.svg",
+   "explication": "**Facultatif : ce modèle n'est pas dans les dias de cette année.** Deux voies partent de la douleur. **Cercle vicieux** : catastrophisation, peur et anxiété, fuite et évitement, incapacité, puis douleur plus forte. **Guérison** : peu de peur, confrontation, guérison. Les réactions des **parents** et leur façon de gérer la douleur influencent l'enfant, et inversement.",
+   "notions": [
+    "LIF-C02-N21",
+    "LIF-C02-N19",
+    "LIF-C02-N22"
+   ]
+  },
+  {
+   "id": "LIF-S10",
+   "titre": "Famille à trois et à quatre étages",
+   "auteurs": "Bouisson, 2018",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dias 36-37",
+   "image": "images/LIF-S10.svg",
+   "explication": "L'espérance de vie augmente : la famille passe de **trois étages** (jeunes, adultes, 3e âge) à **quatre**, avec le **4e âge**. C'est un **nouvel enjeu clinique**. Les retraités du 3e âge se retrouvent **au milieu** : ils sont à la fois **aidants** d'un parent très âgé et **grands-parents**.",
+   "notions": [
+    "LIF-C03-N09",
+    "LIF-C03-N08"
+   ]
+  },
+  {
+   "id": "LIF-S11",
+   "titre": "Génétique, style de vie et longévité",
+   "auteurs": "Poulain et al., 2013",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dia 46",
+   "image": "images/LIF-S11.svg",
+   "explication": "L'étude des zones bleues part d'une question. Pourquoi des centenaires vivent-ils **nettement plus longtemps** que les gens autour d'eux, dans un **même environnement physique** et une **même société** ? Deux pistes sont étudiées : la **génétique** et le **style de vie**. Sujet **déjà tombé** en janvier 2026.",
+   "notions": [
+    "LIF-C03-N13"
+   ]
+  },
+  {
+   "id": "LIF-S12",
+   "titre": "Répartition des centenaires",
+   "auteurs": "Poulain et al., 2013",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dias 48-49",
+   "image": "images/LIF-S12.svg",
+   "explication": "Une **zone bleue** est une répartition **non aléatoire** des centenaires, avec une **poche de longévité** : une petite zone où ils sont bien plus nombreux qu'autour (d). Beaucoup de centenaires sur tout le territoire (b) **ne suffit pas** : ils doivent être **concentrés**. Premier exemple : la **Sardaigne**. Sujet **déjà tombé** en août 2026.",
+   "notions": [
+    "LIF-C03-N13"
+   ]
+  },
+  {
+   "id": "LIF-S13",
+   "titre": "Six caractéristiques des zones bleues",
+   "auteurs": "Poulain et al., 2013",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dia 54 ; notes de cours",
+   "image": "images/LIF-S13.svg",
+   "explication": "Le cours retient **six caractéristiques** : **éviter le stress** (rythme calme, bon sommeil), **famille** (relations proches), **communauté** (convivialité, respect mutuel), **but dans la vie** (se sentir utile, religiosité), **manger sagement** (ce qu'on produit) et **bouger naturellement** (le relief fait marcher). La dia les place en cercle : c'est un ensemble, **pas une suite d'étapes**.",
+   "notions": [
+    "LIF-C03-N14",
+    "LIF-C03-N13"
+   ]
+  },
+  {
+   "id": "LIF-S14",
+   "titre": "Modèle ICIM",
+   "auteurs": "Gérain et Zech, 2019",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dias 94-95",
+   "image": "images/LIF-S14.svg",
+   "explication": "L'ICIM explique le **burnout de l'aidant proche** en quatre étapes. **Déterminants** : l'aidant, les éléments contextuels, l'environnement social. **Médiateurs** : évaluation subjective, qualité de la relation, coping. **Burnout** : épuisement émotionnel, détachement, accomplissement réduit. **Conséquences générales**, pour l'aidant et pour l'aidé. Les déterminants agissent directement et par les médiateurs, et les conséquences **reviennent** sur eux : c'est une **boucle**.",
+   "notions": [
+    "LIF-C03-N21",
+    "LIF-C03-N22"
+   ]
+  },
+  {
+   "id": "LIF-S15",
+   "titre": "Conséquences pour l'aidant",
+   "auteurs": "Schulz et Beach, 1999, et autres études du cours",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dias 98-110",
+   "image": "images/LIF-S15.svg",
+   "explication": "Aider un proche peut avoir des conséquences **psychologiques et sociales** : détresse, dépression, anxiété, isolement, moindre qualité de vie. Elles sont aussi **physiques** : plus de psychotropes, maladies coronariennes, hypertension, cortisol plus élevé, troubles du sommeil. Le **risque de décès** est plus élevé, jusqu'à 63 % de plus. Dans l'article, ce chiffre concerne les conjoints âgés que l'aide met sous tension, pas tous les aidants.",
+   "notions": [
+    "LIF-C03-N23",
+    "LIF-C03-N21"
+   ]
+  },
+  {
+   "id": "LIF-S16",
+   "titre": "Conséquences pour l'aidé",
+   "auteurs": "Orfila et al., 2018 ; Bonin-Guillaume et al., 2015 ; Brodaty et al., 1993",
+   "chapitre": "LIF-C03",
+   "dias": "Psychogérontologie, dias 112-114",
+   "image": "images/LIF-S16.svg",
+   "explication": "Quand l'aidant est en **burnout** ou en **détresse**, la personne aidée en subit aussi les effets. Trois risques augmentent : la **maltraitance ou la négligence**, liée au sentiment de charge et à l'anxiété de l'aidant ; l'**hospitalisation**, puis la réhospitalisation ; l'**institutionnalisation**, c'est-à-dire l'entrée en maison de repos. Dans l'étude d'Orfila, 33,4 % des aidants étaient **à risque** de maltraitance : ce ne sont pas des maltraitances constatées.",
+   "notions": [
+    "LIF-C03-N24",
+    "LIF-C03-N21"
+   ]
+  },
+  {
+   "id": "LIF-S17",
+   "titre": "Cascade de vulnérabilités",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C04",
+   "dias": "Anxiété et dépression, dia 11",
+   "image": "images/LIF-S17.svg",
+   "explication": "Une **chute** (douleur, hospitalisation) peut entraîner une **perte d'autonomie**, puis un **retrait** : moins de sorties et de contacts. Viennent alors le **désengagement**, avec moins de plaisir et de projets, et l'**anxiété**. L'idée clé : c'est l'**accumulation** de pertes, de contraintes et de vulnérabilités qui **peut** fragiliser l'équilibre psychique. La cascade n'est pas automatique.",
+   "notions": [
+    "LIF-C04-N08"
+   ]
+  },
+  {
+   "id": "LIF-S18",
+   "titre": "Cercle anxio-dépressif",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C04",
+   "dias": "Anxiété et dépression, dia 14",
+   "image": "images/LIF-S18.svg",
+   "explication": "Anxiété et dépression **s'entretiennent**. L'**anxiété** mène à l'**évitement** des activités, puis à l'**isolement**. L'**humeur** baisse, la personne se sent **incapable** et se dévalorise, et l'anxiété augmente encore. Pour les distinguer chez quelqu'un qui ne sort plus, on se demande **pourquoi** : il n'en a plus envie, ou il a peur ?",
+   "notions": [
+    "LIF-C04-N11",
+    "LIF-C04-N10"
+   ]
+  },
+  {
+   "id": "LIF-S19",
+   "titre": "Activation comportementale",
+   "auteurs": "Schéma du cours",
+   "chapitre": "LIF-C04",
+   "dias": "Anxiété et dépression, dia 34",
+   "image": "images/LIF-S19.svg",
+   "explication": "Le principe : **ne pas attendre** le retour spontané de la motivation pour proposer une action. Quatre étapes : **comprendre** ce qui a du sens pour la personne, **fractionner** en une activité petite et réaliste, **accompagner** en levant les obstacles, **observer** sans exiger un plaisir immédiat. Exemple : pour Madeleine, qui aimait jardiner, reprendre soin de quelques plantes.",
+   "notions": [
+    "LIF-C04-N25",
+    "LIF-C04-N24"
+   ]
+  },
+  {
+   "id": "LIF-S20",
+   "titre": "Paradoxe belge",
+   "auteurs": "Gisle, 2025",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dias 25, 65, 101",
+   "image": "images/LIF-S20.svg",
+   "explication": "Dans l'enquête de santé belge 2023-2024, les **75 ans et plus** sont la tranche **la moins anxieuse** au score (6,7 %), **la plus médicamentée** (24,2 % ont pris un calmant ou un somnifère) et **la moins aidée** (4,3 % ont consulté). Donc moins de troubles déclarés, plus de **médicaments** et moins de **parole**. Le GAD-7 donne un **score**, pas un diagnostic.",
+   "notions": [
+    "LIF-C05-N08"
+   ]
+  },
+  {
+   "id": "LIF-S21",
+   "titre": "Pointe de l'iceberg : anxiété sous le seuil",
+   "auteurs": "Grenier et al., 2011",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dia 27",
+   "image": "images/LIF-S21.svg",
+   "explication": "Le DSM ne voit que la **pointe de l'iceberg**. Chez les 65 ans et plus, au Québec, **5,6 %** remplissent tous les critères d'un trouble anxieux et **26,2 %** ont des symptômes marquants **sous le seuil**. Pour une personne diagnostiquée, **quatre autres** souffrent de symptômes comparables, avec les **mêmes limitations**. Dans l'article, 26,2 % est le total des deux groupes ; le rapport de quatre pour une reste juste.",
+   "notions": [
+    "LIF-C05-N09"
+   ]
+  },
+  {
+   "id": "LIF-S22",
+   "titre": "Cercle de la chute et de la peur de chuter (facultatif)",
+   "auteurs": "Synthèse d'Amel, année passée",
+   "chapitre": "LIF-C05",
+   "dias": "Absent des dias de cette année ; peur de tomber : Troubles anxieux, dias 30 et 54",
+   "image": "images/LIF-S22.svg",
+   "explication": "**Facultatif : ce cercle n'est pas dans les dias de cette année.** Après une **chute**, la **peur de chuter** perturbe la marche. La personne perd confiance, réduit ses activités et bouge moins. Ses **muscles s'affaiblissent**, et le risque de chute **augmente**. Chute et peur de chuter forment le **syndrome post-chute** ; l'activité réduite, le **syndrome d'immobilisation** (tombé en janvier 2024).",
+   "notions": [
+    "LIF-C05-N10"
+   ]
+  },
+  {
+   "id": "LIF-S23",
+   "titre": "Modèle vulnérabilité-stress",
+   "auteurs": "Vink et al., 2008",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dia 40",
+   "image": "images/LIF-S23.svg",
+   "explication": "On lit les facteurs selon leur **distance dans le temps**. **Distaux**, anciens : héritabilité, tempérament, adversité précoce, lieu de contrôle externe. **Proximaux**, récents : maladies chroniques, pertes et deuils, limitations fonctionnelles, déclin cognitif, dépression. Au bout, le **trouble anxieux** : stress chronique, axe du stress (cortisol) et système nerveux autonome.",
+   "notions": [
+    "LIF-C05-N13"
+   ]
+  },
+  {
+   "id": "LIF-S24",
+   "titre": "Trois vulnérabilités selon l'âge",
+   "auteurs": "Le Rouzo, 2008",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dia 41",
+   "image": "images/LIF-S24.svg",
+   "explication": "Les trois vulnérabilités n'ont pas le même rythme. La **biologique monte sans cesse** : maladies, cerveau, sommeil. La **psychologique culmine chez le jeune adulte**, puis s'apaise. Les **stress sociaux reviennent en fin de vie** : pertes, isolement, dépendance. Sujet **déjà tombé** en août 2026.",
+   "notions": [
+    "LIF-C05-N14"
+   ]
+  },
+  {
+   "id": "LIF-S25",
+   "titre": "Stress et performance : courbe en U inversé",
+   "auteurs": "Yerkes et Dodson, 1908",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dia 44",
+   "image": "images/LIF-S25.svg",
+   "explication": "Le stress est une **réaction normale** du corps, et un peu de stress est **utile**. **Pas assez** : on s'ennuie. **Équilibre** : la performance est la meilleure. **Trop** : on se désorganise et la performance chute. Le stress devient de l'**anxiété** quand les symptômes sont disproportionnés, persistent et font éviter des situations sans danger.",
+   "notions": [
+    "LIF-C05-N16"
+   ]
+  },
+  {
+   "id": "LIF-S26",
+   "titre": "Troubles anxieux au cours de la vie",
+   "auteurs": "Lenze et Wetherell, 2011",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dia 53",
+   "image": "images/LIF-S26.svg",
+   "explication": "Les troubles anxieux changent avec l'âge. Les **phobies** dominent dans l'enfance, puis baissent. L'**inquiétude** (TAG) baisse jusqu'à l'âge adulte, puis **remonte** dans la vieillesse. La **peur de tomber** n'apparaît vraiment que dans la **vieillesse**, et monte alors le plus haut. Le stress post-traumatique et la panique sont au plus haut à l'âge adulte.",
+   "notions": [
+    "LIF-C05-N20",
+    "LIF-C05-N06",
+    "LIF-C05-N10"
+   ]
+  },
+  {
+   "id": "LIF-S27",
+   "titre": "Stress et mémoire : trois étapes",
+   "auteurs": "Becker et al., 2018",
+   "chapitre": "LIF-C05",
+   "dias": "Troubles anxieux, dia 60",
+   "image": "images/LIF-S27.svg",
+   "explication": "Le stress peut gêner la mémoire à **trois étapes**. **Encodage** (mémoire de travail) : l'information n'entre pas. **Consolidation** (mémoire à long terme) : elle ne se fixe pas. **Récupération** : on ne la retrouve pas, le mot reste au bout de la langue. À la longue, le risque de démence augmente : une anxiété tardive mérite un regard sur la **cognition**, et inversement.",
+   "notions": [
+    "LIF-C05-N24"
+   ]
+  },
+  {
+   "id": "LIF-S28",
+   "titre": "Pyramide de Maslow",
+   "auteurs": "Maslow",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dia 4",
+   "image": "images/LIF-S28.svg",
+   "explication": "Maslow classe les besoins en **cinq étages** : survie, sécurité, **socialisation**, estime, accomplissement. Le cours situe les contacts sociaux au troisième étage : c'est un **besoin fondamental**. Pour Maslow, il fallait combler un étage avant de passer au suivant. Cet ordre est aujourd'hui **remis en question**.",
+   "notions": [
+    "LIF-C06-N04"
+   ]
+  },
+  {
+   "id": "LIF-S29",
+   "titre": "Solitude et âge : courbe en U",
+   "auteurs": "Lasgaard et al., 2016",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dias 12 et 26",
+   "image": "images/LIF-S29.svg",
+   "explication": "Au Danemark, la solitude suit une **courbe en U**. Elle est **élevée chez les jeunes**, **au plus bas à 65-74 ans**, puis remonte et redevient élevée à **85 ans et plus** (« oldest old »). Les personnes âgées ne sont donc **pas** le groupe le plus seul dans l'ensemble. *Valeurs lues sur le graphique du cours, donc approximatives.*",
+   "notions": [
+    "LIF-C06-N08"
+   ]
+  },
+  {
+   "id": "LIF-S30",
+   "titre": "Sélectivité et sentiment de finitude",
+   "auteurs": "Carstensen, 1995, 2006",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dias 14-16",
+   "image": "images/LIF-S30.svg",
+   "explication": "Le **sentiment de finitude** est l'impression subjective du temps qu'il me reste à vivre. S'il est **faible**, je **prépare le futur** : j'élargis mon réseau, j'apprends, je prends plus de risques. S'il est **fort**, surtout dès 60 ans, je me **focalise sur le présent** : un petit réseau et des informations positives. Avoir peu de contacts pèse alors moins, puisqu'on garde ceux qui **comptent**. Sujet **déjà tombé** en janvier 2024.",
+   "notions": [
+    "LIF-C06-N09",
+    "LIF-C06-N10"
+   ]
+  },
+  {
+   "id": "LIF-S31",
+   "titre": "Les pertes l'emportent",
+   "auteurs": "Pinquart et Sörensen, 2001",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dia 18",
+   "image": "images/LIF-S31.svg",
+   "explication": "Pourquoi plus de solitude chez les **plus âgés** ? L'hypothèse la plus courante est celle d'une **balance**. Les **pertes sociales** et les **limitations physiques** pèsent de plus en plus. Les **besoins sociaux** restent importants, mais on n'arrive plus à **compenser**. La solitude augmente.",
+   "notions": [
+    "LIF-C06-N13"
+   ]
+  },
+  {
+   "id": "LIF-S32",
+   "titre": "Trois groupes de corrélats",
+   "auteurs": "Lim et al., 2020",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dia 41",
+   "image": "images/LIF-S32.svg",
+   "explication": "Un **corrélat** est un facteur **associé** à la solitude, comme cause ou comme conséquence : souvent, on ne sait pas. Trois groupes : les facteurs **démographiques** (âge, genre, statut marital, mode de vie, statut socio-économique, migration), de **santé** (physique, comportements à risque, mentale, cognitive, cerveau et biologie) et **socio-environnementaux** (communication numérique, lieu de travail).",
+   "notions": [
+    "LIF-C06-N16",
+    "LIF-C06-N17",
+    "LIF-C06-N19",
+    "LIF-C06-N21",
+    "LIF-C06-N23"
+   ]
+  },
+  {
+   "id": "LIF-S33",
+   "titre": "Hypothèse du contrôle social",
+   "auteurs": "Cacioppo et al., 2014",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dia 43",
+   "image": "images/LIF-S33.svg",
+   "explication": "Première explication des effets de la solitude sur la santé. La **solitude** mène à des **comportements de santé à risque** : fumer, boire, bouger peu. Ces comportements augmentent la **morbidité** et la **mortalité**. À ne pas confondre avec la **prophétie auto-réalisatrice**, qui passe par la perception des autres. Limite : à comportements égaux, la solitude reste liée à la mortalité (Luo et al., 2012).",
+   "notions": [
+    "LIF-C06-N25",
+    "LIF-C06-N20"
+   ]
+  },
+  {
+   "id": "LIF-S34",
+   "titre": "Prophétie auto-réalisatrice",
+   "auteurs": "Cacioppo et Hawkley, 2009",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dia 50",
+   "image": "images/LIF-S34.svg",
+   "explication": "La solitude **s'entretient** en cinq étapes. La personne **seule** se sent en insécurité : elle guette les menaces (**hypervigilance**). Elle retient surtout ses expériences négatives (**biais cognitif**). Elle se met en retrait et devient froide (**comportement confirmatoire**). L'autre devient froid à son tour (**interactions négatives**), et la solitude est renforcée. Sujet **déjà tombé** en août 2026.",
+   "notions": [
+    "LIF-C06-N27"
+   ]
+  },
+  {
+   "id": "LIF-S35",
+   "titre": "Quatre niveaux d'intervention",
+   "auteurs": "Lim et al., 2020",
+   "chapitre": "LIF-C06",
+   "dias": "Solitude, dia 51",
+   "image": "images/LIF-S35.svg",
+   "explication": "On peut agir à quatre niveaux, qui **interagissent**. **Individuel** : compétences sociales et pensées inadaptées. **Relationnel** et **communautaire**, présentés ensemble au cours : mettre en contact, avec égalité, communauté et inclusion. **Sociétal** : sensibiliser le public. Il n'y a **pas de réponse simple** : il faut trouver la bonne intervention pour la bonne personne.",
+   "notions": [
+    "LIF-C06-N28",
+    "LIF-C06-N29",
+    "LIF-C06-N32",
+    "LIF-C06-N35"
+   ]
+  }
+ ]
+}
