@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 560" width="440" height="560" role="img" aria-label="Modèle de transmission du trauma (Figley, 1995)">
+<title>Modèle de transmission du trauma (Figley, 1995)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="560" fill="#FFFFFF"/>
+<rect x="110" y="10" width="220" height="72" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="31.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Habileté empathique</text>
+<text x="220.0" y="51.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">percevoir et sentir</text>
+<text x="220.0" y="69.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la souffrance d&#x27;autrui</text>
+<rect x="8" y="122" width="200" height="72" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="142.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contagion</text>
+<text x="108.0" y="162.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">émotionnelle</text>
+<text x="108.0" y="182.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vivre celles de la victime</text>
+<rect x="232" y="122" width="200" height="72" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="142.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Préoccupation</text>
+<text x="332.0" y="162.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">empathique</text>
+<text x="332.0" y="182.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vouloir aider</text>
+<rect x="110" y="234" width="220" height="72" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="255.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réponse empathique</text>
+<text x="220.0" y="275.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">effort pour réduire</text>
+<text x="220.0" y="293.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la souffrance</text>
+<rect x="8" y="346" width="200" height="72" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="366.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Découplage</text>
+<text x="108.0" y="386.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la victime</text>
+<text x="108.0" y="406.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">prendre de la distance</text>
+<rect x="232" y="346" width="200" height="72" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="366.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sentiment</text>
+<text x="332.0" y="386.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">d&#x27;accomplissement</text>
+<text x="332.0" y="406.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">satisfaction de l&#x27;aide</text>
+<rect x="110" y="474" width="220" height="60" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="507.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stress de compassion</text>
+<path d="M165,84 L125,119" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M275,84 L315,119" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M125,196 L165,231" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M315,196 L275,231" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M165,308 L125,343" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M275,308 L315,343" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M125,420 L170,471" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M315,420 L270,471" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

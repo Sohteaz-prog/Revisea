@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380" width="440" height="380" role="img" aria-label="Arrière-plan statique et avant-plan dynamique (De Soir, 1997)">
+<title>Arrière-plan statique et avant-plan dynamique (De Soir, 1997)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="380" fill="#FFFFFF"/>
+<path d="M220,60 L70,310 L370,310 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="2.4"/>
+<path d="M112,96 L328,96 L220,322 z" fill="none" stroke="#5B6270" stroke-width="2.4" stroke-dasharray="7 5"/>
+<text x="220" y="26" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arrière-plan</text>
+<text x="220" y="46" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">biologique</text>
+<text x="66" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arrière-plan</text>
+<text x="66" y="354" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychologique</text>
+<text x="374" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arrière-plan</text>
+<text x="374" y="354" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">social</text>
+<text x="56" y="84" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événements</text>
+<text x="56" y="104" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de vie</text>
+<text x="384" y="94" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Victime</text>
+<text x="220" y="346" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervenant</text>
+<path d="M84,116 L198,326" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M356,104 L242,326" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

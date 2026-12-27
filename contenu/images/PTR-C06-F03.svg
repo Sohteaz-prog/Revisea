@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" width="440" height="330" role="img" aria-label="Attachement et système de défense (Liotti)">
+<title>Attachement et système de défense (Liotti)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="330" fill="#FFFFFF"/>
+<rect x="110" y="8" width="220" height="48" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="35.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événement traumatique</text>
+<rect x="6" y="98" width="204" height="86" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="126.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attachement sécure</text>
+<text x="108.0" y="146.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« un autre sera là</text>
+<text x="108.0" y="164.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">si j&#x27;en ai besoin »</text>
+<rect x="230" y="98" width="204" height="86" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="116.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attachement</text>
+<text x="332.0" y="136.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">désorganisé</text>
+<text x="332.0" y="156.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">figure effrayante</text>
+<text x="332.0" y="174.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ou effrayée</text>
+<rect x="6" y="232" width="204" height="86" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="259.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Défense</text>
+<text x="108.0" y="279.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">démobilisée</text>
+<text x="108.0" y="299.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">apaisement</text>
+<rect x="230" y="232" width="204" height="86" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="259.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Défense toujours</text>
+<text x="332.0" y="279.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">activée</text>
+<text x="332.0" y="299.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">risque de PTSD</text>
+<path d="M165,58 L115,95" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M275,58 L325,95" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M108,186 L108,229" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M332,186 L332,229" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

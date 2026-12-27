@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" aria-label="Du stress de compassion à la fatigue de compassion (Figley)">
+<title>Du stress de compassion à la fatigue de compassion (Figley)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="300" fill="#FFFFFF"/>
+<rect x="110" y="10" width="220" height="54" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="40.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stress de compassion</text>
+<rect x="8" y="112" width="200" height="76" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="135.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Exposition prolongée</text>
+<text x="108.0" y="155.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">aux personnes</text>
+<text x="108.0" y="173.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">traumatisées</text>
+<rect x="232" y="112" width="200" height="76" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="143.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Traumatismes</text>
+<text x="332.0" y="163.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">non résolus</text>
+<rect x="110" y="236" width="220" height="54" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="266.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fatigue de compassion</text>
+<path d="M165,66 L125,109" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M275,66 L315,109" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M125,190 L165,233" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M315,190 L275,233" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

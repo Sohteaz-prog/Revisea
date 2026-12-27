@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 560" width="440" height="560" role="img" aria-label="L&#x27;intervention d&#x27;aide en clinique du trauma, redessiné">
+<title>L&#x27;intervention d&#x27;aide en clinique du trauma, redessiné</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="560" fill="#FFFFFF"/>
+<text x="14" y="330" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" transform="rotate(-90 14 330)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événement traumatisant (dans les 48 h)</text>
+<path d="M28,130 L28,500" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M28,130 L42,130" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M28,320 L42,320" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M28,500 L42,500" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="45" y="100" width="104" height="60" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="97.0" y="124.1" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervention</text>
+<text x="97.0" y="141.6" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« immédiate »</text>
+<rect x="172" y="70" width="84" height="46" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="214.0" y="95.7" font-size="13" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(1) defusing</text>
+<rect x="172" y="144" width="84" height="46" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="214.0" y="169.3" font-size="12" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(2) debriefing</text>
+<path d="M151,118 L170,98 M151,142 L170,162" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M260,130 L280,130" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="284" y="72" width="112" height="116" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="340.0" y="100.4" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche</text>
+<text x="340.0" y="117.9" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">globale</text>
+<text x="340.0" y="135.4" font-size="11.8" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sécurisation,</text>
+<text x="340.0" y="151.2" font-size="11.8" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">soutien,</text>
+<text x="340.0" y="167.0" font-size="11.8" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psycho-éducation</text>
+<rect x="45" y="282" width="104" height="76" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="97.0" y="305.4" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervention</text>
+<text x="97.0" y="322.9" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">légèrement</text>
+<text x="97.0" y="340.4" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">différée</text>
+<rect x="158" y="270" width="118" height="100" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="217.0" y="298.2" font-size="12.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soutien psycho-</text>
+<text x="217.0" y="314.8" font-size="12.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">thérapeutique</text>
+<text x="217.0" y="331.2" font-size="12" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ex. : deuil « figé »,</text>
+<text x="217.0" y="347.2" font-size="12" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« gelé »</text>
+<rect x="284" y="272" width="112" height="96" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="340.0" y="298.3" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche</text>
+<text x="340.0" y="315.8" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">globale</text>
+<text x="340.0" y="333.3" font-size="11.8" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">soutien,</text>
+<text x="340.0" y="349.1" font-size="11.8" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psycho-éducation</text>
+<rect x="45" y="466" width="120" height="68" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="105.0" y="486.2" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervention</text>
+<text x="105.0" y="503.7" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">différée</text>
+<text x="105.0" y="521.2" font-size="11.8" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(15, 20, 30 ans)</text>
+<rect x="190" y="476" width="150" height="48" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="265.0" y="502.7" font-size="13" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ex. : psychanalytique</text>
+<text x="384" y="20" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Véracité</text>
+<text x="384" y="38" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">historique</text>
+<path d="M422,540 L422,46" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<text x="413" y="300" font-size="13.5" fill="#1A1C20" text-anchor="middle" transform="rotate(-90 413 300)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Reconnaissance    Recouvrement    Trauma</text>
+</svg>
