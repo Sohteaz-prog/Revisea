@@ -1,7 +1,7 @@
 {
   "format": 1,
   "approche": "TRV",
-  "mise_a_jour": "2026-12-21",
+  "mise_a_jour": "2026-12-27",
   "schemas": [
     {
       "id": "TRV-S01",
@@ -115,7 +115,8 @@
       "explication": "Même modèle, avec les **phases** : phase 1 (précontemplation, contemplation), passage 1/2 (préparation), phase 2 (action, maintien). Différence avec le premier cercle : la rechute ramène ici à la **précontemplation**. Le cours explique les deux : si la personne **minimise**, elle retourne en précontemplation ; sinon, en contemplation.",
       "notions": [
         "TRV-C02-N01",
-        "TRV-C02-N07"
+        "TRV-C02-N07",
+        "TRV-C02-N35"
       ]
     },
     {
@@ -163,7 +164,7 @@
       "chapitre": "TRV-C03",
       "dias": "Suicide, dia 9",
       "image": "images/TRV-S13.svg",
-      "explication": "Le suicide est un **processus**, rarement une décision soudaine. À chaque marche, l'intensité monte : l'idée de suicide prend plus de place et les **solutions** perçues diminuent. Quand il n'en reste plus, c'est l'**impasse**, puis le risque de passage à l'acte. Ensuite vient la **récupération**, où des solutions réapparaissent. On peut donc intervenir **à chaque étape**.",
+      "explication": "Le suicide est un **processus**, rarement une décision soudaine. À chaque marche, l'intensité monte : l'idée de suicide prend plus de place et les **solutions** perçues diminuent. Quand il n'en reste plus, c'est l'**impasse**, puis le risque de passage à l'acte. Ensuite vient la **récupération**, où des solutions réapparaissent.",
       "notions": [
         "TRV-C03-N01",
         "TRV-C03-N11"
@@ -214,11 +215,47 @@
       "chapitre": "TRV-C03",
       "dias": "Suicide, dias 12-13",
       "image": "images/TRV-S17.svg",
-      "explication": "Trois questions, trois endroits. Le **risque** est sur les parois : facteurs de risque et de protection. L'**urgence** est la descente : idées, intention, programmation, mise en œuvre. La **dangerosité** est dans le goulot : la létalité du moyen, qui décide de l'issue. Les **pensées Velcro** (positives ou neutres) retardent ou bloquent la descente.",
+      "explication": "Trois questions, trois endroits. Le **risque** est sur les parois : facteurs de risque et de protection. L'**urgence** est la descente : idées, intention, programmation, mise en œuvre. La **dangerosité** est dans le goulot : la létalité du moyen, avec deux issues, la tentative puis le décès. Les **pensées Velcro** (positives ou neutres) retardent ou bloquent la descente.",
       "notions": [
         "TRV-C03-N17",
         "TRV-C03-N18",
         "TRV-C03-N19"
+      ]
+    },
+    {
+      "id": "TRV-S44",
+      "titre": "Protocole stratégique de crise",
+      "auteurs": "Vandevoorde, 2013",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dia 20",
+      "image": "images/TRV-C03-F05.svg",
+      "explication": "À lire de haut en bas : un **préambule** (sécurité du patient, plan d'urgence, gagner du temps), puis **dix étapes**, du **lien de confiance** à la suite. La **règle des quatre E** fait partie de l'étape 2, l'évaluation. À ne pas confondre avec le **plan de crise**, établi avec le patient, qui peut l'utiliser en pleine détresse : le protocole s'adresse au **clinicien**. (Sur la dia, les étapes sont en grille.)",
+      "notions": [
+        "TRV-C03-N26",
+        "TRV-C03-N27",
+        "TRV-C03-N28",
+        "TRV-C03-N29"
+      ]
+    },
+    {
+      "id": "TRV-S45",
+      "titre": "Vue d'ensemble : modèles et outils",
+      "auteurs": "Synthèse de Claude, d'après les dias",
+      "chapitre": "TRV-C03",
+      "dias": "Suicide, dias 9-13 et 17-20",
+      "image": "images/TRV-C03-F06.svg",
+      "explication": "**Attention : le classement (comprendre, évaluer, désamorcer) ne vient pas des dias**, seul le contenu en vient. D'abord, les **trois conditions** pour aborder le patient. **Comprendre** : processus de la crise, mode suicidaire. **Évaluer** : RUD, grille d'interprétation. **Désamorcer** : formulation de la crise, plan de crise. Enfin, le **protocole stratégique** guide le clinicien face à un patient en état de crise.",
+      "notions": [
+        "TRV-C03-N11",
+        "TRV-C03-N12",
+        "TRV-C03-N13",
+        "TRV-C03-N14",
+        "TRV-C03-N17",
+        "TRV-C03-N18",
+        "TRV-C03-N23",
+        "TRV-C03-N24",
+        "TRV-C03-N25",
+        "TRV-C03-N26"
       ]
     },
     {
@@ -264,7 +301,7 @@
       "chapitre": "TRV-C04",
       "dias": "Ressources, dia 8",
       "image": "images/TRV-S21.svg",
-      "explication": "Trois cercles emboîtés. Au centre, les ressources **personnelles** : forces, qualités, activités pour prendre soin de soi. Autour, les ressources **sociales** : les personnes sur qui compter. À l'extérieur, les ressources **environnementales** : les lieux qui apaisent. C'est un outil à **remplir avec le patient** pour repérer ses appuis.",
+      "explication": "Trois cercles emboîtés. Au centre, les ressources **personnelles** : forces, qualités, activités pour prendre soin de soi. Autour, les ressources **sociales** : les personnes sur qui compter. À l'extérieur, les ressources **environnementales** : les lieux qui apaisent.",
       "notions": [
         "TRV-C04-N13"
       ]
@@ -276,7 +313,7 @@
       "chapitre": "TRV-C04",
       "dias": "Ressources, dia 11",
       "image": "images/TRV-S22.svg",
-      "explication": "Un « **DSM des forces** » : **24 forces** réparties en **6 vertus**. On regarde ce qui fonctionne et ce qui est préservé, ce sur quoi la personne peut s'appuyer. C'est une **description large de la personne**, alors que HERO est compact et centré sur l'adaptation. (Sur la dia, c'est une roue ; « beauté » = reconnaissance de la beauté.)",
+      "explication": "Un « **DSM des forces** » : **24 forces** réparties en **6 vertus**. On regarde ce qui fonctionne et ce qui est préservé, ce sur quoi la personne peut s'appuyer. C'est une **description large de la personne**, alors que HERO est compact et centré sur l'adaptation. (Sur la dia, c'est une roue ; « sagesse » = sagesse et connaissance ; « beauté » = reconnaissance de la beauté.)",
       "notions": [
         "TRV-C04-N15",
         "TRV-C04-N16",
@@ -303,7 +340,7 @@
       "chapitre": "TRV-C04",
       "dias": "Ressources, dia 16",
       "image": "images/TRV-S24.svg",
-      "explication": "Les émotions positives **élargissent** notre façon de penser et notre répertoire d'actions, alors que les négatives le **resserrent**. On résout alors mieux les problèmes, et on **construit des ressources durables**. Ces ressources favorisent à leur tour des émotions positives : c'est la **spirale ascendante**.",
+      "explication": "Les émotions positives **élargissent** notre façon de penser et notre répertoire d'actions, alors que les négatives le **resserrent**. On résout alors mieux les problèmes, et on **construit des ressources durables**. Elles transforment la personne, dans une **spirale ascendante**.",
       "notions": [
         "TRV-C04-N23"
       ]
@@ -410,7 +447,7 @@
     {
       "id": "TRV-S33",
       "titre": "Cadre socio-écologique",
-      "auteurs": "Cadre du podcast",
+      "auteurs": "Cadre du podcast ; psychologie culturelle : Markus et Kitayama, 1991 ; Shweder, 1991",
       "chapitre": "TRV-C06",
       "dias": "Podcast culture, dia 4",
       "image": "images/TRV-S33.svg",
