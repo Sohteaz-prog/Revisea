@@ -1198,11 +1198,10 @@
         "Avoir un but dans la vie",
         "Entretenir des liens familiaux proches",
         "Bénéficier d'un suivi médical renforcé",
-        "Vivre dans une communauté solidaire",
-        "Manger sagement"
+        "Vivre dans une communauté solidaire"
       ],
       "bonne": 4,
-      "explication": "Le suivi médical n'est pas cité.\nManger sagement : ce qu'on produit, en circuit court (notes de cours).\nLes six autres forment la liste du cours : stress, mouvement, but, famille, communauté, alimentation.",
+      "explication": "Le suivi médical n'est pas cité.\nLes cinq autres font partie des six caractéristiques du cours.\nLa sixième : manger sagement, ce qu'on produit, en circuit court (notes de cours).",
       "difficulte": 1,
       "source": "Psychogérontologie dia 54",
       "refs": [
