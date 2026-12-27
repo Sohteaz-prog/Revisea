@@ -8,7 +8,7 @@
   "dernier_id": {
     "notion": 15,
     "question": 13,
-    "reference": 13
+    "reference": 14
   },
   "cours": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "titre": "3. Oppenheim et Myers : cerveau ou émotion ?",
-      "texte": "#### Herman Oppenheim (1889) : la névrose traumatique\n\n- Il étudie, selon le cours, une population de **soldats**.\n- Il crée le terme de **névrose traumatique**.\n- Sa **position** est **organiciste** (on dit aussi « approche organiciste ») : les symptômes traumatiques sont le produit de **changements moléculaires** dans le système nerveux central (SNC).\n- Ce n'est qu'une **hypothèse** : à l'époque, aucune technique médicale ne permet de le **vérifier** (synthèse).\n- Ce qu'il **remarque**, en revanche : ces soldats ont souvent aussi des problèmes **cardio-vasculaires**. On parle de « **cœurs irritables** ».\n\n> **Écart avec la source (Crocq et Crocq, 2000 ; Holdorff, 2011)** : les patients d'Oppenheim étaient des victimes d'accidents de chemin de fer ou du travail, pas des soldats. Le lien avec la guerre vient plus tard, pendant la Première Guerre mondiale.\n\n#### Charles Samuel Myers (1915) : le shell shock\n\n**Le contexte : la guerre 14-18.** C'est un bon exemple de l'**ancrage historique** du trauma : on l'étudie à partir des événements de l'époque (synthèse).\n\n**Ce qu'il observe.** Dans les tranchées, des soldats ne voient rien et ne sont **pas exposés directement aux tirs**. Ils développent pourtant un PTSD. Il l'appelle **shell shock** : « choc des tranchées » ou « obusite ».\n\n**Ce qu'il en conclut :**\n\n1. Même sans être touché, il y a un **risque psychologique** (synthèse). Myers **réfute** donc la théorie **exclusivement organiciste**.\n2. Les **perturbations émotionnelles seules** suffisent à expliquer l'apparition des symptômes. Les synthèses parlent aussi de « choc émotionnel » ; à l'examen, écrivez **perturbations émotionnelles**.\n3. Il fait un premier rapprochement entre la **névrose de guerre** et l'**hystérie**.\n\n> **Complément (Jones, Fear et Wessely, 2007)** : les trois premiers cas de Myers avaient, eux, été pris de près dans des explosions. C'est en 1915-1916, avec d'autres soldats, que l'hypothèse émotionnelle s'impose.\n\n**Ce qu'il faut en retenir** : Oppenheim cherche la cause dans le **système nerveux**, Myers dans l'**émotion**.",
+      "texte": "#### Herman Oppenheim (1889) : la névrose traumatique\n\n- Il étudie, selon le cours, une population de **soldats**.\n- Il crée le terme de **névrose traumatique**.\n- Sa **position** est **organiciste** (on dit aussi « approche organiciste ») : les symptômes traumatiques sont le produit de **changements moléculaires** dans le système nerveux central (SNC).\n- Ce n'est qu'une **hypothèse** : à l'époque, aucune technique médicale ne permet de le **vérifier** (synthèse).\n- Ce qu'il **remarque**, en revanche : ces soldats ont souvent aussi des problèmes **cardio-vasculaires**. On parle de « **cœurs irritables** ».\n\n> **Complément (Da Costa, 1871)** : l'expression « cœur irritable » est plus ancienne. Elle vient de Da Costa, médecin de soldats de la guerre de Sécession.\n\n> **Écart avec la source (Crocq et Crocq, 2000 ; Holdorff, 2011)** : les patients d'Oppenheim étaient des victimes d'accidents de chemin de fer ou du travail, pas des soldats. Le lien avec la guerre vient plus tard, pendant la Première Guerre mondiale.\n\n#### Charles Samuel Myers (1915) : le shell shock\n\n**Le contexte : la guerre 14-18.** C'est un bon exemple de l'**ancrage historique** du trauma : on l'étudie à partir des événements de l'époque (synthèse).\n\n**Ce qu'il observe.** Dans les tranchées, des soldats ne voient rien et ne sont **pas exposés directement aux tirs**. Ils développent pourtant un PTSD. Il l'appelle **shell shock** : « choc des tranchées » ou « obusite ».\n\n**Ce qu'il en conclut :**\n\n1. Même sans être touché, il y a un **risque psychologique** (synthèse). Myers **réfute** donc la théorie **exclusivement organiciste**.\n2. Les **perturbations émotionnelles seules** suffisent à expliquer l'apparition des symptômes. Les synthèses parlent aussi de « choc émotionnel » ; à l'examen, écrivez **perturbations émotionnelles**.\n3. Il fait un premier rapprochement entre la **névrose de guerre** et l'**hystérie**.\n\n> **Complément (Jones, Fear et Wessely, 2007)** : les trois premiers cas de Myers avaient, eux, été pris de près dans des explosions. C'est en 1915-1916, avec d'autres soldats, que l'hypothèse émotionnelle s'impose.\n\n**Ce qu'il faut en retenir** : Oppenheim cherche la cause dans le **système nerveux**, Myers dans l'**émotion**.",
       "notions": [
         "PTR-C01-N03",
         "PTR-C01-N04"
@@ -50,7 +50,8 @@
         "PTR-C01-R02",
         "PTR-C01-R03",
         "PTR-C01-R04",
-        "PTR-C01-R05"
+        "PTR-C01-R05",
+        "PTR-C01-R14"
       ]
     },
     {
@@ -220,6 +221,12 @@
       "citation": "Haley, S. A. (1974). When the patient reports atrocities: Specific treatment considerations of the Vietnam veteran. *Archives of General Psychiatry*, 30(2), 191-196.",
       "lien": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/30/2/191",
       "note": "Résumé. Le portrait de l'autrice vient du site de l'ISTSS"
+    },
+    {
+      "id": "PTR-C01-R14",
+      "citation": "Da Costa, J. M. (1871). On irritable heart: A clinical study of a form of functional cardiac disorder and its consequences. *American Journal of the Medical Sciences*, 61, 17-52.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8214871",
+      "note": "Le lien mène à un article récent sur ce syndrome, en accès libre. Source d'un complément, non citée par le cours"
     }
   ],
   "notions": [

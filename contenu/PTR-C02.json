@@ -7,7 +7,7 @@
   "mise_a_jour": "2026-12-27",
   "dernier_id": {
     "notion": 40,
-    "question": 36,
+    "question": 37,
     "reference": 17
   },
   "cours": [
@@ -280,12 +280,13 @@
     },
     {
       "titre": "21. Souvenir ou reviviscence ?",
-      "texte": "« Les personnes traumatisées ont des symptômes à la place de souvenirs » (Harvey, cité par Fisher, 2012).\n\n**Autrement dit** : un souvenir se raconte au passé. Une reviviscence se **revit** au présent.\n\n| Reviviscence | Souvenir |\n|---|---|\n| **Automatique** : pas de contrôle pendant l'événement, ni sur son retour. Double perte de contrôle, sentiment d'impuissance | **Contrôlable** : on peut y réfléchir, se forcer à se rappeler. Cela demande un effort |\n| **Figée**, chronique | **Se dissipe** peu à peu : il devient moins précis, on peut l'oublier |\n| **Multisensorielle**, avec de fortes sensations | Plutôt **cognitif**, avec des réactions moindres |\n\nLe tableau vient d'une synthèse d'une année précédente.\n\n**Exemple** : la reviviscence touche les **cinq sens**, pas seulement la vue. Une personne qui a touché un corps mort ne supporte plus de toucher une peau froide, même pour serrer une main (notes d'une étudiante).",
+      "texte": "« Les personnes traumatisées ont des symptômes à la place de souvenirs » (Harvey, cité par Fisher, 2012).\n\n**Autrement dit** : un souvenir se raconte au passé. Une reviviscence se **revit** au présent.\n\n| Reviviscence | Souvenir |\n|---|---|\n| **Automatique** : pas de contrôle pendant l'événement, ni sur son retour. Double perte de contrôle, sentiment d'impuissance | **Contrôlable** : on peut y réfléchir, se forcer à se rappeler. Cela demande un effort |\n| **Figée**, chronique | **Se dissipe** peu à peu : il devient moins précis, on peut l'oublier |\n| **Multisensorielle**, avec de fortes sensations | Plutôt **cognitif**, avec des réactions moindres |\n\nLe tableau vient d'une synthèse d'une année précédente.\n\n**Exemple** : la reviviscence touche les **cinq sens**, pas seulement la vue. Une personne qui a touché un corps mort ne supporte plus de toucher une peau froide, même pour serrer une main (notes d'une étudiante).\n\n#### Une mémoire fragmentaire\n\nL'événement crée un « **trou psychique** » : il ne se rattache à **aucune expérience antérieure**.\n\n- La scène est enregistrée par **images mentales répétitives**.\n- Cette mémoire est **fragmentaire** : elle garde des morceaux, pas un récit complet.\n- Elle est à la fois **constamment réprimée** et **constamment intrusive** : la personne la repousse, et elle revient malgré elle.",
       "notions": [
         "PTR-C02-N28"
       ],
       "sources": [
         "Diagnostic dia 67",
+        "Modèles dia 37",
         "Notes d'une étudiante, p. 14",
         "Synthèse d'une année précédente, p. 62"
       ]
@@ -975,7 +976,7 @@
     {
       "id": "PTR-C02-N28",
       "titre": "Souvenir et reviviscence",
-      "definition": "« Les personnes traumatisées ont des symptômes à la place de souvenirs. »\nReviviscence : automatique, figée, multisensorielle.\nSouvenir : contrôlable, plus flou avec le temps, plutôt cognitif.",
+      "definition": "« Les personnes traumatisées ont des symptômes à la place de souvenirs. »\nReviviscence : automatique, figée, multisensorielle.\nSouvenir : contrôlable, plus flou avec le temps, plutôt cognitif.\nMémoire de l'événement traumatique : fragmentaire, constamment réprimée et constamment intrusive.",
       "idee_cle": "Le souvenir se raconte, la reviviscence se revit.",
       "auteurs": [
         "Harvey, cité par Fisher (2012)"
@@ -1819,6 +1820,17 @@
       "difficulte": 2,
       "source": "Diagnostic dias 15, 18 ; notes d'une étudiante, p. 11",
       "origine": "generee"
+    },
+    {
+      "id": "PTR-C02-Q037",
+      "notion": "PTR-C02-N28",
+      "type": "flash",
+      "enonce": "Comment le cours décrit-il la mémoire de l'événement traumatique ?",
+      "reponse": "Fragmentaire : constamment réprimée et constamment intrusive.",
+      "explication": "La scène est enregistrée par images mentales répétitives : des morceaux, pas un récit.\nRéprimée : la personne la repousse. Intrusive : elle revient malgré elle.\nL'examen d'août 2026 disait « fragmenté » ; le mot du cours est « fragmentaire ».",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 39 ; Modèles dia 37",
+      "origine": "examen"
     }
   ]
 }
