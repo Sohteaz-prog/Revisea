@@ -7,7 +7,7 @@
   "mise_a_jour": "2026-12-26",
   "dernier_id": {
     "notion": 24,
-    "question": 24,
+    "question": 26,
     "reference": 7
   },
   "cours": [
@@ -101,7 +101,7 @@
     },
     {
       "titre": "8. Mowrer (1960) : le conditionnement classique",
-      "texte": "C'est un conditionnement **aversif** : un stimulus neutre devient un signal de danger.\n\n![Conditionnement classique aversif, avec l'exemple d'un accident](images/PTR-C03-F03.svg)\n\n#### L'exemple de l'accident (notes de cours)\n\n1. **Avant** : la sirène ou l'odeur d'essence sont des stimuli **neutres** (SN). Aucune réaction.\n2. **Pendant** : l'accident est un stimulus **inconditionnel** (SI). Il provoque la peur, réponse **inconditionnelle** (RI). Les SN sont présents **au même moment**.\n3. **Après** : la sirène seule est devenue un stimulus **conditionnel** (SC). Elle provoque la peur et le souvenir, réponse **conditionnelle** (RC).\n\nLa dia illustre le même principe avec le **chien**, la cloche et la nourriture.\n\n#### Trois phénomènes (exemples des notes de cours)\n\n- **Acquisition** : le lien se crée.\n- **Extinction ou maintien** : avec le temps, le SC redevient neutre. Sinon, les symptômes se maintiennent ou s'aggravent.\n- **Généralisation ou discrimination** : la peur s'étend à d'autres stimuli (tous les hommes chauves), ou reste précise (les voitures rouges).\n\n#### Explique\n\nLes **reviviscences**, qui sont **multisensorielles**, et l'**hyperactivité neurovégétative** (notes de cours). Tous les sens peuvent être conditionnés : un bruit, une odeur, une image, un contact, un goût.\n\n**En thérapie** : faire en sorte que le SC **redevienne neutre** (notes de cours).",
+      "texte": "Mowrer reprend ici le conditionnement de **Pavlov** (notes de cours). Il est **aversif** : un stimulus neutre devient un signal de danger.\n\n![Conditionnement classique aversif, avec l'exemple d'un accident](images/PTR-C03-F03.svg)\n\n#### L'exemple de l'accident (notes de cours)\n\n1. **Avant** : la sirène ou l'odeur d'essence sont des stimuli **neutres** (SN). Aucune réaction.\n2. **Pendant** : l'accident est un stimulus **inconditionnel** (SI). Il provoque la peur, réponse **inconditionnelle** (RI). Les SN sont présents **au même moment**.\n3. **Après** : la sirène seule est devenue un stimulus **conditionnel** (SC). Elle provoque la peur et le souvenir, réponse **conditionnelle** (RC).\n\nLa dia illustre le même principe avec le **chien**, la cloche et la nourriture.\n\n#### Trois phénomènes (exemples des notes de cours)\n\n- **Acquisition** : le lien se crée.\n- **Extinction ou maintien** : avec le temps, le SC redevient neutre. Sinon, les symptômes se maintiennent ou s'aggravent.\n- **Généralisation ou discrimination** : la peur s'étend à d'autres stimuli (tous les hommes chauves), ou reste précise (les voitures rouges).\n\n#### Explique\n\nLes **reviviscences**, qui sont **multisensorielles**, et l'**hyperactivité neurovégétative** (notes de cours). Tous les sens peuvent être conditionnés : un bruit, une odeur, une image, un contact, un goût.\n\n**En thérapie** : faire en sorte que le SC **redevienne neutre** (notes de cours).",
       "notions": [
         "PTR-C03-N11",
         "PTR-C03-N12"
@@ -132,7 +132,7 @@
     },
     {
       "titre": "10. Foa et al. (1989) : le traitement émotionnel",
-      "texte": "#### L'idée\n\nUn lien entre un stimulus et une réponse, autrefois **neutre ou sécurisant**, reçoit une **signification de danger**. Exemple : prendre la voiture.\n\nL'**interprétation cognitive** crée ces **liens pathologiques**. Ils forment une **structure de la peur**. Ils restent là, même quand la situation est redevenue **sûre** (notes de cours).\n\n#### Deux structures de peur chez une victime de viol\n\n![Structure de la peur : normale, puis post-traumatique (Foa et Rothbaum, 1998)](images/PTR-C03-F05.svg)\n\n- **Peur normale** : « dangereux » est relié à ce qui l'était vraiment, soit le viol, l'attaque et l'arme.\n- **Peur post-traumatique** : « dangereux » est aussi relié à **être seule**, à la **banlieue**, aux hommes **chauves** ou **grands**.\n- **L'image de soi change** : la victime se voit **confuse** et **incompétente**, parce qu'elle a crié ou a été paralysée.\n\n**Ce qu'il faut en retenir** : la peur est normale. Ce sont les **liens en trop** qui la rendent pathologique.\n\n#### Explique\n\nLa peur pathologique, les **reviviscences**, les **flashbacks**, l'**hyperactivité neurovégétative** et l'**évitement**.\n\n**En thérapie** : défaire ces liens. C'est difficile si le milieu est **toujours dangereux** (notes de cours).\n\n**Limites** : le cours n'en donne pas.",
+      "texte": "#### L'idée\n\nUn lien entre un stimulus et une réponse, autrefois **neutre ou sécurisant**, reçoit une **signification de danger**. Exemple : prendre la voiture.\n\nL'**interprétation cognitive** crée ces **liens pathologiques**. Ils forment une **structure de la peur**. Ils restent là, même quand la situation est redevenue **sûre** (notes de cours).\n\n#### Deux structures de peur chez une victime de viol\n\n![Structure de la peur : normale, puis post-traumatique (Foa et Rothbaum, 1998)](images/PTR-C03-F05.svg)\n\n- **Peur normale** : « dangereux » est relié à ce qui l'était vraiment, soit le viol, l'attaque et l'arme.\n- **Peur post-traumatique** : « dangereux » est aussi relié à **être seule**, à la **banlieue**, aux hommes **chauves** ou **grands**.\n- **L'image de soi change** : la victime se voit **confuse** et **incompétente**, parce qu'elle a crié ou a été paralysée.\n\n**Ce qu'il faut en retenir** : la peur est normale. Ce sont les **liens en trop** qui la rendent pathologique.\n\n#### Explique\n\nLa peur pathologique, les **reviviscences**, les **flashbacks**, l'**hyperactivité neurovégétative** et l'**évitement**.\n\nCes liens nourrissent aussi une image et des **croyances négatives** de soi, des autres et du monde (notes de cours).\n\n**En thérapie** : défaire ces liens. C'est difficile si le milieu est **toujours dangereux** (notes de cours).\n\n**Limites** : le cours n'en donne pas.",
       "notions": [
         "PTR-C03-N15",
         "PTR-C03-N16"
@@ -162,7 +162,7 @@
     },
     {
       "titre": "12. Joseph et al. (1995) : les attributions causales",
-      "texte": "La personne cherche à **comprendre** et à donner un **sens** à ce qui lui arrive (notes de cours). Elle **réévalue** (*reappraisal*) les causes, les enjeux et les conséquences.\n\n#### Trois axes d'attribution\n\n| Axe | Exemple |\n|---|---|\n| ① **Interne** ou **externe** | « C'est ma faute » ou « c'est la faute de l'autre » |\n| ② **Stable** ou **temporaire** | « C'est toujours comme ça » ou « mauvais endroit, mauvais moment » |\n| ③ **Globale** ou **spécifique** | « Tous les hommes sont dangereux » ou « cet homme l'était » (exemple ajouté) |\n\n#### Ce que cela change (notes de cours)\n\n| Attribution interne | Attribution externe |\n|---|---|\n| Remise en question, **estime de soi en baisse** | Évitements, reviviscences |\n| Versant plutôt **dépressif** | Versant plutôt **anxieux** |\n\n- Entre interne et externe, **aucune ne protège** du trauma. Seul le tableau change.\n- L'attribution **temporaire** protège **beaucoup**. L'attribution **spécifique** protège **aussi**.\n- **Globale** veut dire généralisation, **spécifique** veut dire discrimination. En se généralisant, une attribution temporaire et spécifique devient stable et globale.\n\n#### Le profil le plus à risque (dias 77-78)\n\n- **Plus de risque** : attribution **interne, stable et globale**. « J'ai quelque chose qui attire les malheurs, et ce sera toujours ainsi. »\n- **Moins de risque** : attribution **externe, temporaire et spécifique**. « Cette situation était risquée et dangereuse, elle ne se reproduira plus. »\n\nPour l'**anxiété**, le profil **externe, stable et globale** est un **lien entre deux idées** du cours : il n'y est pas écrit tel quel.\n\n**Nuance** : l'effet dépend de l'**événement** et du contrôle que la personne pense avoir.\n\n- Après une **agression sexuelle**, l'attribution **interne** augmente le risque de PTSD et de dépression.\n- Après un **accident de voiture**, c'est l'attribution **externe** qui augmente ces deux risques.\n\n**En thérapie** : modèle cognitiviste, utile pour la **restructuration cognitive**. On rééquilibre les attributions (notes d'une étudiante).",
+      "texte": "La personne cherche à **comprendre** et à donner un **sens** à ce qui lui arrive (notes de cours). Elle **réévalue** (*reappraisal*) les causes, les enjeux et les conséquences.\n\n#### Trois axes d'attribution\n\n| Axe | Exemple |\n|---|---|\n| ① **Interne** ou **externe** | « C'est ma faute » ou « c'est la faute de l'autre » |\n| ② **Stable** ou **temporaire** | « C'est toujours comme ça » ou « mauvais endroit, mauvais moment » |\n| ③ **Globale** ou **spécifique** | « Tous les hommes sont dangereux » ou « cet homme l'était » (exemple ajouté) |\n\n#### Ce que cela change (notes de cours)\n\n| Attribution interne | Attribution externe |\n|---|---|\n| Remise en question, **estime de soi en baisse** | Évitements, reviviscences |\n| Versant plutôt **dépressif** | Versant plutôt **anxieux** |\n\n- Entre interne et externe, **aucune ne protège** du trauma. Seul le tableau change.\n- Les conséquences dépendent de la **personnalité**, c'est-à-dire de la façon d'attribuer de la personne sur les **trois axes**.\n- L'attribution **temporaire** protège **beaucoup**. L'attribution **spécifique** protège **aussi**.\n- **Globale** veut dire généralisation, **spécifique** veut dire discrimination. En se généralisant, une attribution temporaire et spécifique devient stable et globale.\n\n#### Le profil le plus à risque (dias 77-78)\n\n- **Plus de risque** : attribution **interne, stable et globale**. « J'ai quelque chose qui attire les malheurs, et ce sera toujours ainsi. »\n- **Moins de risque** : attribution **externe, temporaire et spécifique**. « Cette situation était risquée et dangereuse, elle ne se reproduira plus. »\n\nPour l'**anxiété**, le profil **externe, stable et globale** est un **lien entre deux idées** du cours : il n'y est pas écrit tel quel.\n\n**Nuance** : l'effet dépend de l'**événement** et du contrôle que la personne pense avoir.\n\n- Après une **agression sexuelle**, l'attribution **interne** augmente le risque de PTSD et de dépression.\n- Après un **accident de voiture**, c'est l'attribution **externe** qui augmente ces deux risques.\n\n**En thérapie** : modèle cognitiviste, utile pour la **restructuration cognitive**. On rééquilibre les attributions (notes d'une étudiante).",
       "notions": [
         "PTR-C03-N18",
         "PTR-C03-N19",
@@ -193,7 +193,7 @@
     },
     {
       "titre": "14. Horowitz (1986) : le traitement de l'information",
-      "texte": "Le modèle compare l'esprit à un **ordinateur** (notes de cours). L'événement crée une **surcharge cognitive** : trop d'informations, impossibles à traiter. Cela expliquerait l'**amnésie traumatique** (notes de cours).\n\n![Modèle d'Horowitz (1986) : réactions normales et pathologiques](images/PTR-C03-F07.svg)\n\n#### Les phases normales\n\n1. **Protestation** : peur, tristesse, rage. La personne se bat contre l'événement.\n2. **Évitement**, ou déni : refus de faire face à la mémoire.\n3. **Intrusion** : pensées intrusives, reviviscences.\n4. **Oscillation** : aller-retour entre évitement et intrusion.\n5. **Intégration** : faire face à la réalité de ce qui est arrivé.\n6. **Résolution** : poursuivre sa vie.\n\nLa dia 26 ne cite pas l'intégration ; le schéma de la dia 27 la montre.\n\n#### Quand le passage se bloque\n\n| Passage difficile vers… | Réaction pathologique |\n|---|---|\n| la **protestation** | **Submersion** : anéanti par la réaction immédiate |\n| le **déni** | **Panique ou épuisement** : les émotions s'intensifient |\n| l'**intrusion** | **Évitement extrême** : drogue ou alcool contre la douleur |\n| l'**intégration** | **États d'immersion** : images et pensées persistantes |\n| la **résolution** | **Réponses psychosomatiques** ; **troubles caractériels** : aimer ou travailler devient difficile |\n\n**Explique** : la **surcharge** au moment de l'événement (notes de cours), puis l'alternance entre évitement et intrusion. Elle fait partie des réactions **normales**. Le modèle rassure les personnes qui ont l'impression de devenir folles (notes d'une étudiante).\n\n**Limites** : le cours n'en donne pas.",
+      "texte": "Le modèle compare l'esprit à un **ordinateur** (notes de cours). L'événement crée une **surcharge cognitive** : trop d'informations, impossibles à traiter. Cela expliquerait l'**amnésie traumatique** (notes de cours).\n\n![Modèle d'Horowitz (1986) : réactions normales et pathologiques](images/PTR-C03-F07.svg)\n\n#### Les phases normales\n\n1. **Protestation** : peur, tristesse, rage. La personne se bat contre l'événement, pour **réduire le stress** (notes de cours).\n2. **Évitement**, ou déni : refus de faire face à la mémoire.\n3. **Intrusion** : pensées intrusives, reviviscences.\n4. **Oscillation** : aller-retour entre évitement et intrusion.\n5. **Intégration** : faire face à la réalité de ce qui est arrivé.\n6. **Résolution** : poursuivre sa vie.\n\nAu fil des deux dernières phases, l'événement est « **digéré** » (notes de cours et notes d'une étudiante).\n\nLa dia 26 ne cite pas l'intégration ; le schéma de la dia 27 la montre.\n\n#### Quand le passage se bloque\n\n| Passage difficile vers… | Réaction pathologique |\n|---|---|\n| la **protestation** | **Submersion** : anéanti par la réaction immédiate |\n| le **déni** | **Panique ou épuisement** : les émotions s'intensifient |\n| l'**intrusion** | **Évitement extrême** : drogue ou alcool contre la douleur |\n| l'**intégration** | **États d'immersion** : images et pensées persistantes |\n| la **résolution** | **Réponses psychosomatiques** ; **troubles caractériels**, à long terme (notes de cours) : aimer ou travailler devient difficile |\n\n**Explique** : la **surcharge** au moment de l'événement (notes de cours), puis l'alternance entre évitement et intrusion. Elle fait partie des réactions **normales**. Le modèle rassure les personnes qui ont l'impression de devenir folles (notes d'une étudiante).\n\n**Limites** : le cours n'en donne pas.",
       "notions": [
         "PTR-C03-N22",
         "PTR-C03-N23"
@@ -437,7 +437,8 @@
       "definition": "Un stimulus neutre, présent en même temps que l'événement, devient conditionnel et provoque la peur à lui seul.\nExplique : reviviscences multisensorielles, hyperactivité neurovégétative.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La sirène annonce l'accident, encore et encore.",
       "auteurs": [
-        "Mowrer (1960)"
+        "Mowrer (1960)",
+        "Pavlov"
       ],
       "exemple": "L'odeur d'essence réveille le souvenir de l'accident.",
       "sources": [
@@ -1139,6 +1140,54 @@
       "refs": [
         "PTR-C03-R07"
       ]
+    },
+    {
+      "id": "PTR-C03-Q025",
+      "notion": "PTR-C03-N11",
+      "type": "ouverte",
+      "enonce": "Pourquoi la reviviscence est-elle multisensorielle ? Expliquez-le à l'aide d'un modèle et d'un exemple.",
+      "reponse_modele": "① Le modèle : le conditionnement classique (Pavlov), repris par Mowrer (1960).\nL'événement est un stimulus inconditionnel : il provoque la peur.\n\n② Pourquoi plusieurs sens ?\nPendant l'événement, des stimuli neutres sont présents en même temps : bruits, odeurs, images, contacts, goûts.\nChacun peut être associé à la peur et devenir un stimulus conditionnel.\n\n③ Ce qui se passe ensuite.\nUn seul de ces stimuli suffit à réveiller le souvenir, la peur et les réactions physiques.\nC'est la reviviscence. Elle peut s'étendre à d'autres stimuli : c'est la généralisation.\n\n④ Exemple.\nAprès un accident, la sirène, l'odeur d'essence ou la vue d'une voiture rouge provoquent la même peur que l'accident.",
+      "criteres": [
+        {
+          "texte": "Conditionnement classique nommé (Pavlov, Mowrer)",
+          "points": 2
+        },
+        {
+          "texte": "Événement = stimulus inconditionnel, peur = réponse inconditionnelle",
+          "points": 2
+        },
+        {
+          "texte": "Stimuli neutres de tous les sens, simultanés, devenus conditionnels",
+          "points": 3
+        },
+        {
+          "texte": "Un seul suffit à réveiller le souvenir et la peur ; généralisation",
+          "points": 1.5
+        },
+        {
+          "texte": "Exemple avec au moins deux sens",
+          "points": 1.5
+        }
+      ],
+      "longueur": "10 lignes environ",
+      "explication": "L'essentiel : tout ce qui est présent au même moment, par n'importe quel sens, peut devenir un signal de danger.\nPavlov ou Mowrer ? Les deux : le mécanisme est le conditionnement classique de Pavlov, repris par Mowrer dans son modèle du PTSD.\nLe lien avec les cinq sens vient des notes de cours.",
+      "difficulte": 3,
+      "source": "BDQ janvier 2026, question ouverte ; Modèles dias 16-20 ; notes de cours, p. 2 ; notes d'une étudiante, p. 20-21",
+      "origine": "examen",
+      "refs": [
+        "PTR-C03-R02"
+      ]
+    },
+    {
+      "id": "PTR-C03-Q026",
+      "notion": "PTR-C03-N04",
+      "type": "flash",
+      "enonce": "Pourquoi la temporalité d'un an compte-t-elle après un trauma de type I ?",
+      "reponse": "L'anniversaire de l'événement unique ramène des reviviscences, comme dans le deuil.",
+      "explication": "Comme dans le deuil, la personne se rappelle : « il y a un an, il s'est passé cela ».\nOn la prévient donc que ce moment peut être difficile.\nLes dias n'en parlent pas : réponse tirée d'une synthèse d'une année précédente et des notes d'une étudiante.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, question ouverte ; synthèse 2025-2026, p. 57 ; notes d'une étudiante, p. 19",
+      "origine": "examen"
     }
   ]
 }
