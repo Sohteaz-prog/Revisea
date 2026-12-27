@@ -449,6 +449,19 @@
     "LIF-C06-N32",
     "LIF-C06-N35"
    ]
+  },
+  {
+   "id": "LIF-S36",
+   "titre": "Modèle SOC",
+   "auteurs": "Baltes et Baltes, 1990",
+   "chapitre": "LIF-C06",
+   "dias": "Schéma ajouté, absent des dias ; modèle mentionné en cours",
+   "image": "images/LIF-S36.svg",
+   "explication": "Malgré leurs pertes, les personnes âgées gardent souvent un **bien-être élevé** : elles s'adaptent grâce à **trois stratégies**. **Sélection** : moins d'activités, celles qui comptent. **Optimisation** : y mettre plus de temps et d'efforts. **Compensation** : trouver des moyens de pallier ses limites. Exemple : le pianiste **Rubinstein** joue moins de morceaux, les travaille davantage, et ralentit les passages lents pour que les rapides paraissent plus rapides. Sujet **déjà tombé** en janvier 2024.",
+   "notions": [
+    "LIF-C06-N11",
+    "LIF-C06-N09"
+   ]
   }
  ]
 }
