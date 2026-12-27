@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-label="Trois groupes de corrélats de la solitude : démographie, santé, facteurs socio-environnementaux">
+<title>Trois groupes de corrélats de la solitude : démographie, santé, facteurs socio-environnementaux</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="560" fill="#FFFFFF"/>
+<rect x="155.0" y="12" width="250" height="46" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="40.0" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Corrélats de la solitude</text>
+<path d="M280,58 L280,74" stroke="#1A1C20" stroke-width="2.3"/>
+<rect x="16" y="74" width="528" height="148" rx="10" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="101" font-size="17" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">① Démographie</text>
+<rect x="34.0" y="114" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="113.3" y="141" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Âge</text>
+<rect x="200.7" y="114" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="280.0" y="141" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Genre</text>
+<rect x="367.3" y="114" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="446.7" y="141" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Statut marital</text>
+<rect x="34.0" y="164" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="113.3" y="191" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mode de vie</text>
+<rect x="200.7" y="164" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="280.0" y="182" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Statut socio-</text>
+<text x="280.0" y="199" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">économique</text>
+<rect x="367.3" y="164" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="446.7" y="182" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Statut</text>
+<text x="446.7" y="199" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">migratoire</text>
+<rect x="16" y="234" width="528" height="148" rx="10" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="261" font-size="17" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">② Santé</text>
+<rect x="34.0" y="274" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="113.3" y="301" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Physique</text>
+<rect x="200.7" y="274" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="280.0" y="292" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Comportements</text>
+<text x="280.0" y="309" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">à risque</text>
+<rect x="367.3" y="274" width="158.7" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="446.7" y="301" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mentale</text>
+<rect x="34.0" y="324" width="242.0" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="155.0" y="351" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cognitive</text>
+<rect x="284.0" y="324" width="242.0" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="405.0" y="351" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cerveau, biologie, génétique</text>
+<rect x="16" y="394" width="528" height="98" rx="10" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="421" font-size="17" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">③ Socio-environnemental</text>
+<rect x="34.0" y="434" width="242.0" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="155.0" y="452" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Communication</text>
+<text x="155.0" y="469" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">numérique</text>
+<rect x="284.0" y="434" width="242.0" height="42" rx="21" fill="#FFFFFF" stroke="#B58A12" stroke-width="1.5"/>
+<text x="405.0" y="461" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Lieu de travail</text>
+<text x="280" y="522" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Corrélat = associé à la solitude.</text>
+<text x="280" y="544" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cause ou conséquence ? Souvent, on ne sait pas.</text>
+</svg>

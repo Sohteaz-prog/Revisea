@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480" role="img" aria-label="Conséquences pour l&#x27;aidant proche : psychologiques et sociales, physiques, risque de décès">
+<title>Conséquences pour l&#x27;aidant proche : psychologiques et sociales, physiques, risque de décès</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="480" fill="#FFFFFF"/>
+<rect x="130.0" y="12" width="300" height="50" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="42.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Aidant proche</text>
+<path d="M200,64 L146,98" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<path d="M360,64 L414,98" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="10" y="102" width="264" height="268" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="142" y="128" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Psychologiques</text>
+<text x="142" y="149" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et sociales</text>
+<text x="142" y="184" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">détresse psychologique</text>
+<text x="142" y="209" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dépression</text>
+<text x="142" y="234" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anxiété</text>
+<text x="142" y="259" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">isolement social</text>
+<text x="142" y="284" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">moindre qualité de vie</text>
+<rect x="286" y="102" width="264" height="268" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="418" y="128" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Physiques</text>
+<text x="418" y="184" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">plus de psychotropes</text>
+<text x="418" y="209" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">problèmes de santé</text>
+<text x="418" y="234" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">maladies coronariennes</text>
+<text x="418" y="259" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hypertension</text>
+<text x="418" y="284" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">coagulation hyperactivée</text>
+<text x="418" y="309" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">cortisol plus élevé</text>
+<text x="418" y="334" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">troubles du sommeil</text>
+<rect x="10.0" y="392" width="540" height="66" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="420.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Risque de décès plus élevé</text>
+<text x="280" y="440.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">jusqu’à 63 % de plus</text>
+</svg>

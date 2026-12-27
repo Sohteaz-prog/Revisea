@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440" role="img" aria-label="Le stress gêne la mémoire à trois étapes : encodage, consolidation, récupération">
+<title>Le stress gêne la mémoire à trois étapes : encodage, consolidation, récupération</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="440" fill="#FFFFFF"/>
+<rect x="130.0" y="12" width="300" height="48" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="41.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Le stress gêne la mémoire</text>
+<rect x="80.0" y="78" width="400" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="109.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Encodage</text>
+<text x="280" y="129.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mémoire de travail</text>
+<text x="280" y="149.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l’information n’entre pas (la consigne)</text>
+<path d="M280,172 L280,196" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="80.0" y="198" width="400" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="229.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Consolidation</text>
+<text x="280" y="249.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mémoire à long terme</text>
+<text x="280" y="269.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l’information ne se fixe pas</text>
+<path d="M280,292 L280,316" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="80.0" y="318" width="400" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="349.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Récupération</text>
+<text x="280" y="369.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">aller chercher ce qui est stocké</text>
+<text x="280" y="389.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">le mot reste au bout de la langue</text>
+</svg>

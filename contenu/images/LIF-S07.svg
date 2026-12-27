@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 394" width="560" height="394" role="img" aria-label="Théorie du portillon : la porte nerveuse laisse passer ou non la douleur">
+<title>Théorie du portillon : la porte nerveuse laisse passer ou non la douleur</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="394" fill="#FFFFFF"/>
+<rect x="20" y="16" width="190" height="60" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="115" y="52" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cerveau</text>
+<path d="M115,76 L115,196" stroke="#1A1C20" stroke-width="2.5" fill="none" />
+<path d="M115,196 L176,196" stroke="#1A1C20" stroke-width="2.5" fill="none" />
+<rect x="290" y="16" width="250" height="136" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="415" y="42" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ce qui agit sur la porte</text>
+<text x="415" y="68" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stimuli physiques</text>
+<text x="415" y="90" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Émotions</text>
+<text x="415" y="112" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cognitions, mémoire</text>
+<text x="415" y="134" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attention…</text>
+<path d="M415,153 L390,180" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="180" y="164" width="206" height="64" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="283" y="191" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Porte nerveuse »</text>
+<text x="283" y="213" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">signaux de la douleur</text>
+<path d="M230,229 L140,282" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<path d="M336,229 L420,282" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="16" y="286" width="244" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="138" y="314" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Porte fermée</text>
+<text x="138" y="338" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Aucune stimulation, ou</text>
+<text x="138" y="359" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">stimulation non douloureuse</text>
+<rect x="300" y="286" width="244" height="92" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="422" y="314" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Porte ouverte</text>
+<text x="422" y="344" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stimulation douloureuse</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" width="560" height="390" role="img" aria-label="TDAH : inattention, hyperactivité et impulsivité, reliées en cycle">
+<title>TDAH : inattention, hyperactivité et impulsivité, reliées en cycle</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="390" fill="#FFFFFF"/>
+<rect x="180" y="20" width="200" height="60" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="56" font-size="19" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Inattention</text>
+<text x="280" y="103" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Du mal à rester concentré, oublis,</text>
+<text x="280" y="122" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">affaires perdues, distrait par un rien</text>
+<rect x="330" y="250" width="210" height="60" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="435" y="286" font-size="19" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Hyperactivité</text>
+<text x="435" y="333" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Agitation visible dès la maternelle,</text>
+<text x="435" y="351" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ou agitation interne qui</text>
+<text x="435" y="369" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">persiste à l'adolescence</text>
+<rect x="20" y="250" width="210" height="60" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="125" y="286" font-size="19" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Impulsivité</text>
+<text x="125" y="333" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réponses trop rapides, attente</text>
+<text x="125" y="351" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">impossible, décisions</text>
+<text x="125" y="369" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">précipitées</text>
+<path d="M395,70 L470,242" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<path d="M322,280 L240,280" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<path d="M90,242 L165,70" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+</svg>

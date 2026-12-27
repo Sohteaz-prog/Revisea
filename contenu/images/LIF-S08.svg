@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 376" width="560" height="376" role="img" aria-label="Comportement d&#x27;évitement : la peur remonte plus haut à chaque confrontation">
+<title>Comportement d&#x27;évitement : la peur remonte plus haut à chaque confrontation</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="376" fill="#FFFFFF"/>
+<path d="M70,330.0 C97.5,330.0 97.5,215 125,215 C150.0,215 150.0,282.5 175,282.5 C200.0,282.5 200.0,160 225,160 C250.0,160 250.0,252.5 275,252.5 C300.0,252.5 300.0,118 325,118 C350.0,118 350.0,222.5 375,222.5 C400.0,222.5 400.0,70 425,70 C452.5,70 452.5,207.0 480,207.0 L480,207.0 L70,330.0 Z" fill="#F3D977" stroke="#B58A12" stroke-width="2.5"/>
+<path d="M60,334 L60,30" stroke="#1A1C20" stroke-width="2.5" fill="none" />
+<path d="M58,332 L530,332" stroke="#1A1C20" stroke-width="2.5" fill="none" />
+<path d="M60,160 L530,160" stroke="#555" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="66" y="24" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur</text>
+<text x="300" y="362" font-size="15.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Confrontations successives</text>
+<text x="250" y="44" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement</text>
+<path d="M250,52 L125,207" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)"/>
+<path d="M250,52 L225,152" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)"/>
+<path d="M250,52 L325,110" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)"/>
+<path d="M292,42 L415,62" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)"/>
+<path d="M200,322 L330,284" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<text x="392" y="318" font-size="14" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ne redescend plus à 0</text>
+</svg>

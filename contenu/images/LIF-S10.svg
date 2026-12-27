@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" aria-label="De la famille à trois étages à la famille à quatre étages">
+<title>De la famille à trois étages à la famille à quatre étages</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="460" fill="#FFFFFF"/>
+<text x="130" y="30" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille à 3 étages</text>
+<text x="400" y="30" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille à 4 étages</text>
+<polygon points="130,118 130,118 168,184 92,184" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="130" y="174.0" font-size="13" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3e âge</text>
+<polygon points="92,188 168,188 207,254 53,254" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="130" y="228.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Adultes</text>
+<polygon points="53,258 207,258 245,324 15,324" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="130" y="298.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Jeunes</text>
+<polygon points="400,48 400,48 436,114 364,114" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="400" y="104.0" font-size="13" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4e âge</text>
+<polygon points="364,118 436,118 472,184 328,184" fill="#F7E6A0" stroke="#B58A12" stroke-width="2"/>
+<text x="400" y="158.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3e âge</text>
+<polygon points="328,188 472,188 509,254 291,254" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="400" y="228.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Adultes</text>
+<polygon points="291,258 509,258 545,324 255,324" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="400" y="298.0" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Jeunes</text>
+<rect x="60" y="352" width="440" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="378" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Le 3e âge, retraité, se retrouve au milieu</text>
+<text x="280" y="403" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vers le haut : aidant d'un parent très âgé</text>
+<text x="280" y="427" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vers le bas : grand-parent</text>
+</svg>

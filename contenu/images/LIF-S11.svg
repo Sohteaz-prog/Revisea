@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img" aria-label="Longévité : deux pistes, la génétique et le style de vie, dans un même environnement">
+<title>Longévité : deux pistes, la génétique et le style de vie, dans un même environnement</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="300" fill="#FFFFFF"/>
+<rect x="20.0" y="14" width="520" height="64" rx="8" fill="#FFFFFF" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="41.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pourquoi vivent-ils bien plus longtemps</text>
+<text x="280" y="61.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">que les gens autour d’eux ?</text>
+<rect x="16.0" y="126" width="160" height="64" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="96" y="163.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Génétique</text>
+<rect x="384.0" y="126" width="160" height="64" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="464" y="163.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Style de vie</text>
+<rect x="206.0" y="120" width="148" height="76" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="163.0" font-size="20" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Longévité</text>
+<path d="M178,158 L204,158" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<path d="M382,158 L356,158" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="8" y="104" width="544" height="160" rx="12" fill="none" stroke="#B58A12" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="280" y="236" font-size="16" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">même environnement physique, même société</text>
+</svg>

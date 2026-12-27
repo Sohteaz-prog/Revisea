@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 676" width="560" height="676" role="img" aria-label="Modèle ICIM : des déterminants au burnout de l&#x27;aidant et à ses conséquences">
+<title>Modèle ICIM : des déterminants au burnout de l&#x27;aidant et à ses conséquences</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="676" fill="#FFFFFF"/>
+<text x="280" y="22" font-size="15" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">DÉTERMINANTS : demandes et ressources</text>
+<rect x="60" y="32" width="440" height="150" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<rect x="72" y="44" width="206" height="92" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="175" y="64" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Aidant proche</text>
+<text x="175" y="84" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">socio-démographique</text>
+<text x="175" y="103" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">facteurs psychologiques</text>
+<text x="175" y="122" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">état physique</text>
+<rect x="288" y="44" width="200" height="92" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="388" y="64" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Éléments contextuels</text>
+<text x="388" y="88" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">stresseurs primaires</text>
+<text x="388" y="110" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">stresseurs secondaires</text>
+<rect x="72" y="143" width="416" height="30" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="163" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Environnement social</text>
+<text x="345" y="210" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">MÉDIATEURS</text>
+<rect x="60" y="262" width="130" height="56" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="125" y="285" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évaluation</text>
+<text x="125" y="305" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">subjective</text>
+<rect x="370" y="262" width="130" height="56" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="435" y="285" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Qualité de</text>
+<text x="435" y="305" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la relation</text>
+<rect x="215" y="226" width="130" height="38" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="250" font-size="15" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Coping</text>
+<path d="M125,183 L125,259" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M435,183 L435,259" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M255,183 L255,223" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M191,272 L212,252" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M194,302 L366,302" stroke="#1A1C20" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-start="url(#f)" marker-end="url(#f)"/>
+<path d="M125,319 L125,407" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M435,319 L435,407" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M95,404 L95,322" stroke="#1A1C20" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#f)"/>
+
+<path d="M280,265 L280,342" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<text x="280" y="362" font-size="13.5" fill="#444" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">le coping agit sur ces effets</text>
+<text x="280" y="400" font-size="15" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">CONSÉQUENCES SPÉCIFIQUES</text>
+<rect x="60" y="410" width="440" height="116" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="433" font-size="16" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Burnout »</text>
+<rect x="72" y="444" width="130" height="70" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="137" y="475" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Épuisement</text>
+<text x="137" y="495" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">émotionnel</text>
+<rect x="215" y="444" width="130" height="70" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="475" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Détachement</text>
+<text x="280" y="495" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">émotionnel</text>
+<rect x="358" y="444" width="130" height="70" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="423" y="475" font-size="13.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Accomplissement</text>
+<text x="423" y="495" font-size="14" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">personnel</text>
+<path d="M280,527 L280,574" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<text x="280" y="592" font-size="15" font-weight="700" fill="#8A5A00" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">CONSÉQUENCES GÉNÉRALES</text>
+<rect x="60" y="602" width="440" height="58" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<rect x="72" y="612" width="200" height="38" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="172" y="636" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pour l’aidant proche</text>
+<rect x="288" y="612" width="200" height="38" rx="8" fill="#FFF" stroke="#B58A12" stroke-width="2"/>
+<text x="388" y="636" font-size="14.5" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pour l’aidé</text>
+<path d="M501,631 L532,631 L532,107 L503,107" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+<path d="M501,470 L532,470" stroke="#1A1C20" stroke-width="2.3"/>
+
+<path d="M60,160 L30,160 L30,470 L57,470" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)" />
+</svg>

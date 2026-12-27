@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 496" width="560" height="496" role="img" aria-label="Développement des fonctions exécutives, de la petite enfance à l&#x27;âge adulte">
+<title>Développement des fonctions exécutives, de la petite enfance à l&#x27;âge adulte</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="496" fill="#FFFFFF"/>
+<rect x="80" y="16" width="400" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="44" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Petite enfance</text>
+<text x="280" y="69" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Émergence de l'inhibition et d'une</text>
+<text x="280" y="90" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mémoire de travail simple</text>
+<path d="M280,109 L280,137" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="80" y="138" width="400" height="92" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="166" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Enfance</text>
+<text x="280" y="191" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Flexibilité cognitive et premières</text>
+<text x="280" y="212" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">compétences de planification</text>
+<path d="M280,231 L280,259" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="80" y="260" width="400" height="92" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="288" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Adolescence</text>
+<text x="280" y="313" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Maturation des réseaux fronto-pariétaux,</text>
+<text x="280" y="334" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">contrôle exécutif perfectionné</text>
+<path d="M280,353 L280,381" stroke="#1A1C20" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<rect x="80" y="382" width="400" height="92" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="410" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4. Âge adulte</text>
+<text x="280" y="435" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stabilisation, avec une grande</text>
+<text x="280" y="456" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">variabilité entre les personnes</text>
+</svg>

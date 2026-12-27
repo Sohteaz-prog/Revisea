@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="Conséquences pour l&#x27;aidé quand l&#x27;aidant est en burnout ou en détresse">
+<title>Conséquences pour l&#x27;aidé quand l&#x27;aidant est en burnout ou en détresse</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="420" fill="#FFFFFF"/>
+<rect x="100.0" y="12" width="360" height="62" rx="8" fill="#F3D977" stroke="#B58A12" stroke-width="2"/>
+<text x="280" y="38.0" font-size="18" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Aidant en burnout</text>
+<text x="280" y="58.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ou en détresse psychologique</text>
+<path d="M44,43 L44,364 M100,43 L44,43" stroke="#1A1C20" stroke-width="2.3" fill="none"/>
+<rect x="105.0" y="100" width="430" height="90" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="320" y="130.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Maltraitance ou négligence</text>
+<text x="320" y="150.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">liée au sentiment de charge</text>
+<text x="320" y="170.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et à l’anxiété de l’aidant</text>
+<path d="M44,145 L103,145" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="105.0" y="206" width="430" height="90" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="320" y="246.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Hospitalisation</text>
+<text x="320" y="266.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">puis réhospitalisation</text>
+<path d="M44,251 L103,251" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<rect x="105.0" y="312" width="430" height="90" rx="8" fill="#FBEFC4" stroke="#B58A12" stroke-width="2"/>
+<text x="320" y="352.0" font-size="17" font-weight="700" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Institutionnalisation</text>
+<text x="320" y="372.0" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">entrée en EHPAD ou en maison de repos</text>
+<path d="M44,357 L103,357" stroke="#1A1C20" stroke-width="2.3" fill="none" marker-end="url(#f)"/>
+<path d="M44,357 L44,366" stroke="#FFFFFF" stroke-width="4"/>
+</svg>
