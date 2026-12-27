@@ -13,6 +13,7 @@
 <polygon points="104.0,142.0 91.3,147.1 99.2,158.2 85.8,155.6 86.5,169.3 76.6,159.8 69.7,171.7 66.5,158.4 54.4,164.7 58.9,151.7 45.2,150.5 56.0,142.0 45.2,133.5 58.9,132.3 54.4,119.3 66.5,125.6 69.7,112.3 76.6,124.2 86.5,114.7 85.8,128.4 99.2,125.8 91.3,136.9" fill="#C4551A"/>
 <text x="74" y="204" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événement</text>
 <path d="M296,134 L546,134" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M474,146 L474,276" stroke="#C4551A" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
 <path d="M474,122 L474,146" stroke="#1A1C20" stroke-width="2" fill="none"/>
 <text x="384" y="160" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">actuel</text>
 <text x="512" y="160" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">différé</text>

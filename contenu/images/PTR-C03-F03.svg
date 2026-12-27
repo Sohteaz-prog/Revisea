@@ -33,7 +33,7 @@
 <text x="16" y="362" font-size="18" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4. Généralisation</text>
 <rect x="16" y="374" width="328" height="66" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
 <text x="180" y="402" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">D&#x27;autres stimuli neutres</text>
-<text x="180" y="423" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qui ressemblent au premier</text>
+<text x="180" y="423" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">conditionnés à leur tour</text>
 <path d="M350,407 L396,407" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
 <rect x="402" y="374" width="142" height="66" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
 <text x="473" y="402" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur</text>

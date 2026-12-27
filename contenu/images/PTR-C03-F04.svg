@@ -9,12 +9,12 @@
 <path d="M270,72 L270,310" stroke="#C4551A" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
 <text x="270" y="34" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement</text>
 <path d="M270,40 L270,66" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
-<text x="70" y="34" font-size="17" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété</text>
+<text x="70" y="34" font-size="17" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Niveau d&#x27;anxiété</text>
 <text x="300" y="338" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Exposition à un élément conditionnel (temps)</text>
 <text x="445" y="120" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soulagement :</text>
-<text x="445" y="141" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">il renforce</text>
-<text x="445" y="162" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;évitement et</text>
-<text x="445" y="183" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">maintient</text>
+<text x="445" y="141" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">il renforce la peur</text>
+<text x="445" y="162" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et l&#x27;évitement,</text>
+<text x="445" y="183" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et maintient</text>
 <text x="445" y="204" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">les symptômes</text>
 <path d="M388,170 L330,215" stroke="#1A1C20" stroke-width="2" fill="none"/>
 </svg>

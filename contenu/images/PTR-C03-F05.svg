@@ -14,11 +14,11 @@
 <path d="M240,140 L250,228" stroke="#1A1C20" stroke-width="2" fill="none"/>
 <path d="M420,140 L352,215" stroke="#1A1C20" stroke-width="2" fill="none"/>
 <path d="M420,140 L520,200" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M420,140 L462,258" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M420,140 L408,310" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M240,140 L462,420" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M352,215 L462,420" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M408,310 L462,420" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,140 L476,258" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,140 L400,310" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,140 L426,406" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M385,223 L494,406" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M400,310 L442,406" stroke="#1A1C20" stroke-width="2" fill="none"/>
 <rect x="77.80000000000001" y="44" width="84.39999999999999" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
 <text x="120" y="66" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Apeurée</text>
 <rect x="350.2" y="44" width="139.6" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
@@ -41,10 +41,10 @@
 <text x="352" y="221" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attaque</text>
 <ellipse cx="520" cy="200" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
 <text x="520" y="206" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Grand</text>
-<ellipse cx="462" cy="258" rx="39.599999999999994" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
-<text x="462" y="264" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chauve</text>
-<ellipse cx="408" cy="310" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
-<text x="408" y="316" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arme</text>
+<ellipse cx="476" cy="258" rx="39.599999999999994" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="476" y="264" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chauve</text>
+<ellipse cx="400" cy="310" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="400" y="316" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arme</text>
 <rect x="410.6" y="404" width="102.8" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
 <text x="462" y="426" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dangereux</text>
 <text x="280" y="484" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur post-traumatique</text>
@@ -61,16 +61,16 @@
 <path d="M240,602 L250,690" stroke="#1A1C20" stroke-width="2" fill="none"/>
 <path d="M420,602 L352,677" stroke="#1A1C20" stroke-width="2" fill="none"/>
 <path d="M420,602 L520,662" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M420,602 L462,720" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M420,602 L408,772" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M240,602 L462,882" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M352,677 L462,882" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M408,772 L462,882" stroke="#1A1C20" stroke-width="2" fill="none"/>
-<path d="M150,667 L462,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
-<path d="M250,690 L462,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
-<path d="M352,677 L462,720" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
-<path d="M408,772 L462,720" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
-<path d="M462,720 L462,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M420,602 L476,720" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,602 L400,772" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,602 L426,868" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M385,685 L494,868" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M400,772 L442,868" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M150,667 L411,884" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M250,690 L413,868" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M352,677 L476,720" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M400,772 L476,720" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M476,720 L476,868" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
 <path d="M42,742 L230,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
 <path d="M128,787 L230,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
 <path d="M60,882 L230,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
@@ -96,10 +96,10 @@
 <text x="352" y="683" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attaque</text>
 <ellipse cx="520" cy="662" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
 <text x="520" y="668" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Grand</text>
-<ellipse cx="462" cy="720" rx="39.599999999999994" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
-<text x="462" y="726" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chauve</text>
-<ellipse cx="408" cy="772" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
-<text x="408" y="778" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arme</text>
+<ellipse cx="476" cy="720" rx="39.599999999999994" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="476" y="726" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chauve</text>
+<ellipse cx="400" cy="772" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="400" y="778" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arme</text>
 <rect x="410.6" y="866" width="102.8" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
 <text x="462" y="888" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dangereux</text>
 <rect x="17.800000000000004" y="866" width="84.39999999999999" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="3"/>

@@ -13,7 +13,7 @@
 <text x="56" y="84" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événements</text>
 <text x="56" y="104" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de vie</text>
 <text x="384" y="94" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Victime</text>
-<text x="220" y="346" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervenant</text>
+<text x="220" y="346" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Aidant</text>
 <path d="M84,116 L198,326" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
 <path d="M356,104 L242,326" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
 </svg>
