@@ -4,7 +4,7 @@
  "chapitre": "TRV-C06",
  "ordre": 6,
  "titre": "Aspects culturels",
- "mise_a_jour": "2026-12-27",
+ "mise_a_jour": "2026-12-28",
  "dernier_id": {
   "notion": 42,
   "question": 35,
@@ -598,7 +598,7 @@
   {
    "id": "TRV-C06-N01",
    "titre": "Le biais WEIRD",
-   "definition": "Les participants en psychologie sont surtout :\n① Western\n② Educated\n③ Industrialized\n④ Rich\n⑤ Democratic\nEnviron 12 % de la population, mais 96 % des publications.",
+   "definition": "Les participants en psychologie sont surtout :\n① Western (occidental)\n② Educated (instruit)\n③ Industrialized (industrialisé)\n④ Rich (riche)\n⑤ Democratic (démocratique)\nEnviron 12 % de la population, mais 96 % des publications.",
    "idee_cle": "On généralise à tous ce qu'on a observé chez une minorité.",
    "auteurs": [
     "Henrich, Heine et Norenzayan (2010)"
@@ -1537,7 +1537,7 @@
    "type": "flash",
    "enonce": "Que veut dire WEIRD, et quel problème ce mot dénonce-t-il ?",
    "reponse": "① Western\n② Educated\n③ Industrialized\n④ Rich\n⑤ Democratic\nLa psychologie étudie surtout cette minorité et généralise ensuite à toute l'humanité.",
-   "explication": "Environ 12 % de la population mondiale, mais 96 % des publications (Henrich, Heine et Norenzayan, 2010).",
+   "explication": "En français : occidental, instruit, industrialisé, riche, démocratique.\nEnviron 12 % de la population mondiale, mais 96 % des publications (Henrich, Heine et Norenzayan, 2010).",
    "difficulte": 1,
    "source": "Podcast culture dia 2",
    "refs": [

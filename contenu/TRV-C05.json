@@ -4,7 +4,7 @@
  "chapitre": "TRV-C05",
  "ordre": 5,
  "titre": "Modèles d'intégration",
- "mise_a_jour": "2026-12-27",
+ "mise_a_jour": "2026-12-28",
  "dernier_id": {
   "notion": 26,
   "question": 35,
@@ -1154,9 +1154,9 @@
    "id": "TRV-C05-Q012",
    "notion": "TRV-C05-N26",
    "type": "flash",
-   "enonce": "Cite deux avantages et un inconvénient de l'intégration de techniques ou de théories.",
-   "reponse": "Réussi si tu en cites deux + un, parmi :\nAvantages :\n① Faire du sur mesure pour le patient\n② Plus d'approches et de techniques disponibles\n③ Adapté à de nombreux troubles et types de demandes\n④ S'intéresser aux processus plutôt qu'aux symptômes\n⑤ Augmente la remise en question et la réflexion du psychologue\n⑥ Augmente la perception holistique du patient\n⑦ Discussion avec des professionnels d'autres approches\nInconvénients :\n① Peut être « confusionnant » pour le patient ou le psychologue\n② Le psychologue est surtout entraîné à un seul modèle\n③ Perte de profondeur, à cause des références multiples\n④ Plus d'informations, donc des choix plus complexes\n⑤ Plus grand besoin de formation",
-   "explication": "Question tombée en janvier 2026 : deux avantages et un inconvénient suffisent, inutile de réciter les douze. Par exemple : sur mesure, perception holistique ; perte de profondeur.\nLe cours donne une seule liste, commune aux techniques et aux théories.\n« Confusionnant » : qui crée de la confusion.",
+   "enonce": "Cite deux avantages et un inconvénient de l'intégration en psychologie clinique.",
+   "reponse": "Réussi si tu en cites deux + un, parmi :\nAvantages :\n① Sur mesure pour le patient\n② Plus d'approches et de techniques\n③ Adapté à de nombreux troubles\n④ Processus plutôt que symptômes\n⑤ Remise en question du psychologue\n⑥ Perception holistique\n⑦ Discussion avec d'autres approches\nInconvénients :\n① « Confusionnant »\n② Entraînement à un seul modèle\n③ Perte de profondeur\n④ Choix plus complexes\n⑤ Besoin de formation",
+   "explication": "Il s'agit de l'intégration en général, pas d'un modèle précis. À l'examen de janvier 2026 : « intégrer des techniques/théories ».\nInutile de réciter les douze. Par exemple : sur mesure, perception holistique ; perte de profondeur.\nPrécisions, avantages : ③ et à de nombreux types de demandes ; ⑥ du patient ; ⑦ avec les professionnels qui les pratiquent.\nPrécisions, inconvénients : ① source de confusion, pour le patient ou le psychologue ; ② difficile d'aborder les autres de la même façon ; ③ à cause des références multiples ; ④ car il y a plus d'informations.",
    "difficulte": 1,
    "source": "BDQ janvier 2026, question ouverte 2 ; Modèles d'intégration dia 42",
    "origine": "examen"
@@ -1404,8 +1404,8 @@
    "notion": "TRV-C05-N02",
    "type": "flash",
    "enonce": "Quels sont les cinq constats qui favorisent une approche transversale ?",
-   "reponse": "① Il existe une pluralité d'approches théoriques en psychopathologie\n② Aucune thérapie n'est démontrée supérieure, et il existe des facteurs communs, qui permettent le dialogue entre praticiens\n③ Les thérapeutes se définissent comme éclectiques, dans des proportions qui varient selon les études\n④ Les patients demandent des informations sur leur prise en charge\n⑤ Les cas cliniques sont variés et complexes : un seul type de prise en charge ne fonctionne pas pour tous",
-   "explication": "Éclectiques : 55 % (Goldfried, 1980), 87 % (Hollander et McLeod, 1999), de 21,7 à 98,9 % (Řiháček et Roubal, 2017).\nUn seul type de prise en charge ne fonctionne pas pour tous les patients (Petot, 2002).\nÀ ne pas confondre avec les cinq raisons d'intégrer : ici, ce qu'on observe ; là, pourquoi on intègre.",
+   "reponse": "① Pluralité d'approches\n② Aucune thérapie supérieure, des facteurs communs\n③ Thérapeutes éclectiques\n④ Demande d'information des patients\n⑤ Cas variés et complexes",
+   "explication": "① En psychopathologie.\n② Aucune supériorité n'est démontrée ; les facteurs communs permettent le dialogue entre praticiens.\n③ Ils se définissent ainsi, dans des proportions qui varient selon les études : 55 % (Goldfried, 1980), 87 % (Hollander et McLeod, 1999), de 21,7 à 98,9 % (Řiháček et Roubal, 2017).\n④ Ils veulent des informations sur leur prise en charge.\n⑤ Un seul type de prise en charge ne fonctionne pas pour tous (Petot, 2002).\nÀ ne pas confondre avec les cinq raisons d'intégrer : ici, ce qu'on observe ; là, pourquoi on intègre.",
    "difficulte": 3,
    "source": "Introduction dia 40",
    "refs": [

@@ -4,10 +4,10 @@
   "chapitre": "TRV-C01",
   "ordre": 1,
   "titre": "Introduction, normal et pathologique",
-  "mise_a_jour": "2026-12-27",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 22,
-    "question": 48,
+    "question": 50,
     "reference": 13
   },
   "cours": [
@@ -350,11 +350,16 @@
     {
       "id": "TRV-C01-N09",
       "titre": "L'intensité : la norme psychométrique",
-      "definition": "La pathologie est située à l'extrémité de la distribution normale : score au-delà du percentile 95 (Z = 1,65). Critère basé sur l'observation, non influencé par les valeurs.",
+      "definition": "La pathologie est située à l'extrémité de la distribution normale : score au-delà du percentile 95 (Z = 1,65). Critère basé sur l'observation, non influencé par les valeurs.\nInsuffisant seul : il faut aussi regarder le contrôle, la chronicité et l'étendue des difficultés.",
       "idee_cle": "Un seuil objectif, mais qui ne dit pas si la pathologie est une autre population ou un processus normal poussé à l'extrême.",
       "sources": [
         "Intro dia 55",
         "Amel p. 9"
+      ],
+      "liens": [
+        "TRV-C01-N10",
+        "TRV-C01-N16",
+        "TRV-C01-N11"
       ]
     },
     {
@@ -364,7 +369,8 @@
       "idee_cle": "Plus le comportement échappe au contrôle, plus on s'approche du pathologique.",
       "exemple": "Cindy tremble sans alcool et sait qu'elle va reboire.",
       "liens": [
-        "TRV-C01-N15"
+        "TRV-C01-N15",
+        "TRV-C01-N09"
       ],
       "sources": [
         "Intro dias 57 et 65",
@@ -386,6 +392,9 @@
       ],
       "refs": [
         "TRV-C01-R07"
+      ],
+      "liens": [
+        "TRV-C01-N09"
       ]
     },
     {
@@ -468,6 +477,9 @@
       ],
       "refs": [
         "TRV-C01-R06"
+      ],
+      "liens": [
+        "TRV-C01-N09"
       ]
     },
     {
@@ -902,7 +914,8 @@
       "explication": "Le percentile 95 signifie que le score dépasse 95 % des scores de la population : seuls 5 % vont plus loin. Rien à voir avec le seuil de signification (0,05) des tests statistiques. Avantage du critère : basé sur l'observation, non influencé par les valeurs.",
       "difficulte": 2,
       "source": "Intro dia 55",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "TRV-C01-Q019",
@@ -1236,6 +1249,34 @@
       "reponse": "Parce qu'on la retrouve dans plusieurs troubles différents (dépendances, TDAH, troubles alimentaires, personnalité borderline…).",
       "explication": "C'est l'exemple du cours pour la notion de contrôle : le comportement est-il volontaire, ou échappe-t-il à la personne ? Le détail des quatre facettes est dans la notion et dans le cours.",
       "source": "Intro dia 57"
+    },
+    {
+      "id": "TRV-C01-Q049",
+      "notion": "TRV-C01-N09",
+      "type": "qcm",
+      "enonce": "Que reproche le cours au critère d'intensité (score au-delà du percentile 95) ?",
+      "choix": [
+        "Il dépend des valeurs du clinicien",
+        "Il ne repose pas sur l'observation",
+        "Il ne permet pas de classer ce qui est pathologique ou non",
+        "Il ne dit pas si la pathologie est une population distincte"
+      ],
+      "bonne": 3,
+      "explication": "La limite : la pathologie est-elle une population distincte, ou un processus habituel poussé à l'extrême ? Le score seul ne le dit pas.\nLes trois autres sont fausses : ce sont justement les avantages du critère, à l'envers.\n① Il n'est pas influencé par les valeurs\n② Il est basé sur l'observation\n③ Il permet de classer ce qui est pathologique ou non",
+      "difficulte": 2,
+      "source": "Intro dia 55",
+      "origine": "generee"
+    },
+    {
+      "id": "TRV-C01-Q050",
+      "notion": "TRV-C01-N09",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre dimensions à regarder pour juger si un symptôme est pathologique ?",
+      "reponse": "① Intensité\n② Contrôle\n③ Chronicité\n④ Étendue et accumulation",
+      "explication": "① Score au-delà du percentile 95. Critère objectif, mais insuffisant : la pathologie est-elle une population distincte, ou un processus habituel poussé à l'extrême ?\n② Volontaire, ou échappe au contrôle de la personne ?\n③ Lié à une situation, ou chronique ?\n④ Nombre de difficultés, facteurs aggravants, épuisement des ressources.\nÀ ne pas confondre avec les trois critères du trouble mental : dysfonctionnement, détresse ou déficience, caractère inhabituel.",
+      "difficulte": 2,
+      "source": "Intro dias 55 à 59",
+      "origine": "generee"
     }
   ]
 }
