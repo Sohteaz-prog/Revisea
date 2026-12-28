@@ -1,0 +1,609 @@
+{
+  "format": 1,
+  "approche": "INT",
+  "chapitre": "INT-C02",
+  "ordre": 2,
+  "titre": "Approche centrée sur la personne",
+  "mise_a_jour": "2026-12-28",
+  "dernier_id": {
+    "notion": 12,
+    "question": 16,
+    "reference": 1
+  },
+  "cours": [
+    {
+      "titre": "1. Une approche profondément humaine",
+      "texte": "Le travail se fait avec **la personne au centre**. Les professionnels de la santé, comme les psychologues, sont **au service de cette personne**.\n\n#### Les principes\n\n1. **Une perspective « humaine »** : la priorité va à l'être humain, pas à une maladie. Les principes sont donc les mêmes pour toutes les psychopathologies et tous les groupes cliniques.\n2. **Une approche non-normative** : individualisée, personnalisée, sur mesure. Il n'y a pas de recette toute faite : deux personnes qui ont la même pathologie peuvent recevoir une aide différente.²\n3. **Une vision positive et holistique** (large) du concept de vie et de la personne : on voit la personne dans son ensemble.²\n4. **Les difficultés et les ressources** : il faut connaître les difficultés, les incapacités et les déficits de la personne, **mais aussi** ses capacités et ses ressources. En neuropsychologie, par exemple, on cherche les processus cognitifs atteints et ceux qui sont préservés.²\n\nOn prend aussi en compte le **niveau individuel dans la théorie** (clinique *evidence-based*).¹\n\n#### Ses caractéristiques\n\n- **Toujours en évolution**, vers plus de sophistication.¹\n- **Très riche** : le cours n'en donne pas une présentation complète.\n- **Très complexe** : elle est difficile à présenter dans une structure claire.",
+      "notions": [
+        "INT-C02-N01",
+        "INT-C02-N02"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1-4, 13",
+        "¹ Notes de cours, module 2, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 261-262"
+      ]
+    },
+    {
+      "titre": "2. Objectifs : le rétablissement avant la guérison",
+      "texte": "| Objectifs prioritaires | Objectifs secondaires |\n|---|---|\n| **Rétablissement** | Guérison |\n| **Réengagement** dans une vie active | Rémission symptomatique |\n| **Optimisation** des conditions de vie quotidienne et de vie sociale | Amélioration d'autres paramètres « médicaux » |\n| **Devenir** de la personne | — |\n\nOptimiser les conditions de vie, c'est viser plus d'**autonomie** et une meilleure **qualité de vie**.¹\n\nLa guérison et la rémission ne sont pas rejetées : elles passent au second plan.",
+      "notions": [
+        "INT-C02-N03"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1, 5",
+        "¹ Notes de cours, module 2, p. 1"
+      ]
+    },
+    {
+      "titre": "3. Déplacer son attention",
+      "texte": "Mettre ces objectifs en priorité demande un **déplacement de l'attention**, en trois étapes :\n\n1. **Désengager** l'attention des objectifs traditionnels, comme réduire les symptômes.¹\n2. **Déplacer** l'attention vers les nouveaux objectifs, comme ajouter du positif.¹\n3. **Garder** l'attention sur ces objectifs, **mais** avec une position « **critique-constructive** » : on cherche à les améliorer, à les rendre encore plus sophistiqués.\n\nCela suppose des **changements radicaux** de notre **attitude**, mais aussi de nos **pratiques**.",
+      "notions": [
+        "INT-C02-N04"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 7-9",
+        "¹ Notes de cours, module 2, p. 1"
+      ]
+    },
+    {
+      "titre": "4. Dialogue et décision partagée",
+      "texte": "#### Un dialogue clair, ouvert et partagé\n\nEntre la personne et le psychologue, il faut :\n\n- respecter l'**autonomie** et la **dignité** des individus ;\n- prendre des décisions **transparentes et partagées**.\n\n#### La priorité\n\nPrendre en compte les **caractéristiques**, les **objectifs** et les **valeurs** de la personne. Cela demande de parler autrement, de poser des questions autrement et de partager la prise de décision.\n\n#### Concrètement\n\n1. **Rappeler** le choix à mener, l'importance des valeurs et des objectifs, et les options.\n2. **Offrir** du temps et de l'information.\n3. **Donner accès** au dossier et à des ressources complémentaires.\n4. **Donner du temps** pour discuter avec d'autres.\n5. **Accepter le désaccord** : le psychologue ne choisit pas à la place de la personne.²",
+      "notions": [
+        "INT-C02-N05"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 10-11",
+        "Notes de cours, module 2, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 262"
+      ]
+    },
+    {
+      "titre": "5. Deux expertises",
+      "texte": "| La personne | Le psychologue |\n|---|---|\n| Experte **d'elle-même**, de sa vie, de son **vécu** | Expert « **uniquement** » de son **métier** : le traitement, les outils¹, etc. |\n| Elle est au centre | Il est à son service : « faire le meilleur boulot possible » |\n\nLe domaine du psychologue est **très restreint et limité** : les aspects psychologiques de la personne.\n\nC'est pareil pour les **autres professionnels** : médecins, infirmiers, pharmaciens, psychiatres…",
+      "notions": [
+        "INT-C02-N06"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1, 13-14",
+        "¹ Notes de cours, module 2, p. 2"
+      ]
+    },
+    {
+      "titre": "6. Rétablissement : deux définitions",
+      "texte": "#### Définition orientée service (*service-based*)\n\n1. **Rémission des symptômes** : score de 44 sur les items de symptômes positifs et négatifs de l'échelle BPRS.\n2. **Implication dans le travail ou l'école**, à temps plein ou partiel.\n3. **Vie indépendante**, sans supervision de la famille ou d'aidants suppléants.\n4. **Ne pas être entièrement dépendant** du soutien financier de l'assurance invalidité.\n5. **Avoir des amis** avec qui des activités sont partagées régulièrement.\n\n> **Écart avec la source probable (Schrank et Slade, 2007)** : l'article donne les mêmes critères, avec un score de **4 ou moins** (« ≤ 4 »), pas 44. Dans son PDF, le signe « ≤ » se copie comme un « 4 » : c'est sans doute l'origine du « 44 ». Aucune question ne porte sur ce chiffre.\n\n#### Définition orientée utilisateur (*user-based*)\n\n- Établissement d'une **vie épanouissante et significative**.\n- **Sens positif de l'identité**, fondé sur l'**espoir** et l'**autodétermination**.\n\n#### Ce qui les distingue\n\nLa première liste des **critères à remplir**, en commençant par les symptômes. La seconde part du **sens** que la personne donne à sa vie, sans parler des symptômes. Le cours donne les deux définitions sans les commenter.\n\nL'approche centrée sur la personne place la rémission symptomatique au second plan. Son « rétablissement » est donc plus proche de la définition orientée utilisateur (lien fait entre deux parties du cours).\n\n> **Complément (Schrank et Slade, 2007)** : la définition orientée utilisateur peut inclure la rémission des symptômes ou le retour à un fonctionnement normal, mais ne les exige pas.",
+      "notions": [
+        "INT-C02-N07",
+        "INT-C02-N08"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 15-16",
+        "Notes de cours, module 2, p. 2"
+      ],
+      "refs": [
+        "INT-C02-R01"
+      ]
+    },
+    {
+      "titre": "7. Utiliser toutes les ressources du « système »",
+      "texte": "Il faut impliquer et utiliser **toutes** les ressources du « système » :\n\n- la **personne** ;\n- la **société** ;\n- les **institutions** ;\n- les **proches** ;\n- les **pairs** ;\n- les **autres intervenants** ;\n- l'**enseignement** ;\n- la **recherche**, etc.\n\nCela demande de revoir le **cadre d'intervention** quand c'est possible, et d'impliquer plus de choses que ce qui se passe au cabinet.¹\n\nLe cours détaille ensuite trois de ces ressources : la pair-aidance, la consultance et les aidants-partenaires.",
+      "notions": [
+        "INT-C02-N09"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dia 18",
+        "¹ Notes de cours, module 2, p. 2"
+      ]
+    },
+    {
+      "titre": "8. Pair-aidance",
+      "texte": "Le patient devient une **ressource pour d'autres patients**.\n\n- Il utilise et partage **ses propres expériences psychiatriques** avec des personnes qui vivent des **situations similaires**.\n- Il est **membre du personnel**. C'est un métier à part entière.²\n- Son vécu lui donne plus de **crédibilité**.¹\n\n#### Autres termes\n\n« Pair-praticien », « patient-intervenant », « patient-ressource », « patient coach ».",
+      "notions": [
+        "INT-C02-N10"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dia 19",
+        "¹ Notes de cours, module 2, p. 2",
+        "² Synthèse d'Amel, 2025-2026, p. 263"
+      ]
+    },
+    {
+      "titre": "9. Consultance",
+      "texte": "Le patient a le rôle de **consultant** : on lui demande son avis, parce qu'il est expert de ce genre de vécu.¹\n\n#### Quatre niveaux\n\n1. **Institutions / organisations** : contribuer à garder une qualité de soins et à l'améliorer.\n2. **Politique** : contribuer à développer et à garder des politiques de soins de santé les plus adéquates, optimales.\n3. **Enseignement** : participer à la construction des cours, ou directement aux cours, par exemple par des témoignages.¹\n4. **Recherche** : consultation sur les thématiques de recherche, co-construction de programmes de recherche, implication **à toutes les étapes**.",
+      "notions": [
+        "INT-C02-N11"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 20-21",
+        "¹ Notes de cours, module 2, p. 2-3"
+      ]
+    },
+    {
+      "titre": "10. Aidants-partenaires",
+      "texte": "Les psychologues et les autres professionnels doivent travailler avec d'**autres acteurs du « système »** : les parents, les enfants, d'autres membres de la famille, les amis, les enseignants, les collègues, les voisins…\n\n#### Ce qu'il faut faire\n\n1. **Identifier et reconnaître** les aidants.\n2. Leur **donner du soutien** et **prendre en compte leurs besoins**.\n3. Les **impliquer** : ils sont une ressource importante. La famille est trop peu impliquée.¹",
+      "notions": [
+        "INT-C02-N12"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dia 22",
+        "¹ Notes de cours, module 2, p. 3"
+      ]
+    },
+    {
+      "titre": "11. Vue d'ensemble : trois ressources à ne pas confondre",
+      "texte": "| Ressource | Qui aide qui ? |\n|---|---|\n| **Pair-aidance** | Un patient aide d'**autres patients**, en partageant son vécu |\n| **Consultance** | Un patient conseille les **institutions**, la **politique**, l'**enseignement** ou la **recherche** |\n| **Aidants-partenaires** | Les **proches** et l'entourage aident la personne ; le psychologue travaille avec eux et les soutient |\n\nLes deux premières s'appuient sur le **vécu du patient**, la troisième sur son **entourage**. Ce tableau regroupe des dias du chapitre.",
+      "notions": [
+        "INT-C02-N10",
+        "INT-C02-N11",
+        "INT-C02-N12"
+      ],
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 19-22"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "INT-C02-R01",
+      "citation": "Schrank, B. & Slade, M. (2007). Recovery in psychiatry. *Psychiatric Bulletin*, 31(9), 321-325.",
+      "lien": "https://doi.org/10.1192/pb.bp.106.013425",
+      "note": "Source probable des deux définitions du rétablissement ; le cours ne la cite pas"
+    }
+  ],
+  "notions": [
+    {
+      "id": "INT-C02-N01",
+      "titre": "Approche centrée sur la personne",
+      "definition": "Approche profondément humaine : la personne est au centre, et les professionnels sont à son service.\n① Perspective humaine : l'être humain avant la maladie\n② Approche non-normative\n③ Vision positive et holistique\n④ Difficultés, mais aussi capacités et ressources",
+      "idee_cle": "L'être humain d'abord, pas la maladie.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1-4, 13",
+        "Notes de cours, module 2, p. 1"
+      ],
+      "liens": [
+        "INT-C02-N02",
+        "INT-C02-N03",
+        "INT-C02-N06",
+        "INT-C02-N09"
+      ],
+      "pieges": "Ses principes ne changent pas d'un trouble à l'autre ; c'est l'aide qui est sur mesure."
+    },
+    {
+      "id": "INT-C02-N02",
+      "titre": "Approche non-normative",
+      "definition": "Approche individualisée, personnalisée, sur mesure.",
+      "idee_cle": "Pas de recette toute faite selon le diagnostic.",
+      "exemple": "Deux personnes qui ont la même pathologie peuvent recevoir une aide différente.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1, 3, 13",
+        "Synthèse d'Amel, 2025-2026, p. 261"
+      ],
+      "liens": [
+        "INT-C02-N01",
+        "INT-C02-N05"
+      ]
+    },
+    {
+      "id": "INT-C02-N03",
+      "titre": "Objectifs prioritaires et secondaires",
+      "definition": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires : guérison, rémission symptomatique, autres paramètres « médicaux ».",
+      "idee_cle": "Le rétablissement avant la guérison.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1, 5",
+        "Notes de cours, module 2, p. 1"
+      ],
+      "liens": [
+        "INT-C02-N01",
+        "INT-C02-N04",
+        "INT-C02-N07",
+        "INT-C02-N08"
+      ],
+      "pieges": "La guérison n'est pas rejetée : elle est secondaire."
+    },
+    {
+      "id": "INT-C02-N04",
+      "titre": "Déplacement de l'attention",
+      "definition": "① Désengager l'attention des objectifs traditionnels\n② La déplacer vers les nouveaux objectifs\n③ La garder sur ces objectifs, avec une position « critique-constructive » pour les améliorer",
+      "idee_cle": "Un changement radical d'attitude et de pratiques.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 7-9",
+        "Notes de cours, module 2, p. 1"
+      ],
+      "liens": [
+        "INT-C02-N03",
+        "INT-C02-N05"
+      ]
+    },
+    {
+      "id": "INT-C02-N05",
+      "titre": "Dialogue et décision partagée",
+      "definition": "Dialogue clair, ouvert et partagé, qui respecte l'autonomie et la dignité.\nLa priorité : les caractéristiques, les objectifs et les valeurs de la personne.\nOn rappelle les options, on donne du temps, de l'information et l'accès au dossier, et on accepte le désaccord.",
+      "idee_cle": "Décider avec la personne, pas à sa place.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 10-11",
+        "Notes de cours, module 2, p. 1"
+      ],
+      "liens": [
+        "INT-C02-N02",
+        "INT-C02-N04",
+        "INT-C02-N06"
+      ]
+    },
+    {
+      "id": "INT-C02-N06",
+      "titre": "Deux expertises",
+      "definition": "La personne est experte d'elle-même, de sa vie, de son vécu.\nLe psychologue est expert « uniquement » de son métier : les aspects psychologiques, le traitement.",
+      "idee_cle": "Deux expertises différentes, au service de la personne.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 1, 13-14",
+        "Notes de cours, module 2, p. 2"
+      ],
+      "liens": [
+        "INT-C02-N01",
+        "INT-C02-N05",
+        "INT-C02-N10",
+        "INT-C02-N11"
+      ],
+      "pieges": "Le psychologue n'est pas expert de la personne."
+    },
+    {
+      "id": "INT-C02-N07",
+      "titre": "Rétablissement orienté service (service-based)",
+      "definition": "① Rémission des symptômes\n② Travail ou école, à temps plein ou partiel\n③ Vie indépendante, sans supervision\n④ Pas entièrement dépendant de l'assurance invalidité\n⑤ Amis et activités partagées régulièrement",
+      "idee_cle": "Des critères à remplir, dont la rémission des symptômes.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 15-16",
+        "Notes de cours, module 2, p. 2"
+      ],
+      "liens": [
+        "INT-C02-N03",
+        "INT-C02-N08"
+      ],
+      "pieges": "Le score de 44 à l'échelle BPRS est sans doute une erreur : la source probable dit 4 ou moins."
+    },
+    {
+      "id": "INT-C02-N08",
+      "titre": "Rétablissement orienté utilisateur (user-based)",
+      "definition": "Établissement d'une vie épanouissante et significative, et sens positif de l'identité fondé sur l'espoir et l'autodétermination.",
+      "idee_cle": "Une vie qui a du sens pour la personne.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 15-16",
+        "Notes de cours, module 2, p. 2"
+      ],
+      "liens": [
+        "INT-C02-N03",
+        "INT-C02-N07"
+      ],
+      "pieges": "Cette définition ne parle pas de la rémission des symptômes : c'est un critère de la définition orientée service."
+    },
+    {
+      "id": "INT-C02-N09",
+      "titre": "Ressources du « système »",
+      "definition": "La personne, la société, les institutions, les proches, les pairs, les autres intervenants, l'enseignement, la recherche, etc.",
+      "idee_cle": "Impliquer plus que ce qui se passe au cabinet.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dia 18",
+        "Notes de cours, module 2, p. 2"
+      ],
+      "liens": [
+        "INT-C02-N01",
+        "INT-C02-N10",
+        "INT-C02-N11",
+        "INT-C02-N12"
+      ]
+    },
+    {
+      "id": "INT-C02-N10",
+      "titre": "Pair-aidance",
+      "definition": "Le patient devient une ressource pour d'autres patients : il partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires.\nIl est membre du personnel.\nAutres termes : pair-praticien, patient-intervenant, patient-ressource, patient coach.",
+      "idee_cle": "Un patient aide d'autres patients.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dia 19",
+        "Notes de cours, module 2, p. 2"
+      ],
+      "liens": [
+        "INT-C02-N06",
+        "INT-C02-N09",
+        "INT-C02-N11",
+        "INT-C02-N12"
+      ]
+    },
+    {
+      "id": "INT-C02-N11",
+      "titre": "Consultance",
+      "definition": "Le patient a le rôle de consultant, à quatre niveaux :\n① Institutions / organisations\n② Politique\n③ Enseignement\n④ Recherche",
+      "idee_cle": "Un patient conseille ceux qui organisent, décident, enseignent ou cherchent.",
+      "exemple": "Des patients participent à la construction d'un cours ou d'un programme de recherche.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dias 20-21",
+        "Notes de cours, module 2, p. 2-3"
+      ],
+      "liens": [
+        "INT-C02-N06",
+        "INT-C02-N09",
+        "INT-C02-N10",
+        "INT-C02-N12"
+      ]
+    },
+    {
+      "id": "INT-C02-N12",
+      "titre": "Aidants-partenaires",
+      "definition": "Autres acteurs du « système » avec qui le psychologue doit travailler : famille, amis, enseignants, collègues, voisins…\n① Les identifier et les reconnaître\n② Les soutenir et prendre en compte leurs besoins\n③ Les impliquer",
+      "idee_cle": "L'entourage aide, et il a aussi besoin de soutien.",
+      "sources": [
+        "INT, Approche centrée sur la personne, dia 22",
+        "Notes de cours, module 2, p. 3"
+      ],
+      "liens": [
+        "INT-C02-N09",
+        "INT-C02-N10",
+        "INT-C02-N11"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "INT-C02-Q001",
+      "notion": "INT-C02-N07",
+      "type": "qcm",
+      "enonce": "Quel élément appartient à la définition du rétablissement orientée service (« service-based ») ?",
+      "choix": [
+        "L'établissement d'une vie épanouissante et significative",
+        "La rémission des symptômes",
+        "Un sens positif de l'identité",
+        "L'espoir et l'autodétermination"
+      ],
+      "bonne": 1,
+      "explication": "La rémission des symptômes est le premier critère de la définition orientée service.\nLes trois autres propositions viennent de la définition orientée utilisateur (« user-based »).",
+      "difficulte": 1,
+      "source": "BDQ août 2026, QCM 30 ; INT, Approche centrée sur la personne, dia 16",
+      "origine": "examen"
+    },
+    {
+      "id": "INT-C02-Q002",
+      "notion": "INT-C02-N11",
+      "type": "qcm",
+      "enonce": "À quels niveaux un patient peut-il jouer le rôle de consultant ?",
+      "choix": [
+        "Les institutions, l'enseignement et la recherche, mais pas la politique",
+        "Les institutions de soins seulement",
+        "Les institutions, la politique, l'enseignement et la recherche",
+        "Le niveau communautaire seulement"
+      ],
+      "bonne": 2,
+      "explication": "Le cours cite les quatre niveaux ensemble : institutions / organisations, politique, enseignement et recherche.\nPiège : la politique en fait bien partie, sans restriction.",
+      "difficulte": 1,
+      "source": "BDQ janvier 2026, QCM 19 ; INT, Approche centrée sur la personne, dias 20-21",
+      "origine": "examen"
+    },
+    {
+      "id": "INT-C02-Q003",
+      "notion": "INT-C02-N08",
+      "type": "flash",
+      "enonce": "Rétablissement : quelle est la définition orientée utilisateur (« user-based ») ?",
+      "reponse": "Établissement d'une vie épanouissante et significative, et sens positif de l'identité fondé sur l'espoir et l'autodétermination.",
+      "explication": "La définition orientée service liste des critères à remplir, dont la rémission des symptômes. Celle-ci n'en parle pas.",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dia 16",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q004",
+      "notion": "INT-C02-N07",
+      "type": "flash",
+      "enonce": "Rétablissement orienté service (« service-based ») : cite les cinq critères.",
+      "reponse": "① Rémission des symptômes\n② Travail ou école, à temps plein ou partiel\n③ Vie indépendante, sans supervision\n④ Pas entièrement dépendant de l'assurance invalidité\n⑤ Amis et activités partagées régulièrement",
+      "explication": "Aide : symptômes, travail ou école, autonomie, argent, amis.\nLe score donné par le cours pour les symptômes (44 à l'échelle BPRS) est sans doute une erreur : ne l'apprends pas.",
+      "difficulte": 3,
+      "source": "INT, Approche centrée sur la personne, dia 16",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q005",
+      "notion": "INT-C02-N03",
+      "type": "flash",
+      "enonce": "Approche centrée sur la personne : quels sont les objectifs prioritaires, et lesquels sont secondaires ?",
+      "reponse": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires : guérison, rémission symptomatique, autres paramètres « médicaux »",
+      "explication": "Les objectifs secondaires sont les objectifs « médicaux ». Ils ne sont pas rejetés.",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dias 1, 5",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q006",
+      "notion": "INT-C02-N04",
+      "type": "flash",
+      "enonce": "Quelles sont les trois étapes du déplacement de l'attention dans l'approche centrée sur la personne ?",
+      "reponse": "① Désengager l'attention des objectifs traditionnels\n② La déplacer vers les nouveaux objectifs\n③ La garder là, avec une position « critique-constructive » pour les améliorer",
+      "explication": "Objectifs traditionnels : par exemple, réduire les symptômes. Ce déplacement demande des changements radicaux d'attitude et de pratiques.",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dias 7-9",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q007",
+      "notion": "INT-C02-N01",
+      "type": "ouverte",
+      "enonce": "Présentez l'approche centrée sur la personne : ses principes, ses objectifs, et ce qu'elle change dans la relation entre la personne et le psychologue.",
+      "reponse_modele": "① Les principes.\nC'est une approche profondément humaine : la priorité va à l'être humain, pas à la maladie.\nElle est non-normative, donc individualisée et sur mesure.\nSa vision est positive et holistique. On s'intéresse aux difficultés, mais aussi aux capacités et aux ressources.\n\n② Les objectifs.\nLes objectifs prioritaires sont le rétablissement, le réengagement dans une vie active, l'optimisation des conditions de vie quotidienne et de vie sociale, et le devenir de la personne.\nLa guérison et la rémission symptomatique sont secondaires.\n\n③ Le rétablissement.\nLa définition orientée service liste des critères, dont la rémission des symptômes, le travail ou l'école et la vie indépendante.\nLa définition orientée utilisateur parle d'une vie épanouissante et significative, et d'un sens positif de l'identité fondé sur l'espoir et l'autodétermination. Elle est plus proche de cette approche.\n\n④ La relation.\nLa personne est experte de son vécu. Le psychologue est expert uniquement de son métier, et il est au service de la personne.\nLe dialogue est clair, ouvert et partagé. Les décisions sont transparentes et partagées, selon les objectifs et les valeurs de la personne, et le désaccord est accepté.",
+      "criteres": [
+        {
+          "texte": "Principes : humaine, non-normative, positive et holistique, difficultés et ressources",
+          "points": 3
+        },
+        {
+          "texte": "Objectifs prioritaires, puis objectifs secondaires",
+          "points": 2.5
+        },
+        {
+          "texte": "Les deux définitions du rétablissement",
+          "points": 2
+        },
+        {
+          "texte": "Deux expertises, dialogue et décision partagée",
+          "points": 2.5
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Le lien entre l'objectif prioritaire et la définition orientée utilisateur est fait entre deux parties du cours (objectifs et rétablissement).",
+      "difficulte": 3,
+      "source": "INT, Approche centrée sur la personne, dias 1-16",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q008",
+      "notion": "INT-C02-N09",
+      "type": "ouverte",
+      "enonce": "L'approche centrée sur la personne veut utiliser toutes les ressources du « système ». Expliquez cette idée, puis définissez et distinguez la pair-aidance, la consultance et les aidants-partenaires.",
+      "reponse_modele": "① L'idée.\nOn n'implique pas seulement la personne, mais aussi la société, les institutions, les proches, les pairs, les autres intervenants, l'enseignement et la recherche.\n\n② La pair-aidance.\nLe patient devient une ressource pour d'autres patients. Il partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires. Il est membre du personnel.\n\n③ La consultance.\nLe patient est consultant à quatre niveaux : institutions, politique, enseignement et recherche. Par exemple, il participe à la construction d'un cours ou d'un programme de recherche.\n\n④ Les aidants-partenaires.\nLe psychologue travaille avec l'entourage : famille, amis, enseignants, collègues, voisins. Il faut identifier et reconnaître ces aidants, les soutenir en tenant compte de leurs besoins, et les impliquer.\n\n⑤ La distinction.\nLa pair-aidance et la consultance s'appuient sur le vécu du patient : la première aide d'autres patients, la seconde conseille des organisations. Les aidants-partenaires sont l'entourage de la personne.",
+      "criteres": [
+        {
+          "texte": "Toutes les ressources du « système », avec des exemples",
+          "points": 2
+        },
+        {
+          "texte": "Pair-aidance : un patient aide d'autres patients par son vécu",
+          "points": 2.5
+        },
+        {
+          "texte": "Consultance : rôle de consultant et quatre niveaux",
+          "points": 2.5
+        },
+        {
+          "texte": "Aidants-partenaires : entourage à reconnaître, soutenir et impliquer",
+          "points": 2
+        },
+        {
+          "texte": "Distinction claire entre les trois",
+          "points": 1
+        }
+      ],
+      "longueur": "10 à 12 lignes",
+      "explication": "Un exemple par ressource rend la réponse plus claire.",
+      "difficulte": 3,
+      "source": "INT, Approche centrée sur la personne, dias 18-22",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q009",
+      "notion": "INT-C02-N10",
+      "type": "qcm",
+      "enonce": "Une ancienne patiente fait partie du personnel d'un hôpital. Elle partage son expérience psychiatrique avec des patients qui vivent une situation similaire. De quoi s'agit-il ?",
+      "choix": [
+        "De la consultance",
+        "De la pair-aidance",
+        "D'une aidante-partenaire",
+        "De la décision partagée"
+      ],
+      "bonne": 1,
+      "explication": "Elle aide d'autres patients par son propre vécu : c'est la pair-aidance.\nDans la consultance, le patient conseille une institution, la politique, l'enseignement ou la recherche.",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dias 19-22",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q010",
+      "notion": "INT-C02-N06",
+      "type": "qcm",
+      "enonce": "Dans l'approche centrée sur la personne, qui est expert de quoi ?",
+      "choix": [
+        "La personne est experte de ses objectifs, le psychologue de son vécu",
+        "Le psychologue est expert de la personne et du traitement",
+        "La personne est experte de son vécu, le psychologue de son métier"
+      ],
+      "bonne": 2,
+      "explication": "La personne est experte d'elle-même et de son vécu. Le psychologue est expert « uniquement » de son métier, comme les autres professionnels.",
+      "difficulte": 1,
+      "source": "INT, Approche centrée sur la personne, dias 1, 14",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q011",
+      "notion": "INT-C02-N01",
+      "type": "qcm",
+      "enonce": "Approche centrée sur la personne : quelle proposition est fausse ?",
+      "choix": [
+        "Ses principes sont les mêmes pour les différentes psychopathologies",
+        "Elle s'intéresse aussi aux capacités et aux ressources",
+        "Son objectif prioritaire est la guérison",
+        "Elle est non-normative",
+        "Elle est toujours en évolution"
+      ],
+      "bonne": 2,
+      "explication": "La guérison est un objectif secondaire. Les objectifs prioritaires sont le rétablissement, le réengagement dans une vie active, les conditions de vie et le devenir de la personne.",
+      "difficulte": 1,
+      "source": "INT, Approche centrée sur la personne, dias 1-5",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q012",
+      "notion": "INT-C02-N05",
+      "type": "qcm",
+      "enonce": "Bien informée, une personne n'est pas d'accord avec l'intervention proposée. Que fait le psychologue, selon l'approche centrée sur la personne ?",
+      "choix": [
+        "Il décide, car il est l'expert du traitement",
+        "Il demande aux proches de décider",
+        "Il insiste, car la guérison est prioritaire",
+        "Il accepte ce désaccord"
+      ],
+      "bonne": 3,
+      "explication": "Accepter le désaccord fait partie de la prise de décision partagée, comme rappeler les options et donner du temps.\nL'expertise du psychologue porte sur son métier : elle ne lui permet pas de décider à la place de la personne.",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dias 10-11",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q013",
+      "notion": "INT-C02-N12",
+      "type": "flash",
+      "enonce": "Que faut-il faire avec les aidants-partenaires ? Trois éléments.",
+      "reponse": "① Les identifier et les reconnaître\n② Les soutenir et prendre en compte leurs besoins\n③ Les impliquer",
+      "explication": "Aidants-partenaires : la famille, les amis, les enseignants, les collègues, les voisins…",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dia 22",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q014",
+      "notion": "INT-C02-N11",
+      "type": "flash",
+      "enonce": "Quelle est la différence entre la pair-aidance et la consultance ?",
+      "reponse": "Pair-aidance : le patient aide d'autres patients, en partageant ses expériences psychiatriques.\nConsultance : le patient conseille les institutions, la politique, l'enseignement ou la recherche.",
+      "explication": "Les deux s'appuient sur le vécu du patient. Ce qui change, c'est à qui il s'adresse.",
+      "difficulte": 2,
+      "source": "INT, Approche centrée sur la personne, dias 19-21",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q015",
+      "notion": "INT-C02-N09",
+      "type": "qcm",
+      "enonce": "Lequel de ces éléments fait partie des ressources du « système » à impliquer ?",
+      "choix": [
+        "Les pairs",
+        "La société",
+        "L'enseignement",
+        "La recherche",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 2,
+      "explication": "Le cours cite les quatre, avec la personne, les institutions, les proches et les autres intervenants.",
+      "difficulte": 1,
+      "source": "INT, Approche centrée sur la personne, dia 18",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q016",
+      "notion": "INT-C02-N02",
+      "type": "flash",
+      "enonce": "Que veut dire « approche non-normative » ?",
+      "reponse": "Une approche individualisée, personnalisée, sur mesure.",
+      "explication": "On ne suit pas une recette toute faite selon le diagnostic.",
+      "difficulte": 1,
+      "source": "INT, Approche centrée sur la personne, dia 3",
+      "origine": "generee"
+    }
+  ]
+}
