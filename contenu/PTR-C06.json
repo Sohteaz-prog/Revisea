@@ -6,217 +6,254 @@
   "titre": "Trauma de l'enfant",
   "mise_a_jour": "2026-12-28",
   "dernier_id": {
-    "notion": 36,
-    "question": 32,
-    "reference": 7
+    "notion": 37,
+    "question": 34,
+    "reference": 11
   },
   "cours": [
     {
       "titre": "1. Étude chez les enfants : évolution au cours des siècles",
-      "texte": "- **Début du XXe siècle** : la psychiatrie voit l'enfant comme **résilient** et **non conscient de son environnement**.\n- **Début du XXIe siècle** : elle le voit comme une victime **ultrasensible**, incapable de la moindre **élaboration**.\n\nAujourd'hui, la science avance peu : on publie surtout des études de « **pourcentages** ».\n\n#### Ce qu'on étudie très peu\n\n- La dimension **psychosomatique** des séquelles.\n- Le développement de la **personnalité**, et ses troubles.\n- Le développement **cognitif**, les acquis scolaires et sociaux.\n- La **qualité de vie** de l'enfant.\n- L'effet de ses difficultés sur la **famille**.\n\nLes études portent surtout sur les abus **sexuels**, peu sur les abus **émotionnels** (notes d'une étudiante).",
+      "texte": "- **Début du XXe siècle** : la psychiatrie voit l'enfant comme **résilient** et **non conscient de son environnement**.\n- **Début du XXIe siècle** : elle le voit comme une victime **ultrasensible**, incapable de la moindre **élaboration** : elle ne peut pas **faire face** à son environnement.²\n\nAujourd'hui, la science avance peu : on publie surtout des études de « **pourcentages** ».\n\n#### Ce qu'on étudie très peu\n\n- La dimension **psychosomatique** des séquelles.\n- Les **troubles** et les **modifications** du développement de la **personnalité**.\n- Le développement **cognitif**.\n- Les **acquis scolaires et sociaux**.\n- La **qualité de vie** de l'enfant.\n- L'**impact** de ses difficultés sur le **système familial**.\n\nLes études portent surtout sur les abus **sexuels**, peu sur les abus **émotionnels**.³",
       "notions": [
         "PTR-C06-N01"
       ],
       "sources": [
         "Enfant dias 1-3",
-        "Notes d'une étudiante, p. 47 et 49"
+        "² Synthèse d'Amel, 2025-2026, p. 103",
+        "³ Notes d'une étudiante, p. 47 et 49"
       ]
     },
     {
       "titre": "2. Trois facteurs corrélés au PTSD",
-      "texte": "Les études se **contredisent** sur l'**âge**, le **sexe**, l'appartenance à un **groupe ethnique** et l'**intelligence**. Pour le sexe, l'effet connu chez l'adulte n'est pas clair chez l'enfant (notes d'une étudiante).\n\nTrois facteurs seulement sont **corrélés** au PTSD de l'enfant :\n\n1. La **gravité de l'exposition**.\n2. Le **temps** écoulé depuis le trauma : en général, plus il est long, moins il y a de trauma (notes d'une étudiante).\n3. La **détresse des parents**, surtout si elle est forte et qu'elle **dure** (notes d'une étudiante).\n\nL'intelligence joue dans les deux sens : l'enfant qui élabore peu risquerait moins ; celui qui élabore bien perçoit mieux le danger (notes d'une étudiante).",
+      "texte": "#### Ce sur quoi les études se contredisent\n\nElles ne sont pas d'accord entre elles sur la **relation entre le trauma** et :\n\n- l'**âge** ;\n- le **sexe** : les filles sont-elles plus touchées ? L'effet connu chez l'adulte n'est pas clair chez l'enfant³ ;\n- l'appartenance à un **groupe ethnique** ;\n- l'**intelligence** : l'enfant qui élabore peu risquerait moins ; celui qui élabore bien perçoit mieux le danger.³\n\n#### Ce sur quoi elles s'accordent\n\nTrois facteurs seulement sont **corrélés** au PTSD de l'enfant :\n\n1. La **gravité de l'exposition**.\n2. Le **temps** écoulé depuis le trauma : en général, plus il est long, moins il y a de trauma.³\n3. La **détresse des parents**, surtout si elle est forte et qu'elle **dure**.³",
       "notions": [
         "PTR-C06-N02"
       ],
       "sources": [
         "Enfant dia 4",
-        "Notes d'une étudiante, p. 47"
+        "³ Notes d'une étudiante, p. 47"
       ]
     },
     {
       "titre": "3. Faiblesses méthodologiques",
-      "texte": "#### Dans la conception\n\n- Seul le **PTSD** est pris en compte : un enfant qui a d'autres symptômes passe inaperçu (notes d'une étudiante).\n- Études **transversales**, qui mélangent plusieurs types d'incidents.\n- Beaucoup de **temps** entre l'événement et l'étude.\n- Pas de **groupe contrôle**, presque pas d'études **longitudinales** (moins de 5).\n\n#### Dans le recueil\n\n- Conditions d'évaluation **déplorables**.\n- On interroge les **parents**, les instituteurs ou les intervenants, **plutôt que l'enfant**.\n- Beaucoup de sujets **perdus** en route.\n\n#### Informations absentes\n\n- Le **vécu subjectif** du trauma.\n- L'environnement **familial**, le réseau social, la relation avec les parents.\n- La **personnalité** des parents, leur présence et leurs réactions pendant l'événement.\n- Les **antécédents** psychopathologiques de l'enfant.",
+      "texte": "#### La façon dont les études sont construites\n\n- Les critères diagnostiques **se limitent au PTSD** : un enfant qui a d'autres symptômes passe inaperçu.³\n- Les études **transversales** mélangent plusieurs types d'incidents, **sans distinction**.²\n- Un **long délai** sépare l'événement de l'étude.\n- Il n'y a **pas de groupe contrôle**.\n- Il n'y a presque **pas d'études longitudinales** (moins de 5).\n\n#### La récolte des données\n\n- Les conditions d'évaluation sont **déplorables**.\n- On interroge les **parents**, les instituteurs ou les intervenants, **plutôt que l'enfant**.\n- Beaucoup de sujets sont **perdus** en route.\n\n#### Des éléments essentiels manquent\n\nLes études ne donnent pas d'informations sur :\n\n- le **vécu subjectif** du trauma ;\n- l'environnement **familial**, le réseau social, la relation avec les parents ;\n- la **personnalité** des parents ;\n- la **présence ou l'absence** des parents lors de l'événement, et leurs réactions ;\n- les **antécédents** psychopathologiques de l'enfant.",
       "notions": [
         "PTR-C06-N01"
       ],
       "sources": [
         "Enfant dias 5-6",
-        "Notes d'une étudiante, p. 47"
+        "² Synthèse d'Amel, 2025-2026, p. 103",
+        "³ Notes d'une étudiante, p. 47"
       ]
     },
     {
       "titre": "4. PTSD chez l'enfant : perspective développementale",
-      "texte": "#### Ce qu'on étudie\n\n- D'abord, surtout les violences **physiques ou sexuelles**.\n- Puis l'enfant **témoin** de violences graves, les **catastrophes** naturelles ou humaines (migration, attentat), les **réfugiés** de guerre, les victimes de **torture** ou de **terrorisme**.\n- Plus récemment, les **maladies pédiatriques** qui menacent la vie (cancer, traumatisme crânien, accident) et l'**annonce** d'un diagnostic ou d'un traitement grave (Tareen, 2007).\n\n#### Pourquoi le trauma interpersonnel pèse plus (Terr, Herman)\n\nUn trauma vécu dans l'enfance touche une personne **en plein développement**. Son effet est plus grand quand il naît au cœur de **relations interpersonnelles significatives**, c'est-à-dire importantes pour l'enfant.\n\nDans la famille, les **figures de soins**, chargées de protéger l'enfant, échouent dans leur **fonction de protection** : elles ne jouent plus leur rôle.",
+      "texte": "#### Ce qu'on étudie\n\n**D'abord**, surtout les violences **physiques ou sexuelles**. Les études restent peu nombreuses.\n\n**Aujourd'hui**, les études s'étoffent. Elles portent aussi sur :\n\n1. l'enfant qui est **témoin** de violences graves ;\n2. les **catastrophes** naturelles ou humaines (migration, attentat) ;\n3. les **réfugiés** qui ont connu la guerre ;\n4. les victimes de **torture** ou de **terrorisme**.\n\n**Plus récemment encore**, elles portent sur :\n\n1. les **maladies pédiatriques** qui menacent la vie (cancer, traumatisme crânien, accident) ;\n2. l'**annonce** d'un diagnostic ou d'un traitement d'une grande gravité (Tareen, 2007). Cette annonce est elle-même un **événement** pour l'enfant : son pronostic vital est en jeu.¹\n\n#### La perspective développementale (Terr et Herman)\n\nL'enfant est **en plein développement** : un trauma peut changer la **façon dont il va se développer**.³\n\n- On parle ici des **traumas interpersonnels** vécus pendant l'enfance, c'est-à-dire avec des **proches**.³\n- Leur impact est d'autant plus **grand** qu'ils surviennent au cœur de **relations interpersonnelles significatives** pour l'enfant.\n- Dans la famille, les **figures de soins** sont chargées de protéger l'enfant des traumas. Ici, elles **échouent dans leur fonction de protection**.\n\n#### Une relation significative peut aussi aider\n\n- La figure de sécurité est l'**auteur** des violences : le risque est **plus important**.\n- Elle **n'est pas** l'auteur : elle devient une **ressource** importante.¹",
       "notions": [
         "PTR-C06-N03"
       ],
       "sources": [
         "Enfant dias 7-9",
-        "Notes d'une étudiante, p. 48"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 48"
       ]
     },
     {
       "titre": "5. Différence fille-garçon et prévalence",
-      "texte": "- Les **filles** ont deux fois plus de PTSD que les garçons. Cela **dépend du type de trauma** : elles subissent plus de **violences sexuelles**, très associées au PTSD (Tolin et Breslau, 2007).\n- Les **garçons** montreraient plus de symptômes anxieux post-traumatiques de type **agressif**, étiquetés « **troubles du comportement** ».\n\nLa prévalence serait de **1 %**, comme chez l'adulte. Certains auteurs montent à 6, voire 14 % (Giaconia, 1995 ; Tareen, 2007). Tout dépend de la **méthode** et de l'**événement** étudié.\n\n> **Hors examen (réponse de la titulaire)** : ces taux.\n\n**Ce qu'il faut en retenir** : chez un garçon agité et agressif, penser au trauma avant de conclure à un trouble du comportement.",
+      "texte": "- Les **filles** ont deux fois plus de PTSD que les garçons. Cela **dépend du type de trauma** : elles subissent plus de **violences sexuelles**, très associées au PTSD (Tolin et Breslau, 2007).\n- Les **garçons** montreraient plus de symptômes anxieux post-traumatiques de type **agressif**, voire **délinquant**¹, étiquetés « **troubles du comportement** ».\n\nLes jeunes placés en **IPPJ** (institution publique de protection de la jeunesse) ont souvent vécu des événements traumatisants.¹\n\n#### Une prévalence qui varie\n\nLa prévalence serait de **1 %**, comme chez l'adulte. Certains auteurs montent à 6, voire 14 % (Giaconia, 1995 ; Tareen, 2007). Les chiffres varient selon la **méthodologie** et l'**événement** étudié.\n\n> **Hors examen (réponse de la titulaire)** : ces taux.\n\n**Ce qu'il faut en retenir** : chez un garçon agité et agressif, penser au trauma avant de conclure à un trouble du comportement.",
       "notions": [
         "PTR-C06-N04"
       ],
       "sources": [
-        "Enfant dias 10-11"
+        "Enfant dias 10-11",
+        "¹ Notes de cours"
       ]
     },
     {
       "titre": "6. Maltraitance infantile : cinq formes",
-      "texte": "Trois grands groupes d'événements touchent l'enfant : la **maltraitance**, les **accidents** (route, maison) et le fait d'être **témoin** de scènes violentes, comme la **violence conjugale**.\n\n#### 1. Négligence\n\n- Carence de soins **quantitative** (pas assez) ou **qualitative** (soins inappropriés).\n- Elle touche la nutrition, l'éducation, le développement affectif, le foyer, la sécurité.\n- Exemples : jamais de boîte à tartines ; un enfant laissé seul devant des contenus inadaptés. Les parents sont parfois dépassés : précarité, retard mental, maladie psychiatrique (notes d'une étudiante).\n\n#### 2. Maltraitance physique\n\nLa plus **facile à repérer**, car elle **s'objective par des traces** visibles : hématomes, brûlures, morsures, fractures, griffures.\n\n#### 3. Maltraitance sexuelle\n\nTrès **médiatisée**. Elle va d'actes **sans contact** (exhibitionnisme, propositions, films, harcèlement) à des actes **avec contact** (attouchements, viol).\n\n#### 4. Maltraitance psychologique\n\nInsultes, menaces, terreurs, humiliations. Elles créent de l'**insécurité** et de la peur, et fragilisent l'**estime de soi** (notes d'une étudiante).\n\n#### 5. Maltraitance institutionnelle ou sociétale\n\nSouvent involontaire : l'enfant s'attache à une figure, par exemple une institutrice, qui change tout le temps (notes d'une étudiante).",
+      "texte": "Les **événements traumatiques** de l'enfant forment trois groupes :\n\n1. la **maltraitance infantile** ;\n2. les **accidents** : de la route, ou **domestiques**, bien plus importants que chez l'adulte¹ ³ ;\n3. le fait d'être **témoin** de scènes violentes, comme la **violence conjugale**.\n\nLa maltraitance a elle-même **cinq formes**.\n\n#### 1. Négligence\n\n- Carence de soins **quantitative** (pas assez souvent¹, pas assez de temps³) ou **qualitative** (soins inappropriés).\n- Elle touche la nutrition, l'éducation, le développement affectif, le foyer, des conditions de vie sans danger.\n- Exemples : jamais de boîte à tartines ; un enfant laissé seul devant des contenus inadaptés. Les parents sont parfois dépassés : précarité, retard mental, maladie psychiatrique.³\n\n#### 2. Maltraitance physique\n\nLa plus **facile à repérer**, car elle **s'objective par des traces** visibles : hématomes, brûlures, morsures, fractures, griffures.\n\n#### 3. Maltraitance sexuelle\n\nTrès **médiatisée**. Elle va d'actes **sans contact** (exhibitionnisme, propositions, films, harcèlement) à des actes **avec contact** (attouchements, viol).\n\n#### 4. Maltraitance psychologique\n\nInsultes, menaces, terreurs, humiliations. Elles créent de l'**insécurité** et de la peur, et fragilisent l'**estime de soi**.³\n\n#### 5. Maltraitance institutionnelle ou sociétale\n\nSouvent involontaire : l'enfant s'attache à une figure, par exemple une institutrice, qui change tout le temps.³",
       "notions": [
         "PTR-C06-N05",
         "PTR-C06-N06"
       ],
       "sources": [
         "Enfant dias 12-15",
-        "Notes d'une étudiante, p. 49"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 48-49"
       ]
     },
     {
       "titre": "7. Importance de la négligence",
-      "texte": "- Elle est très **fréquente** : c'est la forme la plus déclarée par les jeunes, dans sa version **émotionnelle**.\n- Elle a un effet **très négatif** sur le développement **affectif et relationnel**.\n- Elle est **chronique**, plus longue que les autres formes.\n- L'enfant et ses besoins semblent **inexistants** pour le parent.\n\nTrois précisions (notes d'une étudiante) :\n\n- elle est **peu signalée** : le physique attire l'attention avant l'émotionnel ;\n- elle n'entraîne **pas toujours** de traumatisme ;\n- la négligence **émotionnelle** vécue dans l'enfance a un effet immense à l'âge adulte.",
+      "texte": "- Elle est très **fréquente**. La négligence **émotionnelle** (ignorer les besoins affectifs de l'enfant) est la forme de maltraitance la plus déclarée par les jeunes.\n- Elle a un effet **très négatif** sur le développement **affectif et relationnel**.\n- Elle est **chronique**, plus longue que les autres formes.\n- L'enfant et ses besoins semblent **inexistants** pour le parent.\n\n#### Pourquoi elle est peu signalée\n\n- Il y a déjà beaucoup de maltraitance **avérée** à traiter.¹\n- Le physique attire l'attention avant l'émotionnel.³\n\n#### Deux nuances\n\n- Elle n'entraîne **pas toujours** de traumatisme.³\n- La négligence **émotionnelle** vécue dans l'enfance a un effet immense à l'âge adulte.³",
       "notions": [
         "PTR-C06-N06"
       ],
       "sources": [
         "Enfant dias 16-17",
-        "Notes d'une étudiante, p. 49-50"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 49-50"
       ]
     },
     {
-      "titre": "8. Maltraitance : les chiffres du cours",
-      "texte": "#### Enquête en Fédération Wallonie-Bruxelles, 2022 (684 jeunes)\n\n- **42,5 %** : jamais victimes. **24,6 %** : une seule forme. **32,9 %** : plusieurs formes.\n- Négligence **émotionnelle** 36,7 % ; abus **psychologiques** 32,2 % ; négligence physique 21,8 % ; abus sexuels hors de la famille 15,4 % ; abus physiques 7,6 % ; abus sexuels dans la famille 5,7 %.\n\n#### Dans le monde\n\n40 millions d'enfants maltraités ; 57 000 décès en 2002 (OMS).\n\n#### SOS-Enfants, 2012\n\n- 5 456 signalements, pour 4 947 enfants.\n- Maltraitance ou négligence : 3 272 (61,2 %) ; contexte à risque : 1 828 (33,4 %) ; autre : 287 (5,2 %).\n- Hausse de 13,78 % depuis 2006.\n\n#### Flandre, 2011\n\n- 7 163 signalements, pour 10 188 enfants ; hausse de 10,9 % depuis 2005.\n- Physique 27 %, sexuelle 23 %, psychologique 18 %, situation à risque 15 %, syndrome de Münchhausen par procuration 0,4 %, aucune maltraitance 4,5 %.\n\n#### Qui maltraite ?\n\nDans **9 cas sur 10**, la maltraitance est **intrafamiliale**. Les parents en sont les auteurs dans 50 % des cas. Le risque de trauma est moindre quand elle est extrafamiliale (notes d'une étudiante).\n\n#### Autres chiffres donnés au cours (notes d'une étudiante)\n\n- Violences dans la famille : 80 %. Un enfant sur dix révèle ce qu'il a subi.\n- Violences sexuelles dans l'enfance : 1 fille sur 5, 1 garçon sur 13.\n- Enfants porteurs d'un handicap : 4 fois plus à risque.\n\n> **Hors examen (réponse de la titulaire)** : tous ces chiffres. À retenir : la maltraitance est surtout **familiale**, et plusieurs formes **se cumulent** souvent.",
+      "titre": "8. Maltraitance : que retenir des chiffres ?",
+      "texte": "#### Ce qu'il faut en retenir\n\n1. La maltraitance est surtout **intrafamiliale**.\n2. Plusieurs formes **se cumulent** souvent chez le même enfant.\n3. La négligence **émotionnelle** et les abus **psychologiques** sont les plus déclarés ; les abus **physiques**, les plus faciles à repérer, le sont bien moins.\n4. Les signalements **augmentent**, mais peu d'enfants **révèlent** ce qu'ils ont subi.³\n5. Un **handicap** augmente fortement le risque.³\n\n#### Les chiffres du cours (hors examen, et anciens pour la plupart)\n\n**Enquête en Fédération Wallonie-Bruxelles, 2022 (684 jeunes)**\n\n- **42,5 %** : jamais victimes. **24,6 %** : une seule forme. **32,9 %** : plusieurs formes.\n- Négligence **émotionnelle** 36,7 % ; abus **psychologiques** 32,2 % ; négligence physique 21,8 % ; abus sexuels hors de la famille 15,4 % ; abus physiques 7,6 % ; abus sexuels dans la famille 5,7 %.\n\n**Dans le monde**\n\n40 millions d'enfants maltraités ; 57 000 décès en 2002 (OMS).\n\n**SOS-Enfants, 2012**\n\n- 5 456 signalements, pour 4 947 enfants.\n- Maltraitance ou négligence : 3 272 (61,2 %) ; contexte à risque : 1 828 (33,4 %) ; autre : 287 (5,2 %).\n- Hausse de 13,78 % depuis 2006.\n\n**Flandre, 2011**\n\n- 7 163 signalements, pour 10 188 enfants ; hausse de 10,9 % depuis 2005.\n- Physique 27 %, sexuelle 23 %, psychologique 18 %, situation à risque 15 %, syndrome de Münchhausen par procuration 0,4 %, aucune maltraitance 4,5 %.\n\n**Qui maltraite ?**\n\nDans **9 cas sur 10**, la maltraitance est **intrafamiliale**. Les parents en sont les auteurs dans 50 % des cas. Le risque de trauma est moindre quand elle est extrafamiliale.³\n\n**Autres chiffres donnés au cours**³\n\n- Violences dans la famille : 80 %. Un enfant sur dix révèle ce qu'il a subi.\n- Violences sexuelles dans l'enfance : 1 fille sur 5, 1 garçon sur 13.\n- Enfants porteurs d'un handicap : 4 fois plus à risque.",
       "notions": [
         "PTR-C06-N07"
       ],
       "sources": [
         "Enfant dias 16, 18-20",
-        "Notes d'une étudiante, p. 48 et 50"
+        "³ Notes d'une étudiante, p. 48 et 50"
       ]
     },
     {
       "titre": "9. Impact des maltraitances sur le développement",
-      "texte": "#### Dans l'enfance\n\nAtteintes physiques, conséquences émotionnelles et comportementales, et des troubles très variés :\n\n- troubles **dépressifs et anxieux**, troubles affectifs ;\n- troubles de l'**attachement** ;\n- troubles du **comportement** ;\n- **somatisations** ;\n- troubles liés à la **sexualité**, dont une hypersexualisation après une agression sexuelle (notes d'une étudiante) ;\n- troubles **cognitifs**, échec scolaire, puis **déscolarisation** progressive (notes d'une étudiante).\n\n#### À l'adolescence\n\n- Troubles **alimentaires**.\n- Consommation de **substances illicites**.\n- **Enrôlement** dans des « **gangs** ».\n- Activités sexuelles **déviantes**.\n\n#### À l'âge adulte\n\n- Troubles de la **personnalité**, états **limites**.\n- Troubles graves, comme les **addictions**.",
+      "texte": "#### Dans l'enfance\n\nLes maltraitances subies dans l'enfance ont un **impact profond** sur le développement², à trois niveaux : **physique**, **émotionnel** et **comportemental**.\n\nLes **conséquences psychopathologiques** sont **très variées** :\n\n- troubles **dépressifs et anxieux**, troubles affectifs ;\n- troubles de l'**attachement** ;\n- troubles du **comportement** ;\n- **somatisations** ;\n- troubles liés à la **sexualité**, dont une hypersexualisation après une agression sexuelle³ ;\n- troubles **cognitifs**, échec scolaire, puis **déscolarisation** progressive.³\n\n#### À l'adolescence\n\n- Troubles **alimentaires**.\n- Consommation de **substances illicites**.\n- **Enrôlement** dans des « **gangs** ».\n- Activités sexuelles **déviantes**.\n\n#### À l'âge adulte\n\n- Troubles de la **personnalité**, états **limites**.\n- Troubles graves, comme les **addictions** : drogue, autre substance, jeu.¹",
       "notions": [
         "PTR-C06-N08"
       ],
       "sources": [
         "Enfant dias 21-22",
-        "Notes d'une étudiante, p. 50"
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 105",
+        "³ Notes d'une étudiante, p. 50"
       ]
     },
     {
       "titre": "10. Facteurs de risque de maltraitance",
-      "texte": "**À lire d'abord** : ce ne sont **pas** des facteurs de risque au sens strict. Seule une **association statistique** est démontrée, **sans preuve de causalité**.\n\n#### Chez l'enfant\n\n- Antécédents de maltraitance.\n- **Handicap** physique ou mental : un facteur majeur, car l'enfant peut avoir du mal à parler ou à comprendre (notes d'une étudiante).\n- Faible poids de naissance, prématurité, grossesse multiple, non programmée.\n- **Pleurs incessants**, qui peuvent mener au syndrome du **bébé secoué** : les garçons y sont plus exposés que les filles. Les pères en sont plus souvent les auteurs (notes d'une étudiante).\n- Personnalité difficile, troubles du comportement (TDAH, par exemple), problèmes de développement.\n\n#### Chez les parents\n\n- Moins de **20 ans**, faible niveau d'instruction, chômage.\n- Troubles **psychiatriques** ou de la personnalité.\n- **Maltraités** eux-mêmes dans l'enfance, ou témoins de violences.\n- **Gestion inadéquate** de la colère et de l'agressivité, anxiété, dépression, faible estime de soi.\n- Alcool, drogues, médicaments ; **punitions corporelles** ; grossesse non désirée.\n- Peu ou pas de **qualités** (physiques, affectives, intellectuelles) reconnues à l'enfant.\n\n#### Dans la famille\n\n- Famille **nombreuse** (plus de 3 enfants), mère célibataire, famille nouvellement recomposée.\n- **Violence domestique**.\n- Minorités ethniques, familles immigrées, primo-arrivants (d'Amérique latine, d'Afrique, d'Europe de l'Est) : c'est l'**isolement** qui compte (notes d'une étudiante).\n\n#### Dans la communauté et la société\n\n- **Pauvreté**.\n- Réseau faible, **isolement social**.\n- Criminalité, violence dans l'entourage.\n- Manque de garde d'enfants adéquate, compétences éducatives limitées.\n\nUne première liste du cours range le **chômage de la mère** parmi les facteurs, mais précise que son effet est **non significatif**.",
+      "texte": "**À lire d'abord** : ce ne sont **pas** des facteurs de risque au sens strict. Seule une **association statistique** est démontrée, **sans preuve de causalité**.\n\n#### Chez l'enfant\n\nCes éléments peuvent créer une dynamique parent-enfant **défavorable**. Ils augmentent le risque et influencent la dynamique **parentale et familiale**.²\n\n- Antécédents de maltraitance.\n- **Handicap** physique ou mental : un facteur majeur, car l'enfant peut avoir du mal à parler ou à comprendre.³\n- Faible poids de naissance, prématurité, grossesse multiple, non programmée.\n- **Pleurs incessants**, qui peuvent mener au syndrome du **bébé secoué** : les garçons y sont plus exposés que les filles. Les pères en sont plus souvent les auteurs.³\n- Personnalité difficile, troubles du comportement (TDAH, par exemple), problèmes de développement.\n\n#### Chez les parents\n\n- Moins de **20 ans**, faible niveau d'instruction, chômage.\n- Troubles **psychiatriques** ou de la personnalité.\n- **Maltraités** eux-mêmes dans l'enfance, ou témoins de violences.\n- **Gestion inadéquate** de la colère et de l'agressivité, anxiété, dépression, faible estime de soi.\n- Alcool, drogues, médicaments ; **punitions corporelles** ; grossesse non désirée.\n- Peu ou pas de **qualités** (physiques, affectives, intellectuelles) reconnues à l'enfant.\n\n#### Dans la famille\n\n- Famille **nombreuse** (plus de 3 enfants), mère célibataire, famille nouvellement recomposée.\n- **Violence domestique**.\n- Minorités ethniques, familles immigrées, primo-arrivants (d'Amérique latine, d'Afrique, d'Europe de l'Est) : c'est l'**isolement** qui compte.³\n\n#### Dans la communauté et la société\n\n- **Pauvreté**.\n- Réseau faible, **isolement social**.\n- Criminalité, violence dans l'entourage.\n- Manque de garde d'enfants adéquate, compétences éducatives limitées.\n\nUne première liste du cours range le **chômage de la mère** parmi les facteurs, mais précise que son effet est **non significatif**.",
       "notions": [
         "PTR-C06-N09"
       ],
       "sources": [
         "Enfant dias 23-28",
-        "Notes d'une étudiante, p. 48, 51 et 52"
+        "² Synthèse d'Amel, 2025-2026, p. 106",
+        "³ Notes d'une étudiante, p. 48, 51 et 52"
       ]
     },
     {
       "titre": "11. PTSD chez l'enfant : catégories, prévalence, facteurs de risque",
-      "texte": "#### Trois nouvelles catégories du DSM-5\n\n1. Trouble réactionnel de l'**attachement**.\n2. **Désinhibition** du contact social.\n3. **PTSD de l'enfant de 6 ans ou moins**.\n\nLe premier rend les liens affectifs difficiles à établir ; dans le deuxième, l'enfant est excessivement sociable avec des **inconnus** (synthèse d'Amel).\n\nMalgré cela, le DSM-5 reste **décevant** pour l'enfant : il manque des signes fréquents, comme l'agitation sur sa chaise à l'école (notes d'une étudiante).\n\n#### Fréquence selon l'événement\n\n- Accident de la route : 25 à 30 %.\n- Naufrage : 51 %.\n- Réfugiés de guerre, demandeurs d'asile : 30 à 67 % (Tareen, 2007).\n- Trouble somatique : 10 à 20 % après des soins intensifs, mais **20 à 50 % chez la mère** ; 30 % après un accident ou de graves brûlures.\n\n> **Hors examen (réponse de la titulaire)** : ces taux. À retenir : une mère peut être **plus traumatisée** que son enfant malade.\n\n#### Évolution\n\n- Il apparaît **dès les premières semaines** ; un début différé est **rare**.\n- Troubles **anxieux ou dépressifs** associés : fréquents (jusqu'à 20 % des enfants accidentés). Le PTSD passe parfois inaperçu, car un **autre trouble** est suspecté à sa place (notes d'une étudiante).\n\n#### Trois facteurs de risque\n\n1. L'événement est **récent**.\n2. Les traumas **se cumulent**.\n3. L'événement est **interpersonnel** (violence, abus…).",
+      "texte": "#### Trois nouveaux troubles de l'enfant liés aux traumatismes\n\nLe DSM-5 les range en trois nouvelles **catégories** :\n\n1. **Trouble réactionnel de l'attachement** : l'enfant a du mal à établir des **liens affectifs**.²\n2. **Désinhibition du contact social** : l'enfant est excessivement sociable avec des **inconnus**.² C'est le nom d'un trouble **à part entière**, pas le symptôme d'un autre.\n3. **PTSD de l'enfant de 6 ans ou moins**.\n\n> **Complément (DSM-5)** : les deux premiers demandent une enfance marquée par des **soins insuffisants** (négligence, changements répétés de figures de soins).\n\n#### PTSD des 6 ans ou moins : remarque clinique de la professeure\n\n- Le DSM-5 reste **décevant**³ et peu fidèle à la clinique.¹\n- Il manque des symptômes vus chez l'enfant et pas chez l'adulte : l'**agitation**¹ ³ (sur sa chaise à l'école³), l'**énurésie secondaire** et l'**encoprésie**.¹\n- « Rejouer la scène » est **peu vrai** en clinique.¹\n\n**À l'examen**, donnez la réponse des dias : le jeu ou le dessin répétitif **remet l'événement en scène**. Puis nuancez avec la **remarque clinique de la professeure**.\n\n#### Fréquence selon l'événement\n\n- Accident de la route : 25 à 30 %.\n- Naufrage : 51 %.\n- Réfugiés de guerre, demandeurs d'asile : 30 à 67 % (Tareen, 2007).\n- Trouble somatique : 10 à 20 % après des soins intensifs, mais **20 à 50 % chez la mère** ; 30 % après un accident ou de graves brûlures.\n\n> **Hors examen (réponse de la titulaire)** : ces taux. À retenir : une mère peut être **plus traumatisée** que son enfant malade.\n\n#### Évolution\n\n- Il apparaît **dès les premières semaines** ; un début différé est **rare**.\n- Troubles **anxieux ou dépressifs** associés : fréquents (jusqu'à 20 % des enfants accidentés). Le PTSD passe parfois inaperçu, car un **autre trouble** est suspecté à sa place.³\n\n#### Trois facteurs de risque\n\n1. La **survenue récente** de l'événement.\n2. La présence de **traumatismes cumulés**.\n3. La **dimension interpersonnelle** de l'événement (violence, abus…).",
       "notions": [
         "PTR-C06-N10",
         "PTR-C06-N11"
       ],
       "sources": [
         "Enfant dias 29-32",
-        "Notes d'une étudiante, p. 52"
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 106",
+        "³ Notes d'une étudiante, p. 52"
       ]
     },
     {
       "titre": "12. Symptômes chez l'enfant : avant et après 8 ans",
-      "texte": "Ils sont moins étudiés que chez l'adulte, avec peu d'études longitudinales.\n\n#### Après 8 à 10 ans : comme chez l'adulte\n\nIl y a **consensus**. On retrouve les trois grands groupes :\n\n1. Syndrome de **répétition**, avec reviviscences (au moins 1 symptôme).\n2. **Évitement** et inhibition (au moins 3).\n3. **Hyperactivité** neurovégétative (au moins 2).\n\n#### Avant 8 ans, et surtout avant 5 ans : une autre expression\n\nLes données sont **moins consensuelles**.\n\n- **Agressivité** : irritabilité, comportements destructeurs, crises de colère.\n- Comportements **immatures** : anxiété, agrippement (enfants « **collants** »), endormissement difficile.\n- **Incontinence secondaire**, **nocturne et diurne** (nuit et jour).\n- **Cauchemars**.\n- **Jeux ou dessins** qui remettent en scène l'événement, **de façon répétitive**.\n\n« Secondaire » veut dire que l'enfant était **déjà propre** : il **régresse**. Repérer cet **avant / après** est essentiel (notes d'une étudiante).\n\nEn consultation, certains enfants **évitent** au contraire de dessiner ou de jouer l'événement (notes d'une étudiante).",
+      "texte": "Ils sont moins étudiés que chez l'adulte, avec peu d'études longitudinales.\n\n#### Après 8 à 10 ans : comme chez l'adulte\n\nIl y a **consensus**. On retrouve les trois grands groupes :\n\n1. Syndrome de **répétition**, avec reviviscences (au moins 1 symptôme).\n2. **Évitement** et inhibition (au moins 3).\n3. **Hyperactivité** neurovégétative (au moins 2).\n\n#### Avant 8 ans, et surtout avant 5 ans : une autre expression\n\nLes données sont **moins consensuelles**. Avant 5 ans, l'enfant **communique moins** et ne **comprend pas tout** ; le DSM en tient mal compte.¹\n\n- **Agressivité** : irritabilité, comportements destructeurs, crises de colère.\n- Comportements **immatures et agressifs**.\n- **Anxiété majorée** : agrippement (enfants « **collants** »), difficulté à s'endormir.\n- **Incontinence secondaire**, **nocturne et diurne** (nuit et jour).\n- **Cauchemars**.\n- **Jeux ou dessins** qui remettent en scène l'événement, ou des thèmes associés, **de façon répétitive**.\n\n« Secondaire » veut dire que l'enfant était **déjà propre** : il **régresse**. Repérer cet **avant / après** est essentiel.³\n\n#### Trois précautions\n\n1. **Agressivité et irritabilité** : l'événement traumatisant doit être **identifié**. Sinon, on risque de conclure à un trouble oppositionnel (**TOP**) ou à un **trouble du comportement**.¹\n2. **Enfant collant, endormissement difficile, certaines peurs** : cela peut être **normal** à certains âges. On compare avec le **stade de développement**.¹\n3. **Jeu et dessin** (remarque clinique de la professeure) : l'enfant traumatisé va plutôt **ne plus jouer ni dessiner**.¹ ³ S'il rejoue une scène en boucle, il est plus souvent **témoin de violence conjugale** : il cherche à **faire passer un message**.¹\n\n**À l'examen**, donnez la réponse des dias : le jeu ou le dessin répétitif **remet l'événement en scène**. Puis nuancez avec la **remarque clinique de la professeure**.",
       "notions": [
         "PTR-C06-N12",
         "PTR-C06-N13"
       ],
       "sources": [
         "Enfant dias 33-34",
-        "Notes d'une étudiante, p. 53"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 53"
       ]
     },
     {
-      "titre": "13. Diagnostic de PTSD chez l'enfant : les difficultés",
-      "texte": "#### À cause du langage\n\n**Huit critères** du DSM demandent une **description verbale** par le patient. On a donc proposé des critères adaptés à l'âge préscolaire, centrés sur les **comportements observables** : attitudes **régressives**, **nouvelles peurs**. Mais il n'existe **pas de classification validée**.\n\n#### Parce que l'enfant se tait\n\nIl ne rapporte pas spontanément ses symptômes : **évitement**, sentiment de solitude, **répression** (il cache sa souffrance), **culpabilité**, mésestime de soi.\n\n#### Parce que les parents évaluent mal\n\nIls sont **utiles**, mais n'apprécient pas toujours bien la détresse, pour trois raisons :\n\n1. L'enfant la **cache**.\n2. Les parents la **dénient**.\n3. Les parents **souffrent eux-mêmes** de PTSD.",
+      "titre": "13. Diagnostic de PTSD chez l'enfant : un questionnement compliqué",
+      "texte": "#### L'enjeu majeur : le langage\n\n**Huit critères** du DSM demandent une **description verbale** par le patient. On a donc proposé des critères adaptés à l'âge préscolaire, centrés sur les **comportements observables** : attitudes **régressives**, **nouvelles peurs**. Mais il n'existe **pas de classification validée**.\n\n#### L'enfant ne rapporte pas spontanément ses symptômes\n\n- **Évitement** : il évite de **parler** de l'événement.²\n- Sentiment de **solitude**.\n- **Répression** : il **cache** sa souffrance, à cause d'un sentiment de **culpabilité** et d'une mésestime de soi.\n\n**Le piège** : comme il ne parle pas de lui-même, il faut lui poser des questions, et on risque alors de lui **suggérer** les réponses. S'il parle, c'est souvent qu'on l'y a **poussé**.¹\n\n#### Les parents : un rôle crucial, mais une évaluation parfois biaisée²\n\nIls sont **utiles** au diagnostic. Mais leur appréciation de la détresse n'est pas toujours **juste et fine**, pour trois raisons :\n\n1. soit l'enfant **cache** sa détresse ;\n2. soit les parents la **dénient** ;\n3. soit les parents **souffrent eux-mêmes** de PTSD.",
       "notions": [
         "PTR-C06-N14",
         "PTR-C06-N15"
       ],
       "sources": [
-        "Enfant dias 35-36"
+        "Enfant dias 35-36",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 108"
       ]
     },
     {
       "titre": "14. Conséquences développementales et complications",
-      "texte": "#### Conséquences développementales\n\n- Une **guérison spontanée** est possible.\n- 50 % des enfants ne reçoivent pas de soins psychologiques. Sans traitement, 30 à 40 % **continuent à souffrir** (taux hors examen).\n- La **morbidité** est importante.\n- Troubles du **développement** : attachement, compétences sociales, régulation des affects, addictions.\n\n#### Complications : les troubles dissociatifs\n\n- **Hallucinations**.\n- Comportements **inadaptés**, **incohérents**.\n\nIls sont **difficiles à distinguer de symptômes psychotiques**. Or une erreur coûte cher : les médicaments ou l'hospitalisation, utiles dans une vraie psychose, risquent ici d'**aggraver** les troubles. L'hospitalisation :\n\n1. ajoute un **stress** ;\n2. **isole** l'enfant ;\n3. l'éloigne de ses **sources de soutien**.",
+      "texte": "#### Conséquences développementales\n\n- Une **guérison spontanée** est possible.\n- 50 % des enfants ne reçoivent pas de soins psychologiques. Sans traitement, 30 à 40 % **continuent à souffrir** (taux hors examen).\n- La **morbidité** est importante.\n\nLe PTSD peut entraîner des **troubles du développement** :\n\n1. des difficultés d'**attachement** ;\n2. des **compétences sociales** réduites ;\n3. des problèmes de **régulation des affects** ;\n4. des **addictions** et des troubles du comportement, qui **aggravent** la souffrance à long terme.²\n\n#### Complications : les troubles dissociatifs\n\n- **Hallucinations**.\n- **Troubles du comportement**, inadaptés et incohérents.\n\nIls sont **difficiles à distinguer de symptômes psychotiques**. Or une erreur coûte cher : les médicaments ou l'hospitalisation, utiles dans une vraie psychose, risquent ici d'**aggraver** les troubles. L'hospitalisation :\n\n1. ajoute un **stress supplémentaire** ;\n2. **isole** davantage l'enfant ;\n3. l'**éloigne** de ses sources de soutien.",
       "notions": [
         "PTR-C06-N16",
         "PTR-C06-N17"
       ],
       "sources": [
-        "Enfant dias 37-38"
+        "Enfant dias 37-38",
+        "² Synthèse d'Amel, 2025-2026, p. 108"
       ]
     },
     {
       "titre": "15. Traumas chroniques et répétés : un cerveau orienté vers la survie",
-      "texte": "La réaction à des traumas **chroniques et répétés** n'est pas un simple ensemble de réponses conditionnées. C'est une **trajectoire inadaptée du développement** : neurologique, psychologique, sociale et cognitive.\n\nLe **cerveau** en est affecté : des régions **moins développées** (neuroanatomie) et une **autre façon de réagir** (fonctionnement).\n\n#### Deux orientations du cerveau (Ford et Courtois, 2013)\n\n| *Survival brain* | *Learning brain* |\n|---|---|\n| Cerveau orienté vers la **survie** | Cerveau orienté vers l'**exploration** |\n| Vigilance, anticipation, prévention et protection face aux menaces | Ouverture, exploration, découverte de l'environnement |\n\n- L'**activation répétée** de la réponse au stress favorise le *survival brain*, **au détriment** du *learning brain*.\n- Il est très adapté **au danger**, mais ces situations sont rares au quotidien : l'enfant voit des dangers partout.\n- Au cœur : la **peur**, qui mobilise toutes les ressources.\n\nExemple d'anticipation : « pour être sûr que mes parents ne se disputent pas, je vais… » (notes d'une étudiante).\n\nEn consultation, le contact est plus difficile avec cet enfant : il ne veut ni jouer, ni parler (notes d'une étudiante).",
+      "texte": "La réaction à des traumas **chroniques et répétés** n'est pas un simple ensemble de réponses conditionnées. C'est une **trajectoire inadaptée du développement** : neurologique, psychologique, sociale et cognitive.\n\nLe **cerveau** en est affecté : des régions **moins développées** (neuroanatomie) et une **autre façon de réagir** (fonctionnement).\n\n#### Deux orientations du cerveau (Ford et Courtois, 2013)\n\n| *Survival brain* | *Learning brain* |\n|---|---|\n| Cerveau orienté vers la **survie** | Cerveau orienté vers l'**exploration** |\n| Vigilance, anticipation, prévention et protection face aux menaces | Ouverture, exploration, découverte de l'environnement |\n\n- L'**activation répétée** de la réponse au stress favorise le *survival brain*, **au détriment** du *learning brain*.\n- Il est très adapté **au danger**, mais ces situations sont rares au quotidien : l'enfant voit des dangers partout.\n- Au cœur : la **peur**, qui mobilise toutes les ressources.\n\nExemple d'anticipation : « pour être sûr que mes parents ne se disputent pas, je vais… ».³\n\nEn consultation, le contact est plus difficile avec cet enfant : il ne veut ni jouer, ni parler.³",
       "notions": [
         "PTR-C06-N18"
       ],
       "sources": [
         "Enfant dias 41-42",
-        "Notes d'une étudiante, p. 55"
+        "³ Notes d'une étudiante, p. 55"
       ]
     },
     {
       "titre": "16. Trouble traumatique développemental",
-      "texte": "C'est une proposition de diagnostic pour l'enfant et l'adolescent (*Developmental Trauma Disorder*, DTD). C'est l'**équivalent du trauma complexe** (C-PTSD) **chez l'enfant**. Il n'est pas dans le DSM-5.\n\n#### Critère A : deux expositions (Ford et al., 2018)\n\nL'enfant a été exposé, à une période de sa vie, **aux deux types** de traumatisme du développement :\n\n1. **A1, victimisation interpersonnelle** : victime ou témoin d'agression physique ou sexuelle ou d'abus sexuel, ou témoin de violence domestique.\n2. **A2, perturbation de l'attachement** avec la figure principale : séparation prolongée, négligence, ou violence verbale ou émotionnelle de sa part.\n\n#### Ce qu'on observe (van der Kolk, 2005 ; van der Kolk et al., 2009)\n\n- Au départ, des traumas **multiples ou prolongés**.\n- Puis des difficultés de régulation dans trois domaines :\n  1. **physiologique et affectif** ;\n  2. **attention et comportements** ;\n  3. **relations sociales**.\n- Enfin, des problèmes d'**identité** et des **symptômes traumatiques** comme dans le PTSD.",
+      "texte": "C'est une proposition de diagnostic pour l'enfant et l'adolescent (*Developmental Trauma Disorder*, DTD). Il n'est pas dans le DSM-5.\n\n**DTD et trauma complexe** : pour le cours, le DTD est l'**équivalent du trauma complexe** (C-PTSD) **chez l'enfant**. Il peut **évoluer** vers un trauma complexe.¹\n\n#### Critère A : deux expositions (Ford et al., 2018)\n\nL'enfant a été exposé, **à une période donnée de sa vie**, **aux deux types** de traumatisme du développement.\n\n**A1. Victimisation interpersonnelle**\n\n- Victime ou témoin d'une **agression physique ou sexuelle**, ou d'un abus sexuel.\n- Ou témoin de **violence domestique**, ou de la violence d'un **partenaire intime adulte**.\n\n**A2. Perturbation de l'attachement** avec la **figure d'attachement principale**, c'est-à-dire la personne qui s'occupe le plus de l'enfant\n\n- **Séparation prolongée** avec elle.\n- Ou **négligence**, violence **verbale** ou **émotionnelle** de sa part.\n\n#### Ce qu'on observe (van der Kolk, 2005 ; van der Kolk et al., 2009)\n\nAu départ, des traumas **multiples ou prolongés**. Puis des difficultés de **régulation** dans trois domaines :\n\n1. **physiologique et affectif** ;\n2. **attention et comportements** ;\n3. **relations sociales**.\n\nEnfin, des problèmes d'**identité** et des **symptômes traumatiques** comme dans le PTSD.\n\n#### À l'école\n\nCes enfants peuvent arriver dans l'**enseignement spécialisé**, à cause de leurs difficultés¹ : type 3 (troubles du comportement, les anciens « caractériels ») ou type 8 (troubles des apprentissages).",
       "notions": [
         "PTR-C06-N19",
         "PTR-C06-N20"
       ],
       "sources": [
-        "Enfant dias 39-40, 53"
+        "Enfant dias 39-40, 53",
+        "¹ Notes de cours"
       ],
       "refs": [
         "PTR-C06-R01"
       ]
     },
     {
-      "titre": "17. Trauma complexe de l'enfant : sept domaines",
-      "texte": "Cette section vient des notes d'une étudiante ; la synthèse d'Amel (p. 113-114) dit la même chose. Les dias du chapitre ne la détaillent pas.\n\n#### Quatre critères\n\n1. Événements **répétés ou prolongés**.\n2. De nature **interpersonnelle**.\n3. Pendant les années de **développement**.\n4. Effet sur le développement à **moyen et long terme**.\n\n#### Sept domaines touchés\n\n1. **Attachement** : difficultés interpersonnelles. La maltraitance y est un élément déterminant.\n2. **Biologie** : plus de problèmes médicaux, à cause du stress répété.\n3. **Régulation des affects** : émotions mal reconnues, chez soi et chez l'autre ; vocabulaire émotionnel pauvre ; grande sensibilité au stress.\n4. **Dissociation** : amnésie, insécurité dans son propre corps. La personne apprend à « se cacher d'elle-même ».\n5. **Régulation du comportement** : hyperactivation (agitation, colère, opposition) ou hypoactivation (mutisme, retrait, sidération) ; impulsivité ; automutilation, alcool.\n6. **Cognition** : concentration, mémoire, planification.\n7. **Concept de soi** : honte, culpabilité (« si ça m'est arrivé, c'est que je suis mauvais ») ; l'enfant s'attend à être rejeté ou trahi. À l'inverse, il peut se vanter et ne supporter aucune critique.\n\nOn pose souvent à ces personnes un diagnostic de fonctionnement **borderline**.\n\n**Différence avec le PTSD** : comme tout s'est répété depuis l'enfance, il n'y a **pas d'avant / après**.",
+      "titre": "17. Trauma complexe de l'enfant : quatre critères",
+      "texte": "Cette section et la suivante ont été vues **au cours**, mais les dias ne les détaillent pas.¹ ² ³\n\n#### Quatre critères\n\n1. Les événements sont **répétés ou prolongés**.\n2. Ils sont de nature **interpersonnelle**.\n3. Ils ont lieu pendant les années de **développement**.\n4. Ils ont un effet sur le développement à **moyen et long terme**.\n\nCes critères sont **encore discutés** : il n'y a pas de consensus clinique.¹\n\n#### La différence avec le PTSD : le temps\n\n- **PTSD** : il y a un **avant** et un **après**.\n- **Trauma complexe** : tout s'est répété depuis l'enfance, il n'y a **pas d'avant / après** net.¹ ² ³\n\nLe **cerveau** s'est câblé de façon **inadaptée** au cours du développement. Cela continue d'influencer le fonctionnement dans **sept domaines**, même quand le danger est passé.¹ ² ³\n\n#### D'où cela peut venir, où cela peut mener\n\n- Parfois, le trauma est **intergénérationnel** : le parent **transmet son vécu** à l'enfant.¹ ²\n- Plus tard, on pose souvent un diagnostic d'**état limite** (**borderline**).¹ ³\n- La **prise en charge** est décisive : si elle n'est pas adaptée, la personne risque de **stagner** dans ce fonctionnement.¹",
       "notions": [
+        "PTR-C06-N37",
         "PTR-C06-N20"
       ],
       "sources": [
-        "Enfant dia 53",
-        "Notes d'une étudiante, p. 57-59",
-        "Synthèse 2025-2026, p. 113-114"
+        "Vu au cours, absent des dias",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 113-114",
+        "³ Notes d'une étudiante, p. 57-59"
       ]
     },
     {
-      "titre": "18. Influence de l'âge : quatre étapes",
-      "texte": "#### 1. Le bébé : ni langage ni marche\n\nUne **séparation brutale** ou un **chaos sensoriel** équivaut, pour lui, à l'**expérience de mort** chez l'adulte. Il ne comprend pas ce qui arrive, mais il perçoit les émotions, les sons, la façon dont on le tient ; étudier les bébés reste difficile, c'est une interprétation (notes d'une étudiante).\n\n#### 2. Le jeune enfant : langage, pensée préformelle\n\n- La **réaction des parents** compte beaucoup. La **terreur de l'adulte** est pour lui troublante et destructrice.\n- Conflit : le parent **protecteur**, **omnipotent** (tout-puissant) et sage, devient **impuissant** et sans ressource.\n- Un événement **banal** pour l'adulte peut le terrifier.\n- Sa perception est **largement infiltrée d'imaginaire** : l'imaginaire colore ce qu'il perçoit.\n\n#### 3. L'enfant plus âgé : pensée abstraite\n\n- Il la maîtrise **progressivement** et comprend mieux la **mort**.\n- Mais la **pensée magique** reste : avant 7 ans, la mort est **réversible**.\n- Il garde un registre imaginaire face à ce qu'il perçoit de la réalité.\n\n#### 4. L'adolescent\n\n- Ses parents font moins **écran** entre lui et l'événement.\n- Il reste **attentif à leurs réactions**.\n- L'imaginaire peut encore être présent.",
+      "titre": "18. Trauma complexe de l'enfant : sept domaines",
+      "texte": "#### 1. Attachement\n\n- **Difficultés interpersonnelles**.² ³\n- L'attachement est souvent **insécure**, et le reste à l'**âge adulte**.¹\n- La **maltraitance** est l'élément **déterminant**, bien plus que les autres facteurs de risque : faible niveau socio-économique, mère adolescente ou célibataire, abus de substances, minorité…¹ ² ³\n\n> **Complément (Cyr et al., 2010)** : ce sont les données du graphique montré au cours. Les enfants maltraités ont bien plus d'attachements **insécures** et **désorganisés** que les autres enfants à risque.\n\n#### 2. Biologie\n\n- Plus d'**affections médicales** : digestion, migraine, diabète, peau¹, cœur.²\n- Le corps ne peut pas fonctionner sans arrêt avec beaucoup de **cortisol** et d'**adrénaline**.²\n\n#### 3. Régulation des affects\n\n- Difficulté à **reconnaître ses émotions** (**alexithymie**¹) et celles **des autres**.¹ ² ³\n- **Vocabulaire émotionnel** pauvre² ³, d'où l'usage d'une **roue** ou de **cartes** des émotions.¹\n- Difficulté à **réguler** ses émotions.² ³\n- **Sensibilité** plus haute au stress : il monte très vite.¹ ² ³\n\n#### 4. Dissociation\n\n- **Amnésie**.² ³\n- **Insécurité** dans son propre corps.¹ ² ³\n- La personne **se détache** de ses émotions et de son corps¹ : elle apprend à « se cacher d'elle-même » (van der Kolk, 2014).¹ ² ³\n\n#### 5. Régulation du comportement\n\n- **Hyperactivation** : agitation, colère explosive, opposition, besoin de contrôle.² ³\n- **Hypoactivation** : mutisme, retrait, sidération² ³ ; l'enfant semble **absent** dans un groupe.¹\n- **Déficits exécutifs** : **impulsivité**, difficulté à attendre, à changer d'activité, à planifier.² ³ L'impulsivité est aussi très présente dans l'état limite et le TDAH.¹\n- **Coping négatif** : alcool, **automutilation**² ³, vue comme une tentative de **reprendre le contrôle** de son corps.¹\n\n#### 6. Cognition\n\n- Des zones du cerveau sont **sur- ou sous-développées**.¹ ³\n- **Hippocampe** (mémoire) : encodage et récupération moins efficaces, donc du mal à **étudier**.¹ ² ³\n- **Cortex préfrontal** (fonctions exécutives) : attention, inhibition, planification et flexibilité réduites.² ³\n- **Réseaux attentionnels** : ils cherchent la **menace** au détriment de l'**apprentissage**.¹ ² ³ C'est le *survival brain* contre le *learning brain* (section 15).\n- **En classe** : l'enfant **décroche** facilement, oublie les consignes, a un cartable désorganisé et ne tient pas dans un espace de travail calme.¹ ² ³\n- Les effets se voient à l'école, puis au **travail**.¹\n\n#### 7. Concept de soi\n\n- **Honte** et **culpabilité** intériorisées : « si ça m'est arrivé, c'est que je suis mauvais ».² ³\n- **Autoévaluation biaisée** : après des rabaissements et des échecs répétés, l'enfant est très attentif à l'échec, « c'est moi qui suis nul ».¹\n- Il **s'attend à être rejeté**, trahi ou jugé, et **s'exclut** lui-même.¹ ³\n- À l'inverse, une vision **faussement positive** : se vanter, rabaisser les autres, ne supporter aucune critique.¹ ² ³\n- **Coping problématique**¹ ² ³, par exemple le harcèlement.¹\n\n**L'école est souvent la plus touchée**, alors que c'est un pilier de la construction de l'enfant : enseignement spécialisé, secondaire non terminé, CESS passé au jury central.¹",
+      "notions": [
+        "PTR-C06-N37",
+        "PTR-C06-N20",
+        "PTR-C06-N03"
+      ],
+      "sources": [
+        "Vu au cours, absent des dias",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 113-114",
+        "³ Notes d'une étudiante, p. 57-59"
+      ],
+      "refs": [
+        "PTR-C06-R08",
+        "PTR-C06-R09"
+      ]
+    },
+    {
+      "titre": "19. Influence de l'âge : quatre étapes",
+      "texte": "#### 1. Le bébé : ni langage ni marche\n\nUne **séparation brutale** ou un **chaos sensoriel** équivaut, pour lui, à l'**expérience de mort** chez l'adulte. Il ne comprend pas ce qui arrive, mais il perçoit les émotions, les sons, la façon dont on le tient ; étudier les bébés reste difficile, c'est une interprétation.³\n\n#### 2. Le jeune enfant : langage, pensée préformelle\n\n- Le cours ne donne **pas d'âge précis**. Les **moins de 4 ans** sont traités à part (section suivante).\n- La **réaction des parents** compte beaucoup. La **terreur de l'adulte** est pour lui troublante et destructrice.\n- Conflit : le parent **protecteur**, **omnipotent** (tout-puissant) et sage, devient **impuissant** et sans ressource.\n- Un événement **banal** pour l'adulte peut le terrifier.\n- Sa perception est **largement infiltrée d'imaginaire** : l'imaginaire colore ce qu'il perçoit.\n\n#### 3. L'enfant plus âgé : pensée abstraite\n\n- Il la maîtrise **progressivement** et comprend mieux la **mort**.\n- Mais la **pensée magique** reste : avant 7 ans, la mort est **réversible**.\n- Il garde un registre imaginaire face à ce qu'il perçoit de la réalité.\n\n#### 4. L'adolescent\n\n- Ses parents font moins **écran** entre lui et l'événement.\n- Il reste **attentif à leurs réactions**.\n- L'imaginaire peut encore être présent.",
       "notions": [
         "PTR-C06-N21"
       ],
       "sources": [
         "Enfant dias 43-44, 47-48",
-        "Notes d'une étudiante, p. 55-56"
+        "³ Notes d'une étudiante, p. 55-56"
       ]
     },
     {
-      "titre": "19. Avant 4 ans, et critères du DSM-5 pour les petits",
+      "titre": "20. Avant 4 ans, et critères du DSM-5 pour les petits",
       "texte": "#### Avant 4 ans\n\nL'événement peut être traumatique **sans peur intense**.\n\n**Reviviscences** :\n\n- **Jeux post-traumatiques** : moins élaborés et moins imaginatifs que d'habitude, **monotones**, **répétitifs**, ils mettent en scène le trauma.\n- **Cauchemars**.\n\n**Inhibition** :\n\n- Capacité à **jouer** réduite.\n- Isolement social, affects réduits.\n- **Régression** développementale.\n\n#### Critères du DSM-5 pour les plus jeunes\n\n1. **Exposition** directe, ou témoin de ce qui arrive à autrui, surtout à l'**entourage proche**.\n2. **Reviviscences**, intrusions : pas forcément effrayantes, ni clairement liées à l'événement ; parfois dans le **jeu**.\n3. **Évitement**.\n4. **Altérations négatives des cognitions** : culpabilité, peurs, honte, confusion, tristesse ; repli, moins d'intérêt pour les activités.\n5. **Hyperactivation neurovégétative** : irritabilité, hypervigilance, concentration et sommeil troublés.\n\nPour l'âge, le cours écrit tantôt « **6 ans ou moins** », tantôt « moins de 6 ans ». C'est la première formule qui correspond au DSM-5.",
       "notions": [
         "PTR-C06-N22",
@@ -227,24 +264,27 @@
       ]
     },
     {
-      "titre": "20. PTSD ou TDAH ? Le diagnostic différentiel",
-      "texte": "#### Pourquoi on les confond\n\n- Chez l'enfant, le PTSD s'exprime **autrement** que chez l'adulte : régression, énurésie, troubles de l'alimentation.\n- Chez le **garçon**, un comportement **agressif et turbulent** ressemble au TDAH (*ADHD* en anglais) ou au trouble du comportement. Les symptômes ont beaucoup de points communs, d'où des **erreurs** de diagnostic **et de traitement**. À l'intersection des deux troubles, l'enfant est bien plus souvent étiqueté TDAH (notes d'une étudiante).\n\n#### Ce qui fait penser au PTSD\n\n**D'abord la temporalité** : une **rupture** dans le développement habituel. Il y a un **avant** et un **après**, avec des troubles **inexistants auparavant**.\n\nPuis des signes plus spécifiques :\n\n- **évitement** ;\n- comportements qui **apparaissent ou disparaissent** ;\n- **répétition** par le jeu ou le dessin ;\n- isolement social ;\n- **régression** ;\n- **énurésie secondaire** (nuit, jour), voire encoprésie ;\n- troubles **alimentaires** ;\n- **amnésie** partielle.\n\n#### Des diagnostics qui s'accumulent\n\nLa majorité des enfants maltraités reçoivent **2, 3 ou 4 diagnostics**, voire plus, parfois en même temps : trouble oppositionnel, dépression, TDAH, phobies, trouble réactionnel de l'attachement, anxiété de séparation (D'Andrea et al., 2012 ; van der Kolk, 2009). Cela **complique** l'évaluation et l'intervention.\n\nDans une étude d'enfants agressés, l'ordre des diagnostics était : anxiété de séparation, trouble oppositionnel, trouble phobique, **PTSD**, TDAH (Ackerman et al., 1998). Le PTSD n'arrive qu'en **quatrième** position.\n\n> **Écart avec la source (Ackerman et al., 1998)** : le cours parle de 364 enfants agressés sexuellement. Le résumé de l'article compte 204 enfants, victimes d'abus sexuels, physiques ou des deux. Le nombre 364 vient de van der Kolk et al. (2005), qui citent cette étude.",
+      "titre": "21. PTSD ou TDAH ? Le diagnostic différentiel",
+      "texte": "#### Pourquoi on les confond\n\n![Trauma et TDAH : ce qui est propre à chacun, ce qui est commun (redessiné)](images/PTR-C06-F04.svg)\n\n- Chez l'enfant, le PTSD s'exprime **autrement** que chez l'adulte : régression, énurésie, troubles de l'alimentation.\n- Chez le **garçon**, un comportement **agressif et turbulent** ressemble au TDAH (*ADHD* en anglais) ou au trouble du comportement. Les symptômes ont beaucoup de points communs, d'où des **erreurs** de diagnostic **et de traitement**. À l'**intersection** des deux, l'enfant est bien plus souvent étiqueté TDAH.³\n\n> **Source du schéma** : il a été montré au cours.² C'est la traduction, par Grisé-Bolduc et Collin-Vézina (2020), d'un graphique du **NCTSN (2016)**, le réseau américain sur le stress traumatique de l'enfant.\n\n#### Ce qui fait penser au PTSD\n\n**D'abord la temporalité** : une **rupture** dans le développement habituel. Il y a un **avant** et un **après**, avec des troubles **inexistants auparavant**.\n\n**Ne confondez pas** : cet avant / après vaut pour le **PTSD**. Dans le **trauma complexe**, tout s'est répété depuis l'enfance : il n'y a **pas d'avant / après** net¹ ² ³ (section 17).\n\nPuis des signes plus spécifiques :\n\n- **évitement** ;\n- comportements qui **apparaissent ou disparaissent** ;\n- **répétition** par le jeu ou le dessin ;\n- isolement social ;\n- **régression** ;\n- **énurésie secondaire** (nuit, jour), voire encoprésie ;\n- troubles **alimentaires** ;\n- **amnésie** partielle.\n\n#### Des diagnostics qui s'accumulent\n\nLa majorité des enfants maltraités reçoivent **2, 3 ou 4 diagnostics**, voire plus, parfois en même temps : trouble oppositionnel, dépression, TDAH, phobies, trouble réactionnel de l'attachement, anxiété de séparation (D'Andrea et al., 2012 ; van der Kolk, 2009). Cela **complique** l'évaluation et l'intervention.\n\nDans une étude d'enfants agressés, l'ordre des diagnostics était : anxiété de séparation, trouble oppositionnel, trouble phobique, **PTSD**, TDAH (Ackerman et al., 1998). Le PTSD n'arrive qu'en **quatrième** position.\n\n> **Écart avec la source (Ackerman et al., 1998)** : le cours parle de 364 enfants agressés sexuellement. Le résumé de l'article compte 204 enfants, victimes d'abus sexuels, physiques ou des deux. Le nombre 364 vient de van der Kolk et al. (2005), qui citent cette étude.",
       "notions": [
-        "PTR-C06-N24",
-        "PTR-C06-N25"
+        "PTR-C06-N24"
       ],
       "sources": [
         "Enfant dias 49-52",
-        "Notes d'une étudiante, p. 56-57"
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 112 et 114",
+        "³ Notes d'une étudiante, p. 56-57 et 59"
       ],
       "refs": [
         "PTR-C06-R02",
-        "PTR-C06-R03"
+        "PTR-C06-R03",
+        "PTR-C06-R10",
+        "PTR-C06-R11"
       ]
     },
     {
-      "titre": "21. Enfant et adulte : comparer",
-      "texte": "| Ce qui est commun | Ce qui change chez l'enfant |\n|---|---|\n| Les trois groupes : répétition, évitement, hyperactivation | Ils s'expriment dans le **comportement**, pas en mots |\n| Reviviscences, cauchemars | Par le **jeu** et le **dessin**, répétitifs |\n| Évitement, repli | **Régression** : énurésie, agrippement |\n| Irritabilité | **Agressivité**, prise pour un TDAH |\n| Troubles anxieux et dépressifs associés | La réaction des **parents** pèse beaucoup |\n\n- **Après 8 à 10 ans**, les réactions deviennent semblables à celles de l'adulte.\n- Avant 4 ans, l'événement peut traumatiser **sans peur intense**.\n\nCe tableau réunit plusieurs passages du cours, qui ne fait pas lui-même cette comparaison.",
+      "titre": "22. Enfant et adulte : comparer",
+      "texte": "| Ce qui est commun | Ce qui change chez l'enfant |\n|---|---|\n| Les trois groupes : répétition, évitement, hyperactivation | Ils s'expriment dans le **comportement**, pas en mots |\n| Reviviscences, cauchemars | Par le **jeu** et le **dessin**, répétitifs |\n| Évitement, repli | **Régression** : énurésie, agrippement |\n| Irritabilité | **Agressivité**, prise pour un TDAH |\n| Troubles anxieux et dépressifs associés | La réaction des **parents** pèse beaucoup |\n\n- **Après 8 à 10 ans**, les réactions deviennent semblables à celles de l'adulte.\n- **Avant 4 ans**, l'événement peut traumatiser **sans peur intense**.\n\nCe tableau réunit plusieurs passages du cours, qui ne fait pas lui-même cette comparaison.",
       "notions": [
         "PTR-C06-N13",
         "PTR-C06-N25"
@@ -254,57 +294,64 @@
       ]
     },
     {
-      "titre": "22. Place des parents",
-      "texte": "#### Pendant l'événement : une double protection\n\n1. Protéger l'enfant **dans la réalité**.\n2. Renforcer sa **croyance** en ses parents et en leur rôle protecteur.\n\nSi le parent réagit par la **détresse**, son propre traumatisme peut devenir un **agent de trauma** pour l'enfant.\n\n#### Ensuite : un soutien déterminant\n\n- Le **soutien parental** est un facteur **déterminant** de l'amélioration.\n- La présence et l'implication des parents **améliorent l'efficacité** des soins : il faut leur faire une place.\n\n#### Un silence des deux côtés\n\n- L'enfant est très sensible à leurs **réactions** et à leur façon d'**en parler**. Elles influencent les siennes.\n- Il se tait souvent **pour ne pas les inquiéter**.\n- Les parents **sous-estiment** sa souffrance.\n\n#### Le parent peut être touché aussi\n\n- Risque de **PTSD vicariant** chez le parent, ce qui réduit son **aptitude à soutenir** l'enfant.\n- Il peut avoir besoin d'un suivi **individuel**.\n- Dans l'**anamnèse**, évaluer la **réaction** et l'**état psychologique** des parents.",
+      "titre": "23. Place des parents",
+      "texte": "Il s'agit ici du parent qui **n'est pas l'agresseur**.¹\n\n#### Pendant l'événement : une double protection\n\n1. Protéger l'enfant **dans la réalité**.\n2. Renforcer sa **croyance** en ses parents et en leur **rôle protecteur** : l'enfant doit croire que son parent le protège.\n\nSi le parent réagit par la **détresse**, il ne peut plus être protecteur.¹ Son propre traumatisme peut alors **traumatiser l'enfant** à son tour : le cours parle d'« **agent de trauma** ».\n\n#### Ensuite : un soutien déterminant\n\n- Le **soutien parental** est un facteur **déterminant** de l'amélioration.\n- La présence et l'implication des parents **améliorent l'efficacité** des soins : il faut leur faire une place.\n- Mais en **débriefing**, on ne mélange **pas** l'enfant et son parent.¹\n\n#### La réaction du parent influence l'enfant\n\n- L'enfant est très sensible aux **réactions** de ses parents et à leur façon d'**en parler**. Elles influencent la manière dont il va **vivre le trauma**² et réagir.\n\n#### Une souffrance qui passe inaperçue\n\n- L'enfant se tait souvent **pour ne pas inquiéter** ses parents.\n- Les parents **sous-estiment** la sévérité de sa souffrance.\n\n#### Le parent peut être touché aussi\n\n- Risque de **PTSD vicariant** (ou secondaire²) chez le parent, ce qui réduit son **aptitude à soutenir** l'enfant.\n- Dans l'**anamnèse**, on évalue la **réaction** et l'**état psychologique** des parents.\n- Si besoin, on **réoriente** le parent vers un suivi **individuel**, pour le soutenir émotionnellement et psychologiquement.¹ ² ³\n- Parfois, c'est le parent qui a **plus besoin** d'une thérapie que l'enfant.¹",
       "notions": [
         "PTR-C06-N26",
         "PTR-C06-N27"
       ],
       "sources": [
-        "Enfant dias 54-57"
+        "Enfant dias 54-57",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 114-115",
+        "³ Notes d'une étudiante, p. 59"
       ]
     },
     {
-      "titre": "23. Théorie systémique : quatre formes de contamination (Figley, 1995)",
-      "texte": "C'est la **théorie systémique du traumatisme**. Quatre formes :\n\n![Quatre formes de contamination, schéma ajouté](images/PTR-C06-F02.svg)\n\n1. **Simultané** : tous les membres sont atteints **en même temps**.\n2. **Vicariant** : **un seul** membre est atteint directement. Les autres le sont par le **récit** (notes d'une étudiante).\n3. **Intrafamilial** : un ou plusieurs membres **provoquent** le traumatisme chez d'autres. Exemple : des parents renversent leur enfant en voiture (notes d'une étudiante).\n4. **Chiasmal ou secondaire** : le traumatisme **se propage** après n'avoir atteint qu'un seul membre. Les autres peuvent avoir été **témoins** (notes d'une étudiante).\n\n**Attention** : les formes 2 et 4 se ressemblent. Dans la vicariante, le cours insiste sur **qui est atteint** ; dans la chiasmale, sur la **propagation**. Il ne les sépare pas davantage.\n\nIci, « secondaire » et « vicariant » ne suivent pas le tableau de Serniclaes (chapitre Trauma vicariant).",
+      "titre": "24. Théorie systémique : quatre formes de contamination (Figley, 1995)",
+      "texte": "C'est la **théorie systémique du traumatisme**. Quatre formes :\n\n![Quatre formes de contamination, schéma ajouté](images/PTR-C06-F02.svg)\n\n1. **Simultané** : tous les membres sont atteints **en même temps**.\n2. **Vicariant** : **un seul** membre est atteint directement. Le **récit** traumatise le reste de la famille.¹ ³\n3. **Intrafamilial** : un ou plusieurs membres **provoquent** le traumatisme chez **un ou plusieurs autres membres**. Ce n'est pas toujours voulu : un **accident domestique**¹, un parent qui renverse son enfant en voiture.³\n4. **Chiasmal ou secondaire** : le traumatisme **se propage** après n'avoir atteint qu'un seul membre. Les autres peuvent avoir été **témoins**.³\n\n**Dans l'intrafamilial, la culpabilité est très forte**¹ ³ : le parent **se sent responsable**, et l'autre parent lui fait des **reproches**, surtout s'ils sont **séparés**.¹\n\n**Attention** : les formes 2 et 4 se ressemblent beaucoup.¹ ³ Dans la vicariante, le cours insiste sur **qui est atteint** ; dans la chiasmale, sur la **propagation**. Il ne les sépare pas davantage.\n\nIci, « secondaire » et « vicariant » ne suivent pas le tableau de Serniclaes (chapitre Trauma vicariant).",
       "notions": [
         "PTR-C06-N28"
       ],
       "sources": [
         "Enfant dia 58",
-        "Notes d'une étudiante, p. 59"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 59"
       ]
     },
     {
-      "titre": "24. Biais du professionnalisme : la maltraitance se transmet-elle ?",
-      "texte": "#### Le biais du professionnalisme (Cyrulnik, 1999)\n\n- **On regarde en arrière**, vers les parents d'enfants maltraités : la plupart ont été maltraités. On croit donc que la maltraitance **se transmet** de génération en génération.\n- Mais les chercheurs ne repèrent ainsi que **ceux qui répètent**. La transmission paraît **plus importante qu'elle ne l'est**.\n- **On regarde en avant**, en suivant des enfants maltraités : une fois adultes, seule une **faible proportion** maltraite.\n\n#### Deux études, deux conclusions\n\n| Regard en arrière (Anaut, 1997) | Regard en avant (Duyme) |\n|---|---|\n| 56 enfants placés en famille d'accueil | 563 personnes placées dans l'enfance |\n| La moitié des mères avaient été placées | 5 à 6 % reproduisent le placement |\n| « La maltraitance est un héritage relationnel » | Risque plus élevé, mais **faible proportion** |\n\nL'étude de Duyme est publiée par Assailly, Corbillon et Duyme (1989).\n\n**Ce qu'il faut en retenir** : il faut des études **longitudinales**, même si elles sont plus lourdes et plus coûteuses.",
+      "titre": "25. Biais du professionnalisme : la maltraitance se transmet-elle ?",
+      "texte": "#### Le biais du professionnalisme (Cyrulnik, 1999)\n\n- **On regarde en arrière**, vers les parents d'enfants maltraités : la plupart ont été maltraités. On croit donc que la maltraitance **se transmet** de génération en génération.\n- Mais les chercheurs ne repèrent ainsi que **ceux qui répètent**. La transmission paraît **plus importante qu'elle ne l'est**.\n- **On regarde en avant**, en suivant des enfants maltraités : une fois adultes, seule une **faible proportion** maltraite.\n\n#### Deux études, deux conclusions\n\n| Regard en arrière (Anaut, 1997) | Regard en avant (Duyme) |\n|---|---|\n| 56 enfants placés en famille d'accueil | 563 personnes placées dans l'enfance |\n| La moitié des mères avaient été placées | 5 à 6 % reproduisent le placement |\n| « La maltraitance est un héritage relationnel » | Risque plus élevé, mais **faible proportion** |\n\nL'étude de Duyme est publiée par Assailly, Corbillon et Duyme (1989).\n\n- **Le problème de la première étude** : elle part des **enfants placés**, et non des **mères**.¹ ³ On ne voit pas toutes les mères placées dont les enfants ne le sont pas.\n- **La conclusion de la seconde** : la répétition existe, mais on la **surestime**.³\n\n**Ce qu'il faut en retenir** : il faut des études **longitudinales**, même si elles sont plus lourdes et plus coûteuses.",
       "notions": [
         "PTR-C06-N29"
       ],
       "sources": [
-        "Enfant dias 59-62"
+        "Enfant dias 59-62",
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 59-60"
       ],
       "refs": [
         "PTR-C06-R04"
       ]
     },
     {
-      "titre": "25. L'étude ACE (Felitti et al., 1998)",
-      "texte": "**ACE** : *Adverse Childhood Experiences*, les **expériences défavorables de l'enfance**.\n\n- Étude **épidémiologique** de dix ans, sur **17 000 personnes** : la plus grande sur le sujet.\n- Elle examine les **effets** de ces expériences **tout au long de la vie**.\n- Pour Felitti (2003), les ACE sont le **déterminant de la santé le plus puissant**.\n\n#### Dix catégories, trois groupes\n\n**Maltraitance** : 1. violence physique ; 2. abus sexuels ; 3. violence psychologique.\n\n**Négligence** : 4. affective ; 5. physique.\n\n**Dysfonctionnement dans le ménage** : 6. toxicomanie ou alcoolisme ; 7. violence domestique contre la mère ; 8. maladie mentale, dépression ou risque suicidaire ; 9. conflits parentaux (divorce, séparation, abandon) ; 10. incarcération d'un membre.\n\n**Score ACE** : le **nombre de catégories** auxquelles une personne a été exposée **avant 18 ans**. On compte les **catégories**, pas les événements : dix gifles comptent pour une seule catégorie.\n\n#### Une relation dose-réponse\n\n![Score ACE et problèmes de santé, redessiné](images/PTR-C06-F01.svg)\n\nLa **dose** est le nombre de catégories, la **réponse** l'apparition d'un problème de santé. Sur le graphique, la part de personnes touchées passe de 5 % (score 0) à 15, 25, 35, 45, puis 55 % (score de 5 ou plus).\n\n#### Plus le score est élevé, plus on risque…\n\n- des problèmes **émotionnels** graves et persistants ;\n- des **comportements à risque** pour la santé ;\n- de graves problèmes **sociaux** ;\n- des **maladies** et incapacités à l'âge adulte ;\n- plus de **dépenses** de soins ;\n- une **espérance de vie** plus basse.\n\nChiffres donnés au cours (notes d'une étudiante, **hors examen**) : à partir de quatre catégories, le risque d'alcoolisme est multiplié par 7, celui de tentative de suicide par 12 ; au-delà de six, la vie est raccourcie d'environ 20 ans.\n\n> **Écart avec la source (Felitti et al., 1998)** : le cours parle de « relation **causale** linéaire ». L'article décrit une relation **graduée**, une association. Il portait alors sur sept catégories et environ 9 500 personnes ; les dix catégories et les 17 000 personnes viennent de la suite de l'étude.",
+      "titre": "26. L'étude ACE (Felitti et al., 1998)",
+      "texte": "**ACE** : *Adverse Childhood Experiences*, les **expériences défavorables** (ou aversives¹) **de l'enfance**.\n\n- Étude **épidémiologique** de dix ans, sur **17 000 personnes** : la plus grande sur le sujet.\n- Elle examine les **effets** de ces expériences **tout au long de la vie**.\n- Pour Felitti (2003), les ACE sont le **déterminant de la santé le plus puissant**.\n\n#### Dix catégories, trois groupes\n\n**Maltraitance : 3 catégories**\n\n1. Violence **physique**\n2. Abus **sexuels**\n3. Violence **psychologique**\n\n**Négligence : 2 catégories**\n\n1. Négligence **affective**\n2. Négligence **physique**\n\n**Dysfonctionnement dans le ménage : 5 catégories**\n\n1. Membre **toxicomane** ou **alcoolique**\n2. **Violence domestique** contre la mère\n3. **Maladie mentale**, dépression ou risque suicidaire\n4. **Conflits parentaux** : divorce, séparation, abandon\n5. **Incarcération** d'un membre\n\n**Score ACE** : le **nombre de catégories** auxquelles une personne a été exposée **avant 18 ans**. On compte les **catégories**, pas les événements : dix gifles comptent pour une seule catégorie.\n\n#### Une relation dose-réponse\n\n![Score ACE et problèmes de santé, redessiné](images/PTR-C06-F01.svg)\n\nC'est comme pour un médicament : plus la dose est forte, plus l'effet est grand.\n\n- La **dose** : combien de **catégories** différentes l'enfant a vécues.\n- La **réponse** : l'apparition d'un **problème de santé**.\n\nSur le graphique, la part de personnes qui ont un problème de santé passe de 5 % (score 0) à 15, 25, 35, 45, puis 55 % (score de 5 ou plus). Ces taux sont hors examen.\n\n#### Plus le score est élevé, plus on risque…\n\n- des problèmes **émotionnels** graves et persistants ;\n- des **comportements à risque** pour la santé ;\n- de graves problèmes **sociaux** ;\n- des **maladies** et incapacités à l'âge adulte ;\n- plus de **dépenses** de soins ;\n- une **espérance de vie** plus basse.\n\n**Ce qu'il faut en retenir** : les expériences défavorables de l'enfance **se cumulent**. Plus un enfant en vit de **différentes**, plus sa santé, physique et mentale, est menacée à l'âge adulte.\n\nChiffres donnés au cours³ (**hors examen**) : à partir de quatre catégories, le risque d'alcoolisme est multiplié par 7, celui de tentative de suicide par 12 ; au-delà de six, la vie est raccourcie d'environ 20 ans.\n\n> **Écart avec la source (Felitti et al., 1998)** : le cours parle de « relation **causale** linéaire ». L'article décrit une relation **graduée**, une association. Il portait alors sur sept catégories et environ 9 500 personnes ; les dix catégories et les 17 000 personnes viennent de la suite de l'étude.",
       "notions": [
         "PTR-C06-N30",
         "PTR-C06-N31"
       ],
       "sources": [
         "Enfant dias 63-67",
-        "Notes d'une étudiante, p. 60-61"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 60-61"
       ],
       "refs": [
         "PTR-C06-R05"
       ]
     },
     {
-      "titre": "26. Résilience du jeune enfant : trois groupes de facteurs",
+      "titre": "27. Résilience du jeune enfant : trois groupes de facteurs",
       "texte": "Avant 6 ans, l'expérience et les réactions diffèrent de celles des plus grands. Qu'en est-il de sa **résilience** (Reuther et Osofsky, 2013) ?\n\n#### Facteurs situationnels\n\nUn **environnement sécuritaire** et le **retour aux routines** aident l'enfant à replacer l'événement dans un contexte plus large, où **le monde est sûr**.\n\n#### Facteurs individuels\n\n- Des symptômes d'**anxiété** présents **avant** le trauma augmentent le risque de PTSD.\n- Les **forces individuelles** protègent.\n\n> **Écart avec la source (Reuther et Osofsky, 2013)** : l'article rapporte ce lien avec l'anxiété chez des enfants **plus âgés**. Chez les plus jeunes, il reste à étudier.\n\n#### Facteurs sociaux\n\n- Les **mères** d'enfants résilients ont moins de symptômes de PTSD, de dépression et d'anxiété.\n- Elles estiment avoir un bon **soutien social** et sont plus **sensibles** envers leur enfant.\n- Les enfants résilients **cherchent activement** le soutien de leur mère et **évitent moins**.\n\n**Ce qu'il faut en retenir** : un enfant résilient a souvent des **parents résilients**, disponibles **physiquement et émotionnellement**, qui réagissent avec sensibilité à sa détresse (Feldman et Vengrober).",
       "notions": [
         "PTR-C06-N32"
@@ -317,40 +364,43 @@
       ]
     },
     {
-      "titre": "27. Résilience du jeune enfant : implications et prise en charge",
-      "texte": "#### Quatre conseils\n\n1. Les parents **prennent soin d'eux-mêmes**.\n2. Ils offrent une **disponibilité** physique et affective et se montrent **sensibles** aux émotions de l'enfant.\n3. Ils rétablissent une **routine** dès que possible, un « **retour à la normale** ».\n4. L'enfant **reste avec son parent** ou son tuteur, ou le retrouve dès que c'est **sûr**.\n\n**Attention** : après certains traumatismes, l'ancienne normalité est impossible. Il faut alors **redéfinir la normalité**. Exemples : des séquelles physiques, une inondation (notes d'une étudiante).\n\n#### La psychothérapie parent-enfant (PPE)\n\n- Fondée sur les **théories de l'attachement**, elle est **efficace** pour le rétablissement.\n- Il faut intervenir auprès de **chaque personne** touchée, et aussi auprès de la **dyade** parent-enfant.",
+      "titre": "28. Résilience du jeune enfant : implications et prise en charge",
+      "texte": "#### Quatre conseils\n\n1. Les parents **prennent soin d'eux-mêmes**.\n2. Ils offrent une **disponibilité** physique et affective et se montrent **sensibles** aux émotions de l'enfant.\n3. Ils rétablissent une **routine** dès que possible, un « **retour à la normale** », quand tout est **sécurisé**.¹ Il n'a pas besoin d'être identique : si l'école est inondée, retrouver son **groupe classe** dans un autre bâtiment aide déjà.¹\n4. L'enfant **reste avec son parent** ou son tuteur, ou le retrouve dès que c'est **sûr**.\n\n**Attention** : après certains **événements traumatisants**, l'ancienne normalité est impossible. Il faut alors **redéfinir la normalité**. Exemples : des séquelles physiques, une inondation.³\n\n#### La psychothérapie parent-enfant (PPE)\n\n- Fondée sur les **théories de l'attachement**, elle est **efficace** pour favoriser le **rétablissement** des enfants exposés à un traumatisme.\n- Il faut intervenir auprès de **chaque personne** touchée, et aussi auprès de la **dyade** parent-enfant.\n\n#### Changer d'angle de lecture¹ ²\n\nDevant un enfant agité, peu concentré ou turbulent, on change de question :\n\n- **Non pas** : « Qu'est-ce qui ne va pas chez cet enfant ? »\n- **Mais** : « Qu'est-ce qui **ne s'est pas bien passé** pour lui ? »",
       "notions": [
         "PTR-C06-N33"
       ],
       "sources": [
         "Enfant dias 73-75",
-        "Notes d'une étudiante, p. 62"
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 118",
+        "³ Notes d'une étudiante, p. 62"
       ],
       "refs": [
         "PTR-C06-R06"
       ]
     },
     {
-      "titre": "28. Abus sexuel dans l'enfance et résilience",
-      "texte": "De **20 à 44 %** des victimes ne présentent pas d'effets délétères (taux hors examen). Qu'est-ce qui les caractérise (Dufour, Nadeau et Bertrand, 2000) ?\n\n#### Ce qui aide\n\n- **Chercher du soutien**, **révéler** l'abus, lui **donner un sens** : des stratégies cognitives efficaces.\n- Mettre l'accent sur les **aspects positifs** et faire une **attribution externe** : moins de détresse psychologique.\n- Le **soutien social**, en général et **juste après la révélation** : il est **déterminant**.\n\n#### Ce qui aggrave\n\nL'**évitement** est très utilisé, mais **non adaptatif** : c'est un **catalyseur** des symptômes.\n\nDes adultes consultent ainsi pour un abus subi dans l'enfance dont ils n'ont **jamais parlé** (notes d'une étudiante).\n\n**Limite** : les études ont de nombreux problèmes de méthode, liés à la **définition** de la résilience.\n\n**Même idée dans le chapitre Modèles explicatifs** : après une **agression sexuelle**, c'est l'attribution **interne** (« c'est ma faute ») qui augmente le risque de PTSD et de dépression.",
+      "titre": "29. Abus sexuel dans l'enfance et résilience",
+      "texte": "De **20 à 44 %** des victimes ne présentent pas d'effets délétères (taux hors examen). Qu'est-ce qui les caractérise (Dufour, Nadeau et Bertrand, 2000) ?\n\n#### Ce qui aide\n\n- **Chercher du soutien**, **révéler** l'abus, lui **donner un sens** : des stratégies cognitives efficaces.\n- Mettre l'accent sur les **aspects positifs** et faire une **attribution externe** : moins de détresse psychologique.\n- Le **soutien social**, en général et **juste après la révélation** : il est **déterminant**.\n\n#### Ce qui aggrave\n\nL'**évitement** est très utilisé, mais **non adaptatif** : c'est un **catalyseur** des symptômes.\n\nDes adultes consultent ainsi pour un abus subi dans l'enfance dont ils n'ont **jamais parlé**.³\n\n**Limite** : les études ont de nombreux problèmes de méthode, liés à la **définition** de la résilience.\n\n**Même idée dans le chapitre Modèles explicatifs** : après une **agression sexuelle**, c'est l'attribution **interne** (« c'est ma faute ») qui augmente le risque de PTSD et de dépression.",
       "notions": [
         "PTR-C06-N34"
       ],
       "sources": [
         "Enfant dias 76-78",
-        "Notes d'une étudiante, p. 62"
+        "³ Notes d'une étudiante, p. 62"
       ],
       "refs": [
         "PTR-C06-R07"
       ]
     },
     {
-      "titre": "29. Vue d'ensemble : modèles et études du chapitre",
-      "texte": "| Modèle ou étude | L'essentiel |\n|---|---|\n| **Terr, Herman** | Perspective développementale : un trauma dans une relation importante pèse plus |\n| **Ford et Courtois (2013)** | *Survival brain* contre *learning brain* |\n| **Ford et al. (2018) ; van der Kolk (2005)** | Trouble traumatique développemental, équivalent du trauma complexe |\n| **Figley (1995)** | Contamination : simultanée, vicariante, intrafamiliale, chiasmale |\n| **Cyrulnik (1999)** | Biais du professionnalisme : la transmission est exagérée |\n| **Felitti et al. (1998)** | ACE : dix catégories, un score, plus de problèmes de santé |\n| **Reuther et Osofsky (2013)** | Résilience : facteurs situationnels, individuels, sociaux |\n| **Dufour, Nadeau et Bertrand (2000)** | Abus sexuel : le soutien aide, l'évitement aggrave |",
+      "titre": "30. Vue d'ensemble : modèles et études du chapitre",
+      "texte": "| Modèle ou étude | L'essentiel |\n|---|---|\n| **Terr, Herman** | Perspective développementale : un trauma dans une relation importante pèse plus |\n| **Ford et Courtois (2013)** | *Survival brain* contre *learning brain* |\n| **Ford et al. (2018) ; van der Kolk (2005)** | Trouble traumatique développemental, équivalent du trauma complexe |\n| **Critères du trauma complexe** | Quatre critères, sept domaines, pas d'avant / après |\n| **NCTSN (2016)** | Trauma et TDAH : ce qui est propre, ce qui est commun |\n| **Figley (1995)** | Contamination : simultanée, vicariante, intrafamiliale, chiasmale |\n| **Cyrulnik (1999)** | Biais du professionnalisme : la transmission est exagérée |\n| **Felitti et al. (1998)** | ACE : dix catégories, un score, plus de problèmes de santé |\n| **Reuther et Osofsky (2013)** | Résilience : facteurs situationnels, individuels, sociaux |\n| **Dufour, Nadeau et Bertrand (2000)** | Abus sexuel : le soutien aide, l'évitement aggrave |",
       "notions": [
         "PTR-C06-N03",
         "PTR-C06-N18",
         "PTR-C06-N20",
+        "PTR-C06-N37",
         "PTR-C06-N28",
         "PTR-C06-N29",
         "PTR-C06-N30",
@@ -362,7 +412,7 @@
       ]
     },
     {
-      "titre": "30. Facultatif · Abus sexuel, adolescence et délinquance",
+      "titre": "31. Facultatif · Abus sexuel, adolescence et délinquance",
       "texte": "**Cette section et la suivante sont facultatives** : elles sont dans les dias, mais absentes des notes d'une étudiante de cette année. Aucune question ne porte dessus.\n\nL'abus sexuel est un **facteur de risque puissant** de comportements déviants et criminels (Buzitu, 2012).\n\n#### Les victimes engagées dans la délinquance\n\nElles présentent **plus** d'agressivité, de consommation (drogues, alcool), de symptômes de PTSD et d'**évitement** que les victimes non délinquantes.\n\n#### Les facteurs de résilience\n\nIls viennent de l'**individu**, de la **famille** et de l'**environnement**.\n\n- Le **soutien du père**, pendant et après la révélation, semble le facteur de protection **le plus important**.\n- Un **suivi psychologique** et une ressource **hors de la famille** (un ami) aident aussi.\n- Les caractéristiques de l'abus comptent, surtout sa **chronicité**.",
       "notions": [
         "PTR-C06-N35"
@@ -372,7 +422,7 @@
       ]
     },
     {
-      "titre": "31. Facultatif · Style d'attachement et trauma (Liotti)",
+      "titre": "32. Facultatif · Style d'attachement et trauma (Liotti)",
       "texte": "![Attachement et système de défense, schéma ajouté](images/PTR-C06-F03.svg)\n\n#### Attachement sécure : il calme la défense\n\n- Il se construit par des expériences **stables et régulières** de régulation et de protection par les parents.\n- Pendant le trauma, le système d'attachement s'active. Il est régulé par un **modèle interne opérant sécure** : la croyance, inconsciente et automatique, qu'**un autre sera là** en cas de besoin.\n- Il favorise ainsi la **démobilisation du système de défense**.\n\n#### Attachements insécures mais organisés (évitant, anxieux)\n\nIls **gênent** cet apaisement, mais ne le **détruisent pas**.\n\n#### Attachement désorganisé : la défense reste active\n\n- Il se construit avec des figures parentales **négligentes, impulsives, effrayantes ou effrayées**.\n- Le système d'attachement et le système de défense sont en **conflit** au lieu de coopérer.\n- La défense reste donc **activée de façon persistante** après l'événement. C'est un **facteur de risque important** de PTSD (Harari et al., 2009 ; Joubert et al., 2012 ; Koren-Karie et al., 2008).",
       "notions": [
         "PTR-C06-N36"
@@ -420,16 +470,39 @@
     },
     {
       "id": "PTR-C06-R07",
-      "citation": "Dufour, M. H., Nadeau, L. & Bertrand, K. (2000). Les facteurs de résilience chez les victimes d'abus sexuel : état de la question. *Child Abuse & Neglect*, 24(6), 781-797.",
+      "citation": "Dufour, M. H., Nadeau, L. & Bertrand, K. (2000). Les facteurs de résilience chez les victimes d'abus sexuel : état de la question. *Child Abuse & Neglect*, 24(6), 781-797.",
       "lien": "https://search.isc.ac/inventory/10/133010.htm",
       "note": "Notice seulement"
+    },
+    {
+      "id": "PTR-C06-R08",
+      "citation": "van der Kolk, B. A. (2014). *The body keeps the score: Brain, mind, and body in the healing of trauma*. Viking.",
+      "note": "Livre, non consulté. La phrase citée au cours est p. 97"
+    },
+    {
+      "id": "PTR-C06-R09",
+      "citation": "Cyr, C., Euser, E. M., Bakermans-Kranenburg, M. J. & van IJzendoorn, M. H. (2010). Attachment security and disorganization in maltreating and high-risk families: A series of meta-analyses. *Development and Psychopathology*, 22(1), 87-108.",
+      "lien": "https://www.marinusvanijzendoorn.nl/wp-content/uploads/2012/07/CyrEuserBakermans-KraneburgandVanIJzendoorn2010DevPsychopathattachmentabusemeta.pdf",
+      "note": "Accès libre, en anglais"
+    },
+    {
+      "id": "PTR-C06-R10",
+      "citation": "National Child Traumatic Stress Network (2016). *Is it ADHD or child traumatic stress? A guide for clinicians*.",
+      "lien": "https://www.nctsn.org/resources/it-adhd-or-child-traumatic-stress-guide-clinicians",
+      "note": "Accès libre, en anglais"
+    },
+    {
+      "id": "PTR-C06-R11",
+      "citation": "Grisé-Bolduc, M.-E. & Collin-Vézina, D. (2020). *Trauma complexe et TDAH : quels sont les liens ?* Centre for Research on Children and Families.",
+      "lien": "https://ciusss-centresudmtl.gouv.qc.ca/sites/ciussscsmtl/files/media/document/Trauma%20complexe%20et%20TDAH.pdf",
+      "note": "Accès libre. Le schéma du cours en vient"
     }
   ],
   "notions": [
     {
       "id": "PTR-C06-N01",
       "titre": "Études chez l'enfant",
-      "definition": "Vu comme résilient et non conscient de son environnement au XXe siècle, puis ultrasensible au XXIe.\nÉtudes fragiles : on interroge les adultes, sans groupe contrôle, sans suivi.",
+      "definition": "Vu comme résilient et non conscient de son environnement au XXe siècle, puis ultrasensible au XXIe.\nÉtudes fragiles : on interroge les adultes, sans groupe contrôle, sans suivi.",
       "idee_cle": "On a longtemps mal regardé l'enfant.",
       "sources": [
         "Enfant dias 1-6"
@@ -443,7 +516,7 @@
       "id": "PTR-C06-N02",
       "titre": "Trois facteurs corrélés au PTSD",
       "definition": "① Gravité de l'exposition\n② Temps écoulé depuis le trauma\n③ Détresse des parents",
-      "idee_cle": "Âge, sexe, origine et intelligence : résultats contradictoires.",
+      "idee_cle": "Relation entre trauma et âge, sexe, origine ou intelligence : résultats contradictoires.",
       "sources": [
         "Enfant dia 4"
       ],
@@ -457,35 +530,39 @@
     {
       "id": "PTR-C06-N03",
       "titre": "Perspective développementale",
-      "definition": "Un trauma interpersonnel pèse plus quand il naît au cœur de relations interpersonnelles significatives.\nLes figures de soins échouent dans leur fonction de protection.",
+      "definition": "Un trauma interpersonnel a plus d'impact quand il survient au cœur de relations interpersonnelles significatives.\nLes figures de soins échouent dans leur fonction de protection.",
       "idee_cle": "Le danger vient de celui qui devait protéger.",
       "auteurs": [
         "Terr",
         "Herman"
       ],
       "sources": [
-        "Enfant dia 8"
+        "Enfant dia 8",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N18",
         "PTR-C06-N20",
         "PTR-C06-N36"
-      ]
+      ],
+      "pieges": "Une figure sécure qui n'est pas l'auteur des violences est au contraire une ressource."
     },
     {
       "id": "PTR-C06-N04",
       "titre": "Filles et garçons",
-      "definition": "Filles : plus de PTSD, selon le type de trauma.\nGarçons : symptômes de type agressif, étiquetés « troubles du comportement ».",
+      "definition": "Filles : plus de PTSD, selon le type de trauma.\nGarçons : symptômes de type agressif, voire délinquant, étiquetés « troubles du comportement ».",
       "idee_cle": "L'agitation du garçon peut cacher un trauma.",
       "auteurs": [
         "Tolin et Breslau (2007)"
       ],
       "sources": [
-        "Enfant dias 10-11"
+        "Enfant dias 10-11",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N24"
-      ]
+      ],
+      "exemple": "Beaucoup de jeunes placés en IPPJ ont vécu des événements traumatisants."
     },
     {
       "id": "PTR-C06-N05",
@@ -506,12 +583,13 @@
     {
       "id": "PTR-C06-N06",
       "titre": "Négligence",
-      "definition": "Carence de soins, quantitative ou qualitative.\nChronique, fréquente, très négative pour le développement affectif et relationnel.",
+      "definition": "Carence de soins :\n① Quantitative : pas assez, pas assez souvent\n② Qualitative : soins inappropriés\nChronique, fréquente, très négative pour le développement affectif et relationnel.",
       "idee_cle": "L'enfant et ses besoins semblent inexistants.",
       "exemple": "Un enfant qui n'a jamais de repas à l'école.",
       "sources": [
         "Enfant dias 13, 16-17",
-        "Notes d'une étudiante, p. 49"
+        "Notes de cours",
+        "Notes d'une étudiante, p. 49-50"
       ],
       "liens": [
         "PTR-C06-N05"
@@ -533,7 +611,7 @@
     {
       "id": "PTR-C06-N08",
       "titre": "Effets de la maltraitance selon l'âge",
-      "definition": "Enfance : anxiété, attachement, comportement, somatisations, école.\nAdolescence : alimentation, substances, enrôlement dans des gangs, sexualité déviante.\nÂge adulte : personnalité, états limites, addictions.",
+      "definition": "Enfance : anxiété, attachement, comportement, somatisations, école.\nAdolescence : alimentation, substances, enrôlement dans des gangs, sexualité déviante.\nÂge adulte : personnalité, états limites, addictions.",
       "idee_cle": "Les effets changent de forme avec l'âge.",
       "sources": [
         "Enfant dias 21-22"
@@ -546,7 +624,7 @@
     {
       "id": "PTR-C06-N09",
       "titre": "Facteurs de risque de maltraitance",
-      "definition": "Quatre niveaux :\n① Enfant\n② Parents\n③ Famille\n④ Communauté et société",
+      "definition": "Quatre niveaux :\n① Enfant\n② Parents\n③ Famille\n④ Communauté et société",
       "idee_cle": "Une association statistique, pas une cause.",
       "exemple": "Handicap, parent de moins de 20 ans, violence domestique, pauvreté.",
       "sources": [
@@ -556,24 +634,26 @@
         "PTR-C06-N05",
         "PTR-C06-N29"
       ],
-      "pieges": "Le cours refuse le mot « facteur de risque » au sens strict."
+      "pieges": "Le cours refuse le mot « facteur de risque » au sens strict."
     },
     {
       "id": "PTR-C06-N10",
-      "titre": "Nouvelles catégories du DSM-5",
-      "definition": "① Trouble réactionnel de l'attachement\n② Désinhibition du contact social\n③ PTSD de l'enfant de 6 ans ou moins",
+      "titre": "Nouveaux troubles de l'enfant dans le DSM-5",
+      "definition": "Trois nouvelles catégories, liées aux traumatismes :\n① Trouble réactionnel de l'attachement : liens affectifs difficiles\n② Désinhibition du contact social : trop sociable avec des inconnus\n③ PTSD de l'enfant de 6 ans ou moins",
       "idee_cle": "Le DSM-5 reconnaît enfin les tout-petits.",
       "sources": [
-        "Enfant dia 29"
+        "Enfant dia 29",
+        "Synthèse 2025-2026, p. 106"
       ],
       "liens": [
         "PTR-C06-N23"
-      ]
+      ],
+      "pieges": "La désinhibition du contact social est un trouble à part entière, pas le symptôme d'un autre."
     },
     {
       "id": "PTR-C06-N11",
-      "titre": "PTSD de l'enfant : évolution et risques",
-      "definition": "Dès les premières semaines, début différé rare.\nRisques :\n① Événement récent\n② Traumas cumulés\n③ Dimension interpersonnelle",
+      "titre": "PTSD de l'enfant : évolution et risques",
+      "definition": "Dès les premières semaines, début différé rare.\nFacteurs de risque :\n① Survenue récente de l'événement\n② Présence de traumatismes cumulés\n③ Dimension interpersonnelle de l'événement",
       "idee_cle": "Il apparaît vite.",
       "sources": [
         "Enfant dias 31-32"
@@ -586,7 +666,7 @@
     {
       "id": "PTR-C06-N12",
       "titre": "Symptômes après 8 à 10 ans",
-      "definition": "Semblables à ceux de l'adulte :\n① Répétition\n② Évitement\n③ Hyperactivité neurovégétative",
+      "definition": "Semblables à ceux de l'adulte :\n① Répétition\n② Évitement\n③ Hyperactivité neurovégétative",
       "idee_cle": "À partir de 8-10 ans, il y a consensus.",
       "sources": [
         "Enfant dia 33"
@@ -600,22 +680,25 @@
     {
       "id": "PTR-C06-N13",
       "titre": "Symptômes avant 8 ans",
-      "definition": "① Agressivité\n② Comportements immatures, agrippement\n③ Incontinence secondaire\n④ Cauchemars\n⑤ Jeux ou dessins répétitifs",
+      "definition": "① Agressivité\n② Comportements immatures et agressifs\n③ Anxiété majorée, agrippement\n④ Incontinence secondaire\n⑤ Cauchemars\n⑥ Jeux ou dessins répétitifs",
       "idee_cle": "L'enfant ne dit pas, il montre.",
       "sources": [
-        "Enfant dia 34"
+        "Enfant dia 34",
+        "Notes de cours",
+        "Notes d'une étudiante, p. 53"
       ],
       "liens": [
         "PTR-C06-N12",
         "PTR-C06-N22",
         "PTR-C06-N25"
       ],
-      "pieges": "« Secondaire » : l'enfant était déjà propre. Il régresse, on repère un avant et un après."
+      "pieges": "« Secondaire » : l'enfant était déjà propre. Il régresse, on repère un avant et un après.",
+      "exemple": "Un enfant collant peut l'être à cause de son âge : on compare avec le stade de développement."
     },
     {
       "id": "PTR-C06-N14",
       "titre": "Obstacle du langage",
-      "definition": "Huit critères du DSM demandent une description verbale.\nD'où des critères sur les comportements observables : régression, nouvelles peurs.",
+      "definition": "Huit critères du DSM demandent une description verbale.\nLe jeune enfant n'a pas encore les mots pour cela.\nD'où des critères sur les comportements observables : régression, nouvelles peurs.",
       "idee_cle": "Sans mots, on regarde les comportements.",
       "sources": [
         "Enfant dia 35"
@@ -628,20 +711,22 @@
     {
       "id": "PTR-C06-N15",
       "titre": "Enfant silencieux, parents imprécis",
-      "definition": "L'enfant se tait : évitement, culpabilité, solitude.\nLes parents évaluent mal :\n① L'enfant cache\n② Ils dénient\n③ Ils ont eux-mêmes un PTSD",
+      "definition": "L'enfant ne parle pas spontanément : évitement, solitude, répression par culpabilité.\nL'appréciation des parents peut être biaisée :\n① Soit l'enfant cache sa détresse\n② Soit ils la dénient\n③ Soit ils souffrent eux-mêmes de PTSD",
       "idee_cle": "Les parents aident au diagnostic, sans suffire.",
       "sources": [
-        "Enfant dia 36"
+        "Enfant dia 36",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N14",
         "PTR-C06-N26"
-      ]
+      ],
+      "pieges": "Poser des questions à l'enfant peut lui suggérer les réponses."
     },
     {
       "id": "PTR-C06-N16",
       "titre": "Conséquences sans soins",
-      "definition": "Une guérison spontanée est possible.\nSinon : attachement, compétences sociales, affects, addictions.",
+      "definition": "Une guérison spontanée est possible.\nSinon, des troubles du développement :\n① Attachement\n② Compétences sociales\n③ Régulation des affects\n④ Addictions",
       "idee_cle": "Beaucoup d'enfants ne sont pas soignés.",
       "sources": [
         "Enfant dia 37"
@@ -654,7 +739,7 @@
     {
       "id": "PTR-C06-N17",
       "titre": "Troubles dissociatifs de l'enfant",
-      "definition": "Hallucinations, comportements incohérents.\nFaciles à prendre pour une psychose.",
+      "definition": "Hallucinations, troubles du comportement inadaptés et incohérents.\nFaciles à prendre pour une psychose.",
       "idee_cle": "Traiter à tort comme une psychose aggrave.",
       "exemple": "Hospitaliser l'enfant l'éloigne de ceux qui le soutiennent.",
       "sources": [
@@ -667,8 +752,8 @@
     },
     {
       "id": "PTR-C06-N18",
-      "titre": "« Survival brain » et « learning brain »",
-      "definition": "Survival brain (survie) : vigilance, anticipation, prévention, protection.\nLearning brain (exploration) : ouverture, exploration, découverte.\nL'activation répétée de la réponse au stress favorise le premier au détriment du second.",
+      "titre": "« Survival brain » et « learning brain »",
+      "definition": "Survival brain (survie) : vigilance, anticipation, prévention, protection.\nLearning brain (exploration) : ouverture, exploration, découverte.\nL'activation répétée de la réponse au stress favorise le premier au détriment du second.",
       "idee_cle": "Survivre empêche d'apprendre.",
       "auteurs": [
         "Ford et Courtois (2013)"
@@ -685,7 +770,7 @@
     {
       "id": "PTR-C06-N19",
       "titre": "Critère A du trouble traumatique développemental",
-      "definition": "Les deux à la fois :\n① A1 : victimisation interpersonnelle\n② A2 : perturbation de l'attachement avec la figure principale",
+      "definition": "Les deux à la fois :\n① A1 : victimisation interpersonnelle, comme victime ou témoin\n② A2 : perturbation de l'attachement avec la figure d'attachement principale",
       "idee_cle": "Être blessé, et ne pas être protégé.",
       "auteurs": [
         "Ford et al. (2018)"
@@ -699,34 +784,38 @@
       "pieges": "Une seule des deux expositions ne suffit pas.",
       "refs": [
         "PTR-C06-R01"
-      ]
+      ],
+      "exemple": "A2 : séparation prolongée, négligence, violence verbale ou émotionnelle de cette figure."
     },
     {
       "id": "PTR-C06-N20",
       "titre": "Trouble traumatique développemental",
-      "definition": "Équivalent du trauma complexe chez l'enfant.\nRégulation difficile :\n① Corps et affects\n② Attention et comportements\n③ Relations sociales\nS'y ajoutent l'identité et des symptômes de PTSD.",
+      "definition": "Équivalent du trauma complexe chez l'enfant.\nRégulation difficile :\n① Corps et affects\n② Attention et comportements\n③ Relations sociales\nS'y ajoutent l'identité et des symptômes de PTSD.",
       "idee_cle": "Tout le développement est dévié.",
       "auteurs": [
         "van der Kolk (2005)"
       ],
       "sources": [
-        "Enfant dias 39, 53"
+        "Enfant dias 39, 53",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N03",
         "PTR-C06-N17",
         "PTR-C06-N18",
         "PTR-C06-N19",
-        "PTR-C06-N25"
+        "PTR-C06-N25",
+        "PTR-C06-N37"
       ],
       "refs": [
         "PTR-C06-R01"
-      ]
+      ],
+      "pieges": "Équivalent ne veut pas dire identique : il a son propre critère A, et peut évoluer vers un trauma complexe."
     },
     {
       "id": "PTR-C06-N21",
       "titre": "Quatre étapes d'âge",
-      "definition": "① Bébé : ni langage ni marche\n② Jeune enfant : langage, pensée préformelle\n③ Plus âgé : pensée abstraite\n④ Adolescent",
+      "definition": "① Bébé : ni langage ni marche\n② Jeune enfant : langage, pensée préformelle\n③ Plus âgé : pensée abstraite\n④ Adolescent",
       "idee_cle": "L'âge change le sens de l'événement.",
       "exemple": "Avant 7 ans, l'enfant croit que la mort est réversible.",
       "sources": [
@@ -740,7 +829,7 @@
     {
       "id": "PTR-C06-N22",
       "titre": "Trauma avant 4 ans",
-      "definition": "Pas forcément de peur intense.\nReviviscence : jeux monotones et répétitifs, cauchemars.\nInhibition : moins de jeu, isolement, régression.",
+      "definition": "Pas forcément de peur intense.\nReviviscence : jeux monotones et répétitifs, cauchemars.\nInhibition : moins de jeu, isolement, régression.",
       "idee_cle": "Il rejoue la scène, sans imagination.",
       "sources": [
         "Enfant dia 45"
@@ -768,21 +857,27 @@
     {
       "id": "PTR-C06-N24",
       "titre": "PTSD ou TDAH",
-      "definition": "Confusion : le garçon est agressif et turbulent.\nPour le PTSD :\n① Un avant et un après\n② Évitement\n③ Répétition par le jeu\n④ Régression, énurésie secondaire\n⑤ Amnésie partielle",
+      "definition": "Confusion : le garçon est agressif et turbulent.\nPour le PTSD :\n① Un avant et un après\n② Évitement\n③ Répétition par le jeu\n④ Régression, énurésie secondaire\n⑤ Amnésie partielle\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Chercher la rupture dans le développement.",
       "sources": [
-        "Enfant dias 49-51"
+        "Enfant dias 49-51",
+        "Synthèse 2025-2026, p. 112"
       ],
       "liens": [
         "PTR-C06-N04",
-        "PTR-C06-N25"
+        "PTR-C06-N25",
+        "PTR-C06-N37"
       ],
-      "pieges": "Agitation et irritabilité existent dans les deux : elles ne tranchent pas."
+      "pieges": "Concentration difficile et agitation existent dans les deux. Dans le trauma complexe, il n'y a pas d'avant / après net.",
+      "refs": [
+        "PTR-C06-R10",
+        "PTR-C06-R11"
+      ]
     },
     {
       "id": "PTR-C06-N25",
       "titre": "Comparer l'enfant et l'adulte",
-      "definition": "Commun : répétition, évitement, hyperactivation.\nPropre à l'enfant : jeu, régression, agressivité, poids des parents.",
+      "definition": "Commun : répétition, évitement, hyperactivation.\nPropre à l'enfant : jeu, régression, agressivité, poids des parents.",
       "idee_cle": "Mêmes groupes, autre expression.",
       "sources": [
         "Enfant dias 33-36, 45-46, 49"
@@ -797,10 +892,11 @@
     {
       "id": "PTR-C06-N26",
       "titre": "Double protection des parents",
-      "definition": "① Protéger dans la réalité\n② Renforcer la croyance de l'enfant en leur rôle protecteur\nLeur détresse peut devenir un agent de trauma.",
+      "definition": "① Protéger dans la réalité\n② Renforcer la croyance de l'enfant en leur rôle protecteur\nSi le parent est en détresse, son traumatisme peut traumatiser l'enfant à son tour (« agent de trauma »).",
       "idee_cle": "L'enfant lit le danger sur le visage du parent.",
       "sources": [
-        "Enfant dia 54"
+        "Enfant dia 54",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N02",
@@ -813,11 +909,13 @@
     {
       "id": "PTR-C06-N27",
       "titre": "Soutien parental",
-      "definition": "Il est déterminant pour l'amélioration.\nLe parent peut lui-même avoir un PTSD vicariant et avoir besoin d'aide.",
+      "definition": "Il est déterminant pour l'amélioration.\nLe parent peut avoir un PTSD vicariant : on évalue son état et, si besoin, on le réoriente vers un suivi individuel.",
       "idee_cle": "Évaluer aussi les parents.",
       "exemple": "L'enfant se tait pour ne pas inquiéter ses parents.",
       "sources": [
-        "Enfant dias 55-57"
+        "Enfant dias 55-57",
+        "Notes de cours",
+        "Notes d'une étudiante, p. 59"
       ],
       "liens": [
         "PTR-C06-N26",
@@ -828,20 +926,22 @@
     {
       "id": "PTR-C06-N28",
       "titre": "Contamination familiale",
-      "definition": "① Simultané\n② Vicariant\n③ Intrafamilial\n④ Chiasmal ou secondaire\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Simultané : tous atteints en même temps\n② Vicariant : un seul atteint, son récit touche les autres\n③ Intrafamilial : un ou plusieurs membres provoquent le trauma chez un ou plusieurs autres\n④ Chiasmal ou secondaire : un seul atteint, puis le trauma se propage\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Un trauma peut circuler dans une famille.",
       "auteurs": [
         "Figley (1995)"
       ],
-      "exemple": "Une famille prise dans un incendie : trauma simultané.",
+      "exemple": "Une famille prise dans un incendie : trauma simultané.",
       "sources": [
-        "Enfant dia 58"
+        "Enfant dia 58",
+        "Notes de cours",
+        "Notes d'une étudiante, p. 59"
       ],
       "liens": [
         "PTR-C06-N07",
         "PTR-C06-N27"
       ],
-      "pieges": "Intrafamilial : ce sont un ou plusieurs membres de la famille qui provoquent le trauma."
+      "pieges": "Intrafamilial ne veut pas dire volontaire : un accident domestique en fait partie."
     },
     {
       "id": "PTR-C06-N29",
@@ -854,7 +954,8 @@
         "Duyme"
       ],
       "sources": [
-        "Enfant dias 59-62"
+        "Enfant dias 59-62",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N01",
@@ -866,8 +967,8 @@
     },
     {
       "id": "PTR-C06-N30",
-      "titre": "Catégories et score ACE",
-      "definition": "Dix catégories en trois groupes :\n① Maltraitance\n② Négligence\n③ Dysfonctionnement dans le ménage\nScore : nombre de catégories avant 18 ans.\nSchéma : bouton « Voir dans le cours ».",
+      "titre": "ACE : catégories et score",
+      "definition": "Expériences défavorables (ou aversives) de l'enfance.\nDix catégories en trois groupes :\n① Maltraitance\n② Négligence\n③ Dysfonctionnement dans le ménage\nScore : nombre de catégories avant 18 ans.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "On compte les catégories, pas les événements.",
       "auteurs": [
         "Felitti et al. (1998)"
@@ -886,7 +987,7 @@
     {
       "id": "PTR-C06-N31",
       "titre": "Relation dose-réponse des ACE",
-      "definition": "Plus il y a de catégories, plus il y a de problèmes de santé.\nTouchés : émotions, comportements, vie sociale, maladies, espérance de vie.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Comme pour un médicament : plus la dose est forte, plus l'effet est grand.\nDose : nombre de catégories vécues.\nRéponse : apparition d'un problème de santé.\nTouchés : émotions, comportements, vie sociale, maladies, espérance de vie.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Plus d'ACE, plus de problèmes.",
       "auteurs": [
         "Felitti et al. (1998)"
@@ -906,7 +1007,7 @@
     {
       "id": "PTR-C06-N32",
       "titre": "Résilience du jeune enfant",
-      "definition": "① Situationnels : sécurité, routines\n② Individuels : forces personnelles\n③ Sociaux : parents disponibles, sensibles et soutenus",
+      "definition": "① Situationnels : sécurité, routines\n② Individuels : forces personnelles\n③ Sociaux : parents disponibles, sensibles et soutenus",
       "idee_cle": "Enfant résilient, parent résilient.",
       "auteurs": [
         "Reuther et Osofsky (2013)",
@@ -925,12 +1026,13 @@
     },
     {
       "id": "PTR-C06-N33",
-      "titre": "Psychothérapie parent-enfant",
-      "definition": "Fondée sur l'attachement, efficace après un trauma.\nOn aide chaque personne et la dyade.",
+      "titre": "Prise en charge du jeune enfant",
+      "definition": "Retour à la routine dès que tout est sécurisé.\nPsychothérapie parent-enfant (PPE) : fondée sur l'attachement, efficace pour le rétablissement.\nOn aide chaque personne et la dyade.",
       "idee_cle": "Soigner le lien.",
-      "exemple": "Quand l'ancienne normalité est impossible, on en construit une nouvelle.",
+      "exemple": "École inondée : retrouver son groupe classe dans un autre bâtiment.",
       "sources": [
-        "Enfant dias 73-75"
+        "Enfant dias 73-75",
+        "Notes de cours"
       ],
       "liens": [
         "PTR-C06-N27",
@@ -944,7 +1046,7 @@
     {
       "id": "PTR-C06-N34",
       "titre": "Abus sexuel et résilience",
-      "definition": "Aident : soutien, révélation, sens, attribution externe.\nAggrave : l'évitement.",
+      "definition": "Aident : soutien, révélation, sens, attribution externe.\nAggrave : l'évitement.",
       "idee_cle": "L'évitement est le catalyseur des symptômes.",
       "auteurs": [
         "Dufour, Nadeau et Bertrand (2000)"
@@ -963,7 +1065,7 @@
     {
       "id": "PTR-C06-N35",
       "titre": "Abus sexuel à l'adolescence (facultatif)",
-      "definition": "Facteur de risque puissant de délinquance.\nProtection la plus importante : le soutien du père, pendant et après la révélation.",
+      "definition": "Facteur de risque puissant de délinquance.\nProtection la plus importante : le soutien du père, pendant et après la révélation.",
       "idee_cle": "Être cru et soutenu protège.",
       "auteurs": [
         "Buzitu (2012)"
@@ -978,7 +1080,7 @@
     {
       "id": "PTR-C06-N36",
       "titre": "Attachement et système de défense (facultatif)",
-      "definition": "Sécure : il démobilise la défense.\nInsécure organisé : il gêne l'apaisement.\nDésorganisé : la défense reste activée, risque de PTSD.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Sécure : il démobilise la défense.\nInsécure organisé : il gêne l'apaisement.\nDésorganisé : la défense reste activée, risque de PTSD.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Croire qu'un autre sera là apaise.",
       "auteurs": [
         "Liotti (2004, 2012, 2017)"
@@ -990,6 +1092,30 @@
         "PTR-C06-N03",
         "PTR-C06-N33"
       ]
+    },
+    {
+      "id": "PTR-C06-N37",
+      "titre": "Trauma complexe de l'enfant",
+      "definition": "Événements répétés, interpersonnels, pendant le développement, avec un effet à moyen et long terme.\nSept domaines :\n① Attachement\n② Biologie\n③ Régulation des affects\n④ Dissociation\n⑤ Régulation du comportement\n⑥ Cognition\n⑦ Concept de soi",
+      "idee_cle": "Pas d'avant / après : le cerveau s'est construit dans le danger.",
+      "auteurs": [
+        "van der Kolk (2014)"
+      ],
+      "exemple": "Un élève qui décroche au moindre bruit et se dit : « c'est moi qui suis nul ».",
+      "sources": [
+        "Notes de cours",
+        "Synthèse 2025-2026, p. 113-114",
+        "Notes d'une étudiante, p. 57-59"
+      ],
+      "liens": [
+        "PTR-C06-N20",
+        "PTR-C06-N24"
+      ],
+      "pieges": "Ne pas confondre avec le PTSD, qui a un avant et un après.",
+      "refs": [
+        "PTR-C06-R08",
+        "PTR-C06-R09"
+      ]
     }
   ],
   "questions": [
@@ -997,19 +1123,19 @@
       "id": "PTR-C06-Q001",
       "notion": "PTR-C06-N24",
       "type": "ouverte",
-      "enonce": "Pourquoi confond-on souvent le PTSD et le TDAH chez le jeune garçon, et quels éléments permettent de les différencier ?",
-      "reponse_modele": "① Pourquoi on les confond.\nChez l'enfant, le PTSD s'exprime autrement que chez l'adulte.\nChez le garçon, il prend souvent une forme agressive et turbulente.\nLes deux troubles partagent beaucoup de symptômes : on étiquette « trouble du comportement » ou TDAH.\nL'erreur de diagnostic entraîne une erreur de traitement.\n\n② Le critère principal : la temporalité.\nDans le PTSD, il y a une rupture dans le développement habituel.\nOn repère un avant et un après, avec des troubles qui n'existaient pas.\n\n③ Des signes spécifiques au PTSD.\nÉvitement.\nRépétition de l'événement par le jeu ou le dessin.\nRégression, énurésie secondaire.\nIsolement, troubles alimentaires, amnésie partielle.\n\n④ En pratique.\nOn reconstitue l'histoire de l'enfant avec ses parents, en se demandant ce qui a changé et quand.",
+      "enonce": "Pourquoi confond-on souvent le PTSD et le TDAH chez le jeune garçon, et quels éléments permettent de les différencier ?",
+      "reponse_modele": "① Pourquoi on les confond.\nChez l'enfant, le PTSD s'exprime autrement que chez l'adulte.\nChez le garçon, il prend souvent une forme agressive et turbulente.\nLes deux troubles partagent beaucoup de symptômes : on étiquette « trouble du comportement » ou TDAH.\nL'erreur de diagnostic entraîne une erreur de traitement.\n\n② Le critère principal : la temporalité.\nDans le PTSD, il y a une rupture dans le développement habituel.\nOn repère un avant et un après, avec des troubles qui n'existaient pas.\n\n③ Des signes spécifiques au PTSD.\nÉvitement.\nRépétition de l'événement par le jeu ou le dessin.\nRégression, énurésie secondaire.\nIsolement, troubles alimentaires, amnésie partielle.\n\n④ En pratique.\nOn reconstitue l'histoire de l'enfant avec ses parents, en se demandant ce qui a changé et quand.",
       "criteres": [
         {
-          "texte": "Confusion : comportement agressif et turbulent, symptômes communs",
+          "texte": "Confusion : comportement agressif et turbulent, symptômes communs",
           "points": 2.5
         },
         {
-          "texte": "Conséquence : erreur de diagnostic et de traitement",
+          "texte": "Conséquence : erreur de diagnostic et de traitement",
           "points": 1.5
         },
         {
-          "texte": "Temporalité : rupture, avant et après",
+          "texte": "Temporalité : rupture, avant et après",
           "points": 3
         },
         {
@@ -1018,20 +1144,20 @@
         }
       ],
       "longueur": "10 lignes environ",
-      "explication": "L'argument central est la temporalité : un avant et un après.\nAgitation et irritabilité ne suffisent pas, car elles existent dans les deux troubles.",
+      "explication": "L'argument central est la temporalité : un avant et un après.\nLa concentration difficile et l'agitation ne suffisent pas, car elles existent dans les deux troubles.\nCet avant / après vaut pour le PTSD, pas pour le trauma complexe.",
       "difficulte": 3,
-      "source": "BDQ janvier 2025, question 8 ; BDQ janvier 2026, question ouverte ; Enfant dias 10, 49-51",
+      "source": "BDQ janvier 2025, question 8 ; BDQ janvier 2026, question ouverte ; Enfant dias 10, 49-51",
       "origine": "examen"
     },
     {
       "id": "PTR-C06-Q002",
       "notion": "PTR-C06-N25",
       "type": "ouverte",
-      "enonce": "Quelles sont les ressemblances et les différences entre le PTSD de l'enfant et celui de l'adulte ?",
-      "reponse_modele": "① Les ressemblances.\nOn retrouve les trois grands groupes de symptômes : répétition, évitement, hyperactivité neurovégétative.\nDes troubles anxieux ou dépressifs sont souvent associés.\nAprès 8 à 10 ans, les réactions sont semblables à celles de l'adulte.\n\n② Une autre expression.\nL'enfant jeune a peu de mots : ses symptômes passent par le comportement.\nLa reviviscence apparaît dans des jeux ou des dessins répétitifs.\nIl régresse : énurésie secondaire, agrippement.\nIl peut être agressif, ce qui fait penser à tort à un TDAH.\nAvant 4 ans, il n'y a pas toujours de peur intense.\n\n③ Un diagnostic différent.\nHuit critères du DSM demandent une description verbale.\nOn observe donc les comportements, et le DSM-5 a des critères pour les 6 ans ou moins.\n\n④ Le rôle des parents.\nLeur réaction peut protéger l'enfant ou le traumatiser.",
+      "enonce": "Quelles sont les ressemblances et les différences entre le PTSD de l'enfant et celui de l'adulte ?",
+      "reponse_modele": "① Les ressemblances.\nOn retrouve les trois grands groupes de symptômes : répétition, évitement, hyperactivité neurovégétative.\nDes troubles anxieux ou dépressifs sont souvent associés.\nAprès 8 à 10 ans, les réactions sont semblables à celles de l'adulte.\n\n② Une autre expression.\nL'enfant jeune a peu de mots : ses symptômes passent par le comportement.\nLa reviviscence apparaît dans des jeux ou des dessins répétitifs.\nIl régresse : énurésie secondaire, agrippement.\nIl peut être agressif, ce qui fait penser à tort à un TDAH.\nAvant 4 ans, il n'y a pas toujours de peur intense.\n\n③ Un diagnostic différent.\nHuit critères du DSM demandent une description verbale.\nOn observe donc les comportements, et le DSM-5 a des critères pour les 6 ans ou moins.\n\n④ Le rôle des parents.\nLeur réaction peut protéger l'enfant ou le traumatiser.",
       "criteres": [
         {
-          "texte": "Mêmes groupes de symptômes : répétition, évitement, hyperactivation",
+          "texte": "Mêmes groupes de symptômes : répétition, évitement, hyperactivation",
           "points": 2.5
         },
         {
@@ -1039,7 +1165,7 @@
           "points": 1.5
         },
         {
-          "texte": "Expression par le comportement : jeu répétitif, régression, agressivité",
+          "texte": "Expression par le comportement : jeu répétitif, régression, agressivité",
           "points": 3
         },
         {
@@ -1052,16 +1178,16 @@
         }
       ],
       "longueur": "12 lignes environ",
-      "explication": "Le cours ne fait pas cette comparaison en un seul endroit : elle réunit plusieurs passages.\nPensez à l'âge : après 8 à 10 ans, les réactions ressemblent à celles de l'adulte.",
+      "explication": "Le cours ne fait pas cette comparaison en un seul endroit : elle réunit plusieurs passages.\nPensez à l'âge : après 8 à 10 ans, les réactions ressemblent à celles de l'adulte.",
       "difficulte": 3,
-      "source": "BDQ janvier 2026, question ouverte ; Enfant dias 31, 33-36, 45-46, 49, 54-56",
+      "source": "BDQ janvier 2026, question ouverte ; Enfant dias 31, 33-36, 45-46, 49, 54-56",
       "origine": "examen"
     },
     {
       "id": "PTR-C06-Q003",
       "notion": "PTR-C06-N02",
       "type": "qcm",
-      "enonce": "Quels facteurs sont corrélés au PTSD de l'enfant, malgré les contradictions entre les études ?",
+      "enonce": "Quels facteurs sont corrélés au PTSD de l'enfant, malgré les contradictions entre les études ?",
       "choix": [
         "L'âge et le sexe de l'enfant",
         "L'intelligence et le groupe ethnique de l'enfant",
@@ -1070,29 +1196,29 @@
       ],
       "bonne": 2,
       "fin_fixe": 1,
-      "explication": "Le cours en retient trois : gravité de l'exposition, temps écoulé et détresse des parents.\nLes études se contredisent sur l'âge, le sexe, l'origine et l'intelligence.\nCorrigé officiel inconnu : la réponse suit le cours.",
+      "explication": "Le cours en retient trois : gravité de l'exposition, temps écoulé et détresse des parents.\nLes études se contredisent sur l'âge, le sexe, l'origine et l'intelligence.\nCorrigé officiel inconnu : la réponse suit le cours.",
       "difficulte": 2,
-      "source": "BDQ août 2026, QCM 40 ; Enfant dia 4",
+      "source": "BDQ août 2026, QCM 40 ; Enfant dia 4",
       "origine": "examen"
     },
     {
       "id": "PTR-C06-Q004",
       "notion": "PTR-C06-N13",
       "type": "flash",
-      "enonce": "Quel signe, repérable par un avant et un après, fait penser à un PTSD chez l'enfant ?",
-      "reponse": "La régression : il perd des acquis, comme la propreté.",
-      "explication": "Une question de janvier 2026 demandait le « symptôme majeur » : le cours n'emploie pas ces mots.\nLa régression est la réponse la plus probable : le cours la cite parmi d'autres signes, les notes d'une étudiante insistent dessus.\nÀ l'examen, ajoutez l'agressivité et le jeu répétitif.\nCorrigé officiel inconnu.",
+      "enonce": "Quel est le symptôme le plus typique du PTSD chez l'enfant, celui qui montre un avant et un après ?",
+      "reponse": "La régression : il perd des acquis. Par exemple, il n'est plus propre (énurésie secondaire).",
+      "explication": "Une question de janvier 2026 demandait le « symptôme majeur » : le cours n'emploie pas ces mots.\nLa régression est la réponse la plus probable : le cours la cite parmi d'autres signes, les notes d'une étudiante insistent dessus.\nÀ l'examen, ajoutez l'agressivité et le jeu répétitif.\nCorrigé officiel inconnu.",
       "difficulte": 2,
-      "source": "BDQ janvier 2026, question ouverte ; Enfant dias 35, 45, 49, 51 ; notes d'une étudiante, p. 53",
+      "source": "BDQ janvier 2026, question ouverte ; Enfant dias 35, 45, 49, 51 ; notes d'une étudiante, p. 53",
       "origine": "examen"
     },
     {
       "id": "PTR-C06-Q005",
       "notion": "PTR-C06-N24",
       "type": "flash",
-      "enonce": "Quel repère de temps oriente vers un PTSD plutôt que vers un TDAH ?",
-      "reponse": "Un avant et un après : des troubles qui n'existaient pas auparavant.",
-      "explication": "On cherche une rupture dans le développement habituel de l'enfant.",
+      "enonce": "Quel repère de temps oriente vers un PTSD plutôt que vers un TDAH ?",
+      "reponse": "Un avant et un après : des troubles qui n'existaient pas auparavant.",
+      "explication": "On cherche une rupture dans le développement habituel de l'enfant.\nNe pas confondre avec le trauma complexe : là, tout s'est répété depuis l'enfance, il n'y a pas d'avant / après net.",
       "difficulte": 1,
       "source": "Enfant dia 51",
       "origine": "generee"
@@ -1101,7 +1227,7 @@
       "id": "PTR-C06-Q006",
       "notion": "PTR-C06-N24",
       "type": "qcm",
-      "enonce": "Un garçon de 7 ans est agité et irritable. Quel signe oriente le plus vers un PTSD ?",
+      "enonce": "Un garçon de 7 ans est agité et irritable. Quel signe oriente le plus vers un PTSD ?",
       "choix": [
         "Il a du mal à rester assis en classe",
         "Il se met facilement en colère",
@@ -1109,7 +1235,7 @@
         "Il oublie souvent ses consignes"
       ],
       "bonne": 2,
-      "explication": "Il était propre et ne l'est plus : c'est une régression, avec un avant et un après.\nAgitation, colère et problèmes d'attention se voient aussi dans le TDAH.",
+      "explication": "Il était propre et ne l'est plus : c'est une régression, avec un avant et un après.\nRester assis et se concentrer sont difficiles dans les deux troubles.\nLa colère est fréquente après un trauma, mais seule, elle ne montre aucune rupture.",
       "difficulte": 2,
       "source": "Enfant dias 49, 51",
       "origine": "generee"
@@ -1118,7 +1244,7 @@
       "id": "PTR-C06-Q007",
       "notion": "PTR-C06-N04",
       "type": "qcm",
-      "enonce": "Selon le cours, comment étiquette-t-on souvent les symptômes post-traumatiques des garçons ?",
+      "enonce": "Selon le cours, comment étiquette-t-on souvent les symptômes post-traumatiques des garçons ?",
       "choix": [
         "Troubles du comportement",
         "Troubles dépressifs",
@@ -1135,7 +1261,7 @@
       "id": "PTR-C06-Q008",
       "notion": "PTR-C06-N13",
       "type": "qcm",
-      "enonce": "Lequel de ces symptômes post-traumatiques est typique de l'enfant de moins de 8 ans ?",
+      "enonce": "Lequel de ces symptômes post-traumatiques est typique de l'enfant de moins de 8 ans ?",
       "choix": [
         "Il s'agrippe à ses parents",
         "Il joue toujours la même scène",
@@ -1155,7 +1281,7 @@
       "id": "PTR-C06-Q009",
       "notion": "PTR-C06-N12",
       "type": "flash",
-      "enonce": "À partir de quel âge les réactions traumatiques ressemblent-elles à celles de l'adulte ?",
+      "enonce": "À partir de quel âge les réactions traumatiques ressemblent-elles à celles de l'adulte ?",
       "reponse": "Après 8 à 10 ans.",
       "explication": "On retrouve alors la répétition, l'évitement et l'hyperactivité neurovégétative.",
       "difficulte": 1,
@@ -1166,7 +1292,7 @@
       "id": "PTR-C06-Q010",
       "notion": "PTR-C06-N22",
       "type": "qcm",
-      "enonce": "À quoi reconnaît-on un jeu post-traumatique chez un enfant de moins de 4 ans ?",
+      "enonce": "À quoi reconnaît-on un jeu post-traumatique chez un enfant de moins de 4 ans ?",
       "choix": [
         "Il est plus imaginatif que d'habitude",
         "Il est monotone et répétitif",
@@ -1183,19 +1309,19 @@
       "id": "PTR-C06-Q011",
       "notion": "PTR-C06-N14",
       "type": "flash",
-      "enonce": "Pourquoi les critères classiques du PTSD conviennent-ils mal au jeune enfant ?",
-      "reponse": "Huit d'entre eux demandent une description verbale.",
-      "explication": "On se tourne donc vers les comportements observables : régression, nouvelles peurs.",
+      "enonce": "Pourquoi les critères classiques du PTSD conviennent-ils mal au jeune enfant ?",
+      "reponse": "Huit d'entre eux demandent une description verbale, or le jeune enfant n'a pas encore les mots pour décrire ce qu'il ressent.",
+      "explication": "De plus, il ne rapporte pas ses symptômes spontanément.\nOn se tourne donc vers les comportements observables : régression, nouvelles peurs.",
       "difficulte": 2,
-      "source": "Enfant dia 35",
+      "source": "Enfant dias 35-36",
       "origine": "generee"
     },
     {
       "id": "PTR-C06-Q012",
       "notion": "PTR-C06-N15",
       "type": "flash",
-      "enonce": "Pour quelles trois raisons les parents évaluent-ils mal la détresse de leur enfant ?",
-      "reponse": "① L'enfant la cache\n② Ils la dénient\n③ Ils ont eux-mêmes un PTSD",
+      "enonce": "Pour quelles trois raisons les parents évaluent-ils mal la détresse de leur enfant ?",
+      "reponse": "① Soit l'enfant la cache\n② Soit ils la dénient\n③ Soit ils souffrent eux-mêmes de PTSD",
       "explication": "Ils restent utiles au diagnostic, mais ils ne suffisent pas.",
       "difficulte": 2,
       "source": "Enfant dia 36",
@@ -1205,20 +1331,20 @@
       "id": "PTR-C06-Q013",
       "notion": "PTR-C06-N10",
       "type": "flash",
-      "enonce": "Quelles sont les trois nouvelles catégories du DSM-5 pour l'enfant ?",
+      "enonce": "Quelles sont les trois nouvelles catégories de troubles liés aux traumatismes chez l'enfant, dans le DSM-5 ?",
       "reponse": "① Trouble réactionnel de l'attachement\n② Désinhibition du contact social\n③ PTSD de l'enfant de 6 ans ou moins",
-      "explication": "Le trouble traumatique développemental n'en fait pas partie : c'est une proposition.",
+      "explication": "Attachement : l'enfant a du mal à créer des liens affectifs.\nDésinhibition du contact social : c'est le nom d'un trouble à part entière ; l'enfant est trop sociable avec des inconnus.\nLe trouble traumatique développemental n'en fait pas partie : c'est une proposition.",
       "difficulte": 3,
-      "source": "Enfant dia 29",
+      "source": "Enfant dia 29 ; Synthèse 2025-2026, p. 106",
       "origine": "generee"
     },
     {
       "id": "PTR-C06-Q014",
       "notion": "PTR-C06-N11",
       "type": "flash",
-      "enonce": "Quels sont les trois facteurs de risque de PTSD chez l'enfant ?",
-      "reponse": "① Événement récent\n② Traumas cumulés\n③ Dimension interpersonnelle",
-      "explication": "Ne pas confondre avec les trois facteurs corrélés : gravité, temps écoulé, détresse des parents.",
+      "enonce": "Quels sont les trois facteurs de risque de PTSD chez l'enfant ?",
+      "reponse": "① Survenue récente de l'événement\n② Présence de traumatismes cumulés\n③ Dimension interpersonnelle de l'événement",
+      "explication": "Ne pas confondre avec les trois facteurs corrélés : gravité, temps écoulé, détresse des parents.",
       "difficulte": 2,
       "source": "Enfant dia 32",
       "origine": "generee"
@@ -1227,7 +1353,7 @@
       "id": "PTR-C06-Q015",
       "notion": "PTR-C06-N05",
       "type": "flash",
-      "enonce": "Quelles sont les cinq formes de maltraitance infantile ?",
+      "enonce": "Quelles sont les cinq formes de maltraitance infantile ?",
       "reponse": "① Négligence\n② Physique\n③ Sexuelle\n④ Psychologique\n⑤ Institutionnelle ou sociétale",
       "explication": "La maltraitance physique est la plus facile à repérer, à cause des traces.",
       "difficulte": 1,
@@ -1238,24 +1364,24 @@
       "id": "PTR-C06-Q016",
       "notion": "PTR-C06-N06",
       "type": "qcm",
-      "enonce": "Pourquoi le cours insiste-t-il sur la négligence ?",
+      "enonce": "Pourquoi le cours insiste-t-il sur la négligence ?",
       "choix": [
-        "Elle laisse des traces faciles à repérer",
-        "Elle est rare, mais toujours très grave",
-        "Elle est la forme la plus médiatisée",
-        "Elle est chronique et nuit au lien affectif"
+        "Elle est facile à repérer, car elle laisse des traces visibles",
+        "Elle est rare, mais toujours très grave quand elle survient",
+        "Elle est la forme la plus médiatisée et la plus signalée",
+        "Elle est chronique et nuit au développement affectif et relationnel"
       ],
       "bonne": 3,
-      "explication": "Elle est fréquente, chronique et très nuisible au développement affectif et relationnel.\nElle ne laisse pas de traces visibles, contrairement à la maltraitance physique.",
+      "explication": "Le cours donne trois raisons : elle est fréquente, chronique, et très négative pour le développement affectif et relationnel.\nL'attachement en fait partie : la négligence est l'une des perturbations du critère A2 du trouble traumatique développemental.\nElle ne laisse pas de traces visibles, contrairement à la maltraitance physique.",
       "difficulte": 2,
-      "source": "Enfant dias 13, 17",
+      "source": "Enfant dias 13, 17, 40",
       "origine": "generee"
     },
     {
       "id": "PTR-C06-Q017",
       "notion": "PTR-C06-N09",
       "type": "flash",
-      "enonce": "Pourquoi le cours dit-il que la pauvreté ou le jeune âge du parent ne sont pas des facteurs de risque « au sens strict » ?",
+      "enonce": "Pourquoi le cours dit-il que la pauvreté ou le jeune âge du parent ne sont pas des facteurs de risque « au sens strict » ?",
       "reponse": "Seule une association statistique est démontrée, sans preuve de causalité.",
       "explication": "Ces éléments sont plus fréquents dans les familles maltraitantes, sans qu'on puisse dire qu'ils causent la maltraitance.",
       "difficulte": 2,
@@ -1266,7 +1392,7 @@
       "id": "PTR-C06-Q018",
       "notion": "PTR-C06-N17",
       "type": "qcm",
-      "enonce": "Pourquoi est-il risqué de prendre les troubles dissociatifs d'un enfant pour une psychose ?",
+      "enonce": "Pourquoi est-il risqué de prendre les troubles dissociatifs d'un enfant pour une psychose ?",
       "choix": [
         "Le traitement peut aggraver les troubles",
         "L'enfant n'a jamais d'hallucinations",
@@ -1274,7 +1400,7 @@
         "La psychose n'existe pas chez l'enfant"
       ],
       "bonne": 0,
-      "explication": "L'hospitalisation ajoute un stress, isole l'enfant et l'éloigne de ses soutiens.\nHallucinations et comportements incohérents existent bien dans la dissociation : c'est ce qui trompe.",
+      "explication": "L'hospitalisation ajoute un stress, isole l'enfant et l'éloigne de ses soutiens.\nHallucinations et comportements incohérents existent bien dans la dissociation : c'est ce qui trompe.",
       "difficulte": 2,
       "source": "Enfant dia 38",
       "origine": "generee"
@@ -1283,9 +1409,9 @@
       "id": "PTR-C06-Q019",
       "notion": "PTR-C06-N18",
       "type": "flash",
-      "enonce": "Chez l'enfant, que favorise l'activation répétée de la réponse au stress, et au détriment de quoi (Ford et Courtois, 2013) ?",
-      "reponse": "Un cerveau orienté vers la survie (survival brain), au détriment d'un cerveau orienté vers l'exploration (learning brain).",
-      "explication": "Le premier surveille et anticipe les menaces ; le second explore et découvre.",
+      "enonce": "À force de réagir au stress, le cerveau de l'enfant s'oriente vers une fonction et en néglige une autre. Lesquelles (Ford et Courtois, 2013) ?",
+      "reponse": "Il s'oriente vers la survie (survival brain), au détriment de l'exploration (learning brain).",
+      "explication": "Cerveau de survie : il surveille et anticipe les menaces.\nCerveau d'exploration : il s'ouvre, explore et découvre, ce qui permet d'apprendre.",
       "difficulte": 2,
       "source": "Enfant dia 42",
       "origine": "generee"
@@ -1294,9 +1420,9 @@
       "id": "PTR-C06-Q020",
       "notion": "PTR-C06-N19",
       "type": "flash",
-      "enonce": "Quels sont les deux types d'exposition du critère A du trouble traumatique développemental ?",
-      "reponse": "① Une victimisation interpersonnelle\n② Une perturbation de l'attachement avec la figure principale",
-      "explication": "Il faut les deux.\nCe trouble est l'équivalent du trauma complexe chez l'enfant.",
+      "enonce": "Quels sont les deux types d'exposition du critère A du trouble traumatique développemental ?",
+      "reponse": "① Une victimisation interpersonnelle\n② Une perturbation de l'attachement avec la figure d'attachement principale",
+      "explication": "Il faut les deux.\nVictimisation : victime ou témoin de violences.\nPerturbation : séparation prolongée, négligence ou violence de la part de la personne qui s'occupe le plus de l'enfant.",
       "difficulte": 3,
       "source": "Enfant dias 39-40",
       "origine": "generee",
@@ -1308,17 +1434,17 @@
       "id": "PTR-C06-Q021",
       "notion": "PTR-C06-N20",
       "type": "qcm",
-      "enonce": "À quoi correspond le trouble traumatique développemental ?",
+      "enonce": "À quoi correspond le trouble traumatique développemental ?",
       "choix": [
         "Au PTSD des enfants de 6 ans ou moins",
-        "À l'équivalent du trauma complexe chez l'enfant",
-        "Au trouble réactionnel de l'attachement",
-        "À une forme de TDAH après un accident"
+        "À l'équivalent, chez l'enfant, du trauma complexe",
+        "Au trouble réactionnel de l'attachement du DSM-5",
+        "À une forme de TDAH apparue après un accident"
       ],
       "bonne": 1,
-      "explication": "Ford et al. (2018) le proposent comme équivalent du trauma complexe chez l'enfant et l'adolescent.\nIl n'est pas dans le DSM-5.",
+      "explication": "Le cours l'écrit ainsi : équivalent du C-PTSD chez l'enfant (Ford et al., 2018).\nÉquivalent ne veut pas dire identique : il a son propre critère A, et peut évoluer vers un trauma complexe.\nIl n'est pas dans le DSM-5.",
       "difficulte": 2,
-      "source": "Enfant dias 39, 53",
+      "source": "Enfant dias 39, 53 ; Notes de cours",
       "origine": "generee",
       "refs": [
         "PTR-C06-R01"
@@ -1328,7 +1454,7 @@
       "id": "PTR-C06-Q022",
       "notion": "PTR-C06-N21",
       "type": "qcm",
-      "enonce": "Un enfant de 6 ans demande quand son grand-père mort va revenir. Comment l'expliquer ?",
+      "enonce": "Un enfant de 6 ans demande quand son grand-père mort va revenir. Comment l'expliquer ?",
       "choix": [
         "Par un déni post-traumatique",
         "Par la pensée magique de son âge",
@@ -1345,9 +1471,9 @@
       "id": "PTR-C06-Q023",
       "notion": "PTR-C06-N26",
       "type": "flash",
-      "enonce": "En quoi consiste la « double protection » des parents pendant l'événement ?",
+      "enonce": "En quoi consiste la « double protection » des parents pendant l'événement ?",
       "reponse": "① Protéger l'enfant dans la réalité\n② Renforcer sa croyance en leur rôle protecteur",
-      "explication": "Si le parent est en détresse, son traumatisme peut devenir un agent de trauma pour l'enfant.",
+      "explication": "Si le parent est en détresse, son propre traumatisme peut traumatiser l'enfant à son tour : le cours parle d'« agent de trauma ».",
       "difficulte": 2,
       "source": "Enfant dia 54",
       "origine": "generee"
@@ -1356,18 +1482,18 @@
       "id": "PTR-C06-Q024",
       "notion": "PTR-C06-N28",
       "type": "flash",
-      "enonce": "Quelles sont les quatre formes de contamination du trauma dans la famille, selon Figley (1995) ?",
+      "enonce": "Selon Figley (1995), un trauma peut toucher une famille de quatre façons. Lesquelles ?",
       "reponse": "① Simultané\n② Vicariant\n③ Intrafamilial\n④ Chiasmal ou secondaire",
-      "explication": "Simultané : tous en même temps.\nIntrafamilial : un ou plusieurs membres provoquent un traumatisme chez un ou plusieurs autres membres.",
+      "explication": "Simultané : tous sont atteints en même temps.\nVicariant : un seul est atteint, son récit touche les autres.\nIntrafamilial : un ou plusieurs membres provoquent un traumatisme chez un ou plusieurs autres membres.\nChiasmal ou secondaire : un seul est atteint, puis le traumatisme se propage.\nLe cours les appelle les quatre catégories de contamination du trauma dans la famille.",
       "difficulte": 3,
-      "source": "Enfant dia 58",
+      "source": "Enfant dia 58 ; Notes d'une étudiante, p. 59",
       "origine": "generee"
     },
     {
       "id": "PTR-C06-Q025",
       "notion": "PTR-C06-N28",
       "type": "qcm",
-      "enonce": "Un père violent traumatise son fils et sa compagne. De quelle contamination familiale s'agit-il ?",
+      "enonce": "Un père violent traumatise son fils et sa compagne. De quelle contamination familiale s'agit-il ?",
       "choix": [
         "Simultanée",
         "Vicariante",
@@ -1375,7 +1501,7 @@
         "Chiasmale ou secondaire"
       ],
       "bonne": 2,
-      "explication": "Un ou plusieurs membres de la famille provoquent le traumatisme chez les autres : c'est l'intrafamilial.\nSimultané voudrait dire que toute la famille subit le même événement.",
+      "explication": "Un ou plusieurs membres de la famille provoquent le traumatisme chez un ou plusieurs autres membres : c'est l'intrafamilial.\nSimultané voudrait dire que toute la famille subit le même événement.",
       "difficulte": 2,
       "source": "Enfant dia 58",
       "origine": "generee"
@@ -1384,7 +1510,7 @@
       "id": "PTR-C06-Q026",
       "notion": "PTR-C06-N29",
       "type": "qcm",
-      "enonce": "Pourquoi croit-on, à tort, que la plupart des enfants maltraités deviennent maltraitants ?",
+      "enonce": "Pourquoi croit-on, à tort, que la plupart des enfants maltraités deviennent maltraitants ?",
       "choix": [
         "On ne repère que les familles où elle se répète",
         "Les études suivent les enfants trop longtemps",
@@ -1404,21 +1530,22 @@
       "id": "PTR-C06-Q027",
       "notion": "PTR-C06-N30",
       "type": "flash",
-      "enonce": "Qu'est-ce que le score ACE ?",
+      "enonce": "Qu'est-ce que le score ACE ?",
       "reponse": "Le nombre de catégories d'expériences défavorables vécues avant 18 ans.",
-      "explication": "ACE : expériences défavorables de l'enfance.\nOn compte les catégories, pas le nombre d'événements.",
+      "explication": "ACE : expériences défavorables de l'enfance.\nOn compte les catégories, pas le nombre d'événements.",
       "difficulte": 2,
       "source": "Enfant dia 65",
       "origine": "generee",
       "refs": [
         "PTR-C06-R05"
-      ]
+      ],
+      "retiree": true
     },
     {
       "id": "PTR-C06-Q028",
       "notion": "PTR-C06-N30",
       "type": "flash",
-      "enonce": "Quels sont les trois grands groupes de catégories ACE ?",
+      "enonce": "Quels sont les trois grands groupes de catégories ACE ?",
       "reponse": "① Maltraitance\n② Négligence\n③ Dysfonctionnement dans le ménage",
       "explication": "Le troisième comprend l'addiction, la violence contre la mère, la maladie mentale, la séparation et l'incarcération.",
       "difficulte": 2,
@@ -1432,7 +1559,7 @@
       "id": "PTR-C06-Q029",
       "notion": "PTR-C06-N32",
       "type": "qcm",
-      "enonce": "Qu'est-ce qui caractérise la mère d'un jeune enfant résilient, selon le cours ?",
+      "enonce": "Qu'est-ce qui caractérise la mère d'un jeune enfant résilient, selon le cours ?",
       "choix": [
         "Elle évite de parler de l'événement",
         "Elle cache toujours ses émotions",
@@ -1452,7 +1579,7 @@
       "id": "PTR-C06-Q030",
       "notion": "PTR-C06-N33",
       "type": "flash",
-      "enonce": "Sur quelles théories repose la psychothérapie parent-enfant, et qui vise-t-elle ?",
+      "enonce": "Sur quelles théories repose la psychothérapie parent-enfant, et qui vise-t-elle ?",
       "reponse": "Les théories de l'attachement.\nElle vise la dyade parent-enfant.",
       "explication": "Elle est efficace pour le rétablissement après un traumatisme.",
       "difficulte": 2,
@@ -1466,7 +1593,7 @@
       "id": "PTR-C06-Q031",
       "notion": "PTR-C06-N34",
       "type": "qcm",
-      "enonce": "Après un abus sexuel dans l'enfance, quelle stratégie agit comme un catalyseur des symptômes ?",
+      "enonce": "Après un abus sexuel dans l'enfance, quelle stratégie agit comme un catalyseur des symptômes ?",
       "choix": [
         "Révéler l'abus",
         "Donner un sens à l'abus",
@@ -1486,38 +1613,63 @@
       "id": "PTR-C06-Q032",
       "notion": "PTR-C06-N31",
       "type": "ouverte",
-      "enonce": "Présentez l'étude ACE : ce qu'elle étudie, les trois groupes de catégories, le score, la relation dose-réponse et les conséquences. Aucun chiffre n'est attendu.",
-      "reponse_modele": "① Ce que c'est.\nACE veut dire Adverse Childhood Experiences, les expériences défavorables de l'enfance.\nC'est une grande étude épidémiologique de Felitti et al. (1998).\nElle examine les effets de ces expériences tout au long de la vie.\n\n② Trois groupes de catégories.\nLa maltraitance : physique, sexuelle, psychologique.\nLa négligence : affective, physique.\nLe dysfonctionnement dans le ménage : addiction, violence contre la mère, maladie mentale, séparation, incarcération.\n\n③ Le score ACE.\nC'est le nombre de catégories vécues avant 18 ans.\nOn compte les catégories, pas les événements.\n\n④ La relation dose-réponse.\nLa dose est le nombre de catégories, la réponse est l'apparition d'un problème de santé.\nPlus il y a d'ACE, plus il y a de problèmes de santé.\n\n⑤ Les conséquences.\nProblèmes émotionnels graves et persistants, comportements à risque, problèmes sociaux.\nMaladies et incapacités à l'âge adulte, plus de dépenses de soins, espérance de vie plus basse.\nPour Felitti (2003), c'est le déterminant de la santé le plus puissant.",
+      "enonce": "Présentez l'étude ACE : ce qu'elle étudie, les trois groupes de catégories, le score, la relation dose-réponse et les conséquences. Aucun chiffre n'est attendu.",
+      "reponse_modele": "① Ce que c'est.\nACE veut dire Adverse Childhood Experiences, les expériences défavorables (ou aversives) de l'enfance.\nC'est une grande étude épidémiologique de Felitti et al. (1998).\nElle examine les effets de ces expériences tout au long de la vie.\n\n② Trois groupes de catégories.\nLa maltraitance : physique, sexuelle, psychologique.\nLa négligence : affective, physique.\nLe dysfonctionnement dans le ménage : addiction, violence contre la mère, maladie mentale, séparation, incarcération.\n\n③ Le score ACE.\nC'est le nombre de catégories vécues avant 18 ans.\nOn compte les catégories, pas les événements.\n\n④ La relation dose-réponse.\nLa dose est le nombre de catégories, la réponse est l'apparition d'un problème de santé.\nPlus il y a d'ACE, plus il y a de problèmes de santé.\n\n⑤ Les conséquences.\nProblèmes émotionnels graves et persistants, comportements à risque, problèmes sociaux.\nMaladies et incapacités à l'âge adulte, plus de dépenses de soins, espérance de vie plus basse.\nPour Felitti (2003), c'est le déterminant de la santé le plus puissant.",
       "criteres": [
         {
-          "texte": "Expériences défavorables de l'enfance ; effets étudiés tout au long de la vie",
+          "texte": "Expériences défavorables de l'enfance ; effets étudiés tout au long de la vie",
           "points": 2
         },
         {
-          "texte": "Trois groupes : maltraitance, négligence, dysfonctionnement dans le ménage, avec un exemple chacun",
+          "texte": "Trois groupes : maltraitance, négligence, dysfonctionnement dans le ménage, avec un exemple chacun",
           "points": 2.5
         },
         {
-          "texte": "Score : nombre de catégories avant 18 ans, pas d'événements",
+          "texte": "Score : nombre de catégories avant 18 ans, pas d'événements",
           "points": 1.5
         },
         {
-          "texte": "Dose-réponse : plus de catégories, plus de problèmes de santé",
+          "texte": "Dose-réponse : plus de catégories, plus de problèmes de santé",
           "points": 2
         },
         {
-          "texte": "Au moins trois conséquences : émotionnelles, comportementales, sociales, physiques",
+          "texte": "Au moins trois conséquences : émotionnelles, comportementales, sociales, physiques",
           "points": 2
         }
       ],
       "longueur": "12 lignes environ",
-      "explication": "Suivez le fil : une enfance difficile, un score, puis des effets sur la santé.\nLe cours parle d'une relation « causale linéaire » ; l'article décrit une association graduée.\nLes taux et le nombre de participants sont hors examen.",
+      "explication": "Suivez le fil : une enfance difficile, un score, puis des effets sur la santé.\nLe cours parle d'une relation « causale linéaire » ; l'article décrit une association graduée.\nLes taux et le nombre de participants sont hors examen.",
       "difficulte": 2,
-      "source": "Enfant dias 63-67 ; Notes d'une étudiante, p. 60-61",
+      "source": "Enfant dias 63-67 ; Notes d'une étudiante, p. 60-61",
       "origine": "generee",
       "refs": [
         "PTR-C06-R05"
       ]
+    },
+    {
+      "id": "PTR-C06-Q033",
+      "notion": "PTR-C06-N31",
+      "type": "flash",
+      "enonce": "Que sont les ACE, et que montre l'étude de Felitti et al. (1998) ?",
+      "reponse": "Les expériences défavorables (ou aversives) de l'enfance.\nPlus elles se cumulent, plus le risque de problèmes de santé augmente.",
+      "explication": "ACE : Adverse Childhood Experiences.\nCe qui compte est le nombre de catégories différentes vécues avant 18 ans (le score), pas le nombre d'événements.\nLes problèmes sont émotionnels, comportementaux, sociaux et physiques.",
+      "difficulte": 1,
+      "source": "Enfant dias 63-67",
+      "origine": "generee",
+      "refs": [
+        "PTR-C06-R05"
+      ]
+    },
+    {
+      "id": "PTR-C06-Q034",
+      "notion": "PTR-C06-N37",
+      "type": "flash",
+      "enonce": "Quel repère de temps distingue le PTSD du trauma complexe de l'enfant ?",
+      "reponse": "PTSD : il y a un avant et un après.\nTrauma complexe : pas d'avant / après net, tout s'est répété depuis l'enfance.",
+      "explication": "Le cerveau s'est câblé de façon inadaptée au cours du développement.\nCela continue d'influencer sept domaines, même quand le danger est passé.",
+      "difficulte": 2,
+      "source": "Enfant dia 51 ; Notes de cours ; Synthèse 2025-2026, p. 114 ; Notes d'une étudiante, p. 59",
+      "origine": "generee"
     }
   ]
 }
