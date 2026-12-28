@@ -7,7 +7,7 @@
   "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 29,
-    "question": 29,
+    "question": 30,
     "reference": 5
   },
   "cours": [
@@ -258,7 +258,21 @@
       ]
     },
     {
-      "titre": "21. Facultatif · Théorie du monde juste",
+      "titre": "21. Vue d'ensemble : les événements et leurs phases",
+      "texte": "#### Les événements\n\n| Événement | À retenir |\n|---|---|\n| **Catastrophe** | Type I si elle est soudaine. Quatre phases, 4 B |\n| **Accident de la route** | Type I. Peur de mourir, évitements, phobie de la conduite |\n| **Agression sexuelle** | Type I ou II. Pouvoir et domination, peu de plaintes, exposition prolongée |\n| **Harcèlement** | Type II typique. Pressions réitérées, symptômes progressifs |\n| **Emprise** | Forme de torture psychologique. Sac de nœuds (Jamoulle, 2021) |\n| **Violence conjugale** | Type II si elle est répétée. Processus évolutif, domination, cycle |\n| **Torture** | Identité atteinte. Quatre traits, DESNOS |\n| **DESNOS** | Trouble de l'âge adulte, traumatismes de l'enfance. Proche de l'état limite (borderline) |\n\nLa **maltraitance infantile** est traitée dans le chapitre Trauma de l'enfant.\n\n#### Les phases à ne pas confondre\n\n| Sujet | Phases |\n|---|---|\n| **Catastrophe** (4) | Alerte, impact, réaction, phase résolutive |\n| **Panique** (5) | Préparation ou alerte, choc, réactions régressives très archaïques, résolution, complications |\n| **Emprise** (4) | Appropriation, dépossession, domination, soumission |\n| **Violence conjugale** (4) | Tensions, passage à l'acte, invalidation, lune de miel |",
+      "notions": [
+        "PTR-C04-N02",
+        "PTR-C04-N04",
+        "PTR-C04-N06",
+        "PTR-C04-N17",
+        "PTR-C04-N22"
+      ],
+      "sources": [
+        "Regroupement des sections 1 à 20"
+      ]
+    },
+    {
+      "titre": "22. Facultatif · Théorie du monde juste",
       "texte": "**Cette section et la suivante sont facultatives.** La théorie du monde juste est dans les dias, mais absente des notes d'une étudiante de cette année. Aucune question ne porte dessus.\n\n#### Théorie du monde juste, ou *Just World Theory* (Lerner et Miller, 1978)\n\nDes intervenants accordent plus d'attention à un épisode **isolé** qu'à une violence **répétée**. Explication : ils pourraient **blâmer inconsciemment** la victime de violences répétées, et donc y prêter moins attention.\n\n> **Complément (Lerner et Miller, 1978)** : les gens ont besoin de croire que chacun reçoit, en général, ce qu'il mérite. Le cours écrit « Lenner » : l'auteur est Lerner.",
       "notions": [
         "PTR-C04-N24"
@@ -271,7 +285,7 @@
       ]
     },
     {
-      "titre": "22. Facultatif · Processus de domination conjugale",
+      "titre": "23. Facultatif · Processus de domination conjugale",
       "texte": "**Absent des dias.** Ce modèle vient d'un schéma des notes d'une étudiante de cette année : le *Processus de Domination Conjugale* (PDC), « un modèle interactif et évolutif en violence conjugale » (La Séjournelle, 2008). Voici ce que montre le schéma, rien de plus.\n\n#### Le départ\n\nUne relation conjugale **sécurisante**, avec la socialisation et les antécédents de **domination** et de **victimisation**.\n\n#### Deux personnes, face à face\n\n- **Personne dominante : stratégies de domination**. Tension ; agressions psychologiques, sexuelles, physiques ; contrôle économique et social ; dénégation, attrition, réconciliation.\n- **Personne dominée : positionnement de protection**. Négation, subordination, survie, négociation, contre-pouvoir, résistance.\n- **Entre les deux** : la **justification**.\n- **Autour** : les **réseaux sociaux** (primaires, secondaires, tertiaires).\n\n#### Les co-apprentissages\n\nLa **domination** chez l'une et la **victimisation** chez l'autre vont chacune de « − − − » à « + + + ». L'**intention du dominant** et l'**intention de la dominée** sont placées entre les deux.\n\n#### La nature de la dynamique\n\nDu bas vers le haut du schéma :\n\n1. **à risque** de devenir fonctionnelle ou chaotique ;\n2. **fonctionnelle** ;\n3. **fonctionnelle permanente** ;\n4. **chaotique**, avec l'épisode chaotique.\n\n#### Le retour au départ\n\nLes tentatives **persistent** pour établir, maintenir, consolider ou rétablir une position dominante. L'intensification s'observe à la variation, à la fréquence et à l'amplitude.",
       "notions": [
         "PTR-C04-N20"
@@ -973,16 +987,17 @@
       "id": "PTR-C04-Q014",
       "notion": "PTR-C04-N12",
       "type": "qcm",
-      "enonce": "Comment les relations sexuelles forcées dans le couple sont-elles souvent perçues, selon Logan et al. (2007) ?",
+      "enonce": "Selon Logan, Cole et Shannon (2007), comment les relations sexuelles forcées dans le couple ont-elles tendance à être perçues ?",
       "choix": [
-        "Comme un devoir conjugal",
-        "Comme une violence reconnue",
-        "Comme un signe de jalousie"
+        "Comme un « devoir » conjugal",
+        "Comme une forme de violence",
+        "Comme un acte de pouvoir et de domination",
+        "Comme une atteinte aux droits fondamentaux"
       ],
       "bonne": 0,
-      "explication": "Elles sont vues comme un « devoir » conjugal, et non comme une violence.",
+      "explication": "On a tendance à y voir un « devoir » conjugal, et non une forme de violence.\nPouvoir, domination et atteinte aux droits fondamentaux : c'est ainsi que le cours décrit l'agression sexuelle, pas la façon dont elle est perçue dans le couple.",
       "difficulte": 1,
-      "source": "Types d'événements dia 25",
+      "source": "Types d'événements dias 21 et 25",
       "origine": "generee"
     },
     {
@@ -991,13 +1006,14 @@
       "type": "qcm",
       "enonce": "À propos de l'exposition prolongée après une agression sexuelle, quelle affirmation est juste ?",
       "choix": [
-        "Elle évite de parler de l'événement",
-        "Elle fonctionne sans alliance forte",
-        "Elle expose aussi le thérapeute",
-        "Elle apaise aussitôt l'entourage"
+        "Elle confronte une seule fois la personne à ses souvenirs",
+        "Elle se passe d'une alliance thérapeutique forte",
+        "Elle comporte un risque de traumatisme vicariant",
+        "Elle calme rapidement la colère de l'entourage",
+        "Elle n'est éprouvante que pour la victime"
       ],
       "bonne": 2,
-      "explication": "Elle est éprouvante pour la victime, l'entourage et le thérapeute, exposé au traumatisme vicariant.\nElle confronte aux souvenirs au lieu de les éviter, et demande une alliance forte.",
+      "explication": "Le thérapeute est exposé au traumatisme vicariant : la technique est éprouvante pour la victime, pour son entourage et pour lui.\nLa confrontation est répétée, demande une alliance forte, et l'entourage peut réagir par la colère.",
       "difficulte": 2,
       "source": "Types d'événements dia 27",
       "origine": "generee"
@@ -1017,17 +1033,17 @@
       "id": "PTR-C04-Q017",
       "notion": "PTR-C04-N15",
       "type": "qcm",
-      "enonce": "Pourquoi le cours oppose-t-il harcèlement moral et stress aigu ?",
+      "enonce": "Selon le cours, qu'est-ce qui fait du harcèlement moral le contraire du stress aigu ?",
       "choix": [
-        "Il ne provoque aucun symptôme",
+        "Il détruit psychiquement la personne",
         "Ses symptômes apparaissent progressivement",
-        "Il ne touche que des personnes fragiles",
-        "Il suit un événement unique et brutal"
+        "Il peut réactiver des traumatismes anciens",
+        "Il entraîne une anxiété permanente"
       ],
       "bonne": 1,
-      "explication": "Les symptômes s'installent peu à peu, parfois sans qu'on les remarque.\nDans le stress aigu, ils suivent de près un événement précis.",
+      "explication": "Les symptômes s'installent peu à peu, parfois de façon imperceptible.\nLes trois autres propositions sont vraies, mais elles décrivent les effets du harcèlement moral, pas ce qui l'oppose au stress aigu.",
       "difficulte": 2,
-      "source": "Types d'événements dia 29",
+      "source": "Types d'événements dias 29-31",
       "origine": "generee"
     },
     {
@@ -1077,17 +1093,17 @@
       "id": "PTR-C04-Q021",
       "notion": "PTR-C04-N20",
       "type": "qcm",
-      "enonce": "Qu'est-ce qui distingue la violence conjugale d'un conflit de couple ?",
+      "enonce": "Selon le cours, qu'est-ce qui distingue la violence conjugale d'un simple conflit de couple ?",
       "choix": [
-        "La présence de reproches",
-        "La domination d'un partenaire",
-        "Le début de la relation",
-        "Le désaccord sur l'argent"
+        "Des reproches et des querelles",
+        "La domination d'un partenaire sur l'autre",
+        "La recherche d'une négociation ou d'une concession",
+        "Un début après des années de vie commune"
       ],
       "bonne": 1,
-      "explication": "La domination d'un partenaire sur l'autre, avec l'intensité, la fréquence et la mise en danger.\nDes reproches existent aussi dans un conflit ordinaire.",
+      "explication": "La domination d'un partenaire sur l'autre, avec l'intensité, la fréquence et la mise en danger.\nDes reproches existent aussi dans un conflit ordinaire. L'agresseur, lui, ne cherche ni négociation ni concession.\nLa violence peut commencer à tout moment, dès le début ou après des années.",
       "difficulte": 1,
-      "source": "Types d'événements dia 42",
+      "source": "Types d'événements dias 42 et 48",
       "origine": "generee"
     },
     {
@@ -1200,6 +1216,43 @@
       "difficulte": 3,
       "source": "Types d'événements dias 76, 78",
       "origine": "generee"
+    },
+    {
+      "id": "PTR-C04-Q030",
+      "notion": "PTR-C04-N16",
+      "type": "ouverte",
+      "enonce": "Qu'est-ce que l'emprise psychologique ? Décrivez ses quatre phases, puis expliquez l'image du « sac de nœuds » (Jamoulle, 2021).",
+      "reponse_modele": "① La définition.\nUne certaine forme de torture psychologique.\nElle neutralise le désir de l'autre et abolit l'altérité, par la séduction ou par la force.\nLa victime est sur la défensive ; ses capacités de penser et de ressentir sont anesthésiées.\n\n② Les quatre phases, circulaires, avec des allers-retours.\nAppropriation : l'agresseur montre les bienfaits de la relation, la victime s'accroche.\nDépossession : il lui retire ses ressources, comme l'entourage ou l'argent.\nDomination : elle comprend qu'il y a un problème, mais elle est déjà isolée.\nSoumission : elle tolère l'intolérable ; c'est la dépersonnalisation.\n\n③ Le sac de nœuds.\nSix nœuds, plus ou moins serrés : vulnérabilités, mauvaise rencontre, machinerie de l'emprise, dépendance et secret, absence de recours, risque de répétition.\nEn thérapie, on choisit par quel nœud commencer.\n\n④ Le dénouement, antidote à la disqualification.\nLes nœuds se défont mutuellement :\n– imaginer une autre vie ;\n– se réveiller ;\n– se détacher et comprendre ;\n– se réanimer et en parler ;\n– trouver de l'aide ;\n– faire de son expérience un savoir.",
+      "criteres": [
+        {
+          "texte": "Définition : torture psychologique, désir neutralisé, altérité abolie",
+          "points": 2.5
+        },
+        {
+          "texte": "Vécu de la victime : défensive, pensée et ressenti anesthésiés",
+          "points": 1.5
+        },
+        {
+          "texte": "Quatre phases nommées dans l'ordre",
+          "points": 3
+        },
+        {
+          "texte": "Progression circulaire, avec des allers-retours",
+          "points": 1
+        },
+        {
+          "texte": "Au moins trois nœuds, dont la machinerie de l'emprise",
+          "points": 2
+        }
+      ],
+      "longueur": "15 lignes environ",
+      "explication": "Le dénouement complète la réponse, mais il n'est pas compté dans les critères.\nL'explication de chaque phase vient des notes d'une étudiante.",
+      "difficulte": 3,
+      "source": "Types d'événements dias 32-40 ; notes d'une étudiante, p. 32",
+      "origine": "generee",
+      "refs": [
+        "PTR-C04-R02"
+      ]
     }
   ]
 }
