@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aucune requête possible depuis cette page : la progression ne peut pas partir en ligne. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Suivi Revisea</title>
+<style>
+:root { --fond: #F6F6F3; --surface: #FFFFFF; --texte: #1A1C20; --texte-2: #575C66; --trait: #DCDDD8; --btn-fond: #1A1C20; --btn-texte: #FFFFFF;
+  --trv: #0A87A3; --lif: #D4A900; --ptr: #E0621B; --int: #7A4CCF; --rel: #5B9A2B; }
+@media (prefers-color-scheme: dark) { :root { --fond: #111215; --surface: #1B1D21; --texte: #ECEDEF; --texte-2: #A4A8B0; --trait: #33363C; --btn-fond: #ECEDEF; --btn-texte: #111215;
+  --trv: #3BBAD6; --lif: #E8C23A; --ptr: #F47C52; --int: #AD8CF2; --rel: #8FCB5A; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 16px/24px Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 20px 20px 48px; display: flex; flex-direction: column; gap: 16px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 22px; line-height: 28px; }
+h2 { font-size: 18px; line-height: 26px; margin-top: 12px; }
+h3 { font-size: 16px; line-height: 22px; }
+.petit { font-size: 14px; line-height: 20px; color: var(--texte-2); }
+.bloc { background: var(--surface); border: 1px solid var(--trait); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 8px; overflow-wrap: anywhere; }
+.approche { display: flex; flex-direction: column; gap: 12px; }
+.approche .bloc { border-left: 4px solid var(--app); }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 2px; border-top: 1px solid var(--trait); text-align: right; font-size: 15px; line-height: 20px; vertical-align: top; }
+th { font-weight: 600; font-size: 13px; }
+thead th { border-top: 0; color: var(--texte-2); }
+tr > :first-child { text-align: left; width: 27%; }
+td small { display: block; font-size: 12px; line-height: 16px; color: var(--texte-2); }
+button { font: inherit; font-weight: 600; min-height: 52px; border: 0; border-radius: 14px; background: var(--btn-fond); color: var(--btn-texte); cursor: pointer; }
+:focus-visible { outline: 2px solid var(--texte); outline-offset: 2px; }
+summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 15px; font-weight: 600; }
+summary::before { content: "▸"; width: 20px; flex: none; }
+details[open] > summary::before { content: "▾"; }
+textarea { width: 100%; height: 220px; font: 13px/18px ui-monospace, Menlo, Consolas, monospace; color: var(--texte); background: var(--surface); border: 1px solid var(--trait); border-radius: 10px; padding: 10px; }
+ol { margin: 0; padding: 0; list-style: none; }
+li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--trait); }
+li:first-child { border-top: 0; }
+li b { font-weight: 600; font-size: 15px; line-height: 20px; }
+li .n { flex: none; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main id="page"><h1>Suivi Revisea</h1><p class="petit" id="attente">Lecture…</p></main>
+<script>
+'use strict';
+// Page de suivi de Revisea, en LECTURE SEULE (demande de Pilotage, 28 déc. 2026).
+// Elle lit la base locale « revisea » de l'appli, sans jamais la créer ni la modifier, et n'envoie rien.
+const NOM = 'revisea';
+const APPROCHES = { TRV: 'Transversale', LIF: 'Lifespan', PTR: 'Psychotraumatique', INT: 'Intégrative / processuelle', REL: 'Relationnelle' };
+const TYPES = { flash: 'Flashcards', qcm: 'QCM', ouverte: 'Ouvertes' };
+const LETTRE = { flash: 'F', qcm: 'Q', ouverte: 'O' };
+const RESULTATS = ['connu', 'moitie', 'rate'];
+const CODE = { connu: 'C', moitie: 'M', rate: 'R' };
+const NB_NOTIONS = 15;
+
+// --- lecture ---------------------------------------------------------------------------------
+/** { chapitres: [fichier…], fiches: Map(id → fiche) }, ou null si la base n'existe pas. */
+async function lireBase() {
+  if (!('indexedDB' in self)) return null;
+  if (indexedDB.databases) {
+    const bases = await indexedDB.databases();
+    if (!bases.some((b) => b.name === NOM)) return null;
+  }
+  const base = await new Promise((ok, ko) => {
+    let absente = false;
+    const req = indexedDB.open(NOM); // sans numéro de version : la version en place, quelle qu'elle soit
+    // appelé seulement si la base n'existe pas : tout annuler, pour ne rien créer
+    req.onupgradeneeded = () => { absente = true; req.transaction.abort(); };
+    req.onsuccess = () => ok(req.result);
+    req.onerror = (ev) => { ev.preventDefault(); if (absente) ok(null); else ko(req.error); };
+  });
+  if (!base) return null;
+  base.onversionchange = () => base.close(); // ne jamais bloquer une mise à jour de l'appli
+  try {
+    if (!['chapitres', 'progression'].every((m) => base.objectStoreNames.contains(m))) return null;
+    return await new Promise((ok, ko) => {
+      const tx = base.transaction(['chapitres', 'progression'], 'readonly');
+      const ch = tx.objectStore('chapitres').getAll();
+      const cles = tx.objectStore('progression').getAllKeys();
+      const fiches = tx.objectStore('progression').getAll();
+      tx.oncomplete = () => ok({
+        chapitres: ch.result.map((e) => e && e.chapitre).filter(Boolean),
+        fiches: new Map(cles.result.map((c, i) => [c, fiches.result[i]])),
+      });
+      tx.onerror = tx.onabort = () => ko(tx.error);
+    });
+  } finally { base.close(); }
+}
+const SOURCE = lireBase;
+
+// --- calcul ----------------------------------------------------------------------------------
+const numero = (id) => Number((/(\d+)$/.exec(id) || [])[1]) || 0;
+const vide = () => ({ total: 0, vues: 0, connu: 0, moitie: 0, rate: 0 });
+const pct = (n, d) => (d ? Math.round((100 * n) / d) : 0);
+
+/** Sans EXE ni questions retirées. Seules comptent les réponses « comptées » (la première du jour), pas les reprises. */
+function calculer({ chapitres, fiches }) {
+  const ordre = Object.keys(APPROCHES);
+  const res = { chapitres: [], notions: [], questions: [], total: vide() };
+  const tries = chapitres.filter((c) => ordre.includes(c.approche))
+    .sort((a, b) => ordre.indexOf(a.approche) - ordre.indexOf(b.approche) || String(a.chapitre).localeCompare(String(b.chapitre)));
+  for (const c of tries) {
+    const l = { code: c.chapitre, approche: c.approche, titre: c.titre, tout: vide(), types: {} };
+    const notions = new Map((c.notions || []).map((n) => [n.id, { titre: n.titre, chapitre: c.chapitre, rates: 0, moities: 0 }]));
+    for (const q of (c.questions || []).filter((x) => !x.retiree).sort((a, b) => numero(a.id) - numero(b.id))) {
+      const t = l.types[q.type] || (l.types[q.type] = vide());
+      const suite = ((fiches.get(q.id) || {}).historique || []).filter((h) => h.compte && RESULTATS.includes(h.resultat)).map((h) => h.resultat);
+      const dernier = suite[suite.length - 1];
+      for (const x of [t, l.tout, res.total]) { x.total += 1; if (dernier) { x.vues += 1; x[dernier] += 1; } }
+      const n = notions.get(q.notion);
+      if (n) { n.rates += suite.filter((r) => r === 'rate').length; n.moities += suite.filter((r) => r === 'moitie').length; }
+      if (dernier === 'rate' || dernier === 'moitie') res.questions.push({ id: q.id, type: q.type, suite });
+    }
+    res.chapitres.push(l);
+    res.notions.push(...[...notions.values()].filter((n) => n.rates));
+  }
+  res.notions.sort((a, b) => b.rates - a.rates || b.moities - a.moities); // tri stable : ordre du cours ensuite
+  return res;
+}
+
+/** Les moins réussis d'abord (part de connu parmi les vues) ; ceux jamais vus à la fin, dans l'ordre du cours. */
+const parReussite = (a, b) => (a.tout.vues ? 0 : 1) - (b.tout.vues ? 0 : 1)
+  || (a.tout.vues ? a.tout.connu / a.tout.vues - b.tout.connu / b.tout.vues : 0)
+  || b.tout.rate - a.tout.rate;
+
+function texteCopie(r, quand) {
+  const d = (x) => `${x.connu}C ${x.moitie}M ${x.rate}R`;
+  const lignes = [
+    `Suivi Revisea · ${quand}`,
+    `Total : ${r.total.vues}/${r.total.total} vues · ${d(r.total)} · ${pct(r.total.connu, r.total.vues)} % connu`,
+    'Dernière réponse comptée (reprises exclues). F flashcards, Q QCM, O ouvertes · C connu, M à moitié, R raté',
+    '', 'CHAPITRES',
+    ...r.chapitres.map((c) => `${c.code} · ${c.tout.vues}/${c.tout.total} vues${c.tout.vues
+      ? ` · ${pct(c.tout.connu, c.tout.vues)} % connu${Object.keys(TYPES).filter((t) => c.types[t] && c.types[t].vues).map((t) => ` · ${LETTRE[t]} ${c.types[t].vues}/${c.types[t].total} : ${d(c.types[t])}`).join('')}` : ''}`),
+    '', `RATÉES OU À MOITIÉ (${r.questions.length}), résultats dans l'ordre`,
+    ...r.questions.map((q) => `${q.id} ${LETTRE[q.type] || '?'} ${q.suite.map((x) => CODE[x]).join(' ')}`),
+  ];
+  return lignes.join('\n');
+}
+
+// --- affichage -------------------------------------------------------------------------------
+function el(nom, attrs, ...enfants) {
+  const n = document.createElement(nom);
+  for (const [k, v] of Object.entries(attrs || {})) { if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  n.append(...enfants.flat().filter((x) => x !== null && x !== undefined));
+  return n;
+}
+const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
+
+function tableau(c) {
+  const cellule = (n, d) => (d ? el('td', {}, String(n), el('small', {}, `${pct(n, d)} %`)) : el('td', {}, '–'));
+  const lignes = Object.keys(TYPES).filter((t) => c.types[t]).map((t) => {
+    const x = c.types[t];
+    return el('tr', { 'data-type': t }, el('th', { scope: 'row' }, TYPES[t]), el('td', {}, `${x.vues}/${x.total}`), RESULTATS.map((r) => cellule(x[r], x.vues)));
+  });
+  return el('table', {}, el('thead', {}, el('tr', {}, ['', 'Vues', 'Connu', 'Moitié', 'Raté'].map((t) => el('th', { scope: 'col' }, t)))), el('tbody', {}, lignes));
+}
+function blocChapitre(c) {
+  const x = c.tout;
+  return el('section', { class: 'bloc', 'data-chapitre': c.code },
+    el('h3', {}, `${c.code.slice(4)} · ${c.titre}`),
+    el('p', { class: 'petit' }, x.vues ? `${x.vues} / ${x.total} vues · ${pct(x.connu, x.vues)} % connu` : `0 / ${x.total} vues · pas commencé`),
+    x.vues ? tableau(c) : null);
+}
+function blocNotions(notions) {
+  const ligne = (n) => el('li', { 'data-rates': n.rates }, el('span', {}, el('b', {}, n.titre), el('br'), el('span', { class: 'petit' }, n.chapitre)), el('span', { class: 'n' }, pluriel(n.rates, 'raté')));
+  const reste = notions.slice(NB_NOTIONS);
+  return el('section', { class: 'bloc', id: 'notions' }, el('ol', {}, notions.slice(0, NB_NOTIONS).map(ligne)),
+    reste.length ? el('details', {}, el('summary', {}, reste.length > 1 ? `Les ${reste.length} suivantes` : 'La suivante'), el('ol', {}, reste.map(ligne))) : null);
+}
+async function copier(texte, zone, bouton) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(texte); ok = true; } catch {
+    zone.closest('details').open = true; zone.focus(); zone.select();
+    try { ok = document.execCommand('copy'); } catch { ok = false; }
+  }
+  bouton.textContent = ok ? 'Copié ✓' : 'Copie impossible : sélectionne le texte ci-dessous';
+  setTimeout(() => { bouton.textContent = 'Copier pour Pilotage'; }, ok ? 2500 : 6000);
+}
+function message(titre, ...lignes) {
+  return el('section', { class: 'bloc', id: 'message' }, el('h3', {}, titre), lignes.map((l) => el('p', {}, l)));
+}
+
+async function demarrer() {
+  const page = document.getElementById('page');
+  const fin = (...n) => { document.getElementById('attente').remove(); page.append(...n.filter(Boolean)); };
+  let donnees;
+  try { donnees = await SOURCE(); } catch (e) {
+    fin(message('Lecture impossible', 'La progression n’a pas pu être lue. Rien n’a été modifié. Ferme Revisea, puis recharge cette page.', `Détail : ${e && e.message ? e.message : e}`));
+    return;
+  }
+  if (!donnees) {
+    fin(message('Aucune donnée de Revisea ici', 'Ce navigateur ne contient pas la progression de Revisea. Ouvre cette page sur le téléphone et dans le navigateur où Revisea est installée (Chrome), sans navigation privée.', 'Rien n’a été créé ni modifié.'));
+    return;
+  }
+  const r = calculer(donnees);
+  const quand = new Date().toLocaleString('fr-BE', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const t = r.total;
+  const zone = el('textarea', { readonly: '', id: 'texte', 'aria-label': 'Texte pour Pilotage' });
+  zone.value = texteCopie(r, quand);
+  const bouton = el('button', { type: 'button', id: 'copier', onclick: () => copier(zone.value, zone, bouton) }, 'Copier pour Pilotage');
+  fin(
+    el('p', { class: 'petit' }, `Lu le ${quand}, en lecture seule. Recharge la page pour l’actualiser.`),
+    !r.chapitres.length ? message('Aucun chapitre chargé', 'Ouvre Revisea en ligne une fois, puis recharge cette page.') : null,
+    r.chapitres.length && !t.vues ? message('Aucune réponse enregistrée', 'Le suivi se remplira après ta première séance.') : null,
+    t.vues ? el('section', { class: 'bloc', id: 'total' }, el('h3', {}, `${t.vues} / ${t.total} questions vues`),
+      el('p', {}, [['Connu', t.connu], ['À moitié', t.moitie], ['Raté', t.rate]].map(([m, n]) => `${m} ${n} (${pct(n, t.vues)} %)`.replace(/ /g, '\u00a0')).join(' · ')),
+      el('p', { class: 'petit' }, 'D’après la dernière réponse comptée de chaque question : la première du jour, sans les reprises. Pourcentages sur les questions vues.')) : null,
+    r.chapitres.length ? bouton : null,
+    r.chapitres.length ? el('details', {}, el('summary', {}, 'Voir le texte à copier'), zone) : null,
+    ...Object.keys(APPROCHES).map((a) => {
+      const chs = r.chapitres.filter((c) => c.approche === a).sort(parReussite);
+      return chs.length ? el('section', { class: 'approche', 'data-approche': a, style: `--app: var(--${a.toLowerCase()})` }, el('h2', {}, `${a} · ${APPROCHES[a]}`), chs.map(blocChapitre)) : null;
+    }),
+    r.notions.length ? el('h2', {}, 'Notions les plus ratées') : null,
+    r.notions.length ? el('p', { class: 'petit' }, 'Nombre de ratés comptés depuis le début, toutes les questions de la notion réunies.') : null,
+    r.notions.length ? blocNotions(r.notions) : null,
+  );
+}
+demarrer();
+</script>
+</body>
+</html>
