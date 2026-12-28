@@ -4,10 +4,10 @@
   "chapitre": "LIF-C05",
   "ordre": 5,
   "titre": "Troubles anxieux dans le vieillissement",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 38,
-    "question": 33,
+    "question": 34,
     "reference": 41
   },
   "cours": [
@@ -349,12 +349,13 @@
     },
     {
       "titre": "24. Anxiété ou dépression ? Le futur contre le passé",
-      "texte": "| **Anxiété** | **Dépression** |\n|---|---|\n| **Temps** : le **futur** : prévoir le pire, anticiper | **Temps** : le **passé** : ruminations |\n| **Mots** : « Quelque chose de grave pourrait m'arriver, ou à quelqu'un que j'aime. » | **Mots** : « J'étais capable autrefois. » « Je ne suis pas bon. » « Je suis un fardeau. » |\n| **Signes** : Hypervigilance, nervosité, agitation, tensions musculaires | **Signes** : Perte de motivation et d'intérêt, impuissance, ralentissement |\n| **Nuit** : Insomnie d'**endormissement** | **Nuit** : **Réveil précoce** |\n\n**Piège** : dans la dépression, la tristesse n'est **pas toujours présente**.\n\n**En commun, donc trompeurs** : fatigabilité, irritabilité et agressivité, difficultés de concentration, insomnie.\n\n#### Trois familles de symptômes\n\n- **Anxiété seule** : palpitations, souffle court, inquiétudes excessives, évitement des situations qui font peur.\n- **Dépression seule** : tristesse, pleurs.\n\n| Famille | Dans **les deux** |\n|---|---|\n| **Physiques** | Tensions, douleurs chroniques, problèmes digestifs, insomnie, fatigue |\n| **Cognitifs et émotionnels** | Perte de concentration, irritabilité, indécision, faible estime de soi |\n| **Comportementaux** | Difficultés relationnelles, isolement, sédentarité, journées désorganisées, agitation ; sucre, tabac, café, alcool |\n\n*(d'après Grenier, 2023)*",
+      "texte": "| **Anxiété** | **Dépression** |\n|---|---|\n| **Temps** : le **futur** : prévoir le pire, anticiper | **Temps** : le **passé** : ruminations |\n| **Mots** : « Quelque chose de grave pourrait m'arriver, ou à quelqu'un que j'aime. » | **Mots** : « J'étais capable autrefois. » « Je ne suis pas bon. » « Je suis un fardeau. » |\n| **Signes** : Hypervigilance, nervosité, agitation, tensions musculaires | **Signes** : Perte de motivation et d'intérêt, impuissance, ralentissement |\n| **Nuit** : Insomnie d'**endormissement** | **Nuit** : **Réveil précoce** |\n\n**À relier à LIF-C04 (section 8)** :\n\n- **Anxiété** : « Et si quelque chose arrivait ? » On se retire par **peur**.\n- **Dépression** : « Plus rien ne changera. » On se retire par **perte d'intérêt** ou d'énergie.\n\n**Piège** : dans la dépression, la tristesse n'est **pas toujours présente**.\n\n**En commun, donc trompeurs** : fatigabilité, irritabilité et agressivité, difficultés de concentration, insomnie.\n\n#### Trois familles de symptômes\n\n- **Anxiété seule** : palpitations, souffle court, inquiétudes excessives, évitement des situations qui font peur.\n- **Dépression seule** : tristesse, pleurs.\n\n| Famille | Dans **les deux** |\n|---|---|\n| **Physiques** | Tensions, douleurs chroniques, problèmes digestifs, insomnie, fatigue |\n| **Cognitifs et émotionnels** | Perte de concentration, irritabilité, indécision, faible estime de soi |\n| **Comportementaux** | Difficultés relationnelles, isolement, sédentarité, journées désorganisées, agitation ; sucre, tabac, café, alcool |\n\n*(d'après Grenier, 2023)*",
       "notions": [
         "LIF-C05-N29"
       ],
       "sources": [
-        "Troubles anxieux dias 73-74"
+        "Troubles anxieux dias 73-74",
+        "Anxiété et dépression dia 13"
       ]
     },
     {
@@ -1256,7 +1257,7 @@
     {
       "id": "LIF-C05-N29",
       "titre": "Anxiété ou dépression : futur ou passé",
-      "definition": "Anxiété : regarde le futur, prévoit le pire.\nDépression : regarde le passé, rumine.",
+      "definition": "① Temps\nAnxiété : le futur, prévoir le pire\nDépression : le passé, ruminer\n② Phrase type\nAnxiété : « Et si quelque chose arrivait ? »\nDépression : « Plus rien ne changera. »\n③ Retrait\nAnxiété : par peur\nDépression : par perte d'intérêt ou d'énergie\n④ Sommeil\nAnxiété : insomnie d'endormissement\nDépression : réveil précoce",
       "idee_cle": "Fatigue, irritabilité, concentration et insomnie sont communes, donc trompeuses.",
       "auteurs": [
         "Grenier (2023)"
@@ -1266,7 +1267,8 @@
         "Dans la dépression, la tristesse n'est pas toujours présente."
       ],
       "sources": [
-        "Troubles anxieux dias 73-74"
+        "Troubles anxieux dias 73-74",
+        "Anxiété et dépression dia 13"
       ],
       "liens": [
         "LIF-C05-N05",
@@ -1301,7 +1303,7 @@
     {
       "id": "LIF-C05-N31",
       "titre": "Dépression ou deuil",
-      "definition": "① Après un décès, la tristesse est d'abord un deuil, pas une maladie\n② Émotions : elles fluctuent dans le deuil ; dans la dépression, le négatif ne lâche pas\n③ Confiance en soi : gardée dans le deuil ; la personne déprimée se dévalorise\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
+      "definition": "① Après un décès : d'abord un deuil, pas un trouble\n② Émotions\nDeuil : elles fluctuent\nDépression : le négatif ne lâche pas\n③ Confiance en soi\nDeuil : gardée\nDépression : la personne se dévalorise\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
       "idee_cle": "Deuil : ça fluctue et la confiance reste. Dépression : ça ne lâche pas et on se dévalorise.",
       "auteurs": [
         "Grenier (2023)"
@@ -1320,7 +1322,7 @@
     {
       "id": "LIF-C05-N32",
       "titre": "Anxio-dépressif, avec ou sans démence",
-      "definition": "Sans démence :\n① début précoce, antécédents familiaux\n② concentration en baisse, mémoire intacte\n③ la personne se préoccupe de ses symptômes\n④ perte d'énergie marquée, qui explique le retrait\nAvec démence :\n① début récent, peu d'antécédents\n② mémoire plus touchée, surtout à court terme\n③ la personne s'en préoccupe peu, et de moins en moins\n④ énergie normale : le retrait vient des fonctions exécutives ou de l'apathie",
+      "definition": "Sans démence :\n① Début : précoce, antécédents familiaux\n② Mémoire : intacte, mais concentration en baisse\n③ Symptômes : la personne s'en préoccupe\n④ Énergie : perte marquée, qui explique le retrait\nAvec démence :\n① Début : récent, peu d'antécédents\n② Mémoire : plus touchée, surtout à court terme\n③ Symptômes : la personne s'en préoccupe peu, et de moins en moins\n④ Énergie : normale ; le retrait vient des fonctions exécutives ou de l'apathie",
       "idee_cle": "On compare quatre repères : début, mémoire, préoccupation pour ses symptômes, énergie.",
       "auteurs": [
         "Grenier (2023)"
@@ -1565,7 +1567,8 @@
       "explication": "L'insomnie aide aussi : d'endormissement dans l'anxiété, réveil précoce dans la dépression.",
       "difficulte": 1,
       "source": "Troubles anxieux dia 73",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "LIF-C05-Q007",
@@ -1610,8 +1613,8 @@
       "notion": "LIF-C05-N31",
       "type": "flash",
       "enonce": "Deuil ou dépression : quels sont les cinq repères du cours pour les distinguer ?",
-      "reponse": "① Après un décès, la tristesse est d'abord un deuil, pas une maladie\n② Émotions : elles fluctuent dans le deuil ; dans la dépression, le négatif ne lâche pas\n③ Confiance en soi : gardée dans le deuil ; la personne déprimée se dévalorise\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
-      "explication": "Un deuil peut déclencher une dépression.\nOn pose alors les deux.",
+      "reponse": "① Après un décès : d'abord un deuil, pas un trouble\n② Émotions\nDeuil : elles fluctuent\nDépression : le négatif ne lâche pas\n③ Confiance en soi\nDeuil : gardée\nDépression : la personne se dévalorise\n④ Idées suicidaires : dépression, jusqu'à preuve du contraire\n⑤ Les deux peuvent coexister",
+      "explication": "Le cours écrit « pas une maladie » : c'est la même idée.\nUn deuil peut déclencher une dépression.\nOn pose alors les deux.",
       "difficulte": 3,
       "source": "Troubles anxieux dia 76",
       "origine": "generee"
@@ -1620,8 +1623,8 @@
       "id": "LIF-C05-Q010",
       "notion": "LIF-C05-N32",
       "type": "flash",
-      "enonce": "Trouble anxio-dépressif : que montrent les quatre repères quand il n'y a pas de démence ?",
-      "reponse": "① Début précoce, antécédents familiaux\n② Mémoire intacte, concentration en baisse\n③ Personne préoccupée par ses symptômes\n④ Perte d'énergie marquée, qui explique le retrait",
+      "enonce": "À quoi reconnaît-on un trouble anxio-dépressif sans démence ? Quatre repères : début, mémoire, attitude face aux symptômes, énergie.",
+      "reponse": "① Début : précoce, antécédents familiaux\n② Mémoire : intacte, mais concentration en baisse\n③ Symptômes : la personne s'en préoccupe\n④ Énergie : perte marquée, qui explique le retrait",
       "explication": "Avec une démence, le tableau change.\nDébut : récent, peu d'antécédents.\nMémoire : plus touchée, surtout à court terme.\nSymptômes : la personne s'en préoccupe peu.\nÉnergie : normale, et le retrait vient des fonctions exécutives ou de l'apathie.",
       "difficulte": 3,
       "source": "Troubles anxieux dia 77",
@@ -2017,7 +2020,7 @@
       "notion": "LIF-C05-N09",
       "type": "flash",
       "enonce": "Qu'est-ce que l'anxiété « sous le seuil », et pourquoi compte-t-elle ?",
-      "reponse": "Des symptômes anxieux marquants, mais pas tous les critères d'un trouble selon le DSM.\nElle compte pour deux raisons :\n① Mêmes limitations dans la vie que les personnes diagnostiquées\n② Très fréquente : quatre personnes sous le seuil pour une diagnostiquée",
+      "reponse": "Des symptômes anxieux marquants, mais pas tous les critères d'un trouble selon le DSM.\nElle compte pour 2 raisons :\n① Mêmes limitations dans la vie que les personnes diagnostiquées\n② Très fréquente : quatre personnes sous le seuil pour une diagnostiquée",
       "explication": "Le DSM ne voit que la pointe de l'iceberg.",
       "difficulte": 2,
       "source": "Troubles anxieux dia 27",
@@ -2038,6 +2041,17 @@
       "refs": [
         "LIF-C05-R26"
       ],
+      "origine": "generee"
+    },
+    {
+      "id": "LIF-C05-Q034",
+      "notion": "LIF-C05-N29",
+      "type": "flash",
+      "enonce": "Anxiété ou dépression : quels quatre repères aident à les distinguer ?",
+      "reponse": "① Temps\nAnxiété : le futur, prévoir le pire\nDépression : le passé, ruminer\n② Phrase type\nAnxiété : « Et si quelque chose arrivait ? »\nDépression : « Plus rien ne changera. »\n③ Retrait\nAnxiété : par peur\nDépression : par perte d'intérêt ou d'énergie\n④ Sommeil\nAnxiété : insomnie d'endormissement\nDépression : réveil précoce",
+      "explication": "Devant une personne qui ne sort plus, on se demande pourquoi : elle a peur, ou elle n'en a plus envie ?\nFatigue, irritabilité et concentration sont communes aux deux : elles ne tranchent pas.\nLes quatre repères réunissent deux cours : Anxiété et dépression (dia 13) et Troubles anxieux (dia 73).",
+      "difficulte": 2,
+      "source": "Troubles anxieux dia 73 ; Anxiété et dépression dia 13",
       "origine": "generee"
     }
   ]

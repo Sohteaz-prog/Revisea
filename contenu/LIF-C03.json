@@ -4,7 +4,7 @@
   "chapitre": "LIF-C03",
   "ordre": 3,
   "titre": "Introduction à la psychogérontologie",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 28,
     "question": 30,
@@ -813,7 +813,7 @@
     {
       "id": "LIF-C03-N23",
       "titre": "Conséquences pour l'aidant",
-      "definition": "Psychologiques et sociales : détresse, dépression, anxiété, isolement.\nPhysiques : problèmes cardiaques, hypertension, cortisol, sommeil.\nRisque de décès plus élevé.",
+      "definition": "Psychologiques et sociales :\n• détresse\n• dépression\n• anxiété\n• isolement\nPhysiques :\n• maladies coronariennes\n• hypertension\n• cortisol élevé\n• troubles du sommeil\nRisque de décès plus élevé.",
       "idee_cle": "L'aide pèse sur la santé mentale et sur la santé physique.",
       "auteurs": [
         "Schulz et Beach (1999)"
@@ -1166,7 +1166,7 @@
       "notion": "LIF-C03-N23",
       "type": "flash",
       "enonce": "Aider un proche dépendant peut nuire à la santé de l'aidant. Cite deux conséquences psychologiques ou sociales, et deux conséquences physiques.",
-      "reponse": "Psychologiques ou sociales : détresse, dépression, anxiété, isolement.\nPhysiques : maladies coronariennes, hypertension, cortisol élevé, troubles du sommeil.",
+      "reponse": "Psychologiques ou sociales :\n• détresse\n• dépression\n• anxiété\n• isolement\nPhysiques :\n• maladies coronariennes\n• hypertension\n• cortisol élevé\n• troubles du sommeil",
       "explication": "Deux de chaque suffisent.\nS'y ajoutent une moindre qualité de vie, plus de psychotropes et un risque de décès plus élevé.",
       "difficulte": 2,
       "source": "Psychogérontologie dias 98-110",

@@ -4,7 +4,7 @@
   "chapitre": "LIF-C06",
   "ordre": 6,
   "titre": "Solitude des personnes âgées",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 36,
     "question": 34,
@@ -959,7 +959,7 @@
     {
       "id": "LIF-C06-N19",
       "titre": "Solitude, santé physique et mortalité",
-      "definition": "① Sommeil plus court, moins réparateur\n② Journée altérée : fatigue, moins d'efficacité\n③ Moins d'activité physique\n④ Bien-être subjectif plus faible\n⑤ Moins bonne santé physique\n⑥ Mortalité : + 26 % de risque de décès",
+      "definition": "① Sommeil plus court, moins réparateur\n② Journée altérée : fatigue, moins d'efficacité\n③ Moins d'activité physique\n④ Bien-être subjectif plus faible\n⑤ Moins bonne santé physique\n⑥ Mortalité : + 26 % de risque de décès, effet plus fort à l'âge moyen",
       "idee_cle": "L'effet sur la mortalité est plus fort à l'âge moyen que chez les plus âgés.",
       "auteurs": [
         "Holt-Lunstad et al. (2015)"
@@ -1676,16 +1676,16 @@
       "id": "LIF-C06-Q021",
       "notion": "LIF-C06-N19",
       "type": "qcm",
-      "enonce": "On compare la santé des personnes qui se sentent seules à celle des autres. Selon le cours, laquelle de ces affirmations est fausse ?",
+      "enonce": "Solitude et santé : selon le cours, laquelle de ces affirmations sur les personnes qui se sentent seules est fausse ?",
       "choix": [
         "Leur sommeil est plus court et moins réparateur",
         "Leur déclin cognitif semble plus rapide",
         "Leurs régions cérébrales de détection de la menace sont plus actives",
-        "Leur risque de décès augmente surtout chez les plus âgés",
+        "Leur risque de décès augmente plus chez les plus âgés qu'à l'âge moyen",
         "Leur taux de cortisol est plus élevé"
       ],
       "bonne": 3,
-      "explication": "Le risque de décès est bien plus élevé (+ 26 %), mais surtout à l'âge moyen : l'effet diminue ensuite.\nLes quatre autres sont vraies : sommeil (dia 33), déclin cognitif (dia 36), détection de la menace et cortisol (dia 37).\nCortisol : la solitude est associée à une hausse, et donc à plus d'anxiété (podcast 47:41).\nPour le sommeil, l'article de Lim et al. (2020) parle de qualité, pas de durée : voir l'écart signalé en section 14.",
+      "explication": "C'est l'inverse : le risque de décès est plus élevé (+ 26 %), et cet effet est plus fort à l'âge moyen que chez les plus âgés.\nHolt-Lunstad et al. (2015) : effet plus net avant 65 ans en moyenne.\nLes quatre autres sont vraies : sommeil (dia 33), déclin cognitif (dia 36), détection de la menace et cortisol (dia 37).\nCortisol : la solitude est associée à une hausse, et donc à plus d'anxiété (podcast 47:41).\nPour le sommeil, l'article de Lim et al. (2020) parle de qualité, pas de durée : voir l'écart signalé en section 14.",
       "difficulte": 3,
       "source": "Solitude dias 33, 36-37 ; podcast 39:22-48:54",
       "refs": [

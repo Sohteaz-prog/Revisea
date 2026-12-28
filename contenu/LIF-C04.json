@@ -4,7 +4,7 @@
   "chapitre": "LIF-C04",
   "ordre": 4,
   "titre": "Dépression de la personne âgée",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-28",
   "dernier_id": {
     "notion": 29,
     "question": 32,
@@ -913,7 +913,8 @@
       "explication": "La dépression porte une vision négative de soi et de l'avenir.\nL'anxiété anticipe un danger.",
       "difficulte": 1,
       "source": "Anxiété et dépression dia 13",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "LIF-C04-Q008",
@@ -975,12 +976,12 @@
         "La présentation est centrée sur le corps",
         "L'humeur dépressive est peu verbalisée",
         "Les maladies et les traitements sont nombreux",
-        "L'isolement du Covid-19 a fait apparaître le problème"
+        "Aucun outil de dépistage n'existe pour cet âge"
       ],
       "bonne": 4,
-      "explication": "Faux : ce problème existait déjà avant la pandémie, qui l'a seulement révélé.\nLe cours cite quatre raisons : attribution au vieillissement, présentation centrée sur le corps, humeur peu verbalisée, maladies et traitements multiples.",
+      "explication": "Faux : la GDS-15 est un outil de dépistage conçu pour les personnes âgées (dia 31).\nLe cours cite quatre raisons (dia 22) : attribution au vieillissement, présentation centrée sur le corps, humeur peu verbalisée, maladies et traitements multiples.",
       "difficulte": 2,
-      "source": "Anxiété et dépression dias 7-8, 22",
+      "source": "Anxiété et dépression dias 22, 31",
       "origine": "generee"
     },
     {
