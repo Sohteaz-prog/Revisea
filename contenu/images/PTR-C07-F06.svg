@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 606" width="440" height="606" role="img" aria-label="Trois types de victimes, trois processus de traumatisation (Serniclaes, 2000)">
+<title>Trois types de victimes, trois processus de traumatisation (Serniclaes, 2000)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="606" fill="#FFFFFF"/>
+<rect x="6" y="8" width="428" height="181" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<path d="M6,60 L6,18 Q6,8 16,8 L424,8 Q434,8 434,18 L434,60 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="220" y="31" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Victime primaire</text>
+<text x="220" y="51" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">a vécu la situation traumatique</text>
+<text x="18" y="82" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Traumatisation</text>
+<text x="144" y="82" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">directe</text>
+<text x="18" y="106" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Publics cibles</text>
+<text x="144" y="106" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">survivant, témoin, sauveteur</text>
+<text x="18" y="130" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Conséquences</text>
+<text x="144" y="130" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">état de stress aigu,</text>
+<text x="144" y="149" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">état de stress post-traumatique</text>
+<text x="18" y="173" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cadre</text>
+<text x="144" y="173" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rupture, effraction</text>
+<rect x="6" y="203" width="428" height="200" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<path d="M6,255 L6,213 Q6,203 16,203 L424,203 Q434,203 434,213 L434,255 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220" y="226" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Victime secondaire</text>
+<text x="220" y="246" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">au contact de la victime primaire</text>
+<text x="18" y="277" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Traumatisation</text>
+<text x="144" y="277" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">indirecte</text>
+<text x="18" y="301" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Publics cibles</text>
+<text x="144" y="301" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sauveteur, intervenants,</text>
+<text x="144" y="320" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psy de crise, entourage, collègues</text>
+<text x="18" y="344" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Conséquences</text>
+<text x="144" y="344" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">état de stress traumatique secondaire,</text>
+<text x="144" y="363" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">deuil traumatique</text>
+<text x="18" y="387" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cadre</text>
+<text x="144" y="387" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">indéfini et fluctuant</text>
+<rect x="6" y="417" width="428" height="181" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<path d="M6,469 L6,427 Q6,417 16,417 L424,417 Q434,417 434,427 L434,469 z" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="220" y="440" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Victime tertiaire</text>
+<text x="220" y="460" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">écoute le récit, à moyen et long terme</text>
+<text x="18" y="491" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Traumatisation</text>
+<text x="144" y="491" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vicariante</text>
+<text x="18" y="515" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Publics cibles</text>
+<text x="144" y="515" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">thérapeute</text>
+<text x="18" y="539" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Conséquences</text>
+<text x="144" y="539" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">compassion fatigue</text>
+<text x="144" y="558" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(fatigue de compassion)</text>
+<text x="18" y="582" font-size="14.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cadre</text>
+<text x="144" y="582" font-size="14.5" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">thérapeutique</text>
+</svg>
