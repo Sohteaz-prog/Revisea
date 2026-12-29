@@ -1,0 +1,386 @@
+{
+ "format": 1,
+ "approche": "PTR",
+ "mise_a_jour": "2026-12-29",
+ "schemas": [
+  {
+   "id": "PTR-S01",
+   "titre": "Versants anxieux et dépressif",
+   "auteurs": "D'après le graphique des notes de cours",
+   "chapitre": "PTR-C02",
+   "dias": "Schéma ajouté, absent des dias ; idée : Diagnostic, dias 43 et 49",
+   "image": "images/PTR-S01.svg",
+   "explication": "**Schéma ajouté, absent des dias.** Il reprend le graphique des notes de cours. Les symptômes d'un PTSD ont **deux versants**. Au départ, l'**anxiété domine**, comme dans l'état de stress aigu ; elle diminue si la personne gère bien. Si elle se maintient, un **découragement** s'installe et le **versant dépressif augmente**, plus tard. C'est une tendance : ni chiffre, ni date de croisement. Sujet **déjà tombé**.",
+   "notions": [
+    "PTR-C02-N40",
+    "PTR-C02-N19"
+   ]
+  },
+  {
+   "id": "PTR-S02",
+   "titre": "Cercle vicieux du PTSD",
+   "auteurs": "Schéma du cours",
+   "chapitre": "PTR-C02",
+   "dias": "Diagnostic, dias 55-60",
+   "image": "images/PTR-S02.svg",
+   "explication": "Les symptômes **s'entretiennent**. Les **reviviscences** créent un **état d'alerte et de vigilance permanent**. La personne répond par des **évitements** et des **comportements de contrôle**, dans ses actes et ses pensées, puis par de la **rigidité**. Cela **empêche l'adaptation** et maintient les troubles. Exemple du sommeil : cauchemars, insomnie, besoin de dormir, somnifères ou alcool, problèmes de sommeil toujours présents.",
+   "notions": [
+    "PTR-C02-N23"
+   ]
+  },
+  {
+   "id": "PTR-S03",
+   "titre": "PTSD complexe (facultatif)",
+   "auteurs": "Brewin et al., 2017",
+   "chapitre": "PTR-C02",
+   "dias": "Diagnostic, dia 81",
+   "image": "images/PTR-S03.svg",
+   "explication": "Le PTSD complexe réunit **deux ensembles liés**. Le **PTSD** : revivre l'événement, éviter, sentiment de menace. L'**organisation de soi perturbée** : affects dérégulés, image de soi négative, relations perturbées. Chaque groupe est illustré par deux signes, comme les rêves et les flashbacks. Le PTSD seul ne suffit donc pas : l'atteinte touche aussi la **manière d'être soi et avec les autres**.",
+   "notions": [
+    "PTR-C02-N37",
+    "PTR-C02-N33"
+   ]
+  },
+  {
+   "id": "PTR-S04",
+   "titre": "Phases après l'événement",
+   "auteurs": "Schéma du cours",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 5",
+   "image": "images/PTR-S04.svg",
+   "explication": "Au moment de l'événement : **réaction de stress**, avec parfois un **état de choc**. Ensuite, **stress aigu** jusqu'à **1 mois**. Le diagnostic de **PTSD** se pose à partir d'**1 mois** : il est **actuel** avant 6 mois, **différé** après. Une **période de latence** est possible : la personne semble aller bien, puis les troubles apparaissent.",
+   "notions": [
+    "PTR-C03-N03"
+   ]
+  },
+  {
+   "id": "PTR-S05",
+   "titre": "Menace externe, menace interne",
+   "auteurs": "Lebigot, 2006",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 13",
+   "image": "images/PTR-S05.svg",
+   "explication": "Stress et traumatisme sont **deux notions distinctes**. Le **stress** est une menace **externe** : elle appuie sur l'appareil psychique et le **déforme pour un temps** (notes de cours). Le **traumatisme** est une menace **interne** : par **effraction du psychisme**, l'image traumatique entre et agit de l'intérieur. Le stress est la **partie émergée** du traumatisme.",
+   "notions": [
+    "PTR-C03-N09",
+    "PTR-C03-N08"
+   ]
+  },
+  {
+   "id": "PTR-S06",
+   "titre": "Conditionnement classique aversif",
+   "auteurs": "Mowrer, 1960",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dias 17 et 20",
+   "image": "images/PTR-S06.svg",
+   "explication": "Un **stimulus neutre**, la sirène, survient **en même temps** que le danger (notes de cours), ici l'accident, stimulus inconditionnel. Il devient un **stimulus conditionnel** : il provoque la peur **à lui seul**. Il peut ensuite conditionner **d'autres stimuli neutres** : c'est la **généralisation**. Ce mécanisme explique les **reviviscences** (notes de cours). L'accident vient aussi des notes ; la dia montre le chien et la cloche.",
+   "notions": [
+    "PTR-C03-N11",
+    "PTR-C03-N12"
+   ]
+  },
+  {
+   "id": "PTR-S07",
+   "titre": "Acquisition et extinction de la peur",
+   "auteurs": "Mowrer, 1960",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 18",
+   "image": "images/PTR-S07.svg",
+   "explication": "La courbe montre la **force de la réponse conditionnée** au fil du temps. **Acquisition** : le lien entre le stimulus et la peur se crée, le stress monte. **Extinction** : le lien s'affaiblit, le stimulus redevient neutre. La dia oppose l'extinction au **maintien**, que la courbe ne montre pas : la peur reste, puis se **généralise** ou reste spécifique (**discrimination**). La croix, au départ, n'est pas expliquée.",
+   "notions": [
+    "PTR-C03-N12",
+    "PTR-C03-N11"
+   ]
+  },
+  {
+   "id": "PTR-S08",
+   "titre": "Évitement et soulagement",
+   "auteurs": "Mowrer, 1960",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 20",
+   "image": "images/PTR-S08.svg",
+   "explication": "C'est le **conditionnement opérant**. Face à un élément conditionnel, l'anxiété **monte**. La personne **évite** : l'anxiété chute, et le **soulagement** est très prononcé. Ce soulagement **renforce** la peur et l'évitement : c'est le **renforcement négatif**. À court terme, la personne va mieux ; à long terme, les **symptômes se maintiennent**. Il explique l'évitement et les comportements addictifs.",
+   "notions": [
+    "PTR-C03-N13",
+    "PTR-C03-N14"
+   ]
+  },
+  {
+   "id": "PTR-S09",
+   "titre": "Structure de la peur",
+   "auteurs": "Foa, Steketee et Rothbaum (1989)",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 22",
+   "image": "images/PTR-S09.svg",
+   "explication": "Exemple d'une victime de viol. **Peur normale** : « dangereux » est relié au viol, à l'attaque et à l'arme. **Peur post-traumatique** : des **liens pathologiques** s'ajoutent (pointillés). « Seule », « banlieue », « chauve » et « grand » deviennent dangereux, et la victime se voit **confuse** et **incompétente**. C'est l'**interprétation cognitive** qui crée ces liens. Figure tirée de Foa et Rothbaum (1998).",
+   "notions": [
+    "PTR-C03-N16",
+    "PTR-C03-N15"
+   ]
+  },
+  {
+   "id": "PTR-S10",
+   "titre": "Interprétation attributionnelle",
+   "auteurs": "Joseph, Williams et Yule, 1995",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 25",
+   "image": "images/PTR-S10.svg",
+   "explication": "L'événement crée des **représentations**, que la personne **interprète** (*appraisals*) par des attributions causales. Cette interprétation est au centre : elle dépend des **facteurs de personnalité**, des **états émotionnels**, de la **gestion du stress** et du **contexte social**, et agit en retour sur la plupart d'entre eux. **Attribution interne** : versant plutôt dépressif. **Externe** : versant plutôt anxieux (notes de cours).",
+   "notions": [
+    "PTR-C03-N21",
+    "PTR-C03-N18",
+    "PTR-C03-N19"
+   ]
+  },
+  {
+   "id": "PTR-S11",
+   "titre": "Traitement de l'information",
+   "auteurs": "Horowitz, 1986",
+   "chapitre": "PTR-C03",
+   "dias": "Modèles, dia 27",
+   "image": "images/PTR-S11.svg",
+   "explication": "L'événement crée une **surcharge cognitive**. Réactions **normales** : protestation, évitement (déni), intrusion, intégration, résolution, avec une **oscillation** entre évitement et intrusion. À chaque passage, la réaction peut devenir **pathologique** : submersion, panique ou épuisement, évitement extrême, états d'immersion, puis réponses psychosomatiques ou troubles caractériels.",
+   "notions": [
+    "PTR-C03-N22",
+    "PTR-C03-N23"
+   ]
+  },
+  {
+   "id": "PTR-S12",
+   "titre": "Cycle de la violence conjugale",
+   "auteurs": "Schéma du cours",
+   "chapitre": "PTR-C04",
+   "dias": "Types d'événements, dias 48-52",
+   "image": "images/PTR-S12.svg",
+   "explication": "**Quatre phases** qui se répètent. **Tensions** : la victime a peur. **Explosion de la violence**, ou passage à l'acte : elle se sent trahie. **Justifications et regrets** de l'agresseur, ou invalidation : il minimise et culpabilise la victime. **Lune de miel** : il promet de changer, elle espère. Puis les tensions reviennent. À chaque tour, l'**emprise** augmente. C'est un **processus**, pas une simple dispute.",
+   "notions": [
+    "PTR-C04-N22",
+    "PTR-C04-N20"
+   ]
+  },
+  {
+   "id": "PTR-S13",
+   "titre": "Événement intentionnel ou non",
+   "auteurs": "Santiago et al., 2013",
+   "chapitre": "PTR-C05",
+   "dias": "Facteurs, dia 6",
+   "image": "images/PTR-S13.svg",
+   "explication": "La **prévalence** du PTSD n'évolue pas de la même façon pendant l'année qui suit. Après un événement **non intentionnel** (accident, par exemple), elle est haute au début, puis elle **diminue** et reste plus basse. Après un événement **intentionnel** (agression, par exemple), elle **augmente** avec le temps. Les courbes se croisent vers **trois mois**. La **tendance** suffit : les pourcentages sont hors examen.",
+   "notions": [
+    "PTR-C05-N06",
+    "PTR-C05-N05"
+   ]
+  },
+  {
+   "id": "PTR-S14",
+   "titre": "Quatre catégories de contamination dans la famille",
+   "auteurs": "Figley, 1995",
+   "chapitre": "PTR-C06",
+   "dias": "Schéma ajouté, absent des dias ; texte : Enfant, dia 58",
+   "image": "images/PTR-S14.svg",
+   "explication": "**Schéma ajouté, absent des dias.** Il illustre la **théorie systémique du traumatisme** : quatre catégories de contamination du traumatisme dans la famille. **Simultané** : tous les membres de la famille sont atteints en même temps. **Vicariant** : un seul est atteint directement, les autres sont touchés par son récit (notes de cours). **Intrafamilial** : un ou plusieurs membres provoquent un traumatisme chez un ou plusieurs autres membres. **Chiasmal ou secondaire** : le traumatisme **se propage** après n'avoir atteint qu'un seul membre.",
+   "notions": [
+    "PTR-C06-N28"
+   ]
+  },
+  {
+   "id": "PTR-S15",
+   "titre": "Score ACE et problèmes de santé",
+   "auteurs": "Felitti et al., 1998",
+   "chapitre": "PTR-C06",
+   "dias": "Enfant, dia 66",
+   "image": "images/PTR-S15.svg",
+   "explication": "Le **score ACE** compte les **catégories** d'expériences défavorables vécues avant 18 ans : maltraitance, négligence, dysfonctionnement dans le ménage. La relation est de type **dose-réponse** : plus il y a de catégories (la **dose**), plus il y a de problèmes de santé (la **réponse**). La dernière colonne porte « <5 » sur la dia, sans doute « 5 ou plus ». Les pourcentages sont hors examen.",
+   "notions": [
+    "PTR-C06-N31",
+    "PTR-C06-N30"
+   ]
+  },
+  {
+   "id": "PTR-S16",
+   "titre": "Trois types de victimes",
+   "auteurs": "Serniclaes, 2000",
+   "chapitre": "PTR-C07",
+   "dias": "Vicariant, dia 5 (tableau) ; en-têtes : dias 6-8",
+   "image": "images/PTR-S16.svg",
+   "explication": "**Tableau dans la dia**, remis en trois cartes. **Primaire** : elle a **vécu** la situation, traumatisation **directe**. **Secondaire** : elle est **au contact** de la victime, comme proche ou intervenant, traumatisation **indirecte**. **Tertiaire** : elle **écoute** le récit dans la durée, comme le thérapeute, traumatisation **vicariante**. Un même sauveteur peut être primaire ou secondaire. Sujet **déjà tombé**.",
+   "notions": [
+    "PTR-C07-N02",
+    "PTR-C07-N03",
+    "PTR-C07-N04"
+   ]
+  },
+  {
+   "id": "PTR-S17",
+   "titre": "Transmission du trauma",
+   "auteurs": "Figley, 1995",
+   "chapitre": "PTR-C07",
+   "dias": "Vicariant, dias 34-43",
+   "image": "images/PTR-S17.svg",
+   "explication": "L'**habileté empathique** mène à la **contagion émotionnelle** et à la **préoccupation empathique**, puis à la **réponse empathique** : l'effort pour réduire la souffrance. Le **stress de compassion** dépend ensuite de deux facteurs : le **découplage de la victime** (prendre de la distance) et le **sentiment d'accomplissement** (être satisfait de l'aide apportée). Ils le font croître ou décroître.",
+   "notions": [
+    "PTR-C07-N14",
+    "PTR-C07-N15"
+   ]
+  },
+  {
+   "id": "PTR-S18",
+   "titre": "Du stress à la fatigue de compassion",
+   "auteurs": "Figley, 1995",
+   "chapitre": "PTR-C07",
+   "dias": "Vicariant, dia 45",
+   "image": "images/PTR-S18.svg",
+   "explication": "La **fatigue de compassion** est un état d'**épuisement** biologique, psychologique et social. Elle suit le **stress de compassion**, quand s'y ajoutent une **exposition prolongée** aux personnes traumatisées et des **traumatismes non résolus**, qui se réactivent. La dia annonce quatre variables, mais son schéma n'en montre que trois avant la fatigue.",
+   "notions": [
+    "PTR-C07-N17",
+    "PTR-C07-N11"
+   ]
+  },
+  {
+   "id": "PTR-S19",
+   "titre": "Modèle revu de Figley (facultatif)",
+   "auteurs": "Figley, 2016",
+   "chapitre": "PTR-C07",
+   "dias": "Vicariant, dia 48",
+   "image": "images/PTR-S19.svg",
+   "explication": "**Facultatif** : schéma à peine montré au cours, et non expliqué (notes de cours). Au départ : **exposition à la souffrance**, habileté et préoccupation empathiques, qui mènent à la **réponse empathique**, puis au **stress traumatique secondaire**. **Quatre appuis** agissent sur ce stress : soin de soi, détachement, sentiment de satisfaction, **soutien social**. L'exposition prolongée, les souvenirs traumatiques et les autres exigences de la vie pèsent aussi. Le modèle finit sur la **résilience**.",
+   "notions": [
+    "PTR-C07-N18"
+   ]
+  },
+  {
+   "id": "PTR-S20",
+   "titre": "Arrière-plan statique, avant-plan dynamique",
+   "auteurs": "De Soir, 1997",
+   "chapitre": "PTR-C07",
+   "dias": "Vicariant, dias 62-63",
+   "image": "images/PTR-S20.svg",
+   "explication": "**Deux triangles superposés**. L'**arrière-plan statique** est stable : biologique, psychologique et social. L'**avant-plan dynamique** change : les **événements de vie** et la **victime** rencontrée agissent sur l'**aidant**. Exemple de la dia : Stéphane, dont le neveu est mort, face à une victime ; la dia note « père de 2 enfants ». Les **deux plans se superposent** (dia 62).",
+   "notions": [
+    "PTR-C07-N23"
+   ]
+  },
+  {
+   "id": "PTR-S21",
+   "titre": "Vulnérabilité ou résilience",
+   "auteurs": "Martin et Marchand",
+   "chapitre": "PTR-C07",
+   "dias": "Vicariant, dia 77",
+   "image": "images/PTR-S21.svg",
+   "explication": "Un **incident critique** ne mène pas directement au trouble. Il passe par **trois groupes de facteurs** : **individuels**, **environnementaux** et **organisationnels**. Les facteurs environnementaux sont en relation **dans les deux sens** avec les deux autres. Selon l'ensemble, l'intervenant va vers la **vulnérabilité** ou vers la **résilience**. La dia ne donne pas l'année du modèle.",
+   "notions": [
+    "PTR-C07-N34"
+   ]
+  },
+  {
+   "id": "PTR-S22",
+   "titre": "Trois étapes de l'intervention",
+   "auteurs": "Schéma ajouté",
+   "chapitre": "PTR-C09",
+   "dias": "Schéma ajouté, absent des dias ; texte : Méthodes d'intervention, dias 4 et 25",
+   "image": "images/PTR-S22.svg",
+   "explication": "**Schéma ajouté, absent des dias.** **Soins immédiats** : le **defusing**, sur les lieux, dans les 24 h (notes d'une étudiante). **Soins post-immédiats** : le **débriefing**, quelques jours après l'événement, seulement lorsque la situation est stabilisée ; au moins une nuit chez soi, 2 à 3 jours au maximum (notes de cours). **Soins à long terme ou retardés** : les thérapies. Les méthodes, les moyens et les buts diffèrent, mais l'objectif final est le même : **élaborer le traumatisme** et, si possible, résoudre le stress.",
+   "notions": [
+    "PTR-C09-N04",
+    "PTR-C09-N06",
+    "PTR-C09-N11",
+    "PTR-C09-N20"
+   ]
+  },
+  {
+   "id": "PTR-S23",
+   "titre": "Intervention d'aide en clinique du trauma",
+   "auteurs": "Schéma du cours",
+   "chapitre": "PTR-C09",
+   "dias": "Modèles, dia 8",
+   "image": "images/PTR-S23.svg",
+   "explication": "**Trois moments**. **Immédiat** : defusing et débriefing, avec sécurisation, soutien et psycho-éducation. **Légèrement différé** : soutien psychothérapeutique, par exemple pour un deuil « figé » ou « gelé ». **Différé** (15, 20, 30 ans) : par exemple une approche psychanalytique. **« Dans les 48 h »** ne peut concerner que l'immédiat : les deux autres viennent plus tard (lecture de Claude). **Attention** : ailleurs, le cours place le débriefing dans le **post-immédiat**. À l'examen, retenir le post-immédiat.",
+   "notions": [
+    "PTR-C09-N05"
+   ]
+  },
+  {
+   "id": "PTR-S24",
+   "titre": "Victimisation secondaire",
+   "auteurs": "Schéma ajouté",
+   "chapitre": "PTR-C08",
+   "dias": "Schéma ajouté, absent des dias ; texte : Évaluation, dias 5-7",
+   "image": "images/PTR-S24.svg",
+   "explication": "**Schéma ajouté, absent des dias.** La personne est d'abord victime de son **agresseur**, puis de l'**institution judiciaire**, quand celle-ci ne répond pas à ses attentes. **Manque d'information** ou de considération : c'est une deuxième violence, et son état **s'aggrave**. **Considérée et respectée**, elle intègre mieux son expérience, comprend le contexte et se sent rassurée par la solidarité. Sujet **déjà tombé**.",
+   "notions": [
+    "PTR-C08-N04",
+    "PTR-C08-N05",
+    "PTR-C08-N03"
+   ]
+  },
+  {
+   "id": "PTR-S25",
+   "titre": "Satisfaction ou fatigue de compassion",
+   "auteurs": "Stamm, 2010",
+   "chapitre": "PTR-C07",
+   "dias": "Absent du PDF du cours ; notes de cours et notes d'une étudiante, p. 64",
+   "image": "images/PTR-S25.svg",
+   "explication": "**Absent du PDF du cours** : schéma des notes de cette année, traduit. Aider a **deux faces**. La **satisfaction de compassion** protège. La **fatigue de compassion** mène à deux états, ou aux deux à la fois. **Burnout** : épuisement, frustration, colère, dépression. **Trauma secondaire** : peur, évitements, reviviscences. L'enjeu est le **traitement** : traiter un trauma comme un burnout ne marche pas. Stamm ne distingue pas trauma secondaire et vicariant ; le cours, si.",
+   "notions": [
+    "PTR-C07-N43",
+    "PTR-C07-N11"
+   ]
+  },
+  {
+   "id": "PTR-S26",
+   "titre": "Trauma ou TDAH : ce qui se recoupe",
+   "auteurs": "NCTSN, 2016 ; traduction de Grisé-Bolduc et Collin-Vézina, 2020",
+   "chapitre": "PTR-C06",
+   "dias": "Absent du PDF du cours ; synthèse d'Amel, p. 112 ; texte : Enfant, dias 49-51",
+   "image": "images/PTR-S26.svg",
+   "explication": "**Absent du PDF du cours** : schéma montré en classe (synthèse d'Amel). **Au milieu**, ce qui se voit dans les deux, d'où la **confusion** : concentration difficile, distraction, désorganisation, hyperactivité, agitation, sommeil. **Côté trauma** : peur, évitement, culpabilité ou honte, dissociation, alerte permanente. Pour trancher, le cours cherche un **avant et un après** (dia 51). Ce repère vaut pour le **PTSD**, pas pour le **trauma complexe**. Sujet **déjà tombé**.",
+   "notions": [
+    "PTR-C06-N24",
+    "PTR-C06-N37"
+   ]
+  },
+  {
+   "id": "PTR-S27",
+   "titre": "Temporalité du traumatisme",
+   "auteurs": "Schéma ajouté",
+   "chapitre": "PTR-C02",
+   "dias": "Schéma ajouté, absent des dias ; texte : Diagnostic, dias 18-19, 21-22, 41 et 44-45",
+   "image": "images/PTR-S27.svg",
+   "explication": "**Schéma ajouté, absent des dias.** **Jusqu'à 1 mois**, la réaction est temporaire. **Après 1 mois**, on regarde l'évolution : les symptômes **diminuent**, c'est normal ; ils **stagnent ou augmentent**, on parle de **PTSD** (notes d'une étudiante). **Ne pas confondre** deux sens de « chronique » : le **traumatisme** est chronique après **1 mois** ; le **PTSD** du DSM-IV l'est quand les symptômes **durent** plus de **3 mois**. La CIM-10 ne donne **aucune date** pour la modification durable de la personnalité.",
+   "notions": [
+    "PTR-C02-N07",
+    "PTR-C02-N10",
+    "PTR-C02-N09",
+    "PTR-C02-N14",
+    "PTR-C02-N21"
+   ]
+  },
+  {
+   "id": "PTR-S28",
+   "titre": "Sensibilisation ou immunisation",
+   "auteurs": "Fossion et al., 2015",
+   "chapitre": "PTR-C05",
+   "dias": "Schéma ajouté, absent des dias ; texte : Facteurs, dia 3",
+   "image": "images/PTR-S28.svg",
+   "explication": "**Schéma ajouté, absent des dias.** **Deux théories opposées**, à partir du même point de départ : des traumatismes **répétés**. **Sensibilisation** : l'accumulation **dégrade** petit à petit les capacités de résilience. **Immunisation** : certaines personnes supportent **de mieux en mieux** les épisodes traumatiques, comme si leur résilience était « dopée ». À nuancer : elles consomment souvent **trop d'alcool et de tabac**. La discussion n'est pas tranchée : on reste au **cas par cas** (notes d'une étudiante).",
+   "notions": [
+    "PTR-C05-N02",
+    "PTR-C05-N03"
+   ]
+  },
+  {
+   "id": "PTR-S29",
+   "titre": "Quelle stratégie de coping ?",
+   "auteurs": "Schéma ajouté",
+   "chapitre": "PTR-C05",
+   "dias": "Schéma ajouté, absent des dias ; texte : Facteurs, dias 44-45",
+   "image": "images/PTR-S29.svg",
+   "explication": "**Schéma ajouté, absent des dias.** La question à se poser : peut-on **modifier la situation** ? **Oui**, l'agent de stress est **contrôlable** : le coping centré sur le **problème** serait le plus adapté. **Non**, l'événement est **incontrôlable** : le coping centré sur les **émotions** permet le meilleur ajustement, car il diminue l'anxiété. Les deux peuvent se **combiner** : il n'y a **pas une seule bonne façon** de s'adapter.",
+   "notions": [
+    "PTR-C05-N29",
+    "PTR-C05-N28",
+    "PTR-C05-N27"
+   ]
+  }
+ ]
+}
