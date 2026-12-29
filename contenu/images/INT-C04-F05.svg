@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="Deux modèles de la relation entre symptômes psychotiques et besoin de soins">
+<title>Deux modèles de la relation entre symptômes psychotiques et besoin de soins</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="420" fill="#FFFFFF"/>
+<text x="140" y="30" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">A. Continuité</text>
+<path d="M40,300 L40,52" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M40,300 L262,300" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="148" y="326" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Niveau de symptômes</text>
+<text x="148" y="346" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychotiques</text>
+<text x="420" y="30" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">B. Discontinuité</text>
+<path d="M320,300 L320,52" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M320,300 L542,300" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="428" y="326" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Niveau de symptômes</text>
+<text x="428" y="346" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychotiques</text>
+<text x="22" y="178" font-size="16" fill="#1A1C20" text-anchor="middle" transform="rotate(-90 22 178)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Besoin de soins (trouble)</text>
+<text x="302" y="178" font-size="16" fill="#1A1C20" text-anchor="middle" transform="rotate(-90 302 178)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Besoin de soins (trouble)</text>
+<path d="M62,272 L232,92" stroke="#7A4CCF" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M338,272 L420,250 L428,122 L518,88" stroke="#7A4CCF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424,300 L424,66" stroke="#7A4CCF" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+<text x="436" y="276" font-size="17" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Seuil</text>
+<text x="140" y="376" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Relation vraiment</text>
+<text x="140" y="397" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">continue</text>
+<text x="420" y="376" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Relation quasi continue :</text>
+<text x="420" y="397" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">continuum avec seuil</text>
+</svg>

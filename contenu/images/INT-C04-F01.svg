@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" width="560" height="640" role="img" aria-label="Hiérarchie de la paranoïa, cinq niveaux, d&#x27;après Freeman et al. (2005)">
+<title>Hiérarchie de la paranoïa, cinq niveaux, d&#x27;après Freeman et al. (2005)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="640" fill="#FFFFFF"/>
+<polygon points="280,20 280,20 387,252 173,252" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<polygon points="173,252 387,252 425,336 135,336" fill="#DDD0F6" stroke="#7A4CCF" stroke-width="2"/>
+<polygon points="135,336 425,336 464,420 96,420" fill="#E6DCF8" stroke="#7A4CCF" stroke-width="2"/>
+<polygon points="96,420 464,420 502,504 58,504" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<polygon points="58,504 502,504 552,612 8,612" fill="#F8F5FD" stroke="#7A4CCF" stroke-width="2"/>
+<text x="280" y="142" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Menace</text>
+<text x="280" y="163" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sévère</text>
+<text x="280" y="188" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">on veut me nuire</text>
+<text x="280" y="209" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">gravement ;</text>
+<text x="280" y="230" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">complots</text>
+<text x="280" y="285" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Menace modérée</text>
+<text x="280" y="309" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">on fait tout pour m&#x27;avoir</text>
+<text x="280" y="369" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Menace légère</text>
+<text x="280" y="393" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">on cherche à m&#x27;irriter</text>
+<text x="280" y="453" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Idées de référence</text>
+<text x="280" y="477" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">on parle de moi, on me surveille</text>
+<text x="280" y="530" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Préoccupations d&#x27;évaluation sociale</text>
+<text x="280" y="554" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">peur du rejet, vulnérabilité, idée que</text>
+<text x="280" y="575" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">le monde est potentiellement dangereux</text>
+</svg>

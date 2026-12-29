@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 130" width="560" height="130" role="img" aria-label="Recouvrement des personnes non cliniques et cliniques">
+<title>Recouvrement des personnes non cliniques et cliniques</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="130" fill="#FFFFFF"/>
+<ellipse cx="180" cy="57" rx="160" ry="45" fill="#F0EAFB" fill-opacity="0.7" stroke="#7A4CCF" stroke-width="2"/>
+<ellipse cx="380" cy="57" rx="160" ry="45" fill="#D3C2F3" fill-opacity="0.55" stroke="#7A4CCF" stroke-width="2"/>
+<text x="140" y="63" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Non cliniques</text>
+<text x="425" y="63" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cliniques</text>
+<path d="M20,118 L540,118" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+</svg>

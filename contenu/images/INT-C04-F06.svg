@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480" role="img" aria-label="Quand les groupes se recouvrent, et quand ils se séparent">
+<title>Quand les groupes se recouvrent, et quand ils se séparent</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="480" fill="#FFFFFF"/>
+<text x="280" y="26" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Les trois groupes, sur une dimension</text>
+<ellipse cx="150" cy="84" rx="136" ry="45" fill="#F0EAFB" fill-opacity="0.7" stroke="#7A4CCF" stroke-width="2"/>
+<ellipse cx="280" cy="84" rx="136" ry="45" fill="#E6DCF8" fill-opacity="0.6" stroke="#7A4CCF" stroke-width="2"/>
+<ellipse cx="410" cy="84" rx="136" ry="45" fill="#D3C2F3" fill-opacity="0.55" stroke="#7A4CCF" stroke-width="2"/>
+<text x="74" y="90" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contrôles</text>
+<text x="280" y="80" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Groupes</text>
+<text x="280" y="99" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">religieux</text>
+<text x="484" y="90" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Psychotiques</text>
+<path d="M20,146 L540,146" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<text x="280" y="196" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Conviction : les groupes se recouvrent</text>
+<ellipse cx="180" cy="252" rx="160" ry="42" fill="#F0EAFB" fill-opacity="0.7" stroke="#7A4CCF" stroke-width="2"/>
+<ellipse cx="380" cy="252" rx="160" ry="42" fill="#D3C2F3" fill-opacity="0.55" stroke="#7A4CCF" stroke-width="2"/>
+<text x="140" y="258" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Non cliniques</text>
+<text x="425" y="258" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cliniques</text>
+<text x="14" y="317" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pas du tout convaincu</text>
+<text x="280" y="317" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peu</text>
+<text x="546" y="317" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Très convaincu</text>
+<text x="280" y="366" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Préoccupation, détresse : ils se séparent</text>
+<ellipse cx="105" cy="418" rx="90" ry="36" fill="#F0EAFB" fill-opacity="0.9" stroke="#7A4CCF" stroke-width="2"/>
+<ellipse cx="425" cy="418" rx="115" ry="36" fill="#D3C2F3" fill-opacity="0.7" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="424" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Non cliniques</text>
+<text x="425" y="424" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cliniques</text>
+<text x="14" y="473" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pas du tout</text>
+<text x="270" y="473" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peu</text>
+<text x="546" y="473" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Beaucoup</text>
+</svg>
