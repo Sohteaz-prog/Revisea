@@ -7,8 +7,8 @@
   "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 19,
-    "question": 20,
-    "reference": 7
+    "question": 21,
+    "reference": 8
   },
   "cours": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "titre": "3. Victimisation secondaire",
-      "texte": "![Victimisation secondaire, schéma ajouté](images/PTR-C08-F01.svg)\n\n#### Définition\n\nLa personne est victime **une première fois de son agresseur**. Elle devient ensuite victime de l'**institution judiciaire**, qui n'est pas en mesure de répondre favorablement à ses multiples **attentes**.\n\n- Causes : **absence d'information**, **manque de considération**.\n- Effet : l'état de la victime **s'aggrave**. Exemples : plus de cauchemars, plus d'isolement social.³\n\nCela dépasse la justice : on peut aussi souffrir de la façon dont on est traité par son **employeur**, après un accident du travail.³\n\n#### Si la victime est considérée et respectée\n\n1. Elle **intègre mieux** son expérience de victime.\n2. Elle **comprend le contexte**.\n3. Elle est **rassurée** par la solidarité exprimée à son égard.\n\n#### Témoignages : « la justice est violente »\n\nAprès la première violence, la procédure en est une autre :\n\n- un dépôt de plainte « transformé en **interrogatoire** » ;\n- des questions **pièges**, ou qui **culpabilisent** ;\n- un procès vécu comme un **déballage de l'intimité**.\n\n#### Des progrès, mais…\n\nLa formation des **policiers** et des **magistrats** progresse. Restent deux problèmes :\n\n1. Le trauma **réel** n'est **pas pris en compte** dans les procédures : le psychotraumatisme et la dissociation sont mal connus.³ Exemple : en France, la victime est encore **confrontée** à l'auteur pendant l'enquête.\n2. La **durée** de la procédure : trop lente, trop longue.\n\n#### Prévenir\n\n- Prévenir la victimisation secondaire est **aussi important que prévenir la criminalité**.\n- Il faut **reconnaître une place** à la victime, dans la justice et auprès des **intervenants**, comme l'expert psychologue.\n- Le système judiciaire est **peu équipé** pour les besoins psychologiques des victimes (Parsons et Bergin, 2010).\n- Les attitudes des **assurances** et des **experts** posent aussi problème.³\n\n> **Complément (Parsons et Bergin, 2010)** : les poursuites peuvent aider certaines victimes, mais des traits courants du système judiciaire peuvent aggraver l'effet du crime.",
+      "texte": "![Victimisation secondaire, schéma ajouté](images/PTR-C08-F01.svg)\n\n#### Définition\n\nLa personne est victime **une première fois de son agresseur**. Elle devient ensuite victime de l'**institution judiciaire**, qui n'est pas en mesure de répondre favorablement à ses multiples **attentes**.\n\n- Causes : **absence d'information**, **manque de considération**.\n- Effet : l'état de la victime **s'aggrave**. Exemples : plus de cauchemars, plus d'isolement social.³\n\nCela dépasse la justice : on peut aussi souffrir de la façon dont on est traité par son **employeur**, après un accident du travail.³\n\n#### À ne pas confondre avec la victime secondaire\n\n| Victimisation secondaire | Victime secondaire |\n|---|---|\n| La **même** personne, blessée une deuxième fois | Une **autre** personne : l'entourage ou un intervenant |\n| Par l'**institution**, qui répond mal à ses attentes | Par le **contact** avec la victime primaire |\n| Ce chapitre | Serniclaes (2000), chapitre Trauma vicariant |\n\n#### Si la victime est considérée et respectée\n\n1. Elle **intègre mieux** son expérience de victime.\n2. Elle **comprend le contexte**.\n3. Elle est **rassurée** par la solidarité exprimée à son égard.\n\n#### Témoignages : « la justice est violente »\n\nAprès la première violence, la procédure en est une autre :\n\n- un dépôt de plainte « transformé en **interrogatoire** » ;\n- des questions **pièges**, ou qui **culpabilisent** ;\n- un procès vécu comme un **déballage de l'intimité**.\n\n#### Des progrès, mais…\n\nLa formation des **policiers** et des **magistrats** progresse. Restent deux problèmes :\n\n1. Le traumatisme **réel** n'est **pas pris en compte** dans les procédures : le psychotraumatisme et la dissociation sont **mal connus**³, donc mal **reconnus**. Exemple : en France, la victime est encore **confrontée** à l'auteur pendant l'enquête.\n2. La **durée** de la procédure : trop lente, trop longue.\n\n**La dissociation peut tromper.** Une victime dissociée se coupe de ses émotions : elle peut raconter son agression **froidement**.³ On risque d'y voir de la froideur, ou la preuve que l'événement l'a peu touchée. C'est au contraire une **protection** (lien avec le chapitre Définitions et diagnostic, fait par Claude).\n\n#### Prévenir\n\n- Prévenir la victimisation secondaire est **aussi important que prévenir la criminalité**.\n- Il faut **reconnaître une place** à la victime, dans la justice et auprès des **intervenants**, comme l'expert psychologue.\n- Le système judiciaire est **peu équipé** pour les besoins psychologiques des victimes (Parsons et Bergin, 2010).\n- Les attitudes des **assurances** et des **experts** posent aussi problème.³\n\n> **Complément (Parsons et Bergin, 2010)** : les poursuites peuvent aider certaines victimes, mais des traits courants du système judiciaire peuvent aggraver l'effet du crime.",
       "notions": [
         "PTR-C08-N04",
         "PTR-C08-N05",
@@ -44,7 +44,8 @@
       ],
       "sources": [
         "Évaluation dias 6-8, 10",
-        "³ Notes d'une étudiante, p. 77-78"
+        "Vicariant dias 5, 7",
+        "³ Notes d'une étudiante, p. 18, 77-78"
       ],
       "refs": [
         "PTR-C08-R01"
@@ -80,7 +81,7 @@
     },
     {
       "titre": "6. Reconnaissance des droits des victimes : les réformes",
-      "texte": "Ces dernières décennies marquent un **virage important** : dans de nombreux pays, la justice et l'aide aux victimes ont été **reconfigurées** (Groenhuijsen et Letschert, 2008 ; Hall, 2010).\n\n#### Les idéaux des réformes\n\n- **Humaniser** les pratiques.\n- Encourager les victimes à **dénoncer**.\n- Leur permettre d'**être entendues** et de **participer** aux procédures.\n- Prendre en compte leurs **intérêts**.\n- Leur donner un rôle de plus en plus **actif**, et non celui d'**observateur** ou de **figurant** (Gaudreault, 2009).\n\nLes aides et les moyens **varient fortement** d'un pays à l'autre.\n\n#### Les résultats\n\n- Les changements sont **progressifs** : ils demandent du temps et des ressources.\n- Au Canada, le nombre de victimes a augmenté de 400 % entre 1995 et 2009. Il s'agit des victimes qui **bénéficient de ces dispositifs**.²\n\n> **Hors examen (réponse de la titulaire)** : ce taux.\n\n**Ce qu'il faut en retenir** : davantage de victimes sont prises en compte, mais l'important est ce qui vient **après**, c'est-à-dire l'attente d'une procédure.³",
+      "texte": "Ces dernières décennies marquent un **virage important** : dans de nombreux pays, la justice et l'aide aux victimes ont été **reconfigurées** (Groenhuijsen et Letschert, 2008 ; Hall, 2010).\n\n#### Les idéaux des réformes\n\n- **Humaniser** les pratiques.\n- Encourager les victimes à **dénoncer**.\n- Leur permettre d'**être entendues** et de **participer** aux procédures.\n- Prendre en compte leurs **intérêts**.\n- Leur donner un rôle de plus en plus **actif**, et non celui d'**observateur** ou de **figurant** (Gaudreault, 2009).\n\nLes aides et les moyens **varient fortement** d'un pays à l'autre.\n\n#### Les résultats\n\n- Les changements sont **progressifs** : ils demandent du temps et des ressources.\n- Au Canada, le nombre de victimes a augmenté de 400 % entre 1995 et 2009 (hors examen). Il s'agit des victimes qui **bénéficient de ces dispositifs**.²\n\n**Ce qu'il faut en retenir** : davantage de victimes sont prises en compte, mais l'important est ce qui vient **après**, c'est-à-dire l'attente d'une procédure.³",
       "notions": [
         "PTR-C08-N07"
       ],
@@ -103,7 +104,7 @@
     },
     {
       "titre": "8. Victimes d'agression sexuelle : le poids de la plainte (Renard, 2018)",
-      "texte": "Ce qui leur a causé **le plus de préjudice** : le sentiment que leur **plainte est restée sans effet**.\n\n- La plainte n'aurait **servi à rien**, et justice n'a pas été rendue.\n- L'enquête n'a mené à **aucun jugement** condamnant l'agresseur.\n- Toutes disent s'être senties **victimes à nouveau**, cette fois du **système judiciaire**, qui n'a pas pu, à leurs yeux, leur rendre justice.\n\n#### Les chiffres\n\n- Se sont senties à nouveau victimes : 47 % à cause du **dépôt de plainte**, 55,6 % à cause de l'**enquête**.\n- Ont été aidées à se reconstruire : 23,5 % par la plainte, 17,9 % par l'enquête.\n- Impression d'une plainte sans effet : 59,5 %.\n\n> **Hors examen (réponse de la titulaire)** : ces taux.\n\n**Ce qu'il faut en retenir** : la procédure **blesse** plus souvent qu'elle n'aide à se reconstruire.\n\n#### Témoignage d'un policier (attentats de Bruxelles)\n\nIl n'attend **rien** du procès : une partie des moyens aurait pu aller aux victimes, à leurs proches et aux survivants. Il ne peut pas être **partie civile** : pour la police, il n'a fait que son **devoir**. Jamais remercié, il est **révolté**. C'est l'absence de reconnaissance par la **hiérarchie**.³",
+      "texte": "Ce qui leur a causé **le plus de préjudice** : le sentiment que leur **plainte est restée sans effet**.\n\n- La plainte n'aurait **servi à rien**, et justice n'a pas été rendue.\n- L'enquête n'a mené à **aucun jugement** condamnant l'agresseur.\n- Toutes disent s'être senties **victimes à nouveau**, cette fois du **système judiciaire**, qui n'a pas pu, à leurs yeux, leur rendre justice.\n\n#### Les chiffres\n\n- Se sont senties à nouveau victimes : 47 % à cause du **dépôt de plainte**, 55,6 % à cause de l'**enquête** (hors examen).\n- Ont été aidées à se reconstruire : 23,5 % par la plainte, 17,9 % par l'enquête (hors examen).\n- Impression d'une plainte sans effet : 59,5 % (hors examen).\n\n**Ce qu'il faut en retenir** : la procédure **blesse** plus souvent qu'elle n'aide à se reconstruire.\n\n#### Témoignage d'un policier (attentats de Bruxelles)\n\n- Il n'attend **rien** du procès : une partie des moyens aurait pu aller aux victimes, à leurs proches et aux survivants.\n- Il ne peut pas être **partie civile** : pour la police, il n'a fait que son **devoir**.\n- Il n'a **jamais été remercié** pour ce travail.\n\nIl est **révolté**, parce que sa **hiérarchie**, dans la police, ne **reconnaît** pas son travail.³\n\n**Le lien avec cette section** (fait par Claude) : la plainte restée sans effet et le travail jamais remercié blessent de la même façon. Dans les deux cas, l'institution **ne reconnaît pas** la personne : la justice d'un côté, l'employeur de l'autre (section 3).",
       "notions": [
         "PTR-C08-N09"
       ],
@@ -117,7 +118,7 @@
     },
     {
       "titre": "9. Implication de la victime dans les décisions judiciaires",
-      "texte": "Faut-il garder la victime dans un **rôle actif** à toutes les étapes ?\n\n#### Des effets pervers à long terme\n\nExemple : le **TAP** (tribunal de l'application des peines). Quand un condamné peut être libéré, on demande l'avis des victimes. Elles sont **replongées** dans l'affaire, pour un avis qui ne sera peut-être pas suivi.³\n\nAffaire Dutroux, libération de Michelle Martin (mai 2011) : la mère de Laetitia Delhez était arrivée à y penser moins ; tout **repart**, et elle craint une nouvelle **dépression**. Pour Carine Russo, chaque péripétie **ravive la douleur** quand la vie redevenait presque normale.\n\nLa **reconstruction** de la victime est donc empêchée.\n\n#### Quatre effets négatifs\n\n1. Source de **victimisation secondaire**.\n2. Victimes **insatisfaites**, ou en désaccord avec les décisions.\n3. Souffrances et émotions pénibles **ravivées**.\n4. Participation mal perçue par l'entourage et le monde judiciaire : ils y voient un **acharnement inutile**, une **vengeance personnelle** ou la preuve que la victime n'est pas « **guérie** ».\n\n#### Pourquoi certaines refusent de participer\n\n1. Manque de **ressources**, matérielles ou psychologiques.\n2. **Peur** des conséquences.\n3. Envie de **tourner la page** : c'est positif.³\n4. Besoin de se **détacher** de l'auteur ou des faits.\n\nOn sait encore **peu** pourquoi une victime s'implique ou non (Gaudreault, 2009 ; Herman, 2003).",
+      "texte": "Faut-il garder la victime dans un **rôle actif** à toutes les étapes ?\n\n#### Des effets pervers à long terme\n\nExemple : le **TAP** (tribunal de l'application des peines). Quand un condamné peut être libéré, on demande l'avis des victimes. Elles sont **replongées** dans l'affaire, pour un avis qui ne sera peut-être pas suivi.³\n\nAffaire Dutroux, libération de Michelle Martin (mai 2011) : la mère de Laetitia Delhez était arrivée à y penser moins ; tout **repart**, et elle craint une nouvelle **dépression**. Pour Carine Russo, chaque péripétie **ravive la douleur** quand la vie redevenait presque normale.\n\nLa **reconstruction** de la victime est donc empêchée.\n\n#### Quatre effets négatifs\n\n1. Source de **victimisation secondaire** : c'est toujours le même événement, que la procédure rouvre.\n2. Victimes **insatisfaites**, ou en désaccord avec les décisions.\n3. Souffrances et émotions pénibles **ravivées**.\n4. Participation mal perçue par l'entourage et le monde judiciaire : ils y voient un **acharnement inutile**, une **vengeance personnelle** ou la preuve que la victime n'est pas « **guérie** ».\n\n**Pourquoi pas une revictimisation ?** Il n'y a pas de **nouveau fait** de violence. La victime est blessée par la procédure, à propos du même fait (section 4).\n\n#### Pourquoi certaines refusent de participer\n\nCes raisons concernent le **suivi judiciaire en général**, et pas seulement l'avis demandé par le TAP.\n\n1. Manque de **ressources**, matérielles ou psychologiques.\n2. **Peur** des conséquences.\n3. Envie de **tourner la page** : c'est positif.³\n4. Besoin de se **détacher** de l'auteur ou des faits.\n\nOn sait encore **peu** pourquoi une victime s'implique ou non (Gaudreault, 2009 ; Herman, 2003).",
       "notions": [
         "PTR-C08-N10",
         "PTR-C08-N11"
@@ -132,7 +133,7 @@
     },
     {
       "titre": "10. Participation active de la victime : deux théories s'opposent",
-      "texte": "La participation a-t-elle des **bénéfices thérapeutiques** ? Ce sont les deux côtés de la même médaille (Pemberton et Reynaers, 2011).\n\n| Elle aide | Elle est contreproductive |\n|---|---|\n| À **avancer**, à **digérer** l'événement : effet **cathartique** | Elle **accentue les symptômes** post-traumatiques |\n| Être **écoutée**, entendue | Elle génère une **victimisation secondaire** : le système serait lui-même **traumatisant** |\n| **Aller au bout** du processus | Elle crée des **déceptions** |\n\n**Les auteurs cités**\n\n- Elle **aide** : Chalmers et al. (2007), Orth (2002), Dobash et al. (1999).\n- Elle est **contreproductive** : Sanders et al. (2001).\n- Le système judiciaire serait lui-même **traumatisant** : Campbell et Raja (2005), Renck et Svensson (1997).\n- Il crée des **déceptions** : Orth (2004), Kilpatrick et al. (1998).\n\n#### Pourquoi ces contradictions ?\n\nLes études traitent les victimes comme un **tout homogène** (Green, 2007 ; Pemberton et al., 2007). Or leur **hétérogénéité** est très forte :\n\n1. **personnalité** ;\n2. variables **démographiques** : âge, sexe, situation sociale (Pemberton et Reynaers, 2011) ;\n3. **contexte** de victimisation ;\n4. **gravité** et teneur des faits ;\n5. **chronologie** : événement récent ou ancien.\n\n#### Une meilleure question\n\n- Il ne faut pas chercher si une procédure « fonctionne » **en général**, mais **pour quelles victimes et sous quelles conditions** (Lens et al., 2013).\n- On étudie beaucoup la **satisfaction** des victimes, et très peu l'effet sur leur **équilibre psychologique** (Herman, 2003 ; Beven et Hall, 2005 ; Parsons et Bergin, 2010).\n\n#### Les variables qui interviennent\n\n- Personnalité et **expériences de vie**.\n- **Onde de choc** du crime ou du délit, processus de **rétablissement**.\n- **Rapport avec l'auteur**.\n- **Attentes** envers la justice, et image qu'on en a (Gaudreault, 2009).\n- **Issue** du procès : si elle rejoint les attentes, la victime va mieux.³\n\nD'autres recherches sont nécessaires.",
+      "texte": "La participation a-t-elle des **bénéfices thérapeutiques** ? Ce sont les deux côtés de la même médaille (Pemberton et Reynaers, 2011).\n\n| Elle aide | Elle est contreproductive |\n|---|---|\n| À **avancer**, à **digérer** l'événement : effet **cathartique** | Elle **accentue les symptômes** post-traumatiques |\n| Être **écoutée**, entendue | Elle génère une **victimisation secondaire** : le système serait lui-même **traumatisant** |\n| **Aller au bout** du processus | Elle crée des **déceptions** |\n\n**Les auteurs cités**\n\n- Elle **aide** : Chalmers et al. (2007), Orth (2002), Dobash et al. (1999).\n- Elle est **contreproductive** : Sanders et al. (2001).\n- Le système judiciaire serait lui-même **traumatisant** : Campbell et Raja (2005), Renck et Svensson (1997).\n- Il crée des **déceptions** : Orth (2004), Kilpatrick et al. (1998).\n\n#### Pourquoi ces contradictions ?\n\nLes études traitent les victimes comme un **tout homogène** (Green, 2007 ; Pemberton et al., 2007). Or leur **hétérogénéité** est très forte :\n\n1. **personnalité** ;\n2. variables **démographiques** : âge, sexe, situation sociale (Pemberton et Reynaers, 2011) ;\n3. **contexte** de victimisation ;\n4. **gravité** et teneur des faits ;\n5. **chronologie** : événement récent ou ancien.\n\n#### Une meilleure question\n\n- Il ne faut pas chercher si une procédure « fonctionne » **en général**, mais **pour quelles victimes et sous quelles conditions** (Lens et al., 2013).\n- On étudie beaucoup la **satisfaction** des victimes, et très peu l'effet sur leur **équilibre psychologique** (Herman, 2003 ; Beven et Hall, 2005 ; Parsons et Bergin, 2010).\n\n#### Les variables qui interviennent\n\n**Dans quoi interviennent-elles ?** Dans l'effet de la procédure sur la victime. Elles aident à comprendre pourquoi une même procédure **aide** une personne et **nuit** à une autre (explication ajoutée).\n\n- **Personnalité** de la victime et ses **expériences de vie**.\n- **Onde de choc** du crime ou du délit, processus de **rétablissement**.\n- **Rapport avec l'auteur**.\n- **Attentes** envers la justice, et image qu'on en a (Gaudreault, 2009).\n- **Issue** du procès : si elle rejoint les attentes, la victime va mieux.³\n\nD'autres recherches sont nécessaires.",
       "notions": [
         "PTR-C08-N12",
         "PTR-C08-N13"
@@ -150,7 +151,7 @@
     },
     {
       "titre": "11. Attentes vis-à-vis de l'auteur",
-      "texte": "L'auteur doit réparation à la **communauté humaine** en général, et à la **victime** en particulier. Sous quelle forme payer sa « **dette** » ?\n\n1. Par sa propre **souffrance**, l'enfermement ?\n2. Par une **indemnisation** financière ?\n3. Par sa **métamorphose** ?\n\n**Risque** : utiliser l'appareil judiciaire pour obtenir une **reconnaissance** ou des **droits particuliers**.",
+      "texte": "L'auteur doit réparation à la « **communauté humaine** en général » (mots du cours), c'est-à-dire à la société, et à la **victime** en particulier. Sous quelle forme payer sa « **dette** » ?\n\n1. Par sa propre **souffrance**, l'enfermement ?\n2. Par une **indemnisation** financière ?\n3. Par sa **métamorphose** ?\n\n**Risque** : utiliser l'appareil judiciaire pour obtenir une **reconnaissance** ou des **droits particuliers**.",
       "notions": [
         "PTR-C08-N14"
       ],
@@ -161,24 +162,30 @@
     },
     {
       "titre": "12. Pardon ou décision judiciaire : accepter ou refuser (Damiani, 2005)",
-      "texte": "| Accepter, c'est… | Refuser, c'est… |\n|---|---|\n| Voir ce qui a été comme appartenant au **passé** | Garder le **lien** avec l'agresseur et l'agression |\n| Renoncer à un **statut** ou une identité de victime **permanente** | Rester dans une **dette infinie**, qui ne s'oublie pas |\n| Renoncer à être toujours plus **rétribué** et à l'illusion d'une réparation **totale** venant **exclusivement** de l'autre | Une dette qui peut **se réactiver** à tout moment |\n\n- Attendre une réparation totale **entrave l'autonomie**.\n- En acceptant, la victime **reprend le contrôle**.³\n- Certaines personnes ne veulent pas quitter leur état de victime et multiplient les recours, en appel puis en cassation.³",
+      "texte": "| Accepter, c'est… | Refuser, c'est… |\n|---|---|\n| Voir ce qui a été comme appartenant au **passé** | Garder le **lien** avec l'agresseur et l'agression |\n| Renoncer à un **statut** ou une identité de victime **permanente** | Rester dans une **dette infinie**, qui ne s'oublie pas |\n| Renoncer à être toujours plus **rétribué** et à l'illusion d'une réparation **totale** venant **exclusivement** de l'autre | Une dette qui peut **se réactiver** à tout moment |\n\n**Accepter ou refuser quoi ?** Le **pardon** ou la **décision judiciaire** rendue dans son affaire. Refuser la décision peut se voir dans les recours : la personne va en **appel**, puis en **cassation**, sans vouloir quitter son état de victime.³\n\n- Attendre une réparation totale **entrave l'autonomie**.\n- En acceptant, la victime **reprend le contrôle**.³",
       "notions": [
         "PTR-C08-N15"
       ],
       "sources": [
         "Évaluation dia 31",
         "³ Notes d'une étudiante, p. 81"
+      ],
+      "refs": [
+        "PTR-C08-R08"
       ]
     },
     {
       "titre": "13. Qu'est-ce que la reconnaissance ?",
-      "texte": "Les victimes attendent une « **juste reconnaissance** », mais peu savent dire **précisément** ce que c'est (Damiani, 2005) :\n\n- connaître la **vérité** : mais laquelle ? Celle que la victime **veut entendre** ?\n- **refuser** que sa souffrance soit **banalisée**.\n\n#### Un « pouvoir stérile »\n\nAu lieu de renforcer l'**autonomie** des victimes, on leur donne un pouvoir stérile :\n\n1. exprimer une **émotion contagieuse** ;\n2. **exposer** leurs blessures physiques et psychiques.\n\nLes **médias** colportent cette souffrance.",
+      "texte": "Les victimes attendent une « **juste reconnaissance** », mais peu savent dire **précisément** ce que c'est (Damiani, 2005) :\n\n- connaître la **vérité** : mais laquelle ? Celle que la victime **veut entendre** ?\n- **refuser** que sa souffrance soit **banalisée**.\n\n#### Un « pouvoir stérile » : quel rapport avec la reconnaissance ?\n\n1. Les victimes **attendent** une juste reconnaissance.\n2. Ce qui les aiderait, c'est de **renforcer leur autonomie**.\n3. **À la place**, on leur donne un pouvoir « stérile » : exprimer une **émotion contagieuse** et **exposer** leurs blessures physiques et psychiques. Les **médias** colportent cette souffrance.\n\n**En clair** (explication ajoutée) : « stérile » veut dire « qui ne produit rien ». On regarde la victime et on est ému, mais elle ne retrouve ni contrôle ni autonomie. Être **vue** n'est pas être **reconnue**.",
       "notions": [
         "PTR-C08-N16"
       ],
       "sources": [
         "Évaluation dia 32",
         "Aussi : notes d'une étudiante, p. 81"
+      ],
+      "refs": [
+        "PTR-C08-R08"
       ]
     },
     {
@@ -195,7 +202,7 @@
     },
     {
       "titre": "15. Suivi judiciaire : quel risque, et quelle position pour le psychologue ?",
-      "texte": "Cette question est tombée en janvier 2025 et en août 2026.\n\n#### Le risque pour la victime\n\nC'est la **victimisation secondaire** (section 3). Le suivi judiciaire peut aussi :\n\n1. **raviver** ses souffrances et ses émotions pénibles ;\n2. **accentuer** ses symptômes post-traumatiques ;\n3. créer des **déceptions**, par exemple une plainte restée **sans effet**.\n\n#### La position du psychologue\n\nLe cours n'en donne pas la liste. **Ce regroupement est fait par Claude**, à partir de ses idées.\n\n1. **Le cours dit** : l'absence d'information et le manque de considération créent la victimisation secondaire. **Donc** : informer, écouter, respecter.\n2. **Le cours dit** : les attentes et les réponses de la justice ne se rencontrent pas toujours. **Donc** : préparer la victime à la procédure, à sa durée et à ses limites.\n3. **Le cours dit** : participer peut aider ou nuire, selon la victime. **Donc** : ni pousser, ni décourager ; décider **au cas par cas**, avec elle.\n4. **Le cours dit** : l'identité de victime peut devenir permanente. **Donc** : renforcer l'**autonomie**, l'aider à se reconstruire quelle que soit la décision.\n5. **Le cours dit** : l'impuissance altère la perception du contrôle et l'affirmation de soi, d'où un risque de re-victimisation. **Donc** : aider la personne à reprendre le **contrôle**, à poser ses limites et à s'affirmer.\n6. **Le cours dit** : « le psy n'est pas l'avocat ».³ **Donc** : viser la **souffrance**, pas le procès.",
+      "texte": "Cette question est tombée en janvier 2025 et en août 2026.\n\n#### Le risque pour la victime\n\nC'est la **victimisation secondaire** (section 3). Le suivi judiciaire peut aussi :\n\n1. **raviver** ses souffrances et ses émotions pénibles ;\n2. **accentuer** ses symptômes post-traumatiques ;\n3. créer des **déceptions**, par exemple une plainte restée **sans effet**.\n\n#### La position du psychologue\n\nLe cours n'en donne pas la liste. **Ce regroupement est fait par Claude**, à partir de ses idées.\n\n| Le cours dit | Donc, le psychologue… |\n|---|---|\n| L'**absence d'information** et le **manque de considération** créent la victimisation secondaire | **informe**, **écoute** et **respecte** |\n| Les **attentes** et les réponses de la justice ne se rencontrent pas toujours | **prépare** la victime à la procédure, à sa durée et à ses limites |\n| Participer peut **aider** ou **nuire**, selon la victime | **ne pousse pas**, **ne décourage pas** : la décision se prend **au cas par cas**, avec elle |\n| L'**identité de victime** peut devenir permanente | renforce l'**autonomie** et aide à se reconstruire, quelle que soit la décision |\n| L'**impuissance** altère la perception du contrôle et l'affirmation de soi : risque de **re-victimisation** | aide à reprendre le **contrôle**, à poser ses limites et à s'affirmer |\n| « Le psy n'est pas l'avocat »³ | vise la **souffrance**, pas le procès |",
       "notions": [
         "PTR-C08-N18"
       ],
@@ -206,7 +213,7 @@
     },
     {
       "titre": "16. Vue d'ensemble : les idées du chapitre",
-      "texte": "| Idée | L'essentiel |\n|---|---|\n| **Deux rôles de la justice** | Régulation sociale (premier), aide aux victimes (secondaire) |\n| **Victimisation secondaire** | Victime de l'agresseur, puis de l'institution |\n| **Revictimisation** (Finkelhor et Browne, 1985) | Risque lié à l'impuissance ; une nouvelle victimisation |\n| **Deux théories** (Pemberton et Reynaers, 2011) | Participation cathartique ou contreproductive |\n| **Hétérogénéité** (Lens et al., 2013) | Pour quelles victimes, sous quelles conditions ? |\n| **Accepter ou refuser** (Damiani, 2005) | Le passé, ou une dette infinie |\n| **Processus identitaire** | Reconnaissance, vengeance, bénéfices secondaires |\n\nLa suite du support (justice civile, indemnisation, expertise, outils, simulation) n'est pas dans ce chapitre : elle ne figure pas dans les notes d'une étudiante de cette année.",
+      "texte": "| Idée | L'essentiel |\n|---|---|\n| **Deux rôles de la justice** | Régulation sociale (premier), aide aux victimes (secondaire) |\n| **Victimisation secondaire** | Victime de l'agresseur, puis de l'institution |\n| **Revictimisation** (Finkelhor et Browne, 1985) | Risque lié à l'impuissance ; une nouvelle victimisation |\n| **Participation active de la victime à la procédure** : deux théories (Pemberton et Reynaers, 2011) | Elle aide (effet cathartique), ou elle est contreproductive |\n| **Hétérogénéité** (Lens et al., 2013) | Pour quelles victimes, sous quelles conditions ? |\n| **Accepter ou refuser** (Damiani, 2005) | Le passé, ou une dette infinie |\n| **Processus identitaire** | Reconnaissance, vengeance, bénéfices secondaires |\n\nLa suite du support (justice civile, indemnisation, expertise, outils, simulation) n'est pas dans ce chapitre : elle ne figure pas dans les notes d'une étudiante de cette année.",
       "notions": [
         "PTR-C08-N01",
         "PTR-C08-N04",
@@ -262,6 +269,12 @@
       "citation": "Institut national de santé publique du Québec. Nature des liens entre les types de violence. Dans *Rapport québécois sur la violence et la santé*.",
       "lien": "https://www.inspq.qc.ca/rapport-quebecois-sur-la-violence-et-la-sante/vers-une-perspective-integree-en-prevention-de-la-violence/nature-des-liens-entre-les-types-de-violence",
       "note": "Accès libre. Source de la définition, non citée par le cours"
+    },
+    {
+      "id": "PTR-C08-R08",
+      "citation": "Damiani, C. (2005). L'accompagnement psychologique durant le processus judiciaire. *Revue francophone du stress et du trauma*, 5(1), 37-42.",
+      "lien": "https://www.trauma-alfest.fr/wp-content/uploads/2014/09/Damiani_T1_2013_07.pdf",
+      "note": "Accès libre. Résumé et extraits lus"
     }
   ],
   "notions": [
@@ -327,7 +340,7 @@
         "PTR-C08-N18",
         "PTR-C08-N19"
       ],
-      "pieges": "Ce n'est ni un second événement traumatique, ni le traumatisme secondaire d'un intervenant.",
+      "pieges": "La victime secondaire, elle, est une autre personne : l'entourage ou un intervenant (chapitre Trauma vicariant). Et ce n'est pas un second événement traumatique.",
       "refs": [
         "PTR-C08-R01"
       ]
@@ -348,7 +361,7 @@
     {
       "id": "PTR-C08-N06",
       "titre": "Limites actuelles des procédures",
-      "definition": "① Le trauma réel n'est pas pris en compte. Exemple : la victime est confrontée à l'auteur pendant l'enquête.\n② La procédure est trop longue.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Le traumatisme réel n'est pas pris en compte : le psychotraumatisme et la dissociation sont mal connus. Exemple : la victime est confrontée à l'auteur pendant l'enquête.\n② La procédure est trop longue.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Des progrès, mais la justice reste violente.",
       "sources": [
         "Évaluation dias 7-8, 10"
@@ -430,7 +443,7 @@
     },
     {
       "id": "PTR-C08-N11",
-      "titre": "Refus de participer",
+      "titre": "Refus de participer au suivi judiciaire",
       "definition": "① Manque de ressources\n② Peur des conséquences\n③ Envie de tourner la page\n④ Besoin de se détacher de l'auteur ou des faits",
       "idee_cle": "Refuser peut aussi être une façon d'avancer.",
       "auteurs": [
@@ -451,7 +464,7 @@
     {
       "id": "PTR-C08-N12",
       "titre": "Participation de la victime : deux théories",
-      "definition": "① Elle aide : digérer l'événement, effet cathartique, être écoutée, aller au bout\n② Elle est contreproductive : symptômes accentués, victimisation secondaire, déceptions",
+      "definition": "Elle aide la victime :\n① Effet cathartique : avancer, digérer l'événement\n② Être écoutée et entendue\n③ Aller au bout du processus\nElle est contreproductive :\n① Symptômes post-traumatiques accentués\n② Victimisation secondaire\n③ Déceptions",
       "idee_cle": "Les deux côtés de la même médaille.",
       "auteurs": [
         "Pemberton et Reynaers (2011)"
@@ -519,13 +532,16 @@
       "liens": [
         "PTR-C08-N14",
         "PTR-C08-N17"
+      ],
+      "refs": [
+        "PTR-C08-R08"
       ]
     },
     {
       "id": "PTR-C08-N16",
       "titre": "Reconnaissance et « pouvoir stérile »",
-      "definition": "Peu de victimes savent définir la « juste reconnaissance ».\nOn leur donne un pouvoir stérile :\n① exprimer une émotion contagieuse\n② exposer leurs blessures",
-      "idee_cle": "Montrer sa souffrance ne rend pas autonome.",
+      "definition": "Peu de victimes savent définir la « juste reconnaissance ».\nAu lieu de renforcer leur autonomie, on leur donne un pouvoir stérile, qui ne change rien pour elles :\n① exprimer une émotion contagieuse\n② exposer leurs blessures",
+      "idee_cle": "Être vue n'est pas être reconnue.",
       "auteurs": [
         "Damiani (2005)"
       ],
@@ -535,6 +551,9 @@
       "liens": [
         "PTR-C08-N08",
         "PTR-C08-N17"
+      ],
+      "refs": [
+        "PTR-C08-R08"
       ]
     },
     {
@@ -556,7 +575,7 @@
     {
       "id": "PTR-C08-N18",
       "titre": "Position du psychologue",
-      "definition": "① Informer, écouter, respecter\n② Préparer aux limites de la justice\n③ Ni pousser, ni décourager : la participation aide ou nuit, selon la victime\n④ Renforcer l'autonomie, le contrôle et l'affirmation de soi",
+      "definition": "① Informer, écouter, respecter\n② Préparer aux limites de la justice\n③ Ne pas pousser à participer, ne pas en décourager : cela aide ou nuit selon la victime, et le choix lui revient\n④ Renforcer l'autonomie, le contrôle et l'affirmation de soi",
       "idee_cle": "Accompagner la personne, pas le procès.",
       "sources": [
         "Évaluation dias 6, 26-28, 31-33",
@@ -632,7 +651,7 @@
       "notion": "PTR-C08-N18",
       "type": "ouverte",
       "enonce": "À quel risque s'expose une victime lors d'un suivi judiciaire, et quelle doit être la position du psychologue ?",
-      "reponse_modele": "① Le risque : la victimisation secondaire.\nAprès son agresseur, la victime subit l'institution judiciaire.\nElle manque d'information et de considération.\nLa procédure peut raviver ses souffrances et accentuer ses symptômes.\nUne plainte restée sans effet est particulièrement blessante.\n\n② Mais la participation peut aussi aider.\nÊtre écoutée et aller au bout du processus peut avoir un effet cathartique.\nLes victimes sont très hétérogènes : personnalité, contexte, gravité, moment.\n\n③ La position du psychologue.\nIl informe, écoute et respecte la personne.\nIl la prépare aux limites et à la durée de la procédure.\nIl ne pousse pas à porter plainte et n'en décourage pas : il voit au cas par cas, avec elle.\nIl renforce son autonomie, pour qu'elle ne reste pas une victime permanente.\nIl vise la souffrance, pas le procès : il n'est pas l'avocat.",
+      "reponse_modele": "① Le risque : la victimisation secondaire.\nAprès son agresseur, la victime subit l'institution judiciaire.\nElle manque d'information et de considération.\nLa procédure peut raviver ses souffrances et accentuer ses symptômes.\nExemple : avant la libération d'un condamné, on peut demander l'avis de la victime (TAP). Elle est replongée dans l'affaire, pour un avis qui ne sera peut-être pas suivi.\nUne plainte restée sans effet est particulièrement blessante.\n\n② Mais la participation peut aussi aider.\nÊtre écoutée et aller au bout du processus peut avoir un effet cathartique.\nLes victimes sont très hétérogènes : personnalité, contexte, gravité, moment.\n\n③ La position du psychologue.\nIl informe, écoute et respecte la personne.\nIl la prépare aux limites et à la durée de la procédure.\nIl ne pousse pas à porter plainte et n'en décourage pas : il voit au cas par cas, avec elle.\nIl renforce son autonomie, pour qu'elle ne reste pas une victime permanente.\nIl vise la souffrance, pas le procès : il n'est pas l'avocat.",
       "criteres": [
         {
           "texte": "Risque nommé et défini : victimisation secondaire",
@@ -751,9 +770,9 @@
       "id": "PTR-C08-Q007",
       "notion": "PTR-C08-N05",
       "type": "flash",
-      "enonce": "Face à la justice, que permet à une victime le fait d'être considérée et respectée ? Citez trois effets.",
-      "reponse": "① Mieux intégrer son expérience de victime\n② Comprendre le contexte\n③ Être rassurée par la solidarité exprimée à son égard",
-      "explication": "C'est l'inverse de la victimisation secondaire.",
+      "enonce": "Quand la justice considère et respecte une victime, quels sont les trois effets positifs pour elle ?",
+      "reponse": "① Elle intègre mieux son expérience de victime\n② Elle comprend le contexte\n③ Elle est rassurée par la solidarité exprimée à son égard",
+      "explication": "C'est l'inverse de la victimisation secondaire, où l'état de la victime s'aggrave.",
       "difficulte": 2,
       "source": "Évaluation dia 6",
       "origine": "generee"
@@ -763,7 +782,7 @@
       "notion": "PTR-C08-N12",
       "type": "flash",
       "enonce": "Quelles sont les deux théories opposées sur la participation active de la victime à la procédure judiciaire ?",
-      "reponse": "① Elle aide la victime\nEffet cathartique : avancer, digérer l'événement\nÊtre écoutée et entendue\nAller au bout du processus\n② Elle est contreproductive\nSymptômes post-traumatiques accentués\nVictimisation secondaire\nDéceptions",
+      "reponse": "Elle aide la victime :\n① Effet cathartique : avancer, digérer l'événement\n② Être écoutée et entendue\n③ Aller au bout du processus\n\nElle est contreproductive :\n① Symptômes post-traumatiques accentués\n② Victimisation secondaire\n③ Déceptions",
       "explication": "Pemberton et Reynaers (2011) en parlent comme d'un débat sur les bénéfices thérapeutiques.",
       "difficulte": 2,
       "source": "Évaluation dias 25-26",
@@ -802,10 +821,10 @@
       "notion": "PTR-C08-N18",
       "type": "flash",
       "enonce": "Pourquoi le psychologue ne doit-il ni pousser une victime à participer à la procédure judiciaire, ni l'en décourager ?",
-      "reponse": "Parce que la participation peut aider ou nuire, selon la victime et les conditions.",
-      "explication": "Lien entre deux idées du cours : deux théories opposées, et des victimes très hétérogènes.\nConclusion : on décide au cas par cas, avec la personne.",
+      "reponse": "① Participer peut l'aider : effet cathartique, être écoutée, aller au bout du processus\n② Participer peut lui nuire : symptômes accentués, victimisation secondaire, déceptions\n③ L'effet dépend de la victime et des conditions : les victimes sont très hétérogènes\n④ Le choix lui revient : cela renforce son autonomie",
+      "explication": "Le cours ne donne pas cette règle telle quelle : c'est un regroupement de ses idées, fait par Claude.\nEn classe, la question était posée : y a-t-il un sens à pousser une victime à porter plainte ? Ira-t-elle mieux après ?\nLe psy n'est pas l'avocat : il vise la souffrance, pas le procès. On décide au cas par cas, avec la personne.",
       "difficulte": 2,
-      "source": "Évaluation dias 26-28 ; Notes d'une étudiante, p. 16-17",
+      "source": "Évaluation dias 26-28, 32 ; Notes d'une étudiante, p. 16-17",
       "origine": "generee",
       "refs": [
         "PTR-C08-R04",
@@ -827,15 +846,16 @@
       "explication": "L'effet cathartique est un bénéfice possible : la victime digère l'événement en étant écoutée.\nLes trois autres propositions sont des effets négatifs cités par le cours.\nQuatrième effet négatif : être insatisfaite des décisions, ou en désaccord avec elles.",
       "difficulte": 2,
       "source": "Évaluation dias 23, 26",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "PTR-C08-Q012",
       "notion": "PTR-C08-N11",
       "type": "flash",
-      "enonce": "Pour quelles raisons une victime peut-elle refuser de participer à la procédure judiciaire ?",
+      "enonce": "Pour quelles raisons une victime peut-elle refuser de participer au suivi judiciaire ? Citez-en quatre.",
       "reponse": "① Manque de ressources matérielles ou psychologiques\n② Peur des conséquences\n③ Envie de tourner la page\n④ Besoin de se détacher de l'auteur ou des faits",
-      "explication": "On sait encore peu ce qui explique l'implication ou non des victimes.",
+      "explication": "Ce sont des raisons générales : elles valent pour toute la procédure, pas seulement pour l'avis demandé avant une libération (TAP).\nOn sait encore peu ce qui explique l'implication ou non des victimes.",
       "difficulte": 3,
       "source": "Évaluation dia 24",
       "origine": "generee",
@@ -894,7 +914,7 @@
         "La confrontation avec l'auteur"
       ],
       "bonne": 1,
-      "explication": "Elles ont l'impression que leur plainte n'a servi à rien et que justice n'a pas été rendue.\nLa durée, les questions pièges et la confrontation avec l'auteur sont d'autres problèmes cités par le cours.",
+      "explication": "Aucun chiffre à connaître : c'est l'idée principale de l'étude.\nElles ont l'impression que leur plainte n'a servi à rien et que justice n'a pas été rendue.\nLa durée, les questions pièges et la confrontation avec l'auteur sont d'autres problèmes cités par le cours.",
       "difficulte": 2,
       "source": "Évaluation dias 7-8, 17",
       "origine": "generee",
@@ -917,7 +937,7 @@
       "id": "PTR-C08-Q018",
       "notion": "PTR-C08-N15",
       "type": "qcm",
-      "enonce": "Selon Damiani (2005), que signifie, pour une victime, refuser la décision judiciaire ?",
+      "enonce": "Selon Damiani (2005), une victime peut accepter ou refuser le pardon ou la décision judiciaire. Que signifie refuser ?",
       "choix": [
         "Garder le lien avec l'agresseur et l'agression",
         "Voir l'événement comme appartenant au passé",
@@ -925,10 +945,13 @@
         "Renoncer à l'illusion d'une réparation totale"
       ],
       "bonne": 0,
-      "explication": "Refuser, c'est garder le lien avec l'agresseur et l'agression, avec une dette infinie qui peut se réactiver à tout moment.\nLes trois autres propositions décrivent au contraire ce que veut dire accepter.",
+      "explication": "Refuser la décision judiciaire peut se voir dans les recours : appel, puis cassation.\nRefuser, c'est garder le lien avec l'agresseur et l'agression, avec une dette infinie qui peut se réactiver à tout moment.\nLes trois autres propositions décrivent ce que veut dire accepter.",
       "difficulte": 2,
       "source": "Évaluation dia 31",
-      "origine": "generee"
+      "origine": "generee",
+      "refs": [
+        "PTR-C08-R08"
+      ]
     },
     {
       "id": "PTR-C08-Q019",
@@ -953,9 +976,20 @@
         "Participer aux décisions de l'enquête"
       ],
       "bonne": 1,
-      "explication": "Exposer ses blessures et exprimer une émotion contagieuse ne renforce pas l'autonomie.\nLes médias relaient cette souffrance.",
+      "explication": "Exposer ses blessures et exprimer une émotion contagieuse attire l'attention, mais ne rend ni contrôle ni autonomie : ce pouvoir est stérile, il ne produit rien.\nLes médias relaient cette souffrance.",
       "difficulte": 3,
       "source": "Évaluation dia 32",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C08-Q021",
+      "notion": "PTR-C08-N10",
+      "type": "flash",
+      "enonce": "Avant la libération d'un condamné, on peut demander l'avis de la victime (TAP). Quels sont les quatre effets négatifs possibles de cette implication ?",
+      "reponse": "① Une victimisation secondaire\n② Une insatisfaction, ou un désaccord avec la décision rendue\n③ Des souffrances et des émotions pénibles ravivées\n④ Une participation mal perçue : acharnement inutile, vengeance personnelle ou preuve qu'elle n'est pas « guérie »",
+      "explication": "TAP : tribunal de l'application des peines.\nLa victime est replongée dans l'affaire, pour un avis qui ne sera peut-être pas suivi. Exemple du cours : la libération de Michelle Martin.\nCes effets valent pour toute implication de la victime dans les décisions judiciaires.",
+      "difficulte": 2,
+      "source": "Évaluation dias 21-23 ; Notes d'une étudiante, p. 79-80",
       "origine": "generee"
     }
   ]
