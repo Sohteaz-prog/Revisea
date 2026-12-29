@@ -4,7 +4,7 @@
   "chapitre": "PTR-C01",
   "ordre": 1,
   "titre": "Historique du psychotraumatisme",
-  "mise_a_jour": "2026-12-27",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 15,
     "question": 13,
@@ -34,8 +34,8 @@
       ]
     },
     {
-      "titre": "3. Oppenheim et Myers : cerveau ou émotion ?",
-      "texte": "#### Herman Oppenheim (1889) : la névrose traumatique\n\n- Il étudie, selon le cours, une population de **soldats**.\n- Il crée le terme de **névrose traumatique**.\n- Sa **position** est **organiciste** (on dit aussi « approche organiciste ») : les symptômes traumatiques sont le produit de **changements moléculaires** dans le système nerveux central (SNC).\n- Ce n'est qu'une **hypothèse** : à l'époque, aucune technique médicale ne permet de le **vérifier** (synthèse).\n- Ce qu'il **remarque**, en revanche : ces soldats ont souvent aussi des problèmes **cardio-vasculaires**. On parle de « **cœurs irritables** ».\n\n> **Complément (Da Costa, 1871)** : l'expression « cœur irritable » est plus ancienne. Elle vient de Da Costa, médecin de soldats de la guerre de Sécession.\n\n> **Écart avec la source (Crocq et Crocq, 2000 ; Holdorff, 2011)** : les patients d'Oppenheim étaient des victimes d'accidents de chemin de fer ou du travail, pas des soldats. Le lien avec la guerre vient plus tard, pendant la Première Guerre mondiale.\n\n#### Charles Samuel Myers (1915) : le shell shock\n\n**Le contexte : la guerre 14-18.** C'est un bon exemple de l'**ancrage historique** du trauma : on l'étudie à partir des événements de l'époque (synthèse).\n\n**Ce qu'il observe.** Dans les tranchées, des soldats ne voient rien et ne sont **pas exposés directement aux tirs**. Ils développent pourtant un PTSD. Il l'appelle **shell shock** : « choc des tranchées » ou « obusite ».\n\n**Ce qu'il en conclut :**\n\n1. Même sans être touché, il y a un **risque psychologique** (synthèse). Myers **réfute** donc la théorie **exclusivement organiciste**.\n2. Les **perturbations émotionnelles seules** suffisent à expliquer l'apparition des symptômes. Les synthèses parlent aussi de « choc émotionnel » ; à l'examen, écrivez **perturbations émotionnelles**.\n3. Il fait un premier rapprochement entre la **névrose de guerre** et l'**hystérie**.\n\n> **Complément (Jones, Fear et Wessely, 2007)** : les trois premiers cas de Myers avaient, eux, été pris de près dans des explosions. C'est en 1915-1916, avec d'autres soldats, que l'hypothèse émotionnelle s'impose.\n\n**Ce qu'il faut en retenir** : Oppenheim cherche la cause dans le **système nerveux**, Myers dans l'**émotion**.",
+      "titre": "3. Oppenheim et Myers : cerveau ou émotion ?",
+      "texte": "#### Herman Oppenheim (1889) : la névrose traumatique\n\n- Il étudie, selon le cours, une population de **soldats**.\n- Il crée le terme de **névrose traumatique**.\n- Sa **position** est **organiciste** (on dit aussi « approche organiciste ») : les symptômes traumatiques sont le produit de **changements moléculaires** dans le système nerveux central (SNC).\n- Ce n'est qu'une **hypothèse** : à l'époque, aucune technique médicale ne permet de le **vérifier** (synthèse).\n- Ce qu'il **remarque**, en revanche : ces soldats ont souvent aussi des problèmes **cardio-vasculaires**. On parle de « **cœurs irritables** ».\n\n> **Complément (Da Costa, 1871)** : l'expression « cœur irritable » est plus ancienne. Elle vient de Da Costa, médecin de soldats de la guerre de Sécession.\n\n> **Écart avec la source (Crocq et Crocq, 2000 ; Holdorff, 2011)** : les patients d'Oppenheim étaient des victimes d'accidents de chemin de fer ou du travail, pas des soldats. Le lien avec la guerre vient plus tard, pendant la Première Guerre mondiale.\n\n#### Charles Samuel Myers (1915) : le shell shock\n\n**Le contexte : la guerre 14-18.** C'est un bon exemple de l'**ancrage historique** du trauma : on l'étudie à partir des événements de l'époque (synthèse).\n\n**Ce qu'il observe.** Dans les tranchées, des soldats ne voient rien et ne sont **pas exposés directement aux tirs**. Ils ont pourtant les symptômes du **shell shock** : « choc des tranchées » ou « obusite ». Le cours parle de « **PTSD** » chez ces soldats ; ce diagnostic n'existe officiellement que depuis 1980.\n\n**Ce qu'il en conclut :**\n\n1. Même sans être touché, il y a un **risque psychologique** (synthèse). Myers **réfute** donc la théorie **exclusivement organiciste**.\n2. Les **perturbations émotionnelles seules** suffisent à expliquer l'apparition des symptômes. Les synthèses parlent aussi de « choc émotionnel » ; à l'examen, écrivez **perturbations émotionnelles**.\n3. Il fait un premier rapprochement entre la **névrose de guerre** et l'**hystérie**.\n\n> **Complément (Jones, Fear et Wessely, 2007)** : les trois premiers cas de Myers avaient, eux, été pris de près dans des explosions. C'est en 1915-1916, avec d'autres soldats, que l'hypothèse émotionnelle s'impose.\n\n**Ce qu'il faut en retenir** : Oppenheim cherche la cause dans le **système nerveux**, Myers dans l'**émotion**.",
       "notions": [
         "PTR-C01-N03",
         "PTR-C01-N04"
@@ -283,7 +283,7 @@
     {
       "id": "PTR-C01-N04",
       "titre": "Shell shock (Myers)",
-      "definition": "Choc des tranchées, ou obusite, étudié pendant la guerre 14-18.\nMyers le trouve chez des soldats non exposés directement aux tirs.\nLes perturbations émotionnelles seules suffisent donc à expliquer les symptômes.",
+      "definition": "Choc des tranchées, ou obusite, étudié pendant la guerre 14-18.\nMyers en trouve les symptômes chez des soldats non exposés directement aux tirs. Le cours parle de « PTSD ».\nLes perturbations émotionnelles seules suffisent donc à expliquer l'apparition de ces symptômes.",
       "idee_cle": "L'émotion suffit : la théorie exclusivement organiciste tombe.",
       "auteurs": [
         "Myers (1915)"
@@ -574,9 +574,9 @@
       "id": "PTR-C01-Q005",
       "notion": "PTR-C01-N04",
       "type": "flash",
-      "enonce": "Quelle observation de Myers réfute la théorie exclusivement organiciste, et qu'en conclut-il ?",
-      "reponse": "Des soldats non exposés directement aux tirs ont aussi les symptômes.\nLes perturbations émotionnelles seules suffisent donc à les expliquer.",
-      "explication": "Contexte : les tranchées de la guerre 14-18.\nSans être touché, le soldat court déjà un risque psychologique.",
+      "enonce": "Quelle observation de Myers (1915) sur le shell shock réfute la théorie exclusivement organiciste, et qu'en conclut-il ?",
+      "reponse": "Des soldats non exposés directement aux tirs ont aussi les symptômes du shell shock.\nLes perturbations émotionnelles seules suffisent donc à expliquer l'apparition de ces symptômes.",
+      "explication": "Shell shock : choc des tranchées, ou obusite, pendant la guerre 14-18.\nLe cours parle de « PTSD » chez ces soldats, mais ce diagnostic n'existe que depuis 1980.\nSans être touché, le soldat court déjà un risque psychologique.",
       "difficulte": 2,
       "source": "Historique dia 7",
       "origine": "generee"

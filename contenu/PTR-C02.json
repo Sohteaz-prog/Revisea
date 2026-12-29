@@ -4,7 +4,7 @@
   "chapitre": "PTR-C02",
   "ordre": 2,
   "titre": "Définitions et diagnostic du trauma",
-  "mise_a_jour": "2026-12-27",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 40,
     "question": 37,
@@ -170,8 +170,8 @@
       ]
     },
     {
-      "titre": "13. Psychopathologie post-traumatique : le syndrome",
-      "texte": "#### Une distinction disparue, « pourtant utile »\n\n| Névrose traumatique | Névrose post-traumatique |\n|---|---|\n| Accent sur le **trauma**, qui reste **actuel** | **Troubles secondaires** au trauma, et non sa rémanence |\n| Reviviscence, évitement… | Troubles dépressifs, anxieux, phobiques, TS… |\n\n*TS : le cours ne développe pas ce sigle. Il s'agit sans doute des tentatives de suicide.*\n\n#### Le PTSD est un syndrome\n\nUn **symptôme** est un signe isolé, comme un cauchemar. Un **syndrome** est un ensemble stéréotypé de signes et de symptômes, qui correspond au diagnostic.\n\nLe **PTSD** est un syndrome central, avec **trois champs symptomatiques** :\n\n1. **reviviscence** : retour de l'expérience traumatisante ;\n2. **évitement** ;\n3. **réactions physiologiques** : activation du système neurovégétatif. Elles poussent à éviter ce qui les déclenche (notes de cours).\n\n#### En pratique, le tableau varie\n\n- Tous les sujets n'ont **pas un syndrome complet**.\n- Certains ont des troubles **atypiques**.\n- Des **troubles secondaires** sont souvent présents : dépression majeure, toxicomanie…\n\n#### Poser le diagnostic de PTSD\n\n- C'est un état de stress **après** un événement potentiellement traumatisant, **sans raison actuelle** d'avoir une réaction de stress.\n- C'est une « **sommation structurée de symptômes** ». Autrement dit, les symptômes s'additionnent, mais pas au hasard : ils entrent dans des groupes définis.\n- La **comorbidité** est très forte (synthèse). Beaucoup de personnes ont, **en plus** du PTSD, un autre trouble qui n'en fait pas partie : dépression, addiction…",
+      "titre": "13. Psychopathologie post-traumatique : le syndrome",
+      "texte": "#### Une distinction disparue, « pourtant utile »\n\n| Névrose traumatique | Névrose post-traumatique |\n|---|---|\n| Accent sur le **traumatisme**, qui reste **actuel** | **Troubles secondaires** au traumatisme, et non sa rémanence |\n| Exemples : reviviscence, évitement… | Exemples : troubles dépressifs, anxieux, phobiques, TS… |\n\n**Rémanence** : le traumatisme persiste, comme s'il était encore là (explication ajoutée).\n\n*TS : le cours ne développe pas ce sigle. Il s'agit sans doute des tentatives de suicide.*\n\n#### Le PTSD est un syndrome\n\nUn **symptôme** est un signe isolé, comme un cauchemar. Un **syndrome** est un ensemble stéréotypé de signes et de symptômes, qui correspond au diagnostic.\n\nLe **PTSD** est un syndrome central, avec **trois champs symptomatiques** :\n\n1. **reviviscence** : retour de l'expérience traumatisante ;\n2. **évitement** ;\n3. **réactions physiologiques** : activation du système neurovégétatif. Elles poussent à éviter ce qui les déclenche (notes de cours).\n\n#### En pratique, le tableau varie\n\n- Tous les sujets n'ont **pas un syndrome complet**.\n- Certains ont des troubles **atypiques**.\n- Des **troubles secondaires** sont souvent présents : dépression majeure, toxicomanie…\n\n#### Poser le diagnostic de PTSD\n\n- C'est un état de stress **après** un événement potentiellement traumatisant, **sans raison actuelle** d'avoir une réaction de stress.\n- C'est une « **sommation structurée de symptômes** ». Autrement dit, les symptômes s'additionnent, mais pas au hasard : ils entrent dans des groupes définis.\n- La **comorbidité** est très forte (synthèse). Beaucoup de personnes ont, **en plus** du PTSD, un autre trouble qui n'en fait pas partie : dépression, addiction…",
       "notions": [
         "PTR-C02-N12",
         "PTR-C02-N13"
@@ -222,8 +222,8 @@
       ]
     },
     {
-      "titre": "17. PTSD : du DSM-IV-TR au DSM-5",
-      "texte": "**Pour l'examen** : connaître les critères du **DSM-5**. Pour le DSM-IV, savoir seulement reconnaître l'évolution entre les deux (notes d'une étudiante).\n\n#### Les six critères du DSM-IV-TR\n\n- **A.** **Exposition à un événement traumatique**, avec **deux éléments** : une **menace** (mort, blessure grave, intégrité physique, pour soi ou autrui) et une **réaction** de peur intense, d'impuissance ou d'horreur.\n- **B.** **Événement constamment revécu (reviviscence)** : souvenirs, rêves, impression ou agissements comme si l'événement allait se reproduire, détresse et réactivité physiologique face aux indices.\n- **C.** **Évitement persistant des stimuli associés et émoussement de la réactivité générale**, au moins 3 symptômes : éviter les pensées, sentiments et conversations ; éviter les activités, endroits et gens ; oubli d'un aspect important ; perte d'intérêt ; détachement d'autrui ; restriction des affects ; sentiment d'**avenir bouché**.\n- **D.** **Activation neurovégétative**, au moins 2 symptômes : sommeil, irritabilité ou colère, concentration, hypervigilance, sursaut exagéré.\n- **E.** Perturbation de **plus d'un mois**.\n- **F.** **Souffrance** cliniquement significative ou **altération du fonctionnement**.\n\nOn précise ensuite la **durée des symptômes** :\n\n- **aigu** : moins de 3 mois ;\n- **chronique** : plus de 3 mois ;\n- **survenue différée** : début 6 mois après l'événement.\n\n#### Ce qui change\n\n| DSM-IV-TR | DSM-5 |\n|---|---|\n| **Classé** dans les troubles anxieux | **Classé** dans les troubles liés à des stress ou trauma |\n| **Événement** : menace **et** peur, impuissance ou horreur | **Événement** : quatre formes d'exposition ; les **violences sexuelles** sont citées ; la réaction n'est plus demandée |\n| **3 groupes** de symptômes | **4 groupes** de symptômes |\n| L'aspect dépressif est **noyé** dans l'évitement (C) | **Évitement** seul en C ; les **affects dépressifs** ont leur critère, **D** |\n| — | **Nouveaux** : croyances négatives, blâme, état émotionnel négatif, comportement autodestructeur |\n| **Aigu**, **chronique**, différé | Durée : plus d'un mois |\n\n**L'apport majeur** : le critère D, « altérations négatives des cognitions et de l'humeur ». C'est le versant **dépressif** du PTSD.\n\n> **Complément (National Center for PTSD)** : le DSM-5 garde une forme « à expression différée ». Il ajoute une forme « avec symptômes dissociatifs » : **dépersonnalisation** ou **déréalisation** (voir la section sur la dissociation).",
+      "titre": "17. PTSD : du DSM-IV-TR au DSM-5",
+      "texte": "**Pour l'examen** : connaître les critères du **DSM-5**. Pour le DSM-IV, savoir seulement reconnaître l'évolution entre les deux (notes d'une étudiante).\n\n#### Les six critères du DSM-IV-TR\n\n- **A.** **Exposition à un événement traumatique**, avec **deux éléments** : une **menace** (mort, blessure grave, intégrité physique, pour soi ou autrui) et une **réaction** de peur intense, un sentiment d'impuissance ou d'horreur.\n- **B.** **Événement constamment revécu (reviviscence)** : souvenirs, rêves, impression ou agissements comme si l'événement allait se reproduire, détresse et réactivité physiologique face aux indices.\n- **C.** **Évitement persistant des stimuli associés et émoussement de la réactivité générale**, au moins 3 symptômes : éviter les pensées, sentiments et conversations ; éviter les activités, endroits et gens ; oubli d'un aspect important ; perte d'intérêt ; détachement d'autrui ; restriction des affects ; sentiment d'**avenir bouché**.\n- **D.** **Activation neurovégétative**, au moins 2 symptômes : sommeil, irritabilité ou colère, concentration, hypervigilance, sursaut exagéré.\n- **E.** Perturbation de **plus d'un mois**.\n- **F.** **Souffrance** cliniquement significative ou **altération du fonctionnement**.\n\nOn précise ensuite la **durée des symptômes** :\n\n- **aigu** : moins de 3 mois ;\n- **chronique** : plus de 3 mois ;\n- **survenue différée** : début 6 mois après l'événement.\n\n#### Ce qui change\n\n| DSM-IV-TR | DSM-5 |\n|---|---|\n| **Classé** dans les troubles anxieux | **Classé** dans les troubles liés à des stress ou trauma |\n| **Événement** : menace **et** peur, impuissance ou horreur | **Événement** : quatre formes d'exposition ; les **violences sexuelles** sont citées ; la réaction n'est plus demandée |\n| **3 groupes** de symptômes | **4 groupes** de symptômes |\n| L'aspect dépressif est **noyé** dans l'évitement (C) | **Évitement** seul en C ; les **affects dépressifs** ont leur critère, **D** |\n| — | **Nouveaux** : croyances négatives, blâme, état émotionnel négatif, comportement autodestructeur |\n| **Aigu**, **chronique**, différé | Durée : plus d'un mois |\n\n**L'apport majeur** : le critère D, « altérations négatives des cognitions et de l'humeur ». C'est le versant **dépressif** du PTSD.\n\n> **Complément (National Center for PTSD)** : le DSM-5 garde une forme « à expression différée ». Il ajoute une forme « avec symptômes dissociatifs » : **dépersonnalisation** ou **déréalisation** (voir la section sur la dissociation).",
       "notions": [
         "PTR-C02-N21",
         "PTR-C02-N22"
@@ -703,9 +703,9 @@
     {
       "id": "PTR-C02-N12",
       "titre": "Névrose traumatique et post-traumatique",
-      "definition": "Névrose traumatique : accent sur le trauma, qui reste actuel.\nNévrose post-traumatique : troubles secondaires au trauma, dépressifs, anxieux, phobiques.",
-      "idee_cle": "Le trauma toujours là, ou ses suites ?",
-      "exemple": "Reviviscence : névrose traumatique. Dépression après le trauma : névrose post-traumatique.",
+      "definition": "Névrose traumatique : le traumatisme lui-même, resté actuel (reviviscence, évitement).\nNévrose post-traumatique : des troubles secondaires au traumatisme, et non sa rémanence (troubles dépressifs, anxieux, phobiques).",
+      "idee_cle": "Le traumatisme toujours là, ou ses suites ?",
+      "exemple": "Revivre l'accident chaque nuit : névrose traumatique. Devenir dépressif après l'accident, sans le revivre : névrose post-traumatique.",
       "sources": [
         "Diagnostic dias 8, 35"
       ],
@@ -856,7 +856,7 @@
     {
       "id": "PTR-C02-N21",
       "titre": "PTSD (DSM-IV-TR)",
-      "definition": "① A : menace et réaction de peur, d'impuissance ou d'horreur\n② B : reviviscence\n③ C : évitement et émoussement\n④ D : activation neurovégétative\nPlus d'un mois. Aigu avant 3 mois, chronique après.",
+      "definition": "① A : menace, et réaction de peur intense, sentiment d'impuissance ou d'horreur\n② B : reviviscence\n③ C : évitement et émoussement\n④ D : activation neurovégétative\nPlus d'un mois. Aigu avant 3 mois, chronique après.",
       "idee_cle": "Trois groupes de symptômes, et un vécu exigé.",
       "sources": [
         "Diagnostic dias 44, 51-54"
@@ -1427,8 +1427,8 @@
       "id": "PTR-C02-Q012",
       "notion": "PTR-C02-N21",
       "type": "flash",
-      "enonce": "Quelle réaction le DSM-IV exigeait-il dans le critère A, supprimée par le DSM-5 ?",
-      "reponse": "Une peur intense, un sentiment d'impuissance ou d'horreur.",
+      "enonce": "Quelle réaction le DSM-IV exigeait-il dans le critère A, supprimée par le DSM-5 ?",
+      "reponse": "Une peur intense\nUn sentiment d'impuissance ou d'horreur",
       "explication": "Dans le DSM-IV, il fallait une menace et cette réaction.\nLe DSM-5 précise plutôt les formes d'exposition.",
       "difficulte": 2,
       "source": "Diagnostic dias 46, 51",
@@ -1493,9 +1493,9 @@
       "id": "PTR-C02-Q016",
       "notion": "PTR-C02-N12",
       "type": "flash",
-      "enonce": "Névrose traumatique et névrose post-traumatique : quelle différence ?",
-      "reponse": "La première met l'accent sur le trauma, resté actuel.\nLa seconde, sur les troubles secondaires au trauma.",
-      "explication": "Reviviscence et évitement d'un côté.\nTroubles dépressifs, anxieux ou phobiques de l'autre.",
+      "enonce": "Quelle différence le cours fait-il entre névrose traumatique et névrose post-traumatique ?",
+      "reponse": "Névrose traumatique : le traumatisme lui-même, resté actuel. Exemples : reviviscence, évitement.\nNévrose post-traumatique : des troubles secondaires au traumatisme, et non sa rémanence. Exemples : troubles dépressifs, anxieux, phobiques.",
+      "explication": "Pour les distinguer : le traumatisme est-il toujours présent, ou voit-on ses suites ?\nRémanence : le traumatisme persiste, comme s'il était encore là.\nSelon le cours, cette distinction a disparu, mais elle reste utile.",
       "difficulte": 2,
       "source": "Diagnostic dia 35",
       "origine": "generee"

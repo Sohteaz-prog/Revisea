@@ -4,7 +4,7 @@
   "chapitre": "PTR-C06",
   "ordre": 6,
   "titre": "Trauma de l'enfant",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 37,
     "question": 34,
@@ -308,8 +308,8 @@
       ]
     },
     {
-      "titre": "24. Théorie systémique : quatre formes de contamination (Figley, 1995)",
-      "texte": "C'est la **théorie systémique du traumatisme**. Quatre formes :\n\n![Quatre formes de contamination, schéma ajouté](images/PTR-C06-F02.svg)\n\n1. **Simultané** : tous les membres sont atteints **en même temps**.\n2. **Vicariant** : **un seul** membre est atteint directement. Le **récit** traumatise le reste de la famille.¹ ³\n3. **Intrafamilial** : un ou plusieurs membres **provoquent** le traumatisme chez **un ou plusieurs autres membres**. Ce n'est pas toujours voulu : un **accident domestique**¹, un parent qui renverse son enfant en voiture.³\n4. **Chiasmal ou secondaire** : le traumatisme **se propage** après n'avoir atteint qu'un seul membre. Les autres peuvent avoir été **témoins**.³\n\n**Dans l'intrafamilial, la culpabilité est très forte**¹ ³ : le parent **se sent responsable**, et l'autre parent lui fait des **reproches**, surtout s'ils sont **séparés**.¹\n\n**Attention** : les formes 2 et 4 se ressemblent beaucoup.¹ ³ Dans la vicariante, le cours insiste sur **qui est atteint** ; dans la chiasmale, sur la **propagation**. Il ne les sépare pas davantage.\n\nIci, « secondaire » et « vicariant » ne suivent pas le tableau de Serniclaes (chapitre Trauma vicariant).",
+      "titre": "24. Théorie systémique du traumatisme : quatre catégories de contamination (Figley, 1995)",
+      "texte": "La **théorie systémique du traumatisme** (Figley, 1995) distingue **quatre catégories de contamination du traumatisme dans la famille** :\n\n![Quatre catégories de contamination, schéma ajouté](images/PTR-C06-F02.svg)\n\n1. **Simultané** : tous les membres sont atteints **en même temps**.\n2. **Vicariant** : **un seul** membre est atteint directement. Le **récit** traumatise le reste de la famille.¹ ³\n3. **Intrafamilial** : un ou plusieurs membres **provoquent** le traumatisme chez **un ou plusieurs autres membres**. Ce n'est pas toujours voulu : un **accident domestique**¹, un parent qui renverse son enfant en voiture.³\n4. **Chiasmal ou secondaire** : le traumatisme **se propage** après n'avoir atteint qu'un seul membre. Les autres peuvent avoir été **témoins**.³\n\n**Dans l'intrafamilial, la culpabilité est très forte**¹ ³ : le parent **se sent responsable**, et l'autre parent lui fait des **reproches**, surtout s'ils sont **séparés**.¹\n\n**Attention** : les catégories 2 et 4 se ressemblent beaucoup.¹ ³ Dans la vicariante, le cours insiste sur **qui est atteint** ; dans la chiasmale, sur la **propagation**. Il ne les sépare pas davantage.\n\nIci, « secondaire » et « vicariant » ne suivent pas le tableau de Serniclaes (chapitre Trauma vicariant).",
       "notions": [
         "PTR-C06-N28"
       ],
@@ -395,7 +395,7 @@
     },
     {
       "titre": "30. Vue d'ensemble : modèles et études du chapitre",
-      "texte": "| Modèle ou étude | L'essentiel |\n|---|---|\n| **Terr, Herman** | Perspective développementale : un trauma dans une relation importante pèse plus |\n| **Ford et Courtois (2013)** | *Survival brain* contre *learning brain* |\n| **Ford et al. (2018) ; van der Kolk (2005)** | Trouble traumatique développemental, équivalent du trauma complexe |\n| **Critères du trauma complexe** | Quatre critères, sept domaines, pas d'avant / après |\n| **NCTSN (2016)** | Trauma et TDAH : ce qui est propre, ce qui est commun |\n| **Figley (1995)** | Contamination : simultanée, vicariante, intrafamiliale, chiasmale |\n| **Cyrulnik (1999)** | Biais du professionnalisme : la transmission est exagérée |\n| **Felitti et al. (1998)** | ACE : dix catégories, un score, plus de problèmes de santé |\n| **Reuther et Osofsky (2013)** | Résilience : facteurs situationnels, individuels, sociaux |\n| **Dufour, Nadeau et Bertrand (2000)** | Abus sexuel : le soutien aide, l'évitement aggrave |",
+      "texte": "| Modèle ou étude | L'essentiel |\n|---|---|\n| **Terr, Herman** | Perspective développementale : un trauma dans une relation importante pèse plus |\n| **Ford et Courtois (2013)** | *Survival brain* contre *learning brain* |\n| **Ford et al. (2018) ; van der Kolk (2005)** | Trouble traumatique développemental, équivalent du trauma complexe |\n| **Critères du trauma complexe** | Quatre critères, sept domaines, pas d'avant / après |\n| **NCTSN (2016)** | Trauma et TDAH : ce qui est propre, ce qui est commun |\n| **Figley (1995)** | Théorie systémique du traumatisme, quatre catégories de contamination : simultanée, vicariante, intrafamiliale, chiasmale |\n| **Cyrulnik (1999)** | Biais du professionnalisme : la transmission est exagérée |\n| **Felitti et al. (1998)** | ACE : dix catégories, un score, plus de problèmes de santé |\n| **Reuther et Osofsky (2013)** | Résilience : facteurs situationnels, individuels, sociaux |\n| **Dufour, Nadeau et Bertrand (2000)** | Abus sexuel : le soutien aide, l'évitement aggrave |",
       "notions": [
         "PTR-C06-N03",
         "PTR-C06-N18",
@@ -925,13 +925,13 @@
     },
     {
       "id": "PTR-C06-N28",
-      "titre": "Contamination familiale",
-      "definition": "① Simultané : tous atteints en même temps\n② Vicariant : un seul atteint, son récit touche les autres\n③ Intrafamilial : un ou plusieurs membres provoquent le trauma chez un ou plusieurs autres\n④ Chiasmal ou secondaire : un seul atteint, puis le trauma se propage\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Un trauma peut circuler dans une famille.",
+      "titre": "Contamination du traumatisme dans la famille",
+      "definition": "Théorie systémique du traumatisme : quatre catégories.\n① Simultané : tous atteints en même temps\n② Vicariant : un seul atteint, son récit touche les autres\n③ Intrafamilial : un ou plusieurs membres provoquent le traumatisme chez un ou plusieurs autres\n④ Chiasmal ou secondaire : un seul atteint, puis le traumatisme se propage\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un traumatisme peut circuler dans une famille.",
       "auteurs": [
         "Figley (1995)"
       ],
-      "exemple": "Une famille prise dans un incendie : trauma simultané.",
+      "exemple": "Une famille prise dans un incendie : traumatisme simultané.",
       "sources": [
         "Enfant dia 58",
         "Notes de cours",
@@ -941,7 +941,7 @@
         "PTR-C06-N07",
         "PTR-C06-N27"
       ],
-      "pieges": "Intrafamilial ne veut pas dire volontaire : un accident domestique en fait partie."
+      "pieges": "Intrafamilial ne veut pas dire volontaire : un accident domestique en fait partie."
     },
     {
       "id": "PTR-C06-N29",
@@ -1482,9 +1482,9 @@
       "id": "PTR-C06-Q024",
       "notion": "PTR-C06-N28",
       "type": "flash",
-      "enonce": "Selon Figley (1995), un trauma peut toucher une famille de quatre façons. Lesquelles ?",
+      "enonce": "Selon la théorie systémique du traumatisme (Figley, 1995), quelles sont les quatre catégories de contamination du traumatisme dans la famille ?",
       "reponse": "① Simultané\n② Vicariant\n③ Intrafamilial\n④ Chiasmal ou secondaire",
-      "explication": "Simultané : tous sont atteints en même temps.\nVicariant : un seul est atteint, son récit touche les autres.\nIntrafamilial : un ou plusieurs membres provoquent un traumatisme chez un ou plusieurs autres membres.\nChiasmal ou secondaire : un seul est atteint, puis le traumatisme se propage.\nLe cours les appelle les quatre catégories de contamination du trauma dans la famille.",
+      "explication": "Simultané : tous sont atteints en même temps.\nVicariant : un seul est atteint, son récit touche les autres.\nIntrafamilial : un ou plusieurs membres provoquent un traumatisme chez un ou plusieurs autres membres.\nChiasmal ou secondaire : un seul est atteint, puis le traumatisme se propage.",
       "difficulte": 3,
       "source": "Enfant dia 58 ; Notes d'une étudiante, p. 59",
       "origine": "generee"
@@ -1493,7 +1493,7 @@
       "id": "PTR-C06-Q025",
       "notion": "PTR-C06-N28",
       "type": "qcm",
-      "enonce": "Un père violent traumatise son fils et sa compagne. De quelle contamination familiale s'agit-il ?",
+      "enonce": "Un père violent traumatise son fils et sa compagne. De quelle catégorie de contamination du traumatisme dans la famille s'agit-il ?",
       "choix": [
         "Simultanée",
         "Vicariante",

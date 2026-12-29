@@ -4,7 +4,7 @@
   "chapitre": "PTR-C04",
   "ordre": 4,
   "titre": "Types d'événements traumatiques",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 29,
     "question": 30,
@@ -104,14 +104,14 @@
       ]
     },
     {
-      "titre": "8. Agressions sexuelles : les conséquences",
-      "texte": "Elles **changent la personne** :\n\n- **estime de soi** en baisse ;\n- **humeur** perturbée : irritabilité, agressivité ;\n- **relations** familiales, sociales et professionnelles perturbées ;\n- **sexualité** problématique : baisse, ou au contraire hypersexualisation ;\n- **relation amoureuse stable** difficile à engager et à maintenir.\n\n#### Tableau clinique\n\n- **PTSD** dans 90 % des cas.\n- Symptômes **dépressifs**, angoisses.\n- Troubles **somatoformes**.\n- Conduites **addictives**.\n- Conduites **autodestructrices** : tentatives de suicide, troubles de l'alimentation, automutilation…\n\n> **Complément (Rothbaum et al., 1992)** : le cours donne 50 % de PTSD après un viol (dia 3), puis 90 % (dia 23). Le moment de la mesure l'explique peut-être : dans cette étude, 94 % des victimes avaient les symptômes environ deux semaines après, 47 % trois mois après.",
+      "titre": "8. Agressions sexuelles : les conséquences",
+      "texte": "Elles **changent la personne** :\n\n- **estime de soi** en baisse ;\n- **humeur** perturbée : irritabilité, agressivité ;\n- **relations** familiales, sociales et professionnelles perturbées ;\n- **sexualité** problématique : baisse, ou au contraire hypersexualisation ;\n- **engagement et maintien** difficiles dans une **relation amoureuse stable**.\n\n#### Tableau clinique\n\n- **PTSD** dans 90 % des cas.\n- Symptômes **dépressifs**, angoisses.\n- Troubles **somatoformes**.\n- Conduites **addictives**.\n- Conduites **autodestructrices** : tentatives de suicide, troubles de l'alimentation, automutilation…\n\n> **Complément (Rothbaum et al., 1992)** : le cours donne 50 % de PTSD après un viol (dia 3), puis 90 % (dia 23). Le moment de la mesure l'explique peut-être : dans cette étude, 94 % des victimes avaient les symptômes environ deux semaines après, 47 % trois mois après.",
       "notions": [
         "PTR-C04-N11"
       ],
       "sources": [
         "Types d'événements dias 22-23",
-        "Notes de cours, p. 9 ; synthèse 2025-2026, p. 82 ; notes d'une étudiante, p. 29"
+        "Notes de cours, p. 9 ; synthèse 2025-2026, p. 82 ; notes d'une étudiante, p. 29"
       ],
       "refs": [
         "PTR-C04-R01"
@@ -436,8 +436,8 @@
     },
     {
       "id": "PTR-C04-N05",
-      "titre": "Quatre B",
-      "definition": "① Blessés\n② Brûlés\n③ Blastés, par l'onde de choc\n④ Bouleversés",
+      "titre": "4 B : états après une catastrophe",
+      "definition": "Quatre états dans lesquels on peut trouver les victimes après une catastrophe :\n① Blessés\n② Brûlés\n③ Blastés, par l'onde de choc\n④ Bouleversés",
       "idee_cle": "Quatre états des victimes d'une catastrophe.",
       "sources": [
         "Types d'événements dia 11"
@@ -524,7 +524,7 @@
     {
       "id": "PTR-C04-N11",
       "titre": "Conséquences d'une agression sexuelle",
-      "definition": "Elle change la personne :\n① Estime de soi en baisse\n② Humeur perturbée\n③ Relations perturbées\n④ Sexualité problématique\nSouvent : PTSD, dépression, addictions, conduites autodestructrices.",
+      "definition": "Elle change la personne :\n① Estime de soi en baisse\n② Humeur perturbée\n③ Relations familiales, sociales et professionnelles perturbées\n④ Sexualité problématique\n⑤ Engagement et maintien difficiles dans une relation amoureuse stable\nSouvent : PTSD, dépression, addictions, conduites autodestructrices.",
       "idee_cle": "Toute la vie est touchée.",
       "sources": [
         "Types d'événements dias 22-23"
@@ -936,9 +936,9 @@
       "id": "PTR-C04-Q007",
       "notion": "PTR-C04-N05",
       "type": "flash",
-      "enonce": "Que sont les « 4 B » ?",
+      "enonce": "Après une catastrophe, on peut trouver les victimes dans quatre états, les « 4 B ». Lesquels ?",
       "reponse": "① Blessés\n② Brûlés\n③ Blastés\n④ Bouleversés",
-      "explication": "Blastés : atteints par l'onde de choc d'une explosion.\nBouleversés : décharges motrices désordonnées, lésions graves, bouffées d'agressivité.",
+      "explication": "Blastés : atteints par l'onde de choc d'une explosion.\nBouleversés : décharges motrices désordonnées, lésions graves, bouffées d'agressivité.",
       "difficulte": 1,
       "source": "Types d'événements dia 11",
       "origine": "generee"
@@ -1024,9 +1024,9 @@
       "id": "PTR-C04-Q013",
       "notion": "PTR-C04-N11",
       "type": "flash",
-      "enonce": "Quels changements une agression sexuelle entraîne-t-elle chez la personne ?",
-      "reponse": "① Estime de soi en baisse\n② Humeur perturbée\n③ Relations perturbées\n④ Sexualité problématique\n⑤ Couple stable difficile",
-      "explication": "Le cours dit qu'elle « change la personne ».\nLe PTSD est très fréquent ensuite.",
+      "enonce": "Selon le cours, une agression sexuelle « change la personne ». Quels sont les cinq changements ?",
+      "reponse": "① Estime de soi en baisse\n② Humeur perturbée\n③ Relations familiales, sociales et professionnelles perturbées\n④ Sexualité problématique\n⑤ Engagement et maintien difficiles dans une relation amoureuse stable",
+      "explication": "Ces changements affectent la personnalité.\nÀ ne pas confondre avec le tableau clinique : PTSD très fréquent, symptômes dépressifs, addictions, conduites autodestructrices.",
       "difficulte": 2,
       "source": "Types d'événements dia 22",
       "origine": "generee"
