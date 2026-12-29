@@ -1,0 +1,917 @@
+{
+  "format": 1,
+  "approche": "INT",
+  "chapitre": "INT-C03",
+  "ordre": 3,
+  "titre": "Staging clinique",
+  "mise_a_jour": "2026-12-29",
+  "dernier_id": {
+    "notion": 16,
+    "question": 22,
+    "reference": 4
+  },
+  "cours": [
+    {
+      "titre": "1. Comprendre la trajectoire d'un trouble",
+      "texte": "Le staging clinique est une approche qui sensibilise à la nécessité de mieux comprendre les **trajectoires** de la maladie.\n\n#### Deux buts\n\n1. **Définir « l'histoire naturelle », ou « le cours naturel »** des maladies, y compris des psychopathologies.\n2. **Rendre les diagnostics plus sophistiqués**, en définissant des **phases différentes**.\n\n#### Quelles phases ?\n\n![La trajectoire d'un trouble : des phases avant et après la phase symptomatique. Redessiné d'après le cours (libellés ajoutés).](images/INT-C03-F01.svg)\n\n- **Avant** : les phases qui précèdent la phase symptomatique.\n- **Au centre** : la phase symptomatique, quand le diagnostic est donné.\n- **Après** : les phases postérieures.\n\nL'idée nouvelle est de regarder **à la fois** avant **et** après le diagnostic.",
+      "notions": [
+        "INT-C03-N01"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 1-6",
+        "Notes de cours, module 3, p. 1"
+      ]
+    },
+    {
+      "titre": "2. À quoi il sert : situer la personne",
+      "texte": "#### Une carte détaillée\n\nLe staging clinique est comme une **carte détaillée** du trouble. Pour chaque stade, elle réunit un maximum d'informations, et un maximum de **types** d'informations :\n\n1. Une **description clinique** détaillée.\n2. La **population cible**.\n3. Les **interventions potentielles**.\n4. Les **marqueurs biologiques**, s'il y en a.\n\n#### Ce que la carte permet\n\n- Le staging peut être utile pour **toute maladie ou tout trouble qui tend à progresser** ou qui peut progresser, donc pour la plupart des psychopathologies.\n- Elle permet d'identifier **où une personne se trouve** sur la trajectoire. Le cours dit aussi : continuum, phase ou stade.\n- Le clinicien peut mieux placer une personne selon un stade, ce qui lui donne des idées d'interventions.\n- Ces interventions sont **spécifiques à la phase**, ou adaptées à elle, par exemple pour optimiser leur efficacité.",
+      "notions": [
+        "INT-C03-N01",
+        "INT-C03-N02"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 7-8",
+        "Notes de cours, module 3, p. 1"
+      ]
+    },
+    {
+      "titre": "3. Ce qui le distingue de la pratique diagnostique conventionnelle",
+      "texte": "Le staging clinique **diffère de la pratique diagnostique conventionnelle** sur deux points :\n\n1. Il définit l'**étendue de la progression** d'un trouble **à un moment donné**.\n2. Il indique **où se trouve actuellement une personne** sur le **continuum de l'évolution** de la maladie.\n\nLa pratique conventionnelle, celle du DSM, se centre sur la phase symptomatique.¹\n\n> **Complément (McGorry et al., 2007)** : les auteurs présentent le staging comme une forme plus fine du diagnostic. Il sépare les signes précoces et légers de ceux qui accompagnent la progression et la chronicité.",
+      "notions": [
+        "INT-C03-N03"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 9-12",
+        "¹ Notes de cours, module 3, p. 1"
+      ],
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "titre": "4. Des maladies somatiques à la psychopathologie : Fava et Kellner (1993)",
+      "texte": "#### L'origine : les maladies somatiques\n\nLe staging clinique existe **depuis longtemps** pour les maladies somatiques :\n\n- **Cancer**, quatre stades : tumeur limitée, tumeur plus avancée, implication des nœuds lymphatiques, présence de métastases.\n- **Infarctus du myocarde** (crise cardiaque), cinq phases : aiguë, d'extension, de guérison, de cicatrisation, chronique.\n\n#### La première proposition en psychopathologie\n\n**Fava et Kellner (1993)** proposent le staging clinique pour les psychopathologies **pour la première fois**. Leur article le présente comme une dimension négligée de la classification psychiatrique. Quatre troubles sont décrits :\n\n1. La schizophrénie.\n2. La dépression unipolaire.\n3. Le trouble bipolaire.\n4. Le trouble panique.\n\n#### Leurs stades, selon Fava et Kellner (1993)\n\n**Schizophrénie**\n\n1. Prodromes : symptômes surtout affectifs et négatifs, avec détérioration du fonctionnement.\n2. Épisode aigu.\n3. Phase résiduelle.\n4. Subchronique : de 6 mois à 2 ans.\n5. Chronique : plus de 2 ans.\n\n**Dépression unipolaire**\n\n1. Prodromes : anxiété, humeur irritable, anhédonie, troubles du sommeil.\n2. Épisode dépressif majeur.\n3. Phase résiduelle.\n4. Dysthymie, ou dépression majeure récurrente : au moins 2 épisodes, séparés par au moins 2 mois de retour à un fonctionnement plus ou moins habituel.\n5. Épisode dépressif majeur chronique : au moins 2 ans sans interruption.\n\n**Trouble bipolaire** (le tableau porte sur la manie)\n\n1. Prodromes : confiance en soi et énergie accrues, humeur exaltée.\n2. Hypomanie.\n3. Épisode maniaque sans caractéristiques psychotiques.\n4. Épisode maniaque avec caractéristiques psychotiques.\n\n**Trouble panique avec agoraphobie**\n\n1. Prodromes ou prédisposition : sensibilité à l'anxiété, anxiété pour la santé, évitement du danger, dépendance.\n2. Agoraphobie légère ou modérée.\n3. Phase aiguë du trouble panique : l'agoraphobie, l'anxiété, les peurs et les croyances hypocondriaques s'aggravent.\n4. Phase chronique du trouble panique : plus de 6 mois, avec un risque accru de dépression majeure.\n\n**Ce qu'il faut en retenir** : les quatre troubles commencent par une phase **prodromique**, avant le trouble complet.\n\n#### Depuis\n\n- Il y a eu **peu d'avancement** pour les troubles anxieux et la dépression, par exemple.\n- Il y a eu **beaucoup d'avancement** pour les **psychoses**.",
+      "notions": [
+        "INT-C03-N04"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 14-17",
+        "Notes de cours, module 3, p. 2"
+      ],
+      "refs": [
+        "INT-C03-R01"
+      ]
+    },
+    {
+      "titre": "5. Un exemple : le cours naturel de la schizophrénie",
+      "texte": "Ce schéma vient du cours de Psychopathologie générale. Il montre le cours naturel de la schizophrénie, de la grossesse à plus de 50 ans.\n\n![Cours naturel de la schizophrénie : quatre phases selon l'âge, et sévérité des symptômes. Figure reprise du cours.](images/INT-C03-F02.jpg)\n\n1. **Phase prémorbide**, jusqu'à 12 ans environ : légères déficiences motrices, cognitives et sociales.\n2. **Phase prodromique**, jusqu'à 20 ans environ : comportements inhabituels de type psychotique.\n3. **Survenue / détérioration**, de 20 à 32 ans environ : symptômes positifs, négatifs, cognitifs et thymiques.\n4. **Phase chronique / résiduelle**, ensuite : symptômes positifs, négatifs et cognitifs.\n\nLes âges sont lus sur le schéma, de façon approximative.\n\n#### Que veulent dire ces types de symptômes ?\n\n- **Positifs** : hallucinations, idées délirantes.\n- **Négatifs** : émoussement affectif, repli sur soi, perte d'initiative.\n- **Cognitifs** : ils touchent la pensée, l'attention ou la mémoire (explication ajoutée).\n- **Thymiques** : ils touchent l'humeur (explication ajoutée).\n\nLes deux premières listes viennent du chapitre 6. Les hallucinations sont détaillées dans le chapitre 11.\n\n#### La sévérité des symptômes\n\nLa ligne descend vers « sévères » à la fin de la phase prodromique. Elle monte et descend fortement pendant la survenue / détérioration, puis reste assez stable, avec quelques rechutes, dans la phase chronique.\n\n#### Le lien avec le staging\n\nLe cours encadre tour à tour les trois moments de la trajectoire :\n\n- la **survenue**, quand le diagnostic est donné ;\n- les phases **avant** : prémorbide et prodromique ;\n- la phase **après** : chronique / résiduelle.",
+      "notions": [
+        "INT-C03-N05"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 18-21"
+      ]
+    },
+    {
+      "titre": "6. McGorry et al. (2007) : quels troubles, quels stades, quels avantages ?",
+      "texte": "L'article porte sur la psychiatrie et la **santé mentale des jeunes**. Le cours en tire trois questions.\n\n#### 1. Quels troubles se prêtent au staging clinique ?\n\n**Tout trouble qui tend à progresser ou qui peut progresser**, donc de nombreuses psychopathologies, ou même la plupart. Par exemple :\n\n- les troubles psychotiques ;\n- les troubles de l'humeur ;\n- les troubles anxieux ;\n- le trouble de l'alimentation ;\n- le trouble de la personnalité ;\n- le trouble d'abus de substance.\n\n#### 2. Comment définir les stades ?\n\nDe façon **multidimensionnelle** et intégrative,¹ par exemple avec trois types de changements :\n\n1. **Symptomatiques** : sévérité, persistance, récurrence…\n2. **Biologiques** : neuroanatomiques, neurotransmetteurs…\n3. **Impact social / fonctionnement** : relations, études, travail…\n\n**Ce que McGorry et al. (2007) ajoutent** : on ne regarde plus seulement les symptômes. On tient compte aussi de la **biologie** et de l'**impact social**. C'est sans doute le sujet d'un QCM de janvier 2026, dont l'énoncé retrouvé est incomplet.\n\n> **Complément (McGorry et al., 2007)** : l'article le dit de cette façon. Il part de la sévérité, de la persistance et de la récurrence des symptômes, puis propose d'y joindre les changements biologiques et l'impact social du trouble.\n\n#### 3. Quels sont les avantages potentiels ?\n\n**Avantage clinique** : le staging aide le clinicien à **mieux cibler l'intervention selon le stade**.\n\n- Il rend l'intervention la plus efficace possible.\n- Il réduit le risque de progresser vers un stade plus avancé.\n- Plus une intervention arrive tôt, plus il y a de chances d'un meilleur pronostic.\n\n**Avantage étiologique** : le staging permet de **comprendre les psychopathologies d'une façon plus sophistiquée**.\n\n- Il aide à identifier les **éléments intermédiaires** entre une **vulnérabilité sous-jacente** et la **manifestation clinique** d'une psychopathologie.\n- Ces éléments intermédiaires sont, par exemple, des **endophénotypes** ou des marqueurs.\n\n> **Complément (McGorry et al., 2007)** : un endophénotype est un état intermédiaire. Il relie les états cliniques à des particularités biologiques qui n'atteignent pas le trouble complet.",
+      "notions": [
+        "INT-C03-N06",
+        "INT-C03-N07",
+        "INT-C03-N08"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 23-26",
+        "¹ Notes de cours, module 3, p. 2"
+      ],
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "titre": "7. McGorry et al. (2006) : deux postulats",
+      "texte": "#### Postulat 1 : le patient\n\nLes patients aux **premiers stades** d'une maladie ont une **meilleure réponse au traitement** et un **meilleur pronostic** que ceux aux stades plus avancés.\n\n**Pourquoi ?** Le trouble a eu moins de temps pour s'installer, se chroniciser ou entraîner des conséquences importantes sur les études, le travail, les relations et la qualité de vie.\n\n#### Postulat 2 : le traitement\n\nLes traitements offerts aux **premiers stades** devraient être à la fois **plus bénins** et **plus efficaces**.\n\n**Pourquoi ?** Il n'est pas toujours approprié d'utiliser immédiatement les traitements les plus lourds ou les plus intensifs.\n\n#### Pour ne pas les confondre\n\nLe premier parle de la **réponse du patient**, le second du **choix du traitement**.",
+      "notions": [
+        "INT-C03-N09"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 28-29",
+        "Notes de cours, module 3, p. 3"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "titre": "8. McGorry et al. (2006) : un modèle détaillé",
+      "texte": "Ce modèle porte sur les **psychoses** et les **troubles de l'humeur sévères**.\n\n#### Quatre éléments clés, pour toutes les psychopathologies\n\n1. **Définition** / description clinique détaillée.\n2. **Population cible**.\n3. **Interventions potentielles**.\n4. **Marqueurs**, biologiques ou endophénotypiques.\n\nCe sont les quatre types d'informations de la « carte détaillée ».\n\n#### Les stades, en bref\n\n| Moment | Stades |\n|---|---|\n| **Avant** | **0** : risque augmenté, sans symptôme actuel |\n| | **1a** : symptômes légers ou non spécifiques |\n| | **1b** : très haut risque, symptômes modérés mais sous le seuil |\n| **Épisode** | **2** : premier épisode, trouble complet |\n| **Après** | **3a** : rémission incomplète |\n| | **3b** : récurrence ou rechute |\n| | **3c** : rechutes multiples |\n| | **4** : maladie sévère, persistante ou sans rémission |\n\nUne synthèse de cette année nomme « phase prodromale » les stades 0, 1a et 1b, et « phase symptomatologique » le stade 2.²\n\n#### Ce qui change d'un stade à l'autre\n\n- **Population** : d'abord les adolescents apparentés à une personne malade, puis les personnes orientées par l'école, les médecins de première ligne ou les urgences, enfin les services spécialisés.\n- **Interventions** : elles vont de l'information et de l'éducation à la clozapine et aux autres traitements tertiaires. Elles deviennent donc de plus en plus lourdes.\n- **Marqueurs** : des marqueurs de trait au stade 0, puis des marqueurs d'état, de trait et de progression dès le stade 2.\n\nLe tableau complet est à la fin du chapitre, dans une section facultative.",
+      "notions": [
+        "INT-C03-N10",
+        "INT-C03-N11"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 30-43",
+        "Notes de cours, module 3, p. 3",
+        "² Synthèse Mammano 2026-27, chapitre 2"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "titre": "9. Un modèle général, en cinq stades",
+      "texte": "Le cours donne un autre exemple, valable pour les troubles mentaux **en général**.\n\n![Modèle général de staging clinique, en cinq stades. Redessiné d'après le cours (les trois regroupements suivent les encadrés rouges du cours).](images/INT-C03-F03.svg)\n\n#### 0. Risque élevé\n\n- **Description** : pas de symptômes évidents de psychopathologie, mais des **facteurs de risque** possibles : antécédents familiaux de troubles mentaux, expériences de stress ou de traumatisme, facteurs génétiques ou biologiques.\n- **Interventions** : réduire les facteurs de risque et promouvoir la **résilience**.\n\n#### 1. Symptômes subcliniques / non spécifiques\n\n- **Description** : des symptômes **légers**, qui ne remplissent **pas encore les critères diagnostiques complets** d'un trouble mental spécifique. Par exemple : anxiété légère, troubles de l'humeur transitoires, changements comportementaux.\n- **Interventions** : surveiller les symptômes, fournir un soutien psychologique, une psychoéducation et des thérapies psychologiques **moins intensives**.\n\n#### 2. Épisode mental complètement formé\n\n- **Description** : des symptômes qui répondent aux **critères diagnostiques complets** d'un trouble mental spécifique.\n- **Interventions** : une combinaison de thérapies **pharmacologiques et psychologiques plus intensives**.\n\n#### 3. Récurrence ou persistance de la maladie\n\n- **Description** : **plusieurs épisodes** de la maladie, ou des symptômes qui **persistent malgré le traitement**.\n- **Interventions** : gérer les **rechutes**, réduire les symptômes persistants, ajuster les traitements pharmacologiques, continuer les thérapies psychologiques, donner des supports psychosociaux et améliorer la qualité de vie.\n\n#### 4. Maladie chronique ou résistante au traitement\n\n- **Description** : des symptômes **chroniques** ou **résistants au traitement**, qui entraînent un **dysfonctionnement significatif** dans la vie quotidienne.\n- **Interventions** : des **traitements de troisième ligne**, comme la stimulation cérébrale profonde, la thérapie électroconvulsive et des programmes intensifs de réhabilitation psychosociale.\n\n#### Ce qu'il faut en retenir\n\n- Le stade 1 et le stade 2 se distinguent par les **critères diagnostiques** : incomplets, puis complets.\n- Le stade 3 et le stade 4 se touchent, car le stade 3 comprend déjà des symptômes qui persistent malgré le traitement. Au stade 4, ils sont chroniques ou résistants, et le **dysfonctionnement est significatif**.\n- Dans l'ensemble, l'intervention devient plus intensive avec les stades.",
+      "notions": [
+        "INT-C03-N12",
+        "INT-C03-N13"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 45-51",
+        "Notes de cours, module 3, p. 3"
+      ]
+    },
+    {
+      "titre": "10. Eaton et al. (2023) : ce qui augmente avec les stades",
+      "texte": "Le staging clinique est applicable à **tout trouble susceptible de progresser** : ceux de la figure, et d'autres comme l'anxiété et les troubles alimentaires.\n\n![Les stades du staging clinique selon Eaton et al. (2023). Figure reprise du cours, en anglais.](images/INT-C03-F04.jpg)\n\n#### Lire la figure\n\n- Le point de départ est en haut. Plus on s'en éloigne, plus le stade est avancé.\n- **Les cinq secteurs** : mésusage de substances, trouble de la personnalité, trouble dépressif, trouble bipolaire, trouble psychotique / schizophrénie.\n- **Les sphères** : elles sont petites et de couleurs mélangées près du départ. Elles sont grandes, et surtout d'une seule couleur par secteur, à l'arrivée.\n\n#### Les stades de la figure\n\n- **0** : asymptomatique.\n- **1a** : trouble de détresse.\n- **1b** : trouble de détresse, avec une spécificité sous le seuil.\n- **2** : premier épisode traité.\n- **3** : récurrence ou persistance.\n- **4** : résistance au traitement.\n\n#### Trois augmentations, des stades précoces aux stades tardifs\n\n1. La **sévérité**.\n2. La **spécificité des symptômes**.\n3. L'**altération fonctionnelle** (« handicap » dans la figure) : le fonctionnement de la personne diminue.²\n\n#### Comprendre la spécificité\n\n- **Niveau micro, spécificité basse** : quelles manifestations précises cette personne présente-t-elle ? Ce sont les **microphénotypes**.\n- **Niveau macro, spécificité haute** : quel grand trouble ou syndrome observe-t-on ? Ce sont les **macrophénotypes**.\n\n« Spécificité basse » ne veut pas dire « vague » : la personne a bien des manifestations précises, mais elles n'indiquent pas encore un trouble particulier.\n\n> **Complément (Eaton et al., 2023)** : les microphénotypes sont des symptômes précoces, non spécifiques, qui se chevauchent et fluctuent. Ils peuvent évoluer, par des chemins variés, vers des syndromes assez stables : les macrophénotypes, comme la psychose ou la dépression.",
+      "notions": [
+        "INT-C03-N14",
+        "INT-C03-N15"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 53-54",
+        "Notes de cours, module 3, p. 4",
+        "² Synthèse Mammano 2026-27, chapitre 2"
+      ],
+      "refs": [
+        "INT-C03-R04"
+      ]
+    },
+    {
+      "titre": "11. D'autres éléments importants du staging clinique",
+      "texte": "#### 1. Personnalisation du traitement\n\n- On peut personnaliser les interventions selon la **gravité** et le **stade** de la maladie.\n- Cela augmente leur efficacité et les chances de succès.\n\n#### 2. Prévention\n\n- On peut identifier les **individus à risque**, ou les personnes qui ont des **symptômes subcliniques**.\n- Cela permet une **intervention précoce**. Elle peut prévenir l'évolution vers des troubles mentaux plus graves, ou donner un pronostic plus favorable.\n\n#### 3. Optimisation des ressources\n\n- **Toutes les lignes de soins** de santé sont impliquées : première, deuxième et troisième lignes.\n- Les ressources de santé mentale peuvent ainsi être utilisées plus efficacement.\n- On évite, par exemple, une situation très peu optimale : réserver les interventions, les plus intensives et les plus coûteuses, aux stades les plus avancés.\n\n**Pourquoi est-ce peu optimal ?** Aux stades avancés, la maladie est souvent déjà très installée et plus difficile à traiter.² Il vaut mieux cibler aussi les stades précoces, avec des interventions **adaptées**.²\n\n**Est-ce contraire au second postulat ?** Non, car les deux idées ne répondent pas à la même question (lien fait entre deux parties du cours) :\n\n- **Second postulat** : quel traitement donner au début ? Un traitement plus **bénin** et plus efficace, pas le plus lourd.\n- **Optimisation des ressources** : où mettre les moyens ? À **tous les stades**, pas seulement à la fin.\n\nLes interventions et les ressources sont donc différentes selon le stade.¹\n\n#### En résumé\n\nLe staging clinique favorise une approche **globale et intégrative** : il adapte le traitement à chaque stade, permet la prévention et optimise les ressources.¹",
+      "notions": [
+        "INT-C03-N16"
+      ],
+      "sources": [
+        "INT, Staging clinique, dia 55",
+        "¹ Notes de cours, module 3, p. 4",
+        "² Synthèse d'Amel, 2025-2026, p. 268"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "titre": "12. Vue d'ensemble : qui apporte quoi ?",
+      "texte": "| Auteurs | Apport à retenir |\n|---|---|\n| **Fava et Kellner (1993)** | Première proposition du staging pour les psychopathologies : quatre troubles |\n| **McGorry et al. (2006)** | Deux postulats ; quatre éléments clés ; modèle détaillé, du stade 0 au stade 4, pour les psychoses et les troubles de l'humeur sévères |\n| **McGorry et al. (2007)** | Troubles concernés ; biologie et impact social ajoutés aux symptômes pour définir les stades ; avantages clinique et étiologique |\n| **Modèle général** (sans auteur dans le cours) | Cinq stades, chacun avec sa description et ses interventions |\n| **Eaton et al. (2023)** | Trois augmentations : sévérité, spécificité des symptômes, altération fonctionnelle |\n\nCe tableau regroupe des parties du chapitre.",
+      "notions": [
+        "INT-C03-N04",
+        "INT-C03-N09",
+        "INT-C03-N10",
+        "INT-C03-N12",
+        "INT-C03-N14"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 15, 24-26, 29-30, 35, 45-46, 54"
+      ],
+      "refs": [
+        "INT-C03-R01",
+        "INT-C03-R02",
+        "INT-C03-R03",
+        "INT-C03-R04"
+      ]
+    },
+    {
+      "titre": "13. Facultatif : le tableau complet de McGorry et al. (2006)",
+      "texte": "Le cours montre ce tableau en anglais, ligne par ligne puis colonne par colonne. Il est traduit ici en entier. GAF : échelle d'évaluation globale du fonctionnement.\n\n#### Stade 0 : risque augmenté de trouble psychotique ou de trouble sévère de l'humeur\n\n- **Définition** : aucun symptôme actuellement.\n- **Population** : adolescents apparentés au premier degré à une personne malade.\n- **Interventions** : meilleure connaissance de la santé mentale, éducation de la famille, éducation sur les drogues, bref entraînement des compétences cognitives.\n- **Marqueurs** : candidats marqueurs de trait et endophénotypes, comme la poursuite oculaire, la P50, la sensibilité à la niacine, la rivalité binoculaire, l'inhibition par le prépulse, la négativité de discordance et les déficits olfactifs.\n\n#### Stade 1a : symptômes légers ou non spécifiques\n\n- **Définition** : symptômes de psychose ou de trouble sévère de l'humeur, déficits neurocognitifs compris. Changement ou déclin fonctionnel léger.\n- **Population** : dépistage chez les adolescents, orientation par les médecins de première ligne ou les conseillers scolaires.\n- **Interventions** : information structurée sur la santé mentale, psychoéducation familiale, thérapie cognitivo-comportementale (TCC), réduction active de l'abus de substances.\n- **Marqueurs** : candidats de trait et d'état, quand la taille de l'échantillon le permet.\n\n#### Stade 1b : très haut risque\n\n- **Définition** : symptômes modérés mais sous le seuil, changements neurocognitifs modérés. Déclin fonctionnel jusqu'au niveau d'un cas clinique (GAF < 70).\n- **Population** : orientation par l'école, les médecins de première ligne, les urgences ou les services sociaux.\n- **Interventions** : psychoéducation familiale, TCC, réduction active de l'abus de substances, antipsychotiques atypiques pour l'épisode, antidépresseurs ou stabilisateurs de l'humeur.\n- **Marqueurs** : sensibilité à la niacine, folates, changements en imagerie et en spectroscopie par résonance magnétique, dérèglement de l'axe HPA.\n\n#### Stade 2 : premier épisode\n\n- **Définition** : trouble complet, avec des symptômes modérés à sévères, des déficits neurocognitifs et un déclin fonctionnel (GAF de 30 à 50).\n- **Population** : orientation par les médecins de première ligne, les urgences, les services sociaux, les services spécialisés, ou les services pour l'alcool et les drogues.\n- **Interventions** : les mêmes qu'au stade 1b, avec en plus une réadaptation professionnelle.\n- **Marqueurs** : marqueurs d'état, de trait et de progression. Ils restent les mêmes jusqu'au stade 4.\n\n#### Stade 3a : rémission incomplète après le premier épisode\n\n- **Définition** : ce stade peut être relié au stade 4, ou y mener rapidement.\n- **Population** : services de première ligne et spécialisés.\n- **Interventions** : comme au stade 2, en insistant sur les stratégies médicales et psychosociales pour atteindre une rémission complète.\n\n#### Stade 3b : récurrence ou rechute\n\n- **Définition** : le traitement stabilise le trouble, mais à un niveau de GAF, de symptômes résiduels ou de neurocognition inférieur au meilleur niveau atteint après la rémission du premier épisode.\n- **Population** : services de première ligne et spécialisés.\n- **Interventions** : comme au stade 3a, en insistant sur la prévention des rechutes et les signes d'alerte précoces.\n\n#### Stade 3c : rechutes multiples\n\n- **Définition** : l'étendue clinique et l'impact de la maladie s'aggravent de façon objective.\n- **Population** : services spécialisés.\n- **Interventions** : comme au stade 3b, en insistant sur la stabilisation à long terme.\n\n#### Stade 4 : maladie sévère, persistante ou sans rémission\n\n- **Définition** : elle est jugée sur les symptômes, la neurocognition et le handicap. On peut y arriver directement depuis le stade 2, dès la première présentation, ou depuis le stade 3a, si le traitement échoue.\n- **Population** : services spécialisés.\n- **Interventions** : comme au stade 3c, en insistant sur la clozapine, les autres traitements tertiaires et la participation sociale malgré le handicap.",
+      "notions": [
+        "INT-C03-N11"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 31-34, 37, 39, 41, 43"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "INT-C03-R01",
+      "citation": "Fava, G. A. et Kellner, R. (1993). Staging: a neglected dimension in psychiatric classification. *Acta Psychiatrica Scandinavica*, 87(4), 225-230.",
+      "note": "Page de l'éditeur non ouverte : lien à confirmer"
+    },
+    {
+      "id": "INT-C03-R02",
+      "citation": "McGorry, P. D., Purcell, R., Hickie, I. B., Yung, A. R., Pantelis, C. et Jackson, H. J. (2007). Clinical staging: a heuristic model for psychiatry and youth mental health. *Medical Journal of Australia*, 187(S7), S40-S42.",
+      "lien": "https://www.mja.com.au/journal/2007/187/7/clinical-staging-heuristic-model-psychiatry-and-youth-mental-health",
+      "note": "En accès libre"
+    },
+    {
+      "id": "INT-C03-R03",
+      "citation": "McGorry, P. D., Hickie, I. B., Yung, A. R., Pantelis, C. et Jackson, H. J. (2006). Clinical staging of psychiatric disorders: a heuristic framework for choosing earlier, safer and more effective interventions. *Australian and New Zealand Journal of Psychiatry*, 40(8), 616-622.",
+      "lien": "https://research.manchester.ac.uk/en/publications/clinical-staging-of-psychiatric-disorders-a-heuristic-framework-f/",
+      "note": "Page de l'université de Manchester (résumé)"
+    },
+    {
+      "id": "INT-C03-R04",
+      "citation": "Eaton, N. R., Bringmann, L. F., Elmer, T., Fried, E. I., Forbes, M. K., Greene, A. L., et al. (2023). A review of approaches and models in psychopathology conceptualization research. *Nature Reviews Psychology*, 2(10), 622-636.",
+      "lien": "https://doi.org/10.1038/s44159-023-00218-4"
+    }
+  ],
+  "notions": [
+    {
+      "id": "INT-C03-N01",
+      "titre": "Staging clinique",
+      "definition": "Approche qui vise à mieux comprendre la trajectoire d'un trouble (son « cours naturel ») et à rendre le diagnostic plus sophistiqué.\nElle définit des phases différentes : avant la phase symptomatique, pendant, et après.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Regarder avant et après le diagnostic, pas seulement au moment des symptômes.",
+      "sources": [
+        "INT, Staging clinique, dias 1-7",
+        "Notes de cours, module 3, p. 1"
+      ],
+      "liens": [
+        "INT-C03-N02",
+        "INT-C03-N03",
+        "INT-C03-N05",
+        "INT-C03-N12"
+      ]
+    },
+    {
+      "id": "INT-C03-N02",
+      "titre": "Carte détaillée du trouble",
+      "definition": "Pour chaque stade, un maximum d'informations de types différents : description clinique, population cible, interventions potentielles, marqueurs biologiques.\nLe clinicien peut situer la personne et choisir des interventions adaptées à sa phase.",
+      "idee_cle": "Situer la personne pour choisir l'intervention.",
+      "sources": [
+        "INT, Staging clinique, dias 7-8",
+        "Notes de cours, module 3, p. 1"
+      ],
+      "liens": [
+        "INT-C03-N01",
+        "INT-C03-N10",
+        "INT-C03-N13"
+      ]
+    },
+    {
+      "id": "INT-C03-N03",
+      "titre": "Staging et diagnostic conventionnel",
+      "definition": "Le staging diffère de la pratique diagnostique conventionnelle :\n① il définit l'étendue de la progression d'un trouble à un moment donné ;\n② il indique où se trouve la personne sur le continuum de l'évolution.\nLa pratique conventionnelle se centre sur la phase symptomatique.",
+      "idee_cle": "À quel point de l'évolution, et pas seulement quel trouble.",
+      "sources": [
+        "INT, Staging clinique, dias 9-12",
+        "Notes de cours, module 3, p. 1"
+      ],
+      "liens": [
+        "INT-C03-N01"
+      ],
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-N04",
+      "titre": "Fava et Kellner (1993)",
+      "definition": "Ils proposent le staging clinique pour les psychopathologies pour la première fois : schizophrénie, dépression unipolaire, trouble bipolaire, trouble panique.\nLe staging existait depuis longtemps pour les maladies somatiques, comme le cancer et l'infarctus.\nDepuis : beaucoup d'avancement pour les psychoses, peu pour l'anxiété et la dépression.",
+      "idee_cle": "Le staging passe de la médecine somatique à la psychopathologie.",
+      "auteurs": [
+        "Fava et Kellner (1993)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 14-17",
+        "Notes de cours, module 3, p. 2"
+      ],
+      "liens": [
+        "INT-C03-N06",
+        "INT-C03-N11"
+      ],
+      "pieges": "Ils n'ont pas inventé le staging : il existait en médecine somatique.",
+      "refs": [
+        "INT-C03-R01"
+      ]
+    },
+    {
+      "id": "INT-C03-N05",
+      "titre": "Cours naturel de la schizophrénie",
+      "definition": "① Prémorbide : légères déficiences motrices, cognitives et sociales\n② Prodromique : comportements inhabituels de type psychotique\n③ Survenue / détérioration : symptômes positifs, négatifs, cognitifs et thymiques\n④ Chronique / résiduelle : symptômes positifs, négatifs et cognitifs\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Deux phases avant la survenue, une phase après.",
+      "sources": [
+        "INT, Staging clinique, dias 18-21"
+      ],
+      "liens": [
+        "INT-C03-N01",
+        "INT-C03-N11"
+      ]
+    },
+    {
+      "id": "INT-C03-N06",
+      "titre": "Troubles concernés par le staging",
+      "definition": "Tout trouble qui tend à progresser ou qui peut progresser, donc de nombreuses psychopathologies : troubles psychotiques, de l'humeur, anxieux, de l'alimentation, de la personnalité, d'abus de substance.",
+      "idee_cle": "La progression possible est la seule condition.",
+      "auteurs": [
+        "McGorry et al. (2007)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 7, 23-24, 54",
+        "Notes de cours, module 3, p. 2"
+      ],
+      "liens": [
+        "INT-C03-N04",
+        "INT-C03-N07",
+        "INT-C03-N14"
+      ],
+      "pieges": "Le staging ne se limite pas aux psychoses, même si c'est là qu'il a le plus avancé.",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-N07",
+      "titre": "Définition multidimensionnelle des stades",
+      "definition": "Les stades se définissent par plusieurs types de changements :\n① Symptomatiques : sévérité, persistance, récurrence\n② Biologiques : neuroanatomiques, neurotransmetteurs\n③ Impact social / fonctionnement : relations, études, travail",
+      "idee_cle": "McGorry et al. ajoutent la biologie et l'impact social aux symptômes.",
+      "auteurs": [
+        "McGorry et al. (2007)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dia 25",
+        "Notes de cours, module 3, p. 2"
+      ],
+      "liens": [
+        "INT-C03-N06",
+        "INT-C03-N08",
+        "INT-C03-N14"
+      ],
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-N08",
+      "titre": "Avantages clinique et étiologique",
+      "definition": "Clinique : mieux cibler l'intervention selon le stade, la rendre plus efficace, réduire le risque de progression.\nÉtiologique : mieux comprendre les psychopathologies, en identifiant les éléments intermédiaires (endophénotypes, marqueurs) entre une vulnérabilité sous-jacente et la manifestation clinique.",
+      "idee_cle": "Mieux intervenir, et mieux comprendre d'où vient le trouble.",
+      "auteurs": [
+        "McGorry et al. (2007)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dia 26",
+        "Notes de cours, module 3, p. 2"
+      ],
+      "liens": [
+        "INT-C03-N07",
+        "INT-C03-N09",
+        "INT-C03-N16"
+      ],
+      "pieges": "Cibler l'intervention est l'avantage clinique ; trouver les éléments intermédiaires est l'avantage étiologique.",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-N09",
+      "titre": "Deux postulats du staging",
+      "definition": "① Les patients aux premiers stades ont une meilleure réponse au traitement et un meilleur pronostic que ceux aux stades plus avancés.\n② Les traitements offerts aux premiers stades devraient être à la fois plus bénins et plus efficaces.",
+      "idee_cle": "Tôt : meilleure réponse, avec un traitement plus léger.",
+      "auteurs": [
+        "McGorry et al. (2006)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 28-29",
+        "Notes de cours, module 3, p. 3"
+      ],
+      "liens": [
+        "INT-C03-N08",
+        "INT-C03-N11",
+        "INT-C03-N16"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-N10",
+      "titre": "Quatre éléments clés d'un modèle de staging",
+      "definition": "Pour toutes les psychopathologies :\n① Définition / description clinique détaillée\n② Population cible\n③ Interventions potentielles\n④ Marqueurs",
+      "idee_cle": "Les quatre colonnes de la carte.",
+      "auteurs": [
+        "McGorry et al. (2006)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 35-36, 38, 40, 42",
+        "Notes de cours, module 3, p. 3"
+      ],
+      "liens": [
+        "INT-C03-N02",
+        "INT-C03-N11"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-N11",
+      "titre": "Modèle détaillé de McGorry et al. (2006)",
+      "definition": "Modèle pour les psychoses et les troubles de l'humeur sévères.\nAvant : 0 risque augmenté, 1a symptômes légers ou non spécifiques, 1b très haut risque sous le seuil.\nÉpisode : 2 premier épisode.\nAprès : 3a rémission incomplète, 3b récurrence ou rechute, 3c rechutes multiples, 4 maladie sévère ou persistante.",
+      "idee_cle": "Le premier épisode est le stade 2, pas le début de la trajectoire.",
+      "auteurs": [
+        "McGorry et al. (2006)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 30-34",
+        "Notes de cours, module 3, p. 3"
+      ],
+      "liens": [
+        "INT-C03-N04",
+        "INT-C03-N05",
+        "INT-C03-N09",
+        "INT-C03-N10",
+        "INT-C03-N12"
+      ],
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-N12",
+      "titre": "Modèle général en cinq stades",
+      "definition": "0. Risque élevé : pas de symptômes évidents, facteurs de risque\n1. Symptômes subcliniques / non spécifiques : critères diagnostiques incomplets\n2. Épisode mental complètement formé : critères complets\n3. Récurrence ou persistance : plusieurs épisodes, ou symptômes malgré le traitement\n4. Maladie chronique ou résistante au traitement : dysfonctionnement significatif\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Du risque sans symptôme à la maladie résistante.",
+      "sources": [
+        "INT, Staging clinique, dias 45-50",
+        "Notes de cours, module 3, p. 3"
+      ],
+      "liens": [
+        "INT-C03-N01",
+        "INT-C03-N11",
+        "INT-C03-N13",
+        "INT-C03-N14"
+      ],
+      "pieges": "Stade 1 : critères incomplets. Stade 2 : critères complets."
+    },
+    {
+      "id": "INT-C03-N13",
+      "titre": "Interventions selon le stade",
+      "definition": "0. Réduire les facteurs de risque, promouvoir la résilience\n1. Surveiller les symptômes, soutien psychologique, psychoéducation, thérapies moins intensives\n2. Thérapies pharmacologiques et psychologiques plus intensives, combinées\n3. Gérer les rechutes, ajuster les traitements, supports psychosociaux, qualité de vie\n4. Traitements de troisième ligne\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "L'intervention devient plus intensive d'un stade à l'autre.",
+      "exemple": "Troisième ligne : stimulation cérébrale profonde, thérapie électroconvulsive, réhabilitation psychosociale intensive.",
+      "sources": [
+        "INT, Staging clinique, dias 46-51",
+        "Notes de cours, module 3, p. 3"
+      ],
+      "liens": [
+        "INT-C03-N02",
+        "INT-C03-N12",
+        "INT-C03-N16"
+      ]
+    },
+    {
+      "id": "INT-C03-N14",
+      "titre": "Trois augmentations selon Eaton et al. (2023)",
+      "definition": "Des stades précoces aux stades tardifs, on observe une augmentation :\n① de la sévérité ;\n② de la spécificité des symptômes ;\n③ de l'altération fonctionnelle (handicap).\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Plus sévère, plus spécifique, plus invalidant.",
+      "auteurs": [
+        "Eaton et al. (2023)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 53-54",
+        "Notes de cours, module 3, p. 4"
+      ],
+      "liens": [
+        "INT-C03-N06",
+        "INT-C03-N07",
+        "INT-C03-N12",
+        "INT-C03-N15"
+      ],
+      "refs": [
+        "INT-C03-R04"
+      ]
+    },
+    {
+      "id": "INT-C03-N15",
+      "titre": "Microphénotypes et macrophénotypes",
+      "definition": "Microphénotypes : niveau micro, spécificité basse, stades précoces. Quelles manifestations précises cette personne présente-t-elle ?\nMacrophénotypes : niveau macro, spécificité haute, stades tardifs. Quel grand trouble ou syndrome observe-t-on ?\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Du signe isolé au trouble reconnaissable.",
+      "auteurs": [
+        "Eaton et al. (2023)"
+      ],
+      "sources": [
+        "INT, Staging clinique, dias 53-54"
+      ],
+      "liens": [
+        "INT-C03-N14"
+      ],
+      "pieges": "Une spécificité basse : les signes n'indiquent pas encore un trouble particulier.",
+      "refs": [
+        "INT-C03-R04"
+      ]
+    },
+    {
+      "id": "INT-C03-N16",
+      "titre": "Personnalisation, prévention, ressources",
+      "definition": "① Personnalisation du traitement selon la gravité et le stade\n② Prévention : identifier les personnes à risque ou avec des symptômes subcliniques, et intervenir tôt\n③ Optimisation des ressources : impliquer toutes les lignes de soins, sans réserver les moyens aux stades avancés",
+      "idee_cle": "Le bon soin, assez tôt, par la bonne ligne.",
+      "sources": [
+        "INT, Staging clinique, dia 55",
+        "Notes de cours, module 3, p. 4"
+      ],
+      "liens": [
+        "INT-C03-N08",
+        "INT-C03-N09",
+        "INT-C03-N13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "INT-C03-Q001",
+      "notion": "INT-C03-N14",
+      "type": "qcm",
+      "enonce": "Selon Eaton et al. (2023), laquelle de ces propositions sur le passage des stades précoces aux stades tardifs est fausse ?",
+      "choix": [
+        "La sévérité augmente",
+        "La spécificité des symptômes augmente",
+        "L'altération fonctionnelle augmente",
+        "Aucune de ces propositions n'est fausse"
+      ],
+      "bonne": 3,
+      "fin_fixe": 1,
+      "explication": "Le cours cite trois augmentations : la sévérité, la spécificité des symptômes et l'altération fonctionnelle. Les trois propositions sont donc justes.\nEn août 2026, la question disait « handicap » au lieu d'« altération fonctionnelle » : c'est le mot de la figure (« disability »).",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 38 ; INT, Staging clinique, dia 54",
+      "origine": "examen",
+      "refs": [
+        "INT-C03-R04"
+      ]
+    },
+    {
+      "id": "INT-C03-Q002",
+      "notion": "INT-C03-N07",
+      "type": "qcm",
+      "enonce": "Pour définir les stades d'une psychopathologie, qu'est-ce que McGorry et al. (2007) ajoutent aux symptômes (sévérité, persistance, récurrence) ?",
+      "choix": [
+        "La spécificité des symptômes et leur sévérité",
+        "Les changements biologiques et l'impact social",
+        "La description de quatre troubles en stades",
+        "Rien : les symptômes suffisent à définir un stade"
+      ],
+      "bonne": 1,
+      "explication": "Réponse probable, d'après la dia 25 : l'énoncé d'origine (janvier 2026, QCM 32) est incomplet, il est complété ici.\nLa définition des stades est multidimensionnelle : aux changements symptomatiques s'ajoutent les changements biologiques et l'impact social, ou fonctionnement.\nLes quatre troubles, premiers à être décrits en stades, viennent de Fava et Kellner (1993). La spécificité des symptômes vient d'Eaton et al. (2023).",
+      "difficulte": 2,
+      "source": "BDQ janvier 2026, QCM 32, énoncé et propositions complétés d'après le cours ; INT, Staging clinique, dia 25",
+      "origine": "examen",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-Q003",
+      "notion": "INT-C03-N01",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le staging clinique ?",
+      "reponse": "Une approche qui vise à mieux comprendre la trajectoire d'un trouble et à rendre le diagnostic plus sophistiqué, en définissant des phases différentes, avant et après la phase symptomatique.",
+      "explication": "« Phases différentes » : avant la phase symptomatique, pendant et après.\nOn peut ainsi situer la personne sur la trajectoire et adapter l'intervention.",
+      "difficulte": 1,
+      "source": "INT, Staging clinique, dias 1-2",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q004",
+      "notion": "INT-C03-N09",
+      "type": "flash",
+      "enonce": "Quels sont les deux postulats du staging clinique selon McGorry et al. (2006) ?",
+      "reponse": "① Les patients aux premiers stades ont une meilleure réponse au traitement et un meilleur pronostic.\n② Les traitements des premiers stades devraient être plus bénins et plus efficaces.",
+      "explication": "Postulat ① : le trouble a eu moins de temps pour s'installer.\nPostulat ② : il n'est pas toujours approprié d'utiliser immédiatement les traitements les plus lourds.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 29",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-Q005",
+      "notion": "INT-C03-N10",
+      "type": "flash",
+      "enonce": "McGorry et al. (2006) : quels sont les quatre éléments clés à décrire pour chaque stade, quelle que soit la psychopathologie ?",
+      "reponse": "① Définition / description clinique détaillée\n② Population cible\n③ Interventions potentielles\n④ Marqueurs",
+      "explication": "Ce sont les quatre colonnes de leur tableau : une « carte détaillée » du trouble.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 35",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-Q006",
+      "notion": "INT-C03-N12",
+      "type": "flash",
+      "enonce": "Cite les cinq stades du modèle général de staging clinique, du stade 0 au stade 4.",
+      "reponse": "0. Risque élevé\n1. Symptômes subcliniques / non spécifiques\n2. Épisode mental complètement formé\n3. Récurrence ou persistance de la maladie\n4. Maladie chronique ou résistante au traitement",
+      "explication": "Stades 0 et 1 : avant le diagnostic. Stade 2 : critères diagnostiques complets. Stades 3 et 4 : après.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 46",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q007",
+      "notion": "INT-C03-N01",
+      "type": "ouverte",
+      "enonce": "Présentez le staging clinique : son principe, ce qui le distingue de la pratique diagnostique conventionnelle, la façon dont on définit les stades, et ses avantages.",
+      "reponse_modele": "① Le principe.\nLe staging clinique cherche à mieux comprendre la trajectoire d'un trouble, son « cours naturel ».\nIl définit des phases différentes : avant la phase symptomatique, pendant et après.\nIl est utile pour tout trouble qui tend à progresser ou qui peut progresser.\n\n② La différence avec la pratique conventionnelle.\nIl définit l'étendue de la progression du trouble à un moment donné.\nIl indique où se trouve la personne sur le continuum de l'évolution.\n\n③ La définition des stades.\nElle est multidimensionnelle : changements symptomatiques (sévérité, persistance, récurrence), changements biologiques, impact social et fonctionnement.\n\n④ Les avantages.\nAvantage clinique : l'intervention est mieux ciblée selon le stade, plus efficace, et réduit le risque de progression.\nAvantage étiologique : on identifie mieux les éléments intermédiaires, comme les endophénotypes, entre une vulnérabilité sous-jacente et la manifestation clinique.\n\n⑤ Les deux postulats.\nLes patients aux premiers stades répondent mieux au traitement et ont un meilleur pronostic.\nLes traitements des premiers stades devraient être plus bénins et plus efficaces.",
+      "criteres": [
+        {
+          "texte": "Principe : trajectoire, phases avant et après la phase symptomatique",
+          "points": 2.5
+        },
+        {
+          "texte": "Différence : étendue de la progression, position sur le continuum",
+          "points": 2
+        },
+        {
+          "texte": "Définition multidimensionnelle : symptômes, biologie, impact social",
+          "points": 2
+        },
+        {
+          "texte": "Avantages clinique et étiologique",
+          "points": 2
+        },
+        {
+          "texte": "Les deux postulats",
+          "points": 1.5
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Les trois types de changements et les deux avantages viennent de McGorry et al. (2007) ; les postulats, de McGorry et al. (2006).",
+      "difficulte": 3,
+      "source": "INT, Staging clinique, dias 1-29, 55",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R02",
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-Q008",
+      "notion": "INT-C03-N13",
+      "type": "ouverte",
+      "enonce": "Décrivez les cinq stades du modèle général de staging clinique. Montrez comment l'intervention change d'un stade à l'autre, et reliez ce changement aux postulats de McGorry et al. (2006).",
+      "reponse_modele": "① Stade 0, risque élevé.\nIl n'y a pas de symptômes évidents, mais des facteurs de risque. On réduit ces facteurs et on promeut la résilience.\n\n② Stade 1, symptômes subcliniques / non spécifiques.\nLes symptômes sont légers et les critères diagnostiques incomplets. On surveille, on soutient, on fait de la psychoéducation et des thérapies peu intensives.\n\n③ Stade 2, épisode mental complètement formé.\nLes critères diagnostiques sont complets. On combine des thérapies pharmacologiques et psychologiques plus intensives.\n\n④ Stade 3, récurrence ou persistance.\nIl y a plusieurs épisodes, ou des symptômes malgré le traitement. On gère les rechutes, on ajuste les traitements et on améliore la qualité de vie.\n\n⑤ Stade 4, maladie chronique ou résistante au traitement.\nLe dysfonctionnement est significatif. On utilise des traitements de troisième ligne, comme la stimulation cérébrale profonde ou la thérapie électroconvulsive.\n\n⑥ Le lien avec les postulats.\nL'intervention devient plus intensive avec les stades. Aux premiers stades, elle peut être plus bénigne et plus efficace, et le pronostic est meilleur. D'où l'intérêt d'intervenir tôt.",
+      "criteres": [
+        {
+          "texte": "Les cinq stades, dans l'ordre et bien nommés",
+          "points": 3
+        },
+        {
+          "texte": "Description correcte de chaque stade (critères incomplets, puis complets, etc.)",
+          "points": 2.5
+        },
+        {
+          "texte": "Une intervention adaptée par stade",
+          "points": 2.5
+        },
+        {
+          "texte": "Lien avec les postulats : tôt, traitement plus bénin, meilleur pronostic",
+          "points": 2
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Le lien entre le modèle général et les postulats relie deux parties du cours.\nPour « Connu », il suffit d'une ou deux interventions justes par stade.",
+      "difficulte": 3,
+      "source": "INT, Staging clinique, dias 29, 46-51",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-Q009",
+      "notion": "INT-C03-N03",
+      "type": "qcm",
+      "enonce": "En quoi le staging clinique diffère-t-il de la pratique diagnostique conventionnelle ?",
+      "choix": [
+        "Il se centre sur la phase où les symptômes sont présents",
+        "Il abandonne la description des symptômes",
+        "Il situe la personne dans l'évolution du trouble",
+        "Il réserve les interventions aux critères diagnostiques complets"
+      ],
+      "bonne": 2,
+      "explication": "Le staging définit l'étendue de la progression à un moment donné, et situe la personne sur le continuum de l'évolution.\nIl ne remplace pas la description des symptômes : elle fait partie de ses quatre éléments clés.",
+      "difficulte": 1,
+      "source": "INT, Staging clinique, dias 9-12",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q010",
+      "notion": "INT-C03-N13",
+      "type": "qcm",
+      "enonce": "Depuis quelques semaines, Léa a une anxiété légère et une humeur changeante. Elle ne remplit les critères complets d'aucun trouble. Quelle intervention correspond à son stade, dans le modèle général de staging clinique ?",
+      "choix": [
+        "Seulement une réduction des facteurs de risque",
+        "Une surveillance, un soutien psychologique et une psychoéducation",
+        "Une combinaison de thérapies pharmacologiques et psychologiques intensives",
+        "Une gestion des rechutes et un ajustement du traitement",
+        "Des traitements de troisième ligne"
+      ],
+      "bonne": 1,
+      "explication": "Des symptômes légers et des critères incomplets : stade 1, symptômes subcliniques / non spécifiques.\nRéduire les facteurs de risque correspond au stade 0, sans symptômes évidents. La combinaison intensive correspond au stade 2.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dias 46, 51",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q011",
+      "notion": "INT-C03-N12",
+      "type": "qcm",
+      "enonce": "Monsieur D. a déjà eu trois épisodes dépressifs. Entre les épisodes, il travaille et voit ses amis. À quel stade du modèle général de staging clinique correspond sa situation ?",
+      "choix": [
+        "Stade 1 : symptômes subcliniques / non spécifiques",
+        "Stade 2 : épisode mental complètement formé",
+        "Stade 3 : récurrence ou persistance",
+        "Stade 4 : maladie chronique ou résistante au traitement"
+      ],
+      "bonne": 2,
+      "explication": "Plusieurs épisodes de la maladie : c'est la récurrence, stade 3.\nLe stade 4 demanderait des symptômes chroniques ou résistants au traitement, avec un dysfonctionnement significatif au quotidien.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 46",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q012",
+      "notion": "INT-C03-N07",
+      "type": "flash",
+      "enonce": "Selon McGorry et al. (2007), quels types de changements servent à définir les stades d'une psychopathologie ? Trois types.",
+      "reponse": "① Symptomatiques : sévérité, persistance, récurrence\n② Biologiques : neuroanatomiques, neurotransmetteurs\n③ Impact social / fonctionnement : relations, études, travail",
+      "explication": "La définition est multidimensionnelle : les symptômes ne suffisent pas.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 25",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-Q013",
+      "notion": "INT-C03-N08",
+      "type": "qcm",
+      "enonce": "McGorry et al. (2007) : quel est l'avantage étiologique du staging clinique ?",
+      "choix": [
+        "Mieux cibler l'intervention selon le stade de la personne",
+        "Réduire le risque de progresser vers un stade plus avancé",
+        "Améliorer le pronostic en intervenant le plus tôt possible",
+        "Identifier ce qui relie vulnérabilité et signes cliniques"
+      ],
+      "bonne": 3,
+      "explication": "L'avantage étiologique porte sur la compréhension du trouble : on cherche ce qui relie une vulnérabilité sous-jacente à la manifestation clinique, par exemple des endophénotypes.\nMieux cibler l'intervention, réduire le risque de progression et améliorer le pronostic font partie de l'avantage clinique.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 26",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-Q014",
+      "notion": "INT-C03-N08",
+      "type": "flash",
+      "enonce": "McGorry et al. (2007) : quels sont les deux avantages potentiels du staging clinique ?",
+      "reponse": "Clinique : mieux cibler l'intervention selon le stade.\nÉtiologique : mieux comprendre le trouble, en identifiant les éléments intermédiaires entre une vulnérabilité sous-jacente et la manifestation clinique.",
+      "explication": "Éléments intermédiaires : par exemple des endophénotypes ou des marqueurs.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 26",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-Q015",
+      "notion": "INT-C03-N04",
+      "type": "qcm",
+      "enonce": "Quel est l'apport de Fava et Kellner (1993) ?",
+      "choix": [
+        "Ils créent le staging clinique pour le cancer",
+        "Ils posent les deux postulats sur les premiers stades",
+        "Ils proposent le staging pour des psychopathologies pour la première fois",
+        "Ils montrent que la spécificité des symptômes augmente avec les stades",
+        "Ils limitent le staging aux psychoses"
+      ],
+      "bonne": 2,
+      "explication": "Ils proposent le staging pour les psychopathologies pour la première fois : schizophrénie, dépression unipolaire, trouble bipolaire et trouble panique.\nLe staging existait déjà pour les maladies somatiques. Les deux postulats viennent de McGorry et al. (2006), les trois augmentations d'Eaton et al. (2023).",
+      "difficulte": 1,
+      "source": "INT, Staging clinique, dias 14-15",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R01"
+      ]
+    },
+    {
+      "id": "INT-C03-Q016",
+      "notion": "INT-C03-N15",
+      "type": "qcm",
+      "enonce": "Dans le staging clinique selon Eaton et al. (2023), à quoi correspond un macrophénotype ?",
+      "choix": [
+        "À un grand trouble ou syndrome reconnaissable, aux stades tardifs",
+        "À des manifestations peu spécifiques, aux stades précoces",
+        "À une vulnérabilité génétique, avant tout symptôme"
+      ],
+      "bonne": 0,
+      "explication": "Macrophénotype : niveau macro, spécificité haute, stades tardifs. On reconnaît un grand trouble ou un syndrome.\nLes manifestations précises, à spécificité basse, sont les microphénotypes des stades précoces.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dias 53-54",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R04"
+      ]
+    },
+    {
+      "id": "INT-C03-Q017",
+      "notion": "INT-C03-N06",
+      "type": "qcm",
+      "enonce": "Quels troubles se prêtent au staging clinique, selon McGorry et al. (2007) ?",
+      "choix": [
+        "Les troubles psychotiques",
+        "Les troubles anxieux",
+        "Les troubles de la personnalité",
+        "Les troubles d'abus de substance",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 4,
+      "fin_fixe": 2,
+      "explication": "La condition est la même pour tous : tendre à progresser, ou pouvoir progresser. Cela concerne de nombreuses psychopathologies, ou même la plupart.\nLes psychoses sont le domaine où le staging a le plus avancé, mais pas le seul.",
+      "difficulte": 1,
+      "source": "INT, Staging clinique, dias 7, 17, 24",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R02"
+      ]
+    },
+    {
+      "id": "INT-C03-Q018",
+      "notion": "INT-C03-N16",
+      "type": "flash",
+      "enonce": "À part les stades eux-mêmes, le cours cite trois autres éléments importants du staging clinique. Lesquels ?",
+      "reponse": "① La personnalisation du traitement\n② La prévention\n③ L'optimisation des ressources",
+      "explication": "Personnaliser : selon la gravité et le stade.\nPrévenir : repérer les personnes à risque ou avec des symptômes subcliniques.\nOptimiser : impliquer la première, la deuxième et la troisième ligne de soins.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 55",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q019",
+      "notion": "INT-C03-N05",
+      "type": "qcm",
+      "enonce": "Dans le cours naturel de la schizophrénie, quelle phase se caractérise par des comportements inhabituels de type psychotique, avant la survenue du trouble ?",
+      "choix": [
+        "La phase prémorbide",
+        "La phase prodromique",
+        "La phase de survenue / détérioration",
+        "La phase chronique / résiduelle"
+      ],
+      "bonne": 1,
+      "explication": "La phase prodromique précède la survenue / détérioration.\nLa phase prémorbide vient encore avant : on y voit seulement de légères déficiences motrices, cognitives et sociales.",
+      "difficulte": 2,
+      "source": "INT, Staging clinique, dia 18",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q020",
+      "notion": "INT-C03-N13",
+      "type": "flash",
+      "enonce": "Modèle général de staging clinique : quelle intervention principale correspond à chaque stade, de 0 à 4 ?",
+      "reponse": "0. Réduire les facteurs de risque, promouvoir la résilience\n1. Surveiller, soutenir, faire de la psychoéducation\n2. Combiner des thérapies plus intensives\n3. Gérer les rechutes, ajuster les traitements\n4. Traitements de troisième ligne",
+      "explication": "L'intervention devient plus intensive d'un stade à l'autre.\nTroisième ligne : stimulation cérébrale profonde, thérapie électroconvulsive, réhabilitation psychosociale intensive.",
+      "difficulte": 3,
+      "source": "INT, Staging clinique, dia 51",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C03-Q021",
+      "notion": "INT-C03-N11",
+      "type": "flash",
+      "enonce": "Modèle de McGorry et al. (2006), pour les psychoses et les troubles de l'humeur sévères : à quel stade se trouve le premier épisode ? Quels stades viennent avant et après ?",
+      "reponse": "Premier épisode : stade 2.\nAvant : 0, 1a et 1b (du risque aux symptômes sous le seuil).\nAprès : 3a, 3b, 3c et 4 (de la rémission incomplète à la maladie persistante).",
+      "explication": "Avant : 0 risque augmenté sans symptôme, 1a symptômes légers ou non spécifiques, 1b très haut risque, sous le seuil.\nAprès : 3a rémission incomplète, 3b récurrence ou rechute, 3c rechutes multiples, 4 maladie sévère, persistante ou sans rémission.",
+      "difficulte": 3,
+      "source": "INT, Staging clinique, dias 31-34",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R03"
+      ]
+    },
+    {
+      "id": "INT-C03-Q022",
+      "notion": "INT-C03-N14",
+      "type": "flash",
+      "enonce": "Eaton et al. (2023) : qu'est-ce qui augmente des stades précoces aux stades tardifs du staging clinique ? Trois éléments.",
+      "reponse": "① La sévérité\n② La spécificité des symptômes\n③ L'altération fonctionnelle",
+      "explication": "La spécificité augmente : on passe de manifestations isolées (micro) à un grand trouble reconnaissable (macro).\nL'altération fonctionnelle (« handicap » dans la figure) augmente : le fonctionnement de la personne diminue.",
+      "difficulte": 1,
+      "source": "INT, Staging clinique, dia 54",
+      "origine": "generee",
+      "refs": [
+        "INT-C03-R04"
+      ]
+    }
+  ]
+}
