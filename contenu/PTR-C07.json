@@ -4,7 +4,7 @@
   "chapitre": "PTR-C07",
   "ordre": 7,
   "titre": "Trauma vicariant",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 43,
     "question": 31,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Traumatisme secondaire, vicariant ou indirect",
-      "texte": "À la fin du XXe siècle, des auteurs comme **Pearlman**, **Stamm** et **Figley** étudient les effets néfastes des interventions sur la santé du **personnel de secours**.\n\nLeur constat : à force de **contacts répétés** avec des survivants ou des témoins, les secouristes peuvent souffrir de :\n\n- **burnout** ;\n- **fatigue de compassion** ;\n- **stress traumatique secondaire**.\n\nCes recherches commencent aux **États-Unis** dans les années 80-90. En **Europe**, la reconnaissance des problèmes psycho-émotionnels des intervenants est **récente**.\n\n#### Mal définis dans la littérature, précis au cours\n\nDans la **littérature**, on parle de traumatisme **secondaire**, **vicariant** ou **indirect**, et ces concepts restent **mal définis**. Le risque : tout mélanger.³\n\n**Au cours, chaque terme a un sens précis** :\n\n- selon le **type de victime** (Serniclaes, 2000) : traumatisme direct, indirect ou vicariant (section 2) ;\n- selon le **trouble de l'intervenant** : burnout, fatigue de compassion, stress traumatique secondaire ou traumatisme vicariant (section 20).\n\nÀ l'examen, employez ces définitions.\n\n#### D'où vient le mot « vicariant » ?\n\n**Vicaire** veut dire « qui remplace » : le vécu du patient **se substitue** aux convictions que le thérapeute avait sur le monde.³ Sa façon de voir le monde est **remplacée**, et cela amène une **souffrance**.¹",
+      "texte": "À la fin du XXe siècle, des auteurs comme **Pearlman**, **Stamm** et **Figley** étudient les effets néfastes des interventions sur la santé du **personnel de secours**.\n\nLeur constat : à force de **contacts répétés** avec des survivants ou des témoins, les secouristes peuvent souffrir de :\n\n- **burnout** ;\n- **fatigue de compassion** ;\n- **stress traumatique secondaire**.\n\nCes recherches commencent aux **États-Unis** dans les années 80-90. En **Europe**, la reconnaissance des problèmes psycho-émotionnels des intervenants est **récente**.\n\n#### Mal définis dans la littérature, précis au cours\n\nDans la **littérature**, on parle de traumatisme **secondaire**, **vicariant** ou **indirect**, et ces concepts restent **mal définis**. Le risque : tout mélanger.³\n\n**Au cours, chaque terme a un sens précis** :\n\n- selon le **type de victime** (Serniclaes, 2000) : traumatisme direct, indirect ou vicariant (section 2) ;\n- selon le **trouble de l'intervenant** : burnout, fatigue de compassion, stress traumatique secondaire ou traumatisme vicariant (section 20).\n\nÀ l'examen, employez ces définitions.\n\n#### D'où vient le mot « vicariant » ?\n\n**Vicaire** veut dire « qui remplace » : le vécu du patient **se substitue** aux convictions que le thérapeute avait sur le monde.³ Sa façon de voir le monde est **remplacée**, et cela amène une **souffrance**.¹",
       "notions": [
         "PTR-C07-N01"
       ],
@@ -93,7 +93,7 @@
     },
     {
       "titre": "7. Traumatisme secondaire : premières réactions",
-      "texte": "- Les **débuts** du jeune sauveteur sont une **période sensible** : il confronte la **réalité** à ses **attentes**.¹\n- Réaction possible : un **choc dissociatif prolongé**, avec **ralentissement idéomoteur** (idées et gestes ralentis) et **activité automatique non adaptée**.\n- Chez les **décideurs** : indécision, activité brouillonne, **ordres contradictoires**.\n\n#### Deux cas du cours\n\n**Incendie à Ben-Ahin (Huy).** Une fillette de trois ans et demi meurt ; des enfants avaient joué avec un allume-gaz. Les pompiers n'ont rien pu faire ; ils ne savaient pas que des enfants étaient encore à l'étage.³ Sous le choc, ils reçoivent une aide psychologique spécialisée. La mère et un pompier sont blessés. **Deux choses aggravent le risque** : ne **pas être préparé**, et un **décès**, encore plus celui d'un **enfant**.¹\n\n**Un médecin urgentiste (procès Karrar, 2015).** Il arrive le premier dans une maison décorée de dessins d'enfants, avec des inscriptions haineuses sur les murs, et comprend que leur père a tué les deux enfants. Annoncer leur mort à la mère a été extrêmement difficile. Il entend encore son cri tous les jours et se dit **marqué à vie**, malgré son expérience.",
+      "texte": "- Les **débuts** du jeune sauveteur sont une **période sensible** : il confronte la **réalité** à ses **attentes**.¹\n- Réaction possible : un **choc dissociatif prolongé**, avec **ralentissement idéomoteur** (idées et gestes ralentis) et **activité automatique non adaptée**.\n- Chez les **décideurs** : indécision, activité brouillonne, **ordres contradictoires**.\n\n#### Deux cas du cours\n\n**Incendie à Ben-Ahin (Huy).** Une fillette de trois ans et demi meurt ; des enfants avaient joué avec un allume-gaz. Les pompiers n'ont rien pu faire ; ils ne savaient pas que des enfants étaient encore à l'étage.³ Sous le choc, ils reçoivent une aide psychologique spécialisée. La mère et un pompier sont blessés. **Deux choses aggravent le risque** : ne **pas être préparé**, et un **décès**, encore plus celui d'un **enfant**.¹\n\n**Un médecin urgentiste (procès Karrar, 2015).** Il arrive le premier dans une maison décorée de dessins d'enfants, avec des inscriptions haineuses sur les murs, et comprend que leur père a tué les deux enfants. Annoncer leur mort à la mère a été extrêmement difficile. Il entend encore son cri tous les jours et se dit **marqué à vie**, malgré son expérience.",
       "notions": [
         "PTR-C07-N09"
       ],
@@ -172,7 +172,7 @@
     },
     {
       "titre": "13. Compassion fatigue : modèle de Figley (1995)",
-      "texte": "#### Idée\n\nLa **fatigue de compassion** (*compassion fatigue*) est un syndrome d'**épuisement professionnel** où le traumatisme est **transmis de la victime à l'intervenant**. Le modèle relie **stress traumatique**, **relations interpersonnelles** et **burnout**.\n\n#### Point de départ : le besoin d'exprimer sa compassion\n\nLa victime se pose **cinq questions**. L'intervenant, par compassion, essaie d'y répondre **lui aussi** :\n\n1. Qu'est-ce qui s'est passé ?\n2. Pourquoi ?\n3. Pourquoi ai-je réagi ainsi ?\n4. Pourquoi est-ce que je continue à réagir ainsi ?\n5. Si cela devait à nouveau arriver, serais-je capable de résister ?\n\nCes questions peuvent **alimenter le trauma** : elles sont le point de départ de l'**épuisement**.¹\n\nCe **travail émotionnel dans l'imaginaire** lui fait vivre des sensations **semblables à celles des victimes**, en plus de ses propres problèmes émotionnels : images visuelles (**reviviscences**, flashbacks), problèmes de **sommeil**, sentiments **dépressifs**, **hyper-agitation**.\n\n#### Modèle de transmission du trauma : sept composantes\n\n**Ce que le modèle explique** : comment l'**empathie**, indispensable pour aider, peut conduire l'intervenant au **stress de compassion**, puis à la fatigue. Il se lit de haut en bas.\n\n![Modèle de transmission du trauma, redessiné](images/PTR-C07-F01.svg)\n\n1. **Habileté empathique** : capacité d'apercevoir et de sentir la souffrance d'autrui. C'est le **point de départ**.²\n2. **Contagion émotionnelle** : **vivre** les émotions de la victime. L'intervenant peut en être **envahi**.²\n3. **Préoccupation empathique** : **motivation** à agir et à procurer de l'aide. C'est le **moteur**¹ ³ : sans elle, pas d'envie d'aller aider.¹ En manquer est un **indicateur d'épuisement**.\n4. **Réponse empathique** : **effort** pour réduire la souffrance de l'autre.\n5. **Sentiment d'accomplissement** : degré de **satisfaction** de l'intervenant dans ses efforts et l'aide apportée. C'est la **satisfaction de compassion**, qui protège.¹\n6. **Découplage de la victime** : **distance** par rapport à sa souffrance. Il faut trouver un **juste milieu** : trop de distance mène au **désinvestissement**.¹\n7. **Stress de compassion** : il explose quand les éléments précédents posent problème.¹\n\n#### Les liens\n\n- L'habileté empathique ouvre **deux voies** : la contagion émotionnelle et la préoccupation empathique.\n- Les deux mènent à la **réponse empathique**.\n- De là partent **deux facteurs** : le sentiment d'accomplissement et le découplage.\n- Ils font **croître ou décroître** le stress de compassion.\n\n#### Les deux facteurs en détail\n\n**Sentiment d'accomplissement** : avoir tout fait, dans le meilleur intérêt de la victime, et être convaincu des effets bénéfiques de l'intervention.\n\n**Découplage** : se désinvestir personnellement et émotionnellement, éviter de se **sur-identifier** aux problèmes des victimes, garder une distance psychologique assez grande.\n\n> **Complément (De Soir)** : se sentir satisfait de l'aide donnée et savoir reprendre de la distance **diminuent** le stress de compassion.\n\n#### Tentative de réduction du stress : un signal d'alarme\n\nLes deux mêmes facteurs peuvent aller trop loin :\n\n- **surestimer l'effet de son soutien** : se sentir satisfait **de manière erronée** ;\n- mettre une distance **trop grande** avec la victime, par **désinvestissement** personnel et émotionnel. Il y a alors un risque de **maltraitance**.¹\n\nCe sont les **premiers signes** d'un **burnout** ou d'un **PTSD secondaire**. Une distance **juste** protège, une distance **excessive** alerte.\n\nLes synthèses en font **quatre éléments** qui aggravent la situation : surestimer l'effet du soutien, distance excessive, désinvestissement, conséquences psychologiques graves (burnout ou PTSD secondaire).² C'est le même contenu, présenté autrement.\n\n#### Du stress à la fatigue de compassion\n\nLa **fatigue de compassion** est un état d'**épuisement** et de **dysfonctionnement** aux niveaux **biologique, psychologique et social**, après une **exposition prolongée au stress de compassion**. Elle en est donc la **suite**, et marque le début de troubles **plus graves**.¹ ²\n\n![Du stress à la fatigue de compassion, redessiné](images/PTR-C07-F02.svg)\n\n**Première voie : l'exposition prolongée aux traumatisés souffrants**\n\n- Sentiment de **responsabilité** prolongé.\n- **Manque d'apaisement** de ces charges, physiques et psychiques.\n- **Impuissance** à réduire le stress de compassion.\n\n**Seconde voie : les traumatismes non résolus (souvenirs traumatiques)**\n\n- **Répétition** des événements traumatisants.\n- Symptômes de **PTSD**.\n- D'anciens traumatismes **se réactivent** : ils influencent les souvenirs récents et leur impact.\n\n> **Complément (De Soir)** : le cours annonce « 4 variables qui interagissent », mais son schéma n'en montre que trois avant la fatigue. La quatrième est le **degré de rupture de vie** : symptômes physiques, changements de statut ou de responsabilités.",
+      "texte": "#### Idée\n\nLa **fatigue de compassion** (*compassion fatigue*) est un syndrome d'**épuisement professionnel** où le traumatisme est **transmis de la victime à l'intervenant**. Le modèle relie **stress traumatique**, **relations interpersonnelles** et **burnout**.\n\n#### Point de départ de l'épuisement : le besoin d'exprimer sa compassion\n\nCette étape fait partie de l'explication de Figley (1995), mais elle vient **avant** le schéma : les cinq questions ne sont pas les sept composantes.\n\nLa victime se pose **cinq questions**. L'intervenant, par compassion, essaie d'y répondre **lui aussi** :\n\n1. Qu'est-ce qui s'est passé ?\n2. Pourquoi ?\n3. Pourquoi ai-je réagi ainsi ?\n4. Pourquoi est-ce que je continue à réagir ainsi ?\n5. Si cela devait à nouveau arriver, serais-je capable de résister ?\n\nCes questions peuvent **alimenter le trauma** : elles sont le point de départ de l'**épuisement**.¹\n\nCe **travail émotionnel dans l'imaginaire** lui fait vivre des sensations **semblables à celles des victimes**, en plus de ses propres problèmes émotionnels : images visuelles (**reviviscences**, flashbacks), problèmes de **sommeil**, sentiments **dépressifs**, **hyper-agitation**.\n\n#### Modèle de transmission du trauma : sept composantes\n\n**Ce que le modèle explique** : comment l'**empathie**, indispensable pour aider, peut conduire l'intervenant au **stress de compassion**, puis à la fatigue. Il se lit de haut en bas.\n\n![Modèle de transmission du trauma, redessiné](images/PTR-C07-F01.svg)\n\n1. **Habileté empathique** : capacité d'apercevoir et de sentir la souffrance d'autrui. C'est le **point de départ**.²\n2. **Contagion émotionnelle** : **vivre** les émotions de la victime. L'intervenant peut en être **envahi**.²\n3. **Préoccupation empathique** : **motivation** à agir et à procurer de l'aide. C'est le **moteur**¹ ³ : sans elle, pas d'envie d'aller aider.¹ En manquer est un **indicateur d'épuisement**.\n4. **Réponse empathique** : **effort** pour réduire la souffrance de l'autre.\n5. **Sentiment d'accomplissement** : degré de **satisfaction** de l'intervenant dans ses efforts et l'aide apportée. C'est la **satisfaction de compassion**, qui protège.¹\n6. **Découplage de la victime** : **distance** par rapport à sa souffrance. Il faut trouver un **juste milieu** : trop de distance mène au **désinvestissement**.¹\n7. **Stress de compassion** : il explose quand les éléments précédents posent problème.¹\n\n#### Les liens\n\n- L'habileté empathique ouvre **deux voies** : la contagion émotionnelle et la préoccupation empathique.\n- Les deux mènent à la **réponse empathique**.\n- De là partent **deux facteurs** : le sentiment d'accomplissement et le découplage.\n- Ils font **croître ou décroître** le stress de compassion.\n\n#### Les deux facteurs en détail\n\n**Sentiment d'accomplissement** : avoir tout fait, dans le meilleur intérêt de la victime, et être convaincu des effets bénéfiques de l'intervention.\n\n**Découplage** : se désinvestir personnellement et émotionnellement, éviter de se **sur-identifier** aux problèmes des victimes, garder une distance psychologique assez grande.\n\n> **Complément (De Soir)** : se sentir satisfait de l'aide donnée et savoir reprendre de la distance **diminuent** le stress de compassion.\n\n#### Tentative de réduction du stress : un signal d'alarme\n\nLes deux mêmes facteurs peuvent aller trop loin :\n\n- **surestimer l'effet de son soutien** : se sentir satisfait **de manière erronée** ;\n- mettre une distance **trop grande** avec la victime, par **désinvestissement** personnel et émotionnel. Il y a alors un risque de **maltraitance**.¹\n\nCe sont les **premiers signes** d'un **burnout** ou d'un **PTSD secondaire**. Une distance **juste** protège, une distance **excessive** alerte.\n\nLes synthèses en font **quatre éléments** qui aggravent la situation : surestimer l'effet du soutien, distance excessive, désinvestissement, conséquences psychologiques graves (burnout ou PTSD secondaire).² C'est le même contenu, présenté autrement.\n\n#### Du stress à la fatigue de compassion\n\nLa **fatigue de compassion** est un état d'**épuisement** et de **dysfonctionnement** aux niveaux **biologique, psychologique et social**, après une **exposition prolongée au stress de compassion**. Elle en est donc la **suite**, et marque le début de troubles **plus graves**.¹ ²\n\n![Du stress à la fatigue de compassion, redessiné](images/PTR-C07-F02.svg)\n\n**Première voie : l'exposition prolongée aux traumatisés souffrants**\n\n- Sentiment de **responsabilité** prolongé.\n- **Manque d'apaisement** de ces charges, physiques et psychiques.\n- **Impuissance** à réduire le stress de compassion.\n\n**Seconde voie : les traumatismes non résolus (souvenirs traumatiques)**\n\n- **Répétition** des événements traumatisants.\n- Symptômes de **PTSD**.\n- D'anciens traumatismes **se réactivent** : ils influencent les souvenirs récents et leur impact.\n\n> **Complément (De Soir)** : le cours annonce « 4 variables qui interagissent », mais son schéma n'en montre que trois avant la fatigue. La quatrième est le **degré de rupture de vie** : symptômes physiques, changements de statut ou de responsabilités.",
       "notions": [
         "PTR-C07-N11",
         "PTR-C07-N12",
@@ -206,7 +206,7 @@
     },
     {
       "titre": "15. Limites du concept de PTSD secondaire",
-      "texte": "1. On confond **surcharge de travail** et **traumatisation**, donc aussi traumatisme et **burnout**.\n2. Certaines situations sont traumatisantes **au premier degré** : l'intervenant est alors une victime directe.\n3. La fragilité dépend **de la personne** : ses capacités de réaction, sa résistance biopsychologique, ses propres expériences.\n\nSouvent, le professionnel **ne reconnaît pas** son traumatisme : il le nie ou se surcharge d'occupations.³\n\n**Pour la prise en charge** :\n\n- distinguer burnout et trauma (section 11) : un burnout **avec des éléments traumatiques** demande un traitement adapté¹ ² ;\n- distinguer aussi le trauma de **type I** et de **type II** : travaille-t-on sur cet événement seulement, ou sur l'ensemble ?²",
+      "texte": "1. On confond **surcharge de travail** et **traumatisation**, donc aussi traumatisme et **burnout**.\n2. Certaines situations sont traumatisantes **au premier degré** : l'intervenant est alors une victime directe.\n3. La fragilité dépend **de la personne** : ses capacités de réaction, sa résistance biopsychologique, ses propres expériences.\n\nSouvent, le professionnel **ne reconnaît pas** son traumatisme : il le nie ou se surcharge d'occupations.³\n\n**Pour la prise en charge** :\n\n- distinguer burnout et trauma (section 11) : un burnout **avec des éléments traumatiques** demande un traitement adapté¹ ² ;\n- distinguer aussi le trauma de **type I** et de **type II** : travaille-t-on sur cet événement seulement, ou sur l'ensemble ?²",
       "notions": [
         "PTR-C07-N20"
       ],
@@ -272,7 +272,7 @@
     },
     {
       "titre": "20. Quatre concepts à ne pas confondre",
-      "texte": "Tous concernent les intervenants, mais de **petites différences** comptent : un **diagnostic différentiel** permet une **prise en charge adaptée**.\n\n#### Burnout\n\n- Concerne **tous les travailleurs**.\n- Épuisement dû à l'utilisation répétitive de **mécanismes adaptatifs** pour surmonter le **stress au travail** (McCann et Pearlman, 1990 ; Trippany et al., 2004).\n- Au centre : le sentiment d'être **surchargé**.\n\n#### Fatigue de compassion\n\n- Concerne les professionnels des **services sociaux**.\n- Fatigue **émotionnelle et physique** due à l'**empathie** utilisée à répétition (Figley, 2002 ; Rothschild et Rand, 2006 ; Newell et MacNeil, 2010).\n- L'empathie demande des **ressources** ; à force de l'utiliser, elles **s'épuisent**.³\n\n#### Stress traumatique secondaire\n\n- Changements de **comportement** « apparents », **soudains**, après un contact continu avec des victimes (Figley, 1995 ; Bride, 2007).\n- Symptômes comparables à ceux du **PTSD de la victime**.\n- **Pas** de modification cognitive.\n\n#### Traumatisme vicariant\n\n- Changement **graduel** des **schémas cognitifs** : pensées et croyances se modifient.\n- Après des contacts répétés avec des personnes traumatisées. Le **matériel traumatique** y joue un rôle important (Horenstein, 2003).\n- Il vient de l'**histoire traumatique** des patients, pas du travail avec une population « difficile » (Rosenbloom, Pratt et Pearlman, 1995 ; Trippany et al., 2004).\n\n#### Pour comparer\n\n| Concept | Ce qui le distingue |\n|---|---|\n| **Burnout** | Tous les travailleurs ; sentiment d'être **surchargé** |\n| **Fatigue de compassion** | Services sociaux ; **empathie** répétée |\n| **Stress traumatique secondaire** | Comportement, de façon **soudaine** ; symptômes de la victime ; **pas** de changement cognitif |\n| **Traumatisme vicariant** | Schémas cognitifs, de façon **graduelle** ; histoire traumatique des patients |\n\n> **Écart avec la source (Trippany et al., 2004)** : pour cet article, c'est le burnout qui s'installe graduellement, tandis que le traumatisme vicariant apparaît souvent de façon **soudaine**, avec des effets qui s'accumulent. Le cours dit « graduel » deux fois : dans cette définition, puis dans la description du processus. À l'examen, suivre le cours.",
+      "texte": "Tous concernent les intervenants, mais de **petites différences** comptent : un **diagnostic différentiel** permet une **prise en charge adaptée**.\n\n#### Burnout\n\n- Concerne **tous les travailleurs**.\n- Épuisement dû à l'utilisation répétitive de **mécanismes adaptatifs** pour surmonter le **stress au travail** (McCann et Pearlman, 1990 ; Trippany et al., 2004).\n- Au centre : le sentiment d'être **surchargé**.\n\n#### Fatigue de compassion\n\n- Concerne les professionnels des **services sociaux**.\n- Fatigue **émotionnelle et physique** due à l'**empathie** utilisée à répétition (Figley, 2002 ; Rothschild et Rand, 2006 ; Newell et MacNeil, 2010).\n- L'empathie demande des **ressources** ; à force de l'utiliser, elles **s'épuisent**.³\n\n#### Stress traumatique secondaire\n\n- Changements de **comportement** « apparents », **soudains**, après un contact continu avec des victimes (Figley, 1995 ; Bride, 2007).\n- Symptômes de comportement **comparables à ceux du PTSD** de la victime.\n- **Pas** de modification cognitive.\n\n**Est-ce le « PTSD secondaire » ?** Oui, sans doute : le cours emploie les deux noms, sans jamais les opposer (lecture de Claude). « Secondaire » dit d'où vient le trouble : du **contact avec la victime**, et non de l'événement vécu soi-même. Ce n'est pas un diagnostic à part dans le DSM-5 (précision ajoutée).\n\n#### Traumatisme vicariant\n\n- Changement **graduel** des **schémas cognitifs** : pensées et croyances se modifient.\n- Après des contacts répétés avec des personnes traumatisées. Le **matériel traumatique** favorise ce traumatisme (Horenstein, 2003).\n- **Matériel traumatique** : le **contenu traumatisant** des récits, c'est-à-dire ce que la victime raconte, avec ses détails et ses images. C'est ce que la personne raconte qui provoque le trauma vicariant : on **se fait une représentation** de la situation.³ Le cours ne définit pas le terme, mais il parle des « contenus traumatisants des témoignages ».\n- Ce traumatisme vient de l'**histoire traumatique** des patients, pas du travail avec une population « difficile » (Rosenbloom, Pratt et Pearlman, 1995 ; Trippany et al., 2004).\n\n#### Pour comparer\n\n| Concept | D'où il vient → ce qu'on observe |\n|---|---|\n| **Burnout** | **Stress au travail**, chez tous les travailleurs → épuisement, sentiment d'être **surchargé** |\n| **Fatigue de compassion** | **Empathie** répétée, dans les services sociaux → fatigue **émotionnelle et physique** |\n| **Stress traumatique secondaire** | **Contact** continu avec des victimes → comportement qui change de façon **soudaine**, symptômes proches du PTSD, **pas** de changement cognitif |\n| **Traumatisme vicariant** | Contacts répétés, **histoire traumatique** des patients → **schémas cognitifs** qui changent de façon **graduelle** |\n\n> **Écart avec la source (Trippany et al., 2004)** : pour cet article, c'est le burnout qui s'installe graduellement, tandis que le traumatisme vicariant apparaît souvent de façon **soudaine**, avec des effets qui s'accumulent. Le cours dit « graduel » deux fois : dans cette définition, puis dans la description du processus. À l'examen, suivre le cours.",
       "notions": [
         "PTR-C07-N28",
         "PTR-C07-N29",
@@ -280,8 +280,8 @@
         "PTR-C07-N11"
       ],
       "sources": [
-        "Vicariant dias 71-72, 82",
-        "³ Notes d'une étudiante, p. 64-65"
+        "Vicariant dias 44, 52, 71-73, 82",
+        "³ Notes d'une étudiante, p. 63-65"
       ],
       "refs": [
         "PTR-C07-R01",
@@ -324,13 +324,13 @@
     },
     {
       "titre": "23. Traumatisme vicariant : facteurs de protection et de risque",
-      "texte": "#### Modèle explicatif de Martin et Marchand\n\n![Modèle de Martin et Marchand, redessiné](images/PTR-C07-F05.svg)\n\n- Un **incident critique** passe par trois groupes de facteurs : **individuels**, **environnementaux** et **organisationnels**.\n- Les facteurs environnementaux sont en interaction avec les deux autres (doubles flèches).\n- Le résultat : **vulnérabilité** ou **résilience**.\n\n#### Ce qui prédirait une bonne adaptation (Galatzer-Levy et al., 2013)\n\nL'**âge**, le **niveau d'éducation**, l'**expérience**, le **sentiment d'efficacité personnelle**, et le niveau d'**émotions positives et négatives** **avant** l'exposition.\n\n#### Ce qui favorise le traumatisme vicariant\n\n- Beaucoup d'expositions à des **récits de souffrance**.\n- Peu de temps de **repos**.\n- Le sentiment de devoir **maîtriser** la situation et ses émotions.\n- Devoir être **compétent en toutes circonstances**.\n\n#### Secteurs professionnels sous pression³\n\n- Très haut niveau de **responsabilité**, avec peu de contrôle et de certitude : par exemple décider d'un **placement**.¹\n- **Pas d'effet immédiat** de ses actions.\n- Pression d'être **bon en tout**.\n- Relation d'aide **intime**, valeurs et croyances mises à l'épreuve.\n- Vie privée touchée, exigences sociales et jugement d'autrui.\n\nLes plus exposés au stress de compassion se voient comme des **sauveurs**, par exemple en **oncologie**.³ Ils ont alors de fortes **exigences** envers leur identité professionnelle ; quand ces **attentes** ne sont pas satisfaites, le risque augmente.¹\n\n#### Stratégies de coping des oncologues¹ ³\n\nL'humour, la famille, le sport, l'équilibre avec la vie privée, les échanges, mais aussi le tabac et d'autres substances.\n\n#### Protéger et se protéger¹ ³\n\n**Repérer les signes** de mal-être, chez ses **collègues** et chez soi : irritabilité, repli, cynisme.",
+      "texte": "#### Modèle explicatif de Martin et Marchand\n\n![Modèle de Martin et Marchand, redessiné](images/PTR-C07-F05.svg)\n\n- Un **incident critique** passe par trois groupes de facteurs : **individuels**, **environnementaux** et **organisationnels**.\n- Les facteurs environnementaux sont en interaction avec les deux autres (doubles flèches).\n- Le résultat : **vulnérabilité** ou **résilience**.\n\n#### Ce qui prédirait une bonne adaptation (Galatzer-Levy et al., 2013)\n\nL'**âge**, le **niveau d'éducation**, l'**expérience**, le **sentiment d'efficacité personnelle**, et le niveau d'**émotions positives et négatives** **avant** l'exposition.\n\n#### Ce qui favorise le traumatisme vicariant\n\n- Beaucoup d'expositions à des **récits de souffrance**.\n- Peu de temps de **repos**.\n- Le **sentiment de devoir maîtriser** la situation et ses émotions.\n- **Devoir faire preuve de compétence professionnelle** en toutes circonstances.\n\n**Sentiment ou obligation ?** Le cours écrit « sentiment » pour la maîtrise, et seulement « devoir » pour la compétence. Dans les deux cas, c'est l'**exigence** qui pèse. Elle peut venir du milieu de travail ou de la personne elle-même, comme dans le burnout (section 16 ; lien fait par Claude).\n\n#### Secteurs professionnels sous pression : leurs caractéristiques³\n\nCes éléments décrivent le **métier**, et non la personne. Ils mettent l'intervenant sous pression : ce sont donc des **facteurs de risque**, qui s'ajoutent aux quatre précédents. Le cours oral les a donnés dans cette partie, sans employer ce mot.\n\n- Le niveau de **responsabilité** est très haut, avec peu de contrôle et de certitude : par exemple décider d'un **placement**.¹\n- Les actions n'ont **pas d'effet immédiat**.\n- On subit la pression d'être **bon en presque tout**.\n- La relation d'aide est **intime**.\n- Les **valeurs** et les **croyances** sont mises à l'épreuve.\n- La **vie privée** est touchée.\n- La société a des **exigences**, et les autres **jugent**.\n\n#### Se voir comme un sauveur : un risque de plus\n\nLes plus exposés au stress de compassion se voient comme des **sauveurs**.³ Exemple : en **oncologie**, le soignant veut **sauver** le patient, plus que le soigner.³ Ils ont alors de fortes **exigences** envers leur identité professionnelle ; quand ces **attentes** ne sont pas satisfaites, le risque augmente.¹\n\n#### Stratégies de coping : l'exemple des oncologues¹ ³\n\n- l'**humour** ;\n- le soutien de la **famille** et des **amis**, les échanges ;\n- le **sport** ;\n- l'**équilibre** entre le travail et la vie privée ;\n- le **tabac** et d'autres **substances**.\n\n**L'oncologie est un exemple** : ces stratégies ne lui sont pas propres. Le cours en cite aussi ailleurs :\n\n- l'**humour**, chez les intervenants en général (sections 6 et 21) ;\n- décompresser **entre collègues**, chez les pompiers (section 10).\n\n**Toutes ne se valent pas** : le tabac et les drogues sont des techniques d'adaptation **négatives** (section 22).\n\n#### Protéger et se protéger¹ ³\n\n**Repérer les signes** de mal-être, chez ses **collègues** et chez soi : irritabilité, repli, cynisme.",
       "notions": [
         "PTR-C07-N34",
         "PTR-C07-N35"
       ],
       "sources": [
-        "Vicariant dias 77-78",
+        "Vicariant dias 15, 28, 53, 75, 77-78",
         "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 74-75"
       ]
@@ -508,7 +508,7 @@
     {
       "id": "PTR-C07-N01",
       "titre": "Traumatisme secondaire, vicariant ou indirect",
-      "definition": "Trois mots pour un trauma transmis par le contact avec des victimes.\nMal définis dans la littérature, ils ont un sens précis au cours :\n① Direct : victime primaire\n② Indirect : victime secondaire\n③ Vicariant : victime tertiaire",
+      "definition": "Trois mots pour un trauma transmis par le contact avec des victimes.\nMal définis dans la littérature, ils ont un sens précis au cours :\n① Direct : victime primaire\n② Indirect : victime secondaire\n③ Vicariant : victime tertiaire",
       "idee_cle": "On peut être blessé sans avoir vécu l'événement.",
       "auteurs": [
         "Pearlman",
@@ -528,7 +528,7 @@
     {
       "id": "PTR-C07-N02",
       "titre": "Victime primaire",
-      "definition": "Elle a vécu directement l'événement : traumatisme direct.\n① Qui : survivant, témoin, sauveteur\n② Conséquences : stress aigu, puis PTSD\n③ Cadre : rupture, effraction\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Elle a vécu directement l'événement : traumatisme direct.\n① Qui : survivant, témoin, sauveteur\n② Conséquences : stress aigu, puis PTSD\n③ Cadre : rupture, effraction\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Elle y était.",
       "auteurs": [
         "Serniclaes (2000)"
@@ -546,7 +546,7 @@
     {
       "id": "PTR-C07-N03",
       "titre": "Victime secondaire",
-      "definition": "Elle côtoie la victime en situation d'exception : traumatisme indirect.\n① Qui : entourage, collègues, sauveteurs, psychologue de crise\n② Conséquences : stress traumatique secondaire, deuil traumatique\n③ Cadre : indéfini et fluctuant\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Elle côtoie la victime en situation d'exception : traumatisme indirect.\n① Qui : entourage, collègues, sauveteurs, psychologue de crise\n② Conséquences : stress traumatique secondaire, deuil traumatique\n③ Cadre : indéfini et fluctuant\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Elle est au contact de la victime, sans avoir vécu l'événement.",
       "auteurs": [
         "Serniclaes (2000)"
@@ -566,12 +566,12 @@
     {
       "id": "PTR-C07-N04",
       "titre": "Victime tertiaire",
-      "definition": "Elle écoute le récit dans la durée : traumatisme vicariant.\n① Qui : thérapeute\n② Conséquence : fatigue de compassion\n③ Cadre : thérapeutique\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Elle écoute le récit dans la durée : traumatisme vicariant.\n① Qui : thérapeute\n② Conséquence : fatigue de compassion\n③ Cadre : thérapeutique\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Elle a écouté.",
       "auteurs": [
         "Serniclaes (2000)"
       ],
-      "exemple": "Un psychologue qui suit des victimes pendant des mois ; un magistrat ou un assistant social qui entend leurs récits.",
+      "exemple": "Un psychologue qui suit des victimes pendant des mois ; un magistrat ou un assistant social qui entend leurs récits.",
       "sources": [
         "Vicariant dias 4-5, 8",
         "Notes de cours",
@@ -588,7 +588,7 @@
     {
       "id": "PTR-C07-N05",
       "titre": "Préparation des intervenants",
-      "definition": "Ce qui protège les professionnels et les différencie des autres.\n① En amont : formation, entraînement spécifique\n② À l'appel : s'informer, s'équiper, se préparer psychologiquement (syndrome d'activation)",
+      "definition": "Ce qui protège les professionnels et les différencie des autres.\n① En amont : formation, entraînement spécifique\n② À l'appel : s'informer, s'équiper, se préparer psychologiquement (syndrome d'activation)",
       "idee_cle": "Le trauma vient surtout de ce qu'on n'avait pas prévu.",
       "exemple": "Les gardes républicains du 13 novembre, pris par surprise par l'explosion.",
       "sources": [
@@ -604,7 +604,7 @@
     {
       "id": "PTR-C07-N06",
       "titre": "Syndrome général d'adaptation",
-      "definition": "Réaction de stress en trois phases, déclenchée à l'appel (syndrome d'activation) :\n① Alarme : mobiliser les défenses, physiologiques et psychologiques\n② Résistance : s'adapter, maintenir la défense, refaire des réserves\n③ Épuisement : situation trop longue, ou réserves épuisées",
+      "definition": "Réaction de stress en trois phases, déclenchée à l'appel (syndrome d'activation) :\n① Alarme : mobiliser les défenses, physiologiques et psychologiques\n② Résistance : s'adapter, maintenir la défense, refaire des réserves\n③ Épuisement : situation trop longue, ou réserves épuisées",
       "idee_cle": "Mobiliser, tenir, s'épuiser.",
       "sources": [
         "Vicariant dia 10"
@@ -618,7 +618,7 @@
     {
       "id": "PTR-C07-N07",
       "titre": "Pendant et après l'intervention",
-      "definition": "Pendant : émotions refoulées, mises de côté pour être dans l'action.\nAprès : comparaison à la perfection, doute à la moindre faute.\nÀ force de douter, la satisfaction au travail peut baisser.",
+      "definition": "Pendant : émotions refoulées, mises de côté pour être dans l'action.\nAprès : comparaison à la perfection, doute à la moindre faute.\nÀ force de douter, la satisfaction au travail peut baisser.",
       "idee_cle": "Agir d'abord, douter ensuite.",
       "sources": [
         "Vicariant dias 11-13",
@@ -633,7 +633,7 @@
     {
       "id": "PTR-C07-N08",
       "titre": "Monde de l'intervenant",
-      "definition": "① Milieu viril et machiste\n② Pleurer, exprimer ses émotions : signe de faiblesse\n③ Douleur réprimée\n④ Humour et cynisme comme seul exutoire",
+      "definition": "① Milieu viril et machiste\n② Pleurer, exprimer ses émotions : signe de faiblesse\n③ Douleur réprimée\n④ Humour et cynisme comme seul exutoire",
       "idee_cle": "Avouer qu'on va mal est presque honteux.",
       "sources": [
         "Vicariant dias 15-16"
@@ -648,7 +648,7 @@
     {
       "id": "PTR-C07-N09",
       "titre": "Premières réactions du sauveteur",
-      "definition": "① Choc dissociatif prolongé\n② Ralentissement idéomoteur\n③ Activité automatique non adaptée\nChez les décideurs : indécision, ordres contradictoires.",
+      "definition": "① Choc dissociatif prolongé\n② Ralentissement idéomoteur\n③ Activité automatique non adaptée\nChez les décideurs : indécision, ordres contradictoires.",
       "idee_cle": "Les débuts du jeune sauveteur sont une période sensible.",
       "sources": [
         "Vicariant dia 17"
@@ -671,12 +671,12 @@
         "PTR-C07-N14",
         "PTR-C07-N23"
       ],
-      "pieges": "Une intervention exceptionnelle peut être vécue comme un défi ; c'est l'horreur soudaine dans l'habituel qui traumatise."
+      "pieges": "Une intervention exceptionnelle peut être vécue comme un défi ; c'est l'horreur soudaine dans l'habituel qui traumatise."
     },
     {
       "id": "PTR-C07-N11",
       "titre": "Fatigue de compassion",
-      "definition": "État d'épuisement et de dysfonctionnement biologique, psychologique et social, après une exposition prolongée au stress de compassion.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "État d'épuisement et de dysfonctionnement biologique, psychologique et social, après une exposition prolongée au stress de compassion.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'empathie, à force, épuise.",
       "auteurs": [
         "Figley (1995)"
@@ -700,7 +700,7 @@
     {
       "id": "PTR-C07-N12",
       "titre": "Cinq questions de l'intervenant",
-      "definition": "La victime se les pose ; l'intervenant essaie d'y répondre lui aussi.\n① Qu'est-ce qui s'est passé ?\n② Pourquoi ?\n③ Pourquoi ai-je réagi ainsi ?\n④ Pourquoi est-ce que je continue ?\n⑤ Serais-je capable de résister la prochaine fois ?\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Point de départ de l'épuisement, selon Figley.\nLa victime se les pose ; l'intervenant essaie d'y répondre lui aussi.\n① Qu'est-ce qui s'est passé ?\n② Pourquoi ?\n③ Pourquoi ai-je réagi ainsi ?\n④ Pourquoi est-ce que je continue ?\n⑤ Serais-je capable de résister la prochaine fois ?\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Il cherche à répondre aux questions que la victime se pose.",
       "auteurs": [
         "Figley (1995)"
@@ -718,9 +718,9 @@
     },
     {
       "id": "PTR-C07-N13",
-      "titre": "Empathie : deux composantes",
-      "definition": "Comprendre l'autre sans vivre ce qu'il vit.\n① Résonance motrice : automatique, en miroir, contagion\n② Adoption intentionnelle du point de vue d'autrui : contrôlée, distingue soi et autrui",
-      "idee_cle": "« Comme si », sans se confondre avec l'autre.",
+      "titre": "Empathie : deux composantes",
+      "definition": "Comprendre l'autre sans vivre ce qu'il vit.\n① Résonance motrice : automatique, en miroir, contagion\n② Adoption intentionnelle du point de vue d'autrui : contrôlée, distingue soi et autrui",
+      "idee_cle": "« Comme si », sans se confondre avec l'autre.",
       "sources": [
         "Notes de cours",
         "Notes d'une étudiante, p. 64-65"
@@ -734,7 +734,7 @@
     {
       "id": "PTR-C07-N14",
       "titre": "Modèle de transmission du trauma",
-      "definition": "① Habileté empathique\n② Contagion émotionnelle\n③ Préoccupation empathique\n④ Réponse empathique\n⑤ Sentiment d'accomplissement\n⑥ Découplage de la victime\n⑦ Stress de compassion\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Habileté empathique\n② Contagion émotionnelle\n③ Préoccupation empathique\n④ Réponse empathique\n⑤ Sentiment d'accomplissement\n⑥ Découplage de la victime\n⑦ Stress de compassion\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "De l'empathie au stress de compassion.",
       "auteurs": [
         "Figley (1995)"
@@ -757,7 +757,7 @@
     {
       "id": "PTR-C07-N15",
       "titre": "Découplage et sentiment d'accomplissement",
-      "definition": "Découplage : distance avec la souffrance de la victime ; il faut un juste milieu.\nSentiment d'accomplissement : satisfaction de l'aide apportée.\nIls font croître ou décroître le stress de compassion.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Découplage : distance avec la souffrance de la victime ; il faut un juste milieu.\nSentiment d'accomplissement : satisfaction de l'aide apportée.\nIls font croître ou décroître le stress de compassion.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Deux facteurs qui règlent le stress.",
       "auteurs": [
         "Figley (1995)"
@@ -770,7 +770,7 @@
         "PTR-C07-N16",
         "PTR-C07-N43"
       ],
-      "pieges": "Ce ne sont ni la contagion, ni la préoccupation empathique : celles-ci viennent avant la réponse empathique.",
+      "pieges": "Ce ne sont ni la contagion, ni la préoccupation empathique : celles-ci viennent avant la réponse empathique.",
       "refs": [
         "PTR-C07-R01",
         "PTR-C07-R03"
@@ -779,8 +779,8 @@
     {
       "id": "PTR-C07-N16",
       "titre": "Tentatives de réduire le stress de compassion",
-      "definition": "① Surestimer l'effet de son soutien\n② Mettre une distance trop grande\nPremiers signes d'un burnout ou d'un PTSD secondaire.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Trop satisfait ou trop distant : c'est une alerte.",
+      "definition": "① Surestimer l'effet de son soutien\n② Mettre une distance trop grande\nPremiers signes d'un burnout ou d'un PTSD secondaire.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Trop satisfait ou trop distant : c'est une alerte.",
       "auteurs": [
         "Figley (1995)"
       ],
@@ -798,7 +798,7 @@
     {
       "id": "PTR-C07-N17",
       "titre": "Du stress à la fatigue de compassion",
-      "definition": "① Exposition prolongée aux personnes traumatisées\n② Traumatismes non résolus, réactivés\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Exposition prolongée aux personnes traumatisées\n② Traumatismes non résolus, réactivés\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Le stress dure, le passé se réveille.",
       "auteurs": [
         "Figley (1995)"
@@ -819,7 +819,7 @@
     {
       "id": "PTR-C07-N18",
       "titre": "Modèle de Figley (2016) (facultatif)",
-      "definition": "Il ajoute le soin de soi et le soutien social, et se termine sur la résilience à la fatigue de compassion.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Il ajoute le soin de soi et le soutien social, et se termine sur la résilience à la fatigue de compassion.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Des ressources peuvent protéger.",
       "auteurs": [
         "Figley (2016)"
@@ -838,7 +838,7 @@
     {
       "id": "PTR-C07-N19",
       "titre": "Temps de latence",
-      "definition": "Le choc n'est pas ressenti tout de suite ; la demande d'aide peut venir des années plus tard.",
+      "definition": "Le choc n'est pas ressenti tout de suite ; la demande d'aide peut venir des années plus tard.",
       "idee_cle": "Didier a mis près de deux ans à raconter.",
       "sources": [
         "Vicariant dia 51"
@@ -851,8 +851,8 @@
     {
       "id": "PTR-C07-N20",
       "titre": "Limites du concept de PTSD secondaire",
-      "definition": "① Surcharge et traumatisation confondues\n② Confusion avec le burnout\n③ Situations traumatisantes au premier degré\n④ Fragilité propre à chacun\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Fatigue ou trauma ? Le traitement en dépend.",
+      "definition": "① Surcharge et traumatisation confondues\n② Confusion avec le burnout\n③ Situations traumatisantes au premier degré\n④ Fragilité propre à chacun\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Fatigue ou trauma ? Le traitement en dépend.",
       "sources": [
         "Vicariant dia 52",
         "Notes d'une étudiante, p. 64 et 71"
@@ -866,8 +866,8 @@
     },
     {
       "id": "PTR-C07-N21",
-      "titre": "Burnout : trois dimensions",
-      "definition": "① Épuisement professionnel\n② Dépersonnalisation : désinvestissement de la relation à l'autre\n③ Sentiment d'accomplissement réduit : se sentir inefficace",
+      "titre": "Burnout : trois dimensions",
+      "definition": "① Épuisement professionnel\n② Dépersonnalisation : désinvestissement de la relation à l'autre\n③ Sentiment d'accomplissement réduit : se sentir inefficace",
       "idee_cle": "Vidé, distant, inefficace.",
       "auteurs": [
         "Freudenberger (1974, 1977)"
@@ -888,7 +888,7 @@
     {
       "id": "PTR-C07-N22",
       "titre": "Ce qui prédit le burnout",
-      "definition": "Le sentiment de ne pas contrôler les contraintes.\nS'y ajoutent :\n① Conflits de rôle (ne pas savoir ce qu'on attend de soi), informations contradictoires\n② Manque de soutien et de reconnaissance\n③ Ne pas se sentir entendu, se sentir méprisé\n④ Micro-situations répétées",
+      "definition": "Le sentiment de ne pas contrôler les contraintes.\nS'y ajoutent :\n① Conflits de rôle (ne pas savoir ce qu'on attend de soi), informations contradictoires\n② Manque de soutien et de reconnaissance\n③ Ne pas se sentir entendu, se sentir méprisé\n④ Micro-situations répétées",
       "idee_cle": "C'est la perception qui compte, pas la charge objective.",
       "sources": [
         "Vicariant dias 55-59",
@@ -901,7 +901,7 @@
     {
       "id": "PTR-C07-N23",
       "titre": "Arrière-plan statique et avant-plan dynamique",
-      "definition": "Arrière-plan, stable : biologique, social, psychologique.\nAvant-plan, changeant : équilibre actuel, événements marquants, victimes rencontrées.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Arrière-plan, stable : biologique, social, psychologique.\nAvant-plan, changeant : équilibre actuel, événements marquants, victimes rencontrées.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Ce que l'on est, et ce que l'on vit en ce moment.",
       "auteurs": [
         "De Soir (1997)"
@@ -921,7 +921,7 @@
     {
       "id": "PTR-C07-N24",
       "titre": "Impact positif du traumatisme",
-      "definition": "Surtout à long terme :\n① Auto-valorisation et auto-compétence\n② Cohésion\n③ Fierté d'avoir rempli sa tâche\n④ Identité professionnelle réaménagée",
+      "definition": "Surtout à long terme :\n① Auto-valorisation et auto-compétence\n② Cohésion\n③ Fierté d'avoir rempli sa tâche\n④ Identité professionnelle réaménagée",
       "idee_cle": "Un trauma bien intégré peut aussi faire grandir.",
       "sources": [
         "Vicariant dias 64-66"
@@ -935,7 +935,7 @@
     {
       "id": "PTR-C07-N25",
       "titre": "Identité professionnelle réaménagée",
-      "definition": "① Nouvelles compétences\n② Changement de valeurs\n③ Valorisation professionnelle : vocation, rituel de passage, confiance du groupe",
+      "definition": "① Nouvelles compétences\n② Changement de valeurs\n③ Valorisation professionnelle : vocation, rituel de passage, confiance du groupe",
       "idee_cle": "Il y a un avant et un après.",
       "sources": [
         "Vicariant dia 67"
@@ -980,8 +980,8 @@
     {
       "id": "PTR-C07-N28",
       "titre": "Stress traumatique secondaire",
-      "definition": "Changements de comportement « apparents », soudains, après un contact continu avec des victimes.\nSymptômes comparables à ceux du PTSD de la victime.\nPas de modification cognitive.",
-      "idee_cle": "Les symptômes de la victime, sans changer sa vision du monde.",
+      "definition": "Changements de comportement « apparents », soudains, après un contact continu avec des victimes.\nSymptômes comparables à ceux du PTSD de la victime : on parle aussi de PTSD secondaire.\nPas de modification cognitive.",
+      "idee_cle": "Au contact des victimes, des symptômes proches du PTSD, sans changer sa vision du monde.",
       "auteurs": [
         "Figley (1995)",
         "Bride (2007)"
@@ -1003,7 +1003,7 @@
     {
       "id": "PTR-C07-N29",
       "titre": "Traumatisme vicariant",
-      "definition": "Changement graduel des schémas cognitifs : pensées et croyances.\nIl suit des contacts répétés avec des personnes traumatisées.",
+      "definition": "Changement graduel des schémas cognitifs : pensées et croyances.\nIl suit des contacts répétés avec des personnes traumatisées.\nLe matériel traumatique le favorise : le contenu traumatisant de leurs récits.",
       "idee_cle": "La vision du monde change.",
       "auteurs": [
         "Horenstein (2003)"
@@ -1020,7 +1020,7 @@
         "PTR-C07-N32",
         "PTR-C07-N40"
       ],
-      "pieges": "Le cours dit graduel ; Trippany et al. (2004) disent souvent soudain. Suivre le cours.",
+      "pieges": "Le cours dit graduel ; Trippany et al. (2004) disent souvent soudain. Suivre le cours.",
       "refs": [
         "PTR-C07-R05"
       ]
@@ -1028,7 +1028,7 @@
     {
       "id": "PTR-C07-N30",
       "titre": "Distinguer les quatre concepts",
-      "definition": "① Burnout : surcharge, tous les travailleurs\n② Fatigue de compassion : empathie répétée\n③ Stress traumatique secondaire : symptômes de la victime\n④ Traumatisme vicariant : schémas cognitifs modifiés",
+      "definition": "① Burnout : surcharge, tous les travailleurs\n② Fatigue de compassion : empathie répétée\n③ Stress traumatique secondaire : contact avec des victimes, symptômes proches du PTSD\n④ Traumatisme vicariant : schémas cognitifs modifiés",
       "idee_cle": "Bien distinguer pour bien prendre en charge.",
       "sources": [
         "Vicariant dias 71-72, 82"
@@ -1047,7 +1047,7 @@
       "id": "PTR-C07-N31",
       "titre": "Processus du traumatisme vicariant (CSDT)",
       "definition": "L'expérience intérieure du thérapeute se transforme par son engagement empathique, sans qu'il s'en rende compte.\nCe serait une adaptation aux récits entendus.",
-      "idee_cle": "On construit ses repères ; les récits les déplacent.",
+      "idee_cle": "On construit ses repères ; les récits les déplacent.",
       "auteurs": [
         "Adams et Riggs (2008)",
         "Perreault et Legault Faucher (2007)"
@@ -1067,7 +1067,7 @@
     {
       "id": "PTR-C07-N32",
       "titre": "Signes généraux et spécifiques",
-      "definition": "Généraux : manque de temps ou d'énergie pour soi, repli, cynisme, désespoir.\nSpécifiques : identité, points de vue sur le monde, spiritualité.",
+      "definition": "Généraux : manque de temps ou d'énergie pour soi, repli, cynisme, désespoir.\nSpécifiques : identité, points de vue sur le monde, spiritualité.",
       "idee_cle": "Spécifique = ce qui touche au sens.",
       "auteurs": [
         "Saakvitne et Pearlman (CISR, 2004)"
@@ -1087,7 +1087,7 @@
     {
       "id": "PTR-C07-N33",
       "titre": "Effets sur la personne et sur le travail",
-      "definition": "Personne : cognitifs, émotionnels, comportementaux, spirituels, interpersonnels, physiques.\nTravail : tâches, moral, relations, comportement.",
+      "definition": "Personne : cognitifs, émotionnels, comportementaux, spirituels, interpersonnels, physiques.\nTravail : tâches, moral, relations, comportement.",
       "idee_cle": "Six domaines pour la personne, quatre pour le travail.",
       "auteurs": [
         "Yassen (1995)"
@@ -1105,7 +1105,7 @@
     {
       "id": "PTR-C07-N34",
       "titre": "Facteurs de protection",
-      "definition": "Un incident critique passe par trois groupes de facteurs : individuels, environnementaux, organisationnels.\nIl en résulte une vulnérabilité ou une résilience.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Un incident critique passe par trois groupes de facteurs : individuels, environnementaux, organisationnels.\nIl en résulte une vulnérabilité ou une résilience.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Le même incident, des issues différentes.",
       "auteurs": [
         "Martin et Marchand",
@@ -1123,7 +1123,7 @@
     {
       "id": "PTR-C07-N35",
       "titre": "Facteurs favorisant le traumatisme vicariant",
-      "definition": "① Beaucoup de récits de souffrance\n② Peu de repos\n③ Devoir maîtriser la situation et ses émotions\n④ Devoir être compétent en toutes circonstances\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Beaucoup de récits de souffrance\n② Peu de repos\n③ Sentiment de devoir maîtriser la situation et ses émotions\n④ Devoir faire preuve de compétence professionnelle en toutes circonstances\nLes métiers sous pression ajoutent d'autres risques : grande responsabilité, peu de contrôle, pas d'effet immédiat.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Trop d'exposition, pas de répit, pas le droit de faillir.",
       "sources": [
         "Vicariant dia 78"
@@ -1156,8 +1156,8 @@
     {
       "id": "PTR-C07-N37",
       "titre": "ABC de la gestion",
-      "definition": "A, Awareness : sensibilisation à ses besoins, limites, émotions, ressources\nB, Balance : équilibre entre travail, loisirs et repos\nC, Connection : rapports, communiquer pour rompre le silence",
-      "idee_cle": "Dans trois sphères : professionnelle, organisationnelle, personnelle.",
+      "definition": "A, Awareness : sensibilisation à ses besoins, limites, émotions, ressources\nB, Balance : équilibre entre travail, loisirs et repos\nC, Connection : rapports, communiquer pour rompre le silence",
+      "idee_cle": "Dans trois sphères : professionnelle, organisationnelle, personnelle.",
       "auteurs": [
         "Saakvitne et Pearlman (CISR, 2004)"
       ],
@@ -1190,7 +1190,7 @@
     {
       "id": "PTR-C07-N39",
       "titre": "Burnout et contre-transfert (facultatif)",
-      "definition": "Burnout : stress lié au travail, déséquilibre entre donner et recevoir.\nContre-transfert : la personnalité du travailleur et ses conflits non résolus.",
+      "definition": "Burnout : stress lié au travail, déséquilibre entre donner et recevoir.\nContre-transfert : la personnalité du travailleur et ses conflits non résolus.",
       "idee_cle": "L'un regarde le travail, l'autre la personne.",
       "sources": [
         "Vicariant dias 84-85"
@@ -1206,7 +1206,7 @@
     {
       "id": "PTR-C07-N40",
       "titre": "Schémas cognitifs et travail traumatique (facultatif)",
-      "definition": "Un schéma réunit :\n① Croyances : « je crois que… »\n② Assomptions : « je pense que… »\n③ Attentes : « je m'attends à ce que… »\nLe travail traumatique cherche un nouvel équilibre, par assimilation et accommodation.",
+      "definition": "Un schéma réunit :\n① Croyances : « je crois que… »\n② Assomptions : « je pense que… »\n③ Attentes : « je m'attends à ce que… »\nLe travail traumatique cherche un nouvel équilibre, par assimilation et accommodation.",
       "idee_cle": "Assimiler, ou changer ses schémas.",
       "sources": [
         "Vicariant dias 85-87"
@@ -1254,12 +1254,12 @@
     {
       "id": "PTR-C07-N43",
       "titre": "Satisfaction et fatigue de compassion (Stamm)",
-      "definition": "Satisfaction : aider m'apporte quelque chose, et cela protège.\nFatigue : elle mène à deux états, ou aux deux à la fois.\n① Burnout : épuisement, frustration, colère, dépression\n② Trauma secondaire : peur, évitements, reviviscences\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Est-ce que l'aide me nourrit, ou m'épuise ?",
+      "definition": "Satisfaction : aider m'apporte quelque chose, et cela protège.\nFatigue : elle mène à deux états, ou aux deux à la fois.\n① Burnout : épuisement, frustration, colère, dépression\n② Trauma secondaire : peur, évitements, reviviscences\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Est-ce que l'aide me nourrit, ou m'épuise ?",
       "auteurs": [
         "Stamm (2010)"
       ],
-      "exemple": "« Est-ce que je sers vraiment à quelque chose ? » : le début de la fatigue.",
+      "exemple": "« Est-ce que je sers vraiment à quelque chose ? » : le début de la fatigue.",
       "sources": [
         "Notes de cours",
         "Notes d'une étudiante, p. 64"
@@ -1272,7 +1272,7 @@
         "PTR-C07-N21",
         "PTR-C07-N28"
       ],
-      "pieges": "Stamm ne distingue pas trauma secondaire et trauma vicariant ; le cours, si.",
+      "pieges": "Stamm ne distingue pas trauma secondaire et trauma vicariant ; le cours, si.",
       "refs": [
         "PTR-C07-R10"
       ]
@@ -1439,7 +1439,7 @@
           "points": 2.5
         },
         {
-          "texte": "Stress traumatique secondaire : comportement, symptômes de la victime, pas de changement cognitif",
+          "texte": "Stress traumatique secondaire : contact avec des victimes, symptômes proches du PTSD, pas de changement cognitif",
           "points": 2.5
         },
         {
@@ -1462,7 +1462,7 @@
       "notion": "PTR-C07-N30",
       "type": "flash",
       "enonce": "Quel élément caractérise chacun des quatre concepts : burnout, fatigue de compassion, stress traumatique secondaire, traumatisme vicariant ?",
-      "reponse": "① Burnout : sentiment d'être surchargé\n② Fatigue de compassion : empathie répétée\n③ Stress traumatique secondaire : symptômes de la victime\n④ Traumatisme vicariant : schémas cognitifs modifiés",
+      "reponse": "① Burnout : sentiment d'être surchargé\n② Fatigue de compassion : empathie répétée\n③ Stress traumatique secondaire : contact avec des victimes, symptômes proches du PTSD\n④ Traumatisme vicariant : schémas cognitifs modifiés",
       "explication": "Les distinguer permet une prise en charge adaptée.\nLe burnout touche tous les travailleurs ; les trois autres, ceux qui aident des victimes.",
       "difficulte": 2,
       "source": "Vicariant dias 71-72, 82",
@@ -1746,8 +1746,8 @@
       "choix": [
         "Entendre de nombreux récits de souffrance",
         "Avoir peu de temps de repos",
-        "Se sentir obligé de maîtriser ses émotions",
-        "Devoir être compétent en toutes circonstances",
+        "Avoir le sentiment de devoir maîtriser ses émotions",
+        "Devoir faire preuve de compétence en toutes circonstances",
         "Toutes ces réponses sont correctes",
         "Aucune de ces réponses n'est correcte"
       ],
