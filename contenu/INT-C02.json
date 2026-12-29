@@ -4,7 +4,7 @@
   "chapitre": "INT-C02",
   "ordre": 2,
   "titre": "Approche centrée sur la personne",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 12,
     "question": 16,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Une approche profondément humaine",
-      "texte": "Le travail se fait avec **la personne au centre**. Les professionnels de la santé, comme les psychologues, sont **au service de cette personne**.\n\n#### Les principes\n\n1. **Une perspective « humaine »** : la priorité va à l'être humain, pas à une maladie. Les principes sont donc les mêmes pour toutes les psychopathologies et tous les groupes cliniques.\n2. **Une approche non-normative** : individualisée, personnalisée, sur mesure. Il n'y a pas de recette toute faite : deux personnes qui ont la même pathologie peuvent recevoir une aide différente.²\n3. **Une vision positive et holistique** (large) du concept de vie et de la personne : on voit la personne dans son ensemble.²\n4. **Les difficultés et les ressources** : il faut connaître les difficultés, les incapacités et les déficits de la personne, **mais aussi** ses capacités et ses ressources. En neuropsychologie, par exemple, on cherche les processus cognitifs atteints et ceux qui sont préservés.²\n\nOn prend aussi en compte le **niveau individuel dans la théorie** (clinique *evidence-based*).¹\n\n#### Ses caractéristiques\n\n- **Toujours en évolution**, vers plus de sophistication.¹\n- **Très riche** : le cours n'en donne pas une présentation complète.\n- **Très complexe** : elle est difficile à présenter dans une structure claire.",
+      "texte": "Le travail se fait avec **la personne au centre**. Les professionnels de la santé, comme les psychologues, sont **au service de cette personne**.\n\n#### Les principes\n\nIls sont les mêmes à travers les psychopathologies, les groupes cliniques, etc.\n\n1. **Une perspective « humaine »** : la priorité va à l'être humain, pas à une maladie.\n2. **Une approche non-normative** : individualisée, personnalisée, sur mesure. Il n'y a pas de recette toute faite : deux personnes qui ont la même pathologie peuvent recevoir une aide différente.²\n3. **Une vision positive et holistique** (large) du concept de vie et de la personne : on voit la personne dans son ensemble.²\n4. **Les difficultés et les ressources** : il faut connaître les difficultés, les incapacités et les déficits de la personne, **mais aussi** ses capacités et ses ressources. En neuropsychologie, par exemple, on cherche les processus cognitifs atteints et ceux qui sont préservés.²\n\nOn prend aussi en compte le **niveau individuel dans la théorie** (clinique *evidence-based*).¹\n\n#### Ses caractéristiques\n\n- **Toujours en évolution**, vers plus de sophistication.¹\n- **Très riche** : le cours n'en donne pas une présentation complète.\n- **Très complexe** : elle est difficile à présenter dans une structure claire.",
       "notions": [
         "INT-C02-N01",
         "INT-C02-N02"
@@ -26,7 +26,7 @@
     },
     {
       "titre": "2. Objectifs : le rétablissement avant la guérison",
-      "texte": "| Objectifs prioritaires | Objectifs secondaires |\n|---|---|\n| **Rétablissement** | Guérison |\n| **Réengagement** dans une vie active | Rémission symptomatique |\n| **Optimisation** des conditions de vie quotidienne et de vie sociale | Amélioration d'autres paramètres « médicaux » |\n| **Devenir** de la personne | — |\n\nOptimiser les conditions de vie, c'est viser plus d'**autonomie** et une meilleure **qualité de vie**.¹\n\nLa guérison et la rémission ne sont pas rejetées : elles passent au second plan.",
+      "texte": "#### Objectifs prioritaires\n\n1. Le **rétablissement**.\n2. Le **réengagement** dans une vie active.\n3. L'**optimisation** des conditions de vie quotidienne et de vie sociale : on vise plus d'**autonomie** et une meilleure **qualité de vie**.¹\n4. Le **devenir** de la personne, etc.\n\n#### Objectifs secondaires\n\n1. La **guérison**.\n2. La **rémission symptomatique**.\n3. L'**amélioration d'autres paramètres « médicaux »**, etc.\n\nLa guérison et la rémission ne sont pas rejetées : elles passent au second plan.",
       "notions": [
         "INT-C02-N03"
       ],
@@ -48,7 +48,7 @@
     },
     {
       "titre": "4. Dialogue et décision partagée",
-      "texte": "#### Un dialogue clair, ouvert et partagé\n\nEntre la personne et le psychologue, il faut :\n\n- respecter l'**autonomie** et la **dignité** des individus ;\n- prendre des décisions **transparentes et partagées**.\n\n#### La priorité\n\nPrendre en compte les **caractéristiques**, les **objectifs** et les **valeurs** de la personne. Cela demande de parler autrement, de poser des questions autrement et de partager la prise de décision.\n\n#### Concrètement\n\n1. **Rappeler** le choix à mener, l'importance des valeurs et des objectifs, et les options.\n2. **Offrir** du temps et de l'information.\n3. **Donner accès** au dossier et à des ressources complémentaires.\n4. **Donner du temps** pour discuter avec d'autres.\n5. **Accepter le désaccord** : le psychologue ne choisit pas à la place de la personne.²",
+      "texte": "#### Un dialogue clair, ouvert et partagé\n\nEntre la personne et le psychologue, il faut :\n\n- respecter l'**autonomie** et la **dignité** des individus ;\n- prendre des décisions **transparentes et partagées**.\n\n#### La priorité\n\nPrendre en compte les **caractéristiques**, les **objectifs** et les **valeurs** de la personne. Cela demande de parler autrement, de poser des questions autrement et de partager la prise de décision.\n\n#### Concrètement\n\n1. **Rappeler le choix** à mener.\n2. **Rappeler l'importance** des valeurs et des objectifs.\n3. **Rappeler les options**.\n4. **Offrir** du temps et de l'information.\n5. **Donner accès** au dossier et à des ressources complémentaires.\n6. **Donner du temps** pour discuter avec d'autres.\n7. **Accepter le désaccord** : le psychologue ne choisit pas à la place de la personne.²",
       "notions": [
         "INT-C02-N05"
       ],
@@ -97,7 +97,7 @@
     },
     {
       "titre": "8. Pair-aidance",
-      "texte": "Le patient devient une **ressource pour d'autres patients**.\n\n- Il utilise et partage **ses propres expériences psychiatriques** avec des personnes qui vivent des **situations similaires**.\n- Il est **membre du personnel**. C'est un métier à part entière.²\n- Son vécu lui donne plus de **crédibilité**.¹\n\n#### Autres termes\n\n« Pair-praticien », « patient-intervenant », « patient-ressource », « patient coach ».",
+      "texte": "Le patient devient une **ressource pour d'autres patients**.\n\n- Il utilise et partage **ses propres expériences psychiatriques** avec des personnes qui vivent des **situations similaires**.\n- Il est **membre du personnel** : c'est un métier à part entière.²\n- Son vécu lui donne plus de **crédibilité**.¹\n\n#### Autres termes\n\nOn emploie aussi : « pair-praticien », « patient-intervenant », « patient-ressource », « patient coach ».",
       "notions": [
         "INT-C02-N10"
       ],
@@ -109,7 +109,7 @@
     },
     {
       "titre": "9. Consultance",
-      "texte": "Le patient a le rôle de **consultant** : on lui demande son avis, parce qu'il est expert de ce genre de vécu.¹\n\n#### Quatre niveaux\n\n1. **Institutions / organisations** : contribuer à garder une qualité de soins et à l'améliorer.\n2. **Politique** : contribuer à développer et à garder des politiques de soins de santé les plus adéquates, optimales.\n3. **Enseignement** : participer à la construction des cours, ou directement aux cours, par exemple par des témoignages.¹\n4. **Recherche** : consultation sur les thématiques de recherche, co-construction de programmes de recherche, implication **à toutes les étapes**.",
+      "texte": "Le patient a le rôle de **consultant** : on lui demande son avis, parce qu'il est expert de ce genre de vécu.¹\n\n#### Quatre niveaux, avec les exemples du cours\n\n1. **Institutions / organisations** : le patient contribue à garder une qualité de soins et à l'améliorer.\n2. **Politique** : il contribue à développer et à garder des politiques de soins de santé les plus adéquates, optimales.\n3. **Enseignement** : il participe à la construction des cours, ou directement aux cours, par exemple par des témoignages.¹\n4. **Recherche** : il est consulté sur les thématiques de recherche. Il participe à la co-construction de programmes de recherche. Il est impliqué **à toutes les étapes**.",
       "notions": [
         "INT-C02-N11"
       ],
@@ -186,7 +186,7 @@
     {
       "id": "INT-C02-N03",
       "titre": "Objectifs prioritaires et secondaires",
-      "definition": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires : guérison, rémission symptomatique, autres paramètres « médicaux ».",
+      "definition": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires :\n① Guérison\n② Rémission symptomatique\n③ Amélioration d'autres paramètres « médicaux »",
       "idee_cle": "Le rétablissement avant la guérison.",
       "sources": [
         "INT, Approche centrée sur la personne, dias 1, 5",
@@ -217,7 +217,7 @@
     {
       "id": "INT-C02-N05",
       "titre": "Dialogue et décision partagée",
-      "definition": "Dialogue clair, ouvert et partagé, qui respecte l'autonomie et la dignité.\nLa priorité : les caractéristiques, les objectifs et les valeurs de la personne.\nOn rappelle les options, on donne du temps, de l'information et l'accès au dossier, et on accepte le désaccord.",
+      "definition": "Dialogue clair, ouvert et partagé, qui respecte l'autonomie et la dignité.\nDécisions transparentes et partagées, selon les caractéristiques, les objectifs et les valeurs de la personne.\nConcrètement :\n① Rappeler le choix à mener\n② Rappeler l'importance des valeurs et des objectifs\n③ Rappeler les options\n④ Offrir du temps et de l'information\n⑤ Donner accès au dossier et à des ressources complémentaires\n⑥ Donner du temps pour discuter avec d'autres\n⑦ Accepter le désaccord",
       "idee_cle": "Décider avec la personne, pas à sa place.",
       "sources": [
         "INT, Approche centrée sur la personne, dias 10-11",
@@ -264,7 +264,7 @@
     {
       "id": "INT-C02-N08",
       "titre": "Rétablissement orienté utilisateur (user-based)",
-      "definition": "Établissement d'une vie épanouissante et significative, et sens positif de l'identité fondé sur l'espoir et l'autodétermination.",
+      "definition": "① Établissement d'une vie épanouissante et significative\n② Sens positif de l'identité, fondé sur l'espoir et l'autodétermination",
       "idee_cle": "Une vie qui a du sens pour la personne.",
       "sources": [
         "INT, Approche centrée sur la personne, dias 15-16",
@@ -279,7 +279,7 @@
     {
       "id": "INT-C02-N09",
       "titre": "Ressources du « système »",
-      "definition": "La personne, la société, les institutions, les proches, les pairs, les autres intervenants, l'enseignement, la recherche, etc.",
+      "definition": "Toutes les ressources à impliquer et à utiliser :\n① La personne\n② La société\n③ Les institutions\n④ Les proches\n⑤ Les pairs\n⑥ Les autres intervenants\n⑦ L'enseignement\n⑧ La recherche, etc.",
       "idee_cle": "Impliquer plus que ce qui se passe au cabinet.",
       "sources": [
         "INT, Approche centrée sur la personne, dia 18",
@@ -295,7 +295,7 @@
     {
       "id": "INT-C02-N10",
       "titre": "Pair-aidance",
-      "definition": "Le patient devient une ressource pour d'autres patients : il partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires.\nIl est membre du personnel.\nAutres termes : pair-praticien, patient-intervenant, patient-ressource, patient coach.",
+      "definition": "Le patient devient une ressource pour d'autres patients : il partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires.\nIl est membre du personnel.\nAutres termes :\n① Pair-praticien\n② Patient-intervenant\n③ Patient-ressource\n④ Patient coach",
       "idee_cle": "Un patient aide d'autres patients.",
       "sources": [
         "INT, Approche centrée sur la personne, dia 19",
@@ -381,7 +381,7 @@
       "notion": "INT-C02-N08",
       "type": "flash",
       "enonce": "Rétablissement : quelle est la définition orientée utilisateur (« user-based ») ?",
-      "reponse": "Établissement d'une vie épanouissante et significative, et sens positif de l'identité fondé sur l'espoir et l'autodétermination.",
+      "reponse": "① Établissement d'une vie épanouissante et significative\n② Sens positif de l'identité, fondé sur l'espoir et l'autodétermination",
       "explication": "La définition orientée service liste des critères à remplir, dont la rémission des symptômes. Celle-ci n'en parle pas.",
       "difficulte": 2,
       "source": "INT, Approche centrée sur la personne, dia 16",
@@ -403,7 +403,7 @@
       "notion": "INT-C02-N03",
       "type": "flash",
       "enonce": "Approche centrée sur la personne : quels sont les objectifs prioritaires, et lesquels sont secondaires ?",
-      "reponse": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires : guérison, rémission symptomatique, autres paramètres « médicaux »",
+      "reponse": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires :\n① Guérison\n② Rémission symptomatique\n③ Amélioration d'autres paramètres « médicaux »",
       "explication": "Les objectifs secondaires sont les objectifs « médicaux ». Ils ne sont pas rejetés.",
       "difficulte": 2,
       "source": "INT, Approche centrée sur la personne, dias 1, 5",
@@ -525,9 +525,9 @@
       "choix": [
         "Ses principes sont les mêmes pour les différentes psychopathologies",
         "Elle s'intéresse aussi aux capacités et aux ressources",
-        "Son objectif prioritaire est la guérison",
-        "Elle est non-normative",
-        "Elle est toujours en évolution"
+        "Elle a pour objectif prioritaire la guérison",
+        "Elle est non-normative, donc sur mesure",
+        "Elle a une vision holistique de la personne"
       ],
       "bonne": 2,
       "explication": "La guérison est un objectif secondaire. Les objectifs prioritaires sont le rétablissement, le réengagement dans une vie active, les conditions de vie et le devenir de la personne.",
@@ -541,10 +541,10 @@
       "type": "qcm",
       "enonce": "Bien informée, une personne n'est pas d'accord avec l'intervention proposée. Que fait le psychologue, selon l'approche centrée sur la personne ?",
       "choix": [
-        "Il décide, car il est l'expert du traitement",
-        "Il demande aux proches de décider",
-        "Il insiste, car la guérison est prioritaire",
-        "Il accepte ce désaccord"
+        "Il applique l'intervention, car il est l'expert du traitement",
+        "Il confie la décision aux proches, car ce sont des partenaires",
+        "Il insiste jusqu'à l'accord, car la guérison est prioritaire",
+        "Il accepte le désaccord, car la décision est partagée"
       ],
       "bonne": 3,
       "explication": "Accepter le désaccord fait partie de la prise de décision partagée, comme rappeler les options et donner du temps.\nL'expertise du psychologue porte sur son métier : elle ne lui permet pas de décider à la place de la personne.",
@@ -598,7 +598,7 @@
       "id": "INT-C02-Q016",
       "notion": "INT-C02-N02",
       "type": "flash",
-      "enonce": "Que veut dire « approche non-normative » ?",
+      "enonce": "Approche centrée sur la personne : que veut dire « non-normative » ?",
       "reponse": "Une approche individualisée, personnalisée, sur mesure.",
       "explication": "On ne suit pas une recette toute faite selon le diagnostic.",
       "difficulte": 1,

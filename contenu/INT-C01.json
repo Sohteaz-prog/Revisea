@@ -4,16 +4,16 @@
   "chapitre": "INT-C01",
   "ordre": 1,
   "titre": "Introduction",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 14,
-    "question": 17,
+    "question": 19,
     "reference": 5
   },
   "cours": [
     {
       "titre": "1. Organisation de la partie",
-      "texte": "La partie s'appelle **psychopathologie intégrative/processuelle**. Elle est donnée par Frank Laroi, Etienne Quertemont et Aurélie Wagener, en deux temps :\n\n1. **Cours d'introduction** : introduction, approche centrée sur la personne, staging clinique, etc.\n2. **Illustrations** à travers des états psychopathologiques spécifiques : hallucinations, idées délirantes, assuétudes, anxiété et dépression.\n\n#### À l'examen\n\n- QCM et **une question ouverte**.\n- **Toute** la matière est à étudier, et les engagements pédagogiques sont à lire.\n- Les réponses se font **uniquement en texte**, sans figure.",
+      "texte": "La partie s'appelle **psychopathologie intégrative/processuelle**. Elle est donnée par Frank Laroi, Etienne Quertemont et Aurélie Wagener, en deux temps :\n\n1. **Cours d'introduction** : introduction, approche centrée sur la personne, staging clinique, etc.\n2. **Illustrations** à travers des états psychopathologiques spécifiques : hallucinations, idées délirantes, assuétudes, anxiété et dépression.\n\n#### À l'examen\n\n- L'examen écrit comprend des QCM et **une question ouverte**.\n- **Toute** la matière est à étudier.\n- Les engagements pédagogiques sont à lire.\n- Les réponses se font **uniquement en texte**, sans figure.",
       "notions": [
         "INT-C01-N01"
       ],
@@ -23,7 +23,7 @@
     },
     {
       "titre": "2. Attitude générale : sophistication et complexité",
-      "texte": "L'attitude à adopter est toujours celle de **la plus grande sophistication et de la plus grande complexité possible**, avec **la personne au centre**.\n\n#### Concrètement, il faut…\n\n1. Adopter une approche **intégrative**, **scientifique**, **théorique**, etc.\n2. Intégrer les facteurs qui contribuent au **développement**, au **maintien** et à la **récurrence** des états psychopathologiques.\n3. Prendre en compte les **différences interindividuelles** et l'**hétérogénéité** des états psychopathologiques.\n4. Comprendre ces états comme **le produit de trajectoires développementales**, déterminées par des **interactions complexes entre des processus endogènes et exogènes**. C'est « vital », dit le cours.\n\nEndogène veut dire interne à la personne ; exogène, externe (synthèse d'Amel).\n\n#### Un très bon exemple : l'approche par réseaux\n\nElle respecte cette sophistication, car elle envisage les troubles psychopathologiques comme des **systèmes dynamiques complexes**.\n\n#### Les cercles de couleur\n\nAu même moment, le cours projette des cercles de tailles et de couleurs différentes, puis y ajoute trois cercles vides. Aucun texte ne les explique.\n\n> **Synthèse d'Amel, 2025-2026** : l'idée est de puiser dans différentes approches les concepts utiles pour le patient et le contexte thérapeutique. C'est peut-être le sens des cercles : une interprétation, pas une information du cours.",
+      "texte": "L'attitude à adopter est toujours celle de **la plus grande sophistication et de la plus grande complexité possible**, avec **la personne au centre**.\n\n#### Concrètement, il faut…\n\n1. Adopter une approche **intégrative**, **scientifique**, **théorique**, etc.\n2. Intégrer les facteurs qui contribuent au **développement**, au **maintien** et à la **récurrence** des états psychopathologiques.\n3. Prendre en compte les **différences interindividuelles** et l'**hétérogénéité** des états psychopathologiques.\n4. Comprendre ces états comme **le produit de trajectoires développementales**, déterminées par des **interactions complexes entre des processus endogènes et exogènes**. C'est « vital », dit le cours.\n\n**Endogène** veut dire interne à la personne. **Exogène** veut dire externe.²\n\n#### Un très bon exemple : l'approche par réseaux\n\nElle respecte cette sophistication, car elle envisage les troubles psychopathologiques comme des **systèmes dynamiques complexes**.\n\n#### Les cercles de couleur\n\nAu même moment, le cours projette des cercles de tailles et de couleurs différentes, puis y ajoute trois cercles vides. Aucun texte ne les explique.\n\n> **Synthèse d'Amel, 2025-2026** : l'idée est de puiser dans différentes approches les concepts utiles pour le patient et le contexte thérapeutique. C'est peut-être le sens des cercles : une interprétation, pas une information du cours.",
       "notions": [
         "INT-C01-N01",
         "INT-C01-N02",
@@ -31,7 +31,7 @@
       ],
       "sources": [
         "INT, Introduction, dias 6-11",
-        "Synthèse d'Amel, 2025-2026, p. 253"
+        "² Synthèse d'Amel, 2025-2026, p. 254"
       ]
     },
     {
@@ -42,7 +42,7 @@
       ],
       "sources": [
         "INT, Introduction, dias 6, 8, 20, 41",
-        "Synthèse d'Amel, 2025-2026, p. 255"
+        "Synthèse d'Amel, 2025-2026, p. 256"
       ]
     },
     {
@@ -58,14 +58,13 @@
     },
     {
       "titre": "5. Système triangulaire",
-      "texte": "L'approche empiriquement fondée repose sur un **système triangulaire** : trois composantes, reliées deux à deux par des flèches **à double sens**.\n\n![Système triangulaire : interventions, recherche et modèles théoriques. Redessiné d'après l'introduction du cours.](images/INT-C01-F01.svg)\n\n#### Les composantes\n\n1. **Recherche**\n2. **Modèles théoriques**\n3. **Interventions**\n\n#### Les liens, dans l'ordre où le cours les construit\n\nLe cours écrit ne montre que le schéma. Les explications viennent de la synthèse Mammano 2026-27.\n\n1. **La recherche**, point de départ, encadrée en rouge dans le cours. Elle crée des connaissances et doit être continue.\n2. **Recherche → modèles** : les connaissances forment des modèles, qui les mettent en ordre. La recherche peut aussi invalider un modèle.\n3. **Modèles → interventions** : on applique les modèles dans la pratique.\n4. **Les flèches deviennent doubles** : un modèle à compléter donne lieu à de nouvelles recherches, et la recherche teste l'efficacité des interventions.\n\nLe processus est **continu** : il ne s'arrête jamais.\n\n> **Synthèse d'Amel, 2025-2026** : la recherche est le « carburant » du système. Une intervention peut aussi révéler un défaut du modèle, et faire naître une question de recherche. Pour le clinicien, le modèle dit quoi évaluer et sur quoi agir.",
+      "texte": "L'approche empiriquement fondée repose sur un **système triangulaire** : trois composantes, reliées deux à deux par des flèches **à double sens**.\n\n![Système triangulaire : interventions, recherche et modèles théoriques. Redessiné d'après l'introduction du cours.](images/INT-C01-F01.svg)\n\n#### Les composantes\n\n1. **Recherche**\n2. **Modèles théoriques**\n3. **Interventions**\n\n#### Les liens, dans l'ordre où le cours les construit\n\nLe cours écrit ne montre que le schéma. Les explications viennent des synthèses.²\n\n1. **La recherche** est le point de départ : le cours l'encadre en rouge. Elle crée des connaissances et doit être continue.\n2. **Recherche → modèles** : les connaissances forment des modèles, qui les mettent en ordre. La recherche peut aussi invalider un modèle.\n3. **Modèles → interventions** : on applique les modèles dans la pratique.\n4. **Modèles → recherche** : un modèle à compléter donne lieu à de nouvelles recherches.\n5. **Recherche ↔ interventions** : la recherche teste l'efficacité des interventions, et une intervention peut faire naître une question de recherche.\n\nLes flèches deviennent donc doubles, et le processus est **continu**.\n\n> **Synthèse d'Amel, 2025-2026** : la recherche est le « carburant » du système. Une intervention peut aussi révéler un défaut du modèle. Pour le clinicien, le modèle dit quoi évaluer et sur quoi agir.",
       "notions": [
         "INT-C01-N06"
       ],
       "sources": [
         "INT, Introduction, dias 13-19",
-        "Synthèse Mammano 2026-27, introduction",
-        "Synthèse d'Amel, 2025-2026, p. 253-254"
+        "² Synthèses : Mammano 2026-27, introduction ; Amel, 2025-2026, p. 254-255"
       ]
     },
     {
@@ -80,13 +79,14 @@
     },
     {
       "titre": "7. Un modèle qui évolue : l'exemple de la dépression",
-      "texte": "Le cours met en évidence tour à tour « Modèles » et « Recherche » dans le triangle, avec un exemple à chaque fois. Le modèle de départ se complexifie avec la recherche.\n\n#### Le modèle de départ : la triade cognitive négative\n\nTrois visions négatives, reliées en boucle : **du monde** → **du futur** → **de soi** → du monde.\n\n#### Le modèle unifié de la dépression (Beck et Bredemeier)\n\nIl intègre des perspectives **clinique, cognitive, biologique et évolutionniste**. La triade n'y est plus qu'une case, celle des **croyances dépressogènes**.\n\n**D'où viennent ces croyances ?**\n\n1. Les **expériences précoces ou le trauma** (perte parentale, maltraitance) et le **risque génétique** (variantes de 5-HTTLPR et de FKBP5) s'influencent.\n2. Ils agissent sur les **biais de traitement de l'information** (attention, mémoire, inférence et attribution) et sur la **réactivité biologique au stress** (amygdale, axe HPA, cortisol), eux aussi liés.\n3. Ces deux éléments et les croyances dépressogènes s'influencent. Les expériences précoces agissent aussi directement sur les croyances.\n\n**Comment la dépression se déclenche-t-elle ?**\n\n1. Un **stresseur** et les croyances mènent à des **évaluations cognitives négatives** : la situation prend le sens d'une perte d'investissement dans une ressource vitale.\n2. Deux voies liées suivent : les **pensées automatiques négatives**, et les **réponses autonomes et immunitaires**.\n3. La première est liée aux symptômes cognitifs et émotionnels (tristesse, dévalorisation, idées suicidaires) ; la seconde, aux « comportements de maladie » (anergie, anorexie, anhédonie) et à la vigilance.\n4. Des **facteurs clés** renversent ou maintiennent la dépression : restructuration ou rumination, résolution de problèmes ou coping évitant, soutien social ou conflit. Ils agissent sur les symptômes. Dans le schéma, un signe « – » marque leur action sur le stresseur, et celle des croyances dépressogènes sur eux.\n\nLa fonction d'ensemble du « programme » dépressif serait la **conservation de l'énergie**.\n\n> **Complément (Beck et Bredemeier, 2016)** : la dépression serait une adaptation à la perte perçue d'une ressource vitale, comme une relation. Utile dans le passé de l'espèce, elle ne l'est plus aujourd'hui.\n\nCe modèle est un exemple. La triade est reprise dans le chapitre sur l'anxiété et la dépression.",
+      "texte": "Le cours met en évidence tour à tour « Modèles » et « Recherche » dans le triangle, avec un exemple à chaque fois : un modèle se **sophistique grâce à la recherche**. Cet exemple est une **illustration** : il montre l'importance d'un modèle **précis et sophistiqué**.¹\n\n#### Le modèle de départ : la triade cognitive négative\n\nElle comprend trois visions négatives, reliées en boucle : **du monde** → **du futur** → **de soi** → du monde.\n\n#### Le modèle unifié de la dépression (Beck et Bredemeier)\n\nCe modèle explique **d'où viennent les croyances dépressogènes**, puis **comment la dépression se déclenche et se maintient**. Il intègre des perspectives clinique, cognitive, biologique et évolutionniste.\n\n#### Ce que devient la triade\n\nDans le modèle unifié, la triade n'est plus tout le modèle : elle en devient **une case**, celle des **croyances dépressogènes**. Cette case est reliée à d'autres facteurs :\n\n1. les **expériences précoces ou le trauma** ;\n2. le **risque génétique** ;\n3. les **biais de traitement de l'information** ;\n4. la **réactivité biologique au stress**.\n\nLe détail du modèle est en section 13, facultative. La triade est reprise dans le chapitre sur l'anxiété et la dépression.",
       "notions": [
         "INT-C01-N08"
       ],
       "sources": [
         "INT, Introduction, dias 21-26",
-        "Synthèse d'Amel, 2025-2026, p. 254"
+        "¹ Notes de cours, introduction",
+        "Synthèse d'Amel, 2025-2026, p. 255"
       ],
       "refs": [
         "INT-C01-R01"
@@ -94,13 +94,14 @@
     },
     {
       "titre": "8. Que doit expliquer un modèle : une catégorie diagnostique ou un symptôme unique ?",
-      "texte": "Un modèle théorique peut porter sur une **catégorie diagnostique** (*diagnostic category approach*) ou sur un **symptôme unique** (*single symptom approach*). Le cours pose la question avec un point d'interrogation, puis donne des exemples.\n\n#### Une catégorie diagnostique : la schizophrénie\n\nTandon et al. (2024) proposent une **vue d'ensemble** de la schizophrénie.\n\n![La schizophrénie, vue d'ensemble : étiologie, physiopathologie, expression clinique. Redessiné d'après Tandon et al. (2024), introduction du cours (libellés traduits de l'anglais).](images/INT-C01-F02.svg)\n\n1. **Étiologie** : la génétique et l'environnement, qui interagissent.\n2. **Physiopathologie** : la génétique agit sur l'inflammation (microglie), qui agit sur l'élagage synaptique ; génétique et environnement agissent aussi ensemble sur cet élagage. Celui-ci est lié dans les deux sens à la neurotransmission (GABA, synapse glutamatergique) et au neurodéveloppement. Ces deux derniers, liés entre eux, agissent sur la connectivité.\n3. **Expression clinique** : la connectivité agit sur la cognition, la conation et la distorsion de la réalité.\n\n> **Synthèse d'Amel, 2025-2026** : il faut peser les avantages et les inconvénients de chaque option. Avec un point de vue aussi global, il est difficile d'avoir un modèle très détaillé.\n\n> **Complément (Tandon et al., 2024)** : les auteurs concluent que les frontières de la schizophrénie restent floues, ce qui convient mal à une catégorie. Ils proposent de la repenser comme un ensemble plus large, à plusieurs dimensions, ou comme un spectre.\n\n#### Un symptôme unique : les idées délirantes de persécution\n\n- **Murphy et al. (2018)** présentent deux modèles : la paranoïa comme **défense** (version révisée de 2001) et un modèle cognitif **non défensif**.\n- **Freeman et al. (2002)** en présentent deux aussi : l'un explique le **développement** des idées délirantes, l'autre leur **maintien**.\n\nCes modèles sont détaillés dans le chapitre sur les idées délirantes. L'approche symptôme unique a aussi son chapitre.",
+      "texte": "Un modèle théorique peut porter sur une **catégorie diagnostique** (*diagnostic category approach*) ou sur un **symptôme unique** (*single symptom approach*). Le cours pose la question avec un point d'interrogation, puis donne des exemples.\n\nDans les deux cas, l'intérêt est d'utiliser des modèles **les plus sophistiqués possible**, issus des **apports de la recherche**.¹\n\n#### Une catégorie diagnostique : la schizophrénie\n\nTandon et al. (2024) proposent une **vue d'ensemble** de la schizophrénie : son **étiologie**, sa **physiopathologie** et son **expression clinique**. Le détail et le schéma sont en section 14, facultative.\n\n> **Synthèse d'Amel, 2025-2026** : il faut peser les avantages et les inconvénients de chaque option. Avec un point de vue aussi global, il est difficile d'avoir un modèle très détaillé.\n\n#### Un symptôme unique : les idées délirantes de persécution\n\n- **Murphy et al. (2018)** présentent deux modèles : la paranoïa comme **défense** (version révisée de 2001) et un modèle cognitif **non défensif**.\n- **Freeman et al. (2002)** en présentent deux aussi : l'un explique le **développement** des idées délirantes, l'autre leur **maintien**.\n\nCes modèles sont détaillés dans le chapitre sur les idées délirantes. L'approche symptôme unique a aussi son chapitre.",
       "notions": [
         "INT-C01-N09"
       ],
       "sources": [
         "INT, Introduction, dias 27-34",
-        "Synthèse d'Amel, 2025-2026, p. 255"
+        "¹ Notes de cours, introduction",
+        "Synthèse d'Amel, 2025-2026, p. 256"
       ],
       "refs": [
         "INT-C01-R02",
@@ -110,7 +111,7 @@
     },
     {
       "titre": "9. Critiques du DSM",
-      "texte": "Beaucoup d'approches de cette partie viennent des critiques adressées aux classifications existantes, comme le DSM (synthèse Mammano 2026-27).\n\nLe cours donne **sept critiques**. En gras : ses mots. Les explications viennent des synthèses (Mammano 2026-27 et Amel, 2025-2026).\n\n1. **Le problème de la comorbidité.** Un système catégoriel place la personne dans une catégorie. Il a du mal à intégrer plusieurs troubles à la fois, alors que c'est très fréquent.\n2. **Les diagnostics peuvent regrouper des patients différents.** Deux personnes qui ont le même diagnostic peuvent être très différentes.\n3. **La nature dimensionnelle des états psychopathologiques.** Le DSM tranche entre présent et absent, alors que les symptômes varient en intensité.\n4. **Le continuum : la présence de syndromes partiels ou « sous-seuil ».** Une personne peut souffrir nettement sans remplir tous les critères du diagnostic.\n5. **Il a plus insisté sur la fidélité que, par exemple, sur la validité.**\n6. **Des problèmes liés à la création de nouveaux syndromes.** Chaque nouvelle catégorie repose les questions de sa validité et de son utilité.\n7. **Il est descriptif et athéorique.** Il décrit les signes cliniques, sans s'appuyer sur une théorie. C'est l'inverse de l'approche théorique, qui se base sur des modèles pour expliquer (lien fait entre deux parties du cours).\n\n#### Fidélité ou validité ?\n\n- **Fidélité** (ici, inter-juge) : les cliniciens posent le **même diagnostic** pour la même personne.\n- **Validité** : le diagnostic reflète bien la **réalité clinique**.\n\nDes cliniciens peuvent donc être tous d'accord sur un diagnostic qui décrit mal la réalité.\n\n> **Synthèse d'Amel, 2025-2026** : critiquer le DSM n'est pas le rejeter. Il a donné un langage commun aux professionnels. Un clinicien doit connaître ses avantages et ses points faibles.",
+      "texte": "Beaucoup d'approches de cette partie viennent des critiques adressées aux classifications existantes, comme le DSM.²\n\nLe cours donne **sept critiques**. Ses mots sont en gras. Les explications viennent des synthèses.²\n\n1. **Le problème de la comorbidité.** Un système catégoriel place la personne dans une catégorie. Il a du mal à intégrer plusieurs troubles à la fois, alors que c'est très fréquent.\n2. **Les diagnostics peuvent regrouper des patients différents.** Deux personnes qui ont le même diagnostic peuvent être très différentes.\n3. **La nature dimensionnelle des états psychopathologiques.** Le DSM tranche entre présent et absent, alors que les symptômes varient en intensité.\n4. **Le continuum : la présence de syndromes partiels ou « sous-seuil ».** Une personne peut souffrir nettement sans remplir tous les critères du diagnostic.\n5. **Il a plus insisté sur la fidélité que, par exemple, sur la validité.**\n6. **Des problèmes liés à la création de nouveaux syndromes.** Chaque nouvelle catégorie repose les questions de sa validité et de son utilité.\n7. **Il est descriptif et athéorique.** Il décrit les signes cliniques, sans s'appuyer sur une théorie. C'est l'inverse de l'approche théorique, qui se base sur des modèles pour expliquer (lien fait entre deux parties du cours).\n\n#### Fidélité ou validité ?\n\n- **Fidélité** (ici, inter-juge) : les cliniciens posent le **même diagnostic** pour la même personne.\n- **Validité** : le diagnostic reflète bien la **réalité clinique**.\n\nDes cliniciens peuvent donc être tous d'accord sur un diagnostic qui décrit mal la réalité.\n\n> **Synthèse d'Amel, 2025-2026** : critiquer le DSM n'est pas le rejeter. Il a donné un langage commun aux professionnels. Un clinicien doit connaître ses avantages et ses points faibles.",
       "notions": [
         "INT-C01-N10",
         "INT-C01-N11",
@@ -118,20 +119,18 @@
       ],
       "sources": [
         "INT, Introduction, dia 36",
-        "Synthèse Mammano 2026-27, introduction",
-        "Synthèse d'Amel, 2025-2026, p. 255-257"
+        "² Synthèses : Mammano 2026-27, introduction ; Amel, 2025-2026, p. 256-258"
       ]
     },
     {
       "titre": "10. De Kraepelin au manifeste « post-kraepelinien »",
-      "texte": "- **Emil Kraepelin (1856-1926)** : psychiatre allemand, important pour la création des catégories diagnostiques. Le DSM semble beaucoup s'en inspirer (synthèse d'Amel).\n- **Richard P. Bentall (2003)** : psychologue anglais (synthèse d'Amel). Dans son livre *Madness explained: Psychosis and human nature*, il propose un **manifeste « post-kraepelinien »**, en **huit arguments** : c'est le cours qui donne ce nombre.\n\n#### À quoi répond le manifeste ?\n\nÀ une approche très **biomédicale**, très **biologique** et très **catégorielle** (synthèse Mammano 2026-27).\n\n> **Complément (comptes rendus de Mitchell, 2004, et Double, 2002 ; le livre n'a pas été lu)** : Bentall répond à un manifeste « néo-kraepelinien » (Klerman, 1978). Celui-ci affirme notamment qu'une frontière sépare les personnes normales des malades, qu'il existe de nombreuses maladies mentales et qu'il faut se centrer sur les aspects biologiques. Bentall soutient l'inverse, mais garde l'idée d'une psychiatrie scientifique.",
+      "texte": "- **Emil Kraepelin (1856-1926)** est un psychiatre allemand, important pour la création des catégories diagnostiques. Le DSM semble beaucoup s'en inspirer.²\n- **Richard P. Bentall (2003)** est un psychologue anglais.² Dans son livre *Madness explained: Psychosis and human nature*, il propose un **manifeste « post-kraepelinien »**, en **huit arguments** : c'est le cours qui donne ce nombre.\n\n#### À quoi répond le manifeste ?\n\nIl répond à une approche très **biomédicale**, très **biologique** et très **catégorielle**.²\n\nBentall reconnaît les apports de Kraepelin, dont les catégories diagnostiques. Il critique une approche trop catégorielle et trop médicale.²\n\n> **Complément (comptes rendus de Mitchell, 2004, et Double, 2002 ; le livre n'a pas été lu)** : Bentall répond à un manifeste « néo-kraepelinien » (Klerman, 1978). Celui-ci affirme notamment qu'une frontière sépare les personnes normales des malades, qu'il existe de nombreuses maladies mentales et qu'il faut se centrer sur les aspects biologiques. Bentall soutient l'inverse, mais garde l'idée d'une psychiatrie scientifique.",
       "notions": [
         "INT-C01-N13"
       ],
       "sources": [
         "INT, Introduction, dias 38-40",
-        "Synthèse Mammano 2026-27, introduction",
-        "Synthèse d'Amel, 2025-2026, p. 257"
+        "² Synthèses : Mammano 2026-27, introduction ; Amel, 2025-2026, p. 258"
       ],
       "refs": [
         "INT-C01-R05"
@@ -139,14 +138,14 @@
     },
     {
       "titre": "11. Les huit arguments de Bentall (2003)",
-      "texte": "En gras : les mots du cours, dans son ordre. Les explications viennent de la synthèse d'Amel, 2025-2026.\n\n1. **La compréhension et le traitement des problèmes psychopathologiques doivent être approchés à travers diverses perspectives (neurosciences, psychologie, sociologie, anthropologie, etc.), aucune n'ayant préséance sur l'autre.** La biologie ne passe donc pas avant les autres.\n2. **La psychiatrie doit utiliser des méthodes scientifiques modernes et fondées sur les connaissances scientifiques.** Cela vaut pour la recherche, les modèles et les interventions.\n3. **La pratique psychiatrique s'adresse à des personnes qui se plaignent de problèmes psychologiques ou qui rencontrent des difficultés à s'adapter aux exigences de la vie quotidienne.** Une personne qui a des hallucinations sans en souffrir, et qui fonctionne bien, ne doit pas être poussée à se faire traiter.\n4. **Il n'y a pas de frontière claire entre le normal et le pathologique.** C'est un continuum, avec beaucoup de cas entre les deux.\n5. **Il n'y a pas de maladies mentales distinctes ; les catégories diagnostiques ne captent pas adéquatement la nature des plaintes psychologiques.** Une même personne peut avoir des TOC et des troubles dépressifs intriqués, et son tableau peut changer en six mois.\n6. **Une théorie adéquate des problèmes psychologiques doit montrer comment les explications biologiques et psychologiques sont reliées.** Mettre les deux dans un modèle ne suffit pas : il faut expliquer leurs liens.\n7. **Il faut commencer par une description détaillée et valide des plaintes psychologiques.** On ne part pas de questions types qui vérifient l'appartenance à une catégorie.\n8. **Les plaintes psychologiques doivent être comprises comme le produit de trajectoires développementales, déterminées par des interactions complexes entre des processus endogènes et exogènes.** On regarde toute la vie de la personne et son environnement, pas seulement son état du jour.\n\n#### Pour les retenir\n\n- **Comment travailler ?** Plusieurs perspectives (1), des méthodes scientifiques (2), une description détaillée d'abord (7).\n- **Pour qui ?** Les personnes qui se plaignent ou s'adaptent difficilement (3).\n- **Quelle idée du trouble ?** Pas de frontière claire (4), pas de maladies distinctes (5).\n- **Quelle explication ?** Biologique et psychologique reliés (6), trajectoires développementales (8).\n\nCe regroupement est une aide pour réviser : il n'est pas dans le cours.\n\n> **Synthèse d'Amel, 2025-2026** : elle compte neuf arguments. Celui en plus demande de comprendre les **mécanismes** qui sous-tendent les plaintes psychologiques. Il n'est plus dans les dias de cette année : à l'examen, réponds **huit**.",
+      "texte": "Les mots du cours sont en gras, dans son ordre. Les explications viennent d'une synthèse.²\n\n1. **La compréhension et le traitement des problèmes psychopathologiques doivent être approchés à travers diverses perspectives (neurosciences, psychologie, sociologie, anthropologie, etc.), aucune n'ayant préséance sur l'autre.** La biologie ne passe donc pas avant les autres.\n2. **La psychiatrie doit utiliser des méthodes scientifiques modernes et fondées sur les connaissances scientifiques.** Cela vaut pour la recherche, les modèles et les interventions.\n3. **La pratique psychiatrique s'adresse à des personnes qui se plaignent de problèmes psychologiques ou qui rencontrent des difficultés à s'adapter aux exigences de la vie quotidienne.** Une personne qui a des hallucinations sans en souffrir, et qui fonctionne bien, ne devrait pas être encouragée à chercher un traitement.\n4. **Il n'y a pas de frontière claire entre le normal et le pathologique.** C'est un continuum, avec beaucoup de cas entre les deux.\n5. **Il n'y a pas de maladies mentales distinctes ; les catégories diagnostiques ne captent pas adéquatement la nature des plaintes psychologiques.** Une même personne peut avoir des TOC et des troubles dépressifs intriqués, et son tableau peut changer en six mois.\n6. **Une théorie adéquate des problèmes psychologiques doit montrer comment les explications biologiques et psychologiques sont reliées.** Mettre les deux dans un modèle ne suffit pas : il faut expliquer leurs liens.\n7. **Il faut commencer par une description détaillée et valide des plaintes psychologiques.** On ne part pas de questions types qui vérifient l'appartenance à une catégorie.\n8. **Les plaintes psychologiques doivent être comprises comme le produit de trajectoires développementales, déterminées par des interactions complexes entre des processus endogènes et exogènes.** On regarde toute la vie de la personne et son environnement, pas seulement son état du jour.\n\n#### Pour les retenir\n\n- **Comment travailler ?** On croise les perspectives (1), on utilise des méthodes scientifiques (2) et on décrit d'abord les plaintes (7).\n- **Pour qui ?** On s'adresse aux personnes qui se plaignent ou s'adaptent difficilement (3).\n- **Quelle idée du trouble ?** Il n'y a ni frontière claire (4), ni maladies mentales distinctes (5).\n- **Quelle explication ?** On relie le biologique et le psychologique (6), et on suit les trajectoires développementales (8).\n\nCe regroupement est une aide pour réviser : il n'est pas dans le cours.\n\n> **Synthèse d'Amel, 2025-2026** : elle compte neuf arguments. Celui en plus demande de comprendre les **mécanismes** qui sous-tendent les plaintes psychologiques. Il n'est plus dans les dias de cette année : à l'examen, réponds **huit**.",
       "notions": [
         "INT-C01-N14",
         "INT-C01-N02"
       ],
       "sources": [
         "INT, Introduction, dias 41-48",
-        "Synthèse d'Amel, 2025-2026, p. 257-259"
+        "² Synthèse d'Amel, 2025-2026, p. 258-260"
       ],
       "refs": [
         "INT-C01-R05"
@@ -167,6 +166,32 @@
         "INT, Dimensionnelle, dia 1",
         "INT, RDoC, dia 2",
         "INT, HiTOP, dias 2, 18"
+      ]
+    },
+    {
+      "titre": "13. Facultatif · Le modèle unifié de la dépression en détail",
+      "texte": "**Cette section et la suivante sont facultatives.** Les dias montrent ces deux schémas en anglais, sans texte d'explication. Aucune question ne porte sur leur détail.\n\nLe schéma de Beck et Bredemeier a deux parties : l'**origine** des croyances dépressogènes, puis le **déclenchement** et le **maintien** de la dépression.\n\n#### Origine des croyances dépressogènes\n\n1. Deux facteurs de départ s'influencent : les **expériences précoces ou le trauma** (perte parentale, maltraitance) et le **risque génétique** (variantes de 5-HTTLPR et de FKBP5).\n2. Ils agissent sur les **biais de traitement de l'information** (attention, mémoire, inférence et attribution).\n3. Ils agissent aussi sur la **réactivité biologique au stress** (amygdale, axe HPA, cortisol).\n4. Ces biais, cette réactivité et les croyances dépressogènes s'influencent dans les deux sens.\n5. Les expériences précoces agissent aussi directement sur les croyances.\n\n#### Déclenchement et maintien de la dépression\n\n1. Un **stresseur** agit, à sens unique, sur les **évaluations cognitives négatives** : la situation prend le sens d'une perte d'investissement dans une ressource vitale.\n2. Ces évaluations et les croyances dépressogènes s'influencent dans les deux sens.\n3. Les évaluations sont liées, dans les deux sens aussi, à deux éléments : les **pensées automatiques négatives** et les **réponses autonomes et immunitaires**. Ces deux éléments s'influencent.\n4. Les pensées automatiques sont liées aux **symptômes cognitifs et émotionnels** (tristesse, dévalorisation, idées suicidaires).\n5. Les réponses autonomes et immunitaires sont liées aux **« comportements de maladie »** (anergie, anorexie, anhédonie) et à la vigilance.\n6. Des **facteurs clés** agissent sur ces symptômes et ces comportements. Ils renversent la dépression (restructuration, résolution de problèmes, soutien social) ou la maintiennent (rumination, coping évitant, conflit).\n7. Un signe « – » marque deux flèches du schéma : celle des facteurs clés vers le stresseur, et celle des croyances dépressogènes vers les facteurs clés.\n\nLa fonction d'ensemble du « programme » dépressif serait la **conservation de l'énergie**.\n\n> **Complément (Beck et Bredemeier, 2016)** : la dépression serait une adaptation à la perte perçue d'une ressource vitale, comme une relation. Utile dans le passé de l'espèce, elle ne l'est plus aujourd'hui.",
+      "notions": [
+        "INT-C01-N08"
+      ],
+      "sources": [
+        "INT, Introduction, dias 24, 26"
+      ],
+      "refs": [
+        "INT-C01-R01"
+      ]
+    },
+    {
+      "titre": "14. Facultatif · La schizophrénie, vue d'ensemble de Tandon et al. (2024)",
+      "texte": "La figure se lit de droite à gauche : de l'**étiologie** à l'**expression clinique**.\n\n![La schizophrénie, vue d'ensemble : étiologie, physiopathologie, expression clinique. Redessiné d'après Tandon et al. (2024), introduction du cours (libellés traduits de l'anglais).](images/INT-C01-F02.svg)\n\n1. **Étiologie** : la génétique et l'environnement interagissent. Dans la figure, l'environnement est illustré par une personne en détresse et une feuille de cannabis.\n2. **Physiopathologie, première partie** : la génétique agit sur l'inflammation (microglie), qui agit sur l'élagage synaptique. La génétique et l'environnement agissent aussi ensemble sur cet élagage.\n3. **Physiopathologie, seconde partie** : l'élagage est lié, dans les deux sens, à la neurotransmission (GABA, synapse glutamatergique) et au neurodéveloppement. Ces deux derniers sont liés entre eux et agissent sur la connectivité.\n4. **Expression clinique** : la connectivité agit sur la cognition, la conation et la distorsion de la réalité.\n\n> **Complément (Tandon et al., 2024)** : les auteurs concluent que les frontières de la schizophrénie restent floues, ce qui convient mal à une catégorie. Ils proposent de la repenser comme un ensemble plus large, à plusieurs dimensions, ou comme un spectre.",
+      "notions": [
+        "INT-C01-N09"
+      ],
+      "sources": [
+        "INT, Introduction, dias 28-29"
+      ],
+      "refs": [
+        "INT-C01-R02"
       ]
     }
   ],
@@ -242,7 +267,7 @@
       "idee_cle": "Combiner les niveaux et les perspectives, sans hiérarchie.",
       "sources": [
         "INT, Introduction, dias 8, 20, 41",
-        "Synthèse d'Amel, 2025-2026, p. 255"
+        "Synthèse d'Amel, 2025-2026, p. 256"
       ],
       "liens": [
         "INT-C01-N01",
@@ -268,7 +293,7 @@
     {
       "id": "INT-C01-N05",
       "titre": "Pluralisme méthodologique",
-      "definition": "Attitude non dogmatique et ouverte envers les méthodes scientifiques rigoureuses potentiellement utilisables : méthode expérimentale, études longitudinales, études de groupe, études de cas ou de cas multiples, approche symptôme unique, approche de groupe/catégorielle…",
+      "definition": "Attitude non dogmatique et ouverte envers les méthodes scientifiques rigoureuses potentiellement utilisables :\n① Méthode expérimentale\n② Études longitudinales\n③ Études de groupe\n④ Études de cas, ou de cas multiples\n⑤ Approche symptôme unique\n⑥ Approche de groupe/catégorielle…",
       "idee_cle": "Plusieurs méthodes sont valables, à condition d'être rigoureuses.",
       "sources": [
         "INT, Introduction, dia 12"
@@ -282,7 +307,7 @@
     {
       "id": "INT-C01-N06",
       "titre": "Système triangulaire",
-      "definition": "Trois composantes : ① recherche, ② modèles théoriques, ③ interventions.\nElles sont reliées deux à deux, dans les deux sens.\nLa recherche forme les modèles, les modèles guident les interventions, et la recherche teste les modèles et les interventions.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Trois composantes :\n① Recherche\n② Modèles théoriques\n③ Interventions\nElles sont reliées deux à deux, dans les deux sens.\nLa recherche forme les modèles, les modèles guident les interventions, et la recherche teste les modèles et les interventions.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Recherche, modèles et interventions se nourrissent en continu.",
       "sources": [
         "INT, Introduction, dias 13-19",
@@ -316,7 +341,7 @@
     {
       "id": "INT-C01-N08",
       "titre": "Un modèle qui évolue : la dépression",
-      "definition": "Modèle de départ : la triade cognitive négative (visions négatives du monde, du futur et de soi).\nModèle unifié de Beck et Bredemeier : la triade y devient une case, les croyances dépressogènes, reliée à des facteurs précoces, génétiques, cognitifs et biologiques.",
+      "definition": "Modèle de départ, la triade cognitive négative : trois visions négatives\n① du monde\n② du futur\n③ de soi\nModèle unifié de Beck et Bredemeier : la triade y devient une case, les croyances dépressogènes, reliée à des facteurs précoces, génétiques, cognitifs et biologiques.",
       "idee_cle": "La recherche complexifie les modèles.",
       "auteurs": [
         "Beck et Bredemeier"
@@ -335,7 +360,7 @@
     {
       "id": "INT-C01-N09",
       "titre": "Catégorie diagnostique ou symptôme unique",
-      "definition": "Un modèle théorique peut porter sur :\n① une catégorie diagnostique, comme la schizophrénie (Tandon et al., 2024)\n② un symptôme unique, comme les idées délirantes de persécution (Murphy et al., 2018 ; Freeman et al., 2002)\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Un modèle théorique peut porter sur :\n① une catégorie diagnostique, comme la schizophrénie (Tandon et al., 2024)\n② un symptôme unique, comme les idées délirantes de persécution (Murphy et al., 2018 ; Freeman et al., 2002)",
       "idee_cle": "Avant de lire un modèle, regarder ce qu'il explique : un trouble ou un symptôme.",
       "auteurs": [
         "Tandon et al. (2024)",
@@ -344,7 +369,7 @@
       ],
       "sources": [
         "INT, Introduction, dias 27-34",
-        "Synthèse d'Amel, 2025-2026, p. 255"
+        "Synthèse d'Amel, 2025-2026, p. 256"
       ],
       "liens": [
         "INT-C01-N05",
@@ -382,7 +407,7 @@
       "sources": [
         "INT, Introduction, dia 36",
         "Synthèse Mammano 2026-27, introduction",
-        "Synthèse d'Amel, 2025-2026, p. 256"
+        "Synthèse d'Amel, 2025-2026, p. 257"
       ],
       "liens": [
         "INT-C01-N10"
@@ -398,7 +423,7 @@
       "sources": [
         "INT, Introduction, dia 36",
         "Synthèse Mammano 2026-27, introduction",
-        "Synthèse d'Amel, 2025-2026, p. 256"
+        "Synthèse d'Amel, 2025-2026, p. 257"
       ],
       "liens": [
         "INT-C01-N07",
@@ -409,7 +434,7 @@
     {
       "id": "INT-C01-N13",
       "titre": "Manifeste « post-kraepelinien »",
-      "definition": "Manifeste de Bentall (2003), en huit arguments.\nIl répond à une approche très biomédicale, biologique et catégorielle, héritée de Kraepelin (1856-1926).",
+      "definition": "Manifeste de Bentall (2003), en huit arguments.\nIl répond à une approche héritée de Kraepelin (1856-1926) :\n① très biomédicale\n② très biologique\n③ très catégorielle",
       "idee_cle": "Dépasser Kraepelin et ses catégories.",
       "auteurs": [
         "Kraepelin (1856-1926)",
@@ -418,13 +443,13 @@
       "sources": [
         "INT, Introduction, dias 38-40",
         "Synthèse Mammano 2026-27, introduction",
-        "Synthèse d'Amel, 2025-2026, p. 257"
+        "Synthèse d'Amel, 2025-2026, p. 258"
       ],
       "liens": [
         "INT-C01-N10",
         "INT-C01-N14"
       ],
-      "pieges": "Post-kraepelinien = après et contre Kraepelin. L'auteur du manifeste est Bentall, pas Kraepelin.",
+      "pieges": "« Post- » veut dire après : Bentall reconnaît les apports de Kraepelin, mais critique une approche trop catégorielle et trop médicale. L'auteur du manifeste est Bentall, pas Kraepelin.",
       "refs": [
         "INT-C01-R05"
       ]
@@ -672,13 +697,13 @@
       "enonce": "Manifeste « post-kraepelinien » de Bentall (2003) : quelle proposition est fausse ?",
       "choix": [
         "La psychiatrie doit utiliser des méthodes scientifiques modernes",
-        "Les neurosciences ont préséance sur la psychologie et la sociologie",
+        "Les catégories diagnostiques captent adéquatement la nature des plaintes",
         "Il faut commencer par une description détaillée des plaintes",
         "Une théorie adéquate relie le biologique et le psychologique",
         "La psychiatrie s'adresse à des personnes qui se plaignent de problèmes psychologiques"
       ],
       "bonne": 1,
-      "explication": "Bentall dit l'inverse : aucune perspective n'a préséance sur l'autre (argument 1).\nLes quatre autres propositions sont les arguments 2, 3, 6 et 7.",
+      "explication": "Bentall dit l'inverse (argument 5) : il n'y a pas de maladies mentales distinctes, et les catégories diagnostiques ne captent pas adéquatement la nature des plaintes psychologiques.\nLes quatre autres propositions sont les arguments 2, 3, 6 et 7.",
       "difficulte": 2,
       "source": "INT, Introduction, dias 41-48",
       "origine": "generee",
@@ -747,13 +772,44 @@
       "notion": "INT-C01-N13",
       "type": "flash",
       "enonce": "Qui a proposé le manifeste « post-kraepelinien », en quelle année, et à quel type d'approche répond-il ?",
-      "reponse": "Bentall (2003).\nIl répond à une approche très biomédicale, biologique et catégorielle, héritée de Kraepelin.",
-      "explication": "Kraepelin (1856-1926) est le psychiatre dont le manifeste veut dépasser l'héritage. Le type d'approche visé vient de la synthèse Mammano 2026-27.",
+      "reponse": "Auteur et année : Bentall (2003)\nIl répond à une approche :\n① très biomédicale\n② très biologique\n③ très catégorielle",
+      "explication": "Cette approche est héritée de Kraepelin (1856-1926).\nLe type d'approche visé vient de la synthèse Mammano 2026-27.",
       "difficulte": 1,
       "source": "INT, Introduction, dias 38-40",
       "origine": "generee",
       "refs": [
         "INT-C01-R05"
+      ]
+    },
+    {
+      "id": "INT-C01-Q018",
+      "notion": "INT-C01-N04",
+      "type": "flash",
+      "enonce": "Que demande l'approche scientifique, ou empiriquement fondée ? Quatre éléments.",
+      "reponse": "① Des méthodes scientifiques, fondées sur des connaissances scientifiques\n② Des outils d'évaluation validés scientifiquement\n③ Un pluralisme méthodologique\n④ Des interventions et des modèles théoriques testés et validés scientifiquement",
+      "explication": "Le pluralisme méthodologique est une attitude non dogmatique et ouverte envers les méthodes scientifiques rigoureuses.",
+      "difficulte": 2,
+      "source": "INT, Introduction, dia 12",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C01-Q019",
+      "notion": "INT-C01-N08",
+      "type": "qcm",
+      "enonce": "Dépression : que devient la triade cognitive négative dans le modèle unifié de Beck et Bredemeier ?",
+      "choix": [
+        "Elle disparaît, au profit de facteurs génétiques et biologiques",
+        "Elle reste le seul facteur, avec une quatrième vision négative",
+        "Elle devient une case du modèle, reliée à d'autres facteurs",
+        "Elle devient un symptôme, et non plus une croyance"
+      ],
+      "bonne": 2,
+      "explication": "Le modèle unifié garde la triade : c'est la case des croyances dépressogènes. Il la relie à des expériences précoces, à un risque génétique, à des biais de traitement de l'information et à la réactivité biologique au stress.\nC'est l'exemple du cours pour montrer que la recherche complexifie les modèles.",
+      "difficulte": 2,
+      "source": "INT, Introduction, dias 22-26",
+      "origine": "generee",
+      "refs": [
+        "INT-C01-R01"
       ]
     }
   ]
