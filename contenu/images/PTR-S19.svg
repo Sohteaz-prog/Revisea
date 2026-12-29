@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 640" width="440" height="640" role="img" aria-label="Modèle de Figley (2016), traduit">
+<title>Modèle de Figley (2016), traduit</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="640" fill="#FFFFFF"/>
+<rect x="4" y="10" width="136" height="62" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="72.0" y="34.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Exposition à</text>
+<text x="72.0" y="53.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la souffrance</text>
+<rect x="152" y="10" width="136" height="62" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="34.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Habileté</text>
+<text x="220.0" y="53.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">empathique</text>
+<rect x="300" y="10" width="136" height="62" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="368.0" y="34.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Préoccupation</text>
+<text x="368.0" y="53.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">empathique</text>
+<rect x="120" y="112" width="200" height="48" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="139.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réponse empathique</text>
+<path d="M80,74 L165,109" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M220,74 L220,109" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M360,74 L275,109" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="4" y="184" width="152" height="146" rx="8" fill="none" stroke="#5B6270" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="284" y="184" width="152" height="146" rx="8" fill="none" stroke="#5B6270" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="14" y="194" width="132" height="56" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="80.0" y="225.4" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soin de soi</text>
+<rect x="14" y="264" width="132" height="56" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="80.0" y="295.4" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Détachement</text>
+<rect x="294" y="194" width="132" height="56" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="360.0" y="215.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sentiment de</text>
+<text x="360.0" y="234.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">satisfaction</text>
+<rect x="294" y="264" width="132" height="56" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="360.0" y="295.4" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soutien social</text>
+<rect x="126" y="372" width="196" height="60" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="224.0" y="395.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stress traumatique</text>
+<text x="224.0" y="415.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">secondaire</text>
+<path d="M220,162 L220,369" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M120,332 L160,369" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M320,332 L280,369" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="4" y="474" width="136" height="62" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="72.0" y="498.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Exposition</text>
+<text x="72.0" y="517.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">prolongée</text>
+<rect x="300" y="474" width="136" height="62" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="368.0" y="498.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Souvenirs</text>
+<text x="368.0" y="517.9" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">traumatiques</text>
+<rect x="4" y="368" width="90" height="68" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="49.0" y="387.4" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Autres</text>
+<text x="49.0" y="404.9" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">exigences</text>
+<text x="49.0" y="422.4" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la vie</text>
+<path d="M96,402 L123,402" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M100,472 L140,435" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M340,472 L300,435" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="100" y="570" width="240" height="60" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="593.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Résilience à la</text>
+<text x="220.0" y="613.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">fatigue de compassion</text>
+<path d="M220,434 L220,567" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

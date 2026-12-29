@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 356" width="440" height="356" role="img" aria-label="Prévalence du PTSD au cours de l&#x27;année : événement intentionnel ou non intentionnel">
+<title>Prévalence du PTSD au cours de l&#x27;année : événement intentionnel ou non intentionnel</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="356" fill="#FFFFFF"/>
+<path d="M44,292 L44,44" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M44,290 L428,290" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<polyline points="74,80.0 130,166.1 214,199.0 382,192.0" fill="none" stroke="#1E5FA8" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M74,73.0 l7,12 h-14 z" fill="#1E5FA8"/>
+<path d="M130,159.1 l7,12 h-14 z" fill="#1E5FA8"/>
+<path d="M214,192.0 l7,12 h-14 z" fill="#1E5FA8"/>
+<path d="M382,185.0 l7,12 h-14 z" fill="#1E5FA8"/>
+<polyline points="74,207.4 130,169.6 214,157.0 382,126.9" fill="none" stroke="#C4551A" stroke-width="4"/>
+<circle cx="74" cy="207.4" r="5.5" fill="#C4551A"/>
+<circle cx="130" cy="169.6" r="5.5" fill="#C4551A"/>
+<circle cx="214" cy="157.0" r="5.5" fill="#C4551A"/>
+<circle cx="382" cy="126.9" r="5.5" fill="#C4551A"/>
+<path d="M74,286 L74,295" stroke="#1A1C20" stroke-width="2"/>
+<text x="74" y="314" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1</text>
+<path d="M130,286 L130,295" stroke="#1A1C20" stroke-width="2"/>
+<text x="130" y="314" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3</text>
+<path d="M214,286 L214,295" stroke="#1A1C20" stroke-width="2"/>
+<text x="214" y="314" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">6</text>
+<path d="M382,286 L382,295" stroke="#1A1C20" stroke-width="2"/>
+<text x="382" y="314" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">12</text>
+<text x="16" y="26" font-size="16" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Prévalence du PTSD</text>
+<text x="236" y="340" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mois après l&#x27;événement</text>
+<text x="92" y="78" font-size="16" fill="#1E5FA8" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Non intentionnel</text>
+<text x="92" y="98" font-size="14.5" fill="#1E5FA8" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">diminue, puis reste plus bas</text>
+<text x="420" y="84" font-size="16" fill="#A33F0E" text-anchor="end" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intentionnel</text>
+<text x="420" y="103" font-size="14.5" fill="#A33F0E" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">augmente</text>
+</svg>

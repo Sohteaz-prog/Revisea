@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 960" width="560" height="960" role="img" aria-label="Structure de la peur chez une victime de viol : normale, puis post-traumatique (Foa et Rothbaum, 1998)">
+<title>Structure de la peur chez une victime de viol : normale, puis post-traumatique (Foa et Rothbaum, 1998)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="960" fill="#FFFFFF"/>
+<text x="280" y="24" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur normale</text>
+<path d="M120,60 L75,140" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,60 L240,140" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,60 L420,140" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,140 L240,140" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,140 L420,140" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,140 L150,205" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,140 L42,280" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,140 L128,325" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,140 L250,228" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,140 L352,215" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,140 L520,200" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,140 L476,258" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,140 L400,310" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,140 L426,406" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M385,223 L494,406" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M400,310 L442,406" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<rect x="77.80000000000001" y="44" width="84.39999999999999" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="120" y="66" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Apeurée</text>
+<rect x="350.2" y="44" width="139.6" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="420" y="66" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Incontrôlable</text>
+<rect x="51.2" y="124" width="47.599999999999994" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="75" y="146" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Moi</text>
+<ellipse cx="240" cy="140" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="240" y="146" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Viol</text>
+<ellipse cx="420" cy="140" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="420" y="146" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Homme</text>
+<ellipse cx="150" cy="205" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="150" y="211" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Seule</text>
+<path d="M42,246 L76.4,280 L42,314 L7.600000000000001,280 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="42" y="286" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Crie</text>
+<path d="M128,291 L180.8,325 L128,359 L75.2,325 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="128" y="331" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Paralyse</text>
+<ellipse cx="250" cy="228" rx="48.8" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="250" y="234" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Banlieue</text>
+<ellipse cx="352" cy="215" rx="44.199999999999996" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="352" y="221" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attaque</text>
+<ellipse cx="520" cy="200" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="520" y="206" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Grand</text>
+<ellipse cx="476" cy="258" rx="39.599999999999994" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="476" y="264" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chauve</text>
+<ellipse cx="400" cy="310" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="400" y="316" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arme</text>
+<rect x="410.6" y="404" width="102.8" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="462" y="426" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dangereux</text>
+<text x="280" y="484" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur post-traumatique</text>
+<path d="M46,602 L12,602 L12,882 L20,882" stroke="#C4551A" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<path d="M526,662 L508,866" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M120,522 L75,602" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,522 L240,602" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,522 L420,602" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,602 L240,602" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,602 L420,602" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,602 L150,667" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,602 L42,742" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M75,602 L128,787" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,602 L250,690" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,602 L352,677" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,602 L520,662" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,602 L476,720" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M420,602 L400,772" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M240,602 L426,868" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M385,685 L494,868" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M400,772 L442,868" stroke="#1A1C20" stroke-width="2" fill="none"/>
+<path d="M150,667 L411,884" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M250,690 L413,868" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M352,677 L476,720" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M400,772 L476,720" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M476,720 L476,868" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M42,742 L230,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M128,787 L230,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<path d="M60,882 L230,882" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<rect x="77.80000000000001" y="506" width="84.39999999999999" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="120" y="528" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Apeurée</text>
+<rect x="350.2" y="506" width="139.6" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="420" y="528" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Incontrôlable</text>
+<rect x="51.2" y="586" width="47.599999999999994" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="75" y="608" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Moi</text>
+<ellipse cx="240" cy="602" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="240" y="608" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Viol</text>
+<ellipse cx="420" cy="602" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="420" y="608" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Homme</text>
+<ellipse cx="150" cy="667" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="150" y="673" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Seule</text>
+<path d="M42,708 L76.4,742 L42,776 L7.600000000000001,742 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="42" y="748" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Crie</text>
+<path d="M128,753 L180.8,787 L128,821 L75.2,787 z" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="128" y="793" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Paralyse</text>
+<ellipse cx="250" cy="690" rx="48.8" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="250" y="696" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Banlieue</text>
+<ellipse cx="352" cy="677" rx="44.199999999999996" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="352" y="683" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Attaque</text>
+<ellipse cx="520" cy="662" rx="35.0" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="520" y="668" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Grand</text>
+<ellipse cx="476" cy="720" rx="39.599999999999994" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="476" y="726" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chauve</text>
+<ellipse cx="400" cy="772" rx="30.4" ry="19" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<text x="400" y="778" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Arme</text>
+<rect x="410.6" y="866" width="102.8" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<text x="462" y="888" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dangereux</text>
+<rect x="17.800000000000004" y="866" width="84.39999999999999" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="3"/>
+<text x="60" y="888" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Confuse</text>
+<rect x="164.8" y="866" width="130.39999999999998" height="32" fill="#F7BFA2" stroke="#C4551A" stroke-width="3"/>
+<text x="230" y="888" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Incompétente</text>
+<path d="M120,936 L170,936" stroke="#C4551A" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+<text x="180" y="942" font-size="17" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">liens pathologiques, nouveaux</text>
+</svg>

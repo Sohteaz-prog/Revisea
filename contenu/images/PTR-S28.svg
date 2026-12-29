@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 430" width="440" height="430" role="img" aria-label="Sensibilisation et immunisation (schéma ajouté)">
+<title>Sensibilisation et immunisation (schéma ajouté)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="430" fill="#FFFFFF"/>
+<rect x="70" y="8" width="300" height="64" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="34.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Traumatismes répétés</text>
+<text x="220.0" y="54.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">le même point de départ</text>
+<rect x="4" y="128" width="208" height="84" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="155.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sensibilisation</text>
+<text x="108.0" y="175.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la résilience</text>
+<text x="108.0" y="193.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">se dégrade</text>
+<rect x="228" y="128" width="208" height="84" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="155.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Immunisation</text>
+<text x="332.0" y="175.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la résilience</text>
+<text x="332.0" y="193.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">se renforce</text>
+<rect x="4" y="268" width="208" height="150" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="328.3" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Plus fragile</text>
+<text x="108.0" y="348.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« la goutte d&#x27;eau qui</text>
+<text x="108.0" y="366.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">fait déborder le vase »</text>
+<rect x="228" y="268" width="208" height="150" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="309.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Supporte mieux</text>
+<text x="332.0" y="329.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« ce qui ne tue pas</text>
+<text x="332.0" y="348.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rend plus fort »</text>
+<text x="332.0" y="366.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mais souvent excès</text>
+<text x="332.0" y="385.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">d&#x27;alcool et de tabac</text>
+<path d="M150,74 L112,125" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M290,74 L328,125" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M108,214 L108,265" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M332,214 L332,265" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

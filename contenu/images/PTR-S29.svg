@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" width="440" height="440" role="img" aria-label="Quelle stratégie de coping ? (schéma ajouté)">
+<title>Quelle stratégie de coping ? (schéma ajouté)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="440" fill="#FFFFFF"/>
+<rect x="70" y="8" width="300" height="64" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="220.0" y="34.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Agent de stress</text>
+<text x="220.0" y="54.5" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">peut-on modifier la situation ?</text>
+<text x="100" y="108" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">oui</text>
+<text x="340" y="108" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">non</text>
+<rect x="4" y="130" width="208" height="116" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="171.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contrôlable :</text>
+<text x="108.0" y="191.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">coping centré</text>
+<text x="108.0" y="211.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sur le problème</text>
+<rect x="228" y="130" width="208" height="116" rx="10" fill="#FCE8DD" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="171.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Incontrôlable :</text>
+<text x="332.0" y="191.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">coping centré</text>
+<text x="332.0" y="211.8" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sur les émotions</text>
+<rect x="4" y="302" width="208" height="68" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="108.0" y="331.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">canaliser ses ressources</text>
+<text x="108.0" y="349.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pour résoudre le problème</text>
+<rect x="228" y="302" width="208" height="68" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="332.0" y="331.3" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">soulager la tension,</text>
+<text x="332.0" y="349.8" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">diminuer l&#x27;anxiété</text>
+<text x="220" y="408" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Les deux peuvent se combiner :</text>
+<text x="220" y="430" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pas une seule bonne façon de s&#x27;adapter</text>
+<path d="M150,74 L112,127" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M290,74 L328,127" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M108,248 L108,299" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M332,248 L332,299" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

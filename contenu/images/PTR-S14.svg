@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 560" width="440" height="560" role="img" aria-label="Quatre formes de contamination du trauma dans la famille (Figley, 1995)">
+<title>Quatre formes de contamination du trauma dans la famille (Figley, 1995)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="560" fill="#FFFFFF"/>
+<rect x="4" y="6" width="432" height="128" rx="10" fill="none" stroke="#C9CDD5" stroke-width="1.5"/>
+<text x="16" y="30" font-size="16" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Simultané</text>
+<text x="16" y="50" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">tous sont atteints en même temps</text>
+<path d="M60,76 L66,90 L80,88 L69,99 L76,113 L60,105 L44,113 L51,99 L40,88 L54,90 z" fill="#1A1C20"/>
+<circle cx="210" cy="83" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M198,116 Q210,88 222,116 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="268" cy="83" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M256,116 Q268,88 280,116 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="326" cy="83" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M314,116 Q326,88 338,116 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="384" cy="83" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M372,116 Q384,88 396,116 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<path d="M88,94 L186,94" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="4" y="146" width="432" height="128" rx="10" fill="none" stroke="#C9CDD5" stroke-width="1.5"/>
+<text x="16" y="170" font-size="16" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Vicariant</text>
+<text x="16" y="190" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">un seul est atteint ; le récit touche les autres</text>
+<path d="M60,216 L66,230 L80,228 L69,239 L76,253 L60,245 L44,253 L51,239 L40,228 L54,230 z" fill="#1A1C20"/>
+<circle cx="140" cy="223" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M128,256 Q140,228 152,256 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="268" cy="223" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M256,256 Q268,228 280,256 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="326" cy="223" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M314,256 Q326,228 338,256 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="384" cy="223" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M372,256 Q384,228 396,256 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<path d="M86,234 L122,234" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M160,234 L246,234" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)" stroke-dasharray="6 4"/>
+<text x="203" y="226" font-size="13.5" fill="#1A1C20" text-anchor="middle" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">récit</text>
+<rect x="4" y="286" width="432" height="128" rx="10" fill="none" stroke="#C9CDD5" stroke-width="1.5"/>
+<text x="16" y="310" font-size="16" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Intrafamilial</text>
+<text x="16" y="330" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">un ou plusieurs membres en traumatisent d&#x27;autres</text>
+<path d="M140,356 L146,370 L160,368 L149,379 L156,393 L140,385 L124,393 L131,379 L120,368 L134,370 z" fill="#1A1C20"/>
+<circle cx="60" cy="363" r="8" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/><path d="M48,396 Q60,368 72,396 z" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<circle cx="268" cy="363" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M256,396 Q268,368 280,396 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="326" cy="363" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M314,396 Q326,368 338,396 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="384" cy="363" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M372,396 Q384,368 396,396 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<path d="M80,374 L114,374" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M166,374 L246,374" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<rect x="4" y="426" width="432" height="128" rx="10" fill="none" stroke="#C9CDD5" stroke-width="1.5"/>
+<text x="16" y="450" font-size="16" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4. Chiasmal ou secondaire</text>
+<text x="16" y="470" font-size="14" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">un seul est atteint, puis le trauma se propage</text>
+<path d="M60,496 L66,510 L80,508 L69,519 L76,533 L60,525 L44,533 L51,519 L40,508 L54,510 z" fill="#1A1C20"/>
+<circle cx="140" cy="503" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M128,536 Q140,508 152,536 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="230" cy="503" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M218,536 Q230,508 242,536 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="302" cy="503" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M290,536 Q302,508 314,536 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<circle cx="374" cy="503" r="8" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/><path d="M362,536 Q374,508 386,536 z" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<path d="M86,514 L122,514" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M160,514 L210,514" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M250,514 L282,514" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M322,514 L354,514" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 612" width="440" height="612" role="img" aria-label="Temporalité du traumatisme : repères, évolution et diagnostics de la CIM-10, du DSM-IV et du DSM-5">
+<title>Temporalité du traumatisme : repères, évolution et diagnostics de la CIM-10, du DSM-IV et du DSM-5</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="612" fill="#FFFFFF"/>
+<text x="6" y="18" font-size="15.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événement</text>
+<text x="130" y="18" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">72 h</text>
+<text x="222" y="18" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1 mois</text>
+<text x="306" y="18" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3 mois *</text>
+<text x="386" y="18" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">6 mois</text>
+<path d="M14,34 L437,34" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="14" cy="34" r="7" fill="#B3261E"/>
+<path d="M130,27 L130,41" stroke="#1A1C20" stroke-width="2.4"/>
+<path d="M222,27 L222,41" stroke="#1A1C20" stroke-width="2.4"/>
+<path d="M306,27 L306,41" stroke="#1A1C20" stroke-width="2.4"/>
+<path d="M386,27 L386,41" stroke="#1A1C20" stroke-width="2.4"/>
+<rect x="14" y="48" width="116" height="56" fill="#FCE8DD" stroke="#C4551A" stroke-width="1.6"/>
+<rect x="130" y="48" width="92" height="56" fill="#F7BFA2" stroke="#C4551A" stroke-width="1.6"/>
+<rect x="222" y="48" width="212" height="56" fill="#EFA27C" stroke="#C4551A" stroke-width="1.6"/>
+<text x="72.0" y="64" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Immédiat et</text>
+<text x="72.0" y="80" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">post-immédiat</text>
+<text x="72.0" y="97" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">péritraumatique</text>
+<text x="176.0" y="72" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phase aiguë</text>
+<text x="176.0" y="92" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">temporaire</text>
+<text x="328.0" y="72" font-size="15.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phase chronique</text>
+<text x="328.0" y="92" font-size="14.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">état pathologique</text>
+<text x="6" y="126" font-size="16" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Symptômes</text>
+<path d="M130,134 L130,222" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M222,134 L222,222" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M14,218 C34,156 78,150 130,153 C170,156 195,163 222,172" stroke="#1A1C20" stroke-width="4" fill="none"/>
+<path d="M222,172 C262,168 320,156 426,138" stroke="#1E5FA8" stroke-width="4" fill="none"/>
+<path d="M222,172 C250,192 300,216 426,217" stroke="#2B7A3D" stroke-width="4" stroke-dasharray="9 6" fill="none"/>
+<circle cx="222" cy="172" r="6" fill="#1A1C20"/>
+<text x="434" y="126" font-size="15" fill="#1E5FA8" text-anchor="end" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">stagnent ou augmentent : PTSD</text>
+<text x="434" y="180" font-size="15" fill="#2B7A3D" text-anchor="end" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">diminuent :</text>
+<text x="434" y="198" font-size="15" fill="#2B7A3D" text-anchor="end" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">évolution normale</text>
+<path d="M6,222 L434,222" stroke="#1A1C20" stroke-width="1.6"/>
+<text x="6" y="243" font-size="16.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">CIM-10</text>
+<path d="M130,246 L130,268" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M222,246 L222,268" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<rect x="14" y="250" width="116" height="14" rx="4" fill="#C4551A"/>
+<path d="M222,250 H420 L435,257 L420,264 H222 z" fill="#1E5FA8"/>
+<path d="M170,250 H222 V264 H170 z" fill="#C9D6EA" stroke="#1E5FA8" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="6" y="283" font-size="15" fill="#A33F0E" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réaction aiguë à un</text>
+<text x="6" y="301" font-size="15" fill="#A33F0E" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">facteur de stress</text>
+<text x="6" y="319" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">disparaît en quelques</text>
+<text x="6" y="337" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">heures ou jours</text>
+<text x="222" y="283" font-size="15" fill="#1E5FA8" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ESPT</text>
+<text x="222" y="301" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">quelques semaines à</text>
+<text x="222" y="319" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">quelques mois après ; parfois</text>
+<text x="222" y="337" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">modification durable de la</text>
+<text x="222" y="355" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">personnalité (sans date)</text>
+<path d="M6,368 L434,368" stroke="#8A8D94" stroke-width="1"/>
+<text x="6" y="387" font-size="16.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">DSM-IV</text>
+<path d="M130,390 L130,412" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M222,390 L222,412" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<rect x="92" y="394" width="124" height="14" rx="4" fill="#C4551A"/>
+<path d="M222,394 H420 L435,401 L420,408 H222 z" fill="#1E5FA8"/>
+<text x="6" y="427" font-size="15" fill="#A33F0E" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">État de stress aigu</text>
+<text x="6" y="445" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de 2 jours à 4 semaines</text>
+<text x="222" y="427" font-size="15" fill="#1E5FA8" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">PTSD, plus d&#x27;1 mois</text>
+<text x="222" y="445" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">aigu : moins de 3 mois *</text>
+<text x="222" y="463" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">chronique : plus de 3 mois *</text>
+<text x="222" y="481" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">différé : débute à 6 mois</text>
+<path d="M6,492 L434,492" stroke="#8A8D94" stroke-width="1"/>
+<text x="6" y="511" font-size="16.5" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">DSM-5</text>
+<path d="M130,514 L130,536" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M222,514 L222,536" stroke="#8A8D94" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<rect x="130" y="518" width="92" height="14" rx="4" fill="#C4551A"/>
+<path d="M222,518 H420 L435,525 L420,532 H222 z" fill="#1E5FA8"/>
+<text x="6" y="551" font-size="15" fill="#A33F0E" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">État de stress aigu</text>
+<text x="6" y="569" font-size="15" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de 3 jours à 1 mois</text>
+<text x="222" y="551" font-size="15" fill="#1E5FA8" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">PTSD, plus d&#x27;1 mois</text>
+<text x="6" y="590" font-size="14.5" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">* 3 mois : durée des symptômes, et non délai</text>
+<text x="6" y="607" font-size="14.5" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">après l&#x27;événement. Échelle non proportionnelle.</text>
+</svg>

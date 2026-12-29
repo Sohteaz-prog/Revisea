@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 770" width="560" height="770" role="img" aria-label="Modèle d&#x27;Horowitz (1986) : réactions normales et pathologiques">
+<title>Modèle d&#x27;Horowitz (1986) : réactions normales et pathologiques</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="770" fill="#FFFFFF"/>
+<text x="125" y="24" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réactions normales</text>
+<text x="425" y="24" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réactions pathologiques</text>
+<rect x="10" y="40" width="230" height="50" rx="10" fill="#FFFFFF" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="71" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événement</text>
+<rect x="10" y="150" width="230" height="84" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="178" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Protestation</text>
+<text x="125" y="203" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur, tristesse, rage</text>
+<rect x="10" y="270" width="230" height="84" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="298" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement (déni)</text>
+<text x="125" y="323" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Refus de faire face à la</text>
+<text x="125" y="344" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mémoire de l&#x27;événement</text>
+<rect x="10" y="390" width="230" height="84" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="418" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intrusion</text>
+<text x="125" y="443" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pensées intrusives</text>
+<rect x="10" y="510" width="230" height="84" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="538" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intégration</text>
+<text x="125" y="563" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Faire face à la réalité</text>
+<text x="125" y="584" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de ce qui est arrivé</text>
+<rect x="10" y="640" width="230" height="84" rx="10" fill="#F7BFA2" stroke="#C4551A" stroke-width="2"/>
+<text x="125" y="668" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Résolution</text>
+<text x="125" y="693" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Poursuivre sa vie</text>
+<path d="M125,92 L125,147" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M125,236 L125,267" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M125,356 L125,387" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M125,476 L125,507" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M125,596 L125,637" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="80" width="250" height="88" rx="10" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="425" y="108" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Submersion</text>
+<text x="425" y="133" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anéanti par la réaction</text>
+<text x="425" y="154" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">émotive immédiate</text>
+<path d="M136,96 L296,124" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="200" width="250" height="88" rx="10" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="425" y="228" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Panique ou épuisement</text>
+<text x="425" y="253" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Les émotions</text>
+<text x="425" y="274" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">s&#x27;intensifient</text>
+<path d="M136,240 L296,244" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="320" width="250" height="88" rx="10" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="425" y="348" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement extrême</text>
+<text x="425" y="373" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Drogue ou alcool contre</text>
+<text x="425" y="394" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la douleur</text>
+<path d="M136,360 L296,364" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="440" width="250" height="88" rx="10" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="425" y="468" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">États d&#x27;immersion</text>
+<text x="425" y="493" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Images et pensées</text>
+<text x="425" y="514" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">persistantes</text>
+<path d="M136,480 L296,484" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="560" width="250" height="88" rx="10" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="425" y="588" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réponses psychosomatiques</text>
+<text x="425" y="613" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Plaintes physiques</text>
+<text x="425" y="634" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sans résolution</text>
+<path d="M136,606 L296,604" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="300" y="672" width="250" height="88" rx="10" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="425" y="700" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Troubles caractériels</text>
+<text x="425" y="725" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">À long terme : aimer ou</text>
+<text x="425" y="746" font-size="16.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">travailler est perturbé</text>
+<path d="M136,616 L262,624 L262,716 L296,716" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="20" y="374" font-size="16" fill="#1A1C20" text-anchor="start" font-style="italic" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">oscillation</text>
+</svg>
