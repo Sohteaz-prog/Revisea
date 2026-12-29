@@ -7,7 +7,7 @@
   "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 12,
-    "question": 16,
+    "question": 17,
     "reference": 1
   },
   "cours": [
@@ -37,41 +37,43 @@
     },
     {
       "titre": "3. Déplacer son attention",
-      "texte": "Mettre ces objectifs en priorité demande un **déplacement de l'attention**, en trois étapes :\n\n1. **Désengager** l'attention des objectifs traditionnels, comme réduire les symptômes.¹\n2. **Déplacer** l'attention vers les nouveaux objectifs, comme ajouter du positif.¹\n3. **Garder** l'attention sur ces objectifs, **mais** avec une position « **critique-constructive** » : on cherche à les améliorer, à les rendre encore plus sophistiqués.\n\nCela suppose des **changements radicaux** de notre **attitude**, mais aussi de nos **pratiques**.",
+      "texte": "Mettre ces objectifs en priorité demande un **déplacement de l'attention**, avec un effort explicite², en trois étapes :\n\n1. **Désengager** l'attention des objectifs traditionnels. Ils sont très médicaux : réduire ou régler les symptômes, les difficultés.¹\n2. **Déplacer** l'attention vers les nouveaux objectifs. L'idée est d'**ajouter** du positif, au lieu d'enlever des symptômes.¹\n3. **Garder** l'attention sur ces objectifs, **mais** avec une position « **critique-constructive** » : on cherche à les améliorer, à les rendre encore plus sophistiqués.\n\nCela suppose des **changements radicaux** de notre **attitude**, mais aussi de nos **pratiques**.\n\nLes deux perspectives sont **complémentaires**¹ : on change de priorité, on ne supprime pas les objectifs médicaux.",
       "notions": [
         "INT-C02-N04"
       ],
       "sources": [
         "INT, Approche centrée sur la personne, dias 7-9",
-        "¹ Notes de cours, module 2, p. 1"
+        "¹ Notes de cours, module 2, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 262"
       ]
     },
     {
       "titre": "4. Dialogue et décision partagée",
-      "texte": "#### Un dialogue clair, ouvert et partagé\n\nEntre la personne et le psychologue, il faut :\n\n- respecter l'**autonomie** et la **dignité** des individus ;\n- prendre des décisions **transparentes et partagées**.\n\n#### La priorité\n\nPrendre en compte les **caractéristiques**, les **objectifs** et les **valeurs** de la personne. Cela demande de parler autrement, de poser des questions autrement et de partager la prise de décision.\n\n#### Concrètement\n\n1. **Rappeler le choix** à mener.\n2. **Rappeler l'importance** des valeurs et des objectifs.\n3. **Rappeler les options**.\n4. **Offrir** du temps et de l'information.\n5. **Donner accès** au dossier et à des ressources complémentaires.\n6. **Donner du temps** pour discuter avec d'autres.\n7. **Accepter le désaccord** : le psychologue ne choisit pas à la place de la personne.²",
+      "texte": "#### Un dialogue clair, ouvert et partagé\n\nEntre la personne et le psychologue, il faut :\n\n- respecter l'**autonomie** et la **dignité** des individus ;\n- prendre des décisions **transparentes et partagées**.\n\n#### La priorité\n\nPrendre en compte les **caractéristiques**, les **objectifs** et les **valeurs** de la personne. Cela demande de parler autrement, de poser des questions autrement et de partager la prise de décision.\n\n#### Concrètement\n\n1. **Rappeler le choix** à mener.\n2. **Rappeler l'importance** des valeurs et des objectifs.\n3. **Rappeler les options**.\n4. **Offrir** du temps et de l'information, par exemple le temps de réfléchir à la façon de travailler.¹\n5. **Donner accès** au dossier, par exemple aux résultats¹, et à des ressources complémentaires, comme la famille.¹\n6. **Donner du temps** pour discuter avec d'autres.\n7. **Accepter le désaccord** : le psychologue ne choisit pas à la place de la personne.²",
       "notions": [
         "INT-C02-N05"
       ],
       "sources": [
         "INT, Approche centrée sur la personne, dias 10-11",
-        "Notes de cours, module 2, p. 1",
+        "¹ Notes de cours, module 2, p. 1",
         "² Synthèse d'Amel, 2025-2026, p. 262"
       ]
     },
     {
       "titre": "5. Deux expertises",
-      "texte": "| La personne | Le psychologue |\n|---|---|\n| Experte **d'elle-même**, de sa vie, de son **vécu** | Expert « **uniquement** » de son **métier** : le traitement, les outils¹, etc. |\n| Elle est au centre | Il est à son service : « faire le meilleur boulot possible » |\n\nLe domaine du psychologue est **très restreint et limité** : les aspects psychologiques de la personne.\n\nC'est pareil pour les **autres professionnels** : médecins, infirmiers, pharmaciens, psychiatres…",
+      "texte": "#### Une vision de la personne\n\nL'approche a une vision **positive**, **non-normative** et **large** (holistique) de la vie et de la personne. On voit la personne dans son ensemble.²\n\nLes outils manquent pour évaluer cela : il faut être **créatif**.¹ Il existe par exemple peu d'échelles pour cerner les **valeurs** de la personne, alors qu'il en existe énormément pour les symptômes. D'autres sont en développement.²\n\n#### Qui est expert de quoi ?\n\n| La personne | Le psychologue |\n|---|---|\n| Experte **d'elle-même**, de sa vie, de son **vécu** | Expert « **uniquement** » de son **métier** : le traitement, les outils¹, etc. |\n| Elle est au centre | Il est à son service : « faire le meilleur boulot possible » |\n\nLe domaine du psychologue est **très restreint et limité** : les aspects psychologiques de la personne.\n\nC'est pareil pour les **autres professionnels** : médecins, infirmiers, pharmaciens, psychiatres…",
       "notions": [
         "INT-C02-N06"
       ],
       "sources": [
         "INT, Approche centrée sur la personne, dias 1, 13-14",
-        "¹ Notes de cours, module 2, p. 2"
+        "¹ Notes de cours, module 2, p. 2",
+        "² Synthèse d'Amel, 2025-2026, p. 261-262"
       ]
     },
     {
       "titre": "6. Rétablissement : deux définitions",
-      "texte": "#### Définition orientée service (*service-based*)\n\n1. **Rémission des symptômes** : score de 44 sur les items de symptômes positifs et négatifs de l'échelle BPRS.\n2. **Implication dans le travail ou l'école**, à temps plein ou partiel.\n3. **Vie indépendante**, sans supervision de la famille ou d'aidants suppléants.\n4. **Ne pas être entièrement dépendant** du soutien financier de l'assurance invalidité.\n5. **Avoir des amis** avec qui des activités sont partagées régulièrement.\n\n> **Écart avec la source probable (Schrank et Slade, 2007)** : l'article donne les mêmes critères, avec un score de **4 ou moins** (« ≤ 4 »), pas 44. Dans son PDF, le signe « ≤ » se copie comme un « 4 » : c'est sans doute l'origine du « 44 ». Aucune question ne porte sur ce chiffre.\n\n#### Définition orientée utilisateur (*user-based*)\n\n- Établissement d'une **vie épanouissante et significative**.\n- **Sens positif de l'identité**, fondé sur l'**espoir** et l'**autodétermination**.\n\n#### Ce qui les distingue\n\nLa première liste des **critères à remplir**, en commençant par les symptômes. La seconde part du **sens** que la personne donne à sa vie, sans parler des symptômes. Le cours donne les deux définitions sans les commenter.\n\nL'approche centrée sur la personne place la rémission symptomatique au second plan. Son « rétablissement » est donc plus proche de la définition orientée utilisateur (lien fait entre deux parties du cours).\n\n> **Complément (Schrank et Slade, 2007)** : la définition orientée utilisateur peut inclure la rémission des symptômes ou le retour à un fonctionnement normal, mais ne les exige pas.",
+      "texte": "#### Définition orientée service (*service-based*)\n\n1. **Rémission des symptômes** : score de 44 sur les items de symptômes positifs et négatifs de l'échelle BPRS.\n2. **Implication dans le travail ou l'école**, à temps plein ou partiel.\n3. **Vie indépendante**, sans supervision de la famille ou d'aidants suppléants.\n4. **Ne pas être entièrement dépendant** du soutien financier de l'assurance invalidité.\n5. **Avoir des amis** avec qui des activités sont partagées régulièrement.\n\n> **L'échelle BPRS** (*Brief Psychiatric Rating Scale*, Overall et Gorham, 1962 ; complément) : un clinicien y note la gravité des symptômes psychiatriques. Chaque symptôme reçoit une note de 1 (absent) à 7 (extrêmement sévère).\n\n> **Écart avec la source probable (Schrank et Slade, 2007)** : l'article donne les mêmes critères, avec un score de **4 ou moins** (« ≤ 4 »), pas 44. Dans son PDF, le signe « ≤ » se copie comme un « 4 » : c'est sans doute l'origine du « 44 ». Une note de 4 correspond à un symptôme modéré. Aucune question ne porte sur ce chiffre.\n\n#### Définition orientée utilisateur (*user-based*)\n\n- Établissement d'une **vie épanouissante et significative**.\n- **Sens positif de l'identité**, fondé sur l'**espoir** et l'**autodétermination**.\n\n#### Ce qui les distingue\n\nLa première liste des **critères à remplir**, en commençant par les symptômes. La seconde part du **sens** que la personne donne à sa vie, sans parler des symptômes. Le cours donne les deux définitions sans les commenter.\n\nL'approche centrée sur la personne place la rémission symptomatique au second plan. Son « rétablissement » est donc plus proche de la définition orientée utilisateur (lien fait entre deux parties du cours).\n\n> **Complément (Schrank et Slade, 2007)** : la définition orientée utilisateur peut inclure la rémission des symptômes ou le retour à un fonctionnement normal, mais ne les exige pas.",
       "notions": [
         "INT-C02-N07",
         "INT-C02-N08"
@@ -86,7 +88,7 @@
     },
     {
       "titre": "7. Utiliser toutes les ressources du « système »",
-      "texte": "Il faut impliquer et utiliser **toutes** les ressources du « système » :\n\n- la **personne** ;\n- la **société** ;\n- les **institutions** ;\n- les **proches** ;\n- les **pairs** ;\n- les **autres intervenants** ;\n- l'**enseignement** ;\n- la **recherche**, etc.\n\nCela demande de revoir le **cadre d'intervention** quand c'est possible, et d'impliquer plus de choses que ce qui se passe au cabinet.¹\n\nLe cours détaille ensuite trois de ces ressources : la pair-aidance, la consultance et les aidants-partenaires.",
+      "texte": "Il faut impliquer et utiliser **toutes** les ressources du « système » :\n\n- la personne ;\n- la société ;\n- les institutions ;\n- les proches ;\n- les pairs ;\n- les autres intervenants ;\n- l'enseignement ;\n- la recherche, etc.\n\nIl faut aussi **réduire le stigma**, c'est-à-dire la stigmatisation.¹\n\nCela demande de revoir le **cadre d'intervention** quand c'est possible : à l'extérieur, à domicile, à l'école, etc.¹ On implique plus de choses que ce qui se passe au cabinet.¹\n\nLe cours détaille ensuite trois de ces ressources : la pair-aidance, la consultance et les aidants-partenaires.",
       "notions": [
         "INT-C02-N09"
       ],
@@ -97,7 +99,7 @@
     },
     {
       "titre": "8. Pair-aidance",
-      "texte": "Le patient devient une **ressource pour d'autres patients**.\n\n- Il utilise et partage **ses propres expériences psychiatriques** avec des personnes qui vivent des **situations similaires**.\n- Il est **membre du personnel** : c'est un métier à part entière.²\n- Son vécu lui donne plus de **crédibilité**.¹\n\n#### Autres termes\n\nOn emploie aussi : « pair-praticien », « patient-intervenant », « patient-ressource », « patient coach ».",
+      "texte": "Le patient devient une **ressource pour d'autres patients**.\n\n- Il utilise et partage **ses propres expériences psychiatriques** avec des personnes qui vivent des **situations similaires**.\n- Il est **membre du personnel** : c'est un métier à part entière², **rémunéré**.¹\n- Son vécu le rend plus **crédible** : le patient l'écoute plus.¹\n\n#### Autres termes\n\nOn emploie aussi : « pair-praticien », « patient-intervenant », « patient-ressource », « patient coach ».",
       "notions": [
         "INT-C02-N10"
       ],
@@ -203,8 +205,8 @@
     {
       "id": "INT-C02-N04",
       "titre": "Déplacement de l'attention",
-      "definition": "① Désengager l'attention des objectifs traditionnels\n② La déplacer vers les nouveaux objectifs\n③ La garder sur ces objectifs, avec une position « critique-constructive » pour les améliorer",
-      "idee_cle": "Un changement radical d'attitude et de pratiques.",
+      "definition": "① Désengager l'attention des objectifs traditionnels, très médicaux (réduire les symptômes)\n② La déplacer vers les nouveaux objectifs (ajouter du positif)\n③ La garder sur ces objectifs, avec une position « critique-constructive » pour les améliorer\nCela demande des changements radicaux d'attitude et de pratiques.",
+      "idee_cle": "Ajouter du positif, au lieu d'enlever des symptômes.",
       "sources": [
         "INT, Approche centrée sur la personne, dias 7-9",
         "Notes de cours, module 2, p. 1"
@@ -212,7 +214,8 @@
       "liens": [
         "INT-C02-N03",
         "INT-C02-N05"
-      ]
+      ],
+      "pieges": "Les deux perspectives sont complémentaires : on change de priorité."
     },
     {
       "id": "INT-C02-N05",
@@ -281,6 +284,7 @@
       "titre": "Ressources du « système »",
       "definition": "Toutes les ressources à impliquer et à utiliser :\n① La personne\n② La société\n③ Les institutions\n④ Les proches\n⑤ Les pairs\n⑥ Les autres intervenants\n⑦ L'enseignement\n⑧ La recherche, etc.",
       "idee_cle": "Impliquer plus que ce qui se passe au cabinet.",
+      "exemple": "Revoir le cadre d'intervention : à l'extérieur, à domicile, à l'école.",
       "sources": [
         "INT, Approche centrée sur la personne, dia 18",
         "Notes de cours, module 2, p. 2"
@@ -295,7 +299,7 @@
     {
       "id": "INT-C02-N10",
       "titre": "Pair-aidance",
-      "definition": "Le patient devient une ressource pour d'autres patients : il partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires.\nIl est membre du personnel.\nAutres termes :\n① Pair-praticien\n② Patient-intervenant\n③ Patient-ressource\n④ Patient coach",
+      "definition": "Le patient devient une ressource pour d'autres patients : il partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires.\nIl est membre du personnel, et rémunéré. Son vécu le rend plus crédible.\nAutres termes :\n① Pair-praticien\n② Patient-intervenant\n③ Patient-ressource\n④ Patient coach",
       "idee_cle": "Un patient aide d'autres patients.",
       "sources": [
         "INT, Approche centrée sur la personne, dia 19",
@@ -402,7 +406,7 @@
       "id": "INT-C02-Q005",
       "notion": "INT-C02-N03",
       "type": "flash",
-      "enonce": "Approche centrée sur la personne : quels sont les objectifs prioritaires, et lesquels sont secondaires ?",
+      "enonce": "Quels objectifs l'approche centrée sur la personne met-elle en priorité ? Lesquels passent au second plan ?",
       "reponse": "Prioritaires :\n① Rétablissement\n② Réengagement dans une vie active\n③ Optimisation des conditions de vie quotidienne et de vie sociale\n④ Devenir de la personne\nSecondaires :\n① Guérison\n② Rémission symptomatique\n③ Amélioration d'autres paramètres « médicaux »",
       "explication": "Les objectifs secondaires sont les objectifs « médicaux ». Ils ne sont pas rejetés.",
       "difficulte": 2,
@@ -578,18 +582,15 @@
       "id": "INT-C02-Q015",
       "notion": "INT-C02-N09",
       "type": "qcm",
-      "enonce": "Lequel de ces éléments fait partie des ressources du « système » à impliquer ?",
+      "enonce": "Quelles ressources du « système » faut-il impliquer, selon l'approche centrée sur la personne ?",
       "choix": [
-        "Les pairs",
-        "La société",
-        "L'enseignement",
-        "La recherche",
-        "Toutes ces réponses sont correctes",
-        "Aucune de ces réponses n'est correcte"
+        "La personne et ses proches, car le travail se fait au cabinet",
+        "Les professionnels et les institutions, car ils sont les experts",
+        "Toutes, y compris la société, l'enseignement et la recherche",
+        "Toutes, sauf l'enseignement et la recherche, trop loin des soins"
       ],
-      "bonne": 4,
-      "fin_fixe": 2,
-      "explication": "Le cours cite les quatre, avec la personne, les institutions, les proches et les autres intervenants.",
+      "bonne": 2,
+      "explication": "Le cours cite la personne, la société, les institutions, les proches, les pairs, les autres intervenants, l'enseignement et la recherche.\nL'idée est d'impliquer plus que ce qui se passe au cabinet.",
       "difficulte": 1,
       "source": "INT, Approche centrée sur la personne, dia 18",
       "origine": "generee"
@@ -603,6 +604,17 @@
       "explication": "On ne suit pas une recette toute faite selon le diagnostic.",
       "difficulte": 1,
       "source": "INT, Approche centrée sur la personne, dia 3",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C02-Q017",
+      "notion": "INT-C02-N05",
+      "type": "flash",
+      "enonce": "Décision partagée : que fait concrètement le psychologue avec la personne ? Sept éléments.",
+      "reponse": "① Rappeler le choix à mener\n② Rappeler l'importance des valeurs et des objectifs\n③ Rappeler les options\n④ Offrir du temps et de l'information\n⑤ Donner accès au dossier et à des ressources complémentaires\n⑥ Donner du temps pour discuter avec d'autres\n⑦ Accepter le désaccord",
+      "explication": "Le but est de prendre en compte les caractéristiques, les objectifs et les valeurs de la personne.\nAide : trois choses à rappeler (①, ②, ③), trois choses à donner (④, ⑤, ⑥), une chose à accepter (⑦).",
+      "difficulte": 3,
+      "source": "INT, Approche centrée sur la personne, dia 11",
       "origine": "generee"
     }
   ]
