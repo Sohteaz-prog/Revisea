@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-label="Réseau psychopathologique et champ externe">
+<title>Réseau psychopathologique et champ externe</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="560" fill="#FFFFFF"/>
+<rect x="4" y="4" width="552" height="552" rx="60" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="100" y="112" width="360" height="360" rx="36" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="440" y="50" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Champ externe</text>
+<text x="168" y="140" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réseau</text>
+<text x="168" y="159" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psycho-</text>
+<text x="168" y="178" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pathologique</text>
+<path d="M189.6,271.5 L254.7,217.1" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M370.4,271.5 L305.3,217.1" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M280.0,228.0 L280.0,259.0" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M197.0,292.0 L247.0,292.0" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M363.0,292.0 L313.0,292.0" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M280.0,324.0 L280.0,359.0" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M189.1,313.0 L255.1,370.3" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M370.9,313.0 L304.9,370.3" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)"/>
+<path d="M280.0,90.0 L280.0,163.0" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M476.0,292.0 L428.0,292.0" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M96.2,470.3 L153.1,322.8" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M113.6,485.4 L251.2,408.2" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<circle cx="280" cy="292" r="30" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="298" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S1</text>
+<circle cx="280" cy="196" r="30" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="202" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S2</text>
+<circle cx="165" cy="292" r="30" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="165" y="298" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S3</text>
+<circle cx="395" cy="292" r="30" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="395" y="298" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S5</text>
+<circle cx="280" cy="392" r="30" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="398" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S4</text>
+<circle cx="280" cy="56" r="32" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="280" y="62" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E2</text>
+<circle cx="510" cy="292" r="32" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="510" y="298" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E3</text>
+<circle cx="84" cy="502" r="32" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="84" y="508" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E1</text>
+<text x="330" y="528" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E1 agit sur deux symptômes</text>
+</svg>

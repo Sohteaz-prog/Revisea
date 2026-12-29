@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" width="560" height="430" role="img" aria-label="Symptômes pont entre la dépression et l&#x27;anxiété généralisée">
+<title>Symptômes pont entre la dépression et l&#x27;anxiété généralisée</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="430" fill="#FFFFFF"/>
+<rect x="4" y="60" width="552" height="330" rx="44" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="120" y="26" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dépression</text>
+<text x="120" y="48" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">réseau A</text>
+<text x="450" y="26" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété généralisée</text>
+<text x="450" y="48" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">réseau B</text>
+<rect x="227" y="72" width="106" height="306" rx="10" fill="#FFFFFF" fill-opacity="0.6" stroke="#7A4CCF" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="280" y="98" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Symptômes</text>
+<text x="280" y="117" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pont</text>
+<path d="M163.8,153.2 L177.8,180.9" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M112.0,205.0 L163.0,205.0" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M100.5,226.6 L124.9,262.6" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M176.2,227.0 L154.3,262.1" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M214.2,195.6 L254.8,179.8" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M210.0,221.6 L259.3,262.7" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M303.9,159.8 L353.2,138.6" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M294.1,258.1 L363.4,150.7" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M306.0,280.0 L355.0,280.0" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M397.2,145.6 L442.1,186.8" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M378.7,154.0 L381.3,253.0" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M443.0,222.8 L401.7,261.5" stroke="#1A1C20" stroke-width="2.4" fill="none"/>
+<path d="M66.9,122.1 L125.1,127.5" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M54.2,140.6 L74.0,180.8" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M140.0,335.0 L140.0,312.0" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M443.3,335.2 L458.2,231.7" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M426.3,339.5 L398.1,301.7" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M509.9,156.4 L480.9,185.8" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="152" cy="130" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="152" y="136" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S4</text>
+<circle cx="86" cy="205" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="86" y="211" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S2</text>
+<circle cx="190" cy="205" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="190" y="211" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S3</text>
+<circle cx="140" cy="285" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="140" y="291" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S1</text>
+<circle cx="280" cy="170" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="176" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S5</text>
+<circle cx="280" cy="280" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="286" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S6</text>
+<circle cx="378" cy="128" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="378" y="134" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S7</text>
+<circle cx="462" cy="205" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="462" y="211" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S8</text>
+<circle cx="382" cy="280" r="24" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="382" y="286" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S9</text>
+<circle cx="44" cy="120" r="21" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="44" y="125" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E2</text>
+<circle cx="140" cy="358" r="21" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="140" y="363" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E1</text>
+<circle cx="440" cy="358" r="21" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="440" y="363" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E3</text>
+<circle cx="526" cy="140" r="21" fill="#3A2468" stroke="#3A2468" stroke-width="2"/><text x="526" y="145" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E4</text>
+<text x="280" y="216" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Insomnie</text>
+<text x="280" y="326" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fatigue</text>
+<text x="280" y="416" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E1 à E4 : facteurs du champ externe</text>
+</svg>

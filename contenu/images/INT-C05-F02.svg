@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 590" width="560" height="590" role="img" aria-label="Un réseau de sept symptômes : épaisseur et couleur des liens">
+<title>Un réseau de sept symptômes : épaisseur et couleur des liens</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="590" fill="#FFFFFF"/>
+<path d="M299.0,61.3 L445.0,66.7" stroke="#2E8B3D" stroke-width="1.6" fill="none"/>
+<path d="M92.1,203.8 L447.0,79.6" stroke="#C62828" stroke-width="1.6" fill="none"/>
+<path d="M237.9,80.5 L87.9,193.9" stroke="#2E8B3D" stroke-width="4" fill="none"/>
+<path d="M258.5,93.4 L231.7,230.6" stroke="#C62828" stroke-width="5" fill="none"/>
+<path d="M292.1,80.5 L442.1,193.9" stroke="#2E8B3D" stroke-width="4.5" fill="none"/>
+<path d="M276.0,92.2 L388.7,421.9" stroke="#2E8B3D" stroke-width="1.6" fill="none"/>
+<path d="M473.1,101.3 L407.1,420.7" stroke="#2E8B3D" stroke-width="1.6" fill="none"/>
+<path d="M477.7,101.9 L472.4,180.1" stroke="#2E8B3D" stroke-width="4" fill="none"/>
+<path d="M92.5,224.9 L191.5,254.8" stroke="#2E8B3D" stroke-width="4.5" fill="none"/>
+<path d="M75.5,245.2 L134.0,358.9" stroke="#2E8B3D" stroke-width="4" fill="none"/>
+<path d="M258.3,258.2 L435.7,222.0" stroke="#C62828" stroke-width="8" fill="none"/>
+<path d="M207.5,294.2 L168.0,360.0" stroke="#2E8B3D" stroke-width="10" fill="none"/>
+<path d="M248.0,290.0 L376.3,429.3" stroke="#C62828" stroke-width="8" fill="none"/>
+<path d="M460.5,247.6 L409.8,421.4" stroke="#2E8B3D" stroke-width="2.4" fill="none"/>
+<path d="M182.9,398.6 L366.1,446.2" stroke="#2E8B3D" stroke-width="1.6" fill="none"/>
+<circle cx="265" cy="60" r="32" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="265" y="66" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S1</text>
+<circle cx="480" cy="68" r="32" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="480" y="74" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S7</text>
+<circle cx="60" cy="215" r="32" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="60" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S3</text>
+<circle cx="225" cy="265" r="32" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="225" y="271" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S2</text>
+<circle cx="470" cy="215" r="32" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="470" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S6</text>
+<circle cx="150" cy="390" r="32" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="150" y="396" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S4</text>
+<circle cx="400" cy="455" r="32" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/><text x="400" y="461" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S5</text>
+<path d="M30,520 L90,520" stroke="#2E8B3D" stroke-width="5"/>
+<text x="100" y="526" font-size="17" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">corrélation positive</text>
+<path d="M290,520 L350,520" stroke="#C62828" stroke-width="5"/>
+<text x="360" y="526" font-size="17" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">corrélation négative</text>
+<path d="M30,562 L90,562" stroke="#1A1C20" stroke-width="10"/>
+<text x="100" y="568" font-size="17" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">lien plus épais : relation plus intense</text>
+</svg>
