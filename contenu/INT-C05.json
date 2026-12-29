@@ -602,7 +602,7 @@
       "type": "flash",
       "enonce": "Quel est le postulat fondamental de l'approche par réseau ?",
       "reponse": "Les troubles mentaux émergent d'une interaction dynamique entre les symptômes, qui sont la cause les uns des autres.",
-      "explication": "Les symptômes sont la cause les uns des autres. L'objectif principal est de mettre en évidence ces relations causales.",
+      "explication": "L'objectif principal est de mettre en évidence ces relations causales.\nDans l'approche médicale, au contraire, c'est le trouble qui cause les symptômes.",
       "difficulte": 1,
       "source": "INT, Approche par réseau, dia 6",
       "origine": "generee"
@@ -663,7 +663,7 @@
       "enonce": "Comment l'approche par réseau comprend-elle la présence de comorbidités ?",
       "choix": [
         "Comme une exception, liée à une erreur de diagnostic",
-        "Comme une règle : les symptômes débordent du diagnostic",
+        "Comme une règle : les interactions dépassent le diagnostic",
         "Comme l'effet d'une cause commune aux deux troubles",
         "Comme la preuve que les deux troubles n'en font qu'un"
       ],
