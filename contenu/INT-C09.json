@@ -1,0 +1,319 @@
+{
+  "format": 1,
+  "approche": "INT",
+  "chapitre": "INT-C09",
+  "ordre": 9,
+  "titre": "RDoC",
+  "mise_a_jour": "2026-12-29",
+  "dernier_id": {
+    "notion": 6,
+    "question": 9,
+    "reference": 1
+  },
+  "cours": [
+    {
+      "titre": "1. Un cadre de recherche, né des limites du DSM",
+      "texte": "**RDoC** veut dire *Research Domain Criteria* : les **critères de domaine de recherche**.\n\n#### Définition\n\nC'est un **cadre de recherche** élaboré aux États-Unis, par l'Institut national de la santé mentale, pour étudier les troubles mentaux.\n\nIl se concentre sur des **dimensions psychologiques et biologiques transdiagnostiques**, plutôt que sur des catégories diagnostiques traditionnelles.\n\n#### Ses buts\n\n1. Mieux comprendre les **mécanismes sous-jacents** des comportements et des expériences psychopathologiques.\n2. Encourager une approche plus **intégrative** et plus **scientifique** de la recherche en santé mentale.\n\n#### Son origine\n\n- Il est apparu à la lumière des **limites des approches catégorielles**, notamment le DSM et la CIM (Classification internationale des maladies).\n- En **2009**, l'Institut national de la santé mentale le présente comme un **cadre conceptuel de recherche alternatif** pour les maladies mentales.\n\n#### Attention\n\nLe RDoC sert à **la recherche**. Le cours ne le présente pas comme un manuel pour poser un diagnostic.",
+      "notions": [
+        "INT-C09-N01",
+        "INT-C09-N02"
+      ],
+      "sources": [
+        "INT, RDoC, dias 1-2",
+        "Notes de cours, module 10, p. 1"
+      ]
+    },
+    {
+      "titre": "2. Comment le RDoC étudie la santé mentale : quatre caractéristiques",
+      "texte": "1. Il inclut des **entités scientifiquement validées** : des mécanismes, des processus.\n2. Il étudie la santé mentale **dimensionnellement** : il y a une **continuité** entre normalité et psychopathologie.\n3. Il est **intégratif** : il réunit le **biologique** et le **psychologique**.\n4. Il est **transdiagnostique** : il dépasse les catégories diagnostiques.¹\n\nIl réunit donc plusieurs idées déjà vues : l'approche dimensionnelle, l'approche intégrative et l'approche transdiagnostique (lien fait entre plusieurs parties du cours).",
+      "notions": [
+        "INT-C09-N03"
+      ],
+      "sources": [
+        "INT, RDoC, dia 3",
+        "¹ Notes de cours, module 10, p. 1"
+      ]
+    },
+    {
+      "titre": "3. La matrice : six domaines et des unités d'analyse",
+      "texte": "Le RDoC se présente comme une **matrice en deux dimensions**.\n\n- Les **lignes** sont les **domaines de fonctionnement** : *ce que* l'on étudie.\n- Les **colonnes** sont les **unités d'analyse** : *comment*, ou à quel niveau, on le mesure.\n\n![Matrice du RDoC. Redessiné d'après Michelini et al. (2021), libellés traduits ; en foncé, les quatre unités d'analyse détaillées dans le cours.](images/INT-C09-F01.svg)\n\n#### Les six domaines de fonctionnement (lignes)\n\n1. **Valence négative** : peur, anxiété, perte, etc.\n2. **Valence positive** : réponse aux récompenses, apprentissage d'habitudes, etc.\n3. **Cognition** : attention, perception, mémoire, etc.\n4. **Processus sociaux** : compétences en communication sociale, développement de l'**attachement**, etc.\n5. **Éveil et régulation** : régulation des émotions, cycles de sommeil-éveil, etc.\n6. **Sensoriel-moteur** : contrôle moteur, perception sensorielle, etc.\n\n#### Les quatre unités d'analyse détaillées (colonnes)\n\n1. **Circuits** : techniques d'imagerie cérébrale et d'imagerie cérébrale fonctionnelle, modèles animaux, etc.\n2. **Physiologie** : fréquence cardiaque, cortisol, etc.\n3. **Comportement** : **tâches neuropsychologiques**, observations comportementales systématiques, etc.\n4. **Auto-évaluations** : interviews, questionnaires d'auto-évaluation, applications (ESM, EMA), etc.\n\nLes deux dernières sont les unités **psychologiques**.¹\n\nL'ESM et l'EMA sont des mesures répétées au quotidien : la personne répond plusieurs fois par jour, souvent sur son téléphone.\n\n#### Quatre ou huit unités ?\n\nLa figure du cours en montre **huit**. Elle ajoute les **gènes**, les **molécules**, les **cellules** et les **paradigmes** (les tâches expérimentales). Le texte du cours n'en détaille que quatre : ce sont elles qu'il faut savoir expliquer.\n\n#### Comment lire la matrice : un exemple\n\nOn croise une ligne et une colonne. Pour étudier la **peur** (valence négative), on peut mesurer la **fréquence cardiaque** (physiologie) ou donner un **questionnaire** (auto-évaluations). Cet exemple est construit avec les mots du cours.",
+      "notions": [
+        "INT-C09-N04",
+        "INT-C09-N05",
+        "INT-C09-N06"
+      ],
+      "sources": [
+        "INT, RDoC, dias 4-5",
+        "¹ Notes de cours, module 10, p. 1"
+      ],
+      "refs": [
+        "INT-C09-R01"
+      ]
+    },
+    {
+      "titre": "4. Les deux pièges de l'examen",
+      "texte": "#### Piège 1 : les tâches neuropsychologiques\n\nÀ quelle **unité d'analyse** appartiennent-elles ? Au **comportement**.\n\nBeaucoup d'étudiants ont répondu « cognition ». Or, la cognition est un **domaine** (une ligne), pas une unité d'analyse (une colonne).\n\n#### Piège 2 : le développement de l'attachement\n\nDans quel **domaine** se trouve-t-il ? Dans les **processus sociaux**.\n\nL'attachement touche aux émotions, mais « système des affects » n'est pas un domaine du RDoC. La **régulation des émotions**, elle, est dans « éveil et régulation ».\n\n#### La question à se poser\n\nL'énoncé demande-t-il **ce que l'on étudie** (domaine) ou **comment on le mesure** (unité d'analyse) ?\n\nLa comparaison entre le RDoC et la HiTOP est dans le chapitre sur la HiTOP.",
+      "notions": [
+        "INT-C09-N04",
+        "INT-C09-N05",
+        "INT-C09-N06"
+      ],
+      "sources": [
+        "INT, RDoC, dia 4"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "INT-C09-R01",
+      "citation": "Michelini, G., Palumbo, I. M., DeYoung, C. G., Latzman, R. D. et Kotov, R. (2021). Linking RDoC and HiTOP: a new interface for advancing psychiatric nosology and neuroscience. *Clinical Psychology Review*, 86, 102025.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165014",
+      "note": "En accès libre"
+    }
+  ],
+  "notions": [
+    {
+      "id": "INT-C09-N01",
+      "titre": "RDoC (Research Domain Criteria)",
+      "definition": "Critères de domaine de recherche : cadre de recherche pour étudier les troubles mentaux.\nIl se concentre sur des dimensions psychologiques et biologiques transdiagnostiques, et non sur les catégories diagnostiques traditionnelles.",
+      "idee_cle": "Un cadre pour la recherche, fondé sur des dimensions.",
+      "sources": [
+        "INT, RDoC, dia 1",
+        "Notes de cours, module 10, p. 1"
+      ],
+      "liens": [
+        "INT-C09-N02",
+        "INT-C09-N03",
+        "INT-C09-N04"
+      ],
+      "pieges": "Ce n'est pas un manuel de diagnostic comme le DSM."
+    },
+    {
+      "id": "INT-C09-N02",
+      "titre": "Origine et buts du RDoC",
+      "definition": "Apparu à cause des limites des approches catégorielles (DSM, CIM).\nPrésenté en 2009 par l'Institut national de la santé mentale des États-Unis.\nButs :\n① mieux comprendre les mécanismes sous-jacents ;\n② encourager une recherche plus intégrative et scientifique.",
+      "idee_cle": "Une alternative aux catégories, pour la recherche.",
+      "sources": [
+        "INT, RDoC, dias 1-2",
+        "Notes de cours, module 10, p. 1"
+      ],
+      "liens": [
+        "INT-C09-N01"
+      ]
+    },
+    {
+      "id": "INT-C09-N03",
+      "titre": "Quatre caractéristiques du RDoC",
+      "definition": "① Entités scientifiquement validées (mécanismes, processus)\n② Dimensionnel : continuité entre normalité et psychopathologie\n③ Intégratif : biologique et psychologique\n④ Transdiagnostique",
+      "idee_cle": "Validé, dimensionnel, intégratif, transdiagnostique.",
+      "sources": [
+        "INT, RDoC, dia 3",
+        "Notes de cours, module 10, p. 1"
+      ],
+      "liens": [
+        "INT-C09-N01"
+      ]
+    },
+    {
+      "id": "INT-C09-N04",
+      "titre": "Matrice du RDoC",
+      "definition": "Matrice en deux dimensions.\nLignes : six domaines de fonctionnement (ce que l'on étudie).\nColonnes : unités d'analyse (comment on le mesure).\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une ligne = quoi ; une colonne = comment.",
+      "auteurs": [
+        "Michelini et al. (2021)"
+      ],
+      "exemple": "La peur (valence négative) mesurée par la fréquence cardiaque (physiologie).",
+      "sources": [
+        "INT, RDoC, dias 4-5",
+        "Notes de cours, module 10, p. 1"
+      ],
+      "liens": [
+        "INT-C09-N01",
+        "INT-C09-N05",
+        "INT-C09-N06"
+      ],
+      "refs": [
+        "INT-C09-R01"
+      ]
+    },
+    {
+      "id": "INT-C09-N05",
+      "titre": "Six domaines de fonctionnement",
+      "definition": "① Valence négative : peur, anxiété, perte\n② Valence positive : récompenses, habitudes\n③ Cognition : attention, perception, mémoire\n④ Processus sociaux : communication sociale, attachement\n⑤ Éveil et régulation : régulation des émotions, sommeil-éveil\n⑥ Sensoriel-moteur : contrôle moteur, perception sensorielle\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Deux valences, cognition, social, éveil, sensoriel-moteur.",
+      "sources": [
+        "INT, RDoC, dia 4",
+        "Notes de cours, module 10, p. 1"
+      ],
+      "liens": [
+        "INT-C09-N04",
+        "INT-C09-N06"
+      ],
+      "pieges": "L'attachement est dans les processus sociaux ; la régulation des émotions, dans éveil et régulation."
+    },
+    {
+      "id": "INT-C09-N06",
+      "titre": "Quatre unités d'analyse",
+      "definition": "① Circuits : imagerie cérébrale, modèles animaux\n② Physiologie : fréquence cardiaque, cortisol\n③ Comportement : tâches neuropsychologiques, observations systématiques\n④ Auto-évaluations : interviews, questionnaires, applications\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Du cerveau à ce que la personne dit d'elle-même.",
+      "sources": [
+        "INT, RDoC, dias 4-5",
+        "Notes de cours, module 10, p. 1"
+      ],
+      "liens": [
+        "INT-C09-N04",
+        "INT-C09-N05"
+      ],
+      "pieges": "Une tâche neuropsychologique relève du comportement ; la cognition est un domaine."
+    }
+  ],
+  "questions": [
+    {
+      "id": "INT-C09-Q001",
+      "notion": "INT-C09-N06",
+      "type": "qcm",
+      "enonce": "Dans la matrice du RDoC, de quelle unité d'analyse relèvent les tâches neuropsychologiques ?",
+      "choix": [
+        "Cognition",
+        "Physiologie",
+        "Comportement",
+        "Sensoriel-moteur"
+      ],
+      "bonne": 2,
+      "explication": "Le cours range les tâches neuropsychologiques dans l'unité « comportement », avec les observations comportementales systématiques.\nLa cognition et le sensoriel-moteur sont des domaines (lignes), pas des unités d'analyse (colonnes). La majorité des étudiants avait répondu « cognition ».",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 32 ; INT, RDoC, dia 4",
+      "origine": "examen"
+    },
+    {
+      "id": "INT-C09-Q002",
+      "notion": "INT-C09-N05",
+      "type": "qcm",
+      "enonce": "Dans quel domaine du RDoC se trouve le développement de l'attachement ?",
+      "choix": [
+        "Éveil et régulation",
+        "Processus sociaux",
+        "Système des affects",
+        "Valence positive"
+      ],
+      "bonne": 1,
+      "explication": "Il est dans les processus sociaux, avec les compétences en communication sociale.\nLe domaine éveil et régulation contient la régulation des émotions et les cycles de sommeil-éveil. « Système des affects » n'est pas un domaine du RDoC.",
+      "difficulte": 1,
+      "source": "BDQ janvier 2026, QCM 28, propositions complétées ; INT, RDoC, dia 4",
+      "origine": "examen"
+    },
+    {
+      "id": "INT-C09-Q003",
+      "notion": "INT-C09-N01",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le RDoC, et sur quoi se concentre-t-il ?",
+      "reponse": "Un cadre de recherche pour étudier les troubles mentaux.\nIl se concentre sur des dimensions psychologiques et biologiques transdiagnostiques, pas sur des catégories diagnostiques.",
+      "explication": "Research Domain Criteria : critères de domaine de recherche.\nIl a été présenté en 2009 aux États-Unis, à cause des limites des approches catégorielles (DSM, CIM).",
+      "difficulte": 1,
+      "source": "INT, RDoC, dias 1-2",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C09-Q004",
+      "notion": "INT-C09-N05",
+      "type": "flash",
+      "enonce": "Quels sont les six domaines de fonctionnement du RDoC ?",
+      "reponse": "① Valence négative\n② Valence positive\n③ Cognition\n④ Processus sociaux\n⑤ Éveil et régulation\n⑥ Sensoriel-moteur",
+      "explication": "Ce sont les lignes de la matrice : ce que l'on étudie.\nExemples, dans l'ordre : peur ; récompenses ; mémoire ; attachement ; régulation des émotions ; contrôle moteur.",
+      "difficulte": 2,
+      "source": "INT, RDoC, dia 4",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C09-Q005",
+      "notion": "INT-C09-N06",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre unités d'analyse du RDoC détaillées au cours ? Donne un exemple de mesure pour chacune.",
+      "reponse": "① Circuits : imagerie cérébrale\n② Physiologie : fréquence cardiaque, cortisol\n③ Comportement : tâches neuropsychologiques\n④ Auto-évaluations : questionnaires",
+      "explication": "Ce sont les colonnes de la matrice : comment on mesure.\nLa figure en montre quatre de plus : gènes, molécules, cellules, paradigmes.",
+      "difficulte": 2,
+      "source": "INT, RDoC, dias 4-5",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C09-Q006",
+      "notion": "INT-C09-N03",
+      "type": "flash",
+      "enonce": "Quelles sont les quatre caractéristiques du RDoC, dans sa façon d'étudier la santé mentale ?",
+      "reponse": "① Entités scientifiquement validées (mécanismes, processus)\n② Dimensionnel\n③ Intégratif\n④ Transdiagnostique",
+      "explication": "Dimensionnel : continuité entre normalité et psychopathologie.\nIntégratif : biologique et psychologique.",
+      "difficulte": 2,
+      "source": "INT, RDoC, dia 3",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C09-Q007",
+      "notion": "INT-C09-N05",
+      "type": "qcm",
+      "enonce": "Dans le RDoC, quel domaine comprend la régulation des émotions ?",
+      "choix": [
+        "Valence négative",
+        "Valence positive",
+        "Processus sociaux",
+        "Éveil et régulation",
+        "Cognition"
+      ],
+      "bonne": 3,
+      "explication": "La régulation des émotions est dans « éveil et régulation », avec les cycles de sommeil-éveil.\nLes deux valences contiennent des réponses émotionnelles (peur, réponse aux récompenses), mais pas leur régulation.",
+      "difficulte": 2,
+      "source": "INT, RDoC, dia 4",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C09-Q008",
+      "notion": "INT-C09-N04",
+      "type": "qcm",
+      "enonce": "Une chercheuse étudie l'anxiété en mesurant le cortisol. Où se place son étude dans la matrice du RDoC ?",
+      "choix": [
+        "Domaine : valence négative ; unité : physiologie",
+        "Domaine : physiologie ; unité : valence négative",
+        "Domaine : éveil et régulation ; unité : circuits",
+        "Domaine : valence négative ; unité : comportement"
+      ],
+      "bonne": 0,
+      "explication": "L'anxiété est ce qu'elle étudie : domaine « valence négative ». Le cortisol est la mesure : unité d'analyse « physiologie ».\nL'unité « circuits » demanderait par exemple de l'imagerie cérébrale.",
+      "difficulte": 2,
+      "source": "INT, RDoC, dia 4",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C09-Q009",
+      "notion": "INT-C09-N01",
+      "type": "ouverte",
+      "enonce": "Présentez le RDoC : son origine, ses caractéristiques et sa matrice. Donnez un exemple qui croise un domaine et une unité d'analyse.",
+      "reponse_modele": "① L'origine.\nLe RDoC (Research Domain Criteria) est un cadre de recherche présenté en 2009 par l'Institut national de la santé mentale des États-Unis. Il répond aux limites des approches catégorielles, comme le DSM.\n\n② Les caractéristiques.\nIl étudie des entités scientifiquement validées : des mécanismes et des processus.\nIl est dimensionnel : il y a une continuité entre normalité et psychopathologie.\nIl est intégratif : il réunit le biologique et le psychologique.\nIl est transdiagnostique : il dépasse les catégories.\n\n③ La matrice.\nLes lignes sont six domaines de fonctionnement : valence négative, valence positive, cognition, processus sociaux, éveil et régulation, sensoriel-moteur.\nLes colonnes sont les unités d'analyse, dont les circuits, la physiologie, le comportement et les auto-évaluations.\n\n④ Un exemple.\nPour étudier la peur (valence négative), on peut mesurer la fréquence cardiaque (physiologie).",
+      "criteres": [
+        {
+          "texte": "Cadre de recherche, né des limites des approches catégorielles",
+          "points": 2
+        },
+        {
+          "texte": "Caractéristiques : validé, dimensionnel, intégratif, transdiagnostique",
+          "points": 3
+        },
+        {
+          "texte": "Lignes : domaines de fonctionnement, au moins quatre",
+          "points": 2
+        },
+        {
+          "texte": "Colonnes : unités d'analyse, au moins trois",
+          "points": 2
+        },
+        {
+          "texte": "Un exemple juste qui croise les deux",
+          "points": 1
+        }
+      ],
+      "longueur": "10 à 12 lignes",
+      "explication": "L'exemple est construit avec les mots du cours : tout croisement juste convient.\nPour « Connu », quatre domaines et trois unités suffisent.",
+      "difficulte": 3,
+      "source": "INT, RDoC, dias 1-5",
+      "origine": "generee"
+    }
+  ]
+}
