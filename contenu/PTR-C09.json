@@ -4,7 +4,7 @@
   "chapitre": "PTR-C09",
   "ordre": 9,
   "titre": "Méthodes d'intervention",
-  "mise_a_jour": "2026-12-27",
+  "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 20,
     "question": 22,
@@ -13,13 +13,13 @@
   "cours": [
     {
       "titre": "1. Historique : la psychiatrie de l'avant",
-      "texte": "Les guerres avec des **armes lourdes** (guerre de Sécession, 1861-1865 ; Première Guerre mondiale) provoquent une **hémorragie des effectifs** due aux troubles psychiques. Les traitements sont **inefficaces** : **pérennisation** et **aggravation** des tableaux cliniques. Autrement dit, les troubles s'installent.\n\nOn invente alors la **psychiatrie de l'avant** : des soins **immédiats**, improvisés, près du front. On n'attend plus que la personne consulte, on **propose** les soins (notes d'une étudiante). 80 % des troubles **régressent**.\n\n> **Hors examen (réponse de la titulaire)** : ce taux.\n\n#### Quatre principes de l'époque\n\n1. **Immédiateté** des soins.\n2. **Proximité** du lieu.\n3. ***Expectancy*** : parier sur la guérison.\n4. **Simplicité** des moyens.",
+      "texte": "À la **fin du XIXe et au XXe siècle**, les guerres se font avec des **armes lourdes** : guerre de Sécession (1861-1865), Première Guerre mondiale.\n\n- Les armées perdent beaucoup d'hommes à cause des troubles psychiques : c'est l'**hémorragie des effectifs**.\n- Les **traitements** sont **inefficaces**. Les tableaux cliniques s'installent (**pérennisation**) et **s'aggravent**.\n\nOn met alors en place la **psychiatrie de l'avant** : des soins **immédiats**, improvisés, près du front. On n'attend plus que la personne consulte, on lui **propose** des soins, de façon proactive.³\n\n**Résultat** : 80 % des troubles **régressent**.\n\n> **Hors examen (réponse de la titulaire)** : ce taux.\n\n**Ce qu'il faut en retenir** : soigner tôt et sur place fait régresser la plupart des troubles.\n\n#### Quatre principes de l'époque\n\n1. **Immédiateté** des soins.\n2. **Proximité** du lieu.\n3. ***Expectancy*** : parier sur la guérison.\n4. **Simplicité** des moyens : pas besoin de machines coûteuses.³",
       "notions": [
         "PTR-C09-N01"
       ],
       "sources": [
         "Méthodes d'intervention dias 1-3",
-        "Notes d'une étudiante, p. 82"
+        "³ Notes d'une étudiante, p. 82"
       ]
     },
     {
@@ -31,23 +31,24 @@
       ],
       "sources": [
         "Modèles dias 6-7",
-        "Notes d'une étudiante, p. 19"
+        "Aussi : notes d'une étudiante, p. 19"
       ]
     },
     {
       "titre": "3. Trois grandes étapes de l'intervention",
-      "texte": "![Trois grandes étapes, schéma ajouté](images/PTR-C09-F02.svg)\n\n1. **Soins immédiats** : *defusing*, ou **désamorçage**. Sur le lieu même de l'événement (notes d'une étudiante).\n2. **Soins post-immédiats**, dont le **débriefing**. **24 à 72 h après** l'événement (notes d'une étudiante), et **seulement lorsque la situation est stabilisée**.\n3. **Soins à long terme**, ou retardés. Quand la personne consulte avec un délai (notes d'une étudiante).\n\nChaque étape a ses **méthodes**, ses **moyens** et ses **buts**. L'**objectif final est le même** : l'**élaboration du traumatisme** et, si possible, la **résolution du stress**.\n\nEn Belgique, le **SISU** de la Croix-Rouge, avec des bénévoles formés, assure les soins immédiats (notes d'une étudiante).",
+      "texte": "![Trois grandes étapes, schéma ajouté](images/PTR-C09-F02.svg)\n\n1. **Soins immédiats** : *defusing*, ou **désamorçage**. On désamorce ce qui s'est passé, sur le lieu même de l'événement.³\n2. **Soins post-immédiats**, dont le **débriefing**. Ils ont lieu dans les jours ou les semaines qui suivent.³ Le débriefing se fait **quelques jours après** l'événement, **seulement lorsque la situation est stabilisée**. Précisions du cours : après au moins une nuit chez soi, et dans les 2 à 3 jours au maximum.¹\n3. **Soins à long terme**, ou retardés. La personne consulte avec un délai.³\n\nChaque étape a ses **méthodes**, ses **moyens** et ses **buts**. L'**objectif final est le même** : l'**élaboration du traumatisme** et, si possible, la **résolution du stress**.\n\nEn Belgique, le **SISU** (service d'intervention psychosociale urgente) de la Croix-Rouge assure les soins immédiats, avec des bénévoles formés.³",
       "notions": [
         "PTR-C09-N04"
       ],
       "sources": [
-        "Méthodes d'intervention dia 4",
-        "Notes d'une étudiante, p. 82"
+        "Méthodes d'intervention dias 4, 25",
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 82-83"
       ]
     },
     {
       "titre": "4. L'intervention d'aide en clinique du trauma : le schéma",
-      "texte": "![L'intervention d'aide en clinique du trauma, redessiné](images/PTR-C09-F01.svg)\n\n| Intervention | Aide |\n|---|---|\n| **Immédiate** (dans les 48 h) | (1) *Defusing*, (2) débriefing. Approche globale : **sécurisation**, soutien, psychoéducation |\n| **Légèrement différée** | Soutien **psychothérapeutique**, par exemple pour un deuil « figé » ou « gelé ». Approche globale : soutien, psychoéducation |\n| **Différée** (15, 20, 30 ans) | Par exemple **psychanalytique** |\n\nÀ droite, une flèche monte le long des trois : **reconnaissance**, **recouvrement**, trauma, jusqu'à la **véracité historique**. Le cours ne l'explique pas.\n\n> **Écart entre deux supports du cours** : ce schéma place le débriefing dans l'intervention « immédiate ». Les dias sur les méthodes d'intervention le placent **après**, dans les soins **post-immédiats**, et écrivent « **pas de débriefing** » dans l'immédiat. À l'examen, suivre ces dernières : immédiat, *defusing* ; post-immédiat, débriefing.",
+      "texte": "![L'intervention d'aide en clinique du trauma, redessiné](images/PTR-C09-F01.svg)\n\n| Intervention | Aide |\n|---|---|\n| « **Immédiate** » | (1) *Defusing*, (2) débriefing. Approche globale : **sécurisation**, soutien, psychoéducation |\n| **Légèrement différée** | Soutien **psychothérapeutique**, par exemple pour un deuil « figé » ou « gelé ». Approche globale : soutien, psychoéducation |\n| **Différée** (15, 20, 30 ans) | Par exemple **psychanalytique** |\n\n**« Dans les 48 h »** : le schéma l'écrit à côté de « Événement traumatisant », sans l'expliquer. C'est sans doute le délai de l'intervention immédiate (lecture de Claude).\n\nÀ droite, une flèche monte le long des trois : **reconnaissance**, **recouvrement**, trauma, jusqu'à la **véracité historique**. Le cours ne l'explique pas.\n\n> **Écart entre deux supports du cours** : ce schéma place le débriefing dans l'intervention « immédiate ». Les dias sur les méthodes d'intervention le placent **après**, dans les soins **post-immédiats**, et écrivent « **pas de débriefing** » dans l'immédiat. À l'examen, suivre ces dernières : immédiat, *defusing* ; post-immédiat, débriefing.",
       "notions": [
         "PTR-C09-N05"
       ],
@@ -58,25 +59,25 @@
     },
     {
       "titre": "5. Soins immédiats : defusing, accueil et interlocution",
-      "texte": "#### Objectif : agir sur le stress, tôt\n\n- Agir sur l'**angoisse manifeste**, ou sur une expression **inhibée**, voire **sidérée**.\n- C'est une action thérapeutique **précoce** (dans les 24 h, notes d'une étudiante) et une **première action** sur les **bouleversements intrapsychiques** provoqués par l'événement.\n\n#### Fonction d'accueil\n\n- **Ramener** la personne dans la **réalité** : la sortir de la dissociation (notes d'une étudiante).\n- **Combler** le sentiment d'**abandon** et de **solitude**.\n- Effets immédiats **discrets**, mais **décisifs** pour la suite.\n\n#### Fonction d'interlocution\n\n- Le traumatisme est une **expérience indicible**, le **langage est absent** : « il n'y a pas de mot pour dire ça », « personne ne peut me comprendre ».\n- Il s'agit d'**aider à mettre des mots**, selon les principes **IPASU**.",
+      "texte": "#### Objectif : agir sur le stress, tôt\n\n- Agir sur l'**angoisse manifeste**, ou sur une expression **inhibée**, voire **sidérée**.\n- C'est une action thérapeutique **précoce** : dans les 24 h.³\n- C'est une **première action** sur les **bouleversements intrapsychiques** provoqués par l'événement.\n- Elle s'adresse aux personnes qui ne sont pas blessées physiquement.³\n\n#### Fonction d'accueil\n\n- **Ramener** la personne dans la **réalité** : la sortir de la dissociation.³\n- **Combler** le sentiment d'**abandon** et de **solitude**.\n- Effets immédiats **discrets**, mais **décisifs** pour la suite.\n\n#### Fonction d'interlocution\n\n- Le traumatisme est une **expérience indicible**, le **langage est absent** : « il n'y a pas de mot pour dire ça », « personne ne peut me comprendre ».\n- Il s'agit d'**aider à mettre des mots**, selon les principes **IPASU**.",
       "notions": [
         "PTR-C09-N06",
         "PTR-C09-N07"
       ],
       "sources": [
         "Méthodes d'intervention dias 5-7",
-        "Notes d'une étudiante, p. 82-83"
+        "³ Notes d'une étudiante, p. 82-83"
       ]
     },
     {
       "titre": "6. Principes IPASU",
-      "texte": "1. **I**nstantanéité (ou **immédiateté**) : agir sans attendre. On y associe la **proactivité** : prendre contact **activement**, dans une visée **préventive**.\n2. **P**roximité : par exemple un local prévu sur place (notes d'une étudiante).\n3. **A**ttentes.\n4. **S**implicité : pas besoin de grands moyens (notes d'une étudiante).\n5. **U**nité : un service unique (notes d'une étudiante).\n\n**Attention** : le **P** est la **proximité**. La proactivité fait partie de l'instantanéité.\n\n**« Attentes »** : le cours ne l'explique pas. Pour les notes d'une étudiante, on part des attentes **de la personne** : besoin d'information, de s'asseoir…\n\n> **Écart avec une source (De Soir, 2018)** : pour lui, les attentes viennent **de l'intervenant**. On explique les réactions normales et on **s'attend au rétablissement**. C'est proche de l'*expectancy*, « parier sur la guérison ».\n\nPour en savoir plus, le cours renvoie au mémoire de Sandra Pieprzyk.",
+      "texte": "1. **I**nstantanéité (ou **immédiateté**) : agir sans attendre. On y associe la **proactivité** : prendre contact **activement**, dans une visée **préventive**.\n2. **P**roximité : par exemple un local prévu pour cela.³\n3. **A**ttentes.\n4. **S**implicité : pas besoin de grands moyens.³\n5. **U**nité : un service unique.³\n\n**Attention** : le **P** est la **proximité**. La proactivité fait partie de l'instantanéité.\n\n**« Attentes »** : le cours ne l'explique pas. Au cours, on part des attentes **de la personne** : besoin d'information, de s'asseoir…³\n\n> **Écart avec une source (De Soir, 2018)** : pour lui, les attentes viennent **de l'intervenant**. On explique les réactions normales et on **s'attend au rétablissement**. C'est proche de l'*expectancy*, « parier sur la guérison ».\n\nPour en savoir plus, le cours renvoie au mémoire de Sandra Pieprzyk.",
       "notions": [
         "PTR-C09-N08"
       ],
       "sources": [
         "Méthodes d'intervention dia 8",
-        "Notes d'une étudiante, p. 83"
+        "³ Notes d'une étudiante, p. 83"
       ],
       "refs": [
         "PTR-C09-R01"
@@ -90,66 +91,67 @@
       ],
       "sources": [
         "Méthodes d'intervention dias 9-11",
-        "Notes d'une étudiante, p. 83"
+        "Aussi : notes d'une étudiante, p. 83"
       ]
     },
     {
       "titre": "8. Soins immédiats : ce qu'il faut éviter",
-      "texte": "1. **Forcer la compréhension**, alors que le stress ne la permet pas encore.\n2. **Dramatiser** ou **banaliser** ; conforter la personne dans ses propos négatifs.\n3. **Généraliser**.\n4. **Parler d'autre chose**.\n5. Devenir soi-même **nerveux**.\n6. Raconter **ses propres expériences**.\n7. **Projeter** la victime dans un futur qu'elle ne peut pas entrevoir à ce moment.",
+      "texte": "1. **Forcer la compréhension**, alors que le stress ne la permet pas encore.\n2. **Dramatiser** ou **banaliser** ; conforter la personne dans ses propos négatifs.\n3. **Généraliser** les propos.\n4. **Parler d'autre chose**.\n5. Devenir soi-même **nerveux**.\n6. Raconter **ses propres expériences**.\n7. **Projeter** la victime dans un futur qu'elle ne peut pas entrevoir à ce moment.",
       "notions": [
         "PTR-C09-N10"
       ],
       "sources": [
         "Méthodes d'intervention dia 12",
-        "Notes d'une étudiante, p. 83"
+        "Aussi : notes d'une étudiante, p. 83"
       ]
     },
     {
       "titre": "9. Débriefing : définition et bon moment",
-      "texte": "#### Un bilan psychologique de l'événement\n\n- Le patient **construit une signification personnelle** de l'événement, à partir de son **passé** et de ses **expériences singulières**. Il trouve **sa propre vérité**.\n- Ce n'est **ni** une **narration récitée**, **ni** la recherche d'une **vérité objective** : la réalité objective n'est pas l'expérience du sujet.\n- Il ne faut pas remplacer la vérité personnelle par une **fable collective** (Lebigot, 1998).\n\n#### Comment\n\n**Focalisation sur l'événement** : on se centre sur lui, et on parcourt les **faits**, les **émotions** et les **pensées**.\n\n#### Quand\n\n**Seulement lorsque la situation est stabilisée**, quelques jours après l'événement : **24 à 72 h après**, le temps que la personne ait pu manger et voir sa famille (notes d'une étudiante).\n\n- **Trop tôt** : une **nouvelle violence**, car la personne est encore dissociée (notes d'une étudiante).\n- **Trop tard** : les **défenses** sont construites et l'événement est **reconstruit**, seul ou en groupe.",
+      "texte": "#### Un bilan psychologique de l'événement\n\n- Le patient **construit une signification personnelle** de l'événement, à partir de son **passé** et de ses **expériences singulières**. Il trouve **sa propre vérité**.\n- Ce n'est **ni** une **narration récitée**, **ni** la recherche d'une **vérité objective** : la réalité objective n'est pas l'expérience du sujet.\n- Il ne faut pas remplacer la vérité personnelle par une **fable collective** (Lebigot, 1998).\n\n#### Comment\n\n**Focalisation sur l'événement** : on se centre sur lui, et on parcourt les **faits**, les **émotions** et les **pensées**.\n\n#### Quand\n\n**Quelques jours après** l'événement, **seulement lorsque la situation est stabilisée**. Deux précisions données au cours :\n\n1. **Au plus tôt** : la personne a dormi **au moins une fois chez elle**.¹ Elle a pu manger et voir sa famille.³\n2. **Au plus tard** : dans les **2 à 3 jours**, au maximum.¹ L'étudiante a noté la même chose : 24 à 72 h.³\n\n#### Pourquoi ce moment\n\n- **Trop tôt** : une **nouvelle violence**, car la personne est encore dissociée.³\n- **Trop tard** : les **défenses** sont construites et l'événement est **reconstruit**, seul ou en groupe.",
       "notions": [
         "PTR-C09-N11",
         "PTR-C09-N12"
       ],
       "sources": [
         "Méthodes d'intervention dias 13-14, 24-25",
-        "Notes d'une étudiante, p. 83-85"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 83-85"
       ]
     },
     {
       "titre": "10. Débriefing émotionnel et ses outils",
-      "texte": "#### Un processus structuré\n\nIl sert à **exprimer, comprendre et gérer** ses émotions après une expérience intense ou stressante : urgence, crise, trauma, événement marquant au travail.\n\n- **Cadre** : un espace **sécurisé** et respectueux, attentif à la **confidentialité** et à la sensibilité de chacun.\n- **Forme** : formelle, en séances dirigées par des **professionnels qualifiés**, ou informelle, **entre pairs**.\n- **Effets visés** : **résilience** émotionnelle, **soutien social**, bien-être ; **prévenir** les troubles liés au stress post-traumatique et faciliter la récupération.\n\n#### Six outils\n\n1. **Débriefing informel** : parler avec des amis, des collègues, des proches ; écouter leur point de vue.\n2. **Débriefing structuré** : séance de groupe guidée par un professionnel, comme le **CISD** (*Critical Incident Stress Debriefing*).\n3. ***Journaling*** : tenir un **journal intime**, seul, pour clarifier ce qu'on a vécu.\n4. **Art-thérapie** : dessin, peinture, écriture créative, de façon **non verbale**.\n5. ***Mindfulness* et méditation** : observer ses émotions **sans les juger**.\n6. **Entretien thérapeutique** : avec un professionnel, par exemple en **TCC** ou en thérapie **narrative**.",
+      "texte": "#### Un processus structuré\n\nLe débriefing émotionnel consiste à **discuter** et à **traiter** ses émotions après une expérience intense ou stressante : urgence, crise, trauma, événement marquant au travail. Il aide à les **exprimer**, à les **comprendre** et à les **gérer**.\n\n- **Cadre** : un espace **sécurisé** et respectueux, attentif à la **confidentialité** et à la sensibilité de chacun.\n- **Forme** : formelle, en séances dirigées par des **professionnels qualifiés**, ou informelle, **entre pairs**.\n- **Effets visés** : **résilience** émotionnelle, **soutien social**, bien-être ; **prévenir** les troubles liés au stress post-traumatique et faciliter la récupération.\n\n#### Six outils\n\n1. **Débriefing informel** : parler avec des amis, des collègues, des proches ; écouter leur point de vue.\n2. **Débriefing structuré** : séance de groupe guidée par un professionnel de la santé mentale ou un gestionnaire d'équipe, où chacun partage son expérience et ses émotions. Exemple : le **CISD** (*Critical Incident Stress Debriefing*, débriefing du stress après un incident critique).\n3. ***Journaling*** : tenir un **journal intime**, seul, pour clarifier ce qu'on a vécu.\n4. **Art-thérapie** : dessin, peinture, écriture créative, de façon **non verbale**.\n5. ***Mindfulness* et méditation** : se reconnecter avec soi-même, observer ses émotions **sans les juger**.\n6. **Entretien thérapeutique** : avec un professionnel, par exemple en **TCC** ou en thérapie **narrative**.",
       "notions": [
         "PTR-C09-N13",
         "PTR-C09-N14"
       ],
       "sources": [
         "Méthodes d'intervention dias 15-23",
-        "Notes d'une étudiante, p. 84-85"
+        "Aussi : notes d'une étudiante, p. 84-85"
       ]
     },
     {
       "titre": "11. Débriefing collectif et débriefing individuel",
-      "texte": "#### Débriefing collectif : pour quel groupe ?\n\n- Il faut un minimum d'**histoire commune**, de **connivence**, un **but** ou un idéal commun. Les gens se connaissent et vont se revoir (notes d'une étudiante).\n- Il est **difficile** dans une **famille**, ou entre personnes de **niveaux hiérarchiques** différents.\n- Il est difficile aussi quand c'est l'**événement** qui crée le lien. Exemple : un accident de train (notes d'une étudiante).\n\n#### Modalités\n\n1. Sur le **lieu du groupe** : école, usine…\n2. Seulement ceux qui ont vécu **ensemble** le **même événement**.\n3. Ne pas **scinder** le groupe, même s'il est grand.\n4. **Deux** débriefers.\n5. **Un seul** débriefing, puis éventuellement un **groupe de parole** et un **entretien individuel**.\n\n#### Contre-indications du débriefing collectif\n\n- Tout ce qui empêche un **questionnement personnel**.\n- Tout ce qui met un membre **en péril** (« fautes ») : s'il est **responsable** de l'événement, ou s'il l'a **aggravé**.\n- Des **conflits** avant ou pendant l'événement, comme dans une **prise d'otage**.\n- Les **groupes d'élite** : ils ne peuvent pas montrer de **faille**. Une erreur y passe pour une faiblesse (notes d'une étudiante).\n\n#### Débriefing individuel\n\nLa **confidentialité** permet d'aller **plus loin**. Difficulté : les **oublis**, volontaires ou involontaires.",
+      "texte": "#### Débriefing collectif : pour quel groupe ?\n\n- Il faut un minimum d'**histoire commune**, de **connivence**, un **but** ou un idéal commun. Les gens se connaissent et vont se revoir.³\n- Il est **difficile** dans une **famille**, ou entre personnes de **niveaux hiérarchiques** différents.\n- Il est difficile aussi quand c'est l'**événement** qui crée le lien. Exemple : un accident de train.³\n\n#### Modalités\n\n1. Sur le **lieu du groupe** : école, usine…\n2. Seulement ceux qui ont vécu **ensemble** le **même événement**.\n3. Ne pas **scinder** le groupe, même s'il est grand.\n4. **Deux** débriefers, au minimum.³\n5. **Un seul** débriefing, puis éventuellement un **groupe de parole** et un **entretien individuel**.\n\n#### Contre-indications du débriefing collectif\n\n- Tout ce qui empêche un **questionnement personnel**.\n- Tout ce qui met un membre **en péril** (« fautes ») : s'il est **responsable** de l'événement, ou s'il l'a **aggravé**.\n- Des **conflits** avant ou pendant l'événement, comme dans une **prise d'otage**.\n- Les **groupes d'élite**, comme les unités spéciales de police³ : ils ne peuvent pas montrer de **faille**. On y valorise la maîtrise de soi et la performance, et une erreur passe pour une faiblesse.³\n\n#### Débriefing individuel\n\nLa **confidentialité** permet d'aller **plus loin**. Difficulté : les **oublis**, volontaires ou involontaires.",
       "notions": [
         "PTR-C09-N15",
         "PTR-C09-N16"
       ],
       "sources": [
         "Méthodes d'intervention dias 26-29",
-        "Notes d'une étudiante, p. 85-86"
+        "³ Notes d'une étudiante, p. 85-86"
       ]
     },
     {
       "titre": "12. Débriefing : erreurs et contre-indications",
-      "texte": "#### Cinq erreurs\n\n1. Se contenter du **simple récit des faits** : il n'y a **aucune élaboration** et, après un acte de violence, le trauma est **répété**.\n2. **Apaiser et rassurer** au lieu d'écouter vraiment : « le positif, c'est que vous vous en êtes sorti ».\n3. **Revenir sur le passé** : la victime pense qu'on y cherche la cause de sa souffrance.\n4. **Limiter la durée** de l'entretien ou l'**interrompre**.\n5. Une rencontre **trop précoce**.\n\n#### Quatre contre-indications\n\n1. Un **diagnostic psychiatrique**.\n2. Un état de **dissociation**.\n3. Une réaction **neurovégétative** très forte.\n4. Une situation **pas sécurisée**.",
+      "texte": "#### Cinq erreurs\n\n1. Se contenter du **simple récit des faits** : il n'y a **aucune élaboration** et, après un acte de violence, le trauma est **répété**.\n2. **Apaiser et rassurer** au lieu d'écouter vraiment : « le positif, c'est que vous vous en êtes sorti ».\n3. **Revenir sur le passé** de la personne : la victime pense qu'on y cherche la cause de sa souffrance.\n4. **Limiter la durée** de l'entretien ou l'**interrompre**.\n5. Une rencontre **trop précoce**.\n\n**À ne pas confondre** (lien fait par Claude) : la **personne** donne un sens à l'événement à partir de son propre passé (section 9). L'erreur 3, c'est l'**intervenant** qui ramène l'entretien vers ce passé.\n\n#### Quatre contre-indications\n\n1. Un **diagnostic psychiatrique**.\n2. Un état de **dissociation**.\n3. Une réaction **neurovégétative** très forte.\n4. Une situation **pas sécurisée**.\n\nLe cours parle du débriefing en général. Une étudiante a noté : débriefing **individuel**.³ Le débriefing **collectif** a ses propres contre-indications (section 11).",
       "notions": [
         "PTR-C09-N17",
         "PTR-C09-N18"
       ],
       "sources": [
         "Méthodes d'intervention dias 30-31",
-        "Notes d'une étudiante, p. 86"
+        "³ Notes d'une étudiante, p. 86"
       ]
     },
     {
@@ -160,18 +162,18 @@
       ],
       "sources": [
         "Méthodes d'intervention dias 32-33",
-        "Notes d'une étudiante, p. 86"
+        "Aussi : notes d'une étudiante, p. 86"
       ]
     },
     {
       "titre": "14. Soins à long terme : les thérapies",
-      "texte": "1. **Hypnose**.\n2. **Psychanalyse**.\n3. Thérapie **cognitivo-comportementale**.\n4. **EMDR** : désensibilisation et retraitement par les mouvements oculaires. Le cours cite aussi l'**intégration neuro-émotionnelle** par les mouvements oculaires.\n5. Thérapie de **groupe**.\n\nLe cours les nomme sans les détailler. Pour l'exposition prolongée après une agression sexuelle, voir le chapitre Types d'événements.\n\nLe cours s'appuie sur trois ouvrages : De Clercq et Lebigot (2001), Kédia, Sabouraud-Séguin et al. (2008), Vaiva, Lebigot, Ducrocq et Goudemand (2005).",
+      "texte": "1. **Hypnose**.\n2. **Psychanalyse**.\n3. Thérapie **cognitivo-comportementale**.\n4. **EMDR**. Le cours y range deux méthodes par les mouvements oculaires : la **désensibilisation et retraitement**, et l'**intégration neuro-émotionnelle**.\n5. Thérapie de **groupe**.\n\nLe cours les nomme sans les détailler. Pour l'exposition prolongée après une agression sexuelle, voir le chapitre Types d'événements.\n\nLe cours s'appuie sur trois ouvrages : De Clercq et Lebigot (2001), Kédia, Sabouraud-Séguin et al. (2008), Vaiva, Lebigot, Ducrocq et Goudemand (2005).",
       "notions": [
         "PTR-C09-N20"
       ],
       "sources": [
         "Méthodes d'intervention dias 34-36",
-        "Notes d'une étudiante, p. 86-87"
+        "Aussi : notes d'une étudiante, p. 86-87"
       ],
       "refs": [
         "PTR-C09-R02",
@@ -181,7 +183,7 @@
     },
     {
       "titre": "15. Vue d'ensemble : defusing et débriefing",
-      "texte": "| Defusing | Débriefing |\n|---|---|\n| Soins **immédiats** | Soins **post-immédiats** |\n| **Sur les lieux**, dans les 24 h | **24 à 72 h après**, seulement si la situation est stabilisée ; collectif : sur le lieu du groupe |\n| **Désamorcer** : agir sur le stress | **Bilan psychologique** : signification personnelle |\n| **Accueil** et **interlocution**, principes IPASU | **Faits, émotions, pensées** |\n| Ordonner le discours, **sans** questionner le ressenti | Élaborer : exprimer et comprendre |\n\nPuis viennent les **soins à long terme**. Les délais viennent des notes d'une étudiante.\n\nLes trois ont le même objectif : **élaborer** le traumatisme et, si possible, **résoudre** le stress.",
+      "texte": "| Defusing | Débriefing |\n|---|---|\n| Soins **immédiats** | Soins **post-immédiats** |\n| **Sur les lieux**, dans les 24 h³ | **Quelques jours après** l'événement, **seulement lorsque la situation est stabilisée** ; au moins une nuit chez soi, 2 à 3 jours au maximum¹ |\n| **Désamorcer** : agir sur le stress | **Bilan psychologique** : signification personnelle |\n| **Accueil** et **interlocution**, principes IPASU | **Faits, émotions, pensées** |\n| Ordonner le discours, **sans** questionner le ressenti | Élaborer : exprimer et comprendre |\n\nPuis viennent les **soins à long terme**.\n\nLes trois ont le même objectif : **élaborer** le traumatisme et, si possible, **résoudre** le stress.",
       "notions": [
         "PTR-C09-N04",
         "PTR-C09-N06",
@@ -190,7 +192,8 @@
       ],
       "sources": [
         "Méthodes d'intervention dias 4-5, 7, 9, 14, 24-25, 34",
-        "Notes d'une étudiante, p. 82-83"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 82-83"
       ]
     }
   ],
@@ -208,12 +211,12 @@
     },
     {
       "id": "PTR-C09-R03",
-      "citation": "Kédia, M., Sabouraud-Séguin, A. et al. (2008). *Psychotraumatologie : L'aide-mémoire*. Dunod.",
+      "citation": "Kédia, M., Sabouraud-Séguin, A. et al. (2008). *Psychotraumatologie : L'aide-mémoire*. Dunod.",
       "note": "Livre, non consulté"
     },
     {
       "id": "PTR-C09-R04",
-      "citation": "Vaiva, G., Lebigot, F., Ducrocq, F. & Goudemand, M. (2005). *Psychotraumatismes : prise en charge et traitements*. Masson.",
+      "citation": "Vaiva, G., Lebigot, F., Ducrocq, F. & Goudemand, M. (2005). *Psychotraumatismes : prise en charge et traitements*. Masson.",
       "note": "Livre, non consulté"
     }
   ],
@@ -359,7 +362,7 @@
     {
       "id": "PTR-C09-N10",
       "titre": "Ce qu'il faut éviter dans l'immédiat",
-      "definition": "① Forcer la compréhension\n② Dramatiser ou banaliser\n③ Généraliser\n④ Parler d'autre chose\n⑤ Devenir nerveux\n⑥ Raconter ses expériences\n⑦ Projeter dans le futur",
+      "definition": "① Forcer la compréhension\n② Dramatiser ou banaliser\n③ Généraliser les propos\n④ Parler d'autre chose\n⑤ Devenir nerveux\n⑥ Raconter ses expériences\n⑦ Projeter dans le futur",
       "idee_cle": "Rester avec la personne, dans le présent.",
       "exemple": "« Moi aussi, j'ai vécu ça » ; « dans un an, tu iras mieux ».",
       "sources": [
@@ -397,10 +400,11 @@
     {
       "id": "PTR-C09-N12",
       "titre": "Bon moment du débriefing",
-      "definition": "Seulement lorsque la situation est stabilisée, 24 à 72 h après.\nTrop tôt : nouvelle violence.\nTrop tard : défenses construites, événement reconstruit.",
+      "definition": "Quelques jours après l'événement, seulement lorsque la situation est stabilisée.\nAu plus tôt : après au moins une nuit chez soi.\nAu plus tard : dans les 2 à 3 jours (notes de cours).\nTrop tôt : nouvelle violence.\nTrop tard : défenses construites, événement reconstruit.",
       "idee_cle": "Ni trop tôt, ni trop tard.",
       "sources": [
         "Méthodes d'intervention dia 25",
+        "Notes de cours",
         "Notes d'une étudiante, p. 83 et 85"
       ],
       "liens": [
@@ -437,7 +441,7 @@
     {
       "id": "PTR-C09-N15",
       "titre": "Débriefing collectif",
-      "definition": "Un groupe qui a une histoire commune et a vécu ensemble l'événement.\nModalités :\n① lieu du groupe\n② groupe non scindé\n③ deux débriefers\n④ un seul débriefing",
+      "definition": "Un groupe qui a une histoire commune et a vécu ensemble l'événement.\nModalités :\n① sur le lieu du groupe\n② seulement ceux qui ont vécu ensemble l'événement\n③ groupe non scindé\n④ deux débriefers\n⑤ un seul débriefing",
       "idee_cle": "Il faut un groupe avant l'événement.",
       "exemple": "Une classe, dans son école, après un accident.",
       "sources": [
@@ -496,7 +500,7 @@
     {
       "id": "PTR-C09-N19",
       "titre": "Controverses sur le débriefing",
-      "definition": "Effets immédiats sur le stress : pas contestés.\nEfficacité à long terme : discutée, voire aggravation.\nNécessaire, mais pas suffisant : ce n'est pas une psychothérapie.",
+      "definition": "Effets immédiats sur le stress : pas contestés.\nEfficacité à long terme : discutée ; nulle, voire aggravation ?\nPeu d'études randomisées comparatives ; formation des débriefers problématique.\nNécessaire, mais pas suffisant : ce n'est pas une psychothérapie.",
       "idee_cle": "Il amorce l'élaboration, il ne la termine pas.",
       "sources": [
         "Méthodes d'intervention dias 32-33"
@@ -509,7 +513,7 @@
     {
       "id": "PTR-C09-N20",
       "titre": "Soins à long terme",
-      "definition": "① Hypnose\n② Psychanalyse\n③ Cognitivo-comportementale\n④ EMDR\n⑤ Thérapie de groupe",
+      "definition": "① Hypnose\n② Psychanalyse\n③ Cognitivo-comportementale\n④ EMDR (mouvements oculaires)\n⑤ Thérapie de groupe",
       "idee_cle": "Les thérapies viennent ensuite.",
       "sources": [
         "Méthodes d'intervention dias 34-35"
@@ -525,7 +529,7 @@
       "id": "PTR-C09-Q001",
       "notion": "PTR-C09-N08",
       "type": "qcm",
-      "enonce": "Que signifie IPASU ?",
+      "enonce": "Que signifie IPASU ?",
       "choix": [
         "Information, proximité, accueil, sécurité, unité",
         "Instantanéité, proactivité, attentes, simplicité, urgence",
@@ -535,16 +539,16 @@
       ],
       "bonne": 2,
       "fin_fixe": 1,
-      "explication": "Instantanéité, proximité, attentes, simplicité et unité.\nLa proactivité est citée par le cours, mais sous l'instantanéité : ce n'est pas une lettre.\nCorrigé officiel inconnu : la réponse suit le cours et la majorité des votes.",
+      "explication": "Instantanéité, proximité, attentes, simplicité et unité.\nLa proactivité est citée par le cours, mais sous l'instantanéité : ce n'est pas une lettre.\nCorrigé officiel inconnu : la réponse suit le cours et la majorité des votes.",
       "difficulte": 2,
-      "source": "BDQ janvier 2026, QCM 12 ; BDQ août 2026, QCM 1 ; Méthodes d'intervention dia 8",
+      "source": "BDQ janvier 2026, QCM 12 ; BDQ août 2026, QCM 1 ; Méthodes d'intervention dia 8",
       "origine": "examen"
     },
     {
       "id": "PTR-C09-Q002",
       "notion": "PTR-C09-N06",
       "type": "qcm",
-      "enonce": "Que met-on en place lors des soins immédiats ?",
+      "enonce": "Que met-on en place lors des soins immédiats ?",
       "choix": [
         "Un débriefing",
         "Un defusing",
@@ -555,51 +559,51 @@
       ],
       "bonne": 1,
       "fin_fixe": 2,
-      "explication": "Les soins immédiats correspondent au defusing, ou désamorçage.\nLe cours écrit « pas de débriefing » à ce stade : le débriefing est post-immédiat.\nLa dissociation n'empêche pas d'agir : l'accueil sert justement à ramener la personne dans la réalité.\nUn autre schéma du cours place aussi le débriefing et la psychoéducation dans l'intervention « immédiate ».\nCorrigé officiel inconnu : la réponse suit les votes.",
+      "explication": "Les soins immédiats correspondent au defusing, ou désamorçage.\nLe cours écrit « pas de débriefing » à ce stade : le débriefing est post-immédiat.\nLa dissociation n'empêche pas d'agir : l'accueil sert justement à ramener la personne dans la réalité.\nUn autre schéma du cours place aussi le débriefing et la psychoéducation dans l'intervention « immédiate ».\nCorrigé officiel inconnu : la réponse suit le cours et la majorité des votes.",
       "difficulte": 2,
-      "source": "BDQ janvier 2026, QCM 14 ; Méthodes d'intervention dias 4-9",
+      "source": "BDQ janvier 2026, QCM 14 ; Méthodes d'intervention dias 4-9",
       "origine": "examen"
     },
     {
       "id": "PTR-C09-Q003",
       "notion": "PTR-C09-N04",
       "type": "ouverte",
-      "enonce": "Distinguez le defusing et le débriefing : moment, but et façon de faire.",
-      "reponse_modele": "① Le defusing, ou désamorçage.\nIl fait partie des soins immédiats, sur les lieux de l'événement.\nIl agit sur le stress : angoisse manifeste, inhibition ou sidération.\nSes deux fonctions sont l'accueil (ramener la personne dans la réalité) et l'interlocution (aider à mettre des mots), selon les principes IPASU.\nOn aide à ordonner le discours, sans questionner le ressenti.\n\n② Le débriefing.\nIl fait partie des soins post-immédiats : 24 à 72 h après, seulement lorsque la situation est stabilisée.\nC'est un bilan psychologique : la personne construit une signification personnelle de l'événement.\nOn parcourt les faits, les émotions et les pensées.\n\n③ Ce qu'ils ont en commun.\nLeur objectif final est l'élaboration du traumatisme et, si possible, la résolution du stress.\nIls peuvent être suivis de soins à long terme.",
+      "enonce": "Distinguez le defusing et le débriefing : moment, but et façon de faire.",
+      "reponse_modele": "① Le defusing, ou désamorçage.\nIl fait partie des soins immédiats, sur les lieux de l'événement.\nIl agit sur le stress : angoisse manifeste, inhibition ou sidération.\nSes deux fonctions sont l'accueil (ramener la personne dans la réalité) et l'interlocution (aider à mettre des mots), selon les principes IPASU.\nOn aide à ordonner le discours, sans questionner le ressenti.\n\n② Le débriefing.\nIl fait partie des soins post-immédiats : quelques jours après l'événement, seulement lorsque la situation est stabilisée.\nPrécisions du cours : au moins une nuit chez soi, 2 à 3 jours au maximum.\nC'est un bilan psychologique : la personne construit une signification personnelle de l'événement.\nOn parcourt les faits, les émotions et les pensées.\n\n③ Ce qu'ils ont en commun.\nLeur objectif final est l'élaboration du traumatisme et, si possible, la résolution du stress.\nIls peuvent être suivis de soins à long terme.",
       "criteres": [
         {
-          "texte": "Defusing : soins immédiats, sur les lieux",
+          "texte": "Defusing : soins immédiats, sur les lieux",
           "points": 2
         },
         {
-          "texte": "Defusing : accueil et interlocution, IPASU, sans questionner le ressenti",
+          "texte": "Defusing : accueil et interlocution, IPASU, sans questionner le ressenti",
           "points": 2.5
         },
         {
-          "texte": "Débriefing : post-immédiat (24 à 72 h après), situation stabilisée",
+          "texte": "Débriefing : post-immédiat, quelques jours après, seulement lorsque la situation est stabilisée",
           "points": 2
         },
         {
-          "texte": "Débriefing : signification personnelle ; faits, émotions, pensées",
+          "texte": "Débriefing : signification personnelle ; faits, émotions, pensées",
           "points": 2.5
         },
         {
-          "texte": "Objectif commun : élaboration, résolution du stress",
+          "texte": "Objectif commun : élaboration, résolution du stress",
           "points": 1
         }
       ],
       "longueur": "10 lignes environ",
-      "explication": "Commencez par le moment, puis le but.\nN'oubliez pas leur objectif commun : élaborer le traumatisme.",
+      "explication": "Commencez par le moment, puis le but.\nN'oubliez pas leur objectif commun : élaborer le traumatisme.",
       "difficulte": 2,
-      "source": "Méthodes d'intervention dias 4-9, 14, 24-25 ; Notes d'une étudiante, p. 82-85",
+      "source": "Méthodes d'intervention dias 4-9, 14, 24-25 ; Notes d'une étudiante, p. 82-85",
       "origine": "generee"
     },
     {
       "id": "PTR-C09-Q004",
       "notion": "PTR-C09-N19",
       "type": "ouverte",
-      "enonce": "Le débriefing : quelles erreurs faut-il éviter, quand est-il contre-indiqué et pourquoi est-il discuté ?",
-      "reponse_modele": "① Les erreurs.\nSe contenter du récit des faits : sans élaboration, le trauma est répété.\nRassurer au lieu d'écouter.\nRevenir sur le passé : la victime croit qu'on y cherche la cause de sa souffrance.\nLimiter ou interrompre l'entretien.\nIntervenir trop tôt : c'est une nouvelle violence.\n\n② Les contre-indications.\nUn diagnostic psychiatrique, un état de dissociation, une réaction neurovégétative très forte, une situation pas sécurisée.\n\n③ La controverse.\nSes effets immédiats sur le stress ne sont pas contestés.\nSon efficacité à long terme l'est : certains parlent même d'aggravation.\nIl y a peu d'études randomisées comparatives, et la formation des débriefers pose problème.\n\n④ Sa place.\nCe n'est ni une routine, ni une psychothérapie.\nIl est nécessaire mais pas suffisant : il amorce l'élaboration.",
+      "enonce": "Le débriefing : citez au moins trois erreurs à éviter et trois contre-indications, puis expliquez pourquoi il est discuté et quelle est sa place.",
+      "reponse_modele": "① Les erreurs.\nSe contenter du récit des faits : sans élaboration, le trauma est répété.\nRassurer au lieu d'écouter.\nRevenir sur le passé : la victime croit qu'on y cherche la cause de sa souffrance.\nLimiter ou interrompre l'entretien.\nIntervenir trop tôt : c'est une nouvelle violence.\n\n② Les contre-indications.\nUn diagnostic psychiatrique, un état de dissociation, une réaction neurovégétative très forte, une situation pas sécurisée.\n\n③ La controverse.\nSes effets immédiats sur le stress ne sont pas contestés.\nSon efficacité à long terme l'est : certains parlent même d'aggravation.\nIl y a peu d'études randomisées comparatives, et la formation des débriefers pose problème.\n\n④ Sa place.\nCe n'est ni une routine, ni une psychothérapie.\nIl est nécessaire mais pas suffisant : il amorce l'élaboration.",
       "criteres": [
         {
           "texte": "Au moins trois erreurs, dont le simple récit des faits",
@@ -614,12 +618,12 @@
           "points": 2.5
         },
         {
-          "texte": "Nécessaire mais pas suffisant ; pas une psychothérapie",
+          "texte": "Nécessaire mais pas suffisant ; pas une psychothérapie",
           "points": 2
         }
       ],
       "longueur": "12 lignes environ",
-      "explication": "Trois parties courtes suffisent.\nTerminez par sa vraie place : nécessaire, mais pas suffisant.",
+      "explication": "Trois parties courtes suffisent.\nTerminez par sa vraie place : nécessaire, mais pas suffisant.",
       "difficulte": 3,
       "source": "Méthodes d'intervention dias 25, 30-33",
       "origine": "generee"
@@ -628,7 +632,7 @@
       "id": "PTR-C09-Q005",
       "notion": "PTR-C09-N08",
       "type": "flash",
-      "enonce": "Quels sont les cinq principes IPASU ?",
+      "enonce": "Quels sont les cinq principes IPASU des soins immédiats ?",
       "reponse": "① Instantanéité (immédiateté)\n② Proximité\n③ Attentes\n④ Simplicité\n⑤ Unité",
       "explication": "La proactivité, prendre contact activement et sans attendre, fait partie de l'instantanéité.",
       "difficulte": 2,
@@ -639,9 +643,9 @@
       "id": "PTR-C09-Q006",
       "notion": "PTR-C09-N04",
       "type": "flash",
-      "enonce": "Quelles sont les trois grandes étapes de l'intervention après un traumatisme ?",
-      "reponse": "① Soins immédiats : defusing\n② Soins post-immédiats, dont le débriefing\n③ Soins à long terme",
-      "explication": "Leurs méthodes diffèrent, mais l'objectif final est le même : élaborer le traumatisme et, si possible, résoudre le stress.",
+      "enonce": "Quelles sont les trois grandes étapes de l'intervention après un traumatisme ?",
+      "reponse": "① Soins immédiats : defusing\n② Soins post-immédiats, dont le débriefing\n③ Soins à long terme",
+      "explication": "Leurs méthodes diffèrent, mais l'objectif final est le même : élaborer le traumatisme et, si possible, résoudre le stress.",
       "difficulte": 1,
       "source": "Méthodes d'intervention dia 4",
       "origine": "generee"
@@ -650,8 +654,8 @@
       "id": "PTR-C09-Q007",
       "notion": "PTR-C09-N07",
       "type": "flash",
-      "enonce": "Quelles sont les deux fonctions des soins immédiats, et que fait chacune ?",
-      "reponse": "① Accueil : ramener la personne dans la réalité, combler l'abandon et la solitude\n② Interlocution : l'aider à mettre des mots sur l'indicible",
+      "enonce": "Quelles sont les deux fonctions des soins immédiats, et que fait chacune ?",
+      "reponse": "① Accueil : ramener la personne dans la réalité, combler l'abandon et la solitude\n② Interlocution : l'aider à mettre des mots sur l'indicible",
       "explication": "L'accueil a des effets discrets, mais décisifs pour la suite.",
       "difficulte": 2,
       "source": "Méthodes d'intervention dias 5-7",
@@ -661,7 +665,7 @@
       "id": "PTR-C09-Q008",
       "notion": "PTR-C09-N09",
       "type": "qcm",
-      "enonce": "Un train déraille, il y a beaucoup de victimes. Que fait l'intervenant sur place ?",
+      "enonce": "Un train déraille, il y a beaucoup de victimes. Que fait l'intervenant sur place ?",
       "choix": [
         "Il questionne chacun sur son ressenti",
         "Il aide à ordonner le discours",
@@ -678,15 +682,15 @@
       "id": "PTR-C09-Q009",
       "notion": "PTR-C09-N10",
       "type": "qcm",
-      "enonce": "Dans les soins immédiats, quelle attitude ne fait pas partie de celles à éviter ?",
+      "enonce": "Dans les soins immédiats, laquelle de ces attitudes est recommandée ?",
       "choix": [
-        "Raconter une expérience semblable",
+        "Raconter sa propre expérience du même type",
         "Combler le sentiment de solitude",
-        "Parler de l'avenir de la victime",
-        "Forcer la compréhension de la situation"
+        "Parler d'autre chose, pour soulager la victime",
+        "Projeter la victime dans un avenir meilleur"
       ],
       "bonne": 1,
-      "explication": "Combler le sentiment de solitude est une fonction de l'accueil.\nLes trois autres figurent dans la liste des attitudes à éviter.",
+      "explication": "Combler le sentiment d'abandon et de solitude est une fonction de l'accueil.\nLes trois autres attitudes figurent dans la liste de ce qu'il faut éviter, même quand l'intention est bonne.",
       "difficulte": 2,
       "source": "Méthodes d'intervention dias 6, 12",
       "origine": "generee"
@@ -695,7 +699,7 @@
       "id": "PTR-C09-Q010",
       "notion": "PTR-C09-N02",
       "type": "flash",
-      "enonce": "Quels sont les cinq principaux besoins des victimes ?",
+      "enonce": "Quels sont les cinq principaux besoins des victimes ?",
       "reponse": "① Besoins primaires\n② Information\n③ Reconnaissance\n④ Partage social\n⑤ Rituel",
       "explication": "On les traite dans l'ordre dans lequel ils se présentent, et on répond dans le même registre.",
       "difficulte": 2,
@@ -706,15 +710,15 @@
       "id": "PTR-C09-Q011",
       "notion": "PTR-C09-N03",
       "type": "qcm",
-      "enonce": "Que se passe-t-il quand un besoin de la victime n'est pas satisfait ?",
+      "enonce": "Que se passe-t-il quand un besoin de la victime n'est pas satisfait ?",
       "choix": [
         "Il disparaît quand le suivant apparaît",
-        "Il revient, plus fréquent et plus intense",
-        "Il devient un besoin de rituel",
-        "Il doit recevoir une réponse d'un autre registre"
+        "Il revient, souvent sous une autre forme plus forte",
+        "Il se transforme en besoin de rituel",
+        "Il revient à l'identique, avec la même intensité"
       ],
       "bonne": 1,
-      "explication": "Il se présente à nouveau, souvent sous une autre forme, avec plus de fréquence et d'intensité.\nIl ne disparaît donc pas, et l'on répond dans le même registre.",
+      "explication": "Il se présente à nouveau, souvent sous une autre forme, plus forte en fréquence et en intensité.\nIl ne disparaît donc pas. La réponse doit être choisie dans le même registre que le besoin.",
       "difficulte": 2,
       "source": "Modèles dia 7",
       "origine": "generee"
@@ -723,7 +727,7 @@
       "id": "PTR-C09-Q012",
       "notion": "PTR-C09-N11",
       "type": "qcm",
-      "enonce": "Quel est le but du débriefing ?",
+      "enonce": "Selon le cours, quel est le but du débriefing psychologique d'un événement ?",
       "choix": [
         "Établir la vérité objective des faits",
         "Faire réciter l'événement dans l'ordre",
@@ -731,7 +735,7 @@
         "Donner au groupe une version commune"
       ],
       "bonne": 2,
-      "explication": "C'est un bilan psychologique : le patient trouve sa propre vérité, à partir de son passé et de ses expériences.\nCe n'est ni une vérité objective, ni un récit récité, ni une fable collective (Lebigot, 1998).",
+      "explication": "C'est un bilan psychologique : le patient trouve sa propre vérité, à partir de son passé et de ses expériences.\nCe n'est ni une vérité objective, ni un récit récité, ni une fable collective (Lebigot, 1998).",
       "difficulte": 2,
       "source": "Méthodes d'intervention dia 14",
       "origine": "generee"
@@ -740,9 +744,9 @@
       "id": "PTR-C09-Q013",
       "notion": "PTR-C09-N12",
       "type": "flash",
-      "enonce": "Pourquoi un débriefing ne doit-il être fait ni trop tôt, ni trop tard ?",
-      "reponse": "Trop tôt : c'est une nouvelle violence.\nTrop tard : les défenses sont construites et l'événement est reconstruit.",
-      "explication": "Le bon moment : 24 à 72 h après (notes d'une étudiante), seulement lorsque la situation est stabilisée.",
+      "enonce": "Pourquoi un débriefing ne doit-il être fait ni trop tôt, ni trop tard ?",
+      "reponse": "Trop tôt : c'est une nouvelle violence.\nTrop tard : les défenses sont construites et l'événement est reconstruit.",
+      "explication": "Le bon moment : quelques jours après l'événement, seulement lorsque la situation est stabilisée.\nAu plus tôt : la personne a dormi au moins une fois chez elle.\nAu plus tard : dans les 2 à 3 jours (notes de cours).",
       "difficulte": 2,
       "source": "Méthodes d'intervention dia 25",
       "origine": "generee"
@@ -751,9 +755,9 @@
       "id": "PTR-C09-Q014",
       "notion": "PTR-C09-N11",
       "type": "flash",
-      "enonce": "Quels sont les trois éléments parcourus pendant un débriefing ?",
+      "enonce": "Quels sont les trois éléments parcourus pendant un débriefing ?",
       "reponse": "① Les faits\n② Les émotions\n③ Les pensées",
-      "explication": "On se centre sur l'événement.\nS'arrêter aux faits est une erreur : il n'y a pas d'élaboration.",
+      "explication": "On se centre sur l'événement.\nS'arrêter aux faits est une erreur : il n'y a pas d'élaboration.",
       "difficulte": 1,
       "source": "Méthodes d'intervention dias 24, 30",
       "origine": "generee"
@@ -762,7 +766,7 @@
       "id": "PTR-C09-Q015",
       "notion": "PTR-C09-N15",
       "type": "qcm",
-      "enonce": "Pour quel groupe un débriefing collectif est-il le plus indiqué ?",
+      "enonce": "Pour quel groupe un débriefing collectif est-il le plus indiqué ?",
       "choix": [
         "Les passagers d'un train accidenté",
         "Les otages d'une même banque",
@@ -770,16 +774,16 @@
         "Une équipe d'usine après un accident"
       ],
       "bonne": 3,
-      "explication": "Il faut une histoire commune : une équipe d'usine se connaît et a vécu ensemble l'événement.\nPour les passagers, c'est l'événement qui crée le lien.\nLes otages (conflits) et les groupes d'élite font partie des contre-indications.",
+      "explication": "Il faut une histoire commune : une équipe d'usine se connaît et a vécu ensemble l'événement.\nPour les passagers, c'est l'événement qui crée le lien.\nLes otages (conflits) et les groupes d'élite font partie des contre-indications.",
       "difficulte": 3,
-      "source": "Méthodes d'intervention dias 26-28 ; Notes d'une étudiante, p. 85",
+      "source": "Méthodes d'intervention dias 26-28 ; Notes d'une étudiante, p. 85",
       "origine": "generee"
     },
     {
       "id": "PTR-C09-Q016",
       "notion": "PTR-C09-N15",
       "type": "flash",
-      "enonce": "Quelles sont les modalités d'un débriefing collectif ?",
+      "enonce": "Quelles sont les modalités d'un débriefing collectif ?",
       "reponse": "① Sur le lieu du groupe\n② Seulement ceux qui ont vécu ensemble l'événement\n③ Groupe non scindé\n④ Deux débriefers\n⑤ Un seul débriefing",
       "explication": "On peut ensuite proposer un groupe de parole et un entretien individuel.",
       "difficulte": 3,
@@ -790,9 +794,9 @@
       "id": "PTR-C09-Q017",
       "notion": "PTR-C09-N18",
       "type": "flash",
-      "enonce": "Quelles sont les quatre contre-indications au débriefing ?",
+      "enonce": "Quelles sont les quatre contre-indications au débriefing, en dehors de celles du débriefing collectif ?",
       "reponse": "① Diagnostic psychiatrique\n② État de dissociation\n③ Réaction neurovégétative très forte\n④ Situation pas sécurisée",
-      "explication": "Le débriefing collectif en a d'autres : conflits, membre responsable de l'événement, groupes d'élite.",
+      "explication": "Le débriefing collectif en a d'autres : conflits, membre responsable de l'événement, groupes d'élite.",
       "difficulte": 2,
       "source": "Méthodes d'intervention dia 31",
       "origine": "generee"
@@ -801,7 +805,7 @@
       "id": "PTR-C09-Q018",
       "notion": "PTR-C09-N17",
       "type": "qcm",
-      "enonce": "« Le positif, c'est que vous vous en êtes sorti. » Quelle erreur de débriefing cette phrase illustre-t-elle ?",
+      "enonce": "« Le positif, c'est que vous vous en êtes sorti. » Quelle erreur de débriefing cette phrase illustre-t-elle ?",
       "choix": [
         "Se contenter du récit des faits",
         "Rassurer au lieu d'écouter",
@@ -818,15 +822,15 @@
       "id": "PTR-C09-Q019",
       "notion": "PTR-C09-N19",
       "type": "qcm",
-      "enonce": "Dans la controverse sur le débriefing, qu'est-ce qui n'est pas contesté ?",
+      "enonce": "Malgré la controverse sur le débriefing, quel point n'est pas contesté ?",
       "choix": [
         "Son efficacité à long terme",
         "Ses effets immédiats sur le stress",
-        "Son usage systématique",
-        "Sa capacité à remplacer une thérapie"
+        "La formation des débriefers",
+        "La solidité des études comparatives"
       ],
       "bonne": 1,
-      "explication": "Ses effets immédiats sur le stress sont admis.\nSon efficacité à long terme est discutée : nulle, voire négative.\nIl n'est pas suffisant à lui seul et ne doit pas être une routine.",
+      "explication": "Ses effets immédiats sur le stress sont admis.\nSon efficacité à long terme est discutée : nulle, voire une aggravation.\nIl existe peu d'études randomisées comparatives, et la formation des débriefers pose problème.",
       "difficulte": 2,
       "source": "Méthodes d'intervention dias 32-33",
       "origine": "generee"
@@ -835,7 +839,7 @@
       "id": "PTR-C09-Q020",
       "notion": "PTR-C09-N14",
       "type": "qcm",
-      "enonce": "Lequel de ces moyens est cité comme outil de débriefing émotionnel ?",
+      "enonce": "Lequel de ces moyens est cité comme outil de débriefing émotionnel ?",
       "choix": [
         "Parler avec des proches",
         "Tenir un journal intime",
@@ -855,8 +859,8 @@
       "id": "PTR-C09-Q021",
       "notion": "PTR-C09-N01",
       "type": "flash",
-      "enonce": "Quels sont les quatre principes de la psychiatrie de l'avant ?",
-      "reponse": "① Immédiateté\n② Proximité\n③ Expectancy : parier sur la guérison\n④ Simplicité",
+      "enonce": "Quels sont les quatre principes de la psychiatrie de l'avant ?",
+      "reponse": "① Immédiateté\n② Proximité\n③ Expectancy : parier sur la guérison\n④ Simplicité",
       "explication": "Ils datent des guerres, quand les troubles psychiques vidaient les armées.\nOn retrouve l'immédiateté, la proximité et la simplicité dans IPASU.",
       "difficulte": 2,
       "source": "Méthodes d'intervention dias 2-3",
@@ -866,8 +870,8 @@
       "id": "PTR-C09-Q022",
       "notion": "PTR-C09-N20",
       "type": "flash",
-      "enonce": "Quelles thérapies le cours cite-t-il pour les soins à long terme ?",
-      "reponse": "① Hypnose\n② Psychanalyse\n③ Thérapie cognitivo-comportementale\n④ EMDR\n⑤ Thérapie de groupe",
+      "enonce": "Quelles thérapies le cours cite-t-il pour les soins à long terme ?",
+      "reponse": "① Hypnose\n② Psychanalyse\n③ Thérapie cognitivo-comportementale\n④ EMDR (mouvements oculaires)\n⑤ Thérapie de groupe",
       "explication": "Le cours les nomme sans les détailler.",
       "difficulte": 2,
       "source": "Méthodes d'intervention dia 35",
