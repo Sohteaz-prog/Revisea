@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" role="img" aria-label="Variable modératrice et variable médiatrice">
+<title>Variable modératrice et variable médiatrice</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="520" fill="#FFFFFF"/>
+<text x="300" y="28" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Variable modératrice</text>
+<rect x="20" y="50" width="200" height="70" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="380" y="50" width="200" height="70" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="200" y="170" width="200" height="70" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="120" y="80" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">X : facteurs</text>
+<text x="120" y="101" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">biologiques</text>
+<text x="480" y="80" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Y : maladie</text>
+<text x="480" y="101" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mentale</text>
+<text x="300" y="200" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Z : variables</text>
+<text x="300" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psycho-sociales</text>
+<path d="M222,85 L376,85" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M300,168 L300,92" stroke="#1A1C20" stroke-width="2.6" stroke-dasharray="6 5" fill="none" marker-end="url(#f)"/>
+<text x="300" y="270" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Z change la force (ou le sens) de l&#x27;effet de X sur Y.</text>
+<path d="M20,296 L580,296" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="300" y="334" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Variable médiatrice</text>
+<rect x="20" y="356" width="160" height="70" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="220" y="356" width="160" height="70" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="420" y="356" width="160" height="70" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="100" y="398" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">X</text>
+<text x="300" y="398" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Z</text>
+<text x="500" y="398" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Y</text>
+<path d="M182,391 L216,391" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M382,391 L416,391" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="300" y="462" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Z explique comment et pourquoi</text>
+<text x="300" y="483" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">X a un effet sur Y.</text>
+</svg>

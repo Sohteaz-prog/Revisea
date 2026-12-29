@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" role="img" aria-label="L&#x27;anxiété sociale, organisée de façon hiérarchique">
+<title>L&#x27;anxiété sociale, organisée de façon hiérarchique</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="520" fill="#FFFFFF"/>
+<rect x="180" y="10" width="240" height="50" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="300" y="42" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété sociale</text>
+<rect x="15" y="105" width="270" height="64" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="315" y="105" width="270" height="64" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="150" y="132" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété de</text>
+<text x="150" y="155" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">performance</text>
+<text x="450" y="132" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété liée aux</text>
+<text x="450" y="155" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">interactions sociales</text>
+<path d="M300,60 L300,82" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M150,82 L450,82" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M150,82 L150,105" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M450,82 L450,105" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M27,169 L27,409" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="45" y="192" width="240" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<path d="M27,225 L45,225" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="165" y="220" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Travailler</text>
+<text x="165" y="241" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">en étant observé</text>
+<rect x="45" y="284" width="240" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<path d="M27,317 L45,317" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="165" y="312" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Se produire</text>
+<text x="165" y="333" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">devant un public</text>
+<rect x="45" y="376" width="240" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<path d="M27,409 L45,409" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="165" y="404" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Écrire, lire, manger ou</text>
+<text x="165" y="425" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">boire en étant observé</text>
+<path d="M327,169 L327,409" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="345" y="192" width="240" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<path d="M327,225 L345,225" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="465" y="220" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Rencontrer de</text>
+<text x="465" y="241" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">nouvelles personnes</text>
+<rect x="345" y="284" width="240" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<path d="M327,317 L345,317" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="465" y="312" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parler à une personne</text>
+<text x="465" y="333" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qui nous attire</text>
+<rect x="345" y="376" width="240" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<path d="M327,409 L345,409" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="465" y="404" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Entrer dans une pièce où</text>
+<text x="465" y="425" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">d&#x27;autres sont présents</text>
+<text x="300" y="498" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">En bas : les expériences qui provoquent une peur ou un malaise forts.</text>
+</svg>
