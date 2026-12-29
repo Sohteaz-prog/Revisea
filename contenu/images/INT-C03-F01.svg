@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 222" width="560" height="222" role="img" aria-label="Trajectoire d&#x27;un trouble : phases avant et après la phase symptomatique">
+<title>Trajectoire d&#x27;un trouble : phases avant et après la phase symptomatique</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="222" fill="#FFFFFF"/>
+<path d="M10,120 L550,120" stroke="#7A4CCF" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<rect x="26" y="85" width="92" height="70" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="130" y="85" width="92" height="70" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="234" y="85" width="92" height="70" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="338" y="85" width="92" height="70" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="442" y="85" width="92" height="70" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="280" y="104" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phase</text>
+<text x="280" y="123" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sympto-</text>
+<text x="280" y="142" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">matique</text>
+<path d="M26,70 L222,70" stroke="#7A4CCF" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+<path d="M338,70 L534,70" stroke="#7A4CCF" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+<text x="124" y="38" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phases</text>
+<text x="124" y="59" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">avant</text>
+<text x="436" y="38" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phases</text>
+<text x="436" y="59" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">après</text>
+<text x="280" y="188" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Moment où le diagnostic</text>
+<text x="280" y="209" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">est donné</text>
+<path d="M280,172 L280,159" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>
