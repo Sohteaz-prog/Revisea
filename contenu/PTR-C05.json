@@ -7,8 +7,8 @@
   "mise_a_jour": "2026-12-29",
   "dernier_id": {
     "notion": 35,
-    "question": 30,
-    "reference": 10
+    "question": 31,
+    "reference": 11
   },
   "cours": [
     {
@@ -25,13 +25,14 @@
     },
     {
       "titre": "2. Sensibilisation et immunisation : deux théories opposées (Fossion et al., 2015)",
-      "texte": "![Sensibilisation et immunisation, schéma ajouté](images/PTR-C05-F01.svg)\n\n#### La sensibilisation\n\nL'exposition **répétée** à divers traumatismes **dégrade** les capacités de résilience. L'accumulation les **érode** petit à petit.\n\n#### L'immunisation\n\nCertaines personnes supportent **de mieux en mieux** les épisodes traumatiques, comme si chacun « **dopait** » leur résilience.\n\n**À nuancer** : la plupart de ces personnes « immunes » consomment plus souvent **trop d'alcool et de tabac**, parfois avec des **comportements extrêmement violents**.\n\n**Ce qu'il faut en retenir** : la discussion n'est pas tranchée, on reste au **cas par cas**.³",
+      "texte": "![Sensibilisation et immunisation, schéma ajouté](images/PTR-C05-F01.svg)\n\n#### La sensibilisation\n\nL'exposition **répétée** à divers traumatismes **dégrade** les capacités de résilience. L'accumulation les **érode** petit à petit.\n\n#### L'immunisation\n\nCertaines personnes supportent **de mieux en mieux** les épisodes traumatiques, comme si chacun « **dopait** » leur résilience.\n\n**À nuancer** : la plupart de ces individus « **immuns** » consomment plus souvent **trop d'alcool et de tabac**, parfois avec des **comportements extrêmement violents**.\n\n> **« Immun »**, le mot du cours : qui possède l'immunité. « Immunisé » a le même sens et s'emploie plus souvent (Office québécois de la langue française).\n\n**Ce qu'il faut en retenir** : la discussion n'est pas tranchée, on reste au **cas par cas**.¹ ³",
       "notions": [
         "PTR-C05-N02",
         "PTR-C05-N03"
       ],
       "sources": [
         "Facteurs dia 3",
+        "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 39"
       ],
       "refs": [
@@ -40,7 +41,7 @@
     },
     {
       "titre": "3. Trois facteurs majeurs reconnus (Gillespie et al., 2009)",
-      "texte": "![Trois facteurs majeurs, schéma ajouté](images/PTR-C05-F02.svg)\n\n1. Les **caractéristiques de l'événement** potentiellement traumatisant.\n2. Les **caractéristiques de l'individu** : ses capacités de résilience et de vulnérabilité, influencées par le **type de personnalité**.\n3. Les **réactions péritraumatiques** : comment la personne a réagi au moment de l'événement.",
+      "texte": "![Trois facteurs majeurs, schéma ajouté](images/PTR-C05-F02.svg)\n\n1. Les **caractéristiques de l'événement** potentiellement traumatisant.\n2. Les **caractéristiques de l'individu** : ses capacités de résilience et de vulnérabilité, influencées par le **type de personnalité**.\n3. Les **réactions péritraumatiques** : comment la personne a réagi au moment de l'événement.\n\n#### Le plan de la suite\n\n| Facteur | Où le trouver |\n|---|---|\n| **Événement** | Sections 4 et 5 |\n| **Réactions péritraumatiques** | Section 6 |\n| **Individu** | Sections 7 à 18 |",
       "notions": [
         "PTR-C05-N04"
       ],
@@ -54,50 +55,56 @@
     },
     {
       "titre": "4. Risques liés à l'événement",
-      "texte": "| Caractéristique | Ce qui augmente le risque³ |\n|---|---|\n| **Type** : catastrophe naturelle, agression, négligence… | Une **implication humaine** dans la cause |\n| **Intentionnalité** de l'auteur | Une **intention de nuire**, plutôt qu'un accident |\n| **Degré de violence** | Plus l'événement est violent |\n| **Choix de la victime** : fortuit ou délibéré | Avoir été **choisi** par l'agresseur² |\n| **Un individu ou une collectivité** | Être **seul** : la collectivité protège |\n| **Degré d'implication** | Être **impliqué** plutôt que témoin |\n| **Lésions physiques** | Chaque regard sur les marques **rappelle** l'événement |\n\nLes dias donnent la colonne de gauche. Celle de droite vient du cours oral.³\n\n**Pourquoi la collectivité protège** : une piste est le **support social**. Chez l'enfant et l'adolescent, le cours dit qu'il protège surtout lors d'événements **collectifs**. Une catastrophe reste pourtant traumatogène, par exemple par l'impression de « fin du monde ».³\n\n> **Écart entre les supports** : deux synthèses d'années précédentes contiennent une phrase inverse (« plus traumatisants que les événements individuels »). Le cours, lui, cite le critère sans en donner le sens.",
+      "texte": "| Caractéristique | Ce qui augmente le risque³ |\n|---|---|\n| **Type** : catastrophe naturelle, agression, négligence… | Une **implication humaine** dans la cause : un attentat plus qu'une catastrophe naturelle |\n| **Intentionnalité** de l'auteur | Une **intention de nuire**, plutôt qu'un accident |\n| **Degré de violence** | Plus l'événement est violent |\n| **Choix de la victime** : fortuit ou délibéré | Avoir été **choisi** par l'agresseur, plutôt que victime du hasard² |\n| **Un individu ou une collectivité** | Être **seul** : la collectivité protège |\n| **Degré d'implication** | Être **victime** plutôt que témoin |\n| **Lésions physiques** | Chaque regard sur les marques **rappelle** l'événement |\n\nLes dias donnent la colonne de gauche. Celle de droite vient du cours oral.¹ ³\n\n**Pourquoi la collectivité protège** : une piste est le **support social**. Chez l'enfant et l'adolescent, le cours dit qu'il protège surtout lors d'événements **collectifs**. Une catastrophe reste pourtant traumatogène, par exemple par l'impression de « fin du monde ».³\n\n> **Écart entre les supports** : deux synthèses d'années précédentes contiennent une phrase inverse (« plus traumatisants que les événements individuels »). Suivre le cours de cette année : la collectivité **protège**.¹ ³",
       "notions": [
         "PTR-C05-N05"
       ],
       "sources": [
         "Facteurs dias 5, 34",
-        "² Synthèse d'Amel, 2025-2026, p. 91",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 91-92",
         "³ Notes d'une étudiante, p. 26-27, 39"
       ]
     },
     {
       "titre": "5. Événement intentionnel ou non : l'évolution du PTSD (Santiago et al., 2013)",
-      "texte": "Des études **longitudinales** ont mesuré la **prévalence** du PTSD (DSM-5) pendant l'année qui suit l'événement. Le tableau donne les prévalences **médianes**.\n\n| Mois | Intentionnel | Non intentionnel |\n|---|---|---|\n| **1** | 12 % | 30 % |\n| **3** | 17 % | 18 % |\n| **6** | 19 % | 13 % |\n| **12** | 23 % | 14 % |\n\n**Ce qu'il faut en retenir** :\n\n- Après un événement **non intentionnel**, le PTSD est fréquent au début, puis il **diminue**. La personne se dit qu'elle était « **au mauvais endroit au mauvais moment** ».³\n- Après un événement **intentionnel**, il **augmente** avec le temps.\n- Les courbes se croisent vers **trois mois**.\n\n**Une limite** : les études portent sur des événements très différents, or la prévalence change selon l'événement. La **violence sexuelle** entraîne le plus de PTSD. La **méthode** compte aussi : une personne qui répond elle-même déclare plus de symptômes que ce qu'un évaluateur externe relève.³\n\n> **Complément (Santiago et al., 2013)** : les auteurs restent prudents. L'écart peut aussi venir des populations comparées et de la gravité de l'exposition.\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages. La tendance suffit.",
+      "texte": "Des études **longitudinales** ont mesuré la **prévalence** du PTSD (DSM-5) pendant l'année qui suit l'événement. Le tableau donne les prévalences **médianes**.\n\n| Mois | Intentionnel | Non intentionnel |\n|---|---|---|\n| **1** | 12 % | 30 % |\n| **3** | 17 % | 18 % |\n| **6** | 19 % | 13 % |\n| **12** | 23 % | 14 % |\n\n**Ce qu'il faut en retenir** :\n\n- Après un événement **non intentionnel**, le PTSD est fréquent au début, puis il **diminue**. La personne se dit qu'elle était « **au mauvais endroit au mauvais moment** ».³\n- Après un événement **intentionnel**, il **augmente** avec le temps.\n- Les courbes se croisent vers **trois mois**.\n\n#### Deux limites\n\n1. **Des événements très différents** sont comparés, par exemple un viol et un accident.¹ Or la prévalence change beaucoup selon l'événement : la **violence sexuelle** entraîne le plus de PTSD.¹ ³\n2. **La méthode** change le résultat : une personne qui répond elle-même déclare plus de symptômes que ce qu'un évaluateur externe relève.¹ ³\n\n> **Complément (Santiago et al., 2013)** : les auteurs restent prudents. L'écart peut aussi venir des populations comparées et de la gravité de l'exposition.\n\n> **Complément (Schincariol et al., 2024)**, citée au cours¹ : la prévalence varie fortement d'un événement à l'autre. La plus haute suit les **violences sexuelles**.\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages. La tendance suffit.",
       "notions": [
         "PTR-C05-N06"
       ],
       "sources": [
         "Facteurs dia 6",
+        "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 40"
       ],
       "refs": [
-        "PTR-C05-R03"
+        "PTR-C05-R03",
+        "PTR-C05-R11"
       ]
     },
     {
       "titre": "6. Détresse péritraumatique : les signes qui prédisent",
-      "texte": "C'est ce que la personne ressent **sur le moment ou juste après**, jusqu'à 24 à 72 h.³\n\n#### Des indices prédictifs, observés dans l'immédiat\n\n1. **Réactions de stress dépassé** : la personne est en surcharge.²\n2. **Dissociation**.\n3. **Effroi**.\n4. **État de stress aigu**.\n5. **Fréquence cardiaque** : plus elle est élevée au moment de l'événement, plus le risque augmente.³\n\n#### À quoi reconnaît-on la dissociation ?\n\nLa perception du **temps**, du **lieu** et de **soi** est altérée. Les signes :\n\n- stupeur ;\n- hébétude ;\n- déréalisation ;\n- confusion ;\n- dépersonnalisation ;\n- désorientation.\n\n**L'essentiel** : la dissociation est un facteur prédictif **majeur**.² Elle n'est pas « tout ou rien » : **plus** la personne a dissocié, **plus** le risque est élevé.³ Le chapitre Définitions et diagnostic la décrit en détail.",
+      "texte": "C'est ce que la personne ressent **sur le moment ou juste après**, jusqu'à 24 à 72 h.¹ ³\n\n#### Des indices prédictifs, observés dans l'immédiat\n\n1. **Réactions de stress dépassé** : la personne est en surcharge.²\n2. **Dissociation**.\n3. **Effroi**.\n4. **État de stress aigu**.\n5. **Fréquence cardiaque** : plus elle est élevée au moment de l'événement, plus le risque augmente.³\n\n**Ces cinq signes n'ont pas le même poids.** Le cours les donne dans une seule liste. Mais la **dissociation** est le signe **majeur**.² L'**effroi** et l'**état de stress aigu** sont des formes fréquentes de ces réactions.²\n\n#### À quoi reconnaît-on la dissociation ?\n\nLa perception du **temps**, du **lieu** et de **soi** est altérée. Les signes :\n\n- stupeur ;\n- hébétude ;\n- déréalisation ;\n- confusion ;\n- dépersonnalisation ;\n- désorientation.\n\n**L'essentiel** : la dissociation n'est pas « tout ou rien » : **plus** la personne a dissocié, **plus** le risque est élevé.³ Le chapitre Définitions et diagnostic la décrit en détail.",
       "notions": [
         "PTR-C05-N07"
       ],
       "sources": [
         "Facteurs dia 7",
+        "¹ Notes de cours",
         "² Synthèse d'Amel, 2025-2026, p. 92",
         "³ Notes d'une étudiante, p. 39-40"
       ]
     },
     {
       "titre": "7. Risques liés à la personne : trois facteurs de majoration",
-      "texte": "1. Le **sexe féminin** (Pratchett et al., 2010 ; Trevillion et al., 2012).\n2. Les **antécédents psychiatriques**.\n3. La **faiblesse du niveau socio-économique**.",
+      "texte": "Par ordre de priorité¹ :\n\n1. Le **sexe féminin** (Pratchett et al., 2010 ; Trevillion et al., 2012) : sections 8 à 16.\n2. Les **antécédents psychiatriques** : section 17.\n3. La **faiblesse du niveau socio-économique** : le cours la nomme sans la développer. Avec un niveau plus élevé, les symptômes sont moins forts.²\n\nLa section 18 ajoute la **personnalité** et les **facteurs sociaux**.",
       "notions": [
         "PTR-C05-N08"
       ],
       "sources": [
         "Facteurs dia 8",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 92",
         "Aussi : notes d'une étudiante, p. 40"
       ]
     },
@@ -118,12 +125,12 @@
     },
     {
       "titre": "9. Hypothèse 1 : le type d'événement",
-      "texte": "Hommes et femmes ne vivent **pas les mêmes événements**.\n\n- **Hommes** : combats, accidents, menaces armées.\n- **Femmes** : attentats à la pudeur, violences sexuelles, viols.\n\n#### L'exposition change avec l'âge\n\n1. **Adolescence** : les garçons sont plus exposés ; les filles risquent plus l'**agression sexuelle**.\n2. **À partir de 30 ans** : la courbe **s'inverse**, les femmes sont plus exposées, surtout à des événements sexuels.³\n3. **Après 55 ans** : plus de différence.\n\n#### Une explication insuffisante\n\nLa **violence sexuelle** entraîne un risque élevé de PTSD. Mais elle **n'explique pas** l'écart entre hommes et femmes (Breslau et al., 1999 ; Fullerton et al., 2001).\n\n> **Complément (Breslau et al., 1999)** : à type d'événement comparable, le risque reste environ deux fois plus élevé chez les femmes. L'écart est le plus net après une **agression**.",
+      "texte": "Hommes et femmes ne vivent **pas les mêmes événements**.\n\n- **Hommes** : combats, accidents, menaces armées. Au total, ils sont **plus exposés**.\n- **Femmes** : attentats à la pudeur, violences sexuelles, viols.\n\n#### L'exposition change avec l'âge\n\n1. **Adolescence** : les garçons sont plus exposés ; les filles risquent plus l'**agression sexuelle**.\n2. **À partir de 30 ans** : la courbe **s'inverse**, les femmes sont plus exposées, surtout à des événements sexuels.³\n3. **Après 55 ans** : plus de différence.\n\n#### Une explication insuffisante\n\nLa **violence sexuelle** entraîne un risque élevé de PTSD. Mais elle **n'explique pas** l'écart entre hommes et femmes (Breslau et al., 1999 ; Fullerton et al., 2001).\n\n> **Complément (Breslau et al., 1999)** : à type d'événement comparable, le risque reste environ deux fois plus élevé chez les femmes. L'écart est le plus net après une **agression**.",
       "notions": [
         "PTR-C05-N10"
       ],
       "sources": [
-        "Facteurs dias 11-13",
+        "Facteurs dias 11-13, 24",
         "³ Notes d'une étudiante, p. 41"
       ],
       "refs": [
@@ -132,12 +139,13 @@
     },
     {
       "titre": "10. Hypothèse 2 : le support social",
-      "texte": "Les femmes seraient **moins soutenues** par leur famille et leur entourage.\n\n- Cela dépend aussi de l'**événement** : on raconte un accident de voiture, pas une agression sexuelle à tout le monde.²\n- Le sentiment de **honte** empêche de parler.\n\n#### Trois notions à distinguer³\n\n1. **Support réel** : l'aide effectivement apportée par les proches.\n2. **Support perçu** : le sentiment de pouvoir compter sur quelqu'un.\n3. **Attentes** : attendre du soutien et se retrouver **seul** aggrave la détresse.\n\nLes hommes attendent souvent **moins** de soutien, et vivent plus souvent des événements qu'ils peuvent **partager**.³",
+      "texte": "Les femmes seraient **moins soutenues** par leur famille et leur entourage.\n\nCela dépend aussi de l'**événement**² :\n\n- un **accident** se raconte facilement, et ses blessures se **voient** : cela attire le soutien¹ ;\n- une **agression sexuelle** se partage difficilement, à cause de la **honte** : l'entourage ne sait pas, donc n'aide pas.¹ ²\n\n#### Trois notions à distinguer³\n\n1. **Support réel** : l'aide effectivement apportée par les proches.\n2. **Support perçu** : le sentiment de pouvoir compter sur quelqu'un.\n3. **Attentes** : attendre du soutien et se retrouver **seul** aggrave la détresse.\n\nLes femmes attendent **plus** de soutien que les hommes, et se sentent donc plus vite **moins soutenues**.¹ Les hommes vivent plus souvent des événements qu'ils peuvent **partager**.³",
       "notions": [
         "PTR-C05-N11"
       ],
       "sources": [
         "Facteurs dia 14",
+        "¹ Notes de cours",
         "² Synthèse d'Amel, 2025-2026, p. 94",
         "³ Notes d'une étudiante, p. 41"
       ]
@@ -154,24 +162,27 @@
       ]
     },
     {
-      "titre": "12. Hypothèse 4 : la neurobiologie et la génétique",
-      "texte": "#### Une part d'hérédité\n\nDes différences **génétiques** expliqueraient une partie de la vulnérabilité au PTSD (30 à 40 %, taux hors examen).\n\n**Attention** : cela porte sur les différences **dans une population**. Un enfant n'a pas 30 à 40 % de risque parce que son parent a un PTSD.³\n\n#### Trois systèmes en jeu\n\n| Système | Rôle |\n|---|---|\n| **Sérotoninergique** | Régulation des **émotions** |\n| **Catécholaminergique**, surtout la **dopamine** | **Attention**, vigilance, éveil, sommeil |\n| **Cortisol** | Régulation du **stress** |\n\nIls ne fonctionneraient pas de la même façon chez les hommes et chez les femmes.",
+      "titre": "12. Hypothèse 4 : la neuropsychobiologie et la génétique",
+      "texte": "#### Une part d'hérédité\n\nDes différences **génétiques** expliqueraient une partie de la vulnérabilité au PTSD (30 à 40 %, taux hors examen).\n\n**Attention** : cela porte sur les différences **dans une population**. Un enfant n'a pas 30 à 40 % de risque parce que son parent a un PTSD.³\n\n#### Trois systèmes en jeu\n\n| Système | Rôle |\n|---|---|\n| **Sérotoninergique** | Régulation des **émotions** |\n| **Catécholaminergique**, surtout la **dopamine** | **Attention**, vigilance, éveil, sommeil |\n| **Cortisol** | Régulation du **stress** |\n\nIls ne fonctionneraient pas de la même façon chez les hommes et chez les femmes. Exemple : après l'événement, le **cortisol** serait plus élevé chez les femmes.¹",
       "notions": [
         "PTR-C05-N13"
       ],
       "sources": [
         "Facteurs dias 16-17",
+        "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 42"
       ]
     },
     {
       "titre": "13. Que vaut le genre comme explication ?",
-      "texte": "| Ce qui explique le PTSD | Part |\n|---|---|\n| **Genre** | 2 % |\n| **Type d'événement** | 16,7 % |\n| **Intensité et fréquence** de l'événement | 23,3 % |\n| **Inconnu** | 62 % |\n\n> **Hors examen (réponse de la titulaire)** : ces pourcentages. L'ordre suffit. Leur total dépasse 100 % : ils sont donc approximatifs.\n\n**Ce qu'il faut en retenir** :\n\n1. Le genre explique une **très petite part**, bien moins que l'événement.\n2. La plus grande part reste **inexpliquée**.\n3. Pourtant, si l'on compare des événements **de même type**, le risque double des femmes **demeure**.\n\n**Deux pistes** : une plus grande vulnérabilité au **stress émotionnel** et, peut-être, une plus grande capacité à élaborer des **souvenirs émotionnels**.",
+      "texte": "| Ce qui explique le PTSD | Part |\n|---|---|\n| **Genre** | 2 % |\n| **Type d'événement** | 16,7 % |\n| **Intensité et fréquence** de l'événement | 23,3 % |\n| **Inconnu** | 62 % |\n\n> **Hors examen (réponse de la titulaire)** : ces pourcentages. L'ordre suffit. Leur total dépasse 100 % : ils sont donc approximatifs.\n\n**Ce qu'il faut en retenir** :\n\n1. Le genre explique une **très petite part**, bien moins que l'événement.\n2. La plus grande part reste **inexpliquée**.\n3. Pourtant, si l'on compare des événements **de même type**, le risque double des femmes **demeure**.\n\n**Deux pistes** : une plus grande vulnérabilité au **stress émotionnel** et, peut-être, une plus grande capacité à élaborer des **souvenirs émotionnels**. Exemple : devant le film d'une agression, les femmes racontent plus les **émotions**, les hommes plus les **faits**.¹ ²",
       "notions": [
         "PTR-C05-N14"
       ],
       "sources": [
         "Facteurs dia 18",
+        "¹ Notes de cours",
+        "² Synthèse d'Amel, 2025-2026, p. 95",
         "Aussi : notes d'une étudiante, p. 42"
       ]
     },
@@ -189,12 +200,13 @@
     },
     {
       "titre": "15. Construction sociale des réactions émotionnelles : les arguments",
-      "texte": "#### L'exemple de l'armée et de la police\n\n1. **Pas de différence** de PTSD entre hommes et femmes (Lilly et al., 2009 ; Pole et al., 2001 ; Brewin et al., 2000 ; Sutker et al., 1995).\n2. Les femmes y ont **moins** de PTSD que les femmes **civiles**.\n3. Elles y pratiquent la **suppression émotionnelle**, comme les hommes : garder son sang-froid fait partie du métier.³\n\n**Donc** : la différence hommes-femmes ne serait **pas uniquement biologique**.\n\n#### Cette régulation a un coût\n\nLes femmes policières développent plus de **troubles psychosomatiques**, comme les hommes. Ces troubles **masquent** alors le trauma.³ La suppression émotionnelle est donc **inadaptée**.\n\n> **Complément (Lilly et al., 2009)** : chez les policières, la détresse au moment du trauma est plus étroitement **liée aux plaintes physiques** que chez les civiles.",
+      "texte": "#### L'exemple de l'armée et de la police\n\n1. **Pas de différence** de PTSD entre hommes et femmes (Lilly et al., 2009 ; Pole et al., 2001 ; Brewin et al., 2000 ; Sutker et al., 1995).\n2. Les femmes y ont **moins** de PTSD que les femmes **civiles**.\n3. Elles y pratiquent la **suppression émotionnelle**, comme les hommes : garder son sang-froid fait partie du métier.³\n\n**Donc** : la différence hommes-femmes ne serait **pas uniquement biologique**.\n\n#### Cette régulation a un coût\n\nLes femmes policières développent plus de **troubles psychosomatiques**, comme les hommes. L'émotion s'exprime **autrement**, par le corps.¹ Ces troubles **masquent** alors le trauma.¹ ³ La suppression émotionnelle est donc **inadaptée** : elle ne protège pas vraiment.¹\n\n> **Complément (Lilly et al., 2009)** : chez les policières, la détresse au moment du trauma est plus étroitement **liée aux plaintes physiques** que chez les civiles.",
       "notions": [
         "PTR-C05-N17"
       ],
       "sources": [
         "Facteurs dias 22-23",
+        "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 43"
       ],
       "refs": [
@@ -203,31 +215,33 @@
     },
     {
       "titre": "16. Différences hommes-femmes : la conclusion du cours",
-      "texte": "1. Les **hommes** sont plus **exposés**, sauf à la **violence sexuelle**. Être un homme est donc un facteur de risque, surtout à l'**adolescence** ou chez le **jeune adulte**.\n2. Les **femmes** ressentent le **même événement** comme plus **menaçant**. Quand on tient compte de ces **éléments subjectifs**, la différence **disparaît**.\n3. La dimension **sociale** compte : l'**éducation** des enfants, la **profession**, l'**image de la femme** dans la société.\n4. La société moderne garde beaucoup d'**implicite** : le **sexisme ambivalent**, tantôt bienveillant, tantôt malveillant.²",
+      "texte": "1. Les **hommes** sont plus **exposés**, sauf à la **violence sexuelle**. Être un homme est donc un facteur de risque, surtout à l'**adolescence** ou chez le **jeune adulte**.\n2. Les **femmes** ressentent le **même événement** comme plus **menaçant**. Quand on tient compte de ces **éléments subjectifs**, la différence **disparaît** : à menace **ressentie** égale, hommes et femmes ont autant de PTSD.\n3. La dimension **sociale** compte : l'**éducation** des enfants, la **profession**, l'**image de la femme** dans la société.\n4. La société moderne garde beaucoup d'**implicite** : le **sexisme ambivalent**, tantôt **hostile**, tantôt **bienveillant**.¹ ² Même bienveillant, il maintient la femme dans une position **basse**, de vulnérabilité.¹\n\n**À ne pas confondre** : à **événement** de même type, l'écart **demeure** (section 13). À **menace ressentie** égale, il **disparaît**. L'écart tient donc surtout au **vécu** de l'événement (lien fait par Claude).",
       "notions": [
         "PTR-C05-N18"
       ],
       "sources": [
-        "Facteurs dias 24-25",
+        "Facteurs dias 18, 24-25",
+        "¹ Notes de cours",
         "² Synthèse d'Amel, 2025-2026, p. 96",
         "Aussi : notes d'une étudiante, p. 43"
       ]
     },
     {
       "titre": "17. Antécédents psychiatriques et exposition antérieure",
-      "texte": "#### Antécédents psychiatriques : un risque doublé\n\n1. Troubles **dépressifs**, plus fréquents chez les femmes.\n2. Troubles **anxieux**, plus fréquents chez les femmes.\n3. Troubles **somatoformes**.\n4. **Abus de substances** (alcool, tabac, drogues), plus fréquents chez les hommes.\n\n#### Avoir déjà vécu un événement traumatogène\n\nLa vulnérabilité au PTSD est **accrue**, par exemple après :\n\n- une **expérience sexuelle** dans l'enfance ;\n- des **violences conjugales**.\n\n**Le lien avec la sensibilisation** : ici, l'exposition antérieure agit comme un **risque**.",
+      "texte": "#### Antécédents psychiatriques : un risque doublé\n\n1. Troubles **dépressifs**, plus fréquents chez les femmes.\n2. Troubles **anxieux**, plus fréquents chez les femmes.\n3. Troubles **somatoformes**.\n4. **Abus de substances** (alcool, tabac, drogues), plus fréquents chez les hommes.\n\n#### Avoir déjà vécu un événement traumatogène\n\nLa vulnérabilité au PTSD est **accrue**, par exemple après :\n\n- une **expérience sexuelle** dans l'enfance ;\n- des **violences conjugales**, y compris comme **témoin**, par exemple un enfant.¹\n\n**Le lien avec la sensibilisation** : ici, l'exposition antérieure agit comme un **risque**.",
       "notions": [
         "PTR-C05-N19",
         "PTR-C05-N20"
       ],
       "sources": [
         "Facteurs dias 26-27",
+        "¹ Notes de cours",
         "Aussi : notes d'une étudiante, p. 43"
       ]
     },
     {
       "titre": "18. Personnalité et facteurs sociaux",
-      "texte": "#### Traits de personnalité\n\nLe cours range sous ce titre des personnalités, des troubles et un trait.\n\n**Des personnalités**\n\n- évitante ;\n- antisociale ;\n- narcissique ;\n- schizoïde ;\n- états limites.\n\n**Des troubles**\n\n- des **conduites**, dans l'enfance ;\n- du **comportement alimentaire** ;\n- **dépressifs majeurs** ;\n- d'**anxiété généralisée** ;\n- **paniques** ;\n- d'**abus de substances**.\n\n**Un trait** : le **neuroticisme**, c'est-à-dire la tendance à ressentir des émotions négatives (explication ajoutée).\n\n#### Autres facteurs de personnalité\n\n1. **Compétences intellectuelles faibles**. Ces compétences aident à comprendre l'événement, à lui donner un sens et à en parler ; quand elles manquent, c'est plus difficile.³\n2. **Stratégies de coping inadéquates** : boire, éviter le lieu. Elles soulagent à court terme et entretiennent les difficultés à long terme.³\n3. ***Locus of control* externe** (locus de contrôle externe) : penser que ce qui arrive dépend du **hasard**, des **autres** ou de forces extérieures. Après un traumatisme, cela renforce l'**impuissance**.³\n\n#### Facteurs sociaux\n\n1. Un **événement traumatogène** dans la famille.\n2. La **violence intrafamiliale**.\n3. Une **séparation précoce** d'avec ses parents.\n4. L'appartenance à une **minorité ethnique**.\n5. Des **ressources psychosociales** inappropriées, liées à la faiblesse des ressources économiques.³",
+      "texte": "#### Traits de personnalité\n\nIls peuvent aggraver un trauma, ou compliquer sa **prise en charge**.¹ Le cours range sous ce titre des personnalités, des troubles et un trait.\n\n**Des personnalités**\n\n- évitante ;\n- antisociale ;\n- narcissique ;\n- schizoïde ;\n- états limites.\n\n**Des troubles**\n\n- des **conduites**, dans l'enfance ;\n- du **comportement alimentaire** ;\n- **dépressifs majeurs** ;\n- d'**anxiété généralisée** ;\n- **paniques** ;\n- d'**abus de substances**.\n\n**Un trait** : le **neuroticisme**, c'est-à-dire la tendance à ressentir des émotions négatives (explication ajoutée).\n\n#### Autres facteurs de personnalité\n\n1. **Compétences intellectuelles faibles**. Ces compétences aident à comprendre l'événement, à lui donner un sens et à en parler ; quand elles manquent, c'est plus difficile.³ Elles aident aussi l'adulte à trouver des **ressources extérieures**.¹\n2. **Stratégies de coping inadéquates** : alcool, médicaments, évitement.¹ Elles soulagent à court terme et entretiennent les difficultés à long terme.³\n3. ***Locus of control* externe** (locus de contrôle externe) : penser que ce qui arrive dépend du **hasard**, des **autres** ou de forces extérieures. Après un traumatisme, ce manque de contrôle renforce l'**impuissance**.¹ ³\n\n#### Facteurs sociaux\n\n1. Un **événement traumatogène** dans la famille.\n2. La **violence intrafamiliale**.\n3. Une **séparation précoce** d'avec ses parents.\n4. L'appartenance à une **minorité ethnique**.\n5. Des **ressources psychosociales** inappropriées, liées à la faiblesse des ressources économiques.³",
       "notions": [
         "PTR-C05-N21",
         "PTR-C05-N22",
@@ -235,35 +249,38 @@
       ],
       "sources": [
         "Facteurs dias 28-30",
+        "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 43-44"
       ]
     },
     {
       "titre": "19. Résilience : le mot et sa définition",
-      "texte": "#### D'où vient le mot\n\n- **Latin** : rebondir, rejaillir. *Résilier* : renoncer, sauter en arrière, se retirer.\n- **Physique** : une **caractéristique mécanique**, la résistance d'un matériau aux **chocs**.\n- **Informatique** : un système continue de fonctionner **malgré ses défauts**.\n\n#### En psychologie\n\nLa résilience, c'est la capacité de l'individu à **s'ajuster et s'adapter** aux changements, aux demandes et aux désappointements de la vie. C'est une **adaptation fonctionnelle** aux situations pathogènes.\n\n| La résilience n'est pas… | Pourquoi |\n|---|---|\n| un **retour à l'état initial** | La personne avance **autrement**, avec ce qu'elle a vécu |\n| la **résistance**, l'**invincibilité** ou l'**invulnérabilité** | La personne est **touchée**, mais fait face |\n\n**Piège** : l'**élastique** reprend sa forme de départ. Cette image vient de la physique. Elle ne décrit pas la résilience en **psychologie**, même si des synthèses parlent de « revenir à l'état antérieur ».",
+      "texte": "La résilience ouvre la partie sur les **facteurs de protection**.\n\n#### La définition à retenir\n\nEn **psychologie**, la résilience, c'est la capacité de l'individu à **s'ajuster et s'adapter** aux changements, aux demandes et aux désappointements de la vie. C'est une **adaptation fonctionnelle** aux situations pathogènes.\n\n| La résilience n'est pas… | Pourquoi |\n|---|---|\n| un **retour à l'état initial** | On ne peut pas revenir en arrière¹ : la personne avance **autrement** |\n| la **résistance**, l'**invincibilité** ou l'**invulnérabilité** | La personne est **touchée**, mais fait face |\n\n#### D'où vient la confusion\n\nLe mot a **plusieurs sens** selon le domaine. Les deux premiers ne sont **pas** la définition en psychologie.\n\n| Domaine | Sens |\n|---|---|\n| **Physique** | Une **caractéristique mécanique** : la résistance d'un matériau aux **chocs**. Image de l'**élastique**, qui reprend sa forme |\n| **Informatique** | Un système continue de fonctionner **malgré ses défauts** |\n| **Latin** | Rebondir, rejaillir. *Résilier* : renoncer, sauter en arrière, se retirer |\n\n**Ce que l'élastique montre quand même** : à force de tirer dessus, il ne reprend plus sa forme. La résilience n'est donc **pas infaillible**.¹ ³\n\n**À l'examen** : « retourner au fonctionnement initial » est la proposition piège. Des synthèses parlent aussi de « revenir à l'état antérieur » : le cours l'exclut.",
       "notions": [
         "PTR-C05-N24"
       ],
       "sources": [
         "Facteurs dias 37-38",
-        "Aussi : notes d'une étudiante, p. 44"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 44"
       ]
     },
     {
       "titre": "20. Résilience : ce qu'elle suppose et de quoi elle dépend",
-      "texte": "C'est une **bonne évolution** malgré des conditions **défavorables**. Mais il n'existe **pas de critères précis**. Est-ce une évolution favorable, ou l'absence de pathologie ? Au cours : ce n'est **pas** l'absence de pathologie.³\n\n#### Les capacités en jeu\n\n1. **Donner du sens** à l'événement.\n2. **Flexibilité** mentale et émotionnelle, face aux stress quotidiens.\n3. **Traiter** des situations complexes et stressantes.\n4. **Bien fonctionner** malgré le stress et l'adversité, dans des situations prolongées et pénibles (Sadlier, 2001).\n5. Un **répertoire complexe de tendances comportementales**.\n\n#### Un phénomène psychologique, mais pas seulement\n\n- Processus **perceptifs**, **cognitifs**, régulation des **affects**, type de personnalité.\n- Facteurs **génétiques**, neurobiologiques, développementaux.\n- Elle est **individuelle**, mais aussi **contextuelle** et **sociale**.\n\n#### Une interaction entre quatre éléments\n\n1. Les caractéristiques de l'**environnement**.\n2. Les caractéristiques **individuelles** : utiliser ses ressources internes et externes.\n3. Les caractéristiques **familiales** : support émotionnel, affection, attachement **sécure**, soins, valeurs.\n4. Le **support social**.\n\n**Exemple** : les femmes très résilientes ne sont pas forcément **moins affectées**. Elles réussissent à **mieux faire face**.\n\n**En thérapie** : le patient peut se souvenir **sans reviviscence**. L'événement est un moment **passé** de sa vie, même s'il garde des effets.³",
+      "texte": "C'est une **bonne évolution** malgré des conditions **défavorables**. Mais il n'existe **pas de critères précis** : il y a presque autant de définitions que d'auteurs.¹ Est-ce une évolution favorable, ou l'absence de pathologie ? Au cours : ce n'est **pas** l'absence de pathologie.³\n\n#### Les capacités en jeu\n\n1. **Donner du sens** à l'événement.\n2. **Flexibilité** mentale et émotionnelle, face aux stress quotidiens.\n3. **Traiter** des situations complexes et stressantes.\n4. **Bien fonctionner** malgré le stress et l'adversité, dans des situations prolongées et pénibles (Sadlier, 2001).\n5. Un **répertoire complexe de tendances comportementales**.\n\n#### Un phénomène psychologique, mais pas seulement\n\n- Processus **perceptifs**, **cognitifs**, régulation des **affects**, type de personnalité.\n- Facteurs **génétiques**, neurobiologiques, développementaux.\n- Elle est **individuelle**, mais aussi **contextuelle** et **sociale**.\n\n#### Une interaction entre quatre éléments\n\n1. Les caractéristiques de l'**environnement**.\n2. Les caractéristiques **individuelles** : utiliser ses ressources internes et externes.\n3. Les caractéristiques **familiales** : support émotionnel, affection, attachement **sécure**, soins, valeurs.\n4. Le **support social**.\n\n**Exemple** : les femmes très résilientes ne sont pas forcément **moins affectées**. Elles réussissent à **mieux faire face**.\n\n#### En thérapie\n\n- **Le signe de la résilience** : la personne se souvient du trauma en restant **dans le présent**, sans reviviscence. Elle sait que l'événement est **passé**, même s'il garde des effets.¹ ³\n- **Le but** : calmer les symptômes les plus gênants ne suffit pas. Il faut surtout activer de bons **leviers de résilience**.¹",
       "notions": [
         "PTR-C05-N25",
         "PTR-C05-N26"
       ],
       "sources": [
         "Facteurs dias 39-42",
+        "¹ Notes de cours",
         "³ Notes d'une étudiante, p. 44-45"
       ]
     },
     {
       "titre": "21. Coping : définition et deux grandes stratégies",
-      "texte": "![Quelle stratégie de coping, schéma ajouté](images/PTR-C05-F03.svg)\n\n*To cope* : **faire face**. Le concept vient de la **théorie générale du stress**.\n\n**Définition** : un processus **conscient et volontaire** pour **maîtriser**, **tolérer** ou **diminuer** l'impact d'un événement perçu comme menaçant le bien-être physique ou psychologique.\n\n#### Deux stratégies\n\n1. **Centré sur le problème**, ou sur la tâche : canaliser ses ressources pour **résoudre le problème**.\n2. **Centré sur les émotions** : soulager la **tension** suscitée par l'agent menaçant.\n\nElles ne s'excluent pas : on les **combine** selon la situation, les options disponibles et la personnalité.\n\n#### Laquelle choisir après un trauma ?\n\n- Agent de stress **contrôlable** : le coping centré sur le **problème** serait le plus adapté.\n- Événement **incontrôlable** : le coping centré sur les **émotions** permet le meilleur ajustement, car il diminue l'anxiété.\n\n**Ce qu'il faut en retenir** : il n'y a **pas une seule bonne façon** de s'adapter.",
+      "texte": "![Quelle stratégie de coping, schéma ajouté](images/PTR-C05-F03.svg)\n\n*To cope* : **faire face**. Le concept vient de la **théorie générale du stress**.\n\n**Définition** : un processus **conscient et volontaire** pour **maîtriser**, **tolérer** ou **diminuer** l'impact d'un événement perçu comme menaçant le bien-être physique ou psychologique.\n\n#### Deux stratégies\n\n1. **Centré sur le problème**, ou sur la tâche : canaliser ses ressources pour **résoudre le problème**.\n2. **Centré sur les émotions** : soulager la **tension** suscitée par l'agent menaçant.\n\nElles ne s'excluent pas : on les **combine** selon la situation, les options disponibles et la personnalité. Après un trauma, on utilise souvent **les deux**.¹\n\n#### Laquelle choisir après un trauma ?\n\n- Agent de stress **contrôlable** : le coping centré sur le **problème** serait le plus adapté.\n- Événement **incontrôlable** : le coping centré sur les **émotions** permet le meilleur ajustement, car il diminue l'anxiété.\n\n**Ce qu'il faut en retenir** : il n'y a **pas une seule bonne façon** de s'adapter.",
       "notions": [
         "PTR-C05-N27",
         "PTR-C05-N28",
@@ -271,6 +288,7 @@
       ],
       "sources": [
         "Facteurs dias 43-45",
+        "¹ Notes de cours",
         "Aussi : notes d'une étudiante, p. 45-46"
       ]
     },
@@ -287,7 +305,7 @@
     },
     {
       "titre": "23. Construction de sens, et stratégies inefficaces",
-      "texte": "#### Donner du sens : réconcilier deux visions\n\nLa construction de sens est une **stratégie de coping**.\n\n| Sens global | Sens situationnel |\n|---|---|\n| **Croyances** sur le fonctionnement du monde en général | **Épreuve** de la réalité traumatique |\n| Monde **sécurisant** et **prévisible** | Monde soudain **menaçant** et **hostile**, événements **incontrôlables** |\n\nAprès un trauma, les croyances sont **chamboulées**.³ Donner du sens, c'est **rapprocher** ce que l'on croyait et ce que l'on a vécu.\n\n#### Trois stratégies inefficaces, voire dangereuses\n\n1. L'**évitement**.\n2. Les **addictions**.\n3. L'**isolement social**.",
+      "texte": "#### Donner du sens : réconcilier deux visions\n\nLa construction de sens est une **stratégie de coping**.\n\n| Sens global | Sens situationnel |\n|---|---|\n| **Croyances** sur le fonctionnement du monde en général | **Épreuve** de la réalité traumatique |\n| Monde **sécurisant** et **prévisible** | Monde soudain **menaçant** et **hostile**, événements **incontrôlables** |\n\n**Ce que veut dire ce tableau** : le trauma **déstructure** les croyances.³ Donner du sens, c'est **réconcilier** ce que l'on croyait du monde et ce que l'on a vécu.\n\n#### Trois stratégies inefficaces, voire dangereuses\n\n1. L'**évitement**.\n2. Les **addictions**.\n3. L'**isolement social**.",
       "notions": [
         "PTR-C05-N31",
         "PTR-C05-N32"
@@ -299,7 +317,7 @@
     },
     {
       "titre": "24. Avant, pendant, après : la conclusion du cours",
-      "texte": "Il y a des facteurs aux niveaux **pré-traumatique** (avant), **péritraumatique** (pendant) et **post-traumatique** (après).\n\n#### Facteurs de risque\n\n1. **Avant** : traumatismes antérieurs…\n2. **Pendant** : gravité, dissociation…\n3. **Après** : **promptitude de la réminiscence**… Le cours ne l'explique pas : sans doute, les souvenirs reviennent vite (lecture de Claude).\n\n#### Facteurs de protection\n\n1. **Avant** : sentiment d'efficacité personnelle…\n2. **Pendant** : soutien social…\n3. **Après** : locus de contrôle externe…\n\n#### Le locus de contrôle externe : risque ou protection ?\n\nIl figure plus haut parmi les **risques**, et ici parmi les **protections**. Le cours n'explique pas pourquoi. D'autres passages du cours aident :\n\n1. **Avant le trauma, une croyance générale** : « je n'ai prise sur rien ». Elle renforce l'**impuissance** : c'est un **risque**.³\n2. **Après le trauma, l'explication de cet événement** : « ce n'est **pas ma faute** ». Après un **abus sexuel**, une **attribution externe** va avec **moins** de détresse. Se croire responsable augmente le risque de PTSD et de dépression.\n3. **Mais cela dépend de l'événement** : après un **accident de voiture**, c'est l'attribution **externe** qui augmente le risque.\n\n**Lecture de Claude** : à cet endroit, le cours parle sans doute de l'**attribution** externe. Le **locus** est une croyance générale ; l'**attribution** porte sur la cause d'un seul événement.\n\n> **Complément (Güzel et al., 2024)** : dans une revue de six études sur des catastrophes, le **locus** externe va avec plus de PTSD.",
+      "texte": "Il y a des facteurs aux niveaux **pré-traumatique** (avant), **péritraumatique** (pendant) et **post-traumatique** (après).\n\nLes listes du cours se terminent par « … » : ce sont des **exemples**.\n\n#### Facteurs de risque\n\n1. **Avant** : traumatismes antérieurs ; aussi les antécédents psychiatriques et un trouble de la personnalité.¹\n2. **Pendant** : gravité, dissociation ; aussi le type d'événement.¹\n3. **Après** : **promptitude de la réminiscence**.\n\n**Promptitude de la réminiscence** : le cours ne l'explique pas. *Promptitude* veut dire rapidité, *réminiscence* veut dire retour du souvenir. Donc : les souvenirs du trauma reviennent **vite** après l'événement, sous forme de flash-back ou de cauchemars. Ces reviviscences précoces font partie de l'**état de stress aigu** (lecture de Claude).\n\n#### Facteurs de protection\n\n1. **Avant** : sentiment d'efficacité personnelle ; aussi une bonne estime de soi.¹\n2. **Pendant** : soutien social.\n3. **Après** : locus de contrôle externe (voir ci-dessous).\n\n#### Le locus de contrôle : risque ou protection ?\n\n| Croyance | Effet |\n|---|---|\n| « Je n'ai **prise sur rien** » : locus **externe** | **Risque**¹ ³ |\n| « Je **maîtrise** mon environnement »¹ : locus **interne** | **Protection** |\n\n**Le problème** : la conclusion du cours écrit locus **externe** parmi les **protections**, alors qu'il figure plus haut parmi les **risques**. Le cours n'explique pas pourquoi. Deux explications possibles (lecture de Claude) :\n\n1. **Une erreur dans la dia.** Les notes de cours vont dans ce sens : ce qui protège, c'est l'impression de **maîtriser** son environnement.¹\n2. **Une autre idée, l'attribution externe** : « ce n'est **pas ma faute** ». Après un **abus sexuel**, elle va avec **moins** de détresse. Mais après un **accident de voiture**, elle **augmente** le risque.\n\n**Ce qu'il faut en retenir** : se sentir **sans prise** est un risque ; sentir qu'on **maîtrise** sa vie protège.\n\n**À l'examen** : la dia 29 classe le locus externe parmi les risques, la dia 49 parmi les protections après le trauma. Si une question reprend la liste de la conclusion, suivre la dia 49.\n\n> **Complément (Güzel et al., 2024)** : dans une revue de six études sur des catastrophes, le **locus** externe va avec plus de PTSD.",
       "notions": [
         "PTR-C05-N33",
         "PTR-C05-N22"
@@ -307,22 +325,24 @@
       "sources": [
         "Facteurs dias 29, 49, 64",
         "Modèles dia 78",
-        "³ Notes d'une étudiante, p. 23, 44, 46"
+        "¹ Notes de cours",
+        "³ Notes d'une étudiante, p. 44, 46"
       ],
       "refs": [
         "PTR-C05-R07"
       ]
     },
     {
-      "titre": "25. Rappel : à lire dans le chapitre Trauma de l'enfant",
-      "texte": "Ces points terminent le support, mais ils sont **développés dans le chapitre Trauma de l'enfant**.\n\n1. **Biais du professionnalisme** (Cyrulnik, 1999) : en ne regardant que ceux qui répètent la maltraitance, on **exagère** sa transmission. Il faut des études longitudinales.\n2. **Résilience du jeune enfant** (Reuther et Osofsky, 2013) : facteurs **situationnels**, **individuels** et **sociaux**. Un enfant résilient a souvent des **parents résilients**.\n3. **Abus sexuel et résilience** (Dufour, Nadeau et Bertrand, 2000) : le **soutien** après la révélation est déterminant, l'**évitement** aggrave.",
+      "titre": "25. Non vu ici : à lire dans le chapitre Trauma de l'enfant",
+      "texte": "Ces points terminent le support. Ils n'ont **pas été vus** avec ce chapitre¹ : ils sont **développés dans le chapitre Trauma de l'enfant**.\n\n1. **Biais du professionnalisme** (Cyrulnik, 1999) : en ne regardant que ceux qui répètent la maltraitance, on **exagère** sa transmission. Il faut des études longitudinales.\n2. **Résilience du jeune enfant** (Reuther et Osofsky, 2013) : facteurs **situationnels**, **individuels** et **sociaux**. Un enfant résilient a souvent des **parents résilients**.\n3. **Abus sexuel et résilience** (Dufour, Nadeau et Bertrand, 2000) : le **soutien** après la révélation est déterminant, l'**évitement** aggrave.",
       "notions": [
         "PTR-C05-N01",
         "PTR-C05-N24",
         "PTR-C05-N32"
       ],
       "sources": [
-        "Facteurs dias 51-68"
+        "Facteurs dias 51-68",
+        "¹ Notes de cours"
       ]
     },
     {
@@ -430,6 +450,12 @@
       "citation": "Dewulf, A.-C., Van Broeck, N. & Philippot, P. (2006). L'état de stress post-traumatique chez l'enfant : questions autour de la description diagnostique. *Bulletin de psychologie*, 481, 119-132.",
       "lien": "https://shs.cairn.info/revue-bulletin-de-psychologie-2006-1-page-119?lang=fr",
       "note": "Extrait lu. Non cité par le cours"
+    },
+    {
+      "id": "PTR-C05-R11",
+      "citation": "Schincariol, A., Orrù, G., Otgaar, H., Sartori, G. & Scarpazza, C. (2024). Posttraumatic stress disorder (PTSD) prevalence: an umbrella review. *Psychological Medicine*, 54(15), 4021-4034.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11650175",
+      "note": "Accès libre. Cité dans les notes de cours, absent des dias du dossier"
     }
   ],
   "notions": [
@@ -557,7 +583,7 @@
         "PTR-C05-N04",
         "PTR-C05-N33"
       ],
-      "pieges": "La dissociation est un signe majeur, même si la personne paraît calme. Elle est graduelle : plus elle est forte, plus le risque est élevé."
+      "pieges": "Les cinq signes n'ont pas le même poids : la dissociation est le signe majeur, même si la personne paraît calme. Elle est graduelle : plus elle est forte, plus le risque est élevé."
     },
     {
       "id": "PTR-C05-N08",
@@ -653,7 +679,7 @@
     },
     {
       "id": "PTR-C05-N13",
-      "titre": "Hypothèse neurobiologique",
+      "titre": "Hypothèse neuropsychobiologique",
       "definition": "Une part d'hérédité, et trois systèmes :\n① Sérotoninergique : émotions\n② Catécholaminergique (dopamine) : attention, vigilance, éveil, sommeil\n③ Cortisol : stress",
       "idee_cle": "Émotions, vigilance, stress.",
       "sources": [
@@ -732,7 +758,7 @@
     {
       "id": "PTR-C05-N18",
       "titre": "Différences hommes-femmes : conclusion",
-      "definition": "Hommes : plus exposés, sauf à la violence sexuelle.\nFemmes : menace ressentie plus forte.\nSi l'on tient compte du subjectif, la différence disparaît.\nÉducation, profession et image de la femme comptent.",
+      "definition": "Hommes : plus exposés, sauf à la violence sexuelle.\nFemmes : menace ressentie plus forte.\nÀ menace ressentie égale, la différence disparaît.\nÉducation, profession et image de la femme comptent.",
       "idee_cle": "Le vécu et la société pèsent autant que la biologie.",
       "sources": [
         "Facteurs dias 24-25"
@@ -742,7 +768,7 @@
         "PTR-C05-N15",
         "PTR-C05-N17"
       ],
-      "pieges": "« Plus exposé » ne veut pas dire « plus de PTSD »."
+      "pieges": "« Plus exposé » ne veut pas dire « plus de PTSD ». À événement de même type, l'écart demeure ; à menace ressentie égale, il disparaît."
     },
     {
       "id": "PTR-C05-N19",
@@ -791,9 +817,9 @@
     },
     {
       "id": "PTR-C05-N22",
-      "titre": "Locus de contrôle externe",
-      "definition": "Croire que ce qui arrive dépend du hasard, des autres ou de forces extérieures.",
-      "idee_cle": "« Je n'y peux rien. »",
+      "titre": "Locus de contrôle",
+      "definition": "Externe : croire que ce qui arrive dépend du hasard, des autres ou de forces extérieures.\nInterne : avoir l'impression de maîtriser son environnement.",
+      "idee_cle": "Se sentir sans prise fragilise ; se sentir maître de sa vie protège.",
       "exemple": "« De toute façon, c'était le destin. »",
       "sources": [
         "Facteurs dias 29, 49",
@@ -803,7 +829,7 @@
         "PTR-C05-N21",
         "PTR-C05-N33"
       ],
-      "pieges": "Croyance générale (« je n'ai prise sur rien ») : un risque. À ne pas confondre avec l'attribution externe (« ce n'est pas ma faute »), qui peut protéger, par exemple après un abus sexuel.",
+      "pieges": "Externe et protecteur ? Sans doute une erreur, ou l'attribution externe : « ce n'est pas ma faute ». À l'examen : la dia 29 classe le locus externe parmi les risques, la dia 49 parmi les protections après le trauma. Si une question reprend la liste de la conclusion, suivre la dia 49.",
       "refs": [
         "PTR-C05-R07"
       ]
@@ -837,7 +863,7 @@
         "PTR-C05-N26",
         "PTR-C05-N27"
       ],
-      "pieges": "Ce n'est ni un retour à l'état initial, ni de l'invulnérabilité."
+      "pieges": "Ce n'est ni un retour à l'état initial (l'élastique, en physique), ni de l'invulnérabilité. C'est la proposition piège du QCM d'examen."
     },
     {
       "id": "PTR-C05-N25",
@@ -932,7 +958,7 @@
       "id": "PTR-C05-N31",
       "titre": "Construction de sens",
       "definition": "Stratégie de coping qui réconcilie :\n① le sens global : croyances sur un monde sûr et prévisible\n② le sens situationnel : l'épreuve d'un monde menaçant et incontrôlable",
-      "idee_cle": "Rapprocher ce que l'on croyait et ce que l'on a vécu.",
+      "idee_cle": "Réconcilier ce que l'on croyait et ce que l'on a vécu.",
       "sources": [
         "Facteurs dia 47"
       ],
@@ -957,7 +983,7 @@
     {
       "id": "PTR-C05-N33",
       "titre": "Facteurs avant, pendant, après",
-      "definition": "Risque\n① Avant : traumatismes antérieurs\n② Pendant : gravité, dissociation\n③ Après : promptitude de la réminiscence\nProtection\n① Avant : sentiment d'efficacité personnelle\n② Pendant : soutien social\n③ Après : locus de contrôle externe",
+      "definition": "Risque\n① Avant : traumatismes antérieurs\n② Pendant : gravité, dissociation\n③ Après : promptitude de la réminiscence (les souvenirs reviennent vite)\nProtection\n① Avant : sentiment d'efficacité personnelle\n② Pendant : soutien social\n③ Après : locus de contrôle externe (selon la dia)",
       "idee_cle": "Un risque et une protection à chaque moment.",
       "sources": [
         "Facteurs dia 49"
@@ -967,7 +993,8 @@
         "PTR-C05-N07",
         "PTR-C05-N20",
         "PTR-C05-N22"
-      ]
+      ],
+      "pieges": "Ce sont des exemples, la liste n'est pas complète. À l'examen : la dia 29 classe le locus externe parmi les risques, la dia 49 parmi les protections après le trauma. Si une question reprend la liste de la conclusion, suivre la dia 49."
     },
     {
       "id": "PTR-C05-N34",
@@ -1018,7 +1045,7 @@
       ],
       "bonne": 1,
       "fin_fixe": 2,
-      "explication": "La résilience, c'est s'ajuster et s'adapter aux changements, aux demandes et aux désappointements de la vie.\nLe cours écarte le retour à l'état initial : c'est l'image de l'élastique, en physique.\nCorrigé officiel inconnu : la réponse suit le cours et la majorité des votes.",
+      "explication": "En psychologie, la résilience, c'est s'ajuster et s'adapter aux changements, aux demandes et aux désappointements de la vie.\nLe piège : « retourner au fonctionnement initial ». C'est l'élastique, en physique. Le cours dit que la résilience n'est pas un retour à l'état initial.\nRésister sans être touché serait de l'invulnérabilité.\nCorrigé officiel inconnu : la réponse suit le cours et la majorité des votes.",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 38 ; Facteurs dia 38",
       "origine": "examen"
@@ -1137,9 +1164,9 @@
       "id": "PTR-C05-Q005",
       "notion": "PTR-C05-N02",
       "type": "flash",
-      "enonce": "Que dit la théorie de la sensibilisation à propos de la résilience (Fossion et al., 2015) ?",
-      "reponse": "L'exposition répétée à des traumatismes dégrade petit à petit les capacités de résilience.",
-      "explication": "C'est l'inverse de l'immunisation, où chaque épisode renforcerait la résilience (Fossion et al., 2015).",
+      "enonce": "Selon la théorie de la sensibilisation (Fossion et al., 2015), que deviennent les capacités de résilience après des traumatismes répétés ?",
+      "reponse": "Elles se dégradent : l'accumulation des traumatismes les érode petit à petit.",
+      "explication": "Le lien : la résilience aide à faire face. Si elle s'use, chaque nouvel événement fragilise un peu plus : c'est la goutte d'eau qui fait déborder le vase.\nL'immunisation dit l'inverse : la résilience se renforce.",
       "difficulte": 1,
       "source": "Facteurs dia 3",
       "origine": "generee",
@@ -1151,7 +1178,7 @@
       "id": "PTR-C05-Q006",
       "notion": "PTR-C05-N03",
       "type": "qcm",
-      "enonce": "Quelle nuance le cours apporte-t-il à la théorie de l'immunisation (Fossion et al., 2015) ?",
+      "enonce": "La théorie de l'immunisation s'oppose à celle de la sensibilisation : certaines personnes supporteraient de mieux en mieux les traumatismes. Quelle nuance le cours apporte-t-il ?",
       "choix": [
         "Elle ne vaut que pour les événements non intentionnels",
         "Elle ne s'observe que dans l'armée et la police",
@@ -1159,7 +1186,7 @@
         "Elle s'affaiblit avec l'âge, comme les capacités de coping"
       ],
       "bonne": 2,
-      "explication": "Les personnes « immunes » supportent mieux les épisodes traumatiques.\nMais elles consomment souvent trop d'alcool et de tabac, parfois avec des comportements très violents.",
+      "explication": "Les individus « immuns » (immunisés) supportent mieux les épisodes traumatiques.\nMais ils consomment souvent trop d'alcool et de tabac, parfois avec des comportements très violents.\nLes deux théories, opposées, sont présentées ensemble (Fossion et al., 2015).",
       "difficulte": 2,
       "source": "Facteurs dia 3",
       "origine": "generee",
@@ -1224,7 +1251,7 @@
       "type": "flash",
       "enonce": "Quels sont les cinq signes de détresse péritraumatique qui prédisent un risque de PTSD ?",
       "reponse": "① Réactions de stress dépassé\n② Dissociation\n③ Effroi\n④ État de stress aigu\n⑤ Fréquence cardiaque élevée",
-      "explication": "Ils s'observent pendant l'événement ou juste après.\nUne personne dissociée peut paraître calme : elle est pourtant à risque.",
+      "explication": "Le cours les cite tous les cinq, dans une seule liste.\nLa dissociation est le signe majeur : une personne dissociée peut paraître calme, elle est pourtant à risque.",
       "difficulte": 2,
       "source": "Facteurs dia 7",
       "origine": "generee"
@@ -1353,9 +1380,9 @@
       "id": "PTR-C05-Q019",
       "notion": "PTR-C05-N17",
       "type": "flash",
-      "enonce": "Quel argument montre que l'écart de PTSD entre hommes et femmes n'est pas uniquement biologique ?",
-      "reponse": "L'exemple des femmes de l'armée et de la police :\n① Pas de différence de PTSD avec les hommes\n② Moins de PTSD que les femmes civiles",
-      "explication": "Ces femmes pratiquent la suppression émotionnelle, comme les hommes.\nLe coût : plus de troubles psychosomatiques.",
+      "enonce": "Dans l'armée et la police, qu'observe-t-on sur le PTSD des femmes, qui montre que l'écart avec les hommes n'est pas uniquement biologique ?",
+      "reponse": "① Pas de différence de PTSD avec les hommes\n② Moins de PTSD que les femmes civiles",
+      "explication": "Le raisonnement : si tout venait de la biologie, ces femmes auraient autant de PTSD que les femmes civiles. Or elles en ont moins : l'apprentissage et le métier comptent.\nElles pratiquent la suppression émotionnelle, comme les hommes. Le coût : plus de troubles psychosomatiques.\nAutres explications non biologiques : type d'événement, support social, erreurs de diagnostic.",
       "difficulte": 2,
       "source": "Facteurs dias 22-23",
       "origine": "generee",
@@ -1367,7 +1394,7 @@
       "id": "PTR-C05-Q020",
       "notion": "PTR-C05-N18",
       "type": "qcm",
-      "enonce": "Que devient la différence de PTSD entre hommes et femmes quand on tient compte des éléments subjectifs, comme la menace ressentie ?",
+      "enonce": "Les femmes ressentent le même événement comme plus menaçant. Si l'on compare des hommes et des femmes qui ont ressenti la même menace, que devient l'écart de PTSD ?",
       "choix": [
         "Elle augmente",
         "Elle s'inverse",
@@ -1375,7 +1402,7 @@
         "Elle reste la même"
       ],
       "bonne": 2,
-      "explication": "Les femmes ressentent le même événement comme plus menaçant.\nQuand on en tient compte, la différence entre les sexes disparaît.",
+      "explication": "L'écart vient en grande partie de la menace ressentie, plus forte chez les femmes. À menace ressentie égale, il n'y a donc plus d'écart.\nÀ ne pas confondre : à événement de même type, l'écart demeure.",
       "difficulte": 3,
       "source": "Facteurs dia 24",
       "origine": "generee"
@@ -1431,7 +1458,7 @@
       "type": "flash",
       "enonce": "La résilience résulte d'une interaction entre quatre éléments : lesquels ?",
       "reponse": "① L'environnement\n② L'individu, avec ses ressources internes et externes\n③ La famille\n④ Le support social",
-      "explication": "La famille apporte le support émotionnel, l'affection et l'attachement sécure.",
+      "explication": "C'est la liste du cours : « Résilience : interaction entre… ».\nLa famille apporte le support émotionnel, l'affection et l'attachement sécure.",
       "difficulte": 2,
       "source": "Facteurs dia 42",
       "origine": "generee"
@@ -1479,15 +1506,16 @@
       "explication": "L'événement est incontrôlable : le coping centré sur les émotions diminue l'anxiété.\nLe coping centré sur le problème convient quand on peut agir.\nL'évitement et l'isolement sont inefficaces.",
       "difficulte": 2,
       "source": "Facteurs dias 45, 48",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "PTR-C05-Q028",
       "notion": "PTR-C05-N31",
       "type": "flash",
-      "enonce": "Quelles sont les deux formes de sens que la construction de sens réconcilie ?",
+      "enonce": "La construction de sens est une stratégie de coping. Quels sont les deux sens qu'elle réconcilie ?",
       "reponse": "① Sens global : croire à un monde sécurisant et prévisible\n② Sens situationnel : l'épreuve d'un monde menaçant et incontrôlable",
-      "explication": "Le trauma chamboule les croyances : la personne doit rapprocher les deux.",
+      "explication": "Avant, la personne croyait à un monde sûr. Le trauma lui montre l'inverse et déstructure ses croyances : elle doit réconcilier les deux.",
       "difficulte": 2,
       "source": "Facteurs dia 47",
       "origine": "generee"
@@ -1507,11 +1535,28 @@
       "id": "PTR-C05-Q030",
       "notion": "PTR-C05-N33",
       "type": "flash",
-      "enonce": "Citez un facteur de risque de PTSD avant, pendant et après le traumatisme.",
-      "reponse": "① Avant : traumatismes antérieurs\n② Pendant : gravité, dissociation\n③ Après : promptitude de la réminiscence",
-      "explication": "Côté protection : sentiment d'efficacité personnelle avant, soutien social pendant.",
+      "enonce": "Citez un facteur de risque de PTSD avant, un pendant et un après le traumatisme.",
+      "reponse": "Un exemple de chaque suffit :\n① Avant : traumatismes antérieurs, antécédents psychiatriques\n② Pendant : gravité, dissociation\n③ Après : promptitude de la réminiscence",
+      "explication": "La liste du cours n'est pas complète : elle se termine par « … ».\nPromptitude de la réminiscence : les souvenirs du trauma reviennent vite après l'événement.\nCôté protection : sentiment d'efficacité personnelle avant, soutien social pendant.",
       "difficulte": 2,
-      "source": "Facteurs dia 49",
+      "source": "Facteurs dias 26, 49",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C05-Q031",
+      "notion": "PTR-C05-N29",
+      "type": "qcm",
+      "enonce": "Après une agression, dans laquelle de ces situations le coping centré sur le problème serait-il le plus adapté ?",
+      "choix": [
+        "Attendre le verdict, une fois le procès terminé",
+        "Avoir perdu un proche dans le même événement",
+        "Devoir rentrer seule le soir par la même rue",
+        "Garder une cicatrice visible et définitive"
+      ],
+      "bonne": 2,
+      "explication": "Le critère du cours : peut-on modifier la situation ? Ici oui : changer de trajet ou se faire accompagner.\nLe verdict, la mort d'un proche et la cicatrice ne se contrôlent pas : le coping centré sur les émotions est alors le plus adapté, car il diminue l'anxiété.",
+      "difficulte": 2,
+      "source": "Facteurs dia 45",
       "origine": "generee"
     }
   ]
