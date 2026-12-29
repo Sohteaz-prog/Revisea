@@ -1,0 +1,678 @@
+{
+  "format": 1,
+  "approche": "INT",
+  "chapitre": "INT-C06",
+  "ordre": 6,
+  "titre": "Approche symptôme unique",
+  "mise_a_jour": "2026-12-29",
+  "dernier_id": {
+    "notion": 12,
+    "question": 15,
+    "reference": 3
+  },
+  "cours": [
+    {
+      "titre": "1. Étudier un phénomène plutôt qu'un diagnostic",
+      "texte": "L'approche symptôme unique vise à **étudier les phénomènes eux-mêmes plutôt que des catégories diagnostiques**.\n\n#### Un changement de niveau d'analyse\n\n- On examine un **symptôme spécifique**, au lieu d'essayer de comprendre toute une catégorie diagnostique.\n- Par exemple, on étudie les hallucinations plutôt que la schizophrénie entière.²\n- L'image est celle du **microscope** : on regarde un seul élément, de plus près.¹\n\n#### Une méthode, pas une théorie\n\nC'est une méthode de plus dans le **pluralisme méthodologique**. Selon la question, il vaut mieux travailler au niveau de la catégorie ou au niveau d'un symptôme.²\n\n#### Attention\n\nLe symptôme étudié s'inscrit toujours dans un **réseau d'interactions**. Il ne faut pas l'oublier quand on l'isole.¹",
+      "notions": [
+        "INT-C06-N01"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 1-2",
+        "¹ Notes de cours, module 6, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 301"
+      ]
+    },
+    {
+      "titre": "2. La raison principale : l'hétérogénéité",
+      "texte": "La raison principale de cette approche est l'**hétérogénéité** des troubles et des états psychopathologiques. Un même diagnostic regroupe des **patients très différents**.\n\n#### L'exemple de la schizophrénie\n\nElle comprend **trois groupes de symptômes**.\n\n1. **Positifs** : hallucinations, idées délirantes.\n2. **Négatifs** : émoussement affectif, repli sur soi, perte d'initiative.\n3. **Désorganisation** : déficit de la structure logique de la pensée, troubles de la communication.\n\nLes **variations inter-personnes** sont importantes : deux personnes avec le même diagnostic peuvent avoir des symptômes différents.\n\nLa pathologie peut aussi varier chez une **même personne**, avec le temps.²",
+      "notions": [
+        "INT-C06-N02",
+        "INT-C06-N03"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 1, 3-4",
+        "Notes de cours, module 6, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 301"
+      ]
+    },
+    {
+      "titre": "3. Persons (1986) : cinq avantages",
+      "texte": "Persons (1986) défend l'étude des **phénomènes psychologiques** plutôt que des **diagnostics psychiatriques**. Le cours retient cinq avantages.\n\n1. Elle étudie des **phénomènes fascinants et importants**, ignorés par une approche de catégorie.\n2. Elle facilite un **développement théorique**.\n3. Elle **isole** certains éléments de la pathologie, pour les étudier séparément.\n4. Elle reconnaît une **approche dimensionnelle** entre normalité et pathologie.\n5. Elle peut contribuer à une **amélioration des classifications diagnostiques**.\n\nCette liste est tombée en QCM en janvier et en août 2026. Les sections suivantes expliquent chaque point.\n\n> **Écart avec la source (Persons, 1986)** : le résumé de l'article annonce **six** avantages. Le cours en présente cinq : ce sont ces cinq-là qu'il faut retenir.",
+      "notions": [
+        "INT-C06-N04"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 6-8",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "titre": "4. Avantages 1 et 2 : phénomènes ignorés et théorie",
+      "texte": "#### 1. Des phénomènes fascinants et importants\n\n- L'approche de catégorie demande si le symptôme est **présent ou absent**.¹\n- Elle passe alors à côté de détails intéressants : la forme du symptôme et ses **variations**.¹\n\n**Exemple** : Bell et al. (2006) listent de nombreux thèmes d'idées délirantes. On y trouve la persécution, la grandeur, la jalousie ou le syndrome de Capgras (croire que ses proches ont été remplacés par des sosies). Le mot « idées délirantes » ne dit rien de cette variété.\n\n#### 2. Un développement théorique\n\n- Il est plus simple d'étudier à fond **un** phénomène.¹\n- On peut faire des **hypothèses très précises**, qui font évoluer les modèles.²\n- Les catégories sont trop hétérogènes pour cela. L'idée est de **« réduire pour mieux comprendre »**.¹\n\n#### Ce que montrent les schémas du cours\n\n- **Pour la schizophrénie**, le schéma est très large : étiologie (génétique, environnement), physiopathologie, puis expression clinique. C'est la figure de la section 14 du chapitre 1, facultative.\n- **Pour les idées délirantes de persécution**, les modèles sont plus précis. Murphy et al. (2018) en comparent deux. Freeman et al. (2002) expliquent leur **formation**, puis leur **maintien**.\n\nLa comparaison entre ces schémas est une lecture du cours, qui les montre sans commentaire. Les modèles sont détaillés dans le chapitre 12.",
+      "notions": [
+        "INT-C06-N05",
+        "INT-C06-N06"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 8-15",
+        "¹ Notes de cours, module 6, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 302"
+      ]
+    },
+    {
+      "titre": "5. Avantage 3 : isoler un élément",
+      "texte": "L'idée est de comparer deux groupes qui ont **le moins de différences possible**.¹\n\n![En haut, on compare des catégories ; en bas, on isole les hallucinations. Redessiné d'après le cours, avec des titres ajoutés.](images/INT-C06-F01.svg)\n\n#### Comparer des catégories\n\n- On compare des personnes **avec** schizophrénie à des personnes **sans** schizophrénie, ou à des personnes **saines**.\n- Les deux groupes diffèrent sur beaucoup de points à la fois.\n- Si leurs performances sont différentes, on ne sait pas **à quel élément** l'attribuer.²\n\n#### Isoler un symptôme\n\n- On compare des personnes avec schizophrénie, **avec** ou **sans** hallucinations.\n- On peut aussi comparer des personnes **avec** ou **sans propension** aux hallucinations (une tendance à en avoir).\n- La différence de performance est alors **très probablement** liée à ce symptôme.²",
+      "notions": [
+        "INT-C06-N07"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 16-18",
+        "¹ Notes de cours, module 6, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 302"
+      ]
+    },
+    {
+      "titre": "6. Avantages 4 et 5 : continuum et classifications",
+      "texte": "#### 4. Une approche dimensionnelle\n\nLe cours place la schizophrénie et les idées délirantes chacune sur un **continuum**.\n\n- Il est plus facile d'imaginer ce continuum pour **un symptôme** que pour **un trouble** entier.¹\n- **Exemple** : une personne saine peut avoir des hallucinations en cas de stress ou de fatigue extrême, sans avoir de schizophrénie.²\n\n#### 5. Améliorer les classifications\n\n- L'approche symptôme unique **alimente** l'approche par catégorie diagnostique. Elle ne la remplace pas.\n- En comprenant mieux les **mécanismes d'un symptôme**, on comprend mieux la **catégorie** à laquelle il appartient.¹",
+      "notions": [
+        "INT-C06-N08",
+        "INT-C06-N09"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 19-22",
+        "¹ Notes de cours, module 6, p. 2",
+        "² Synthèse d'Amel, 2025-2026, p. 303"
+      ]
+    },
+    {
+      "titre": "7. Costello (1992) : trois arguments de plus",
+      "texte": "Costello (1992) compare la recherche sur les **symptômes** et la recherche sur les **syndromes**. Il veut que l'on consacre plus de temps aux symptômes.\n\nIl reprend certains arguments de Persons, et le cours en retient **trois autres**.¹\n\n#### 1. Fidélité inter-juge et validité\n\n- Elles sont **problématiques** pour les syndromes et les catégories diagnostiques.\n- La **fidélité inter-juge**, c'est l'accord entre deux cliniciens qui évaluent la même personne.\n- Les catégories sont très hétérogènes : il est plus difficile de se mettre d'accord sur un diagnostic que sur un symptôme.¹\n\n#### 2. Modèles animaux\n\nOn a plus de chances de développer des modèles animaux des **symptômes** que des modèles animaux des **syndromes**. Un trouble entier, comme la schizophrénie, est plus difficile à étudier chez un animal.²\n\n#### 3. Phénotypes\n\n- Les symptômes sont de **meilleurs phénotypes** que les syndromes.\n- Un **phénotype** est un caractère que l'on peut observer.\n- La composante **génétique** serait donc plus visible au niveau du symptôme.¹",
+      "notions": [
+        "INT-C06-N10"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 24-27",
+        "¹ Notes de cours, module 6, p. 2",
+        "² Synthèse d'Amel, 2025-2026, p. 303"
+      ],
+      "refs": [
+        "INT-C06-R02"
+      ]
+    },
+    {
+      "titre": "8. Mojtabai et Rieder (1998) : trois réponses",
+      "texte": "Mojtabai et Rieder (1998) montrent les **limites** de l'approche orientée vers les symptômes.\n\n#### 1. La fiabilité pose aussi problème pour les symptômes\n\nIl n'est **pas nécessairement plus facile** d'être d'accord sur un symptôme que sur une catégorie diagnostique. **Les deux sont très complexes.**\n\n#### 2. L'héritabilité des symptômes est moindre\n\n- Les études génétiques montrent que l'héritabilité des **symptômes** est **moindre** que celle des **diagnostics**.\n- L'**héritabilité** est la part des différences entre les personnes qui est liée aux gènes.\n\n#### 3. Peu d'apport pour l'étiologie\n\nLes études qui adoptent une approche symptôme unique **contribuent peu** à la compréhension de l'**étiologie** (les causes) des troubles psychiatriques.\n\n#### À qui répondent-ils ?\n\n- Le point 1 répond à Costello sur la **fidélité inter-juge**.\n- Le point 2 répond à Costello sur les **phénotypes** (rapprochement fait à partir des deux listes du cours).\n- Le point 3 est une limite plus générale.",
+      "notions": [
+        "INT-C06-N11"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 29-33",
+        "Notes de cours, module 6, p. 2"
+      ],
+      "refs": [
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "titre": "9. Conclusion : deux approches complémentaires",
+      "texte": "Pour Mojtabai et Rieder (1998), chaque approche a des **objectifs différents** et pose des **questions différentes**.\n\n- **Syndromes** : mieux cerner les **causes des troubles psychiatriques**.\n- **Symptômes** : mieux comprendre les **mécanismes patho-psychologiques**.\n\n**Les deux approches sont complémentaires.** Le choix dépend de ce que l'on cherche.¹\n\n> **Complément (Mojtabai et Rieder, 1998)** : leur résumé précise qu'il n'y a pas d'avantage clair à **remplacer** les syndromes par les symptômes dans la recherche. C'est cohérent avec l'idée de complémentarité.",
+      "notions": [
+        "INT-C06-N12"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dia 34",
+        "¹ Notes de cours, module 6, p. 2"
+      ],
+      "refs": [
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "titre": "10. Vue d'ensemble : le débat",
+      "texte": "| Pour les symptômes | Réponse de Mojtabai et Rieder (1998) |\n|---|---|\n| **Accord entre juges** : problématique pour les syndromes (Costello, 1992) | Pas nécessairement plus facile pour un symptôme |\n| **Génétique** : les symptômes sont de meilleurs phénotypes (Costello, 1992) | Héritabilité des symptômes moindre que celle des diagnostics |\n| **Théorie** : développement théorique plus facile (Persons, 1986) | Peu d'apport pour l'étiologie des troubles |\n\n**À retenir** : les symptômes éclairent les **mécanismes**, les syndromes éclairent les **causes**.\n\nCe tableau regroupe des parties du chapitre. La mise en face des arguments est une aide pour réviser.",
+      "notions": [
+        "INT-C06-N04",
+        "INT-C06-N10",
+        "INT-C06-N11",
+        "INT-C06-N12"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 7, 27, 30, 34"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "INT-C06-R01",
+      "citation": "Persons, J. B. (1986). The advantages of studying psychological phenomena rather than psychiatric diagnoses. *American Psychologist*, 41(11), 1252-1260.",
+      "note": "DOI non vu : pas de lien"
+    },
+    {
+      "id": "INT-C06-R02",
+      "citation": "Costello, C. G. (1992). Research on symptoms versus research on syndromes: arguments in favour of allocating more research time to the study of symptoms. *British Journal of Psychiatry*, 160(3), 304-308.",
+      "lien": "https://doi.org/10.1192/bjp.160.3.304",
+      "note": "Résumé en accès libre"
+    },
+    {
+      "id": "INT-C06-R03",
+      "citation": "Mojtabai, R. et Rieder, R. O. (1998). Limitations of the symptom-oriented approach to psychiatric research. *British Journal of Psychiatry*, 173(3), 198-202.",
+      "lien": "https://resolve.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/abs/limitations-of-the-symptomoriented-approach-to-psychiatric-research/F1B9274124633FCBA1FDE3FA4190E850",
+      "note": "Page de l'éditeur ; résumé en accès libre"
+    }
+  ],
+  "notions": [
+    {
+      "id": "INT-C06-N01",
+      "titre": "Approche symptôme unique",
+      "definition": "Approche qui vise à étudier les phénomènes eux-mêmes plutôt que des catégories diagnostiques.\nOn change de niveau d'analyse : on examine un symptôme spécifique.",
+      "idee_cle": "Un symptôme sous le microscope.",
+      "exemple": "Étudier les hallucinations plutôt que la schizophrénie entière.",
+      "sources": [
+        "INT, Approche symptôme unique, dias 1-2",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N02",
+        "INT-C06-N04",
+        "INT-C06-N12"
+      ],
+      "pieges": "Le symptôme isolé reste pris dans un réseau d'interactions."
+    },
+    {
+      "id": "INT-C06-N02",
+      "titre": "Hétérogénéité des troubles",
+      "definition": "Raison principale de l'approche symptôme unique : un même diagnostic regroupe des patients très différents.\nLes variations inter-personnes sont importantes.",
+      "idee_cle": "Même diagnostic, patients très différents.",
+      "sources": [
+        "INT, Approche symptôme unique, dias 1, 3-4",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N01",
+        "INT-C06-N03",
+        "INT-C06-N07"
+      ]
+    },
+    {
+      "id": "INT-C06-N03",
+      "titre": "Trois groupes de symptômes de la schizophrénie",
+      "definition": "① Positifs : hallucinations, idées délirantes\n② Négatifs : émoussement affectif, repli sur soi, perte d'initiative\n③ Désorganisation : déficit de la structure logique de la pensée, troubles de la communication",
+      "idee_cle": "Positifs, négatifs, désorganisation.",
+      "sources": [
+        "INT, Approche symptôme unique, dias 3-4",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N02"
+      ],
+      "pieges": "Les troubles de la communication vont avec la désorganisation, pas avec les symptômes négatifs."
+    },
+    {
+      "id": "INT-C06-N04",
+      "titre": "Cinq avantages (Persons, 1986)",
+      "definition": "① Étude de phénomènes fascinants et importants, ignorés par une approche de catégorie\n② Développement théorique facilité\n③ Isolation de certains éléments de la pathologie\n④ Approche dimensionnelle entre normalité et pathologie\n⑤ Amélioration possible des classifications diagnostiques",
+      "idee_cle": "Ignorés, théorie, isoler, dimension, classifications.",
+      "auteurs": [
+        "Persons (1986)"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 6-8",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N01",
+        "INT-C06-N05",
+        "INT-C06-N06",
+        "INT-C06-N07",
+        "INT-C06-N08",
+        "INT-C06-N09",
+        "INT-C06-N10"
+      ],
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "id": "INT-C06-N05",
+      "titre": "Phénomènes ignorés par une approche de catégorie",
+      "definition": "L'approche de catégorie demande si le symptôme est présent ou absent.\nElle passe à côté de sa forme et de ses variations, comme les nombreux thèmes d'idées délirantes listés par Bell et al. (2006).",
+      "idee_cle": "« Présent ou absent » cache les détails.",
+      "auteurs": [
+        "Bell et al. (2006)"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 8-9",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N04"
+      ]
+    },
+    {
+      "id": "INT-C06-N06",
+      "titre": "Développement théorique",
+      "definition": "Il est plus simple d'étudier à fond un phénomène, avec des hypothèses précises, qu'une catégorie très hétérogène.\nExemples : les modèles des idées délirantes de persécution (Freeman et al., 2002 ; Murphy et al., 2018).",
+      "idee_cle": "Réduire pour mieux comprendre.",
+      "auteurs": [
+        "Freeman et al. (2002)",
+        "Murphy et al. (2018)"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 10-15",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N04",
+        "INT-C06-N11"
+      ]
+    },
+    {
+      "id": "INT-C06-N07",
+      "titre": "Isolation d'un élément de la pathologie",
+      "definition": "On compare deux groupes qui ont le moins de différences possible.\nPar exemple : personnes avec schizophrénie, avec ou sans hallucinations ; personnes avec ou sans propension aux hallucinations.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une différence ciblée, une explication plus sûre.",
+      "sources": [
+        "INT, Approche symptôme unique, dias 16-18",
+        "Notes de cours, module 6, p. 1"
+      ],
+      "liens": [
+        "INT-C06-N02",
+        "INT-C06-N04"
+      ],
+      "pieges": "Comparer des personnes avec schizophrénie à des personnes saines n'isole rien : trop de différences."
+    },
+    {
+      "id": "INT-C06-N08",
+      "titre": "Continuum d'un symptôme",
+      "definition": "L'approche symptôme unique reconnaît une approche dimensionnelle entre normalité et pathologie.\nLe continuum est plus facile à concevoir pour un symptôme que pour un trouble entier.",
+      "idee_cle": "Un symptôme se met plus facilement sur un continuum.",
+      "exemple": "Des hallucinations chez une personne saine, très fatiguée ou très stressée.",
+      "sources": [
+        "INT, Approche symptôme unique, dias 19-20",
+        "Notes de cours, module 6, p. 2"
+      ],
+      "liens": [
+        "INT-C06-N04"
+      ]
+    },
+    {
+      "id": "INT-C06-N09",
+      "titre": "Amélioration des classifications",
+      "definition": "L'approche symptôme unique alimente l'approche par catégorie diagnostique.\nMieux comprendre les mécanismes d'un symptôme aide à mieux comprendre la catégorie.",
+      "idee_cle": "Du symptôme vers la catégorie.",
+      "sources": [
+        "INT, Approche symptôme unique, dias 21-22",
+        "Notes de cours, module 6, p. 2"
+      ],
+      "liens": [
+        "INT-C06-N04",
+        "INT-C06-N12"
+      ],
+      "pieges": "Critiquer les catégories ne veut pas dire les abandonner."
+    },
+    {
+      "id": "INT-C06-N10",
+      "titre": "Trois arguments (Costello, 1992)",
+      "definition": "① Fidélité inter-juge et validité problématiques pour les syndromes\n② Plus de chances de développer des modèles animaux des symptômes\n③ Symptômes : de meilleurs phénotypes que les syndromes",
+      "idee_cle": "Juges, animaux, phénotypes.",
+      "auteurs": [
+        "Costello (1992)"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 24-27",
+        "Notes de cours, module 6, p. 2"
+      ],
+      "liens": [
+        "INT-C06-N04",
+        "INT-C06-N11"
+      ],
+      "refs": [
+        "INT-C06-R02"
+      ]
+    },
+    {
+      "id": "INT-C06-N11",
+      "titre": "Trois réponses (Mojtabai et Rieder, 1998)",
+      "definition": "① Fiabilité : pas nécessairement plus facile d'être d'accord sur un symptôme que sur un diagnostic\n② Héritabilité des symptômes moindre que celle des diagnostics\n③ Peu d'apport à la compréhension de l'étiologie des troubles psychiatriques",
+      "idee_cle": "Fiabilité, héritabilité, étiologie.",
+      "auteurs": [
+        "Mojtabai et Rieder (1998)"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dias 29-33",
+        "Notes de cours, module 6, p. 2"
+      ],
+      "liens": [
+        "INT-C06-N06",
+        "INT-C06-N10",
+        "INT-C06-N12"
+      ],
+      "pieges": "C'est l'héritabilité des symptômes qui est la plus faible, pas celle des diagnostics.",
+      "refs": [
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "id": "INT-C06-N12",
+      "titre": "Complémentarité des deux approches",
+      "definition": "Chaque approche a des objectifs différents et pose des questions différentes.\nSyndromes : mieux cerner les causes des troubles psychiatriques.\nSymptômes : mieux comprendre les mécanismes patho-psychologiques.",
+      "idee_cle": "Syndromes = causes ; symptômes = mécanismes.",
+      "auteurs": [
+        "Mojtabai et Rieder (1998)"
+      ],
+      "sources": [
+        "INT, Approche symptôme unique, dia 34",
+        "Notes de cours, module 6, p. 2"
+      ],
+      "liens": [
+        "INT-C06-N01",
+        "INT-C06-N09",
+        "INT-C06-N11"
+      ],
+      "refs": [
+        "INT-C06-R03"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "INT-C06-Q001",
+      "notion": "INT-C06-N04",
+      "type": "qcm",
+      "enonce": "Parmi ces propositions, laquelle ou lesquelles sont des avantages de l'approche symptôme unique, selon Persons (1986) ?",
+      "choix": [
+        "Elle peut améliorer les classifications diagnostiques",
+        "Elle reconnaît une approche dimensionnelle entre normalité et pathologie",
+        "Toutes ces réponses sont correctes"
+      ],
+      "bonne": 2,
+      "fin_fixe": 1,
+      "explication": "Les deux premières réponses font partie des cinq avantages du cours. Les trois autres : étudier des phénomènes ignorés par une approche de catégorie, faciliter un développement théorique, isoler certains éléments.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 46 ; INT, Approche symptôme unique, dia 7",
+      "origine": "examen",
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "id": "INT-C06-Q002",
+      "notion": "INT-C06-N04",
+      "type": "qcm",
+      "enonce": "Quelle proposition n'est PAS un avantage de l'approche symptôme unique, selon Persons (1986) ?",
+      "choix": [
+        "Elle peut améliorer les classifications diagnostiques",
+        "Elle isole certains éléments de la pathologie",
+        "Elle évite d'avoir à développer une théorie",
+        "Elle étudie des phénomènes ignorés par les catégories"
+      ],
+      "bonne": 2,
+      "explication": "C'est l'inverse : l'approche symptôme unique facilite un développement théorique.\nLes trois autres propositions sont bien dans la liste du cours.",
+      "difficulte": 2,
+      "source": "BDQ janvier 2026, QCM 13, propositions complétées d'après le cours ; INT, Approche symptôme unique, dia 7",
+      "origine": "examen",
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "id": "INT-C06-Q003",
+      "notion": "INT-C06-N04",
+      "type": "flash",
+      "enonce": "Quels sont les cinq avantages de l'approche symptôme unique, selon Persons (1986) ?",
+      "reponse": "① Étudier des phénomènes fascinants et importants, ignorés par une approche de catégorie\n② Faciliter un développement théorique\n③ Isoler certains éléments de la pathologie\n④ Reconnaître une approche dimensionnelle entre normalité et pathologie\n⑤ Contribuer à améliorer les classifications diagnostiques",
+      "explication": "Aide : ignorés, théorie, isoler, dimension, classifications.\nSujet tombé en QCM en janvier et en août 2026.",
+      "difficulte": 3,
+      "source": "INT, Approche symptôme unique, dia 7",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "id": "INT-C06-Q004",
+      "notion": "INT-C06-N01",
+      "type": "flash",
+      "enonce": "Qu'est-ce que l'approche symptôme unique, et quelle est sa raison principale ?",
+      "reponse": "Elle étudie les phénomènes eux-mêmes plutôt que des catégories diagnostiques.\nRaison principale : l'hétérogénéité des troubles.",
+      "explication": "Un même diagnostic regroupe des patients très différents. Il est donc parfois plus optimal de changer de niveau d'analyse.",
+      "difficulte": 1,
+      "source": "INT, Approche symptôme unique, dias 1-2",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C06-Q005",
+      "notion": "INT-C06-N03",
+      "type": "qcm",
+      "enonce": "Dans la schizophrénie, quel symptôme fait partie des symptômes négatifs ?",
+      "choix": [
+        "Les troubles de la communication",
+        "L'émoussement affectif",
+        "Les idées délirantes",
+        "Les hallucinations"
+      ],
+      "bonne": 1,
+      "explication": "Les symptômes négatifs : émoussement affectif, repli sur soi, perte d'initiative.\nHallucinations et idées délirantes : symptômes positifs. Troubles de la communication : désorganisation.",
+      "difficulte": 2,
+      "source": "INT, Approche symptôme unique, dia 3",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C06-Q006",
+      "notion": "INT-C06-N07",
+      "type": "qcm",
+      "enonce": "Une équipe veut savoir si les hallucinations influencent la performance à une tâche d'attention. Quelle comparaison isole le mieux cet élément ?",
+      "choix": [
+        "Personnes avec schizophrénie / personnes saines",
+        "Personnes avec schizophrénie / personnes avec dépression",
+        "Schizophrénie avec hallucinations / schizophrénie sans hallucinations",
+        "Schizophrénie avec idées délirantes / schizophrénie sans idées délirantes"
+      ],
+      "bonne": 2,
+      "explication": "Les deux groupes ont le même diagnostic et diffèrent sur le symptôme étudié. Une différence de performance est alors très probablement liée aux hallucinations.\nDans les autres comparaisons, trop d'éléments varient, ou bien c'est un autre élément qui varie.",
+      "difficulte": 2,
+      "source": "INT, Approche symptôme unique, dias 16-18",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C06-Q007",
+      "notion": "INT-C06-N08",
+      "type": "flash",
+      "enonce": "Pourquoi l'approche symptôme unique facilite-t-elle une vision dimensionnelle ? Donne un exemple.",
+      "reponse": "Un symptôme se place plus facilement sur un continuum qu'un trouble entier.\nExemple : une personne saine peut avoir des hallucinations en cas de fatigue extrême.",
+      "explication": "C'est le quatrième avantage de Persons (1986) : l'approche reconnaît un continuum entre normalité et pathologie.",
+      "difficulte": 2,
+      "source": "INT, Approche symptôme unique, dias 19-20",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C06-Q008",
+      "notion": "INT-C06-N09",
+      "type": "qcm",
+      "enonce": "Quel est le lien entre l'approche symptôme unique et les classifications diagnostiques, selon Persons (1986) ?",
+      "choix": [
+        "Elle doit remplacer les classifications",
+        "Elle n'a aucun lien avec les classifications",
+        "Elle s'appuie sur les classifications pour choisir un traitement",
+        "Elle peut contribuer à améliorer les classifications"
+      ],
+      "bonne": 3,
+      "explication": "Mieux comprendre les mécanismes d'un symptôme aide à mieux comprendre la catégorie à laquelle il appartient. L'approche alimente les classifications, elle ne les remplace pas.",
+      "difficulte": 1,
+      "source": "INT, Approche symptôme unique, dias 21-22",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "id": "INT-C06-Q009",
+      "notion": "INT-C06-N10",
+      "type": "flash",
+      "enonce": "Quels sont les trois arguments de Costello (1992) en faveur de la recherche sur les symptômes ?",
+      "reponse": "① Fidélité inter-juge et validité problématiques pour les syndromes\n② Plus de chances de développer des modèles animaux des symptômes\n③ Symptômes : de meilleurs phénotypes que les syndromes",
+      "explication": "Aide : juges, animaux, phénotypes.\nCostello reprend aussi certains arguments de Persons (1986).",
+      "difficulte": 3,
+      "source": "INT, Approche symptôme unique, dia 27",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R02"
+      ]
+    },
+    {
+      "id": "INT-C06-Q010",
+      "notion": "INT-C06-N11",
+      "type": "flash",
+      "enonce": "Quelles sont les trois réponses de Mojtabai et Rieder (1998) à l'approche symptôme unique ?",
+      "reponse": "① La fiabilité pose aussi problème pour les symptômes\n② L'héritabilité des symptômes est moindre que celle des diagnostics\n③ Ces études contribuent peu à comprendre l'étiologie des troubles",
+      "explication": "Aide : fiabilité, héritabilité, étiologie.",
+      "difficulte": 3,
+      "source": "INT, Approche symptôme unique, dia 30",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "id": "INT-C06-Q011",
+      "notion": "INT-C06-N11",
+      "type": "qcm",
+      "enonce": "Que montrent les études génétiques, selon Mojtabai et Rieder (1998) ?",
+      "choix": [
+        "L'héritabilité des symptômes est moindre que celle des diagnostics",
+        "L'héritabilité des symptômes est plus grande que celle des diagnostics",
+        "L'héritabilité des symptômes est égale à celle des diagnostics"
+      ],
+      "bonne": 0,
+      "explication": "C'est leur deuxième réponse. Elle s'oppose à Costello (1992), pour qui les symptômes sont de meilleurs phénotypes que les syndromes.",
+      "difficulte": 2,
+      "source": "INT, Approche symptôme unique, dias 27, 30",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R02",
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "id": "INT-C06-Q012",
+      "notion": "INT-C06-N12",
+      "type": "qcm",
+      "enonce": "Quelle est la conclusion de Mojtabai et Rieder (1998) ?",
+      "choix": [
+        "La recherche sur les symptômes doit être abandonnée",
+        "Les deux approches sont complémentaires",
+        "Les syndromes doivent être remplacés par les symptômes",
+        "Les deux approches posent les mêmes questions"
+      ],
+      "bonne": 1,
+      "explication": "Chaque approche a ses objectifs et ses questions. Les syndromes servent à mieux cerner les causes des troubles, les symptômes à mieux comprendre les mécanismes.",
+      "difficulte": 1,
+      "source": "INT, Approche symptôme unique, dia 34",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "id": "INT-C06-Q013",
+      "notion": "INT-C06-N12",
+      "type": "flash",
+      "enonce": "Selon Mojtabai et Rieder (1998), à quoi sert l'étude des syndromes ? Et l'étude des symptômes ?",
+      "reponse": "Syndromes : mieux cerner les causes des troubles psychiatriques.\nSymptômes : mieux comprendre les mécanismes patho-psychologiques.",
+      "explication": "Les deux approches sont complémentaires : le choix dépend de ce que l'on cherche.",
+      "difficulte": 2,
+      "source": "INT, Approche symptôme unique, dia 34",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R03"
+      ]
+    },
+    {
+      "id": "INT-C06-Q014",
+      "notion": "INT-C06-N04",
+      "type": "ouverte",
+      "enonce": "Définissez l'approche symptôme unique, puis citez et expliquez ses cinq avantages selon Persons (1986).",
+      "reponse_modele": "① Définition.\nL'approche symptôme unique étudie les phénomènes eux-mêmes plutôt que des catégories diagnostiques. Sa raison principale est l'hétérogénéité des troubles : un même diagnostic regroupe des patients très différents.\n\n② Des phénomènes ignorés.\nElle étudie des phénomènes fascinants et importants. Une approche de catégorie demande seulement si le symptôme est présent ou absent, et passe à côté de ses variations.\n\n③ Le développement théorique.\nIl est plus simple de faire des hypothèses précises sur un symptôme que sur une catégorie très hétérogène. Par exemple, des modèles expliquent la formation et le maintien des idées délirantes de persécution.\n\n④ L'isolation.\nOn étudie un élément séparément. Par exemple, on compare des personnes avec schizophrénie, avec ou sans hallucinations.\n\n⑤ L'approche dimensionnelle.\nUn symptôme se place plus facilement qu'un trouble sur un continuum entre normalité et pathologie.\n\n⑥ Les classifications.\nMieux comprendre un symptôme peut contribuer à améliorer les classifications diagnostiques.",
+      "criteres": [
+        {
+          "texte": "Définition et raison principale (hétérogénéité)",
+          "points": 2.5
+        },
+        {
+          "texte": "Phénomènes ignorés par une approche de catégorie",
+          "points": 1.5
+        },
+        {
+          "texte": "Développement théorique facilité",
+          "points": 1.5
+        },
+        {
+          "texte": "Isolation d'éléments, avec un exemple de comparaison",
+          "points": 1.5
+        },
+        {
+          "texte": "Approche dimensionnelle entre normalité et pathologie",
+          "points": 1.5
+        },
+        {
+          "texte": "Amélioration des classifications diagnostiques",
+          "points": 1.5
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Les exemples aident à montrer que chaque avantage est compris.",
+      "difficulte": 3,
+      "source": "INT, Approche symptôme unique, dias 1-22",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R01"
+      ]
+    },
+    {
+      "id": "INT-C06-Q015",
+      "notion": "INT-C06-N11",
+      "type": "ouverte",
+      "enonce": "Faut-il étudier les symptômes ou les syndromes ? Présentez les arguments de Costello (1992), les réponses de Mojtabai et Rieder (1998), puis leur conclusion.",
+      "reponse_modele": "① Les arguments de Costello.\nLa fidélité inter-juge et la validité sont problématiques pour les syndromes.\nOn a plus de chances de développer des modèles animaux des symptômes que des syndromes.\nLes symptômes sont de meilleurs phénotypes que les syndromes.\n\n② Les réponses de Mojtabai et Rieder.\nIl n'est pas nécessairement plus facile d'être d'accord sur un symptôme que sur une catégorie diagnostique : les deux sont très complexes.\nLes études génétiques montrent que l'héritabilité des symptômes est moindre que celle des diagnostics.\nLes études qui adoptent une approche symptôme unique contribuent peu à la compréhension de l'étiologie des troubles psychiatriques.\n\n③ La conclusion.\nChaque approche a des objectifs différents et pose des questions différentes.\nLes syndromes servent à mieux cerner les causes des troubles psychiatriques. Les symptômes servent à mieux comprendre les mécanismes patho-psychologiques.\nLes deux approches sont donc complémentaires.",
+      "criteres": [
+        {
+          "texte": "Costello : fidélité inter-juge et validité des syndromes",
+          "points": 1.5
+        },
+        {
+          "texte": "Costello : modèles animaux et meilleurs phénotypes",
+          "points": 2.5
+        },
+        {
+          "texte": "Mojtabai et Rieder : fiabilité des symptômes",
+          "points": 1.5
+        },
+        {
+          "texte": "Mojtabai et Rieder : héritabilité moindre",
+          "points": 1.5
+        },
+        {
+          "texte": "Mojtabai et Rieder : peu d'apport à l'étiologie",
+          "points": 1
+        },
+        {
+          "texte": "Conclusion : causes ou mécanismes, approches complémentaires",
+          "points": 2
+        }
+      ],
+      "longueur": "10 à 12 lignes",
+      "explication": "Mettre les arguments face à face (accord entre juges, génétique) montre que le débat est compris.",
+      "difficulte": 3,
+      "source": "INT, Approche symptôme unique, dias 24-34",
+      "origine": "generee",
+      "refs": [
+        "INT-C06-R02",
+        "INT-C06-R03"
+      ]
+    }
+  ]
+}
