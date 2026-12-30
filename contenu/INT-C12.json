@@ -4,7 +4,7 @@
   "chapitre": "INT-C12",
   "ordre": 12,
   "titre": "Idées délirantes",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 31,
     "question": 31,
@@ -56,7 +56,7 @@
     },
     {
       "titre": "4. Freeman et al. (2003 ; 2005) : la réalité virtuelle",
-      "texte": "#### La question\n\nUne situation **neutre** peut-elle déclencher des idées de persécution chez des personnes **non cliniques** ?\n\n#### La méthode\n\n- On évalue d'abord la dépression, l'anxiété et les idées de persécution.\n- La personne se promène **5 minutes** dans une **bibliothèque virtuelle**.\n- Elle y croise des **avatars** aux expressions **neutres**.\n- On lui pose ensuite une question ouverte : « Quelles sont vos impressions ? »\n\n#### Les résultats\n\n- **2/3** des personnes donnent des impressions **positives ou neutres**. Exemple : « Des gens sympathiques, qui offraient un sourire ».\n- **1/3** mentionne des **idées de référence ou de persécution**. Exemple : « Ils me disaient de m'en aller ».\n\nLes avatars étaient neutres pour tous. La différence vient donc de l'**interprétation**.\n\n#### Les prédicteurs\n\n- L'**anxiété**.\n- La **sensibilité interpersonnelle** : se sentir personnellement inférieur ou inadéquat par rapport aux autres.\n- Particulièrement la **timidité**.\n\n#### L'interprétation\n\nLes idées délirantes de persécution seraient **une forme d'anxiété sociale**, **sauf** qu'il s'y ajoute des **expériences hallucinatoires**.\n\n**Anxiété sociale + expériences anormales / inhabituelles → idées délirantes de persécution.**\n\n> **Complément (Freeman et al., 2005)** : l'étude compte 30 adultes. L'anxiété, la timidité et la prédisposition aux hallucinations prédisent les idées de persécution. C'est la prédisposition aux hallucinations qui les distingue de l'anxiété sociale.",
+      "texte": "#### La question\n\nUne situation **neutre** peut-elle déclencher des idées de persécution chez des personnes **non cliniques** ?\n\n#### La méthode\n\n- On évalue d'abord la dépression, l'anxiété et les idées de persécution.\n- La personne se promène **5 minutes** dans une **bibliothèque virtuelle**.\n- Elle y croise des **avatars** aux expressions **neutres**.\n- On lui pose ensuite une question ouverte : « Quelles sont vos impressions ? »\n\n#### Les résultats\n\n- **2/3** des personnes donnent des impressions **positives ou neutres**. Exemple : « Des gens sympathiques, qui offraient un sourire ».\n- **1/3** mentionne des **idées de référence ou de persécution**. Exemple : « Ils me disaient de m'en aller ».\n\nLes avatars étaient neutres pour tous. La différence vient donc de l'**interprétation**.\n\n#### Les prédicteurs\n\n- L'**anxiété**.\n- La **sensibilité inter-sociale** : se sentir personnellement inférieur ou inadéquat par rapport aux autres.\n- Particulièrement la **timidité**.\n\n#### L'interprétation\n\nLes idées délirantes de persécution seraient **une forme d'anxiété sociale**, **sauf** qu'il s'y ajoute des **expériences hallucinatoires**.\n\n**Anxiété sociale + expériences anormales / inhabituelles → idées délirantes de persécution.**\n\n> **Complément (Freeman et al., 2005)** : l'étude compte 30 adultes. L'anxiété, la timidité et la prédisposition aux hallucinations prédisent les idées de persécution. C'est la prédisposition aux hallucinations qui les distingue de l'anxiété sociale.",
       "notions": [
         "INT-C12-N07",
         "INT-C12-N08"
@@ -488,7 +488,7 @@
     {
       "id": "INT-C12-N08",
       "titre": "Anxiété sociale et persécution",
-      "definition": "Prédicteurs des idées de persécution en réalité virtuelle : anxiété, sensibilité interpersonnelle (se sentir inférieur ou inadéquat), particulièrement la timidité.\nLa persécution serait une forme d'anxiété sociale, sauf qu'il s'y ajoute des expériences hallucinatoires.",
+      "definition": "Prédicteurs des idées de persécution en réalité virtuelle : anxiété, sensibilité inter-sociale (se sentir inférieur ou inadéquat), particulièrement la timidité.\nLa persécution serait une forme d'anxiété sociale, sauf qu'il s'y ajoute des expériences hallucinatoires.",
       "idee_cle": "Anxiété sociale + expériences anormales → idées de persécution.",
       "auteurs": [
         "Daniel Freeman"
