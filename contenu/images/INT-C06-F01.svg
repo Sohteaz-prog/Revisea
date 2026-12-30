@@ -22,20 +22,20 @@
 <text x="280" y="266" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche symptôme unique</text>
 <text x="280" y="290" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">le moins de différences possible</text>
 <rect x="20" y="306" width="230" height="86" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
-<text x="135.0" y="335.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Schizophrénie</text>
-<text x="135.0" y="355.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">AVEC</text>
-<text x="135.0" y="375.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hallucinations</text>
+<text x="135.0" y="335.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Personnes avec</text>
+<text x="135.0" y="355.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">schizophrénie</text>
+<text x="135.0" y="375.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">AVEC hallucinations</text>
 <rect x="310" y="306" width="230" height="86" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
-<text x="425.0" y="335.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Schizophrénie</text>
-<text x="425.0" y="355.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">SANS</text>
-<text x="425.0" y="375.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hallucinations</text>
+<text x="425.0" y="335.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Personnes avec</text>
+<text x="425.0" y="355.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">schizophrénie</text>
+<text x="425.0" y="375.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">SANS hallucinations</text>
 <rect x="20" y="412" width="230" height="86" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
 <text x="135.0" y="441.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Personnes AVEC</text>
-<text x="135.0" y="461.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">propension aux</text>
+<text x="135.0" y="461.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">une propension aux</text>
 <text x="135.0" y="481.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hallucinations</text>
 <rect x="310" y="412" width="230" height="86" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
 <text x="425.0" y="441.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Personnes SANS</text>
-<text x="425.0" y="461.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">propension aux</text>
+<text x="425.0" y="461.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">une propension aux</text>
 <text x="425.0" y="481.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hallucinations</text>
 <text x="280" y="355" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">/</text>
 <text x="280" y="461" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">/</text>
