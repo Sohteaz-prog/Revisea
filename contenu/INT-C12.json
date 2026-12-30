@@ -1,0 +1,1513 @@
+{
+  "format": 1,
+  "approche": "INT",
+  "chapitre": "INT-C12",
+  "ordre": 12,
+  "titre": "Idées délirantes",
+  "mise_a_jour": "2026-12-29",
+  "dernier_id": {
+    "notion": 31,
+    "question": 31,
+    "reference": 14
+  },
+  "cours": [
+    {
+      "titre": "1. Définition et approches",
+      "texte": "Les idées délirantes servent d'exemple à **trois approches** du cours, comme les hallucinations :\n\n- l'approche par modèles théoriques ;\n- l'approche symptôme unique ;\n- l'approche transdiagnostique / processuelle.\n\n#### Définition (rappel de l'approche dimensionnelle)\n\nLes idées délirantes sont des **convictions erronées**, maintenues **malgré la présence de preuves évidentes de leur irréalité**.\n\nLe sigle du cours est **ID** : idées délirantes.\n\n#### Le type étudié ici\n\nLe chapitre porte surtout sur les idées délirantes **de persécution** : la personne croit qu'on lui veut du mal. Exemple du cours : « Ma nourriture est empoisonnée par la police ».\n\n#### Quatre parties\n\n1. Les thèmes possibles des idées délirantes.\n2. Les populations cliniques et l'épidémiologie.\n3. Les biais cognitifs impliqués.\n4. Les modèles cognitifs influents.",
+      "notions": [
+        "INT-C12-N01",
+        "INT-C12-N03"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 1-5",
+        "INT, Approche dimensionnelle, pour la définition"
+      ]
+    },
+    {
+      "titre": "2. Les thèmes des idées délirantes (Bell et al., 2006)",
+      "texte": "Bell et al. (2006) classent seize thèmes en trois groupes.\n\n#### Définis par le DSM\n\n- **Persécution** : « Ma nourriture est empoisonnée par la police ».\n- **Grandeur** : « J'ai le pouvoir de guérir toutes les maladies ».\n- **Jalousie** (syndrome d'Othello) : « Mon partenaire me trompe ».\n- **Érotomanie** (syndrome de Clérambault) : « Une star de la chanson me signale son amour en secret, à la radio ».\n- **Somatique** (parasitose délirante, ou syndrome d'Ekbom) : « Je suis infecté par de petits parasites ».\n- **Bizarre** : « Les pensées de ma mère sont transportées par les gouttes de pluie qui tombent sur le climatiseur ».\n\n#### Fausse identification\n\n- **Syndrome de Capgras** : « Mes proches ont été remplacés par des imposteurs identiques ».\n- **Syndrome de Fregoli** : « La même personne se déguise en d'autres personnes ».\n- **Paramnésie réduplicative** : « Le lieu où je suis existe à deux endroits en même temps ».\n- **Fausse identification de soi dans le miroir** : « Le reflet dans le miroir est une autre personne ».\n\n#### Autres\n\n- **Insertion ou retrait de pensée** : « On met des pensées dans mon esprit », ou « on en retire ».\n- **Contrôle externe** : « Mon esprit ou mon corps est contrôlé par un agent extérieur ».\n- **Culpabilité** : « Je suis responsable de l'épidémie de sida ».\n- **Religieux** : « Je suis la réincarnation de Salomon ».\n- **Délire de Cotard** : « Je suis mort », « je n'existe pas » ou « mon corps se décompose ».\n- **Lycanthropie** : « Je me suis transformé en animal ».\n\n#### Deux syndromes à ne pas confondre\n\n- Capgras : un proche paraît être un **inconnu déguisé en proche**.\n- Fregoli : des inconnus paraissent être **une seule et même personne déguisée**.\n\nCette opposition est une explication ajoutée.",
+      "notions": [
+        "INT-C12-N02",
+        "INT-C12-N03",
+        "INT-C12-N04"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 5-6"
+      ],
+      "refs": [
+        "INT-C12-R01"
+      ]
+    },
+    {
+      "titre": "3. Où trouve-t-on des idées délirantes ?",
+      "texte": "#### Dans les populations cliniques\n\nLes idées délirantes de persécution existent dans **plusieurs troubles** : le symptôme n'est pas propre à la schizophrénie.\n\n- **Schizophrénie** : 50 % des patients (Sartorius et al., 1986 ; 1 379 personnes, 10 pays).\n- **Dépression, unipolaire ou bipolaire** : 28 % des patients avec dépression bipolaire, en phase maniaque (Goodwin et Jamison, 1990).\n- **Trouble de stress post-traumatique** (PTSD) : des symptômes psychotiques chez 30 % (Butler et al., 1996 ; Hamner et al., 1999).\n- **Troubles neurologiques** : démence (Flint, 1991), épilepsie (Trimble, 1992).\n\n#### Dans la population générale : Freeman (2006), 15 études\n\nLes idées délirantes y sont **plus fréquentes que les troubles psychotiques**. On peut donc en avoir sans trouble psychotique.\n\nLa fréquence varie selon :\n\n- le **contenu** des idées ;\n- les **caractéristiques de la population**, comme l'âge ou le niveau d'urbanicité (vivre en ville ou non).\n\n#### Trois niveaux\n\n- **1 à 3 %** : idées délirantes **comparables aux cas cliniques** de psychose.\n- **5 à 6 %** : idées **moins sévères**, mais associées à des difficultés sociales et émotionnelles.\n- **10 à 15 %** : idées délirantes **non problématiques**.\n\n**Ce qu'il faut en retenir** : plus la forme est sévère, plus elle est rare. C'est l'idée de continuum, que montre aussi la **hiérarchie de la paranoïa** (Freeman et al., 2005), vue avec l'approche dimensionnelle.",
+      "notions": [
+        "INT-C12-N05",
+        "INT-C12-N06"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 12-14",
+        "INT, Approche dimensionnelle, dia 6"
+      ],
+      "refs": [
+        "INT-C12-R02",
+        "INT-C12-R03"
+      ]
+    },
+    {
+      "titre": "4. Freeman et al. (2003 ; 2005) : la réalité virtuelle",
+      "texte": "#### La question\n\nUne situation **neutre** peut-elle déclencher des idées de persécution chez des personnes **non cliniques** ?\n\n#### La méthode\n\n- On évalue d'abord la dépression, l'anxiété et les idées de persécution.\n- La personne se promène **5 minutes** dans une **bibliothèque virtuelle**.\n- Elle y croise des **avatars** aux expressions **neutres**.\n- On lui pose ensuite une question ouverte : « Quelles sont vos impressions ? »\n\n#### Les résultats\n\n- **2/3** des personnes donnent des impressions **positives ou neutres**. Exemple : « Des gens sympathiques, qui offraient un sourire ».\n- **1/3** mentionne des **idées de référence ou de persécution**. Exemple : « Ils me disaient de m'en aller ».\n\nLes avatars étaient neutres pour tous. La différence vient donc de l'**interprétation**.\n\n#### Les prédicteurs\n\n- L'**anxiété**.\n- La **sensibilité interpersonnelle** : se sentir personnellement inférieur ou inadéquat par rapport aux autres.\n- Particulièrement la **timidité**.\n\n#### L'interprétation\n\nLes idées délirantes de persécution seraient **une forme d'anxiété sociale**, **sauf** qu'il s'y ajoute des **expériences hallucinatoires**.\n\n**Anxiété sociale + expériences anormales / inhabituelles → idées délirantes de persécution.**\n\n> **Complément (Freeman et al., 2005)** : l'étude compte 30 adultes. L'anxiété, la timidité et la prédisposition aux hallucinations prédisent les idées de persécution. C'est la prédisposition aux hallucinations qui les distingue de l'anxiété sociale.",
+      "notions": [
+        "INT-C12-N07",
+        "INT-C12-N08"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 15-20"
+      ],
+      "refs": [
+        "INT-C12-R04",
+        "INT-C12-R05"
+      ]
+    },
+    {
+      "titre": "5. Quatre biais cognitifs, et le premier : traiter les informations menaçantes",
+      "texte": "#### Les quatre biais étudiés\n\n1. Biais dans le **traitement des informations**.\n2. **Style attributionnel**.\n3. Biais de **raisonnement**.\n4. **Théorie de l'esprit**.\n\n#### Le biais de traitement des informations\n\nIl concerne les **informations sociales menaçantes**, chez les personnes avec idées délirantes de persécution. Il touche deux fonctions.\n\n**L'attention.** La **vigilance est accrue** pour les stimuli menaçants. Elle est plus forte que pour les stimuli neutres, positifs (joie) ou négatifs sans menace (tristesse, anxiété). Études : Bentall et Kaney (1989), Fear et al. (1996), Freeman et al. (2000), Green et al. (2001, 2003).\n\n**La mémoire.** La personne **encode mieux** et **se rappelle mieux** les éléments menaçants d'une liste de mots ou d'une histoire. Études : Kaney et al. (1992), Bentall et al. (1995).\n\n#### Green et al. (2003) : où va le regard ?\n\nDes personnes « normales » sont réparties en deux groupes : **haute** ou **basse propension** aux idées délirantes.\n\n- Elles regardent pendant 10 secondes des photos de visages : colère, peur, neutre, joie, tristesse.\n- On enregistre le **trajet du regard** (*visual scanpath*) : les endroits fixés et leur ordre.\n\n**Résultat** : le groupe à haute propension fait **moins de fixations** sur les visages de **colère** et de **peur**.\n\n#### Est-ce contradictoire avec la vigilance ?\n\nNon, si l'on distingue **deux moments** : repérer vite la menace, puis l'éviter. C'est le style vigilance-évitement de Green et Phillips (2004), présenté plus loin. Ce lien est fait entre deux parties du cours.\n\n> **Écart avec la source (Green et al., 2003)** : le cours annonce 50 personnes, puis deux groupes de 25 et 22, soit 47. L'article compte bien 47 personnes.",
+      "notions": [
+        "INT-C12-N09",
+        "INT-C12-N10",
+        "INT-C12-N11"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 21-32"
+      ],
+      "refs": [
+        "INT-C12-R06"
+      ]
+    },
+    {
+      "titre": "6. Le style attributionnel",
+      "texte": "Attribuer, c'est **donner une cause** à un événement.\n\n![Les causes possibles d'un événement. Redessiné d'après le cours.](images/INT-C12-F01.svg)\n\n#### Trois sortes d'attributions\n\nExemple du cours : « J'ai échoué à un examen ».\n\n- **Interne** (soi-même) : « Je n'étais pas bien préparé ».\n- **Externe, liée à la situation** : « Je n'ai pas assez dormi ».\n- **Externe, liée à une ou plusieurs personnes** : « L'examinateur était injuste ».\n\n#### Le style habituel\n\n- Un événement **positif** reçoit plutôt une cause **interne** : « J'ai réussi, j'ai bien étudié ».\n- Un événement **négatif** reçoit plutôt une cause **externe**.\n\nCes biais sont **adaptatifs** : ils préservent l'estime de soi.\n\n#### Avec des idées délirantes de persécution\n\n**Bentall et al. (2001)** : la personne aurait une tendance **exagérée** aux deux biais, pour **remonter un niveau bas d'estime de soi**.\n\n**Freeman (2007)** nuance :\n\n- **peu d'études** montrent un lien avec l'attribution **interne** des événements **positifs** ;\n- il y a **plutôt** une association avec l'attribution **externe** des événements **négatifs**.\n\n**Ce qu'il faut en retenir** : accuser **une personne** d'un événement négatif (« L'examinateur était injuste ») est l'attribution la plus proche de la persécution. C'est celle que le cours marque en rouge.",
+      "notions": [
+        "INT-C12-N12",
+        "INT-C12-N13"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 33-40"
+      ],
+      "refs": [
+        "INT-C12-R07",
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "titre": "7. Le biais de raisonnement : sauter aux conclusions",
+      "texte": "La **tendance à sauter aux conclusions** (*jumping to conclusions*, **JTC**) consiste à se baser sur **moins d'indices** ou d'éléments de preuve que les personnes de contrôle.\n\n#### La tâche des billes\n\n- **Boîte A** : 85 billes d'une couleur, 15 de l'autre.\n- **Boîte B** : la proportion inverse.\n- On tire des billes une par une, d'une seule boîte cachée.\n- La personne dit de quelle boîte elles viennent, dès qu'elle se sent prête.\n\nLa mesure est le **nombre de billes** demandées avant de décider. Le déroulement est une explication ajoutée : le cours montre les deux boîtes.\n\n#### Ce que montrent les études\n\n- Le biais est **clairement présent** chez les patients avec idées délirantes de persécution : **10 études sur 10** (Freeman, 2007). Ils décident après **1 ou 2 billes**.\n- Il est aussi présent chez les personnes à **haut risque de psychose** (Broome et al., 2007, avec une version 60:40 ; Van Dael et al., 2006).\n- Il **co-varie** avec le niveau d'idées délirantes.\n- Il reste présent chez des patients **en rémission** (Moritz et Woodward, 2006).\n\n#### Un trait et un état\n\n- **Trait** (caractéristique stable) : il existe avant la maladie et reste en rémission.\n- **État** (variation du moment) : il augmente quand les idées délirantes augmentent.\n\nLe JTC serait donc **les deux à la fois**. Le cours écrit « trait » pour le haut risque et « état » pour la co-variation ; rattacher la rémission au trait est une interprétation.",
+      "notions": [
+        "INT-C12-N14",
+        "INT-C12-N15",
+        "INT-C12-N16"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 41-44"
+      ],
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "titre": "8. La théorie de l'esprit",
+      "texte": "La **théorie de l'esprit** (*Theory of Mind*, **ToM**) est la capacité de **comprendre l'état mental d'autrui** : intention, émotion, croyance, désir.\n\n#### Un test : Sally et Anne\n\nSally range sa bille dans son panier, puis sort. Anne déplace la bille dans sa boîte. Sally revient : où va-t-elle chercher sa bille ?\n\nLa bonne réponse est « dans le panier ». Il faut comprendre que Sally a une **croyance fausse**, différente de ce que l'on sait soi-même.\n\n#### Les résultats\n\n- Les capacités sont **moins bonnes** dans la schizophrénie en général, et aussi chez les patients avec idées délirantes de persécution.\n- **Mais** la difficulté est aussi associée à **d'autres symptômes** : symptômes négatifs, désorganisation.\n- **Mais** tous les patients avec idées délirantes de persécution **n'ont pas** cette difficulté.\n\n**Ce qu'il faut en retenir** : la difficulté de théorie de l'esprit n'est **ni spécifique** aux idées de persécution, **ni toujours présente**.",
+      "notions": [
+        "INT-C12-N17",
+        "INT-C12-N18"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 45-48"
+      ],
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "titre": "9. Agir sur les biais : l'entraînement métacognitif",
+      "texte": "Des interventions existent pour les **quatre biais** : traitement des informations, style attributionnel, raisonnement, théorie de l'esprit.\n\n#### L'exemple du cours : Moritz et Woodward (2007)\n\nLeur **entraînement métacognitif** pour la schizophrénie compte **huit modules**. Chacun vise un biais.\n\n- **Attribution** (module 1) : s'attribuer les réussites, accuser les autres, ou l'inverse dans le style dépressif.\n- **Sauter aux conclusions** (modules 2 et 7) : accepter trop vite une explication.\n- **Changer ses croyances** (module 3) : biais contre les preuves contraires.\n- **Empathie** (modules 4 et 6) : théorie de l'esprit, et besoin d'avoir vite une réponse (*need for closure*).\n- **Mémoire** (module 5) : trop de confiance dans ses erreurs.\n- **Humeur et estime de soi** (module 8).\n\n**Le lien avec l'approche processuelle** : on intervient sur les **processus** qui participent au symptôme, et pas seulement sur le diagnostic. Ce lien est une explication ajoutée.\n\n> **Complément (Moritz et Woodward, 2007)** : le programme transmet aux patients les connaissances sur ces biais et leur fait vivre des expériences qui les corrigent. Les auteurs pensent qu'il serait le plus utile combiné à une thérapie cognitivo-comportementale individuelle.",
+      "notions": [
+        "INT-C12-N19"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 49-50"
+      ],
+      "refs": [
+        "INT-C12-R09"
+      ]
+    },
+    {
+      "titre": "10. Bentall et Kaney (2001) : l'idée délirante comme défense",
+      "texte": "Le cours présente **trois modèles influents** : Bentall et Kaney (2001), Freeman et Garety (2004), Green et Phillips (2004). Voici le premier, le **modèle attribution / représentation de soi**.\n\n#### L'idée\n\nL'idée délirante de persécution est une **défense** contre :\n\n- des **émotions négatives**, comme la dépression ;\n- une **estime de soi basse**.\n\n#### Le raisonnement\n\n1. Le **self actuel** (tel que je me vois) est loin du **self idéal** (tel que je voudrais être).\n2. Cet écart fait souffrir. Pour le **compenser**, la personne attribue les événements négatifs à autrui.\n3. Son estime de soi **explicite** est alors **élevée**, mais son estime de soi **implicite** reste **basse**.\n\n**Explicite** : ce que la personne dit d'elle-même. **Implicite** : ce qu'elle ressent sans le dire ni toujours le savoir. Ces deux précisions sont ajoutées, comme le lien avec l'attribution au point 2.\n\n#### Les émotions négatives sont périodiques\n\nElles apparaissent quand l'estime de soi explicite **n'est pas assez élevée**, c'est-à-dire quand la défense ne suffit plus.\n\n#### Le cycle\n\n![Cycle attribution / représentation de soi. Redessiné et traduit d'après Bentall et Kaney (2001). En gris : les cases grisées du schéma d'origine.](images/INT-C12-F02.svg)\n\n1. Un **événement** survient. La personne cherche une cause : interne, externe-personnelle ou externe-situationnelle.\n2. Deux informations l'influencent : la **situation** (dont ce que la personne comprend de l'état mental d'autrui) et les **personnes** (accentuées par l'attention à la menace).\n3. L'attribution active des **connaissances sur soi** (croyances, souvenirs), qui changent la **représentation actuelle de soi**.\n4. Cette représentation influence à son tour l'**attribution suivante** : c'est le cycle.\n5. L'attribution nourrit aussi des **croyances sur autrui**, dont les croyances paranoïdes.\n6. L'**humeur** dépend de la comparaison entre la représentation de soi et les **standards** personnels.",
+      "notions": [
+        "INT-C12-N20",
+        "INT-C12-N21",
+        "INT-C12-N22"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 51-57"
+      ],
+      "refs": [
+        "INT-C12-R07"
+      ]
+    },
+    {
+      "titre": "11. Murphy et al. (2018) : le modèle défensif révisé",
+      "texte": "Murphy et al. (2018) présentent **deux familles de modèles** des idées délirantes de persécution : **défensif** et **non défensif**. Le premier est la **révision de 2001** du modèle de la paranoïa comme défense. Il précise le cycle précédent.\n\n![Modèle défensif révisé. Redessiné et traduit d'après Murphy et al. (2018), figure 2, texte raccourci.](images/INT-C12-F03.svg)\n\n#### Suivre le schéma\n\n1. **Événements négatifs** : ils menacent l'estime de soi et vont contre les standards de la personne.\n2. **Recherche de la cause** : la personne accuse autrui (attribution **externe-personnelle**). Cette attribution est d'autant plus **extrême** que trois choses sont grandes : le biais, l'instabilité de l'estime de soi explicite, et l'écart entre estime implicite et explicite.\n3. **Croyances sur autrui** : négatives et extrêmes, si les attributions le sont.\n4. **Paranoïa**.\n\n#### La boucle de l'estime de soi\n\n1. Accuser autrui n'empêche qu'**en partie** l'activation des **croyances implicites** négatives sur soi. Des attributions plus extrêmes rendent cette activation **plus instable**.\n2. Les **croyances explicites** sur soi dépendent de cette activation : elles deviennent plus ou moins négatives, plus ou moins stables.\n3. Le **raisonnement** réagit : le biais externe-personnel s'active pour **protéger** l'estime de soi explicite et maintenir l'écart.\n4. On revient à la **recherche de la cause** : la boucle recommence.\n\n#### Deux autres éléments\n\n- **Dépression** : probable si l'écart entre estime de soi explicite et implicite **se réduit**. La défense ne tient plus.\n- **Ressources cognitives et attention** : mal comprendre les intentions d'autrui, être attiré par la menace et avoir peu de ressources font **moins utiliser** les causes liées à la situation. Il reste « c'est leur faute ».\n\n#### Cinq prédictions\n\n1. Les idées délirantes de persécution comportent un **biais d'attribution externalisant**.\n2. Ce biais empêche l'estime de soi implicite basse de **devenir explicite**.\n3. Il existe donc un **écart** entre estime de soi implicite et explicite.\n4. Le biais a des effets **positifs et négatifs** sur l'estime de soi, et crée des **croyances négatives sur autrui**.\n5. L'estime de soi devient **instable**, ce qui rend les attributions plus extrêmes : le modèle est **dynamique**.",
+      "notions": [
+        "INT-C12-N23",
+        "INT-C12-N21"
+      ],
+      "sources": [
+        "INT, Introduction, dia 31",
+        "INT, Symptôme unique, dia 12"
+      ],
+      "refs": [
+        "INT-C12-R10",
+        "INT-C12-R07"
+      ]
+    },
+    {
+      "titre": "12. Freeman et al. (2002) : le développement",
+      "texte": "**Question d'examen (janvier 2025)** : « Expliquer le modèle du développement et maintien des idées de persécution ». Le nom de l'auteur manque, mais seul Freeman et al. (2002) présente ces deux parties dans le cours.\n\n**Freeman et Garety (2004)** reprennent le même schéma de formation. Le cours en explique les étapes à cet endroit.\n\n#### Deux principes (Freeman et Garety, 2004)\n\n- L'approche est de type **stress-vulnérabilité** : un stress agit sur une personne vulnérable.\n- Les émotions négatives sont **toujours présentes**. Il y a une **relation directe** entre émotions négatives, estime de soi basse et idées délirantes de persécution.\n\n![Développement d'une idée délirante de persécution. Redessiné et traduit d'après Freeman et al. (2002) ; « soulagement » vient de Freeman et Garety (2004).](images/INT-C12-F04.svg)\n\n#### Les six étapes\n\n1. **Un facteur précipitant** déclenche le processus. Interne : affect intense, substances chimiques. Externe : événement stressant, informations sociales ambiguës, trauma.\n2. **Une expérience anormale** survient : dépersonnalisation (se sentir détaché de soi), perceptions vivaces ou aberrantes.\n3. **Elle interagit** avec des **croyances dysfonctionnelles** (sur soi, sur autrui, sur le monde) et / ou des **biais cognitifs**.\n4. **La personne recherche une signification** : que m'arrive-t-il ?\n5. **Elle sélectionne une explication.**\n6. **Une croyance menaçante** se crée (*threat belief*). Le niveau d'anxiété baisse : c'est un **soulagement**.\n\n#### Ce qui oriente le choix de l'explication\n\n- Les **croyances sur la maladie**.\n- Les **facteurs sociaux**.\n- La **flexibilité des croyances** : pouvoir envisager une autre explication.\n\n#### Exemple (ajouté)\n\n1. Nadia vit un conflit au travail et ne dort presque plus.\n2. Dans le tram, les sons lui paraissent trop forts et les regards insistants.\n3. Elle pense depuis longtemps : « Je suis faible, on profite de moi ». Elle conclut vite.\n4. Elle se demande ce qui se passe.\n5. « Je suis épuisée » lui ferait craindre d'être malade. Elle n'en parle à personne.\n6. Elle conclut : « Mes collègues me font suivre ». Elle a enfin une explication.\n\n> **Complément (Freeman et al., 2002)** : les auteurs définissent l'idée délirante de persécution comme une **croyance de menace**. Elle naît de la recherche d'un sens à des expériences inhabituelles ou importantes émotionnellement.",
+      "notions": [
+        "INT-C12-N24",
+        "INT-C12-N25"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 58-63",
+        "INT, Introduction, dia 33",
+        "INT, Symptôme unique, dia 14",
+        "INT, Transdiagnostique, dia 35"
+      ],
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R12"
+      ]
+    },
+    {
+      "titre": "13. Freeman et al. (2002) : le maintien",
+      "texte": "Une fois formée, pourquoi la croyance menaçante dure-t-elle ? Le modèle répond par **trois mécanismes**, plus le rôle des **émotions**.\n\n![Maintien d'une idée délirante de persécution. Redessiné et traduit d'après Freeman et al. (2002).](images/INT-C12-F05.svg)\n\n#### Trois mécanismes agissent sur la croyance\n\n**1. Le renforcement.** La croyance apporte quelque chose à la personne.\n\n- Un **soulagement** : ce qui lui arrive n'est pas seulement « dans sa tête ».\n- Un **accord** avec ses croyances antérieures.\n\n**2. L'obtention de preuves qui confirment.** La personne trouve sans cesse de quoi y croire, à cause :\n\n- du biais de confirmation ;\n- des biais d'attention et de mémoire ;\n- des biais cognitifs associés à la psychose ;\n- des expériences anormales qui persistent ;\n- de l'hostilité et de l'isolement.\n\n**3. Le rejet des preuves contraires.** Ce qui pourrait la détromper est écarté, par :\n\n- les **comportements de sécurité** ;\n- l'**incorporation dans le système délirant** : la preuve contraire est réinterprétée et rejoint le délire.\n\n#### Le rôle des émotions\n\n- La croyance menaçante provoque de la **dépression** et de l'**anxiété**.\n- Elle est aussi **réévaluée**, avec les expériences associées. Cette nouvelle évaluation mène à la **détresse délirante**, et augmente dépression et anxiété.\n- Dépression et anxiété favorisent l'**obtention de preuves qui confirment**.\n- L'anxiété favorise aussi le **rejet des preuves contraires**.\n\nC'est un **cercle vicieux** : la croyance crée des émotions, et ces émotions maintiennent la croyance.\n\n#### Exemple (suite, ajouté)\n\n- **Renforcement** : « Je ne suis pas folle, on me suit vraiment ».\n- **Preuves qui confirment** : elle remarque chaque regard, et oublie les gens qui ne la regardent pas.\n- **Comportement de sécurité** : elle ne prend plus le tram. Rien n'arrive, et elle pense : « C'est parce que je fais attention ».\n- **Incorporation** : un collègue est gentil. « Il cache son jeu ».\n\n> **Complément (Jolliffe, 2004)** : cette thèse décrit le modèle. Le comportement de sécurité vise à éviter le danger redouté. Si rien n'arrive, la personne l'attribue à ce comportement, et la croyance n'est jamais mise à l'épreuve.",
+      "notions": [
+        "INT-C12-N26",
+        "INT-C12-N27",
+        "INT-C12-N25"
+      ],
+      "sources": [
+        "INT, Introduction, dia 34",
+        "INT, Symptôme unique, dia 15",
+        "INT, Transdiagnostique, dia 36"
+      ],
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R13"
+      ]
+    },
+    {
+      "titre": "14. Murphy et al. (2018) : le modèle cognitif non défensif",
+      "texte": "C'est le second modèle présenté par Murphy et al. (2018). Il suit la logique de Freeman et al. (2002) : l'idée délirante est une **explication**, pas une protection.\n\n![Modèle cognitif non défensif. Redessiné et traduit d'après Murphy et al. (2018), figure 3, texte raccourci.](images/INT-C12-F06.svg)\n\n#### La chaîne centrale\n\n1. **Déclencheur** : événements de vie majeurs, stress continu, troubles du sommeil, trauma, usage de drogues.\n2. **Événements internes** (activation, expériences anormales, dysfonctionnement cognitif) et **externes** (discordants, négatifs, socialement importants ou ambigus).\n3. **Recherche de sens** : la personne veut comprendre. Ne pas vouloir en parler, ou n'avoir personne pour donner un avis, y joue aussi.\n4. **Croyance de persécution**, c'est-à-dire de menace.\n\n#### Deux influences sur les étapes 2 et 3\n\n- **Émotion** : anxiété, inquiétude, croyances sur soi, autrui et le monde. Ces croyances se forment dans l'éducation, puis au fil des expériences.\n- **Raisonnement** : sauter aux conclusions, biais de confirmation, ne pas envisager d'autres explications.\n\n#### Quatre prédictions\n\n1. Les idées délirantes de persécution **peuvent** s'accompagner d'une estime de soi basse, explicite ou implicite.\n2. L'estime de soi basse a un lien **direct, non défensif**, avec la paranoïa et les idées délirantes de persécution.\n3. Ce lien ne dépend **ni** de l'instabilité de l'estime de soi, **ni** d'un écart entre implicite et explicite.\n4. L'estime de soi basse est une partie **insuffisante mais non redondante** d'une voie causale. Cette voie est elle-même **non nécessaire mais suffisante**.\n\n#### Comprendre la prédiction 4 (explication ajoutée)\n\n- **Insuffisante** : à elle seule, l'estime de soi basse ne crée pas d'idée délirante.\n- **Non redondante** : dans cette voie, elle apporte quelque chose qu'aucun autre élément n'apporte.\n- **Non nécessaire** : d'autres voies mènent aussi à une idée délirante.\n- **Suffisante** : quand tous ses éléments sont réunis, cette voie suffit.",
+      "notions": [
+        "INT-C12-N28"
+      ],
+      "sources": [
+        "INT, Introduction, dia 32",
+        "INT, Symptôme unique, dia 13"
+      ],
+      "refs": [
+        "INT-C12-R10",
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "titre": "15. Défense ou lien direct : comparer les deux familles",
+      "texte": "Ce tableau rapproche plusieurs parties du cours.\n\n| Modèle défensif | Modèle non défensif |\n|---|---|\n| Bentall et Kaney (2001) ; révision de 2001 dans Murphy et al. (2018) | Freeman et al. (2002) ; Freeman et Garety (2004) ; second modèle de Murphy et al. (2018) |\n| L'idée délirante **protège** l'estime de soi | L'idée délirante **explique** des expériences inhabituelles |\n| Émotions négatives **périodiques** | Émotions négatives **toujours présentes** |\n| Estime de soi explicite élevée, implicite basse | Estime de soi basse, explicite ou implicite |\n| L'écart et l'instabilité sont essentiels | L'écart et l'instabilité ne comptent pas |\n| Biais central : accuser autrui | Sauter aux conclusions, biais de confirmation, pas d'autre explication envisagée |\n\n#### Déjà tombé (janvier 2026)\n\n« Les émotions négatives sont **tout le temps présentes** » : c'est **Freeman et Garety (2004)**. Chez Bentall et Kaney (2001), elles sont périodiques.\n\n> **Complément (Murphy et al., 2018)** : leur méta-analyse soutient **en partie** la version de 2001. Le biais externalisant est plus marqué chez les personnes avec idées délirantes de persécution, et l'instabilité de l'estime de soi va avec une paranoïa plus sévère. Mais l'écart entre estime implicite et explicite n'est pas plus grand que chez les personnes non cliniques.\n\n> **Complément (Freeman, 2007)** : dans la plupart des cas, la paranoïa n'aurait pas de fonction défensive.",
+      "notions": [
+        "INT-C12-N29"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 55, 59",
+        "INT, Introduction, dias 31-34"
+      ],
+      "refs": [
+        "INT-C12-R10",
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "titre": "16. Green et Phillips (2004) : la vigilance, puis l'évitement",
+      "texte": "C'est le troisième modèle influent du cours : la **perception de la menace sociale** et l'évolution de la paranoïa.\n\n#### Une vue évolutionniste\n\nLa **détection rapide** d'une menace sociale est **cruciale pour la survie de l'espèce**. Repérer un visage menaçant est donc utile à tout le monde.\n\n#### Ce qui change\n\n- **Normalement** : uniquement de la **vigilance**, un biais d'attention pour les visages menaçants.\n- **Avec des idées délirantes de persécution** : une vigilance **accentuée**, **puis un évitement**. L'évitement sert à réduire un niveau **très élevé d'anxiété**.\n\nLes idées de persécution s'accompagnent aussi d'une **perception accrue** de certaines émotions négatives, comme la **colère**.\n\n#### Le style vigilance-évitement\n\nLa **direction du biais varie** selon le moment : vers la menace, puis loin d'elle.\n\n![Style vigilance-évitement. Redessiné d'après le cours ; l'éclat rouge marque le moment où l'anxiété est la plus forte.](images/INT-C12-F07.svg)\n\n1. **Stade précoce, automatique** : vigilance accentuée **vers** la menace, une orientation rapide. L'anxiété monte.\n2. **Stade tardif, contrôlé** : **évitement actif** de la menace. L'anxiété baisse.\n\nLe cours associe l'évitement à l'anxiété sociale et aux troubles anxieux.\n\n#### Le lien avec Green et al. (2003)\n\nLe groupe à haute propension fixe moins les visages de colère et de peur : ce résultat correspond au **stade d'évitement**. Ce lien est une interprétation.\n\n> **Complément (Green et Phillips, 2004)** : pour les auteurs, la paranoïa clinique pourrait être le prix d'un système de détection de la menace efficace et utile à la survie.",
+      "notions": [
+        "INT-C12-N30",
+        "INT-C12-N31"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 64-70"
+      ],
+      "refs": [
+        "INT-C12-R14"
+      ]
+    },
+    {
+      "titre": "17. Vue d'ensemble : biais et modèles",
+      "texte": "#### Les quatre biais\n\n| Biais | Avec des idées délirantes de persécution |\n|---|---|\n| **Traitement des informations** | Plus de vigilance pour la menace, meilleure mémoire de la menace |\n| **Style attributionnel** | Causes externes pour les événements négatifs |\n| **Raisonnement** | Conclure après 1 ou 2 billes ; à la fois trait et état |\n| **Théorie de l'esprit** | Capacités moins bonnes, mais ni spécifique ni toujours présent |\n\n#### Les modèles\n\n| Modèle | Idée centrale |\n|---|---|\n| **Bentall et Kaney (2001)** | Une défense contre les émotions négatives et l'estime de soi basse |\n| **Murphy et al. (2018), défensif** | Accuser autrui protège en partie, mais rend l'estime de soi instable |\n| **Freeman et al. (2002), développement** | Précipitant, expérience anormale, recherche de sens, croyance menaçante |\n| **Freeman et al. (2002), maintien** | Renforcement, preuves qui confirment, rejet des preuves contraires, émotions |\n| **Freeman et Garety (2004)** | Stress-vulnérabilité ; émotions négatives toujours présentes |\n| **Murphy et al. (2018), non défensif** | Lien direct entre estime de soi basse et persécution |\n| **Green et Phillips (2004)** | Vigilance accentuée, puis évitement |\n\n#### Où chaque biais intervient dans les modèles\n\n- **Attention à la menace** : Bentall et Kaney (informations sur les personnes), maintien chez Freeman et al., Green et Phillips.\n- **Attribution** : cœur du modèle défensif.\n- **Sauter aux conclusions** : modèle non défensif.\n- **Théorie de l'esprit** : informations sur la situation chez Bentall et Kaney ; ressources cognitives chez Murphy et al.\n\nCes liens sont faits entre plusieurs parties du cours.",
+      "notions": [
+        "INT-C12-N09",
+        "INT-C12-N29"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 22, 52, 70",
+        "INT, Introduction, dias 31-34"
+      ]
+    },
+    {
+      "titre": "18. Facultatif · Films et commentaires cités au cours",
+      "texte": "#### Des films pour illustrer les thèmes\n\n- **Persécution** : *A Beautiful Mind*, *Rosemary's Baby*, *Le Locataire*.\n- **Persécution et jalousie** : *El*, de Buñuel.\n- **Érotomanie** (syndrome de Clérambault) : *À la folie… pas du tout*, *Anna M.*\n\n#### D'autres commentaires sur les avatars\n\nChaque commentaire vient d'une personne différente.\n\n- **Positifs** : « Les gens étaient plus gentils que de vraies personnes », « C'était agréable quand ils souriaient, je me sentais bienvenu ».\n- **Négatifs** : « Parfois hostiles, parfois impolis », « C'était leur espace, tu es l'étranger », « Certains étaient intimidants ».",
+      "notions": [
+        "INT-C12-N03",
+        "INT-C12-N07"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 7-9, 19"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "INT-C12-R01",
+      "citation": "Bell, V., Halligan, P. W. et Ellis, H. D. (2006). Explaining delusions: a cognitive perspective. *Trends in Cognitive Sciences*, 10(5), 219-226.",
+      "lien": "https://orca.cardiff.ac.uk/id/eprint/3309/",
+      "note": "Page de l'université de Cardiff (résumé)"
+    },
+    {
+      "id": "INT-C12-R02",
+      "citation": "Freeman, D. (2006). Delusions in the nonclinical population. *Current Psychiatry Reports*, 8(3), 191-204.",
+      "lien": "https://www.psy.ox.ac.uk/publications/180523",
+      "note": "Page de l'université d'Oxford (résumé)"
+    },
+    {
+      "id": "INT-C12-R03",
+      "citation": "Freeman, D., Garety, P. A., Bebbington, P. E., Smith, B., Rollinson, R., Fowler, D., Kuipers, E., Ray, K. et Dunn, G. (2005). Psychological investigation of the structure of paranoia in a non-clinical population. *British Journal of Psychiatry*, 186(5), 427-435.",
+      "lien": "https://doi.org/10.1192/bjp.186.5.427",
+      "note": "Hiérarchie de la paranoïa"
+    },
+    {
+      "id": "INT-C12-R04",
+      "citation": "Freeman, D., Slater, M., Bebbington, P. E., Garety, P. A., Kuipers, E., Fowler, D., et al. (2003). Can virtual reality be used to investigate persecutory ideation? *Journal of Nervous and Mental Disease*, 191(8), 509-514.",
+      "lien": "https://www.psych.ox.ac.uk/files/research/can-virtual-reality-be-used-to-investigate-persecutory-ideation.pdf",
+      "note": "Article complet"
+    },
+    {
+      "id": "INT-C12-R05",
+      "citation": "Freeman, D., Garety, P. A., Bebbington, P., Slater, M., Kuipers, E., Fowler, D., Green, C., Jordan, J., Ray, K. et Dunn, G. (2005). The psychology of persecutory ideation II: a virtual reality experimental study. *Journal of Nervous and Mental Disease*, 193(5), 309-315.",
+      "lien": "https://ora.ox.ac.uk/objects/uuid:a6766fc2-efc8-43e8-b848-00639d66e7af",
+      "note": "Page de l'université d'Oxford (résumé)"
+    },
+    {
+      "id": "INT-C12-R06",
+      "citation": "Green, M. J., Williams, L. M. et Davidson, D. (2003). Visual scanpaths and facial affect recognition in delusion-prone individuals: increased sensitivity to threat? *Cognitive Neuropsychiatry*, 8(1), 19-41.",
+      "lien": "https://rune.une.edu.au/web/handle/1959.11/11348",
+      "note": "Résumé"
+    },
+    {
+      "id": "INT-C12-R07",
+      "citation": "Bentall, R. P., Corcoran, R., Howard, R., Blackwood, N. et Kinderman, P. (2001). Persecutory delusions: a review and theoretical integration. *Clinical Psychology Review*, 21(8), 1143-1192.",
+      "lien": "https://pubmed.ncbi.nlm.nih.gov/11702511/",
+      "note": "Résumé ; présente le cycle attribution / représentation de soi"
+    },
+    {
+      "id": "INT-C12-R08",
+      "citation": "Freeman, D. (2007). Suspicious minds: the psychology of persecutory delusions. *Clinical Psychology Review*, 27(4), 425-457.",
+      "lien": "https://ora.ox.ac.uk/objects/uuid:ebb57afd-af7c-419c-8095-b22751c2760d",
+      "note": "Page de l'université d'Oxford (résumé)"
+    },
+    {
+      "id": "INT-C12-R09",
+      "citation": "Moritz, S. et Woodward, T. S. (2007). Metacognitive training in schizophrenia: from basic research to knowledge translation and intervention. *Current Opinion in Psychiatry*, 20(6), 619-625.",
+      "lien": "https://researchers.mq.edu.au/en/publications/metacognitive-training-in-schizophrenia-from-basic-research-to-kn/",
+      "note": "Résumé"
+    },
+    {
+      "id": "INT-C12-R10",
+      "citation": "Murphy, P., Bentall, R. P., Freeman, D., O'Rourke, S. et Hutton, P. (2018). The paranoia as defence model of persecutory delusions: a systematic review and meta-analysis. *The Lancet Psychiatry*, 5(11), 913-929.",
+      "lien": "https://eprints.whiterose.ac.uk/id/eprint/141780",
+      "note": "Résumé, page de dépôt universitaire"
+    },
+    {
+      "id": "INT-C12-R11",
+      "citation": "Freeman, D., Garety, P. A., Kuipers, E., Fowler, D. et Bebbington, P. E. (2002). A cognitive model of persecutory delusions. *British Journal of Clinical Psychology*, 41(4), 331-347.",
+      "lien": "https://ora.ox.ac.uk/objects/uuid:f7af5aab-f058-48d4-ab73-065513918bec",
+      "note": "Page de l'université d'Oxford (résumé)"
+    },
+    {
+      "id": "INT-C12-R12",
+      "citation": "Freeman, D. et Garety, P. A. (2004). *Paranoia: the psychology of persecutory delusions*. Psychology Press."
+    },
+    {
+      "id": "INT-C12-R13",
+      "citation": "Jolliffe, K. V. (2004). *Safety behaviours in persecutory delusions* (thèse de doctorat, University of Southampton).",
+      "lien": "https://eprints.soton.ac.uk/467058/1/951371.pdf",
+      "note": "Thèse ; description du modèle de Freeman et al. (2002)"
+    },
+    {
+      "id": "INT-C12-R14",
+      "citation": "Green, M. J. et Phillips, M. L. (2004). Social threat perception and the evolution of paranoia. *Neuroscience and Biobehavioral Reviews*, 28(3), 333-342.",
+      "lien": "https://researchers.mq.edu.au/en/publications/social-threat-perception-and-the-evolution-of-paranoia/",
+      "note": "Résumé"
+    }
+  ],
+  "notions": [
+    {
+      "id": "INT-C12-N01",
+      "titre": "Idée délirante (ID)",
+      "definition": "Conviction erronée, maintenue malgré la présence de preuves évidentes de son irréalité.",
+      "idee_cle": "Une conviction fausse qui résiste aux preuves.",
+      "sources": [
+        "INT, Idées délirantes, dias 1-4",
+        "INT, Approche dimensionnelle"
+      ],
+      "liens": [
+        "INT-C12-N02",
+        "INT-C12-N03",
+        "INT-C12-N05"
+      ]
+    },
+    {
+      "id": "INT-C12-N02",
+      "titre": "Thèmes des idées délirantes (Bell et al., 2006)",
+      "definition": "Seize thèmes, en trois groupes.\n① Définis par le DSM : persécution, grandeur, jalousie, érotomanie, somatique, bizarre.\n② Fausse identification : Capgras, Fregoli, paramnésie réduplicative, miroir.\n③ Autres : insertion ou retrait de pensée, contrôle externe, culpabilité, religieux, Cotard, lycanthropie.",
+      "idee_cle": "DSM, fausse identification, autres.",
+      "auteurs": [
+        "Vaughan Bell"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 5-6"
+      ],
+      "liens": [
+        "INT-C12-N01",
+        "INT-C12-N03",
+        "INT-C12-N04"
+      ],
+      "refs": [
+        "INT-C12-R01"
+      ]
+    },
+    {
+      "id": "INT-C12-N03",
+      "titre": "Idée délirante de persécution",
+      "definition": "Thème où la personne croit qu'on lui veut du mal.\nC'est le thème central du chapitre et des modèles présentés.",
+      "idee_cle": "On me veut du mal.",
+      "exemple": "« Ma nourriture est empoisonnée par la police ».",
+      "sources": [
+        "INT, Idées délirantes, dias 2, 5"
+      ],
+      "liens": [
+        "INT-C12-N01",
+        "INT-C12-N02",
+        "INT-C12-N05",
+        "INT-C12-N25"
+      ]
+    },
+    {
+      "id": "INT-C12-N04",
+      "titre": "Fausse identification",
+      "definition": "Groupe d'idées délirantes sur l'identité d'une personne ou d'un lieu.\n① Capgras : mes proches sont remplacés par des imposteurs identiques.\n② Fregoli : la même personne se déguise en d'autres.\n③ Paramnésie réduplicative : mon lieu existe à deux endroits.\n④ Miroir : le reflet est une autre personne.",
+      "idee_cle": "Se tromper sur qui est là, ou sur où l'on est.",
+      "auteurs": [
+        "Vaughan Bell"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 5-6"
+      ],
+      "liens": [
+        "INT-C12-N02"
+      ],
+      "pieges": "Capgras : un proche paraît être un imposteur. Fregoli : plusieurs personnes paraissent n'en être qu'une.",
+      "refs": [
+        "INT-C12-R01"
+      ]
+    },
+    {
+      "id": "INT-C12-N05",
+      "titre": "Idées délirantes de persécution dans les troubles",
+      "definition": "Elles existent dans plusieurs troubles.\n① Schizophrénie : 50 % (Sartorius et al., 1986).\n② Dépression bipolaire, phase maniaque : 28 % (Goodwin et Jamison, 1990).\n③ Stress post-traumatique : symptômes psychotiques chez 30 %.\n④ Troubles neurologiques : démence, épilepsie.",
+      "idee_cle": "Un symptôme présent dans plusieurs diagnostics.",
+      "sources": [
+        "INT, Idées délirantes, dia 12"
+      ],
+      "liens": [
+        "INT-C12-N01",
+        "INT-C12-N03",
+        "INT-C12-N06"
+      ],
+      "pieges": "Pour le stress post-traumatique, le chiffre de 30 % porte sur les symptômes psychotiques en général."
+    },
+    {
+      "id": "INT-C12-N06",
+      "titre": "Idées délirantes dans la population générale (Freeman, 2006)",
+      "definition": "Quinze études : elles sont plus fréquentes que les troubles psychotiques.\n① 1 à 3 % : comparables aux cas cliniques.\n② 5 à 6 % : moins sévères, avec des difficultés sociales et émotionnelles.\n③ 10 à 15 % : non problématiques.",
+      "idee_cle": "Plus c'est sévère, plus c'est rare.",
+      "auteurs": [
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 13"
+      ],
+      "liens": [
+        "INT-C12-N05",
+        "INT-C12-N07"
+      ],
+      "refs": [
+        "INT-C12-R02"
+      ]
+    },
+    {
+      "id": "INT-C12-N07",
+      "titre": "Réalité virtuelle et persécution (Freeman et al., 2003 ; 2005)",
+      "definition": "Des personnes non cliniques se promènent 5 minutes dans une bibliothèque virtuelle, avec des avatars neutres.\n① 2/3 : impressions positives ou neutres.\n② 1/3 : idées de référence ou de persécution.",
+      "idee_cle": "Avatars neutres, interprétations différentes.",
+      "auteurs": [
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 15-19"
+      ],
+      "liens": [
+        "INT-C12-N06",
+        "INT-C12-N08"
+      ],
+      "refs": [
+        "INT-C12-R04",
+        "INT-C12-R05"
+      ]
+    },
+    {
+      "id": "INT-C12-N08",
+      "titre": "Anxiété sociale et persécution",
+      "definition": "Prédicteurs des idées de persécution en réalité virtuelle : anxiété, sensibilité interpersonnelle (se sentir inférieur ou inadéquat), particulièrement la timidité.\nLa persécution serait une forme d'anxiété sociale, sauf qu'il s'y ajoute des expériences hallucinatoires.",
+      "idee_cle": "Anxiété sociale + expériences anormales → idées de persécution.",
+      "auteurs": [
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 20"
+      ],
+      "liens": [
+        "INT-C12-N07",
+        "INT-C12-N24"
+      ],
+      "refs": [
+        "INT-C12-R04",
+        "INT-C12-R05"
+      ]
+    },
+    {
+      "id": "INT-C12-N09",
+      "titre": "Quatre biais cognitifs des idées délirantes",
+      "definition": "① Traitement des informations\n② Style attributionnel\n③ Raisonnement\n④ Théorie de l'esprit",
+      "idee_cle": "Information, attribution, raisonnement, théorie de l'esprit.",
+      "sources": [
+        "INT, Idées délirantes, dias 22-23"
+      ],
+      "liens": [
+        "INT-C12-N10",
+        "INT-C12-N13",
+        "INT-C12-N14",
+        "INT-C12-N18",
+        "INT-C12-N19"
+      ]
+    },
+    {
+      "id": "INT-C12-N10",
+      "titre": "Biais de traitement des informations menaçantes",
+      "definition": "Biais sur les informations sociales menaçantes, chez les personnes avec idées délirantes de persécution.\n① Attention : vigilance accrue pour la menace.\n② Mémoire : meilleur encodage et meilleur rappel des éléments menaçants.",
+      "idee_cle": "La menace est mieux repérée et mieux retenue.",
+      "sources": [
+        "INT, Idées délirantes, dia 24"
+      ],
+      "liens": [
+        "INT-C12-N09",
+        "INT-C12-N11",
+        "INT-C12-N30",
+        "INT-C12-N31"
+      ]
+    },
+    {
+      "id": "INT-C12-N11",
+      "titre": "Green et al. (2003) : le trajet du regard",
+      "definition": "Deux groupes de personnes non cliniques, à haute ou basse propension aux idées délirantes, regardent des visages pendant 10 secondes.\nLe groupe à haute propension fait moins de fixations sur la colère et la peur.",
+      "idee_cle": "Haute propension : le regard se pose moins sur la colère et la peur.",
+      "auteurs": [
+        "Melissa Green"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 25-32"
+      ],
+      "liens": [
+        "INT-C12-N10",
+        "INT-C12-N31"
+      ],
+      "pieges": "Moins de fixations ne veut pas dire moins de vigilance : l'évitement peut suivre une vigilance très rapide.",
+      "refs": [
+        "INT-C12-R06"
+      ]
+    },
+    {
+      "id": "INT-C12-N12",
+      "titre": "Style attributionnel",
+      "definition": "Façon habituelle de donner une cause aux événements.\n① Interne : soi-même.\n② Externe, situation.\n③ Externe, personne(s).\nHabituellement : positif → interne, négatif → externe. C'est adaptatif : l'estime de soi est préservée.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La réussite vient de moi, l'échec vient d'ailleurs.",
+      "exemple": "Examen échoué : « Je n'étais pas bien préparé » (interne), « Je n'ai pas assez dormi » (situation), « L'examinateur était injuste » (personne).",
+      "sources": [
+        "INT, Idées délirantes, dias 33-37"
+      ],
+      "liens": [
+        "INT-C12-N13",
+        "INT-C12-N20"
+      ]
+    },
+    {
+      "id": "INT-C12-N13",
+      "titre": "Style attributionnel et persécution",
+      "definition": "① Bentall et al. (2001) : les deux tendances seraient exagérées, pour remonter une estime de soi basse.\n② Freeman (2007) : peu d'études pour l'attribution interne des événements positifs ; plutôt un lien avec l'attribution externe des événements négatifs.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Surtout : l'événement négatif vient des autres.",
+      "auteurs": [
+        "Richard Bentall",
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 36-40"
+      ],
+      "liens": [
+        "INT-C12-N09",
+        "INT-C12-N12",
+        "INT-C12-N20",
+        "INT-C12-N23"
+      ],
+      "refs": [
+        "INT-C12-R07",
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "id": "INT-C12-N14",
+      "titre": "Tendance à sauter aux conclusions (JTC)",
+      "definition": "Jumping to conclusions : se baser sur moins d'indices ou d'éléments de preuve que les personnes de contrôle.\nPrésente dans 10 études sur 10 chez les patients avec idées délirantes de persécution (Freeman, 2007).",
+      "idee_cle": "Conclure avec trop peu de preuves.",
+      "auteurs": [
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 41-44"
+      ],
+      "liens": [
+        "INT-C12-N09",
+        "INT-C12-N15",
+        "INT-C12-N16",
+        "INT-C12-N28"
+      ],
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "id": "INT-C12-N15",
+      "titre": "Tâche des billes",
+      "definition": "Deux boîtes aux proportions inverses (85/15).\nLa personne dit de quelle boîte viennent les billes tirées.\nLes patients avec idées délirantes de persécution décident après 1 ou 2 billes.",
+      "idee_cle": "Combien de billes avant de décider ?",
+      "sources": [
+        "INT, Idées délirantes, dia 43"
+      ],
+      "liens": [
+        "INT-C12-N14"
+      ],
+      "pieges": "Broome et al. (2007) utilisent une version 60:40."
+    },
+    {
+      "id": "INT-C12-N16",
+      "titre": "JTC : trait et état",
+      "definition": "① Trait : présent chez les personnes à haut risque de psychose, et encore en rémission.\n② État : co-varie avec le niveau d'idées délirantes.",
+      "idee_cle": "Il est là avant et après, et varie avec le délire.",
+      "sources": [
+        "INT, Idées délirantes, dia 44"
+      ],
+      "liens": [
+        "INT-C12-N14"
+      ]
+    },
+    {
+      "id": "INT-C12-N17",
+      "titre": "Théorie de l'esprit (ToM)",
+      "definition": "Capacité de comprendre l'état mental d'autrui : intention, émotion, croyance, désir.",
+      "idee_cle": "Comprendre ce que l'autre pense, veut ou ressent.",
+      "exemple": "Test de Sally et Anne : Sally cherchera sa bille là où elle croit qu'elle est, et non là où elle est.",
+      "sources": [
+        "INT, Idées délirantes, dias 45-47"
+      ],
+      "liens": [
+        "INT-C12-N18"
+      ]
+    },
+    {
+      "id": "INT-C12-N18",
+      "titre": "Théorie de l'esprit et persécution",
+      "definition": "Capacités moins bonnes dans la schizophrénie en général, y compris avec idées délirantes de persécution.\n① Mais aussi associées à d'autres symptômes : négatifs, désorganisation.\n② Mais pas chez tous les patients avec idées délirantes de persécution.",
+      "idee_cle": "Ni spécifique, ni toujours présent.",
+      "sources": [
+        "INT, Idées délirantes, dia 48"
+      ],
+      "liens": [
+        "INT-C12-N09",
+        "INT-C12-N17"
+      ],
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "id": "INT-C12-N19",
+      "titre": "Entraînement métacognitif (Moritz et Woodward, 2007)",
+      "definition": "Intervention en huit modules pour la schizophrénie.\nElle vise les biais : attribution, sauter aux conclusions, preuves contraires, théorie de l'esprit, confiance dans les erreurs, humeur et estime de soi.",
+      "idee_cle": "Travailler sur les biais plutôt que seulement sur le diagnostic.",
+      "auteurs": [
+        "Steffen Moritz",
+        "Todd Woodward"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 49-50"
+      ],
+      "liens": [
+        "INT-C12-N09"
+      ],
+      "refs": [
+        "INT-C12-R09"
+      ]
+    },
+    {
+      "id": "INT-C12-N20",
+      "titre": "Modèle de Bentall et Kaney (2001)",
+      "definition": "Modèle attribution / représentation de soi.\nL'idée délirante de persécution est une défense contre des émotions négatives, comme la dépression, et contre une estime de soi basse.\nLes émotions négatives sont périodiques.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "L'idée délirante comme défense.",
+      "auteurs": [
+        "Richard Bentall",
+        "Sue Kaney"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 53-56"
+      ],
+      "liens": [
+        "INT-C12-N12",
+        "INT-C12-N13",
+        "INT-C12-N21",
+        "INT-C12-N22",
+        "INT-C12-N23",
+        "INT-C12-N29"
+      ],
+      "refs": [
+        "INT-C12-R07"
+      ]
+    },
+    {
+      "id": "INT-C12-N21",
+      "titre": "Estime de soi explicite et implicite",
+      "definition": "① Explicite : ce que la personne dit d'elle-même.\n② Implicite : ce qu'elle ressent sans le dire ni toujours le savoir.\nModèle défensif : explicite élevée, implicite basse.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Haute en surface, basse en profondeur.",
+      "auteurs": [
+        "Richard Bentall"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 55"
+      ],
+      "liens": [
+        "INT-C12-N20",
+        "INT-C12-N22",
+        "INT-C12-N23"
+      ]
+    },
+    {
+      "id": "INT-C12-N22",
+      "titre": "Cycle attribution / représentation de soi",
+      "definition": "① Un événement reçoit une cause.\n② Cette cause active des connaissances sur soi, puis la représentation actuelle de soi.\n③ La représentation de soi influence l'attribution suivante.\nL'attribution nourrit aussi les croyances sur autrui.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La cause change l'image de soi, l'image de soi change la cause suivante.",
+      "auteurs": [
+        "Richard Bentall",
+        "Sue Kaney"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 56"
+      ],
+      "liens": [
+        "INT-C12-N20",
+        "INT-C12-N21",
+        "INT-C12-N23"
+      ],
+      "refs": [
+        "INT-C12-R07"
+      ]
+    },
+    {
+      "id": "INT-C12-N23",
+      "titre": "Modèle défensif révisé (Murphy et al., 2018)",
+      "definition": "Révision de 2001 du modèle de la paranoïa comme défense.\n① Un événement négatif menace l'estime de soi.\n② La personne accuse autrui (attribution externe-personnelle).\n③ Cela protège en partie l'estime de soi explicite, mais la rend instable.\n④ Les croyances négatives sur autrui mènent à la paranoïa.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Accuser protège, mais l'estime de soi devient instable : le modèle est dynamique.",
+      "auteurs": [
+        "Philip Murphy",
+        "Richard Bentall"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 31"
+      ],
+      "liens": [
+        "INT-C12-N13",
+        "INT-C12-N20",
+        "INT-C12-N21",
+        "INT-C12-N22",
+        "INT-C12-N28",
+        "INT-C12-N29"
+      ],
+      "pieges": "La dépression est probable quand l'écart entre estime de soi explicite et implicite se réduit.",
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-N24",
+      "titre": "Développement d'une idée de persécution (Freeman et al., 2002)",
+      "definition": "① Facteur précipitant, interne ou externe\n② Expérience anormale\n③ Interaction avec croyances dysfonctionnelles et biais cognitifs\n④ Recherche d'une signification\n⑤ Sélection d'une explication\n⑥ Croyance menaçante et soulagement\nFreeman et Garety (2004) reprennent ces étapes, dans une approche stress-vulnérabilité.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Précipitant → expérience anormale → sens → explication → menace.",
+      "auteurs": [
+        "Daniel Freeman",
+        "Philippa Garety"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 58-62",
+        "INT, Introduction, dia 33"
+      ],
+      "liens": [
+        "INT-C12-N08",
+        "INT-C12-N25",
+        "INT-C12-N26",
+        "INT-C12-N28"
+      ],
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R12"
+      ]
+    },
+    {
+      "id": "INT-C12-N25",
+      "titre": "Croyance menaçante (threat belief)",
+      "definition": "Croyance d'être en danger à cause d'autrui, résultat du développement.\nElle explique l'expérience anormale : le niveau d'anxiété baisse, c'est un soulagement.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une explication inquiétante, mais une explication.",
+      "auteurs": [
+        "Daniel Freeman",
+        "Philippa Garety"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 61-62",
+        "INT, Introduction, dias 33-34"
+      ],
+      "liens": [
+        "INT-C12-N03",
+        "INT-C12-N24",
+        "INT-C12-N26"
+      ],
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R12"
+      ]
+    },
+    {
+      "id": "INT-C12-N26",
+      "titre": "Maintien d'une idée de persécution (Freeman et al., 2002)",
+      "definition": "Trois mécanismes agissent directement sur la croyance menaçante.\n① Renforcement : soulagement, accord avec les croyances antérieures.\n② Obtention de preuves qui confirment.\n③ Rejet des preuves contraires.\nDépression et anxiété entretiennent le tout.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Renforcer, confirmer, rejeter ; les émotions ferment le cercle.",
+      "auteurs": [
+        "Daniel Freeman",
+        "Philippa Garety"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 34"
+      ],
+      "liens": [
+        "INT-C12-N24",
+        "INT-C12-N25",
+        "INT-C12-N27"
+      ],
+      "refs": [
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "id": "INT-C12-N27",
+      "titre": "Rejet des preuves contraires",
+      "definition": "Mécanisme de maintien, favorisé par l'anxiété.\n① Comportements de sécurité : la personne évite le danger redouté, et n'apprend jamais qu'il n'existe pas.\n② Incorporation dans le système délirant : la preuve contraire est réinterprétée.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Ce qui devrait détromper ne détrompe pas.",
+      "auteurs": [
+        "Daniel Freeman"
+      ],
+      "exemple": "« Rien n'est arrivé parce que j'ai fait attention » ; « S'il est gentil, c'est qu'il cache son jeu ».",
+      "sources": [
+        "INT, Idées délirantes, dia 34"
+      ],
+      "liens": [
+        "INT-C12-N26"
+      ],
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R13"
+      ]
+    },
+    {
+      "id": "INT-C12-N28",
+      "titre": "Modèle non défensif (Murphy et al., 2018)",
+      "definition": "Déclencheur → événements internes et externes → recherche de sens → croyance de persécution.\nL'émotion et le raisonnement agissent sur les événements et sur la recherche de sens.\nL'estime de soi basse a un lien direct avec la persécution.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un lien direct, sans fonction de défense.",
+      "auteurs": [
+        "Philip Murphy",
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dia 32"
+      ],
+      "liens": [
+        "INT-C12-N14",
+        "INT-C12-N23",
+        "INT-C12-N24",
+        "INT-C12-N29"
+      ],
+      "refs": [
+        "INT-C12-R10",
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "id": "INT-C12-N29",
+      "titre": "Émotions négatives : périodiques ou toujours présentes",
+      "definition": "① Bentall et Kaney (2001) : périodiques, quand l'estime de soi explicite n'est pas assez élevée.\n② Freeman et Garety (2004) : toujours présentes, en relation directe avec l'idée délirante de persécution.",
+      "idee_cle": "Défense : par moments. Lien direct : tout le temps.",
+      "auteurs": [
+        "Richard Bentall",
+        "Daniel Freeman"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 55, 59"
+      ],
+      "liens": [
+        "INT-C12-N20",
+        "INT-C12-N23",
+        "INT-C12-N28"
+      ],
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-N30",
+      "titre": "Perception de la menace sociale (Green et Phillips, 2004)",
+      "definition": "Vue évolutionniste : détecter vite une menace sociale est crucial pour la survie de l'espèce.\n① Normalement : uniquement de la vigilance.\n② Avec idées délirantes de persécution : vigilance accentuée, puis évitement.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un mécanisme utile, qui devient excessif.",
+      "auteurs": [
+        "Melissa Green",
+        "Mary Phillips"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 64-65"
+      ],
+      "liens": [
+        "INT-C12-N10",
+        "INT-C12-N31"
+      ],
+      "refs": [
+        "INT-C12-R14"
+      ]
+    },
+    {
+      "id": "INT-C12-N31",
+      "titre": "Style vigilance-évitement",
+      "definition": "① Stade précoce, automatique : vigilance accentuée vers la menace, l'anxiété monte.\n② Stade tardif, contrôlé : évitement actif, l'anxiété baisse.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "D'abord vers la menace, ensuite loin d'elle.",
+      "auteurs": [
+        "Melissa Green",
+        "Mary Phillips"
+      ],
+      "sources": [
+        "INT, Idées délirantes, dias 66-68"
+      ],
+      "liens": [
+        "INT-C12-N10",
+        "INT-C12-N11",
+        "INT-C12-N30"
+      ],
+      "refs": [
+        "INT-C12-R14"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "INT-C12-Q001",
+      "notion": "INT-C12-N24",
+      "type": "ouverte",
+      "enonce": "Expliquez le modèle du développement et du maintien des idées délirantes de persécution de Freeman et al. (2002).",
+      "reponse_modele": "Pour Freeman et al. (2002), l'idée délirante de persécution est une croyance menaçante. Elle naît de la recherche d'une explication à des expériences inhabituelles.\n\n① Le point de départ du développement.\nUn facteur précipitant, interne (affect intense, substances) ou externe (événement stressant, trauma), mène à une expérience anormale. Celle-ci interagit avec les émotions et croyances sur soi, autrui et le monde, et avec des biais cognitifs.\n\n② De l'expérience à la croyance.\nLa personne recherche une signification, puis sélectionne une explication. Ce choix dépend de ses croyances sur la maladie, des facteurs sociaux et de la flexibilité de ses croyances. La croyance menaçante apporte un soulagement.\n\n③ Le maintien par le renforcement.\nLa croyance soulage (« ce n'est pas que dans ma tête ») et s'accorde avec les croyances antérieures.\n\n④ Le maintien par les preuves.\nLa personne obtient des preuves qui confirment (biais de confirmation, d'attention et de mémoire, expériences anormales persistantes, hostilité, isolement). Elle rejette les preuves contraires (comportements de sécurité, incorporation dans le système délirant).\n\n⑤ Le rôle des émotions.\nLa croyance provoque dépression et anxiété, et sa réévaluation mène à la détresse délirante. Ces émotions favorisent la recherche de confirmation ; l'anxiété favorise aussi le rejet des preuves contraires.",
+      "criteres": [
+        {
+          "texte": "Facteur précipitant et expérience anormale",
+          "points": 1.5
+        },
+        {
+          "texte": "Interaction avec émotions / croyances et biais cognitifs",
+          "points": 1.5
+        },
+        {
+          "texte": "Recherche de signification, sélection d'une explication, croyance menaçante",
+          "points": 2.5
+        },
+        {
+          "texte": "Maintien : renforcement",
+          "points": 1
+        },
+        {
+          "texte": "Maintien : obtention de preuves qui confirment et rejet des preuves contraires",
+          "points": 2.5
+        },
+        {
+          "texte": "Rôle de la dépression et de l'anxiété",
+          "points": 1
+        }
+      ],
+      "longueur": "20 lignes",
+      "explication": "Pour « Connu » : la chaîne du développement, la croyance menaçante, et les trois mécanismes du maintien.\nUn exemple suivi du début à la fin aide à ne rien oublier.",
+      "difficulte": 3,
+      "source": "Examen janvier 2025, question 3 (nom de l'auteur absent) ; INT, Introduction, dias 33-34 ; INT, Idées délirantes, dias 58-62",
+      "origine": "examen",
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R12"
+      ]
+    },
+    {
+      "id": "INT-C12-Q002",
+      "notion": "INT-C12-N29",
+      "type": "qcm",
+      "enonce": "Dans quel modèle des idées délirantes de persécution les émotions négatives sont-elles toujours présentes ?",
+      "choix": [
+        "Bentall et Kaney (2001)",
+        "Freeman et Garety (2004)",
+        "Green et Phillips (2004)",
+        "Murphy et al. (2018), modèle défensif"
+      ],
+      "bonne": 1,
+      "explication": "Pour Freeman et Garety (2004), émotions négatives, estime de soi basse et idées délirantes ont une relation directe.\nPour Bentall et Kaney (2001), les émotions négatives sont périodiques : elles apparaissent quand l'estime de soi explicite n'est pas assez élevée.",
+      "difficulte": 2,
+      "source": "Examen janvier 2026, QCM 42 (énoncé reconstitué) ; INT, Idées délirantes, dias 55, 59",
+      "origine": "examen",
+      "refs": [
+        "INT-C12-R12"
+      ]
+    },
+    {
+      "id": "INT-C12-Q003",
+      "notion": "INT-C12-N24",
+      "type": "flash",
+      "enonce": "Quelles sont les six étapes du développement d'une idée délirante de persécution (Freeman et al., 2002 ; Freeman et Garety, 2004) ?",
+      "reponse": "① Facteur précipitant, interne ou externe\n② Expérience anormale\n③ Interaction avec croyances dysfonctionnelles et / ou biais cognitifs\n④ Recherche d'une signification\n⑤ Sélection d'une explication\n⑥ Croyance menaçante et soulagement",
+      "explication": "Repère : quelque chose arrive (①②③), je cherche à comprendre (④⑤), j'ai une réponse (⑥).",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dias 60-61",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R11",
+        "INT-C12-R12"
+      ]
+    },
+    {
+      "id": "INT-C12-Q004",
+      "notion": "INT-C12-N26",
+      "type": "flash",
+      "enonce": "Dans le modèle du maintien de Freeman et al. (2002), quels sont les trois mécanismes qui agissent directement sur la croyance menaçante ?",
+      "reponse": "① Renforcement : soulagement, accord avec les croyances antérieures\n② Obtention de preuves qui confirment : biais, expériences anormales, hostilité, isolement\n③ Rejet des preuves contraires : comportements de sécurité, incorporation dans le système délirant",
+      "explication": "Ce sont les trois flèches épaisses du schéma.\nLa dépression et l'anxiété agissent surtout en alimentant ② et ③.",
+      "difficulte": 2,
+      "source": "INT, Introduction, dia 34",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "id": "INT-C12-Q005",
+      "notion": "INT-C12-N27",
+      "type": "qcm",
+      "enonce": "Marc croit que ses voisins veulent l'agresser. Il ne sort plus que la nuit. Rien n'arrive, et il pense : « C'est grâce à mes précautions ». Quel mécanisme de maintien est à l'œuvre ?",
+      "choix": [
+        "L'obtention d'une preuve qui confirme",
+        "Le renforcement par le soulagement",
+        "Le rejet d'une preuve contraire",
+        "La sélection d'une explication"
+      ],
+      "bonne": 2,
+      "explication": "Sortir la nuit est un comportement de sécurité. Il empêche Marc de découvrir que rien ne se passerait de toute façon : la preuve contraire est écartée.\nObtenir une preuve qui confirme serait, par exemple, voir une menace dans le regard d'un voisin.",
+      "difficulte": 2,
+      "source": "INT, Introduction, dia 34",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "id": "INT-C12-Q006",
+      "notion": "INT-C12-N26",
+      "type": "qcm",
+      "enonce": "Dans le modèle du maintien de Freeman et al. (2002), quel est le rôle de l'anxiété ?",
+      "choix": [
+        "Elle vient de la croyance, mais ne l'influence pas en retour",
+        "Elle vient de la croyance et alimente deux mécanismes de maintien",
+        "Elle réduit la croyance en poussant à vérifier les faits",
+        "Elle agit seulement au début, comme facteur précipitant"
+      ],
+      "bonne": 1,
+      "explication": "L'anxiété vient de la croyance et de sa réévaluation. Elle agit ensuite sur deux mécanismes : obtenir des preuves qui confirment et rejeter les preuves contraires.\nLa dépression, elle, n'agit que sur l'obtention de preuves qui confirment.",
+      "difficulte": 3,
+      "source": "INT, Introduction, dia 34",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "id": "INT-C12-Q007",
+      "notion": "INT-C12-N24",
+      "type": "flash",
+      "enonce": "Selon Freeman et al. (2002), quels trois éléments influencent la sélection d'une explication ?",
+      "reponse": "① Les croyances sur la maladie\n② Les facteurs sociaux\n③ La flexibilité des croyances",
+      "explication": "Exemple : craindre d'être malade, n'en parler à personne et ne pas envisager d'autre explication rendent la persécution plus probable.",
+      "difficulte": 3,
+      "source": "INT, Introduction, dia 33",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R11"
+      ]
+    },
+    {
+      "id": "INT-C12-Q008",
+      "notion": "INT-C12-N20",
+      "type": "flash",
+      "enonce": "Selon Bentall et Kaney (2001), contre quoi l'idée délirante de persécution est-elle une défense, et avec quel effet sur l'estime de soi ?",
+      "reponse": "Contre des émotions négatives (dépression) et une estime de soi basse.\nEffet : estime de soi explicite élevée, estime de soi implicite basse.",
+      "explication": "Le point de départ est un écart entre self actuel et self idéal.\nL'idée délirante vient compenser cet écart.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dia 55",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R07"
+      ]
+    },
+    {
+      "id": "INT-C12-Q009",
+      "notion": "INT-C12-N23",
+      "type": "ouverte",
+      "enonce": "Comparez le modèle défensif et le modèle non défensif des idées délirantes de persécution présentés par Murphy et al. (2018).",
+      "reponse_modele": "① Le modèle défensif : l'idée.\nC'est la révision de 2001 du modèle de la paranoïa comme défense. L'idée délirante protège la personne d'une estime de soi basse.\n\n② Le modèle défensif : le mécanisme.\nUn événement négatif menace l'estime de soi. La personne accuse autrui (attribution externe-personnelle), ce qui crée des croyances négatives sur autrui, puis la paranoïa. La protection n'est que partielle : l'estime de soi devient instable, et les attributions deviennent plus extrêmes.\n\n③ Le modèle non défensif : l'idée.\nL'idée délirante est une explication, pas une protection. L'estime de soi basse a un lien direct avec la persécution.\n\n④ Le modèle non défensif : le mécanisme.\nUn déclencheur (stress, trauma, manque de sommeil, drogues) mène à des événements internes et externes, puis à une recherche de sens et à la croyance de persécution. L'émotion et le raisonnement (sauter aux conclusions, biais de confirmation) influencent ces étapes.\n\n⑤ La différence qui permet de les départager.\nLe modèle défensif prédit un écart entre estime de soi implicite et explicite, et une instabilité. Pour le modèle non défensif, le lien ne dépend ni de l'un ni de l'autre.",
+      "criteres": [
+        {
+          "texte": "Modèle défensif : l'idée délirante protège l'estime de soi",
+          "points": 2
+        },
+        {
+          "texte": "Attribution externe-personnelle, croyances sur autrui, paranoïa",
+          "points": 2
+        },
+        {
+          "texte": "Modèle non défensif : lien direct, l'idée délirante est une explication",
+          "points": 2
+        },
+        {
+          "texte": "Déclencheur, événements, recherche de sens ; rôle de l'émotion et du raisonnement",
+          "points": 2
+        },
+        {
+          "texte": "Écart implicite / explicite et instabilité : essentiels dans un modèle, pas dans l'autre",
+          "points": 2
+        }
+      ],
+      "longueur": "15 à 20 lignes",
+      "explication": "Pour « Connu » : la fonction de l'idée délirante, le rôle de l'estime de soi et au moins un biais propre à chaque modèle.\nTu peux t'aider de Bentall et Kaney (2001) pour le premier, de Freeman et al. (2002) pour le second.",
+      "difficulte": 3,
+      "source": "INT, Introduction, dias 31-32 ; INT, Idées délirantes, dias 53-59",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-Q010",
+      "notion": "INT-C12-N23",
+      "type": "flash",
+      "enonce": "Dans le modèle défensif révisé (Murphy et al., 2018), pourquoi dit-on que le modèle est dynamique ?",
+      "reponse": "① Accuser autrui rend l'estime de soi instable\n② Cette instabilité rend les attributions plus extrêmes\nLa boucle recommence.",
+      "explication": "C'est la cinquième prédiction du modèle.\nLa défense ne marche qu'en partie : elle entretient ce qu'elle devait régler.",
+      "difficulte": 3,
+      "source": "INT, Introduction, dia 31",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-Q011",
+      "notion": "INT-C12-N23",
+      "type": "qcm",
+      "enonce": "Dans le modèle défensif révisé (Murphy et al., 2018), quand la dépression est-elle probable ?",
+      "choix": [
+        "Quand l'écart entre estime de soi explicite et implicite se réduit",
+        "Quand l'écart entre estime de soi explicite et implicite augmente",
+        "Quand les attributions externes-personnelles deviennent plus extrêmes",
+        "Quand la personne trouve une explication liée à la situation"
+      ],
+      "bonne": 0,
+      "explication": "La défense maintient un écart : explicite élevée, implicite basse. Si l'écart se réduit, la personne prend conscience de son estime de soi basse.\nUn écart plus grand rend au contraire les attributions plus extrêmes.",
+      "difficulte": 3,
+      "source": "INT, Introduction, dia 31",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-Q012",
+      "notion": "INT-C12-N28",
+      "type": "qcm",
+      "enonce": "Que prédit le modèle non défensif (Murphy et al., 2018) au sujet de l'estime de soi basse ?",
+      "choix": [
+        "Elle suffit à elle seule à créer une idée délirante",
+        "Elle est cachée par une estime de soi explicite élevée",
+        "Elle joue un rôle seulement si elle est instable",
+        "Elle a un lien direct avec la paranoïa"
+      ],
+      "bonne": 3,
+      "explication": "Le lien est direct : l'estime de soi basse participe à l'idée délirante, qui n'a pas de fonction de protection.\nL'écart et l'instabilité sont des prédictions du modèle défensif.\nL'estime de soi basse ne suffit pas à elle seule : c'est la quatrième prédiction.",
+      "difficulte": 2,
+      "source": "INT, Introduction, dia 32",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-Q013",
+      "notion": "INT-C12-N28",
+      "type": "flash",
+      "enonce": "Dans le modèle non défensif (Murphy et al., 2018), quelle est la chaîne centrale, et quelles sont les deux influences ?",
+      "reponse": "① Déclencheur\n② Événements internes et externes\n③ Recherche de sens\n④ Croyance de persécution (menace)\nInfluences sur ② et ③ : l'émotion et le raisonnement.",
+      "explication": "L'émotion : anxiété, inquiétude, croyances sur soi, autrui et le monde.\nLe raisonnement : sauter aux conclusions, biais de confirmation, pas d'autre explication envisagée.",
+      "difficulte": 3,
+      "source": "INT, Introduction, dia 32",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R10"
+      ]
+    },
+    {
+      "id": "INT-C12-Q014",
+      "notion": "INT-C12-N22",
+      "type": "qcm",
+      "enonce": "Dans le cycle de Bentall et Kaney (2001), qu'est-ce qui influence en retour les attributions suivantes ?",
+      "choix": [
+        "L'humeur",
+        "Les représentations actuelles de soi",
+        "Les croyances sur autrui",
+        "Les standards personnels"
+      ],
+      "bonne": 1,
+      "explication": "Attribution → connaissances sur soi → représentation actuelle de soi → attribution suivante : c'est ce retour qui forme le cycle.\nL'humeur et les croyances sur autrui sont des résultats : aucune flèche n'en part.",
+      "difficulte": 3,
+      "source": "INT, Idées délirantes, dia 56",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R07"
+      ]
+    },
+    {
+      "id": "INT-C12-Q015",
+      "notion": "INT-C12-N01",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'une idée délirante ?",
+      "reponse": "Une conviction erronée, maintenue malgré la présence de preuves évidentes de son irréalité.",
+      "explication": "Deux éléments à citer : l'erreur, et le maintien malgré les preuves.",
+      "difficulte": 1,
+      "source": "INT, Approche dimensionnelle ; INT, Idées délirantes, dias 1-4",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C12-Q016",
+      "notion": "INT-C12-N04",
+      "type": "qcm",
+      "enonce": "« Mes proches ont été remplacés par des imposteurs identiques. » De quel syndrome s'agit-il ?",
+      "choix": [
+        "Syndrome de Fregoli",
+        "Syndrome d'Othello",
+        "Syndrome de Capgras",
+        "Délire de Cotard"
+      ],
+      "bonne": 2,
+      "explication": "Capgras : un proche paraît être un imposteur.\nFregoli : la même personne se déguiserait en d'autres. Cotard : je suis mort ou je n'existe pas. Othello : jalousie.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dias 5-6",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R01"
+      ]
+    },
+    {
+      "id": "INT-C12-Q017",
+      "notion": "INT-C12-N02",
+      "type": "qcm",
+      "enonce": "Parmi ces thèmes, lequel fait partie de ceux que Bell et al. (2006) présentent comme définis par le DSM ?",
+      "choix": [
+        "Érotomanie",
+        "Culpabilité",
+        "Contrôle externe",
+        "Paramnésie réduplicative"
+      ],
+      "bonne": 0,
+      "explication": "Les six thèmes définis par le DSM : persécution, grandeur, jalousie, érotomanie, somatique, bizarre.\nCulpabilité et contrôle externe sont dans « autres », la paramnésie réduplicative dans « fausse identification ».",
+      "difficulte": 3,
+      "source": "INT, Idées délirantes, dias 5-6",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R01"
+      ]
+    },
+    {
+      "id": "INT-C12-Q018",
+      "notion": "INT-C12-N06",
+      "type": "qcm",
+      "enonce": "Que conclut Freeman (2006) sur les idées délirantes dans la population générale ?",
+      "choix": [
+        "Elles sont aussi rares que les troubles psychotiques",
+        "Elles sont plus fréquentes que les troubles psychotiques",
+        "Elles ont la même fréquence quel que soit leur contenu",
+        "Elles sont presque toujours associées à des difficultés"
+      ],
+      "bonne": 1,
+      "explication": "Elles sont plus fréquentes que les troubles psychotiques. Les formes comparables aux cas cliniques concernent 1 à 3 % des personnes, les formes non problématiques 10 à 15 %.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dia 13",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R02"
+      ]
+    },
+    {
+      "id": "INT-C12-Q019",
+      "notion": "INT-C12-N05",
+      "type": "flash",
+      "enonce": "Dans quels troubles trouve-t-on des idées délirantes de persécution, selon le cours ?",
+      "reponse": "① Schizophrénie\n② Dépression, unipolaire ou bipolaire\n③ Trouble de stress post-traumatique (symptômes psychotiques)\n④ Troubles neurologiques : démence, épilepsie",
+      "explication": "Repère chiffré : 50 % des patients avec schizophrénie (Sartorius et al., 1986).\nLe symptôme n'est donc pas propre à un seul diagnostic.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dia 12",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C12-Q020",
+      "notion": "INT-C12-N07",
+      "type": "qcm",
+      "enonce": "Dans l'étude en réalité virtuelle de Freeman et al. (2003 ; 2005), que montrent les réactions des participants non cliniques ?",
+      "choix": [
+        "Un tiers a des idées de référence ou de persécution",
+        "Deux tiers ont des idées de référence ou de persécution",
+        "Presque tous trouvent les avatars menaçants",
+        "Aucun n'attribue d'intention aux avatars"
+      ],
+      "bonne": 0,
+      "explication": "Les avatars ont des expressions neutres. Environ 2/3 des personnes ont des impressions positives ou neutres, 1/3 des idées de référence ou de persécution.\nLa même scène est donc interprétée de façons différentes.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dias 16-19",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R04",
+        "INT-C12-R05"
+      ]
+    },
+    {
+      "id": "INT-C12-Q021",
+      "notion": "INT-C12-N08",
+      "type": "flash",
+      "enonce": "D'après Freeman et al. (2003 ; 2005), qu'est-ce qui rapproche les idées délirantes de persécution de l'anxiété sociale, et qu'est-ce qui les en distingue ?",
+      "reponse": "Rapproche : l'anxiété, le sentiment d'être inférieur ou inadéquat, la timidité.\nDistingue : la présence d'expériences hallucinatoires.",
+      "explication": "À retenir : anxiété sociale + expériences anormales → idées délirantes de persécution.",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dia 20",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R04",
+        "INT-C12-R05"
+      ]
+    },
+    {
+      "id": "INT-C12-Q022",
+      "notion": "INT-C12-N09",
+      "type": "flash",
+      "enonce": "Quels sont les quatre biais cognitifs étudiés dans les idées délirantes de persécution ?",
+      "reponse": "① Traitement des informations menaçantes (attention, mémoire)\n② Style attributionnel\n③ Raisonnement : sauter aux conclusions\n④ Théorie de l'esprit",
+      "explication": "L'entraînement métacognitif de Moritz et Woodward (2007) propose d'agir sur ces biais.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dias 22-23, 50",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C12-Q023",
+      "notion": "INT-C12-N11",
+      "type": "qcm",
+      "enonce": "Dans l'étude de Green et al. (2003), que fait le groupe à haute propension aux idées délirantes ?",
+      "choix": [
+        "Il fixe davantage les visages de colère et de peur",
+        "Il fixe moins les visages de joie et de tristesse",
+        "Il fixe moins les visages de colère et de peur",
+        "Il fixe tous les visages comme l'autre groupe"
+      ],
+      "bonne": 2,
+      "explication": "Moins de fixations sur la colère et la peur, les deux expressions liées à la menace.\nCe résultat peut correspondre au stade d'évitement de Green et Phillips (2004).",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dias 25-32",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R06"
+      ]
+    },
+    {
+      "id": "INT-C12-Q024",
+      "notion": "INT-C12-N13",
+      "type": "qcm",
+      "enonce": "Selon Freeman (2007), quel style attributionnel est plutôt associé aux idées délirantes de persécution ?",
+      "choix": [
+        "Attribution interne des événements négatifs",
+        "Attribution interne des événements positifs",
+        "Attribution externe des événements positifs",
+        "Attribution externe des événements négatifs"
+      ],
+      "bonne": 3,
+      "explication": "Peu d'études montrent un lien avec l'attribution interne des événements positifs. L'association porte plutôt sur l'attribution externe des événements négatifs.\nBentall et al. (2001) supposaient une exagération des deux tendances.",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dias 36-38",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "id": "INT-C12-Q025",
+      "notion": "INT-C12-N12",
+      "type": "flash",
+      "enonce": "Pour un examen échoué, donne un exemple d'attribution interne, d'attribution externe à la situation et d'attribution externe à une personne.",
+      "reponse": "① Interne : « Je n'étais pas bien préparé »\n② Externe, situation : « Je n'ai pas assez dormi »\n③ Externe, personne : « L'examinateur était injuste »",
+      "explication": "La troisième est la plus proche de la persécution : quelqu'un est responsable.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dias 39-40",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C12-Q026",
+      "notion": "INT-C12-N14",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la tendance à sauter aux conclusions (JTC), et comment la mesure-t-on ?",
+      "reponse": "Se baser sur moins d'indices ou d'éléments de preuve que les personnes de contrôle.\nMesure : la tâche des billes. Les patients décident après 1 ou 2 billes.",
+      "explication": "Freeman (2007) : 10 études sur 10 la trouvent chez les patients avec idées délirantes de persécution.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dias 42-44",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "id": "INT-C12-Q027",
+      "notion": "INT-C12-N16",
+      "type": "qcm",
+      "enonce": "Pourquoi peut-on dire que la tendance à sauter aux conclusions est aussi un « état » ?",
+      "choix": [
+        "Elle existe chez les personnes à haut risque de psychose",
+        "Elle reste présente chez des patients en rémission",
+        "Elle co-varie avec le niveau d'idées délirantes",
+        "Elle apparaît dans dix études sur dix"
+      ],
+      "bonne": 2,
+      "explication": "Un état varie avec le moment : ici, avec le niveau d'idées délirantes.\nSa présence chez les personnes à haut risque et en rémission va plutôt dans le sens d'un « trait », une caractéristique stable.",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dia 44",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C12-Q028",
+      "notion": "INT-C12-N18",
+      "type": "qcm",
+      "enonce": "Que montre la recherche sur la théorie de l'esprit et les idées délirantes de persécution ?",
+      "choix": [
+        "La difficulté est propre aux idées délirantes de persécution",
+        "La difficulté est aussi associée à d'autres symptômes",
+        "La difficulté touche tous les patients avec ces idées",
+        "La difficulté est absente dans la schizophrénie"
+      ],
+      "bonne": 1,
+      "explication": "Les capacités sont moins bonnes dans la schizophrénie en général. La difficulté est aussi liée aux symptômes négatifs et à la désorganisation, et tous les patients avec idées délirantes de persécution ne l'ont pas.",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dia 48",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R08"
+      ]
+    },
+    {
+      "id": "INT-C12-Q029",
+      "notion": "INT-C12-N17",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la théorie de l'esprit ?",
+      "reponse": "La capacité de comprendre l'état mental d'autrui : intention, émotion, croyance, désir.",
+      "explication": "Le test de Sally et Anne demande de comprendre qu'une autre personne a une croyance fausse.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dias 46-47",
+      "origine": "generee"
+    },
+    {
+      "id": "INT-C12-Q030",
+      "notion": "INT-C12-N31",
+      "type": "flash",
+      "enonce": "Décris les deux stades du style vigilance-évitement (Green et Phillips, 2004).",
+      "reponse": "① Précoce, automatique : vigilance accentuée vers la menace, l'anxiété monte\n② Tardif, contrôlé : évitement actif de la menace, l'anxiété baisse",
+      "explication": "Sans idées délirantes, il y a uniquement de la vigilance.\nL'évitement sert à réduire un niveau très élevé d'anxiété.",
+      "difficulte": 2,
+      "source": "INT, Idées délirantes, dias 65-67",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R14"
+      ]
+    },
+    {
+      "id": "INT-C12-Q031",
+      "notion": "INT-C12-N30",
+      "type": "qcm",
+      "enonce": "Selon Green et Phillips (2004), pourquoi la détection rapide d'une menace sociale existe-t-elle chez tout le monde ?",
+      "choix": [
+        "Elle protège une estime de soi basse",
+        "Elle compense un déficit de théorie de l'esprit",
+        "Elle vient d'un traumatisme dans l'enfance",
+        "Elle est cruciale pour la survie de l'espèce"
+      ],
+      "bonne": 3,
+      "explication": "C'est une vue évolutionniste : détecter vite une menace sociale est crucial pour la survie de l'espèce.\nDans les idées délirantes de persécution, la vigilance est accentuée, puis suivie d'évitement.",
+      "difficulte": 1,
+      "source": "INT, Idées délirantes, dia 65",
+      "origine": "generee",
+      "refs": [
+        "INT-C12-R14"
+      ]
+    }
+  ]
+}
