@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Trois types de frontières selon Minuchin : rigide, claire, diffuse">
+<title>Trois types de frontières selon Minuchin : rigide, claire, diffuse</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="300" fill="#FFFFFF"/>
+<rect x="8" y="14" width="184" height="272" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="100" y="48" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Frontière</text>
+<text x="100" y="76" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rigide</text>
+<path d="M100,98 L100,212" stroke="#1A1C20" stroke-width="6" fill="none"/>
+<text x="100" y="244" font-size="21" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Désengagement</text>
+<rect x="208" y="14" width="184" height="272" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="48" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Frontière</text>
+<text x="300" y="76" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">claire</text>
+<path d="M300,98 L300,212" stroke="#1A1C20" stroke-width="6" fill="none" stroke-dasharray="22 14"/>
+<text x="300" y="240" font-size="21" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Zone de</text>
+<text x="300" y="264" font-size="21" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">normalité</text>
+<rect x="408" y="14" width="184" height="272" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="500" y="48" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Frontière</text>
+<text x="500" y="76" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">diffuse</text>
+<path d="M500,98 L500,212" stroke="#1A1C20" stroke-width="6" fill="none" stroke-dasharray="3 11" stroke-linecap="round"/>
+<text x="500" y="244" font-size="21" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Enchevêtrement</text>
+</svg>
