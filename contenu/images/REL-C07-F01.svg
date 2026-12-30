@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" width="600" height="336" role="img" aria-label="Schéma de l&#x27;aliénation parentale : parent aliénant, parent aliéné, enfant">
+<title>Schéma de l&#x27;aliénation parentale : parent aliénant, parent aliéné, enfant</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="336" fill="#FFFFFF"/>
+<defs><marker id="f01r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="17" markerHeight="17" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="f01b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="17" markerHeight="17" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB3"/></marker><marker id="f01j" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="17" markerHeight="17" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E0A100"/></marker></defs>
+<rect x="20" y="26" width="180" height="84" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="400" y="26" width="180" height="84" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="255" y="242" width="200" height="72" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="110" y="62" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parent</text>
+<text x="110" y="88" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">aliénant</text>
+<text x="490" y="62" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parent</text>
+<text x="490" y="88" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">aliéné</text>
+<text x="355" y="272" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Un ou plusieurs</text>
+<text x="355" y="296" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">enfants</text>
+<path d="M206,68 L394,68" stroke="#2F6FB3" stroke-width="2.4" fill="none" marker-end="url(#f01b)" marker-start="url(#f01b)"/>
+<path d="M248,72 L262,42 L272,66 L288,34 L298,64 L316,38 L324,66 L342,46 L350,72 L332,96 L320,78 L304,104 L292,80 L274,98 L266,78 Z" fill="#C62828" fill-opacity=".85"/>
+<text x="299" y="22" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Conflit</text>
+<path d="M150,116 L268,236" stroke="#C62828" stroke-width="5" fill="none" marker-end="url(#f01r)" marker-start="url(#f01r)"/>
+<path d="M440,236 L486,116" stroke="#2F6FB3" stroke-width="2.4" fill="none" marker-end="url(#f01b)" marker-start="url(#f01b)"/>
+<path d="M222,174 C262,124 380,118 432,166" stroke="#E0A100" stroke-width="6" fill="none" marker-end="url(#f01j)"/>
+<rect x="10" y="222" width="222" height="104" rx="10" fill="#FFFFFF" stroke="#C62828" stroke-width="2.5"/>
+<text x="121" y="246" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Tentative d&#x27;éradiquer la</text>
+<text x="121" y="268" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">relation entre l&#x27;enfant et le</text>
+<text x="121" y="290" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">parent « target », sans</text>
+<text x="121" y="312" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">justification raisonnable</text>
+<path d="M60,222 L60,112" stroke="#C62828" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>
