@@ -4,10 +4,10 @@
   "chapitre": "PTR-C02",
   "ordre": 2,
   "titre": "Définitions et diagnostic du trauma",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 40,
-    "question": 37,
+    "question": 38,
     "reference": 17
   },
   "cours": [
@@ -1114,7 +1114,7 @@
     {
       "id": "PTR-C02-N35",
       "titre": "Dissociation",
-      "definition": "Réaction automatique de défense : être là sans être là.\nMise à distance émotionnelle, corporelle et par rapport à la réalité, qui protège la personne.\nImpact sur la mémoire. Plus elle est forte, plus le risque de trauma est élevé.",
+      "definition": "Réaction automatique de défense : être là sans être là.\nMise à distance émotionnelle, corporelle et par rapport à la réalité. Elle permet d'éviter l'effondrement, et protège donc la personne.\nImpact sur la mémoire. Plus elle est forte, plus le risque de trauma est élevé.",
       "idee_cle": "Se couper pour ne pas s'effondrer.",
       "exemple": "Sylvie, dans un attentat, reste figée au lieu de fuir.",
       "sources": [
@@ -1664,9 +1664,9 @@
       "id": "PTR-C02-Q027",
       "notion": "PTR-C02-N34",
       "type": "flash",
-      "enonce": "Quelles quatre altérations Herman décrit-elle après des événements prolongés et répétés ?",
-      "reponse": "① Altération de la régulation des affects\n② Altération de la conscience\n③ Altération de la perception de soi\n④ Altération des relations",
-      "explication": "Herman (1992) y voit un syndrome : c'est l'une des descriptions du trauma complexe.",
+      "enonce": "Quelles quatre altérations Herman (1992) décrit-elle après des événements prolongés et répétés ?",
+      "reponse": "Altération :\n① De la régulation des affects\n② De la conscience\n③ De la perception de soi\n④ Des relations",
+      "explication": "Herman y voit un syndrome : c'est l'une des descriptions du trauma complexe (section 25).",
       "difficulte": 2,
       "source": "Diagnostic dia 75",
       "origine": "generee",
@@ -1678,9 +1678,9 @@
       "id": "PTR-C02-Q028",
       "notion": "PTR-C02-N35",
       "type": "flash",
-      "enonce": "À quoi sert la dissociation pendant un événement traumatique ?",
-      "reponse": "C'est une défense : elle met à distance les émotions, le corps et la réalité.\nElle évite l'effondrement et protège le soi.",
-      "explication": "Elle est automatique et n'est pas nécessairement pathologique.\nElle a un impact sur la mémoire.",
+      "enonce": "Pendant un événement traumatique, la dissociation est un mécanisme de défense. Que met-elle à distance, et que permet-elle d'éviter ?",
+      "reponse": "Elle met à distance :\n① Les émotions\n② Le corps\n③ La réalité\nElle permet d'éviter l'effondrement.",
+      "explication": "C'est « être là sans être là » : une réaction automatique, pas nécessairement pathologique, qui a un impact sur la mémoire (section 26).\n« Mécanisme de défense » est le terme du cours. L'idée est aussi chez Freud (chapitre Historique, section 5).\nTerr (1991) : dans le trauma de type II, les mécanismes de défense, dont la dissociation, protègent l'intégrité psychologique et le soi (section 24).\nLe DSM-5, lui, ne dit pas à quoi elle sert : il liste des symptômes dissociatifs (sections 10 et 17).",
       "difficulte": 1,
       "source": "Diagnostic dia 78",
       "origine": "generee"
@@ -1831,6 +1831,22 @@
       "difficulte": 2,
       "source": "BDQ août 2026, QCM 39 ; Modèles dia 37",
       "origine": "examen"
+    },
+    {
+      "id": "PTR-C02-Q038",
+      "notion": "PTR-C02-N33",
+      "type": "flash",
+      "enonce": "Qu'est-ce qui distingue le trauma de type I, le trauma de type II et le trauma complexe ?",
+      "reponse": "① Type I : événement isolé, imprévu et limité dans le temps\n② Type II : exposition répétée, prolongée et multiple, le plus souvent interpersonnelle\n③ Complexe : exposition prolongée et interpersonnelle, à une période-clé du développement, avec des effets multiples et durables",
+      "explication": "Exemples : un accident de voiture ; des violences conjugales répétées ; un enfant maltraité pendant des années par un parent.\nLe trauma complexe implique souvent la trahison : celui qui devait protéger fait du mal.\nType I et type II : section 24. Trauma complexe : section 25.\nLa question complète est tombée en janvier 2024 et en janvier 2025.",
+      "difficulte": 2,
+      "source": "Diagnostic dias 71-74",
+      "origine": "generee",
+      "refs": [
+        "PTR-C02-R09",
+        "PTR-C02-R10",
+        "PTR-C02-R11"
+      ]
     }
   ]
 }

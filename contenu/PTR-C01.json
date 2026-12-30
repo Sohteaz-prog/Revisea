@@ -4,10 +4,10 @@
   "chapitre": "PTR-C01",
   "ordre": 1,
   "titre": "Historique du psychotraumatisme",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 15,
-    "question": 13,
+    "question": 14,
     "reference": 14
   },
   "cours": [
@@ -563,12 +563,13 @@
       "id": "PTR-C01-Q004",
       "notion": "PTR-C01-N02",
       "type": "flash",
-      "enonce": "Fin du XIXe siècle : des victimes d'accidents de train ont des symptômes sans blessure. Quelles trois questions se pose-t-on sur la cause ?",
-      "reponse": "① Organique ou psychologique ?\n② L'événement lui-même ou son interprétation ?\n③ Des individus plus vulnérables que d'autres ?",
-      "explication": "Ces trois questions reviennent dans tout le cours.\nOppenheim et Myers répondent à la première ; les facteurs de risque et de protection, à la troisième.",
+      "enonce": "Fin du XIXe siècle : des victimes d'accidents de train ont des symptômes sans blessure. Quelles trois questions se pose-t-on sur la cause ?",
+      "reponse": "① Organique ou psychologique ?\n② L'événement lui-même ou son interprétation ?\n③ Des individus plus vulnérables que d'autres ?",
+      "explication": "Ces trois questions reviennent dans tout le cours.\nOppenheim et Myers répondent à la première ; les facteurs de risque et de protection, à la troisième.",
       "difficulte": 2,
       "source": "Historique dia 5",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "PTR-C01-Q005",
@@ -639,9 +640,9 @@
       "id": "PTR-C01-Q010",
       "notion": "PTR-C01-N11",
       "type": "flash",
-      "enonce": "Quels facteurs de protection étudie-t-on chez les combattants après la 2e guerre mondiale ?",
+      "enonce": "Quels quatre facteurs de protection étudie-t-on chez les combattants après la 2e guerre mondiale ?",
       "reponse": "① L'entraînement\n② La cohésion du groupe\n③ Le leadership\n④ La morale",
-      "explication": "Être préparé, rester avec son groupe et faire confiance à un chef limitent le risque.",
+      "explication": "Entraînement : être préparé à ce qui attend. La préparation des intervenants est tombée à l'examen (chapitre Trauma vicariant, section 5).\nCohésion : rester avec son groupe limite le risque.\nLeadership : pouvoir faire confiance à un chef.\nMorale : par exemple la religion.\nDétail en section 6.",
       "difficulte": 2,
       "source": "Historique dia 15",
       "origine": "generee"
@@ -690,6 +691,25 @@
       "explication": "Babinski rejette l'étiologie de Charcot et parle de simulation et de suggestibilité.\nConséquences : détection des simulateurs, compensations financières supprimées, exercices physiologiques comme thérapie.\nLes autres propositions sont d'Oppenheim, de Myers et de Freud.",
       "difficulte": 2,
       "source": "Historique dia 10",
+      "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q014",
+      "notion": "PTR-C01-N02",
+      "type": "qcm",
+      "enonce": "À la fin du XIXe siècle, quelle question se pose-t-on sur la cause des symptômes des victimes d'accidents de chemin de fer ?",
+      "choix": [
+        "Cette cause est-elle organique ou psychologique ?",
+        "Est-ce l'événement lui-même ou son interprétation ?",
+        "Certains individus présentent-ils des vulnérabilités ?",
+        "Toutes ces réponses sont correctes",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 3,
+      "fin_fixe": 2,
+      "explication": "Les trois questions se posent à cette époque (section 2).\nOrganique ou psychologique : Oppenheim défend une cause organique, Myers une cause émotionnelle (section 3).\nVulnérabilités : après la 2e guerre mondiale, on étudie aussi les facteurs de protection (section 6).",
+      "difficulte": 2,
+      "source": "Historique dia 5",
       "origine": "generee"
     }
   ]

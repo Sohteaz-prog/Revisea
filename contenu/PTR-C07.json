@@ -50,7 +50,7 @@
     },
     {
       "titre": "4. Appel, intervention, après l'intervention",
-      "texte": "#### À l'appel : le syndrome d'activation\n\nL'appel déclenche un **syndrome d'activation** : l'intervenant se met en état d'agir. La même dia décrit ensuite le **syndrome général d'adaptation**, en trois phases :\n\n1. **Alarme** (aiguë) : **mobilisation** physiologique et psychologique des moyens de défense.\n2. **Résistance** : on s'adapte, on **maintient** la défense, on reconstitue les réserves d'énergie.\n3. **Épuisement** : la situation dure trop longtemps, ou les réserves sont épuisées.\n\n**Est-ce la même chose ?** Le cours ne l'explique pas. Le plus logique : le syndrome d'activation est **ce qui se passe à l'appel** ; le syndrome général d'adaptation est le **modèle du stress** qui décrit cette réaction. **À l'examen**, les trois phases sont celles du **syndrome général d'adaptation**.\n\n> **Complément (De Soir)** : juste après l'appel, l'intervenant passe par un syndrome d'activation. L'auteur l'explique avec le modèle de Hans Selye : alarme, résistance, épuisement.\n\n#### Pendant : l'action avant l'émotion\n\n- Les sentiments et les émotions sont **refoulés**. C'est une **dissociation des émotions** : elles sont mises de côté, pour être dans l'action et intervenir plus efficacement.¹\n- On prend cela **à tort** pour de l'**insensibilité**.\n- L'intervenant est essentiellement dirigé vers l'**action** : dévoué, motivé, ambitieux, **prêt à prendre des risques mesurés**.\n- Échouer « ne fait pas partie du vocabulaire » : le **décès** d'une victime est vécu comme un **échec**.\n\n#### Après : le doute\n\n- Les sentiments sont maniés de façon **fonctionnelle**.\n- L'intervenant se compare à une **perfection théorique**, ce qui le rend **vulnérable**.\n- La **moindre faute** le fait douter de ses **compétences professionnelles**. **Identifier les fautes commises** altère sa capacité à **relativiser**.\n- Parfois apparaissent des symptômes du **syndrome de répétition**.\n\n#### L'intervenant en situation d'exception\n\n- Il **doute de sa propre efficacité** avant, pendant et après l'intervention.\n- La tension est **permanente**, avec des réactions physiques et psychologiques.\n- Cette exposition constante le rend **vulnérable** : sa santé mentale doit être prise en compte.²\n\n**Ce qu'il faut en retenir** : à force de se demander « est-ce que je fais bien ? », la **satisfaction au travail** risque de **diminuer**, et le risque de **traumatisme vicariant** augmente.¹",
+      "texte": "#### À l'appel : le syndrome d'activation\n\nL'appel déclenche un **syndrome d'activation** : l'intervenant se met en état d'agir. La même dia décrit ensuite le **syndrome général d'adaptation**, en trois phases :\n\n1. **Alarme** (aiguë) : **mobilisation** physiologique et psychologique des moyens de défense.\n2. **Résistance** : on s'adapte, on **maintient** la défense, on reconstitue les réserves d'énergie.\n3. **Épuisement** : la situation dure trop longtemps, ou les réserves sont épuisées.\n\n**Est-ce la même chose ?** Le cours ne l'explique pas. Le plus logique : le syndrome d'activation est **ce qui se passe à l'appel** ; le syndrome général d'adaptation est le **modèle du stress** qui décrit cette réaction. **À l'examen**, les trois phases sont celles du **syndrome général d'adaptation**.\n\n> **Complément (De Soir)** : juste après l'appel, l'intervenant passe par un **syndrome d'activation**. L'auteur annonce qu'il va l'expliquer brièvement, puis il décrit le **syndrome général d'adaptation** de Hans Selye (1936) : l'organisme réagit de la même façon à toute agression, en trois phases. À l'épuisement, les réserves ne se refont plus et les défenses s'effondrent. Il rapproche donc les deux, sans écrire que c'est la même chose. Plus loin, il ajoute que cette réaction de stress est normale et adaptée, mais que trop intense, trop répétée ou trop prolongée, elle devient un **stress dépassé**.\n\n#### Pendant : l'action avant l'émotion\n\n- Les sentiments et les émotions sont **refoulés**. C'est une **dissociation des émotions** : elles sont mises de côté, pour être dans l'action et intervenir plus efficacement.¹\n- On prend cela **à tort** pour de l'**insensibilité**.\n- L'intervenant est essentiellement dirigé vers l'**action** : dévoué, motivé, ambitieux, **prêt à prendre des risques mesurés**.\n- Échouer « ne fait pas partie du vocabulaire » : le **décès** d'une victime est vécu comme un **échec**.\n\n#### Après : le doute\n\n- Les sentiments sont maniés de façon **fonctionnelle**.\n- L'intervenant se compare à une **perfection théorique**, ce qui le rend **vulnérable**.\n- La **moindre faute** le fait douter de ses **compétences professionnelles**. **Identifier les fautes commises** altère sa capacité à **relativiser**.\n- Parfois apparaissent des symptômes du **syndrome de répétition**.\n\n#### L'intervenant en situation d'exception\n\n- Il **doute de sa propre efficacité** avant, pendant et après l'intervention.\n- La tension est **permanente**, avec des réactions physiques et psychologiques.\n- Cette exposition constante le rend **vulnérable** : sa santé mentale doit être prise en compte.²\n\n**Ce qu'il faut en retenir** : à force de se demander « est-ce que je fais bien ? », la **satisfaction au travail** risque de **diminuer**, et le risque de **traumatisme vicariant** augmente.¹",
       "notions": [
         "PTR-C07-N06",
         "PTR-C07-N07"
@@ -1319,7 +1319,7 @@
       "type": "qcm",
       "enonce": "Qu'est-ce qui protège principalement les intervenants professionnels dans une situation d'urgence ?",
       "choix": [
-        "Le moral",
+        "La morale",
         "Le soutien social",
         "La dissociation",
         "La préparation",
@@ -1649,9 +1649,9 @@
       "id": "PTR-C07-Q020",
       "notion": "PTR-C07-N06",
       "type": "flash",
-      "enonce": "À l'appel, l'intervenant passe par un syndrome d'activation. Quelles sont les trois phases du syndrome général d'adaptation ?",
+      "enonce": "À l'appel, quelles sont les trois phases du syndrome général d'adaptation chez l'intervenant ?",
       "reponse": "① Alarme : mobiliser les défenses\n② Résistance : maintenir la défense\n③ Épuisement : réserves épuisées",
-      "explication": "Alarme : phase aiguë, mobilisation physiologique et psychologique.\nRésistance : on s'adapte, on maintient la défense et on reconstitue les réserves d'énergie.\nÉpuisement : la situation dure trop longtemps, ou les réserves sont épuisées.\nLe syndrome d'activation est ce qui se passe à l'appel ; le syndrome général d'adaptation est le modèle qui le décrit. À l'examen, nommez les trois phases avec le second.",
+      "explication": "Alarme : phase aiguë, mobilisation physiologique et psychologique.\nRésistance : on s'adapte, on maintient la défense et on reconstitue les réserves d'énergie.\nÉpuisement : la situation dure trop longtemps, ou les réserves sont épuisées.\nLe cours cite aussi le syndrome d'activation, sans dire le lien. Le plus logique : c'est ce qui se passe à l'appel, et le syndrome général d'adaptation décrit cette réaction en trois phases (section 4).\nDe Soir, source probable du cours, les rapproche aussi : il parle du premier, puis décrit le second.\nÀ l'examen, donnez les trois phases sous le nom « syndrome général d'adaptation ».",
       "difficulte": 1,
       "source": "Vicariant dia 10 ; De Soir",
       "origine": "generee",
@@ -1707,13 +1707,13 @@
       "type": "qcm",
       "enonce": "À propos de l'impact positif du traumatisme chez les intervenants, quelle affirmation est fausse ?",
       "choix": [
-        "Il renforce la cohésion entre intervenants",
-        "Il apparaît surtout juste après l'événement",
-        "Il peut donner la fierté d'avoir rempli sa tâche",
+        "Il s'accompagne d'une cohésion avec les autres intervenants",
+        "Il se manifeste surtout à court terme",
+        "Il comprend la fierté d'avoir rempli sa tâche",
         "Il peut réaménager l'identité professionnelle"
       ],
       "bonne": 1,
-      "explication": "Il apparaît surtout à long terme, et non juste après.\nCohésion, fierté et réaménagement de l'identité professionnelle sont des impacts positifs cités par le cours.",
+      "explication": "Il se manifeste surtout à long terme (section 18).\nLes trois autres sont justes : le cours cite le vécu de cohésion avec les autres intervenants, la fierté d'avoir rempli sa tâche et le réaménagement de l'identité professionnelle.",
       "difficulte": 2,
       "source": "Vicariant dias 64-67",
       "origine": "generee"
@@ -1762,9 +1762,9 @@
       "id": "PTR-C07-Q027",
       "notion": "PTR-C07-N34",
       "type": "flash",
-      "enonce": "Dans le modèle de Martin et Marchand, quels trois groupes de facteurs séparent l'incident critique de la vulnérabilité ou de la résilience ?",
+      "enonce": "Selon Martin et Marchand, quels trois groupes de facteurs expliquent la vulnérabilité ou la résilience ?",
       "reponse": "① Individuels\n② Environnementaux\n③ Organisationnels",
-      "explication": "Les facteurs environnementaux interagissent avec les deux autres groupes.",
+      "explication": "Un incident critique passe par ces facteurs ; il en résulte une vulnérabilité ou une résilience (section 23).\nLes facteurs environnementaux interagissent avec les deux autres groupes.",
       "difficulte": 3,
       "source": "Vicariant dia 77",
       "origine": "generee"
