@@ -4,16 +4,16 @@
   "chapitre": "INT-C07",
   "ordre": 7,
   "titre": "Approche transdiagnostique",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 34,
-    "question": 34,
+    "question": 35,
     "reference": 4
   },
   "cours": [
     {
       "titre": "1. Définition : des processus communs à plusieurs troubles",
-      "texte": "L'approche transdiagnostique, aussi appelée **processuelle**, est une **stratégie thérapeutique et de recherche**.\n\n#### Son objet\n\nElle se concentre sur les **mécanismes et processus psychologiques communs à plusieurs troubles mentaux distincts**. Elle ne se limite donc pas à un seul diagnostic spécifique.\n\n#### Son but\n\nElle vise à **identifier** et à **traiter** les mécanismes et processus **sous-jacents**, partagés par divers troubles.\n\n#### Deux sortes de processus\n\n1. Les **processus cognitifs** : sections 5 à 9.\n2. Les **processus émotionnels** : sections 10 à 15.\n\nPour retenir le mot : « trans- » veut dire « à travers ». On regarde ce qui se retrouve **à travers** les diagnostics.",
+      "texte": "L'approche transdiagnostique, aussi appelée processuelle, est une stratégie thérapeutique et de recherche.\n\n#### Son objet\n\nElle se concentre sur les **mécanismes et processus psychologiques communs à plusieurs troubles mentaux distincts**. Elle ne se limite donc pas à un seul diagnostic spécifique.\n\n#### Son but\n\nElle vise à identifier et à traiter les mécanismes et processus sous-jacents, partagés par divers troubles.\n\n#### Deux sortes de processus\n\n1. Les processus cognitifs : sections 5 à 9.\n2. Les processus émotionnels : sections 10 à 15.\n\nPour retenir le mot : « trans- » veut dire « à travers ». On regarde ce qui se retrouve à travers les diagnostics.",
       "notions": [
         "INT-C07-N01"
       ],
@@ -25,7 +25,7 @@
     },
     {
       "titre": "2. Ce qu'elle remet en cause : la tradition néo-kraepelinienne",
-      "texte": "Dans la tradition **néo-kraepelinienne**, les troubles mentaux sont des **maladies**, comme la plupart des affections biomédicales.\n\n#### Ses deux hypothèses\n\n1. Les troubles sont **discrets** : ce sont des entités séparées les unes des autres.\n2. Chaque trouble a sa propre chaîne : une **étiologie spécifique** → des **mécanismes (biologiques) spécifiques** → des **symptômes spécifiques**.\n\n#### La réponse des autres approches\n\nCes hypothèses **ne sont pas nécessaires** pour d'autres approches, comme l'approche transdiagnostique.¹\n\n1. Des troubles différents peuvent résulter des **mêmes processus sous-jacents**.\n2. Les **points communs** entre les troubles ne sont **pas du « bruit »**, c'est-à-dire une erreur à ignorer. Ils sont **réels et intéressants**.\n\nLes troubles peuvent donc sembler distincts, mais partager les mêmes processus, les mêmes symptômes, les mêmes gènes, etc.¹\n\nIl en va de même pour les **comorbidités** : ce ne sont pas des artefacts des catégories diagnostiques, mais des phénomènes intéressants à étudier.¹",
+      "texte": "Dans la tradition néo-kraepelinienne, les troubles mentaux sont des maladies, comme la plupart des affections biomédicales.\n\n#### Ses deux principes\n\n1. Les troubles sont **discrets** : ce sont des entités distinctes, séparées les unes des autres.\n2. Chaque trouble a une **étiologie spécifique**, c'est-à-dire sa propre cause. Cette cause mène à des mécanismes (biologiques) spécifiques. Ces mécanismes entraînent à leur tour des symptômes spécifiques.\n\n#### La réponse des autres approches\n\nCes principes ne sont pas nécessaires pour d'autres approches, comme l'approche transdiagnostique.¹\n\n1. Des troubles différents peuvent résulter des mêmes processus sous-jacents.\n2. Les points communs entre les troubles ne sont pas du « bruit », c'est-à-dire une erreur à ignorer. Ils sont **réels et intéressants**.\n\n![Des troubles discrets, ou des troubles reliés par leurs points communs. Chaque case est un trouble. Redessiné d'après le cours, libellés traduits ; « tradition néo-kraepelinienne » et « approche transdiagnostique » servent de titres.](images/INT-C07-F05.svg)\n\nEn haut, les quatre troubles sont séparés. En bas, ce sont les mêmes, mais ils sont reliés : ils peuvent sembler distincts, et partager pourtant les mêmes processus, les mêmes symptômes, les mêmes gènes, etc.¹\n\nIl en va de même pour les comorbidités : ce ne sont pas des artefacts des catégories diagnostiques, mais des phénomènes intéressants à étudier.¹",
       "notions": [
         "INT-C07-N02",
         "INT-C07-N03"
@@ -37,7 +37,7 @@
     },
     {
       "titre": "3. Un exemple de points communs : les gènes (Hindley et al., 2022)",
-      "texte": "#### L'étude\n\nHindley et al. (2022) comparent les gènes associés à quatre troubles mentaux : la **schizophrénie**, le **trouble bipolaire**, la **dépression** et le **TDAH**.\n\n#### Le résultat\n\nIl y a un **chevauchement génétique étendu** entre tous ces troubles.\n\nLa figure du cours montre des cercles qui se recouvrent, deux par deux. Voici ses valeurs, en milliers de variantes génétiques.\n\n| Paire de troubles | Variantes partagées |\n|---|---|\n| Dépression et schizophrénie | **9,3** (propres : 5,2 et 0,2) |\n| Bipolaire et schizophrénie | **8,5** (propres : 0,1 et 1,1) |\n| Bipolaire et dépression | **7,5** (propres : 1,1 et 7,0) |\n| TDAH et schizophrénie | **5,4** (propres : 0,2 et 4,1) |\n| Bipolaire et TDAH | **4,9** (propres : 3,7 et 0,7) |\n| TDAH et dépression | **4,4** (propres : 1,2 et 10,1) |\n\nLa figure donne aussi des corrélations génétiques. Elles sont toutes **positives**, et plus fortes quand on ne regarde que les variantes partagées. La plus forte y relie le TDAH et la dépression (0,93).\n\n**Ce qu'il faut en retenir** : les gènes ne séparent pas nettement ces quatre troubles. C'est un argument contre l'idée d'une étiologie spécifique à chaque trouble (lien fait entre deux parties du cours).\n\n> **Complément (Hindley et al., 2022)** : les auteurs trouvent peu de variantes propres à un seul trouble. Une même variante peut toutefois agir dans des sens opposés d'un trouble à l'autre.",
+      "texte": "#### L'étude\n\nHindley et al. (2022) comparent les gènes associés à quatre troubles mentaux : la schizophrénie, le trouble bipolaire, la dépression et le TDAH (trouble du déficit de l'attention avec ou sans hyperactivité).\n\n#### Le résultat\n\nIl y a un **chevauchement génétique étendu** entre tous ces troubles.\n\nLa figure du cours montre des cercles qui se recouvrent, deux par deux. Voici ses valeurs, en milliers de variantes génétiques.\n\n| Paire de troubles | Variantes partagées |\n|---|---|\n| Dépression et schizophrénie | 9,3 (propres : 5,2 et 0,2) |\n| Bipolaire et schizophrénie | 8,5 (propres : 0,1 et 1,1) |\n| Bipolaire et dépression | 7,5 (propres : 1,1 et 7,0) |\n| TDAH et schizophrénie | 5,4 (propres : 0,2 et 4,1) |\n| Bipolaire et TDAH | 4,9 (propres : 3,7 et 0,7) |\n| TDAH et dépression | 4,4 (propres : 1,2 et 10,1) |\n\nLa figure donne aussi des corrélations génétiques. Elles sont toutes positives, et plus fortes quand on ne regarde que les variantes partagées. La plus forte y relie le TDAH et la dépression (0,93).\n\n#### Ce qu'il faut en retenir\n\nLes gènes ne séparent pas nettement ces quatre troubles. C'est un argument contre l'idée d'une étiologie spécifique à chaque trouble (lien fait avec le second principe de la section 2).\n\n> **Complément (Hindley et al., 2022)** : les auteurs trouvent peu de variantes propres à un seul trouble. Une même variante peut toutefois agir dans des sens opposés d'un trouble à l'autre.",
       "notions": [
         "INT-C07-N04"
       ],
@@ -51,7 +51,7 @@
     },
     {
       "titre": "4. Limites de la démarche traditionnelle et critiques de la psychiatrie biologique",
-      "texte": "#### Les limites de la démarche traditionnelle\n\n1. Les facteurs biologiques, psychologiques, sociaux, culturels, etc. déterminent la symptomatologie dans des **proportions qui varient d'un patient à un autre**.\n2. Ces facteurs **interagissent** entre eux, de différentes façons.\n\nDeux cas en découlent :\n\n- Un **même** mécanisme peut engendrer des signes et des symptômes **différents**.\n- Des signes et des symptômes **semblables** en apparence peuvent s'expliquer par des mécanismes **différents**.\n\n![Un même mécanisme et des symptômes différents ; des symptômes semblables et des mécanismes différents. Redessiné d'après deux schémas du cours.](images/INT-C07-F01.svg)\n\nDans le second cas, le symptôme x vient de la mémoire de travail, et non de la mémoire épisodique. Pour le symptôme y, c'est l'inverse.\n\nLe même raisonnement vaut pour un même symptôme x, présent dans deux diagnostics A et B.¹\n\n#### Les critiques de la psychiatrie biologique, ou traditionnelle\n\nElle tente d'expliquer des **symptômes cliniques**, généralement **complexes**, par des **anomalies neurobiologiques**, comme celles des neurotransmetteurs. Exemple : expliquer la schizophrénie par l'hypothèse dopaminergique.\n\nCes tentatives ont trois défauts :\n\n1. Elles **ne permettent pas d'intégrer** la perspective biologique et la perspective clinique.\n2. Elles consistent à **projeter** le niveau d'analyse neurobiologique sur le niveau clinique.\n3. Elles **nient** le fait que ces deux niveaux sont **très distants** l'un de l'autre.\n\n#### La solution : une approche intégrative\n\nC'est une approche qui vise à intégrer un **maximum de niveaux et de perspectives** possibles : cognitifs, sociaux, comportementaux, relationnels, émotionnels, biologiques, culturels, systémiques, contextuels, etc.\n\nLa compréhension **et** le traitement des problèmes psychopathologiques passent par ces divers niveaux et perspectives, **aucun n'ayant préséance sur l'autre**.\n\nL'idée est de **mettre des couches** entre le biologique et le clinique.¹\n\n![Des niveaux intermédiaires entre le biologique et le clinique. Redessiné d'après le cours ; les noms des barres sont ajoutés (le cours met en rouge « émotionnels » et « cognitifs » à côté des barres rouge et bleue, sans nommer les deux autres).](images/INT-C07-F02.svg)\n\nLe cours ajoute que cette solution vaut « parmi d'autres choses ». L'approche transdiagnostique étudie ici deux de ces niveaux : le **cognitif** et l'**émotionnel**.",
+      "texte": "#### Les limites de la démarche traditionnelle\n\n1. Les facteurs biologiques, psychologiques, sociaux, culturels, etc. déterminent la symptomatologie dans des proportions qui varient d'un patient à un autre.\n2. Ces facteurs interagissent entre eux, de différentes façons.\n\nDeux cas en découlent :\n\n- Un **même mécanisme** peut engendrer des signes et des **symptômes différents**.\n- Des signes et des **symptômes semblables en apparence** peuvent s'expliquer par des **mécanismes différents**.\n\n![Un même mécanisme et des symptômes différents ; des symptômes semblables et des mécanismes différents. Redessiné d'après deux schémas du cours. Le mécanisme barré est celui qui n'explique pas le symptôme.](images/INT-C07-F01.svg)\n\n#### Lire le schéma\n\n**Premier cas : un même mécanisme, des symptômes différents.** La mémoire de travail est touchée. Elle peut donner un symptôme x dans le diagnostic A, et un autre symptôme, y, dans le diagnostic B.\n\n**Second cas : des symptômes semblables, des mécanismes différents.** Les symptômes x et y se ressemblent, dans le même diagnostic A. Pourtant, x vient de la mémoire de travail, et y vient de la mémoire épisodique (les souvenirs d'événements vécus).\n\n#### Un autre exemple du second cas\n\nCet exemple n'est pas dans le schéma : il vient des notes de cours.¹ Cette fois, il n'y a qu'un seul symptôme, x, mais dans deux diagnostics :\n\n- dans le diagnostic A, il vient de la mémoire de travail ;\n- dans le diagnostic B, il vient de la mémoire épisodique.\n\n#### Ce qu'il faut en retenir\n\nVoir le symptôme ne suffit pas pour connaître le mécanisme.\n\n#### Les critiques de la psychiatrie biologique, ou traditionnelle\n\nElle tente d'expliquer des symptômes cliniques complexes, comme ceux de la schizophrénie, par des anomalies neurobiologiques. Exemple : l'hypothèse dopaminergique, qui explique la schizophrénie par la dopamine, un neurotransmetteur.\n\nCes tentatives ont trois défauts :\n\n1. Elles ne permettent pas d'**intégrer** la perspective biologique et la perspective clinique.\n2. Elles consistent à **projeter** le niveau d'analyse neurobiologique sur le niveau clinique.\n3. Elles nient le fait que ces deux niveaux sont **très distants** l'un de l'autre.\n\n#### La solution : une approche intégrative\n\nC'est une approche qui vise à intégrer un **maximum de niveaux et de perspectives** possibles : cognitifs, sociaux, comportementaux, relationnels, émotionnels, biologiques, culturels, systémiques, contextuels, etc. L'idée est de mettre des couches entre le biologique et le clinique.¹\n\nLa compréhension et le traitement des problèmes psychopathologiques doivent être approchés à travers ces divers niveaux et perspectives, **aucun n'ayant préséance sur l'autre**.\n\n![Des niveaux intermédiaires entre le clinique et le biologique. Redessiné d'après le cours, qui n'écrit pas de nom dans les barres.](images/INT-C07-F02.svg)\n\nChaque barre est un niveau intermédiaire. Le cours reprend ensuite la barre bleue seule pour le niveau cognitif, puis la barre rouge seule pour le niveau émotionnel. Il ne nomme pas les deux autres.\n\nLe cours ajoute que cette solution vaut « parmi d'autres choses ».",
       "notions": [
         "INT-C07-N05",
         "INT-C07-N06",
@@ -65,7 +65,7 @@
     },
     {
       "titre": "5. Le dysfonctionnement cognitif est transdiagnostique : Abramovitch et al. (2021)",
-      "texte": "#### Le résultat\n\n1. Le dysfonctionnement cognitif est **associé à la présence de psychopathologie**, à la psychopathologie **globale**.\n2. Il **n'est pas associé à un trouble spécifique**.\n\n**Conclusion** : le dysfonctionnement cognitif (déficit) est **transdiagnostique**. Les auteurs parlent du « **C-factor** ». Le C renvoie à « cognitif ».\n\n#### Les chiffres\n\nLe tableau du cours compare 13 catégories de troubles sur 10 fonctions cognitives : fonctions exécutives (dont la mémoire de travail), attention, mémoire verbale et non verbale, vitesse de traitement, capacités visuospatiales.\n\nPlus la taille d'effet est grande, plus le déficit est marqué.\n\n| Trouble | Taille d'effet moyenne |\n|---|---|\n| Schizophrénie | **0,84** |\n| Troubles bipolaires | **0,60** |\n| Troubles de la personnalité | **0,57** |\n| Dépression | 0,54 |\n| Trouble de stress post-traumatique | 0,48 |\n| Trouble obsessionnel compulsif | 0,47 |\n| Trouble du spectre de l'autisme | 0,45 |\n| TDAH, abus de substances | 0,43 |\n| Jeu pathologique | 0,34 |\n| Trouble panique, syndrome de Tourette | 0,33 |\n| Troubles alimentaires | 0,31 |\n\nDeux figures détaillent ces résultats :\n\n- Pour la **mémoire de travail** seule, le déficit est présent dans tous les troubles mesurés. Il va de 0,12 (boulimie) à 1,32 (schizophrénie sans médicament).\n- Le **profil** varie. Dans la schizophrénie, toutes les fonctions sont nettement touchées. Dans les troubles de la personnalité, ce sont surtout la mémoire non verbale et la planification. Dans les troubles alimentaires, toutes le sont moins.\n\n**Ce qu'il faut en retenir** : le déficit cognitif se retrouve dans tous les troubles étudiés, mais à des degrés différents.\n\n#### Le lien avec la sévérité\n\nLa **corrélation est positive** entre psychopathologie et dysfonctionnement cognitif. Les psychopathologies les **plus sévères** sont associées à un dysfonctionnement cognitif **plus prononcé** :\n\n1. la schizophrénie ;\n2. le trouble bipolaire ;\n3. le trouble de la personnalité borderline ;\n4. d'autres troubles ensuite.\n\n#### Beaucoup d'hétérogénéité\n\nLes déficits cognitifs ne se ressemblent pas d'une personne à l'autre. On trouve :\n\n1. des déficits **non spécifiques, globaux** ;\n2. des déficits **spécifiques**, les autres fonctions restant intactes ;\n3. une **sévérité** qui va de faible à élevée ;\n4. une **absence** de déficits ;\n5. des déficits **associés à l'état clinique**, par exemple présents seulement pendant les phases aiguës.\n\n> **Complément (Abramovitch et al., 2021, résumé)** : c'est une revue systématique de 82 méta-analyses, qui réunit 97 échantillons cliniques.",
+      "texte": "#### Le résultat\n\n1. Le dysfonctionnement cognitif est associé à la présence de psychopathologie, à la psychopathologie globale.\n2. Il n'est pas associé à un trouble spécifique.\n\nConclusion : le dysfonctionnement cognitif (déficit) est **transdiagnostique**. Les auteurs parlent du « **C-factor** ». Le C renvoie à « cognitif ».\n\n#### Les chiffres\n\nLe tableau du cours compare 13 catégories de troubles sur 10 fonctions cognitives : fonctions exécutives (dont la mémoire de travail), attention, mémoire verbale et non verbale, vitesse de traitement, capacités visuospatiales.\n\nPlus la taille d'effet est grande, plus le déficit est marqué.\n\n| Trouble | Taille d'effet moyenne |\n|---|---|\n| Schizophrénie | 0,84 |\n| Troubles bipolaires | 0,60 |\n| Troubles de la personnalité | 0,57 |\n| Dépression | 0,54 |\n| Trouble de stress post-traumatique | 0,48 |\n| Trouble obsessionnel compulsif | 0,47 |\n| Trouble du spectre de l'autisme | 0,45 |\n| TDAH, abus de substances | 0,43 |\n| Jeu pathologique | 0,34 |\n| Trouble panique, syndrome de Tourette | 0,33 |\n| Troubles alimentaires | 0,31 |\n\nDeux figures détaillent ces résultats :\n\n- Pour la mémoire de travail seule, le déficit est présent dans tous les troubles mesurés. Il va de 0,12 (boulimie) à 1,32 (schizophrénie sans médicament).\n- Le profil varie. Dans la schizophrénie, toutes les fonctions sont nettement touchées. Dans les troubles de la personnalité, ce sont surtout la mémoire non verbale et la planification. Dans les troubles alimentaires, toutes le sont moins.\n\n#### Ce qu'il faut en retenir\n\nLe déficit cognitif se retrouve dans tous les troubles étudiés, mais à des degrés différents.\n\n#### Le lien avec la sévérité\n\nLa **corrélation est positive** entre psychopathologie et dysfonctionnement cognitif. Les psychopathologies les plus sévères sont associées à un dysfonctionnement cognitif plus prononcé :\n\n1. la schizophrénie ;\n2. le trouble bipolaire ;\n3. le trouble de la personnalité borderline ;\n4. d'autres troubles ensuite.\n\n#### Beaucoup d'hétérogénéité\n\nLes déficits cognitifs ne se ressemblent pas d'une personne à l'autre. On trouve :\n\n1. des déficits non spécifiques, globaux ;\n2. des déficits spécifiques, les autres fonctions restant intactes ;\n3. une sévérité qui va de faible à élevée ;\n4. une absence de déficits ;\n5. des déficits associés à l'état clinique, par exemple présents seulement pendant les phases aiguës.\n\n> **Complément (Abramovitch et al., 2021, résumé)** : c'est une revue systématique de 82 méta-analyses, qui réunit 97 échantillons cliniques.",
       "notions": [
         "INT-C07-N08",
         "INT-C07-N09"
@@ -80,7 +80,7 @@
     },
     {
       "titre": "6. La psychopathologie cognitive",
-      "texte": "La psychopathologie cognitive étudie les troubles psychologiques en se centrant sur leur **composante cognitive**.¹\n\n#### Sa place : un niveau intermédiaire\n\nElle introduit un **niveau d'analyse intermédiaire** entre le niveau **neurobiologique** et le niveau **clinique**. C'est l'un des domaines susceptibles de développer de **nouvelles stratégies de recherche**.\n\n#### Ses cinq caractéristiques\n\n1. Elle **étudie les dysfonctionnements de la cognition** qui accompagnent les psychopathologies.\n2. Elle suit un **pluralisme méthodologique**. Ses concepts et ses méthodes viennent des neurosciences cognitives : psychologie cognitive, neuropsychologie cognitive, etc.\n3. Pour elle, les dysfonctionnements cognitifs contribuent, **avec d'autres facteurs**, au **développement** et au **maintien** des états psychopathologiques.\n4. Elle **relie** ces dysfonctionnements aux symptômes cliniques, au fonctionnement dans la vie quotidienne, aux particularités du fonctionnement cérébral, etc.\n5. Elle **contribue au développement de stratégies d'intervention**.\n\nElle n'est donc pas une approche rigide, qui ne ferait « que du cognitif ».²\n\n#### Développement et maintien : l'exemple des idées délirantes\n\nLes deux modèles de Freeman et al. (2002) illustrent la caractéristique 3. Des **biais cognitifs** interviennent :\n\n- dans le **développement** des idées délirantes, avec d'autres facteurs (émotion et croyances, expériences inhabituelles) ;\n- dans leur **maintien**, par exemple avec les biais de confirmation, attentionnels et mnésiques.\n\nCes modèles sont détaillés dans le chapitre sur les idées délirantes.\n\n#### Les interventions dans le système triangulaire\n\nLe cours replace la caractéristique 5 dans le triangle déjà vu dans l'introduction : **interventions**, **recherche** et **modèles** sont reliés deux à deux, dans les deux sens. Ici, ce sont les interventions qui sont mises en évidence.",
+      "texte": "La psychopathologie cognitive étudie les troubles psychologiques en se centrant sur leur composante cognitive.¹\n\n#### Sa place : un niveau intermédiaire\n\nElle introduit un **niveau d'analyse intermédiaire** entre le niveau neurobiologique et le niveau clinique. C'est l'un des domaines susceptibles de développer de nouvelles stratégies de recherche.\n\nNeurobiologique ou biologique ? Le texte du cours dit « niveau neurobiologique ». Le schéma de la section 4 dit « biologique (neurotransmetteurs) ». C'est le même niveau.\n\n#### Ses cinq caractéristiques\n\n1. Elle étudie les **dysfonctionnements de la cognition** qui accompagnent les psychopathologies.\n2. Elle suit un **pluralisme méthodologique**. Ses concepts et ses méthodes viennent des neurosciences cognitives : psychologie cognitive, neuropsychologie cognitive, etc.\n3. Pour elle, les dysfonctionnements cognitifs contribuent, **avec d'autres facteurs**, au développement et au maintien des états psychopathologiques.\n4. Elle relie ces dysfonctionnements aux symptômes cliniques, au fonctionnement dans la vie quotidienne, aux particularités du fonctionnement cérébral, etc.\n5. Elle contribue au développement de stratégies d'**intervention**.\n\nElle n'est donc pas une approche rigide, qui ne ferait « que du cognitif ».²\n\n#### Développement et maintien : l'exemple des idées délirantes\n\nLes deux modèles de Freeman et al. (2002) illustrent la caractéristique 3. Des biais cognitifs interviennent :\n\n- dans le développement des idées délirantes, avec d'autres facteurs (émotion et croyances, expériences inhabituelles) ;\n- dans leur maintien, par exemple avec les biais de confirmation, attentionnels et mnésiques.\n\nCes modèles sont détaillés dans le chapitre sur les idées délirantes.\n\n#### Les interventions dans le système triangulaire\n\n![Le système triangulaire, déjà vu dans le chapitre d'introduction. Ici, le cours entoure les interventions en rouge. Redessiné d'après le cours.](images/INT-C07-F06.svg)\n\nLes interventions, la recherche et les modèles sont reliés deux à deux, dans les deux sens. Le cours met ici les interventions en évidence, pour illustrer la caractéristique 5.",
       "notions": [
         "INT-C07-N10",
         "INT-C07-N11"
@@ -96,7 +96,7 @@
     },
     {
       "titre": "7. Les trois types de dysfonctionnements cognitifs",
-      "texte": "#### 1. Les déficits cognitifs\n\n- Les personnes sont **incapables de réaliser certaines fonctions cognitives de base**.\n- Ces anomalies **ne sont pas influencées par le contenu** de l'information traitée.\n- **Exemples** : des déficits qui affectent les fonctions exécutives et mnésiques.\n\n**Illustration du cours** : la personne lit 16 mots **neutres** et en rappelle 7, soit 44 % de réussite.\n\n#### 2. Les biais cognitifs\n\n- Les personnes **traitent préférentiellement certains types d'information**.\n- Le **contenu** de l'information compte donc.¹\n- **Exemples** : biais **attentionnels**, **mnésiques**, de **jugement**, d'**interprétation**.\n\n**Illustration du cours** : la personne lit 8 mots négatifs et 8 mots positifs. Elle rappelle 7 mots **négatifs** (88 %), mais seulement 2 mots **positifs** (25 %).\n\n#### 3. Les croyances et évaluations dysfonctionnelles\n\nCe sont des **associations complexes en mémoire sémantique**. Elles **filtrent** le traitement des informations de l'environnement.¹\n\n**Exemples** :\n\n- dans la **dépression**, des croyances négatives sur soi, autrui et le monde ;\n- dans le **TOC**, la responsabilité, ou sur-responsabilité¹ ;\n- dans les **hallucinations**, des croyances métacognitives.\n\n#### Pour les distinguer\n\n| Type | Rôle du contenu |\n|---|---|\n| **Déficit** | Aucun : la difficulté est la même pour toute information |\n| **Biais** | Décisif : certaines informations passent mieux que d'autres |\n| **Croyance** | La croyance donne un sens aux informations, et les filtre |\n\n#### Ce qu'ils ont en commun\n\n1. Ils sont **parfois, ou souvent, difficiles à distinguer**.\n2. **Deux ou trois types** peuvent être présents **en même temps**.\n3. Ils vont d'un mode **conscient / volontaire** à un mode **moins conscient / automatique**.",
+      "texte": "#### 1. Les déficits cognitifs\n\n- Les personnes sont **incapables de réaliser certaines fonctions cognitives de base**.\n- Ces anomalies ne sont **pas influencées par le contenu** de l'information traitée.\n- Exemples : des déficits qui affectent les fonctions exécutives et mnésiques.\n\nIllustration du cours : la personne lit 16 mots neutres et en rappelle 7, soit 44 % de réussite.\n\n#### 2. Les biais cognitifs\n\n- Les personnes **traitent préférentiellement certains types d'information**.\n- À l'inverse des déficits, les biais sont influencés par le contenu de l'information traitée.¹\n- Exemples : biais attentionnels, mnésiques, de jugement, d'interprétation.\n\nIllustration du cours : la personne lit 8 mots négatifs et 8 mots positifs. Elle rappelle 7 mots négatifs (88 %), mais seulement 2 mots positifs (25 %).\n\n#### 3. Les croyances et évaluations dysfonctionnelles\n\n- C'est un **ensemble complexe d'associations entre concepts**, stockées en mémoire à long terme.\n- Ces associations **modulent le fonctionnement** cognitif, affectif et relationnel.\n- Précision : elles se trouvent en mémoire sémantique, la partie de la mémoire à long terme qui contient les connaissances. Elles agissent comme un **filtre** sur le traitement des informations de l'environnement.¹\n\nExemples :\n\n- dans la dépression, des croyances négatives sur soi, autrui et le monde ;\n- dans le TOC (trouble obsessionnel compulsif), la responsabilité, ou sur-responsabilité¹ ;\n- dans les hallucinations, des croyances métacognitives, c'est-à-dire des croyances sur ses propres pensées.\n\n#### Pour les distinguer\n\n| Type | Rôle du contenu de l'information |\n|---|---|\n| **Déficit** | Aucun : la difficulté est la même pour toute information |\n| **Biais** | Décisif : certaines informations sont mieux traitées que d'autres |\n| **Croyance** | Elle agit comme un filtre sur les informations |\n\n#### Ce qu'ils ont en commun\n\n1. Ils sont parfois, ou souvent, difficiles à distinguer.\n2. Deux ou trois types peuvent être présents en même temps.\n3. Ils vont d'un mode conscient / volontaire à un mode moins conscient / automatique.",
       "notions": [
         "INT-C07-N12",
         "INT-C07-N13",
@@ -105,12 +105,13 @@
       ],
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 40-45",
+        "INT, Anxiété et dépression, dia 41",
         "¹ Notes de cours, module 7b, p. 4"
       ]
     },
     {
-      "titre": "8. D'où viennent les perturbations cognitives, et sont-elles la cause du trouble ?",
-      "texte": "La psychopathologie cognitive a pour objectif l'étude des **perturbations des fonctions cognitives**. Le cours pose deux questions à leur sujet.\n\n#### Question 1 : est-ce général ou spécifique ?\n\nUne perturbation peut résulter de l'altération :\n\n1. d'une **composante cognitive générale**. Exemples : un ralentissement du traitement de l'information, ou une réduction des ressources de la mémoire de travail ;\n2. de **processus cognitifs spécifiques**. Exemples : le *binding* en mémoire épisodique, le *reality monitoring*, l'identification des émotions faciales.\n\nCes deux approches sont **complémentaires**.\n\n**Deux mots à comprendre** :\n\n- le *binding* est la **liaison** des différents éléments d'un souvenir ;\n- le *reality monitoring* est la **surveillance de la réalité** : distinguer ce qui a été vécu de ce qui a été imaginé.\n\n#### Question 2 : cause ou conséquence ?\n\nLa perturbation des fonctions cognitives peut être **non pas la cause, mais la conséquence** du trouble psychologique.\n\nIl faut donc déterminer si le dysfonctionnement cognitif associé à un état psychopathologique est :\n\n- **primaire** : il participe à la cause du trouble ;\n- **secondaire** : il en est la conséquence.",
+      "titre": "8. Origine des perturbations cognitives",
+      "texte": "La psychopathologie cognitive a pour objectif l'étude des perturbations des fonctions cognitives. Le cours pose deux questions à leur sujet.\n\n#### Question 1 : est-ce général ou spécifique ?\n\nUne perturbation peut résulter de l'altération :\n\n1. d'une **composante cognitive générale**. Exemples : un ralentissement du traitement de l'information, ou une réduction des ressources de la mémoire de travail ;\n2. de **processus cognitifs spécifiques**. Exemples : le *binding* en mémoire épisodique, le *reality monitoring*, l'identification des émotions faciales.\n\nCes deux approches sont complémentaires.\n\nDeux mots à comprendre :\n\n- le *binding* est la liaison des différents éléments d'un souvenir ;\n- le *reality monitoring* est la surveillance de la réalité : distinguer ce qui a été vécu de ce qui a été imaginé.\n\n#### Question 2 : cause ou conséquence ?\n\nLa perturbation des fonctions cognitives peut être **non pas la cause, mais la conséquence** du trouble psychologique.\n\nIl faut donc déterminer si le dysfonctionnement cognitif associé à un état psychopathologique est :\n\n- **primaire** : il participe à la cause du trouble ;\n- **secondaire** : il en est la conséquence.",
       "notions": [
         "INT-C07-N16",
         "INT-C07-N17"
@@ -122,8 +123,8 @@
       ]
     },
     {
-      "titre": "9. Psychopathologie cognitive et neuropsychologie cognitive",
-      "texte": "Ces deux disciplines s'apportent quelque chose **dans les deux sens** :\n\n- la **neuropsychologie cognitive** étudie les **processus normaux** ;\n- la **psychopathologie cognitive** étudie les **processus anormaux**.\n\n#### Ce que la psychopathologie cognitive apporte à l'étude du fonctionnement normal\n\n1. Elle offre aux spécialistes du fonctionnement cognitif normal la possibilité de **tester leurs modèles** en psychopathologie, et donc de les **falsifier**.\n2. Elle conduit à élaborer de **nouveaux modèles** chaque fois que les modèles existants sont pris en défaut.\n3. Elle alimente la recherche sur le fonctionnement normal en **questions originales**.\n\n« Falsifier » un modèle veut dire le mettre à l'épreuve, pour voir s'il est faux.",
+      "titre": "9. Facultatif · Psychopathologie cognitive et neuropsychologie cognitive",
+      "texte": "Ces deux disciplines s'apportent quelque chose dans les deux sens :\n\n- la neuropsychologie cognitive étudie les processus normaux ;\n- la psychopathologie cognitive étudie les processus anormaux.\n\n#### Ce que la psychopathologie cognitive apporte à l'étude du fonctionnement normal\n\n1. Elle offre aux spécialistes du fonctionnement cognitif normal la possibilité de **tester leurs modèles** en psychopathologie, et donc de les falsifier.\n2. Elle conduit à élaborer de nouveaux modèles chaque fois que les modèles existants sont pris en défaut.\n3. Elle alimente la recherche sur le fonctionnement normal en questions originales.\n\n« Falsifier » un modèle veut dire le mettre à l'épreuve, pour voir s'il est faux.",
       "notions": [
         "INT-C07-N18"
       ],
@@ -134,12 +135,12 @@
     },
     {
       "titre": "10. La régulation émotionnelle : un autre processus transdiagnostique",
-      "texte": "Le niveau **affectif** est le second exemple du cours, à la fois pour l'approche intégrative et pour l'approche transdiagnostique.\n\nLes **altérations de la régulation émotionnelle** peuvent être observées dans un **grand nombre de psychopathologies** :\n\n- les troubles anxieux ;\n- les troubles de l'humeur ;\n- les troubles de la personnalité ;\n- les troubles alimentaires ;\n- l'abus de substances ;\n- le trouble du déficit de l'attention ;\n- les troubles de l'adaptation ;\n- les troubles somatoformes et associés ;\n- les troubles du spectre de l'autisme ;\n- les troubles des conduites, etc.\n\nPour comprendre cette régulation, le cours présente le **modèle des processus de la régulation des émotions** de **Gross (2015)**. Il explique comment une émotion naît, puis comment on l'influence. Les cinq sections suivantes le détaillent.",
+      "texte": "Après les processus cognitifs (sections 5 à 9), voici le second exemple de processus transdiagnostiques : les processus émotionnels, ou **niveau affectif**.\n\nLes altérations de la **régulation émotionnelle** peuvent être observées dans un grand nombre de psychopathologies :\n\n- les troubles anxieux ;\n- les troubles de l'humeur ;\n- les troubles de la personnalité ;\n- les troubles alimentaires ;\n- l'abus de substances ;\n- le trouble du déficit de l'attention ;\n- les troubles de l'adaptation ;\n- les troubles somatoformes et associés ;\n- les troubles du spectre de l'autisme ;\n- les troubles des conduites, etc.\n\nPour comprendre cette régulation, le cours présente le **modèle des processus de la régulation des émotions** de Gross (2015). Il explique comment une émotion naît, puis comment on l'influence. Les cinq sections suivantes le détaillent.",
       "notions": [
         "INT-C07-N19"
       ],
       "sources": [
-        "INT, Transdiagnostique, affectifs, dias 1-10"
+        "INT, Transdiagnostique, affectifs, dias 1, 8-10"
       ],
       "refs": [
         "INT-C07-R04"
@@ -147,7 +148,7 @@
     },
     {
       "titre": "11. Gross (2015) : la génération de l'émotion",
-      "texte": "Le modèle distingue **deux processus** :\n\n1. la **génération** de l'émotion ;\n2. la **régulation** de l'émotion.\n\nIls sont **parfois, ou souvent, difficiles à distinguer**.\n\n#### Comment naît une émotion ?\n\n![La génération de l'émotion : deux versions de la même boucle. Redessiné d'après Gross (2015), libellés traduits ; « version simple » et « version plus complexe » viennent des notes de cours.](images/INT-C07-F03.svg)\n\n**Version simple**¹\n\n**Situation** → **attention** → **évaluation** (*appraisal*) → **réponse** → retour à la situation.\n\n**Version plus complexe**¹\n\n**Aspect du monde** (*world*), interne ou externe → **perception** → **évaluation positive ou négative** (*valuation*) → **action** → retour au monde. L'action correspond à l'émotion.¹\n\n#### Le point de départ\n\nLa boucle commence toujours par une situation **psychologiquement pertinente**. Cette situation peut être :\n\n- **externe** : un homme menaçant s'approche de moi ;\n- **interne** : j'ai la **pensée** qu'un homme menaçant pourrait s'approcher de moi.\n\nLe cours annonce « trois formats », mais il n'en montre que deux.",
+      "texte": "Le modèle distingue deux processus :\n\n1. la **génération** de l'émotion ;\n2. la **régulation** de l'émotion.\n\nIls sont parfois, ou souvent, difficiles à distinguer.\n\n#### Comment naît une émotion ?\n\n![La génération de l'émotion : deux versions de la même boucle, à lire à partir du haut. Redessiné d'après Gross (2015), libellés traduits ; le point de départ est placé en haut, comme dans les notes de cours (en bas dans le cours).](images/INT-C07-F03.svg)\n\n#### Version simple¹\n\n1. Situation\n2. Attention\n3. Évaluation (*appraisal*)\n4. Réponse, qui ramène à la situation\n\n#### Version plus complexe¹\n\n1. Aspect du monde, interne ou externe\n2. Perception\n3. Évaluation (*valuation*), positive ou négative\n4. Action, qui ramène au monde. L'action correspond à l'émotion.¹\n\n#### Le point de départ\n\nLa boucle commence toujours par une situation **psychologiquement pertinente**. Cette situation peut être :\n\n- externe : un homme menaçant s'approche de moi ;\n- interne : j'ai la pensée qu'un homme menaçant pourrait s'approcher de moi.\n\nLe cours annonce « trois formats », mais il n'en montre que deux.",
       "notions": [
         "INT-C07-N20",
         "INT-C07-N21"
@@ -162,7 +163,7 @@
     },
     {
       "titre": "12. Gross (2015) : la régulation de l'émotion et ses buts",
-      "texte": "#### Définition\n\nLa caractéristique principale de la régulation émotionnelle est **l'activation d'un objectif pour influencer la trajectoire de l'émotion**.\n\nL'objectif est de rendre l'émotion **gérable**.¹\n\n#### Deux continuums\n\n1. La régulation va de **totalement consciente / volontaire** à **pas du tout consciente / automatique**.\n2. La stratégie va d'**adaptée** à **inadaptée**.\n\n#### Trois modalités\n\n1. **Interne** : réguler **sa propre** émotion.\n2. **Externe** : réguler l'émotion de **quelqu'un d'autre**. La psychologie développementale s'y intéresse particulièrement, mais c'est aussi pertinent à d'autres âges, chez les adultes.\n3. **Interne et externe en même temps** : par exemple, calmer un bébé qui pleure pour éviter de se fâcher.\n\n#### Quels buts ?\n\n**Traditionnellement**, réguler voulait dire diminuer les émotions négatives et augmenter les émotions positives. C'est **trop simpliste** : on peut aussi faire l'inverse.\n\n**Diminuer une émotion négative** (vision traditionnelle)\n\n- Interne : essayer de se calmer quand on est en colère.\n- Externe : aider un enfant en larmes à démêler son cerf-volant.\n\n**Augmenter une émotion positive** (vision traditionnelle)\n\n- Interne : partager une très bonne nouvelle avec des amis proches.\n- Externe : raconter une blague à quelqu'un pour lui remonter le moral.\n\n**Augmenter une émotion négative** (à ajouter)\n\n- Interne : se gonfler à bloc avant un grand match.\n- Externe : présenter à un ami sa « petite dispute » de couple comme sérieuse.\n\n**Diminuer une émotion positive** (à ajouter)\n\n- Interne : effacer un sourire de son visage à un enterrement.\n- Externe : aider des petites filles qui gloussent à se calmer au coucher.\n\n#### Réguler sans changer la valence\n\nLa **valence** est le caractère positif ou négatif de l'émotion. On peut la **garder**, et réguler d'autres facettes :\n\n1. l'**intensité** ;\n2. la **durée** ;\n3. la **fréquence**, etc.",
+      "texte": "#### Définition\n\nLa caractéristique principale de la régulation émotionnelle est l'**activation d'un objectif pour influencer la trajectoire de l'émotion**.\n\nL'objectif est de rendre l'émotion gérable.¹\n\n#### Deux continuums\n\n1. La régulation va de totalement consciente / volontaire à pas du tout consciente / automatique.\n2. La stratégie va d'adaptée à inadaptée.\n\n#### Trois modalités\n\n1. **Interne** : réguler sa propre émotion.\n2. **Externe** : réguler l'émotion de quelqu'un d'autre. La psychologie développementale s'y intéresse particulièrement, mais c'est aussi pertinent à d'autres âges, chez les adultes.\n3. **Interne et externe en même temps** : par exemple, calmer un bébé qui pleure pour éviter de se fâcher.\n\n#### Quels buts ?\n\nTraditionnellement, réguler voulait dire diminuer les émotions négatives et augmenter les émotions positives. C'est **trop simpliste** : on peut aussi augmenter une émotion négative, ou diminuer une émotion positive.\n\n![Les quatre buts de la régulation émotionnelle, avec un exemple interne et un exemple externe. Tableau redessiné d'après le cours (Gross, 2015), libellés traduits.](images/INT-C07-F07.svg)\n\n- En blanc : la vision traditionnelle.\n- En gris : les buts à ajouter.\n\n#### Réguler sans changer la valence\n\nLa **valence** est le caractère positif ou négatif de l'émotion. On peut la garder, et réguler d'autres facettes :\n\n1. l'intensité ;\n2. la durée ;\n3. la fréquence, etc.",
       "notions": [
         "INT-C07-N21",
         "INT-C07-N22",
@@ -179,7 +180,7 @@
     },
     {
       "titre": "13. Gross (2015) : les quatre phases de la régulation",
-      "texte": "1. **Phase d'identification** : décider de réguler une émotion **ou non**.\n2. **Phase de sélection** : sélectionner une **stratégie**, parmi cinq types.\n3. **Phase de mise en œuvre** : mettre en œuvre la stratégie.\n4. **Phase de monitoring** : évaluer l'efficacité de la stratégie, donc l'évolution de l'émotion.¹\n\n#### Que fait-on pendant le monitoring ?\n\nLa question se pose si l'émotion **ne change pas**, ou si elle change **dans la mauvaise direction**. Faut-il :\n\n1. **ajuster** la stratégie choisie ?\n2. la **remplacer** par une autre ?\n3. l'**arrêter** ?\n\nIl faut toutefois laisser la stratégie « **tourner** » **assez de temps** avant ce genre de changement.\n\n#### À l'examen\n\nUne liste « identification, sélection et mise en œuvre » est **incomplète** : il y manque le monitoring. Ne confonds pas non plus ces quatre phases avec les **deux processus** du modèle, la génération et la régulation.\n\n> **Écart avec la source (Gross, 2015)** : l'article décrit **trois** phases : identification, sélection et mise en œuvre. Le monitoring est ajouté comme phase clé dans un autre article de la même équipe (Fernandez, Jazaieri et Gross). À l'examen, réponds **quatre**, comme le cours.",
+      "texte": "1. **Phase d'identification** : décider de réguler une émotion ou non.\n2. **Phase de sélection** : sélectionner une stratégie, parmi cinq types.\n3. **Phase de mise en œuvre** : mettre en œuvre la stratégie.\n4. **Phase de monitoring** : évaluer l'efficacité de la stratégie, donc l'évolution de l'émotion.¹\n\n#### Que fait-on pendant le monitoring ?\n\nLa question se pose si l'émotion ne change pas, ou si elle change dans la mauvaise direction. Faut-il :\n\n1. ajuster la stratégie choisie ?\n2. la remplacer par une autre ?\n3. l'arrêter ?\n\nIl faut toutefois laisser la stratégie « tourner » assez de temps avant ce genre de changement.\n\n#### Point d'attention\n\nUne liste « identification, sélection et mise en œuvre » est **incomplète** : il y manque le monitoring. C'était le piège d'un QCM en janvier 2026.\n\nNe confonds pas non plus ces quatre phases avec les deux processus du modèle, la génération et la régulation.\n\n> **Écart avec la source (Gross, 2015)** : l'article décrit trois phases : identification, sélection et mise en œuvre. Le monitoring est ajouté comme phase clé dans un autre article de la même équipe (Fernandez, Jazaieri et Gross). À l'examen, réponds quatre, comme le cours.",
       "notions": [
         "INT-C07-N25",
         "INT-C07-N26"
@@ -194,7 +195,7 @@
     },
     {
       "titre": "14. Gross (2015) : les cinq grands types de stratégies",
-      "texte": "Ces stratégies interviennent dans la **phase de sélection**.\n\n#### 1. Sélection de la situation\n\n- On prend des mesures pour rendre **plus probable** une situation qui devrait provoquer des émotions **désirables**. Exemple : organiser une sortie au cinéma.\n- Ou pour rendre **moins probable** une situation qui devrait provoquer des émotions **indésirables**.\n\n#### 2. Modification de la situation\n\n- On **altère directement la situation** pour modifier son impact émotionnel.\n- Exemple : ranger une lettre de rejet, plutôt que de la laisser sur son bureau.\n\n#### 3. Orientation de l'attention\n\nOn **oriente son attention** pour influencer sa réponse émotionnelle.\n\nExemple : la **distraction**. On déplace son attention :\n\n- d'une scène qui suscite une émotion (négative) vers une scène neutre ;\n- de l'extérieur (une situation difficile) vers l'intérieur (des souvenirs de vacances agréables).\n\n#### 4. Changement cognitif\n\n- On **modifie l'évaluation** d'une situation pour en altérer l'impact émotionnel. Le cours l'appelle aussi **réévaluation cognitive**.\n- Exemple externe : « Cet entretien n'est pas une question de vie ou de mort, c'est une opportunité pour moi d'en apprendre plus sur le secteur. »\n- Exemple interne : « Mon cœur qui bat vite n'est pas un signe d'anxiété, cela signifie que mon corps se prépare pour le discours. »\n\n#### 5. Modulation de la réponse\n\n- On **influence directement la réponse émotionnelle**, dans ses composantes **expérientielles**, **comportementales** ou **physiologiques**, **une fois que l'émotion est bien développée**.\n- Exemple : la **suppression expressive**, c'est-à-dire inhiber une émotion.\n- Autre exemple : utiliser des drogues, de l'alcool, de la **nourriture** ou l'exercice physique pour altérer une émotion.\n\n#### Pour les retenir : où agit chaque stratégie ?\n\n![Où agit chaque type de stratégie dans la génération de l'émotion. Schéma ajouté : il relie deux parties du cours.](images/INT-C07-F04.svg)\n\nChaque type agit sur une étape de la génération de l'émotion (lien fait entre deux parties du cours).\n\n#### Trois pièges\n\n- **Sélection ou modification ?** Dans la sélection, on choisit la situation avant d'y être. Dans la modification, on y est, et on la change.\n- **Manger après un stress** : c'est une **modulation de la réponse**, pas une distraction. L'émotion est déjà là, et on agit sur elle.\n- **« Ce n'est pas une question de vie ou de mort »** : c'est un **changement cognitif**. La situation reste la même, son évaluation change.",
+      "texte": "Ces stratégies interviennent dans la phase de sélection.\n\n#### 1. Sélection de la situation\n\n- On prend des mesures pour rendre **plus probable** une situation qui devrait provoquer des émotions désirables. Exemple : organiser une sortie au cinéma.\n- Ou pour rendre **moins probable** une situation qui devrait provoquer des émotions indésirables.\n\n#### 2. Modification de la situation\n\n- On **altère directement la situation** pour modifier son impact émotionnel.\n- Exemple : ranger une lettre de rejet, plutôt que de la laisser sur son bureau.\n\n#### 3. Orientation de l'attention\n\nOn **oriente son attention** pour influencer sa réponse émotionnelle.\n\nExemple : la distraction. On déplace son attention :\n\n- d'une scène qui suscite une émotion (négative) vers une scène neutre ;\n- de l'extérieur (une situation difficile) vers l'intérieur (des souvenirs de vacances agréables).\n\n#### 4. Changement cognitif\n\n- On **modifie l'évaluation** d'une situation pour en altérer l'impact émotionnel. Le cours l'appelle aussi réévaluation cognitive.\n- Exemple externe : « Cet entretien n'est pas une question de vie ou de mort, c'est une opportunité pour moi d'en apprendre plus sur le secteur. »\n- Exemple interne : « Mon cœur qui bat vite n'est pas un signe d'anxiété, cela signifie que mon corps se prépare pour le discours. »\n\n#### 5. Modulation de la réponse\n\n- On **influence directement la réponse émotionnelle**, dans ses composantes expérientielles, comportementales ou physiologiques, une fois que l'émotion est bien développée.\n- Exemple : la suppression expressive, c'est-à-dire inhiber une émotion.\n- Autre exemple : utiliser des drogues, de l'alcool, de la nourriture ou l'exercice physique pour altérer une émotion.\n\n#### Pour les retenir : où agit chaque stratégie ?\n\n![Où agit chaque type de stratégie dans la génération de l'émotion. Schéma ajouté : il relie les sections 11 et 14.](images/INT-C07-F04.svg)\n\nChaque type agit sur une étape de la génération de l'émotion, vue en section 11 (lien fait entre deux parties du cours).\n\n#### Trois pièges\n\n- Sélection ou modification ? Dans la sélection, on choisit la situation avant d'y être. Dans la modification, on y est, et on la change.\n- Manger après un stress : c'est une modulation de la réponse, pas une distraction. L'émotion est déjà là, et on agit sur elle.\n- « Ce n'est pas une question de vie ou de mort » : c'est un changement cognitif. La situation reste la même, son évaluation change.",
       "notions": [
         "INT-C07-N27",
         "INT-C07-N28",
@@ -213,14 +214,14 @@
     },
     {
       "titre": "15. Gross (2015) : combiner, ordonner et choisir les stratégies",
-      "texte": "#### Stratégies « pures » ou combinées\n\nOn peut utiliser une stratégie « pure », ou une **combinaison** de stratégies. Exemple : la **pleine conscience** a plusieurs composantes, l'**orientation de l'attention** et le **changement cognitif**.\n\n#### L'ordre compte\n\nFace à une émotion de **haute intensité** :\n\n1. on commence par la **distraction** ;\n2. on passe ensuite à la **réévaluation cognitive**.\n\n**Pourquoi ?**\n\n- La **distraction** est en général adaptée aux émotions de **haute** intensité.\n- La **réévaluation cognitive** (changement cognitif) est en général efficace pour les émotions de **basse ou modeste** intensité.\n\n#### Quelle est la meilleure forme de régulation émotionnelle ?\n\nPour Gross (2015), **cela dépend** de plusieurs variables : la **personne**, la **situation**, le **but**, etc.\n\nUne même stratégie se place donc quelque part entre **adaptée** et **inadaptée**. Elle peut être adaptée dans un contexte, et inadaptée dans un autre.²",
+      "texte": "#### Stratégies « pures » ou combinées\n\nLes cinq types de la section 14 sont des stratégies « **pures** » : chacune est présentée seule.¹\n\nOn peut aussi les **combiner**.¹ Exemple : la pleine conscience a plusieurs composantes, l'orientation de l'attention et le changement cognitif.\n\n#### L'ordre compte\n\nPar exemple, face à une émotion de haute intensité :\n\n1. on commence par la **distraction** ;\n2. on passe ensuite à la **réévaluation cognitive**.\n\nPourquoi cet ordre ?\n\n- La distraction est en général adaptée aux émotions de haute intensité.\n- La réévaluation cognitive (changement cognitif) est en général efficace pour les émotions de basse ou modeste intensité.\n\n#### Quelle est la meilleure forme de régulation émotionnelle ?\n\nPour Gross (2015), **cela dépend** de plusieurs variables : la personne, la situation, le but, etc.\n\nUne même stratégie se place donc quelque part entre adaptée et inadaptée. Elle peut être adaptée dans un contexte, et inadaptée dans un autre.²",
       "notions": [
         "INT-C07-N33",
         "INT-C07-N34"
       ],
       "sources": [
         "INT, Transdiagnostique, affectifs, dias 45-47",
-        "Notes de cours, module 8, p. 7",
+        "¹ Notes de cours, module 8, p. 7",
         "² Synthèse d'Amel, 2025-2026, p. 311"
       ],
       "refs": [
@@ -229,7 +230,7 @@
     },
     {
       "titre": "16. Vue d'ensemble : deux processus transdiagnostiques",
-      "texte": "**Processus cognitifs**\n\n- **Preuve qu'ils sont transdiagnostiques** : le « C-factor » d'Abramovitch et al. (2021).\n- **Discipline** : la psychopathologie cognitive.\n- **À citer** : trois types de dysfonctionnements (déficits, biais, croyances).\n\n**Processus émotionnels**\n\n- **Preuve qu'ils sont transdiagnostiques** : les altérations de la régulation émotionnelle dans un grand nombre de psychopathologies.\n- **Modèle** : les processus de la régulation des émotions de Gross (2015).\n- **À citer** : deux processus, quatre phases, cinq types de stratégies.\n\n#### Le raisonnement complet\n\n1. La tradition néo-kraepelinienne sépare les troubles, avec une cause et des mécanismes propres à chacun.\n2. Or, les troubles partagent des gènes, des processus et des symptômes.\n3. Il faut donc étudier et traiter les **processus communs**, à plusieurs niveaux entre le biologique et le clinique.\n\nCette synthèse regroupe des parties du chapitre.",
+      "texte": "#### Processus cognitifs\n\n- Preuve qu'ils sont transdiagnostiques : le « C-factor » d'Abramovitch et al. (2021).\n- Discipline : la psychopathologie cognitive.\n- À citer : trois types de dysfonctionnements (déficits, biais, croyances).\n\n#### Processus émotionnels\n\n- Preuve qu'ils sont transdiagnostiques : les altérations de la régulation émotionnelle dans un grand nombre de psychopathologies.\n- Modèle : les processus de la régulation des émotions de Gross (2015), résumé ci-dessous.\n\n#### Gross (2015) : le minimum à retenir\n\n| Élément | À retenir |\n|---|---|\n| **Génération** | Situation, attention, évaluation, réponse |\n| **Régulation** | Activer un objectif pour influencer la trajectoire de l'émotion |\n| **3 modalités** | Interne, externe, ou les deux en même temps |\n| **4 phases** | Identification, sélection, mise en œuvre, monitoring |\n| **5 stratégies** | Sélection de la situation, modification de la situation, orientation de l'attention, changement cognitif, modulation de la réponse |\n| **Haute intensité** | D'abord la distraction, ensuite la réévaluation cognitive |\n| **La meilleure ?** | Cela dépend de la personne, de la situation, du but, etc. |\n\n#### Le raisonnement complet\n\n1. La tradition néo-kraepelinienne sépare les troubles, avec une cause et des mécanismes propres à chacun.\n2. Or, les troubles partagent des gènes, des processus et des symptômes.\n3. Il faut donc étudier et traiter les processus communs, à plusieurs niveaux entre le biologique et le clinique.\n\nCette synthèse regroupe des parties du chapitre.",
       "notions": [
         "INT-C07-N01",
         "INT-C07-N08",
@@ -240,7 +241,7 @@
       ],
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 1-4, 22-23, 40",
-        "INT, Transdiagnostique, affectifs, dias 9-11, 25, 33"
+        "INT, Transdiagnostique, affectifs, dias 9-11, 14, 17, 20, 25, 33, 46-47"
       ]
     }
   ],
@@ -286,7 +287,7 @@
     {
       "id": "INT-C07-N02",
       "titre": "Tradition néo-kraepelinienne",
-      "definition": "Les troubles mentaux sont des maladies, comme les affections biomédicales.\n① Troubles discrets, séparés les uns des autres\n② Chaque trouble : étiologie spécifique → mécanismes (biologiques) spécifiques → symptômes spécifiques",
+      "definition": "Les troubles mentaux sont des maladies, comme la plupart des affections biomédicales.\nDeux principes :\n① Troubles discrets, séparés les uns des autres\n② Une étiologie (cause) spécifique à chaque trouble, qui mène à des mécanismes (biologiques) spécifiques, puis à des symptômes spécifiques\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Un trouble = une cause = des mécanismes = des symptômes.",
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 2",
@@ -301,7 +302,7 @@
     {
       "id": "INT-C07-N03",
       "titre": "Points communs entre les troubles",
-      "definition": "Ils ne sont pas du « bruit », mais des faits réels et intéressants.\nDes troubles différents peuvent résulter des mêmes processus sous-jacents, et partager les mêmes processus, symptômes ou gènes.",
+      "definition": "Ils ne sont pas du « bruit », mais des faits réels et intéressants.\nDes troubles différents peuvent résulter des mêmes processus sous-jacents, et partager les mêmes processus, symptômes ou gènes.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Ce qui se ressemble entre les troubles mérite d'être étudié.",
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 3-4",
@@ -414,7 +415,7 @@
     {
       "id": "INT-C07-N10",
       "titre": "Psychopathologie cognitive",
-      "definition": "Niveau d'analyse intermédiaire entre le neurobiologique et le clinique.\n① Étudie les dysfonctionnements de la cognition dans les psychopathologies\n② Pluralisme méthodologique\n③ Ces dysfonctionnements contribuent, avec d'autres facteurs, au développement et au maintien\n④ Les relie aux symptômes, à la vie quotidienne, au fonctionnement cérébral\n⑤ Contribue aux stratégies d'intervention",
+      "definition": "Niveau d'analyse intermédiaire entre le neurobiologique et le clinique.\n① Étudie les dysfonctionnements de la cognition dans les psychopathologies\n② Pluralisme méthodologique\n③ Ces dysfonctionnements contribuent, avec d'autres facteurs, au développement et au maintien\n④ Les relie aux symptômes, à la vie quotidienne, au fonctionnement cérébral\n⑤ Contribue aux stratégies d'intervention\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Étudier la composante cognitive des troubles, sans s'y limiter.",
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 20-21, 32-39",
@@ -433,7 +434,7 @@
     {
       "id": "INT-C07-N11",
       "titre": "Dysfonctionnements cognitifs, développement et maintien",
-      "definition": "Ils contribuent, avec d'autres facteurs, au développement et au maintien des états psychopathologiques.\nExemple : les biais cognitifs dans les deux modèles des idées délirantes de Freeman et al. (2002).",
+      "definition": "Ils contribuent, avec d'autres facteurs, au développement et au maintien des états psychopathologiques.\nExemple : les biais cognitifs dans les deux modèles des idées délirantes de Freeman et al. (2002).\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Un facteur parmi d'autres, au début du trouble et ensuite.",
       "auteurs": [
         "Freeman et al. (2002)"
@@ -453,7 +454,7 @@
     {
       "id": "INT-C07-N12",
       "titre": "Trois types de dysfonctionnements cognitifs",
-      "definition": "① Déficits cognitifs\n② Biais cognitifs\n③ Croyances (et évaluations) dysfonctionnelles\nIls sont parfois difficiles à distinguer, peuvent être présents en même temps, et vont d'un mode conscient à un mode automatique.",
+      "definition": "① Déficits cognitifs\n② Biais cognitifs\n③ Croyances (et évaluations) dysfonctionnelles\nIls sont parfois difficiles à distinguer, peuvent être présents en même temps, et vont d'un mode conscient / volontaire à un mode moins conscient / automatique.",
       "idee_cle": "Ne pas pouvoir, préférer, croire.",
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 40",
@@ -484,8 +485,8 @@
     {
       "id": "INT-C07-N14",
       "titre": "Biais cognitif",
-      "definition": "Traitement préférentiel de certains types d'information. Le contenu de l'information compte.\nTypes : attentionnels, mnésiques, de jugement, d'interprétation.",
-      "idee_cle": "Certaines informations passent mieux que d'autres.",
+      "definition": "Traitement préférentiel de certains types d'information : le biais est influencé par le contenu.\nTypes : attentionnels, mnésiques, de jugement, d'interprétation.",
+      "idee_cle": "Certaines informations sont mieux traitées que d'autres.",
       "exemple": "Rappeler beaucoup de mots négatifs et peu de mots positifs.",
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 43-44",
@@ -499,10 +500,11 @@
     {
       "id": "INT-C07-N15",
       "titre": "Croyances et évaluations dysfonctionnelles",
-      "definition": "Associations complexes en mémoire sémantique, qui filtrent le traitement des informations de l'environnement.\n① Dépression : croyances négatives sur soi, autrui, le monde\n② TOC : responsabilité\n③ Hallucinations : croyances métacognitives",
+      "definition": "Ensemble complexe d'associations entre concepts, stockées en mémoire à long terme (mémoire sémantique).\nCes associations modulent le fonctionnement cognitif, affectif et relationnel. Elles filtrent le traitement des informations de l'environnement.\n① Dépression : croyances négatives sur soi, autrui, le monde\n② TOC : responsabilité\n③ Hallucinations : croyances métacognitives",
       "idee_cle": "Une croyance installée oriente la façon de traiter l'information.",
       "sources": [
         "INT, Transdiagnostique, cognitifs, dias 45",
+        "INT, Anxiété et dépression, dia 41",
         "Notes de cours, module 7b, p. 4"
       ],
       "liens": [
@@ -588,7 +590,7 @@
     {
       "id": "INT-C07-N21",
       "titre": "Génération de l'émotion",
-      "definition": "Boucle qui commence par une situation psychologiquement pertinente, externe ou interne :\n① situation\n② attention\n③ évaluation (appraisal)\n④ réponse\nVersion plus complexe : aspect du monde, perception, évaluation positive ou négative, action.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Boucle qui commence par une situation psychologiquement pertinente, externe ou interne :\n① situation\n② attention\n③ évaluation (appraisal)\n④ réponse, qui ramène à la situation\nVersion plus complexe : aspect du monde, perception, évaluation positive ou négative, action.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Situation, attention, évaluation, réponse.",
       "auteurs": [
         "Gross (2015)"
@@ -609,7 +611,7 @@
     {
       "id": "INT-C07-N22",
       "titre": "Régulation émotionnelle",
-      "definition": "Sa caractéristique principale est l'activation d'un objectif pour influencer la trajectoire de l'émotion.\nElle va de totalement consciente / volontaire à pas du tout consciente / automatique.\nLes stratégies vont d'adaptées à inadaptées.",
+      "definition": "Sa caractéristique principale est l'activation d'un objectif pour influencer la trajectoire de l'émotion.\nElle va de totalement consciente / volontaire à pas du tout consciente / automatique.\nLes stratégies vont d'adaptées à inadaptées.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Un objectif s'active pour influencer l'émotion.",
       "auteurs": [
         "Gross (2015)"
@@ -632,7 +634,7 @@
     {
       "id": "INT-C07-N23",
       "titre": "Trois modalités de régulation émotionnelle",
-      "definition": "① Interne : réguler sa propre émotion\n② Externe : réguler l'émotion de quelqu'un d'autre\n③ Interne et externe en même temps",
+      "definition": "① Interne : réguler sa propre émotion\n② Externe : réguler l'émotion de quelqu'un d'autre\n③ Interne et externe en même temps\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'émotion de qui ? La sienne, celle d'un autre, ou les deux.",
       "auteurs": [
         "Gross (2015)"
@@ -652,7 +654,7 @@
     {
       "id": "INT-C07-N24",
       "titre": "Buts de la régulation émotionnelle",
-      "definition": "Vision traditionnelle, trop simpliste : diminuer les émotions négatives, augmenter les positives.\nOn peut aussi augmenter une émotion négative ou diminuer une émotion positive.\nOn peut enfin garder la valence et réguler l'intensité, la durée ou la fréquence.",
+      "definition": "Vision traditionnelle, trop simpliste : diminuer les émotions négatives, augmenter les positives.\nOn peut aussi augmenter une émotion négative ou diminuer une émotion positive.\nOn peut enfin garder la valence et réguler l'intensité, la durée ou la fréquence.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Réguler n'est pas seulement se sentir mieux.",
       "auteurs": [
         "Gross (2015)"
@@ -844,7 +846,7 @@
     {
       "id": "INT-C07-N33",
       "titre": "Combinaisons de stratégies",
-      "definition": "On peut utiliser une stratégie « pure », ou en combiner plusieurs.\nLa pleine conscience combine l'orientation de l'attention et le changement cognitif.",
+      "definition": "Les cinq types sont des stratégies « pures ». On peut aussi les combiner.\nLa pleine conscience combine l'orientation de l'attention et le changement cognitif.",
       "idee_cle": "Une pratique peut mobiliser plusieurs stratégies.",
       "auteurs": [
         "Gross (2015)"
@@ -864,7 +866,7 @@
     {
       "id": "INT-C07-N34",
       "titre": "Ordre et choix des stratégies",
-      "definition": "Émotion de haute intensité : d'abord la distraction, ensuite la réévaluation cognitive.\nLa distraction est adaptée à la haute intensité ; la réévaluation est efficace à basse ou modeste intensité.\nLa meilleure forme de régulation dépend de la personne, de la situation, du but…",
+      "definition": "Par exemple, pour une émotion de haute intensité : d'abord la distraction, ensuite la réévaluation cognitive.\nLa distraction est adaptée à la haute intensité ; la réévaluation est efficace à basse ou modeste intensité.\nLa meilleure forme de régulation dépend de la personne, de la situation, du but…",
       "idee_cle": "L'intensité décide de l'ordre, le contexte décide du choix.",
       "auteurs": [
         "Gross (2015)"
@@ -898,7 +900,7 @@
       ],
       "bonne": 4,
       "fin_fixe": 2,
-      "explication": "Aucune liste n'est complète. Le cours donne quatre phases : identification, sélection, mise en œuvre et monitoring.\nIdentification, sélection et mise en œuvre : il manque le monitoring. C'était le piège de janvier 2026, et le professeur a confirmé « Aucune », d'après un étudiant.\nSélection, mise en œuvre et monitoring : il manque l'identification.\nGénération et régulation : ce sont les deux processus du modèle, pas ses phases.",
+      "explication": "Aucune liste n'est complète. Le cours donne quatre phases : identification, sélection, mise en œuvre et monitoring (section 13).\nIdentification, sélection et mise en œuvre : il manque le monitoring, c'est-à-dire la surveillance de l'effet de la stratégie. C'était le piège de janvier 2026, et le professeur a confirmé « Aucune », d'après un étudiant.\nSélection, mise en œuvre et monitoring : il manque l'identification.\nGénération et régulation : ce sont les deux processus du modèle, pas ses phases (section 11).",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 5, propositions complétées ; INT, Transdiagnostique, affectifs, dias 11, 25",
       "origine": "examen",
@@ -919,7 +921,7 @@
         "Sélection de la situation"
       ],
       "bonne": 3,
-      "explication": "L'émotion est déjà bien développée, et la personne agit directement sur sa réponse émotionnelle : c'est la modulation de la réponse. Le cours cite la nourriture, l'alcool, les drogues et l'exercice physique.\nL'orientation de l'attention consisterait à penser à autre chose. En janvier 2026, beaucoup d'étudiants l'ont choisie à tort.",
+      "explication": "L'émotion est déjà bien développée, et la personne agit directement sur sa réponse émotionnelle : c'est la modulation de la réponse (section 14). Le cours cite la nourriture, l'alcool, les drogues et l'exercice physique.\nL'orientation de l'attention consisterait à penser à autre chose. En janvier 2026, beaucoup d'étudiants l'ont choisie à tort.",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 41, énoncé précisé ; INT, Transdiagnostique, affectifs, dia 43",
       "origine": "examen",
@@ -939,7 +941,7 @@
         "Modification de la situation"
       ],
       "bonne": 0,
-      "explication": "La personne modifie son évaluation de l'entretien : c'est un changement cognitif, ou réévaluation cognitive.\nLa situation n'a pas changé : ce n'est donc pas une modification de la situation. La personne pense toujours à l'entretien : ce n'est pas une orientation de l'attention.",
+      "explication": "La personne modifie son évaluation de l'entretien : c'est un changement cognitif, ou réévaluation cognitive (section 14).\nModulation de la réponse : non, car la personne n'agit pas directement sur une émotion déjà bien développée, par exemple en la cachant ou en buvant de l'alcool. Elle change ce que l'entretien signifie pour elle.\nModification de la situation : non, car l'entretien reste le même.\nOrientation de l'attention : non, car la personne pense toujours à l'entretien.",
       "difficulte": 1,
       "source": "BDQ août 2026, QCM 31, propositions complétées ; INT, Transdiagnostique, affectifs, dia 41",
       "origine": "examen",
@@ -952,7 +954,7 @@
       "notion": "INT-C07-N12",
       "type": "ouverte",
       "enonce": "Quels sont les trois types de dysfonctionnements cognitifs ? Définissez chacun et donnez un exemple.",
-      "reponse_modele": "① Les déficits cognitifs.\nLa personne est incapable de réaliser certaines fonctions cognitives de base. L'anomalie n'est pas influencée par le contenu de l'information traitée.\nExemple : des déficits des fonctions exécutives ou mnésiques. La personne rappelle peu de mots d'une liste de mots neutres.\n\n② Les biais cognitifs.\nLa personne traite préférentiellement certains types d'information : le contenu compte.\nExemple : un biais mnésique. La personne rappelle beaucoup de mots négatifs et peu de mots positifs. Il existe aussi des biais attentionnels, de jugement et d'interprétation.\n\n③ Les croyances et évaluations dysfonctionnelles.\nCe sont des associations complexes en mémoire sémantique, qui filtrent le traitement des informations de l'environnement.\nExemples : les croyances négatives sur soi, autrui et le monde dans la dépression ; la responsabilité dans le TOC ; les croyances métacognitives dans les hallucinations.\n\n④ Leurs relations.\nCes types sont souvent difficiles à distinguer. Deux ou trois peuvent être présents en même temps. Ils vont d'un mode conscient et volontaire à un mode moins conscient et automatique.",
+      "reponse_modele": "① Les déficits cognitifs.\nLa personne est incapable de réaliser certaines fonctions cognitives de base. L'anomalie n'est pas influencée par le contenu de l'information traitée.\nExemple : des déficits des fonctions exécutives ou mnésiques. La personne rappelle peu de mots d'une liste de mots neutres.\n\n② Les biais cognitifs.\nLa personne traite préférentiellement certains types d'information : le biais est influencé par le contenu.\nExemple : un biais mnésique. La personne rappelle beaucoup de mots négatifs et peu de mots positifs. Il existe aussi des biais attentionnels, de jugement et d'interprétation.\n\n③ Les croyances et évaluations dysfonctionnelles.\nC'est un ensemble complexe d'associations entre concepts, stockées en mémoire à long terme. Ces associations modulent le fonctionnement cognitif, affectif et relationnel. Elles agissent comme un filtre sur les informations de l'environnement.\nExemples : les croyances négatives sur soi, autrui et le monde dans la dépression ; la responsabilité dans le TOC ; les croyances métacognitives dans les hallucinations.\n\n④ Leurs relations.\nCes types sont souvent difficiles à distinguer. Deux ou trois peuvent être présents en même temps. Ils vont d'un mode conscient et volontaire à un mode moins conscient et automatique.",
       "criteres": [
         {
           "texte": "Déficits : incapacité, sans influence du contenu",
@@ -963,7 +965,7 @@
           "points": 3
         },
         {
-          "texte": "Croyances et évaluations dysfonctionnelles, avec leur rôle de filtre ou un exemple juste",
+          "texte": "Croyances et évaluations dysfonctionnelles : associations qui modulent ou filtrent, ou un exemple juste",
           "points": 2.5
         },
         {
@@ -972,9 +974,9 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "La définition des croyances (mémoire sémantique, filtre) vient des notes de cours : les dias n'en donnent que des exemples.\nPour « Connu », un seul exemple juste par type suffit.",
+      "explication": "Tout se trouve en section 7. La définition des croyances vient du cours sur l'anxiété et la dépression ; « filtre » et « mémoire sémantique » viennent des notes de cours.\nFonctions exécutives : celles qui servent à planifier, à contrôler et à s'adapter. Mnésique : qui concerne la mémoire. TOC : trouble obsessionnel compulsif. Croyance métacognitive : croyance sur ses propres pensées.\nPour « Connu », un seul exemple juste par type suffit.",
       "difficulte": 2,
-      "source": "BDQ janvier 2025, question 4 ; BDQ janvier 2024, question 2 ; INT, Transdiagnostique, cognitifs, dias 40-45",
+      "source": "BDQ janvier 2025, question 4 ; BDQ janvier 2024, question 2 ; INT, Transdiagnostique, cognitifs, dias 40-45 ; Anxiété et dépression, dia 41",
       "origine": "examen"
     },
     {
@@ -983,7 +985,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce que l'approche transdiagnostique, ou processuelle ? Donne sa définition et son but.",
       "reponse": "Une stratégie thérapeutique et de recherche centrée sur les mécanismes et processus psychologiques communs à plusieurs troubles.\nBut : identifier et traiter ces processus sous-jacents.",
-      "explication": "Elle ne se limite pas à un seul diagnostic spécifique.\nLe cours l'illustre avec deux sortes de processus : cognitifs et émotionnels.",
+      "explication": "Elle ne se limite pas à un seul diagnostic spécifique (section 1).\nLe cours l'illustre avec deux sortes de processus : cognitifs (sections 5 à 9) et émotionnels (sections 10 à 15).",
       "difficulte": 1,
       "source": "INT, Transdiagnostique, cognitifs, dia 1",
       "origine": "generee"
@@ -994,7 +996,7 @@
       "type": "flash",
       "enonce": "Gross (2015) : cite les quatre phases de la régulation émotionnelle, et ce qu'on fait dans chacune.",
       "reponse": "① Identification : décider de réguler ou non\n② Sélection : choisir une stratégie\n③ Mise en œuvre de la stratégie\n④ Monitoring : vérifier l'évolution de l'émotion",
-      "explication": "Les cinq types de stratégies interviennent dans la phase de sélection.\nLe monitoring est la phase qu'on oublie le plus facilement.",
+      "explication": "Les cinq types de stratégies interviennent dans la phase de sélection (sections 13 et 14).\nMonitoring : surveillance de l'effet de la stratégie. C'est la phase qu'on oublie le plus facilement.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dias 25-30",
       "origine": "generee",
@@ -1008,7 +1010,7 @@
       "type": "flash",
       "enonce": "Gross (2015) : cite les cinq grands types de stratégies de régulation émotionnelle, dans l'ordre.",
       "reponse": "① Sélection de la situation\n② Modification de la situation\n③ Orientation de l'attention\n④ Changement cognitif\n⑤ Modulation de la réponse",
-      "explication": "Pour les retenir, suis la génération de l'émotion : la situation (① et ②), l'attention (③), l'évaluation (④), la réponse (⑤). Ce lien relie deux parties du cours.",
+      "explication": "Pour les retenir, suis les étapes de la génération de l'émotion (section 11) : la situation (① et ②), l'attention (③), l'évaluation (④), la réponse (⑤). Ce lien avec les stratégies (section 14) est ajouté par Claude.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dia 33",
       "origine": "generee",
@@ -1021,8 +1023,8 @@
       "notion": "INT-C07-N12",
       "type": "flash",
       "enonce": "Trois types de dysfonctionnements cognitifs : quel rôle joue le contenu de l'information dans chacun ?",
-      "reponse": "① Déficit : aucun, la difficulté est la même pour tout contenu\n② Biais : certaines informations sont traitées préférentiellement\n③ Croyance dysfonctionnelle : elle filtre l'information",
-      "explication": "Déficit : incapacité à réaliser une fonction de base. Biais : attentionnel, mnésique, de jugement, d'interprétation. Croyance : une association complexe en mémoire sémantique.\nLes trois peuvent être présents en même temps, et sont souvent difficiles à distinguer.",
+      "reponse": "① Déficit : aucun, la difficulté est la même pour tout contenu\n② Biais : certaines informations sont traitées préférentiellement\n③ Croyance dysfonctionnelle : elle agit comme un filtre",
+      "explication": "Déficit : incapacité à réaliser une fonction cognitive de base. Biais : attentionnel, mnésique (de mémoire), de jugement ou d'interprétation. Croyance : un ensemble d'associations entre concepts, en mémoire à long terme (section 7).\nLes trois peuvent être présents en même temps, et sont souvent difficiles à distinguer.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dias 40-45",
       "origine": "generee"
@@ -1032,10 +1034,10 @@
       "notion": "INT-C07-N01",
       "type": "ouverte",
       "enonce": "Expliquez en quoi l'approche transdiagnostique s'oppose à la tradition néo-kraepelinienne. Appuyez-vous sur au moins deux arguments du cours.",
-      "reponse_modele": "① La tradition néo-kraepelinienne.\nLes troubles mentaux y sont des maladies, comme les affections biomédicales. Ils sont discrets, séparés les uns des autres. Chaque trouble a une étiologie spécifique, qui mène à des mécanismes (biologiques) spécifiques, puis à des symptômes spécifiques.\n\n② L'approche transdiagnostique.\nElle se concentre sur les mécanismes et processus psychologiques communs à plusieurs troubles, pour les identifier et les traiter. Les points communs ne sont pas du « bruit » : ils sont réels et intéressants.\n\n③ Premier argument : les gènes.\nHindley et al. (2022) trouvent un chevauchement génétique étendu entre la schizophrénie, le trouble bipolaire, la dépression et le TDAH.\n\n④ Deuxième argument : la cognition.\nAbramovitch et al. (2021) montrent que le dysfonctionnement cognitif est associé à la psychopathologie en général, et pas à un trouble spécifique : c'est le « C-factor ».\n\n⑤ Troisième argument : les émotions.\nLes altérations de la régulation émotionnelle s'observent dans un grand nombre de psychopathologies.\n\n⑥ Limite de la chaîne « un trouble, un mécanisme ».\nUn même mécanisme peut engendrer des symptômes différents, et des symptômes semblables peuvent venir de mécanismes différents.",
+      "reponse_modele": "① La tradition néo-kraepelinienne.\nLes troubles mentaux y sont des maladies, comme les affections biomédicales. Ils sont discrets, séparés les uns des autres. Chaque trouble a une étiologie spécifique, qui mène à des mécanismes (biologiques) spécifiques, puis à des symptômes spécifiques.\n\n② L'approche transdiagnostique.\nElle se concentre sur les mécanismes et processus psychologiques communs à plusieurs troubles, pour les identifier et les traiter. Les points communs ne sont pas du « bruit » : ils sont réels et intéressants.\n\n③ Premier argument : les gènes.\nHindley et al. (2022) trouvent un chevauchement génétique étendu entre la schizophrénie, le trouble bipolaire, la dépression et le TDAH.\n\n④ Deuxième argument : la cognition.\nAbramovitch et al. (2021) montrent que le dysfonctionnement cognitif est associé à la psychopathologie en général, et pas à un trouble spécifique : c'est le « C-factor ».\n\n⑤ Troisième argument : les émotions.\nLes altérations de la régulation émotionnelle s'observent dans un grand nombre de psychopathologies.\n\n⑥ Limite de l'idée « un trouble, un mécanisme ».\nUn même mécanisme peut engendrer des symptômes différents, et des symptômes semblables peuvent venir de mécanismes différents.",
       "criteres": [
         {
-          "texte": "Tradition néo-kraepelinienne : troubles discrets, chaîne étiologie, mécanismes, symptômes spécifiques",
+          "texte": "Tradition néo-kraepelinienne : troubles discrets ; étiologie, mécanismes et symptômes spécifiques",
           "points": 3
         },
         {
@@ -1056,7 +1058,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Les arguments sont dispersés dans le cours ; les réunir ici est un lien fait entre plusieurs parties.\nPour « Connu », deux arguments bien expliqués suffisent.",
+      "explication": "Les arguments viennent de plusieurs sections : principes (section 2), gènes (section 3), limites (section 4), « C-factor » (section 5), régulation émotionnelle (section 10). Les réunir ici est un lien ajouté par Claude.\nÉtiologie : cause d'un trouble. « C-factor » : dysfonctionnement cognitif commun aux troubles. TDAH : trouble du déficit de l'attention avec ou sans hyperactivité.\nPour « Connu », deux arguments bien expliqués suffisent.",
       "difficulte": 3,
       "source": "INT, Transdiagnostique, cognitifs, dias 1-12, 23 ; affectifs, dia 9",
       "origine": "generee",
@@ -1094,7 +1096,7 @@
         }
       ],
       "longueur": "15 à 20 lignes",
-      "explication": "La génération et la régulation sont souvent difficiles à distinguer : c'est une nuance à ajouter si tu as la place.",
+      "explication": "Génération : section 11. Régulation : section 12. Phases : section 13. Stratégies : sections 14 et 15. Le tableau de la section 16 résume tout.\nSuppression expressive : inhiber une émotion. Réévaluation cognitive : autre nom du changement cognitif.\nLa génération et la régulation sont souvent difficiles à distinguer : c'est une nuance à ajouter si tu as la place.",
       "difficulte": 3,
       "source": "INT, Transdiagnostique, affectifs, dias 10-47",
       "origine": "generee",
@@ -1106,9 +1108,9 @@
       "id": "INT-C07-Q011",
       "notion": "INT-C07-N02",
       "type": "flash",
-      "enonce": "Quelles sont les deux hypothèses de la tradition néo-kraepelinienne sur les troubles mentaux ?",
-      "reponse": "① Les troubles sont discrets, séparés les uns des autres.\n② Chaque trouble : étiologie spécifique → mécanismes (biologiques) spécifiques → symptômes spécifiques.",
-      "explication": "Les troubles mentaux y sont des maladies, comme la plupart des affections biomédicales.\nCes hypothèses ne sont pas nécessaires pour l'approche transdiagnostique.",
+      "enonce": "Quels sont les deux principes de la tradition néo-kraepelinienne sur les troubles mentaux ?",
+      "reponse": "① Les troubles sont discrets : ce sont des entités distinctes.\n② Chaque trouble a sa propre cause, qui mène à des mécanismes, puis à des symptômes, spécifiques eux aussi.",
+      "explication": "Discrets : séparés les uns des autres. La cause d'un trouble s'appelle son étiologie. Le cours parle ici de mécanismes biologiques (section 2).\nLes troubles y sont vus comme des maladies, à l'image des affections biomédicales.\nCes principes ne sont pas nécessaires pour l'approche transdiagnostique.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dia 2",
       "origine": "generee"
@@ -1125,7 +1127,7 @@
         "Le dysfonctionnement cognitif est toujours la cause du trouble"
       ],
       "bonne": 2,
-      "explication": "Le dysfonctionnement cognitif est associé à la psychopathologie en général, et pas à un trouble spécifique.\nIl existe dans la schizophrénie à un degré plus prononcé, mais il ne lui est pas propre. Le chevauchement génétique vient de Hindley et al. (2022).",
+      "explication": "Le dysfonctionnement cognitif est associé à la psychopathologie en général, et pas à un trouble spécifique (section 5). « C-factor » : le C renvoie à « cognitif ».\nIl existe dans la schizophrénie à un degré plus prononcé, mais il ne lui est pas propre. Le chevauchement génétique vient de Hindley et al. (2022), en section 3.\nIl peut être une conséquence du trouble : il n'en est pas toujours la cause (section 8).",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dia 23",
       "origine": "generee",
@@ -1138,9 +1140,9 @@
       "id": "INT-C07-Q013",
       "notion": "INT-C07-N08",
       "type": "flash",
-      "enonce": "Abramovitch et al. (2021) : quel lien y a-t-il entre la sévérité d'une psychopathologie et le dysfonctionnement cognitif ? Cite les trois troubles en tête.",
-      "reponse": "Corrélation positive : plus la psychopathologie est sévère, plus le dysfonctionnement est prononcé.\n① Schizophrénie\n② Trouble bipolaire\n③ Trouble de la personnalité borderline",
-      "explication": "Le déficit existe dans tous les troubles étudiés, mais à des degrés différents.",
+      "enonce": "Abramovitch et al. (2021) : quel lien y a-t-il entre la sévérité d'une psychopathologie et le dysfonctionnement cognitif ?",
+      "reponse": "Corrélation positive : plus la psychopathologie est sévère, plus le dysfonctionnement cognitif est prononcé.",
+      "explication": "Corrélation positive : les deux augmentent ensemble.\nEn tête : la schizophrénie, puis le trouble bipolaire, puis le trouble de la personnalité borderline.\nLe déficit existe dans tous les troubles étudiés, mais à des degrés différents (section 5).",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dias 29-30",
       "origine": "generee",
@@ -1152,9 +1154,9 @@
       "id": "INT-C07-Q014",
       "notion": "INT-C07-N05",
       "type": "flash",
-      "enonce": "Limites de la démarche traditionnelle : quels sont les deux cas où mécanismes et symptômes ne se correspondent pas un à un ?",
-      "reponse": "① Un même mécanisme peut engendrer des signes et des symptômes différents.\n② Des signes et des symptômes semblables en apparence peuvent s'expliquer par des mécanismes différents.",
-      "explication": "Les facteurs biologiques, psychologiques, sociaux et culturels interagissent, dans des proportions qui varient d'un patient à un autre.",
+      "enonce": "Pourquoi un symptôme ne suffit-il pas pour connaître le mécanisme qui le cause ? Donne les deux cas cités par le cours.",
+      "reponse": "① Un même mécanisme peut donner des symptômes différents.\n② Des symptômes semblables en apparence peuvent venir de mécanismes différents.",
+      "explication": "① Exemple : la mémoire de travail peut donner un symptôme x dans le diagnostic A, et un symptôme y dans le diagnostic B.\n② Exemple : deux symptômes se ressemblent, mais l'un vient de la mémoire de travail, l'autre de la mémoire épisodique (les souvenirs d'événements vécus).\nC'est une limite de la démarche traditionnelle en psychopathologie (section 4).",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dias 10-12",
       "origine": "generee"
@@ -1165,7 +1167,7 @@
       "type": "flash",
       "enonce": "Quels trois défauts le cours reproche-t-il à la psychiatrie biologique, ou traditionnelle, quand elle explique des symptômes complexes par des anomalies neurobiologiques ?",
       "reponse": "① Elle ne permet pas d'intégrer les perspectives biologique et clinique.\n② Elle projette le niveau neurobiologique sur le niveau clinique.\n③ Elle nie que ces deux niveaux sont très distants.",
-      "explication": "Exemple : l'hypothèse dopaminergique de la schizophrénie.\nLa solution du cours : une approche intégrative, qui met des niveaux entre les deux.",
+      "explication": "Exemple : l'hypothèse dopaminergique, qui explique la schizophrénie par la dopamine, un neurotransmetteur (section 4).\nNiveau clinique : les symptômes. Niveau neurobiologique : les neurotransmetteurs.\nLa solution du cours : une approche intégrative, qui met des niveaux entre les deux.",
       "difficulte": 3,
       "source": "INT, Transdiagnostique, cognitifs, dia 13",
       "origine": "generee"
@@ -1176,7 +1178,7 @@
       "type": "flash",
       "enonce": "Comment le cours définit-il l'approche intégrative ? Donne les deux idées.",
       "reponse": "① Intégrer un maximum de niveaux et de perspectives (cognitif, social, émotionnel, biologique…).\n② Aucun n'a préséance sur l'autre.",
-      "explication": "Cela vaut pour la compréhension et pour le traitement des problèmes psychopathologiques.\nAutres niveaux cités : comportementaux, relationnels, culturels, systémiques, contextuels.",
+      "explication": "Avoir préséance : passer avant les autres.\nCela vaut pour la compréhension et pour le traitement des problèmes psychopathologiques (section 4).\nAutres niveaux cités : comportementaux, relationnels, culturels, systémiques, contextuels.",
       "difficulte": 1,
       "source": "INT, Transdiagnostique, cognitifs, dia 16",
       "origine": "generee"
@@ -1193,7 +1195,7 @@
         "Entre le niveau clinique et le niveau relationnel"
       ],
       "bonne": 1,
-      "explication": "Elle se place entre les neurotransmetteurs (niveau neurobiologique) et les symptômes (niveau clinique), deux niveaux très distants.\nLes niveaux social, émotionnel ou culturel font aussi partie d'une approche intégrative, mais ce ne sont pas les deux extrêmes du schéma.",
+      "explication": "Elle se place entre le niveau neurobiologique (les neurotransmetteurs) et le niveau clinique (les symptômes), deux niveaux très distants (sections 4 et 6).\nLe texte du cours dit « neurobiologique », son schéma dit « biologique » : c'est le même niveau.\nLes niveaux social, émotionnel ou culturel font aussi partie d'une approche intégrative, mais ce ne sont pas les deux extrêmes du schéma.",
       "difficulte": 1,
       "source": "INT, Transdiagnostique, cognitifs, dias 20-21",
       "origine": "generee"
@@ -1204,7 +1206,7 @@
       "type": "flash",
       "enonce": "Quelles sont les cinq caractéristiques de la psychopathologie cognitive ?",
       "reponse": "① Étudier les dysfonctionnements de la cognition dans les psychopathologies\n② Pluralisme méthodologique\n③ Rôle dans le développement et le maintien, avec d'autres facteurs\n④ Les relier aux symptômes, à la vie quotidienne, au cerveau\n⑤ Contribuer aux interventions",
-      "explication": "Pour « Connu », quatre caractéristiques sur cinq suffisent.\n« Avec d'autres facteurs » est important : le cognitif n'est jamais la seule explication.",
+      "explication": "Pluralisme méthodologique : utiliser les concepts et les méthodes de plusieurs disciplines, ici les neurosciences cognitives (section 6).\n« Avec d'autres facteurs » est important : le cognitif n'est jamais la seule explication.\nPour « Connu », quatre caractéristiques sur cinq suffisent.",
       "difficulte": 3,
       "source": "INT, Transdiagnostique, cognitifs, dia 33",
       "origine": "generee"
@@ -1213,15 +1215,14 @@
       "id": "INT-C07-Q019",
       "notion": "INT-C07-N14",
       "type": "qcm",
-      "enonce": "Paul lit 8 mots positifs et 8 mots négatifs. Il rappelle presque tous les mots négatifs, et très peu de mots positifs. Quel type de dysfonctionnement cognitif cela illustre-t-il ?",
+      "enonce": "Paul lit 8 mots positifs et 8 mots négatifs. Il rappelle presque tous les mots négatifs, et très peu de mots positifs. Lequel des trois types de dysfonctionnements cognitifs du cours cela illustre-t-il ?",
       "choix": [
-        "Un déficit mnésique",
-        "Un biais mnésique",
-        "Une croyance métacognitive",
-        "Un ralentissement du traitement de l'information"
+        "Un déficit cognitif",
+        "Un biais cognitif",
+        "Une croyance dysfonctionnelle"
       ],
       "bonne": 1,
-      "explication": "Paul traite préférentiellement un type d'information, les mots négatifs : c'est un biais, ici mnésique.\nUn déficit ne dépend pas du contenu : Paul aurait alors du mal avec tous les mots.",
+      "explication": "C'est l'illustration du cours pour les biais (section 7). Paul traite préférentiellement un type d'information, les mots négatifs. Comme il s'agit de mémoire, on parle de biais mnésique.\nDéficit : non, car il ne dépend pas du contenu. Paul aurait alors du mal avec tous les mots.\nCroyance : non. Une croyance négative pourrait accompagner ce biais, mais l'exemple montre seulement une différence de rappel selon le contenu.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dias 41-44",
       "origine": "generee"
@@ -1238,6 +1239,7 @@
         "Trouble obsessionnel compulsif : croyances métacognitives"
       ],
       "bonne": 0,
+      "retiree": true,
       "explication": "TOC : responsabilité. Dépression : croyances négatives sur soi, autrui et le monde. Hallucinations : croyances métacognitives.\nLes autres propositions mélangent ces trois associations.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dia 45",
@@ -1255,7 +1257,7 @@
         "Un trouble du « reality monitoring »"
       ],
       "bonne": 2,
-      "explication": "Un ralentissement touche tout le traitement de l'information : c'est une composante générale, comme la réduction des ressources de la mémoire de travail.\nLe binding, le reality monitoring et l'identification des émotions faciales sont des processus spécifiques. Les deux approches sont complémentaires.",
+      "explication": "Un ralentissement touche tout le traitement de l'information : c'est une composante générale, comme la réduction des ressources de la mémoire de travail (section 8).\nLes trois autres sont des processus spécifiques. Binding : liaison des éléments d'un souvenir. Reality monitoring : distinguer le vécu de l'imaginé.\nLes deux approches sont complémentaires.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dia 47",
       "origine": "generee"
@@ -1272,7 +1274,7 @@
         "Ces troubles sont propres à la dépression"
       ],
       "bonne": 2,
-      "explication": "La perturbation cognitive peut être la conséquence du trouble, et non sa cause. Il faut déterminer si elle est primaire ou secondaire.\nUne association ne dit rien, à elle seule, de la cause.",
+      "explication": "La perturbation cognitive peut être la conséquence du trouble, et non sa cause (section 8). Primaire : elle participe à la cause. Secondaire : elle est une conséquence.\nUne association ne dit rien, à elle seule, de la cause.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dia 48",
       "origine": "generee"
@@ -1289,7 +1291,7 @@
         "Ils décrivent les phases de la régulation émotionnelle"
       ],
       "bonne": 1,
-      "explication": "Ils trouvent un chevauchement génétique étendu entre la schizophrénie, le trouble bipolaire, la dépression et le TDAH. Les points communs entre les troubles sont donc réels, et pas du « bruit ».\nLe déficit cognitif commun vient d'Abramovitch et al. (2021). Les phases de la régulation viennent de Gross (2015).",
+      "explication": "Ils trouvent un chevauchement génétique étendu entre la schizophrénie, le trouble bipolaire, la dépression et le TDAH, trouble du déficit de l'attention avec ou sans hyperactivité (section 3). Les points communs entre les troubles sont donc réels, et pas du « bruit » (section 2).\nLe déficit cognitif commun vient d'Abramovitch et al. (2021), en section 5. Les phases de la régulation viennent de Gross (2015), en section 13.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dias 3-8",
       "origine": "generee",
@@ -1310,7 +1312,7 @@
         "Les biais en font partie, à côté des déficits et des croyances"
       ],
       "bonne": 2,
-      "explication": "Ils vont d'un mode conscient et volontaire à un mode moins conscient et automatique : ils ne sont donc pas toujours volontaires.\nLes trois autres propositions sont celles du cours.",
+      "explication": "Ils vont d'un mode conscient et volontaire à un mode moins conscient et automatique : ils ne sont donc pas toujours volontaires.\nLes trois autres propositions sont celles du cours (section 7).",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, cognitifs, dia 40",
       "origine": "generee"
@@ -1327,7 +1329,7 @@
         "Ses altérations disparaissent quand le diagnostic change"
       ],
       "bonne": 2,
-      "explication": "Une altération commune à un grand nombre de troubles (anxieux, de l'humeur, alimentaires, de la personnalité…) est, par définition, transdiagnostique.\nUne altération propre à un seul trouble montrerait l'inverse.",
+      "explication": "Une altération commune à un grand nombre de troubles (anxieux, de l'humeur, alimentaires, de la personnalité…) est, par définition, transdiagnostique (sections 1 et 10).\nUne altération propre à un seul trouble montrerait l'inverse.",
       "difficulte": 1,
       "source": "INT, Transdiagnostique, affectifs, dias 8-9",
       "origine": "generee"
@@ -1338,7 +1340,7 @@
       "type": "flash",
       "enonce": "Quelle est la caractéristique principale de la régulation émotionnelle, selon Gross (2015) ?",
       "reponse": "L'activation d'un objectif pour influencer la trajectoire de l'émotion.",
-      "explication": "La régulation peut être totalement consciente et volontaire, ou pas du tout consciente et automatique. Un objectif activé n'est donc pas forcément conscient.",
+      "explication": "La régulation peut être totalement consciente et volontaire, ou pas du tout consciente et automatique. Un objectif activé n'est donc pas forcément conscient (section 12).\nTrajectoire : la façon dont l'émotion évolue.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dias 17-18",
       "origine": "generee",
@@ -1358,7 +1360,7 @@
         "Situation, réponse, attention, évaluation"
       ],
       "bonne": 1,
-      "explication": "La boucle part d'une situation psychologiquement pertinente, externe ou interne. L'attention s'y porte, on l'évalue, puis vient la réponse, qui modifie à son tour la situation.\nVersion plus complexe : aspect du monde, perception, évaluation positive ou négative, action.",
+      "explication": "La boucle part d'une situation psychologiquement pertinente, externe ou interne. L'attention s'y porte, on l'évalue, puis vient la réponse, qui ramène à la situation (section 11).\nVersion plus complexe : aspect du monde, perception, évaluation positive ou négative, action.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dia 14",
       "origine": "generee",
@@ -1377,7 +1379,7 @@
         "Interne et externe en même temps"
       ],
       "bonne": 2,
-      "explication": "Il régule l'émotion du bébé (externe) et la sienne (interne), en même temps.\nLa régulation seulement externe viserait l'émotion du bébé, sans but pour la sienne.",
+      "explication": "Il régule l'émotion du bébé (externe) et la sienne (interne), en même temps (section 12).\nLa régulation seulement externe viserait l'émotion du bébé, sans but pour la sienne.",
       "difficulte": 1,
       "source": "INT, Transdiagnostique, affectifs, dia 20",
       "origine": "generee",
@@ -1397,7 +1399,7 @@
         "Effacer un sourire de son visage à un enterrement"
       ],
       "bonne": 3,
-      "explication": "Effacer son sourire à un enterrement, c'est diminuer une émotion positive. La vision traditionnelle ne le prévoit pas, pas plus que d'augmenter une émotion négative.\nSe calmer quand on est en colère et partager une bonne nouvelle correspondent à la vision traditionnelle.",
+      "explication": "Effacer son sourire à un enterrement, c'est diminuer une émotion positive. La vision traditionnelle ne le prévoit pas, pas plus que d'augmenter une émotion négative (tableau de la section 12).\nLes trois autres exemples correspondent à la vision traditionnelle : se calmer diminue une émotion négative ; partager une bonne nouvelle ou raconter une blague augmente une émotion positive.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dias 21-22",
       "origine": "generee",
@@ -1411,7 +1413,7 @@
       "type": "flash",
       "enonce": "Phase de monitoring : dans quels cas remet-on la stratégie en question, et quelles sont les trois possibilités ?",
       "reponse": "Quand l'émotion ne change pas, ou change dans la mauvaise direction :\n① ajuster la stratégie\n② la remplacer\n③ l'arrêter",
-      "explication": "Avant tout changement, il faut laisser la stratégie « tourner » assez de temps.",
+      "explication": "Avant tout changement, il faut laisser la stratégie « tourner » assez de temps (section 13).\nMonitoring : surveillance de l'effet de la stratégie sur l'émotion.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dia 30",
       "origine": "generee",
@@ -1423,7 +1425,7 @@
       "id": "INT-C07-Q031",
       "notion": "INT-C07-N34",
       "type": "qcm",
-      "enonce": "Face à une émotion de haute intensité, dans quel ordre utiliser les stratégies, selon le cours ?",
+      "enonce": "Face à une émotion de haute intensité, dans quel ordre utiliser les stratégies, selon l'exemple du cours ?",
       "choix": [
         "D'abord la distraction, ensuite la réévaluation cognitive",
         "D'abord la réévaluation cognitive, ensuite la distraction",
@@ -1431,7 +1433,7 @@
         "D'abord la réévaluation cognitive, ensuite la suppression expressive"
       ],
       "bonne": 0,
-      "explication": "La distraction est en général adaptée aux émotions de haute intensité. La réévaluation cognitive est en général efficace à basse ou modeste intensité : elle vient donc ensuite.",
+      "explication": "La distraction est en général adaptée aux émotions de haute intensité. La réévaluation cognitive est en général efficace à basse ou modeste intensité : elle vient donc ensuite (section 15).\nDistraction : une forme d'orientation de l'attention. Réévaluation cognitive : changement cognitif. Suppression expressive : inhiber une émotion (section 14).",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dia 46",
       "origine": "generee",
@@ -1452,7 +1454,7 @@
         "Modulation de la réponse"
       ],
       "bonne": 2,
-      "explication": "Elle rend moins probable une situation qui devrait provoquer une émotion indésirable : c'est la sélection de la situation.\nLa modification consisterait à aller au repas et à changer quelque chose sur place, par exemple sa place à table.",
+      "explication": "Elle rend moins probable une situation qui devrait provoquer une émotion indésirable : c'est la sélection de la situation (section 14).\nLa modification consisterait à aller au repas et à changer quelque chose sur place, par exemple sa place à table.",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dias 35, 37",
       "origine": "generee",
@@ -1472,7 +1474,7 @@
         "Orientation de l'attention et modulation de la réponse"
       ],
       "bonne": 1,
-      "explication": "La pleine conscience a plusieurs composantes : l'orientation de l'attention et le changement cognitif. C'est l'exemple d'une combinaison, par opposition à une stratégie « pure ».",
+      "explication": "La pleine conscience a plusieurs composantes : l'orientation de l'attention et le changement cognitif (section 15).\nC'est l'exemple d'une combinaison. Les cinq types de stratégies, pris un par un, sont des stratégies « pures » (section 14).",
       "difficulte": 2,
       "source": "INT, Transdiagnostique, affectifs, dia 45",
       "origine": "generee",
@@ -1486,13 +1488,24 @@
       "type": "flash",
       "enonce": "Selon Gross (2015), quelle est la meilleure forme de régulation émotionnelle ?",
       "reponse": "Cela dépend de plusieurs variables : la personne, la situation, le but…",
-      "explication": "Une même stratégie peut être adaptée dans un contexte et inadaptée dans un autre : c'est un continuum.",
+      "explication": "Une même stratégie peut être adaptée dans un contexte et inadaptée dans un autre : c'est un continuum (section 15).",
       "difficulte": 1,
       "source": "INT, Transdiagnostique, affectifs, dia 47",
       "origine": "generee",
       "refs": [
         "INT-C07-R04"
       ]
+    },
+    {
+      "id": "INT-C07-Q035",
+      "notion": "INT-C07-N15",
+      "type": "flash",
+      "enonce": "Comment le cours définit-il les croyances dysfonctionnelles ?",
+      "reponse": "Un ensemble complexe d'associations entre concepts, stockées en mémoire à long terme.\nCes associations modulent le fonctionnement cognitif, affectif et relationnel.",
+      "explication": "Le cours les appelle aussi schémas dysfonctionnels.\nExemples : croyances négatives sur soi, autrui et le monde dans la dépression ; responsabilité dans le TOC (trouble obsessionnel compulsif) ; croyances métacognitives, c'est-à-dire sur ses propres pensées, dans les hallucinations (section 7).\nLes notes de cours ajoutent que ces associations sont en mémoire sémantique, et qu'elles filtrent les informations de l'environnement.",
+      "difficulte": 2,
+      "source": "INT, Anxiété et dépression, dia 41 ; INT, Transdiagnostique, cognitifs, dia 45",
+      "origine": "generee"
     }
   ]
 }
