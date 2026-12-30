@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img" aria-label="Tâche de détection de cible (dot-probe)">
+<title>Tâche de détection de cible (dot-probe)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="640" height="330" fill="#FFFFFF"/>
+<rect x="10" y="46" width="290" height="180" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="340" y="46" width="290" height="180" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="155" y="30" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Deux images, quelques ms</text>
+<text x="485" y="30" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Une cible apparaît</text>
+<rect x="30" y="86" width="115" height="100" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="87.5" y="142.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Alcool</text>
+<rect x="165" y="86" width="115" height="100" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="222.5" y="142.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soda</text>
+<path d="M397,164 L397,112" stroke="#C0392B" stroke-width="5"/>
+<path d="M386,116 l11,-20 l11,20 z" fill="#C0392B"/>
+<path d="M485,60 L485,212" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="320" y="262" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Où est la cible : à gauche ou à droite ?</text>
+<text x="320" y="283" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Plus vite derrière l&#x27;image d&#x27;alcool</text>
+<text x="320" y="304" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">= biais attentionnel pour l&#x27;alcool</text>
+</svg>
