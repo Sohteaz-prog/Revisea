@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" role="img" aria-label="Carte conceptuelle pour l&#x27;évaluation du fonctionnement familial, simplifiée">
+<title>Carte conceptuelle pour l&#x27;évaluation du fonctionnement familial, simplifiée</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="520" fill="#FFFFFF"/>
+<rect x="6" y="6" width="588" height="508" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="34" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contexte socioculturel</text>
+<rect x="180" y="52" width="240" height="70" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="76" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Caractéristiques des</text>
+<text x="300" y="100" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">parents et des enfants</text>
+<rect x="20" y="140" width="130" height="252" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="85" y="240" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs</text>
+<text x="85" y="264" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">environ-</text>
+<text x="85" y="288" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">nementaux</text>
+<rect x="450" y="52" width="130" height="340" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="515" y="215" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Tâches</text>
+<text x="515" y="239" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">familiales</text>
+<rect x="180" y="160" width="240" height="232" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="192" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Épistémologie familiale</text>
+<text x="300" y="226" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Communication</text>
+<text x="300" y="252" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Portrait familial</text>
+<text x="300" y="278" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dynamique du couple</text>
+<text x="300" y="304" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cohésion familiale</text>
+<text x="300" y="330" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Compétences exécutives</text>
+<text x="300" y="356" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Structure familiale</text>
+<rect x="20" y="432" width="560" height="66" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="472" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Histoire développementale de la famille</text>
+<path d="M300,126 L300,156" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M154,270 L176,270" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M424,280 L446,280" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M424,87 L446,87" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M300,396 L300,428" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+</svg>

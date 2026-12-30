@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 632" width="632" height="632" role="img" aria-label="Modèle écologique de Bronfenbrenner : cinq systèmes emboîtés autour de l&#x27;individu">
+<title>Modèle écologique de Bronfenbrenner : cinq systèmes emboîtés autour de l&#x27;individu</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="632" height="632" fill="#FFFFFF"/>
+<circle cx="316" cy="316" r="308" fill="#EEF5E8" stroke="#5B9A2B" stroke-width="1.6"/>
+<circle cx="316" cy="316" r="262" fill="#DCEBD0" stroke="#5B9A2B" stroke-width="1.6"/>
+<circle cx="316" cy="316" r="214" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="1.6"/>
+<circle cx="316" cy="316" r="166" fill="#F6E7B8" stroke="#5B9A2B" stroke-width="1.6"/>
+<circle cx="316" cy="316" r="134" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="1.6"/>
+<circle cx="316" cy="316" r="48" fill="#9CC67A" stroke="#5B9A2B" stroke-width="1.6"/>
+<text x="316" y="32" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Chronosystème</text>
+<text x="316" y="79" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Macrosystème</text>
+<text x="316" y="127" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Exosystème</text>
+<text x="316" y="172" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mésosystème</text>
+<text x="316" y="206" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Microsystème</text>
+<text x="316" y="322" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Individu</text>
+<text x="238" y="266" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Travail</text>
+<text x="394" y="266" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">École</text>
+<text x="234" y="372" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Amis</text>
+<text x="398" y="372" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille</text>
+<text x="316" y="412" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Voisins</text>
+<path id="a" d="M141.2,379.6 A186,186 0 0 1 316.0,130.0" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#a" startOffset="50%">Autorités locales</textPath></text>
+<path id="b" d="M316.0,130.0 A186,186 0 0 1 490.8,379.6" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#b" startOffset="50%">Amis des parents</textPath></text>
+<path id="c" d="M298.7,513.2 A198,198 0 0 0 507.3,264.8" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#c" startOffset="50%">Famille élargie</textPath></text>
+<path id="d" d="M124.7,264.8 A198,198 0 0 0 333.3,513.2" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#d" startOffset="50%">Médias</textPath></text>
+<path id="e" d="M93.2,384.1 A233,233 0 0 1 328.2,83.3" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#e" startOffset="50%">Normes sociales</textPath></text>
+<path id="g" d="M303.8,83.3 A233,233 0 0 1 538.8,384.1" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#g" startOffset="50%">Système économique</textPath></text>
+<path id="h" d="M286.0,560.2 A246,246 0 0 0 555.7,260.7" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#h" startOffset="50%">Culture</textPath></text>
+<path id="i" d="M76.3,260.7 A246,246 0 0 0 346.0,560.2" fill="none"/>
+<text font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif"><textPath href="#i" startOffset="50%">Systèmes politiques</textPath></text>
+<text x="316" y="610" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Temps</text>
+<path d="M453,377 L420,424" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M212,424 L179,377" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M179,255 L212,208" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M420,208 L453,255" stroke="#1A1C20" stroke-width="2" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+</svg>

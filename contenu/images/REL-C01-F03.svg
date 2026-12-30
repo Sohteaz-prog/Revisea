@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" width="600" height="560" role="img" aria-label="Les quatre étapes d&#x27;une transition de phase : une bille dans un paysage de vallées">
+<title>Les quatre étapes d&#x27;une transition de phase : une bille dans un paysage de vallées</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="560" fill="#FFFFFF"/>
+<rect x="8" y="8" width="286" height="268" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="1.6"/>
+<text x="151" y="36" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Attracteur stable</text>
+<text x="151" y="58" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(vallée profonde)</text>
+<path d="M18,118 C98,118 103,243 151,243 C198,243 204,118 284,118 L284,266 L18,266 Z" fill="#C9DEB9" stroke="none"/>
+<path d="M18,118 C98,118 103,243 151,243 C198,243 204,118 284,118" fill="none" stroke="#5B9A2B" stroke-width="4"/>
+<circle cx="151" cy="228" r="13" fill="#C62828"/>
+<rect x="306" y="8" width="286" height="268" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="1.6"/>
+<text x="449" y="36" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Déstabilisation</text>
+<text x="449" y="58" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(vallée aplatie)</text>
+<path d="M316,178 C396,178 401,213 449,213 C496,213 502,178 582,178 L582,266 L316,266 Z" fill="#C9DEB9" stroke="none"/>
+<path d="M316,178 C396,178 401,213 449,213 C496,213 502,178 582,178" fill="none" stroke="#5B9A2B" stroke-width="4"/>
+<circle cx="449" cy="198" r="13" fill="#C62828"/>
+<path d="M394,148 L504,148" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<rect x="8" y="284" width="286" height="268" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="1.6"/>
+<text x="151" y="312" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. De nouveaux attracteurs</text>
+<text x="151" y="334" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">se font concurrence</text>
+<path d="M18,434 C48,434 52,489 86,489 C120,489 120,452 151,452 C182,452 182,489 216,489 C250,489 254,434 284,434 L284,542 L18,542 Z" fill="#C9DEB9" stroke="none"/>
+<path d="M18,434 C48,434 52,489 86,489 C120,489 120,452 151,452 C182,452 182,489 216,489 C250,489 254,434 284,434" fill="none" stroke="#5B9A2B" stroke-width="4"/>
+<circle cx="86" cy="474" r="13" fill="#C62828"/>
+<rect x="306" y="284" width="286" height="268" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="1.6"/>
+<text x="449" y="312" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4. Point de bascule :</text>
+<text x="449" y="334" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">nouvel attracteur</text>
+<path d="M316,424 C346,424 352,449 384,449 C426,449 446,520 508,520 C550,520 552,414 582,414 L582,542 L316,542 Z" fill="#C9DEB9" stroke="none"/>
+<path d="M316,424 C346,424 352,449 384,449 C426,449 446,520 508,520 C550,520 552,414 582,414" fill="none" stroke="#5B9A2B" stroke-width="4"/>
+<circle cx="508" cy="505" r="13" fill="#C62828"/>
+<path d="M394,422 C436,424 466,449 490,482" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>
