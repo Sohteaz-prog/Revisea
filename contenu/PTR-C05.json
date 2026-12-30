@@ -4,7 +4,7 @@
   "chapitre": "PTR-C05",
   "ordre": 5,
   "titre": "Facteurs de risque et de protection",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 35,
     "question": 31,
@@ -25,7 +25,7 @@
     },
     {
       "titre": "2. Sensibilisation et immunisation : deux théories opposées (Fossion et al., 2015)",
-      "texte": "![Sensibilisation et immunisation, schéma ajouté](images/PTR-C05-F01.svg)\n\n#### La sensibilisation\n\nL'exposition **répétée** à divers traumatismes **dégrade** les capacités de résilience. L'accumulation les **érode** petit à petit.\n\n#### L'immunisation\n\nCertaines personnes supportent **de mieux en mieux** les épisodes traumatiques, comme si chacun « **dopait** » leur résilience.\n\n**À nuancer** : la plupart de ces individus « **immuns** » consomment plus souvent **trop d'alcool et de tabac**, parfois avec des **comportements extrêmement violents**.\n\n> **« Immun »**, le mot du cours : qui possède l'immunité. « Immunisé » a le même sens et s'emploie plus souvent (Office québécois de la langue française).\n\n**Ce qu'il faut en retenir** : la discussion n'est pas tranchée, on reste au **cas par cas**.¹ ³",
+      "texte": "![Sensibilisation et immunisation, schéma ajouté](images/PTR-C05-F01.svg)\n\n#### La sensibilisation\n\nL'exposition **répétée** à divers traumatismes **dégrade** les capacités de résilience. L'accumulation les **érode** petit à petit.\n\n#### L'immunisation\n\nCertaines personnes supportent **de mieux en mieux** les épisodes traumatiques, comme si elles « **dopaient** » leurs compétences de résilience au fil des événements difficiles.\n\n**À nuancer** : la plupart de ces individus « **immuns** » ont plus souvent une **consommation excessive** d'alcool et de tabac, parfois associée à des **comportements extrêmement violents**.\n\n> **« Immun »**, le mot du cours : qui possède l'immunité. « Immunisé » a le même sens et s'emploie plus souvent (Office québécois de la langue française).\n\n**Ce qu'il faut en retenir** : la discussion n'est pas tranchée, on reste au **cas par cas**.¹ ³",
       "notions": [
         "PTR-C05-N02",
         "PTR-C05-N03"
@@ -215,7 +215,7 @@
     },
     {
       "titre": "16. Différences hommes-femmes : la conclusion du cours",
-      "texte": "1. Les **hommes** sont plus **exposés**, sauf à la **violence sexuelle**. Être un homme est donc un facteur de risque, surtout à l'**adolescence** ou chez le **jeune adulte**.\n2. Les **femmes** ressentent le **même événement** comme plus **menaçant**. Quand on tient compte de ces **éléments subjectifs**, la différence **disparaît** : à menace **ressentie** égale, hommes et femmes ont autant de PTSD.\n3. La dimension **sociale** compte : l'**éducation** des enfants, la **profession**, l'**image de la femme** dans la société.\n4. La société moderne garde beaucoup d'**implicite** : le **sexisme ambivalent**, tantôt **hostile**, tantôt **bienveillant**.¹ ² Même bienveillant, il maintient la femme dans une position **basse**, de vulnérabilité.¹\n\n**À ne pas confondre** : à **événement** de même type, l'écart **demeure** (section 13). À **menace ressentie** égale, il **disparaît**. L'écart tient donc surtout au **vécu** de l'événement (lien fait par Claude).",
+      "texte": "1. Les **hommes** sont plus **exposés**, sauf à la **violence sexuelle**. Être un homme est donc un facteur de risque, surtout à l'**adolescence** ou chez le **jeune adulte**.\n2. Les **femmes** ressentent le **même événement** comme plus **menaçant**. Quand on tient compte de ces **éléments subjectifs**, la différence **disparaît** : à menace **ressentie** égale, hommes et femmes ont autant de PTSD.\n3. La dimension **sociale** compte : l'**éducation** des enfants, la **profession**, l'**image de la femme** dans la société.\n4. La société moderne garde beaucoup d'**implicite** : le **sexisme ambivalent**, tantôt **hostile**, tantôt **bienveillant**.¹ ² Même bienveillant, il maintient la femme dans une position **basse**, de vulnérabilité.¹\n\n**À ne pas confondre** : à événement de même type, l'écart demeure (section 13). À menace ressentie égale, il disparaît. L'écart tient donc surtout à la façon dont l'événement est **ressenti**.\n\n**Et l'interprétation de l'événement ?** Une synthèse l'ajoute ici : avec la perception de la menace, elle expliquerait qu'un PTSD se développe ou non.² Dans les dias, elle est traitée ailleurs, sans lien avec l'écart entre hommes et femmes (chapitre Modèles explicatifs du PTSD, section 8).",
       "notions": [
         "PTR-C05-N18"
       ],
@@ -511,7 +511,7 @@
         "PTR-C05-N02",
         "PTR-C05-N24"
       ],
-      "pieges": "À nuancer : souvent un excès d'alcool et de tabac, parfois des comportements très violents.",
+      "pieges": "À nuancer : plus souvent une consommation excessive d'alcool et de tabac, parfois associée à des comportements extrêmement violents.",
       "refs": [
         "PTR-C05-R01"
       ]
@@ -606,7 +606,7 @@
       "id": "PTR-C05-N09",
       "titre": "Sexe féminin et PTSD",
       "definition": "Risque double et symptômes plus persistants.\nExplications : type d'événement, âge plus jeune, menace et perte de contrôle, dissociation, support social, alcool, réactions psychobiologiques.",
-      "idee_cle": "Plusieurs causes, aucune ne suffit.",
+      "idee_cle": "Plusieurs causes possibles, réunies dans un même modèle.",
       "auteurs": [
         "Olff et al. (2007)"
       ],
@@ -1055,7 +1055,7 @@
       "notion": "PTR-C05-N01",
       "type": "ouverte",
       "enonce": "Un même facteur peut-il être à la fois un risque et une protection face au traumatisme ? Expliquez à l'aide de deux théories opposées.",
-      "reponse_modele": "① L'idée.\nOui : le même facteur peut fragiliser une personne et en protéger une autre.\nExemple : avoir déjà vécu des événements difficiles.\n\n② La sensibilisation.\nL'exposition répétée à des traumatismes dégrade petit à petit la résilience.\nC'est la goutte d'eau qui fait déborder le vase.\n\n③ L'immunisation.\nCertaines personnes supportent de mieux en mieux les épisodes traumatiques.\nC'est « ce qui ne tue pas rend plus fort ».\nÀ nuancer : elles consomment souvent trop d'alcool et de tabac, parfois avec des comportements très violents.\n\n④ La conclusion.\nLa variabilité entre les personnes est très grande.\nL'effet d'un facteur dépend de l'implication émotionnelle, cognitive et sociale.\nOn ne peut pas dire avec certitude qu'un facteur est un risque ou une protection.",
+      "reponse_modele": "① L'idée.\nOui : le même facteur peut fragiliser une personne et en protéger une autre.\nExemple : avoir déjà vécu des événements difficiles.\n\n② La sensibilisation.\nL'exposition répétée à des traumatismes dégrade petit à petit la résilience.\nC'est la goutte d'eau qui fait déborder le vase.\n\n③ L'immunisation.\nCertaines personnes supportent de mieux en mieux les épisodes traumatiques.\nC'est « ce qui ne tue pas rend plus fort ».\nÀ nuancer : elles ont plus souvent une consommation excessive d'alcool et de tabac, parfois associée à des comportements extrêmement violents.\n\n④ La conclusion.\nLa variabilité entre les personnes est très grande.\nL'effet d'un facteur dépend de l'implication émotionnelle, cognitive et sociale.\nOn ne peut pas dire avec certitude qu'un facteur est un risque ou une protection.",
       "criteres": [
         {
           "texte": "Même facteur, deux effets possibles, avec un exemple",
@@ -1186,7 +1186,7 @@
         "Elle s'affaiblit avec l'âge, comme les capacités de coping"
       ],
       "bonne": 2,
-      "explication": "Les individus « immuns » (immunisés) supportent mieux les épisodes traumatiques.\nMais ils consomment souvent trop d'alcool et de tabac, parfois avec des comportements très violents.\nLes deux théories, opposées, sont présentées ensemble (Fossion et al., 2015).",
+      "explication": "Les individus « immuns » (immunisés) supportent mieux les épisodes traumatiques.\nMais ils ont plus souvent une consommation excessive d'alcool et de tabac, parfois associée à des comportements extrêmement violents (section 2).\nLes deux théories, opposées, sont présentées ensemble (Fossion et al., 2015).",
       "difficulte": 2,
       "source": "Facteurs dia 3",
       "origine": "generee",
@@ -1402,7 +1402,7 @@
         "Il reste le même"
       ],
       "bonne": 2,
-      "explication": "L'écart vient en grande partie de la menace ressentie, plus forte chez les femmes. À menace ressentie égale, il n'y a donc plus d'écart.\nÀ ne pas confondre : à événement de même type, l'écart demeure.",
+      "explication": "Le cours le dit dans sa conclusion (section 16) : la différence disparaît quand on tient compte du ressenti, plus menaçant chez les femmes.\nÀ ne pas confondre : à événement de même type, l'écart demeure (section 13).",
       "difficulte": 3,
       "source": "Facteurs dia 24",
       "origine": "generee"
