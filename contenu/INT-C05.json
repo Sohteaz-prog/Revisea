@@ -4,16 +4,16 @@
   "chapitre": "INT-C05",
   "ordre": 5,
   "titre": "Approche par réseau",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
-    "notion": 16,
+    "notion": 17,
     "question": 17,
     "reference": 3
   },
   "cours": [
     {
       "titre": "1. Des systèmes dynamiques complexes",
-      "texte": "L'approche par réseaux envisage les troubles psychopathologiques comme des **systèmes dynamiques complexes**.\n\nElle illustre l'attitude générale du cours : la plus grande sophistication et la plus grande complexité possible, avec la personne au centre.\n\n#### D'où vient-elle ?\n\n- Elle est utilisée dans **plusieurs domaines** : biologie, physique, ingénierie électrique, informatique, sociologie, économie…\n- Il existe **plusieurs types de réseaux** : logistique, WWW, métabolique, social, sémantique, neurones…\n- **Borsboom (2008)** l'introduit dans le cadre des **troubles mentaux**.",
+      "texte": "L'approche par réseaux envisage les troubles psychopathologiques comme des **systèmes dynamiques complexes**.\n\nElle illustre l'attitude générale du cours : la plus grande sophistication et la plus grande complexité possible, avec la personne au centre.\n\n#### D'où vient-elle ?\n\n- Elle est utilisée dans plusieurs domaines : biologie, physique, ingénierie électrique, informatique, sociologie, économie…\n- Il existe plusieurs types de réseaux : logistique, WWW, métabolique, social, sémantique, neurones…\n- Borsboom (2008) l'introduit dans le cadre des troubles mentaux.",
       "notions": [
         "INT-C05-N01"
       ],
@@ -24,14 +24,15 @@
     },
     {
       "titre": "2. Une rupture avec les approches catégorielle et dimensionnelle",
-      "texte": "Pour **Bortolon et Raffard (2019)**, l'approche par réseau est **en rupture** avec les approches catégorielle **et** dimensionnelle. C'est une troisième voie.¹\n\n![En haut, l'approche médicale ; en bas, l'approche par réseau. Redessiné d'après Bortolon et Raffard (2019).](images/INT-C05-F01.svg)\n\n#### Approche médicale, catégorielle ou dimensionnelle\n\n- Le **trouble mental** est au départ, et les flèches vont vers les symptômes.\n- Autrement dit, le trouble **cause** les symptômes.\n\n#### Approche par réseau\n\n- Il n'y a plus de trouble au-dessus des symptômes. Les flèches vont **d'un symptôme à l'autre**.\n- Les troubles mentaux ne sont plus conceptualisés comme un **ensemble de symptômes**.\n- Le trouble, c'est l'**ensemble du réseau**.¹\n\n#### Pourquoi l'approche dimensionnelle est-elle aussi concernée ?\n\nElle mesure l'intensité des symptômes au lieu de les classer. Mais, dans ce schéma, elle garde l'idée d'un trouble qui se trouve **derrière** les symptômes (explication tirée du schéma).\n\nDans le schéma du cours, deux symptômes portent le numéro 4. C'est sans doute une erreur : ici, celui de droite est numéroté 5.",
+      "texte": "Pour Bortolon et Raffard (2019), l'approche par réseau est **en rupture** avec les approches catégorielle et dimensionnelle. C'est une troisième voie.¹\n\n![En haut, l'approche médicale ; en bas, l'approche par réseau. S = symptôme. Redessiné d'après Bortolon et Raffard (2019) ; S5 : le cours écrit deux fois « symptôme 4 ».](images/INT-C05-F01.svg)\n\n#### Approche médicale, catégorielle ou dimensionnelle\n\n- Le trouble mental est au départ, et les flèches vont vers les symptômes.\n- Autrement dit, le trouble **cause** les symptômes.\n\n#### Approche par réseau\n\n- Les troubles mentaux ne sont plus conceptualisés comme un ensemble de symptômes.\n- Ils sont conçus comme un **système de symptômes interconnectés**, qui sont la cause les uns des autres.\n- Il n'y a donc plus de trouble au-dessus des symptômes : le trouble, c'est l'ensemble du réseau.¹\n\nLa section 3 explique comment ces interactions donnent un trouble.\n\n#### Dans quel sens vont les influences ?\n\nUn symptôme peut en influencer un autre dans un seul sens, ou les deux peuvent s'influencer mutuellement : le lien est alors **bidirectionnel**.¹ ²\n\nDans ce schéma, toutes les flèches vont dans un seul sens. La section 4 montre un réseau avec des liens bidirectionnels.\n\n#### Pourquoi l'approche dimensionnelle est-elle aussi concernée ?\n\nElle mesure l'intensité des symptômes au lieu de les classer. Mais, dans ce schéma, elle garde l'idée d'un trouble qui se trouve derrière les symptômes (explication tirée du schéma).",
       "notions": [
         "INT-C05-N01",
         "INT-C05-N02"
       ],
       "sources": [
-        "INT, Approche par réseau, dias 3-5, 7",
-        "¹ Notes de cours, module 5, p. 1"
+        "INT, Approche par réseau, dias 3-7",
+        "¹ Notes de cours, module 5, p. 1",
+        "² Synthèse d'Amel, 2025-2026, p. 297"
       ],
       "refs": [
         "INT-C05-R02"
@@ -39,7 +40,7 @@
     },
     {
       "titre": "3. Postulat fondamental",
-      "texte": "#### L'idée\n\n- Les troubles mentaux **émergent d'une interaction dynamique entre les symptômes**.\n- Ils sont conçus comme un **système de symptômes interconnectés**, au sein duquel **les symptômes sont la cause les uns des autres**.\n\n#### L'objectif principal\n\nMettre en évidence les **relations causales** entre les symptômes.\n\n#### Le rôle du temps\n\n1. Les symptômes s'activent les uns les autres.\n2. Au fil du temps, une **boucle de rétroaction** se crée.\n3. Elle conduit à l'**installation** et à la **maintenance** de ces symptômes.\n4. Cet état, c'est le **trouble mental**.\n\nPar exemple, une personne dort mal. Elle est fatiguée, elle travaille moins bien, elle devient déprimée ; et la déprime peut à son tour gêner le sommeil.²",
+      "texte": "#### L'idée\n\n- Les troubles mentaux **émergent d'une interaction dynamique entre les symptômes**.\n- Ils sont conçus comme un **système de symptômes interconnectés**, au sein duquel les symptômes sont **la cause les uns des autres**.\n\n#### L'objectif principal\n\nMettre en évidence les relations causales entre les symptômes.\n\n#### La boucle de rétroaction\n\nUne boucle de rétroaction, c'est une influence qui revient à son point de départ : un symptôme en déclenche un autre, qui à son tour renforce ou aggrave le premier.²\n\n1. Le départ : des symptômes s'activent les uns les autres.\n2. La boucle : au fil du temps, l'effet revient sur les premiers symptômes et les renforce.\n3. **L'installation** : les symptômes deviennent durables.\n4. **La maintenance** : ils se maintiennent, parce qu'ils se renforcent mutuellement.²\n\nDes symptômes ainsi installés et maintenus par la boucle, c'est le **trouble mental**.\n\n#### Un exemple\n\nUne personne dort mal. Elle est fatiguée, elle travaille moins bien, elle devient déprimée.²\n\nSi la déprime gêne à son tour le sommeil, la boucle est fermée : l'insomnie du départ se maintient (fin de l'exemple ajoutée pour montrer la boucle).",
       "notions": [
         "INT-C05-N03",
         "INT-C05-N04"
@@ -52,7 +53,7 @@
     },
     {
       "titre": "4. Lire un réseau : nœuds et liens",
-      "texte": "![Un réseau de sept symptômes ; S2, en couleur, est le symptôme central. Redessiné d'après Bortolon et Raffard (2019).](images/INT-C05-F02.svg)\n\n1. **Les nœuds** : ce sont les symptômes, les plaintes…\n2. **Les liens** : ils relient les nœuds et varient selon leur **puissance**.\n3. **L'épaisseur** d'un lien : l'**intensité** de la relation.\n4. **La couleur** d'un lien : **vert** pour une corrélation **positive**, **rouge** pour une corrélation **négative**.\n\n#### Corrélation positive ou négative ?\n\n- **Positive** : quand un symptôme augmente, l'autre augmente aussi.²\n- **Négative** : quand un symptôme diminue, l'autre augmente.²\n\n#### Avec ou sans flèches\n\nBlanchard et Heeren (2020) montrent deux réseaux de cinq nœuds :\n\n- **Sans flèches** : on voit seulement que deux nœuds sont liés.\n- **Avec des flèches** : on voit aussi le sens du lien. Il va dans un seul sens, ou dans les deux.¹",
+      "texte": "#### Les deux éléments d'un réseau\n\n1. **Les nœuds** : ce sont les symptômes, les plaintes…\n2. **Les liens** : ce sont les interactions entre les nœuds.¹ Ils varient selon leur puissance.\n\n![Un réseau de sept symptômes ; S2, en couleur, est le symptôme central. Redessiné d'après Bortolon et Raffard (2019).](images/INT-C05-F02.svg)\n\n#### Les caractéristiques d'un lien\n\n- **L'épaisseur** montre l'intensité de la relation : plus le lien est épais, plus la relation est intense.\n- **La couleur** montre le type de corrélation : vert si elle est positive, rouge si elle est négative.\n- **Le sens**, quand il y a des flèches : il est unidirectionnel ou bidirectionnel.¹ ²\n\n#### Corrélation positive ou négative ?\n\n- Positive : quand un symptôme augmente, l'autre augmente aussi.²\n- Négative : quand un symptôme diminue, l'autre augmente.²\n\n#### Sans ou avec des flèches\n\nBlanchard et Heeren (2020) montrent deux réseaux, avec les cinq mêmes nœuds.\n\n![Deux réseaux de cinq nœuds : A, sans flèches ; B, avec des flèches. Redessiné d'après Blanchard et Heeren (2020), titres ajoutés.](images/INT-C05-F06.svg)\n\n- Réseau A : on voit seulement que deux nœuds sont liés.\n- Réseau B : on voit aussi le sens du lien. De B vers D, il n'y a qu'une flèche : le lien est unidirectionnel. Entre A et D, il y a une flèche dans chaque sens : le lien est bidirectionnel.",
       "notions": [
         "INT-C05-N05"
       ],
@@ -68,7 +69,7 @@
     },
     {
       "titre": "5. Centralité et dynamique temporelle",
-      "texte": "#### Centralité\n\nLe nœud, ou le groupe de nœuds, qui a **le plus d'interconnexions** est **le plus central** du réseau.\n\nDans le réseau de la section précédente, on retient le **symptôme 2** : il a cinq liens, et ce sont souvent les plus épais.² S1 et S5 ont autant de liens, mais ils sont en général plus fins.\n\n#### Dynamique temporelle\n\nUn réseau change avec le temps. Blanchard et Heeren (2020) le montrent en trois temps.\n\n![Un symptôme central active les autres au fil du temps. Redessiné d'après Blanchard et Heeren (2020), phrases ajoutées.](images/INT-C05-F03.svg)\n\n1. **Temps 1** : un seul symptôme est actif.\n2. **Temps 2** : il en a activé deux autres.\n3. **Temps 3** : les cinq symptômes sont actifs, et plusieurs sont liés entre eux.\n\nLe cours encadre en rouge le même symptôme aux trois temps : c'est le **symptôme central**.\n\n#### L'intérêt clinique\n\n- La centralité donne une idée du symptôme à traiter **en premier**.²\n- En intervenant sur un symptôme central, on espère agir sur les autres symptômes auxquels il est connecté.¹",
+      "texte": "#### Centralité\n\nLe nœud, ou le groupe de nœuds, qui a **le plus d'interconnexions** est **le plus central** du réseau.\n\nDans le réseau de sept symptômes de la section 4, on retient le symptôme 2 : il a cinq liens, et ce sont souvent les plus épais.² S1 et S5 ont autant de liens, mais ils sont en général plus fins.\n\n#### Dynamique temporelle\n\nUn réseau change avec le temps. Blanchard et Heeren (2020) le montrent en trois temps.\n\n![Un symptôme central active les autres au fil du temps. Redessiné d'après Blanchard et Heeren (2020), phrases ajoutées.](images/INT-C05-F03.svg)\n\n1. Temps 1 : un seul symptôme est actif.\n2. Temps 2 : il en a activé deux autres, et des liens apparaissent.\n3. Temps 3 : les cinq symptômes sont actifs, et les liens sont plus nombreux.\n\nAu fil du temps, un ou plusieurs nœuds centraux **ressortent**.¹\n\nDans le schéma, le **symptôme central** est le cercle violet foncé, à droite. Au temps 3, il est relié aux quatre autres : aucun autre symptôme n'a autant de liens. Il est aussi le premier actif, mais c'est le nombre de liens qui définit la centralité.\n\n#### L'intérêt clinique\n\n- La centralité donne une idée du symptôme à traiter **en premier**.²\n- En intervenant sur un symptôme central, on espère agir sur les autres symptômes auxquels il est connecté.¹",
       "notions": [
         "INT-C05-N06",
         "INT-C05-N07"
@@ -85,7 +86,7 @@
     },
     {
       "titre": "6. Le champ externe",
-      "texte": "Le réseau de symptômes est entouré d'un **champ externe**. Il contient des facteurs qui influencent le réseau **sans en faire partie**.\n\n![Le réseau psychopathologique et le champ externe. Redessiné d'après Bortolon et Raffard (2019) ; les facteurs sont notés E, comme chez Borsboom (2017).](images/INT-C05-F04.svg)\n\n#### Quels facteurs ?\n\n- **Borsboom (2017)** : facteur externe « E », par exemple les **événements négatifs de la vie**.\n- **Bortolon et Raffard (2019)** : « facteur » est **plus inclusif**. Il comprend les événements négatifs de la vie, mais aussi le **contexte culturel et historique** et les **processus psychologiques**…\n\nÀ l'examen, le champ externe selon la théorie des réseaux comprend donc les trois : événements, contexte, processus psychologiques.\n\n#### Sur combien de symptômes agissent-ils ?\n\n1. **Facteur symptôme-spécifique** : il agit sur **un** symptôme (E2 et E3 dans le schéma).\n2. **Facteur trans-symptôme** : il agit sur **plusieurs** symptômes (E1 dans le schéma).\n\n> **Complément (Borsboom, 2017)** : le champ externe est en dehors du **réseau**, pas forcément en dehors de la **personne**. L'article cite aussi l'inflammation et un fonctionnement cérébral anormal. Les événements de la vie ne sont donc qu'un exemple, même si la synthèse d'Amel en fait la seule catégorie retenue par Borsboom.",
+      "texte": "Le **champ externe** est la zone qui entoure le réseau de symptômes. Il **contient** les facteurs externes : ils influencent le réseau **sans en faire partie**.\n\n![Le réseau psychopathologique et le champ externe. S = symptôme. Redessiné d'après Bortolon et Raffard (2019) ; S5 : le cours écrit deux fois « symptôme 4 ».](images/INT-C05-F04.svg)\n\n#### Quels facteurs ?\n\nBorsboom (2017) parle de « E », un **facteur externe**. Pour Bortolon et Raffard (2019), « facteur » est un terme **plus inclusif**.\n\n| Exemples donnés au cours | Borsboom | Bortolon et Raffard |\n|---|---|---|\n| Événements négatifs de la vie | ✓ | ✓ |\n| Contexte culturel et historique | – | ✓ |\n| Processus psychologiques | – | ✓ |\n\nLe tiret veut dire « pas cité au cours pour cet auteur », pas « exclu ».\n\nÀ l'examen, le champ externe selon la théorie des réseaux comprend donc les trois : événements négatifs de la vie, contexte culturel et historique, processus psychologiques.\n\n#### Sur combien de symptômes agissent-ils ?\n\nCette distinction vaut pour Borsboom (2017) comme pour Bortolon et Raffard (2019).\n\n1. **Facteur symptôme-spécifique** : il agit sur un seul symptôme (facteurs 2 et 3 dans le schéma).\n2. **Facteur trans-symptôme** : il agit sur plusieurs symptômes (facteur 1 dans le schéma).\n\n> **Complément (Borsboom, 2017)** : le champ externe est en dehors du réseau, pas forcément en dehors de la personne. L'article cite aussi l'inflammation et un fonctionnement cérébral anormal. Les événements de la vie ne sont donc qu'un exemple, même si la synthèse d'Amel en fait la seule catégorie retenue par Borsboom.",
       "notions": [
         "INT-C05-N08",
         "INT-C05-N09"
@@ -102,14 +103,15 @@
     },
     {
       "titre": "7. Comorbidités et symptômes « pont »",
-      "texte": "#### La comorbidité : une règle, pas une exception\n\n- La présence de comorbidités doit être considérée comme une **règle** plutôt qu'une exception.\n- Les comorbidités sont une **qualité intrinsèque** d'un trouble mental.\n- **Pourquoi ?** Les interactions symptôme-symptôme **ne s'arrêtent pas à la frontière du diagnostic**.\n\n#### Les symptômes « pont »\n\nCe sont des symptômes **communs à deux troubles**. Ils relient leurs deux réseaux.\n\n![L'insomnie et la fatigue relient les réseaux de la dépression et de l'anxiété généralisée. Redessiné d'après Borsboom (2017) et les annotations du cours.](images/INT-C05-F05.svg)\n\n**L'exemple du cours** : la dépression et l'anxiété généralisée ont en commun l'**insomnie** et la **fatigue**. Si la dépression active l'insomnie, celle-ci peut activer des symptômes d'anxiété.\n\nPlus deux troubles partagent de symptômes « pont », plus leur comorbidité est grande.¹\n\n#### Ne pas confondre\n\n- Un symptôme **central** a le plus d'interconnexions **dans** un réseau.\n- Un symptôme **« pont »** relie **deux** réseaux.",
+      "texte": "#### La comorbidité : une règle, pas une exception\n\n- La présence de comorbidités doit être considérée comme une **règle** plutôt qu'une exception.\n- Les comorbidités sont une **qualité intrinsèque** d'un trouble mental.\n- Pourquoi ? Les interactions symptôme-symptôme ne s'arrêtent pas à la frontière du diagnostic.\n\n#### Les symptômes « pont »\n\nCe sont des symptômes **communs à deux troubles**. Ils relient leurs deux réseaux.\n\n![L'insomnie et la fatigue relient les réseaux de la dépression et de l'anxiété généralisée. Redessiné d'après Borsboom (2017) et les annotations du cours.](images/INT-C05-F05.svg)\n\nL'exemple du cours : la dépression et l'anxiété généralisée ont en commun l'insomnie (S5 dans le schéma) et la fatigue (S6). Si la dépression active l'insomnie, celle-ci peut activer des symptômes d'anxiété.\n\nLa comorbidité **dépend du nombre de symptômes « pont »** partagés par les troubles.¹ ²\n\n#### Ne pas confondre\n\n- Un symptôme **central** a le plus d'interconnexions dans un réseau.\n- Un symptôme **« pont »** relie deux réseaux.",
       "notions": [
         "INT-C05-N10",
         "INT-C05-N11"
       ],
       "sources": [
         "INT, Approche par réseau, dias 19-23",
-        "¹ Notes de cours, module 5, p. 3"
+        "¹ Notes de cours, module 5, p. 3",
+        "² Synthèse d'Amel, 2025-2026, p. 299"
       ],
       "refs": [
         "INT-C05-R01"
@@ -117,8 +119,9 @@
     },
     {
       "titre": "8. Borsboom (2017) : quatre implications centrales",
-      "texte": "Ce sont les quatre implications centrales de l'application de la **théorie des réseaux** aux troubles mentaux. Le sujet est tombé en question ouverte en janvier 2026.\n\n#### 1. Complexité\n\n- Le trouble mental est le résultat d'**interactions complexes entre les différents nœuds**.\n- Ses causes sont **multifactorielles** : mécanismes biologiques, environnementaux, psychologiques…\n- Il n'est **pas le reflet d'un facteur causal unique**.\n\n#### 2. Correspondance symptôme-composante\n\n- **Seuls les symptômes** font partie du réseau, dit « réseau psychopathologique ».\n- Les autres facteurs qui peuvent l'influencer font partie d'un **champ externe**.\n\n#### 3. Connexions causales directes\n\n- Une **boucle de rétroaction**, faite de plusieurs connexions « symptômes-symptômes », donne lieu au trouble mental.\n- **Exemple** : perte du travail et/ou dysfonctionnement neurobiologique → insomnie → difficultés de concentration → fatigue → dépression.\n\n#### 4. Les troubles mentaux suivent la structure du réseau\n\n- Les symptômes d'un **même trouble** (DSM ou CIM) sont **plus fortement liés** entre eux, au niveau causal, qu'avec les symptômes d'autres troubles.\n- Dans le schéma de la section précédente, on voit ainsi deux groupes : S1 à S4, et S7 à S9.\n\n#### Pour les retenir\n\n- **D'où vient le trouble ?** De beaucoup de causes (1).\n- **De quoi est fait le réseau ?** De symptômes seulement (2).\n- **Comment tient-il ?** Par des liens directs, en boucle (3).\n- **Pourquoi voit-on des troubles distincts ?** Parce que certains symptômes sont plus liés (4).\n\nCes quatre questions sont une aide pour réviser : elles ne sont pas dans le cours.",
+      "texte": "Ce sont les **quatre implications centrales** de l'application de la théorie des réseaux aux troubles mentaux. Le sujet est tombé en question ouverte en janvier 2026.\n\n#### 1. Complexité\n\n- Le trouble mental est le résultat d'interactions complexes entre les différents nœuds.\n- Ses causes sont **multifactorielles** : mécanismes biologiques, environnementaux, psychologiques…\n- Il n'est pas le reflet d'un facteur causal unique.\n\n#### 2. Correspondance symptôme-composante\n\n- **Seuls les symptômes** font partie du réseau, dit « réseau psychopathologique ».\n- Les autres facteurs qui peuvent l'influencer font partie d'un **champ externe**.\n\n#### 3. Connexions causales directes\n\n- Une **boucle de rétroaction**, faite de plusieurs connexions « symptômes-symptômes », donne lieu au trouble mental.\n- Exemple : perte du travail et/ou dysfonctionnement neurobiologique → insomnie → difficultés de concentration → fatigue → dépression.\n- Cette suite peut devenir une boucle, qui rend la dépression de plus en plus sévère.²\n\n#### 4. Les troubles mentaux suivent la structure du réseau\n\n- Les symptômes d'un même trouble (DSM ou CIM) sont **plus fortement liés** entre eux, au niveau causal, qu'avec les symptômes d'autres troubles.\n- Dans le schéma de la section 7, on voit ainsi deux groupes : S1 à S4, et S7 à S9.\n\n#### Pour les retenir\n\n- D'où vient le trouble ? De beaucoup de causes (1).\n- De quoi est fait le réseau ? De symptômes seulement (2).\n- Comment tient-il ? Par des liens directs, en boucle (3).\n- Pourquoi voit-on des troubles distincts ? Parce que certains symptômes sont plus liés (4).\n\nCes quatre questions sont une aide pour réviser : elles ne sont pas dans le cours.",
       "notions": [
+        "INT-C05-N17",
         "INT-C05-N12",
         "INT-C05-N13",
         "INT-C05-N14",
@@ -126,7 +129,8 @@
       ],
       "sources": [
         "INT, Approche par réseau, dias 25-29",
-        "Notes de cours, module 5, p. 3"
+        "Notes de cours, module 5, p. 3",
+        "² Synthèse d'Amel, 2025-2026, p. 300"
       ],
       "refs": [
         "INT-C05-R01"
@@ -134,7 +138,7 @@
     },
     {
       "titre": "9. Implications cliniques",
-      "texte": "Le cours en donne quatre exemples.\n\n1. **Changer de cible.** La prise en charge ne vise plus le trouble mental, mais les **difficultés décrites par la personne** (plaintes, symptômes), et la façon dont les symptômes **interagissent**.\n2. **Mieux cibler les interventions**, par exemple sur les symptômes les plus **centraux** du réseau.\n3. **Créer des réseaux personnalisés**, pour une prise en charge individualisée, sur mesure.\n4. **Cibler les symptômes « pont »** : l'effet thérapeutique peut être plus large, plus important, plus étendu.\n\n#### Pourquoi l'effet serait-il plus large ?\n\nUn symptôme « pont » appartient à deux réseaux. Agir sur l'insomnie peut donc aider à la fois pour la dépression et pour l'anxiété généralisée (lien fait entre deux parties du cours).\n\n> **Complément (Borsboom, 2017)** : trois types d'interventions sont possibles : agir sur un symptôme, sur le champ externe (retirer une cause qui déclenche), ou sur les connexions entre symptômes.",
+      "texte": "Le cours en donne quatre exemples.\n\n1. **Changer de cible.** La prise en charge ne vise plus le trouble mental, mais les difficultés décrites par la personne (plaintes, symptômes), et la façon dont les symptômes interagissent.\n2. **Mieux cibler les interventions**, par exemple sur les symptômes les plus centraux du réseau.\n3. **Créer des réseaux personnalisés**, pour une prise en charge individualisée, sur mesure.\n4. **Cibler les symptômes « pont »** : l'effet thérapeutique peut être plus large, plus important, plus étendu.\n\n#### Pourquoi l'effet serait-il plus large ?\n\nUn symptôme « pont » appartient à deux réseaux. Agir sur l'insomnie peut donc aider à la fois pour la dépression et pour l'anxiété généralisée (lien fait entre deux parties du cours).\n\n> **Complément (Borsboom, 2017)** : trois types d'interventions sont possibles : agir sur un symptôme, sur le champ externe (retirer une cause qui déclenche), ou sur les connexions entre symptômes.",
       "notions": [
         "INT-C05-N16"
       ],
@@ -148,7 +152,7 @@
     },
     {
       "titre": "10. Vue d'ensemble : les mots du réseau",
-      "texte": "| Mot | Ce qu'il désigne |\n|---|---|\n| **Nœud** | Un symptôme ou une plainte |\n| **Lien** | La relation entre deux nœuds ; épaisseur = intensité |\n| **Nœud central** | Celui qui a le plus d'interconnexions |\n| **Symptôme « pont »** | Un symptôme commun à deux troubles, qui relie leurs réseaux |\n| **Champ externe** | Les facteurs qui influencent le réseau, sans en faire partie |\n| **Boucle de rétroaction** | Des symptômes qui se causent les uns les autres : elle installe et maintient le trouble |\n\nCe tableau regroupe des parties du chapitre.",
+      "texte": "| Mot | Ce qu'il désigne |\n|---|---|\n| Nœud | Un symptôme ou une plainte |\n| Lien | La relation entre deux nœuds. Épaisseur : intensité. Couleur : corrélation. Flèches : sens |\n| Nœud central | Celui qui a le plus d'interconnexions |\n| Symptôme « pont » | Un symptôme commun à deux troubles, qui relie leurs réseaux |\n| Champ externe | La zone autour du réseau : elle contient les facteurs qui l'influencent, sans en faire partie |\n| Boucle de rétroaction | Un symptôme en déclenche un autre, qui renforce le premier : elle installe et maintient les symptômes |\n\nCe tableau regroupe des parties du chapitre.",
       "notions": [
         "INT-C05-N04",
         "INT-C05-N05",
@@ -202,13 +206,13 @@
     {
       "id": "INT-C05-N02",
       "titre": "Approche médicale ou approche par réseau",
-      "definition": "Approche médicale (catégorielle ou dimensionnelle) : le trouble mental est au départ, et il cause les symptômes.\nApproche par réseau : les symptômes se causent les uns les autres ; le trouble est l'ensemble du réseau.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Approche médicale (catégorielle ou dimensionnelle) : le trouble mental est au départ, et il cause les symptômes.\nApproche par réseau : le trouble est un système de symptômes interconnectés, qui sont la cause les uns des autres.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Rien « derrière » les symptômes : ils se causent entre eux.",
       "auteurs": [
         "Bortolon et Raffard (2019)"
       ],
       "sources": [
-        "INT, Approche par réseau, dias 3-5, 7",
+        "INT, Approche par réseau, dias 3-7",
         "Notes de cours, module 5, p. 1"
       ],
       "liens": [
@@ -223,7 +227,7 @@
     {
       "id": "INT-C05-N03",
       "titre": "Postulat fondamental",
-      "definition": "Les troubles mentaux émergent d'une interaction dynamique entre les symptômes.\nIls sont un système de symptômes interconnectés, où les symptômes sont la cause les uns des autres.\nObjectif principal : mettre en évidence leurs relations causales.",
+      "definition": "Les troubles mentaux émergent d'une interaction dynamique entre les symptômes.\nIls sont un système de symptômes interconnectés, où les symptômes sont la cause les uns des autres.\nAu fil du temps, une boucle de rétroaction installe et maintient les symptômes : c'est le trouble mental.\nObjectif principal : mettre en évidence les relations causales entre les symptômes.",
       "idee_cle": "Les symptômes sont la cause les uns des autres.",
       "sources": [
         "INT, Approche par réseau, dia 6",
@@ -239,12 +243,13 @@
     {
       "id": "INT-C05-N04",
       "titre": "Boucle de rétroaction",
-      "definition": "Au fil du temps, les connexions entre symptômes forment une boucle.\nElle conduit à l'installation et à la maintenance des symptômes : c'est le trouble mental.",
+      "definition": "Un symptôme en déclenche un autre, qui à son tour renforce ou aggrave le premier.\nAu fil du temps, cette boucle conduit à l'installation des symptômes, puis à leur maintenance : c'est le trouble mental.",
       "idee_cle": "La boucle installe, puis maintient.",
       "exemple": "Insomnie, fatigue, déprime, et de nouveau insomnie.",
       "sources": [
         "INT, Approche par réseau, dias 6, 28",
-        "Notes de cours, module 5, p. 1"
+        "Notes de cours, module 5, p. 1",
+        "Synthèse d'Amel, 2025-2026, p. 297"
       ],
       "liens": [
         "INT-C05-N03",
@@ -255,7 +260,7 @@
     {
       "id": "INT-C05-N05",
       "titre": "Nœuds et liens",
-      "definition": "Nœuds : les symptômes, les plaintes.\nLiens : les relations entre nœuds, qui varient selon leur puissance.\nÉpaisseur : intensité de la relation.\nCouleur : verte pour une corrélation positive, rouge pour une corrélation négative.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Nœuds : les symptômes, les plaintes.\nLiens : les interactions entre les nœuds, qui varient selon leur puissance.\nÉpaisseur du lien : intensité de la relation.\nCouleur du lien : verte pour une corrélation positive, rouge pour une corrélation négative.\nSens du lien, s'il y a des flèches : unidirectionnel ou bidirectionnel.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Un nœud = un symptôme ; un lien épais = une relation intense.",
       "auteurs": [
         "Blanchard et Heeren (2020)",
@@ -302,7 +307,7 @@
     {
       "id": "INT-C05-N07",
       "titre": "Dynamique temporelle",
-      "definition": "Le réseau évolue : un symptôme central en active d'autres au fil du temps, jusqu'à ce que tout le réseau soit actif.\nAgir sur ce symptôme peut agir sur ceux auxquels il est connecté.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Le réseau évolue : un symptôme central en active d'autres au fil du temps, jusqu'à ce que tout le réseau soit actif.\nUn ou plusieurs nœuds centraux ressortent.\nEn agissant sur un symptôme central, on espère agir sur ceux auxquels il est connecté.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "D'un symptôme à tout un réseau.",
       "auteurs": [
         "Blanchard et Heeren (2020)"
@@ -322,8 +327,8 @@
     {
       "id": "INT-C05-N08",
       "titre": "Champ externe",
-      "definition": "Ensemble des facteurs qui influencent le réseau de symptômes sans en faire partie.\nBorsboom (2017) : par exemple, les événements négatifs de la vie.\nBortolon et Raffard (2019), plus inclusifs : aussi le contexte culturel et historique, et les processus psychologiques.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Il influence le réseau, mais n'est pas un symptôme.",
+      "definition": "Zone autour du réseau de symptômes. Elle contient les facteurs externes : ils influencent le réseau sans en faire partie.\nBorsboom (2017) : « E », un facteur externe, par exemple les événements négatifs de la vie.\nBortolon et Raffard (2019) : « facteur », un terme plus inclusif, par exemple les événements négatifs de la vie, le contexte culturel et historique, et les processus psychologiques.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Le champ externe est la zone ; les facteurs sont dedans.",
       "auteurs": [
         "Borsboom (2017)",
         "Bortolon et Raffard (2019)"
@@ -383,7 +388,7 @@
     {
       "id": "INT-C05-N11",
       "titre": "Symptômes « pont »",
-      "definition": "Symptômes communs à deux troubles, qui relient leurs réseaux.\nExemple : l'insomnie et la fatigue, entre la dépression et l'anxiété généralisée.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Symptômes communs à deux troubles, qui relient leurs réseaux.\nLa comorbidité dépend du nombre de symptômes « pont » partagés.\nExemple : l'insomnie et la fatigue, entre la dépression et l'anxiété généralisée.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Un passage d'un trouble à l'autre.",
       "auteurs": [
         "Borsboom (2017)"
@@ -417,7 +422,8 @@
       "liens": [
         "INT-C05-N13",
         "INT-C05-N14",
-        "INT-C05-N15"
+        "INT-C05-N15",
+        "INT-C05-N17"
       ],
       "refs": [
         "INT-C05-R01"
@@ -439,7 +445,8 @@
         "INT-C05-N08",
         "INT-C05-N12",
         "INT-C05-N14",
-        "INT-C05-N15"
+        "INT-C05-N15",
+        "INT-C05-N17"
       ],
       "refs": [
         "INT-C05-R01"
@@ -462,7 +469,8 @@
         "INT-C05-N04",
         "INT-C05-N12",
         "INT-C05-N13",
-        "INT-C05-N15"
+        "INT-C05-N15",
+        "INT-C05-N17"
       ],
       "refs": [
         "INT-C05-R01"
@@ -484,7 +492,8 @@
         "INT-C05-N10",
         "INT-C05-N12",
         "INT-C05-N13",
-        "INT-C05-N14"
+        "INT-C05-N14",
+        "INT-C05-N17"
       ],
       "refs": [
         "INT-C05-R01"
@@ -493,7 +502,7 @@
     {
       "id": "INT-C05-N16",
       "titre": "Implications cliniques de l'approche par réseau",
-      "definition": "① Viser les difficultés décrites par la personne et leurs interactions, plus le trouble\n② Mieux cibler, par exemple les symptômes les plus centraux\n③ Créer des réseaux personnalisés\n④ Cibler les symptômes « pont », pour un effet plus large",
+      "definition": "① Changer de cible : les difficultés décrites par la personne et leurs interactions, et non plus le trouble\n② Mieux cibler les interventions, par exemple sur les symptômes les plus centraux\n③ Créer des réseaux personnalisés, pour une prise en charge sur mesure\n④ Cibler les symptômes « pont » : l'effet peut être plus large",
       "idee_cle": "On soigne des symptômes et leurs liens, pas une étiquette.",
       "sources": [
         "INT, Approche par réseau, dia 31",
@@ -502,6 +511,28 @@
       "liens": [
         "INT-C05-N06",
         "INT-C05-N11"
+      ]
+    },
+    {
+      "id": "INT-C05-N17",
+      "titre": "Quatre implications centrales (Borsboom, 2017)",
+      "definition": "① Complexité : le trouble résulte d'interactions complexes entre les nœuds ; ses causes sont multifactorielles\n② Correspondance symptôme-composante : seuls les symptômes sont dans le réseau ; les autres facteurs sont dans le champ externe\n③ Connexions causales directes : une boucle de rétroaction entre symptômes donne lieu au trouble\n④ Les troubles mentaux suivent la structure du réseau : les symptômes d'un même trouble sont plus fortement liés entre eux",
+      "idee_cle": "Beaucoup de causes, des symptômes seulement, des liens directs, des groupes.",
+      "auteurs": [
+        "Borsboom (2017)"
+      ],
+      "sources": [
+        "INT, Approche par réseau, dias 25-29",
+        "Notes de cours, module 5, p. 3"
+      ],
+      "liens": [
+        "INT-C05-N12",
+        "INT-C05-N13",
+        "INT-C05-N14",
+        "INT-C05-N15"
+      ],
+      "refs": [
+        "INT-C05-R01"
       ]
     }
   ],
@@ -518,7 +549,7 @@
         "Au facteur externe qui déclenche le réseau"
       ],
       "bonne": 1,
-      "explication": "Le nœud, ou le groupe de nœuds, qui a le plus d'interconnexions est le plus central.\nLes symptômes communs à deux troubles sont les symptômes « pont » : ils relient deux réseaux.",
+      "explication": "Le nœud, ou le groupe de nœuds, qui a le plus d'interconnexions est le plus central (section 5).\nLes symptômes communs à deux troubles sont les symptômes « pont » : ils relient deux réseaux (section 7).\nNœud : un symptôme du réseau. Interconnexions : ses liens avec les autres.",
       "difficulte": 1,
       "source": "BDQ août 2026, QCM 5 ; INT, Approche par réseau, dia 11",
       "origine": "examen",
@@ -540,7 +571,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Borsboom (2017) donne l'exemple des événements négatifs de la vie. Bortolon et Raffard (2019) sont plus inclusifs : ils ajoutent le contexte culturel et historique, et les processus psychologiques.\nPiège : les processus psychologiques en font bien partie. Seuls les symptômes sont dans le réseau.",
+      "explication": "Borsboom (2017) donne l'exemple des événements négatifs de la vie. Bortolon et Raffard (2019) sont plus inclusifs : ils ajoutent le contexte culturel et historique, et les processus psychologiques (section 6).\nPiège : les processus psychologiques en font bien partie. Seuls les symptômes sont dans le réseau (section 8).",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 36 ; INT, Approche par réseau, dias 16-17",
       "origine": "examen",
@@ -551,11 +582,11 @@
     },
     {
       "id": "INT-C05-Q003",
-      "notion": "INT-C05-N12",
+      "notion": "INT-C05-N17",
       "type": "flash",
       "enonce": "Quelles sont les quatre implications centrales de l'application de la théorie des réseaux aux troubles mentaux, selon Borsboom (2017) ?",
       "reponse": "① Complexité\n② Correspondance symptôme-composante\n③ Connexions causales directes\n④ Les troubles mentaux suivent la structure du réseau",
-      "explication": "Aide : beaucoup de causes ①, des symptômes seulement ②, des liens directs ③, des groupes ④.\nSujet tombé en janvier 2026, en question ouverte.",
+      "explication": "Aide : beaucoup de causes ①, des symptômes seulement ②, des liens directs ③, des groupes ④ (section 8).\nCorrespondance symptôme-composante : chaque composante du réseau est un symptôme, rien d'autre.\nSujet tombé en janvier 2026, en question ouverte.",
       "difficulte": 3,
       "source": "INT, Approche par réseau, dia 25",
       "origine": "generee",
@@ -565,7 +596,7 @@
     },
     {
       "id": "INT-C05-Q004",
-      "notion": "INT-C05-N12",
+      "notion": "INT-C05-N17",
       "type": "ouverte",
       "enonce": "Citez et expliquez les quatre implications centrales de l'application de la théorie des réseaux aux troubles mentaux, selon Borsboom (2017).",
       "reponse_modele": "① Complexité.\nLe trouble mental est le résultat d'interactions complexes entre les différents nœuds. Ses causes sont multifactorielles : biologiques, environnementales, psychologiques. Il n'est pas le reflet d'un facteur causal unique.\n\n② Correspondance symptôme-composante.\nSeuls les symptômes font partie du réseau psychopathologique. Les autres facteurs qui peuvent l'influencer, comme un événement négatif de la vie, font partie d'un champ externe.\n\n③ Connexions causales directes.\nLes symptômes se causent les uns les autres. Une boucle de rétroaction, faite de plusieurs connexions entre symptômes, donne lieu au trouble mental.\nPar exemple : perte du travail, insomnie, difficultés de concentration, fatigue, puis dépression.\n\n④ Les troubles mentaux suivent la structure du réseau.\nLes symptômes d'un même trouble, au sens du DSM ou de la CIM, sont plus fortement liés entre eux, au niveau causal, qu'avec les symptômes d'autres troubles.",
@@ -588,7 +619,7 @@
         }
       ],
       "longueur": "10 à 12 lignes",
-      "explication": "L'énoncé de janvier 2026 demandait seulement les quatre implications. Les expliquer permet d'avoir une réponse complète.",
+      "explication": "L'énoncé de janvier 2026 demandait seulement les quatre implications. Les expliquer permet d'avoir une réponse complète (section 8).\nDSM et CIM : les deux grandes classifications des troubles mentaux.",
       "difficulte": 3,
       "source": "BDQ janvier 2026, question ouverte ; INT, Approche par réseau, dias 25-29",
       "origine": "examen",
@@ -600,9 +631,9 @@
       "id": "INT-C05-Q005",
       "notion": "INT-C05-N03",
       "type": "flash",
-      "enonce": "Quel est le postulat fondamental de l'approche par réseau ?",
-      "reponse": "Les troubles mentaux émergent d'une interaction dynamique entre les symptômes, qui sont la cause les uns des autres.",
-      "explication": "L'objectif principal est de mettre en évidence ces relations causales.\nDans l'approche médicale, au contraire, c'est le trouble qui cause les symptômes.",
+      "enonce": "Quel est le postulat fondamental de l'approche par réseau ? Donne ses trois idées.",
+      "reponse": "① Les troubles mentaux émergent d'une interaction dynamique entre les symptômes\n② Ils sont un système de symptômes interconnectés, qui sont la cause les uns des autres\n③ Au fil du temps, une boucle de rétroaction installe et maintient les symptômes : c'est le trouble",
+      "explication": "L'objectif principal est de mettre en évidence les relations causales entre les symptômes (section 3).\nDans l'approche médicale, au contraire, c'est le trouble qui cause les symptômes (section 2).\nInteraction dynamique : les symptômes s'influencent, et cela change avec le temps.",
       "difficulte": 1,
       "source": "INT, Approche par réseau, dia 6",
       "origine": "generee"
@@ -611,15 +642,15 @@
       "id": "INT-C05-Q006",
       "notion": "INT-C05-N02",
       "type": "qcm",
-      "enonce": "En quoi l'approche par réseau est-elle en rupture avec les approches catégorielle et dimensionnelle, selon Bortolon et Raffard (2019) ?",
+      "enonce": "En quoi l'approche par réseau est-elle en rupture avec les approches catégorielle et dimensionnelle, selon Bortolon et Raffard (2019) ? Pour elle, le trouble mental est…",
       "choix": [
-        "Elle mesure l'intensité des symptômes au lieu de les classer",
-        "Elle place une cause biologique unique à l'origine des symptômes",
-        "Elle ne voit plus le trouble comme la cause des symptômes",
-        "Elle regroupe les symptômes en syndromes plus précis"
+        "un ensemble de symptômes, à classer dans une catégorie",
+        "un point sur un continuum, selon l'intensité des symptômes",
+        "un système de symptômes, qui sont la cause les uns des autres",
+        "l'effet d'une cause unique, qui produit tous les symptômes"
       ],
       "bonne": 2,
-      "explication": "Dans l'approche médicale, qu'elle soit catégorielle ou dimensionnelle, le trouble mental cause les symptômes. Dans le réseau, les symptômes se causent les uns les autres.\nMesurer l'intensité des symptômes, c'est le propre de l'approche dimensionnelle.",
+      "explication": "Les symptômes sont interconnectés et se causent entre eux : il n'y a plus de trouble au-dessus d'eux (sections 2 et 3).\nClasser les symptômes dans une catégorie, c'est l'approche catégorielle. Les situer sur un continuum, c'est l'approche dimensionnelle.\nUne cause unique : l'approche par réseau la rejette, les causes sont multifactorielles (section 8).",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dias 3-7",
       "origine": "generee",
@@ -632,8 +663,8 @@
       "notion": "INT-C05-N05",
       "type": "flash",
       "enonce": "Dans un réseau de symptômes, que représentent les nœuds, l'épaisseur des liens et leur couleur (verte ou rouge) ?",
-      "reponse": "Nœuds : les symptômes ou les plaintes.\nÉpaisseur : l'intensité de la relation.\nCouleur : corrélation positive (vert) ou négative (rouge).",
-      "explication": "Le réseau entier représente le trouble.",
+      "reponse": "① Nœuds : les symptômes, les plaintes\n② Épaisseur du lien : l'intensité de la relation\n③ Couleur du lien : corrélation positive (vert) ou négative (rouge)",
+      "explication": "L'épaisseur et la couleur sont des caractéristiques du lien. Le réseau entier représente le trouble (section 4).\nCorrélation positive : les deux symptômes augmentent ensemble. Négative : quand l'un diminue, l'autre augmente.",
       "difficulte": 1,
       "source": "INT, Approche par réseau, dias 9-10",
       "origine": "generee",
@@ -648,7 +679,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce qu'un symptôme « pont » ? Donne l'exemple du cours.",
       "reponse": "Un symptôme commun à deux troubles, qui relie leurs réseaux.\nExemple : l'insomnie ou la fatigue, entre la dépression et l'anxiété généralisée.",
-      "explication": "Il explique la comorbidité : il fait passer l'activation d'un réseau à l'autre.\nÀ ne pas confondre avec le symptôme central, le plus connecté dans un réseau.",
+      "explication": "La comorbidité, c'est-à-dire la présence de deux troubles chez une même personne, dépend du nombre de symptômes « pont » partagés (section 7).\nÀ ne pas confondre avec le symptôme central, le plus connecté dans un réseau (section 5).",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dias 19-23",
       "origine": "generee",
@@ -668,7 +699,7 @@
         "Comme la preuve que les deux troubles n'en font qu'un"
       ],
       "bonne": 1,
-      "explication": "Les interactions symptôme-symptôme ne s'arrêtent pas à la frontière du diagnostic : la comorbidité est une qualité intrinsèque du trouble mental.",
+      "explication": "Les interactions symptôme-symptôme ne s'arrêtent pas à la frontière du diagnostic : la comorbidité est une qualité intrinsèque du trouble mental (section 7).\nIntrinsèque : qui fait partie de sa nature.\nUne cause commune aux deux troubles ne convient pas : ce sont les symptômes qui se causent entre eux (section 3).",
       "difficulte": 1,
       "source": "INT, Approche par réseau, dias 21-22",
       "origine": "generee",
@@ -688,7 +719,7 @@
         "Les symptômes seulement"
       ],
       "bonne": 3,
-      "explication": "Seuls les symptômes sont dans le réseau. Les événements de la vie et les autres facteurs peuvent l'influencer, mais depuis le champ externe.",
+      "explication": "Seuls les symptômes sont dans le réseau. Les événements de la vie et les autres facteurs peuvent l'influencer, mais depuis le champ externe (sections 6 et 8).\nRéseau psychopathologique : le réseau de symptômes.",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dia 27",
       "origine": "generee",
@@ -700,9 +731,9 @@
       "id": "INT-C05-Q011",
       "notion": "INT-C05-N08",
       "type": "flash",
-      "enonce": "Champ externe : quelle différence entre Borsboom (2017) et Bortolon et Raffard (2019) ?",
-      "reponse": "Borsboom : facteur externe, par exemple les événements négatifs de la vie.\nBortolon et Raffard : plus inclusif, avec aussi le contexte culturel et historique et les processus psychologiques.",
-      "explication": "Dans les deux cas, ces facteurs influencent le réseau sans en faire partie. Ils agissent sur un symptôme ou sur plusieurs.",
+      "enonce": "Champ externe : comment Borsboom (2017), puis Bortolon et Raffard (2019), conçoivent-ils les facteurs qu'il contient ?",
+      "reponse": "① Borsboom\n« E », un facteur externe.\n② Bortolon et Raffard\n« Facteur », un terme plus inclusif.",
+      "explication": "Exemple de Borsboom : les événements négatifs de la vie.\nExemples de Bortolon et Raffard : ces événements, mais aussi le contexte culturel et historique, et les processus psychologiques.\nPoint commun : ces facteurs influencent le réseau sans en faire partie, et agissent sur un ou plusieurs symptômes (section 6).",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dias 16-17",
       "origine": "generee",
@@ -716,7 +747,7 @@
       "notion": "INT-C05-N01",
       "type": "ouverte",
       "enonce": "Expliquez l'approche par réseau et ses implications cliniques. Illustrez avec la comorbidité entre la dépression et l'anxiété généralisée.",
-      "reponse_modele": "① Le principe.\nLes troubles mentaux sont des systèmes dynamiques complexes. Ils émergent d'une interaction dynamique entre les symptômes, qui sont la cause les uns des autres.\nAu fil du temps, une boucle de rétroaction installe et maintient les symptômes : c'est le trouble.\n\n② La rupture.\nDans l'approche médicale, catégorielle ou dimensionnelle, le trouble cause les symptômes. Ici, le trouble est l'ensemble du réseau.\n\n③ Les concepts.\nLes nœuds sont les symptômes ; les liens, leurs relations, plus ou moins intenses.\nLe nœud central a le plus d'interconnexions.\nLe champ externe contient les facteurs qui influencent le réseau, comme les événements négatifs de la vie.\n\n④ La comorbidité.\nElle est une règle plutôt qu'une exception : les interactions entre symptômes ne s'arrêtent pas à la frontière du diagnostic.\nL'insomnie et la fatigue sont communes à la dépression et à l'anxiété généralisée. Ces symptômes « pont » relient les deux réseaux.\n\n⑤ Les implications cliniques.\nOn ne vise plus le trouble, mais les difficultés décrites par la personne et leurs interactions.\nOn cible les symptômes centraux et on crée des réseaux personnalisés.\nCibler un symptôme « pont », comme l'insomnie, peut avoir un effet plus large.",
+      "reponse_modele": "① Le principe.\nLes troubles mentaux sont des systèmes dynamiques complexes. Ils émergent d'une interaction dynamique entre les symptômes, qui sont la cause les uns des autres.\nAu fil du temps, une boucle de rétroaction installe et maintient les symptômes : c'est le trouble.\n\n② La rupture.\nDans l'approche médicale, catégorielle ou dimensionnelle, le trouble cause les symptômes. Ici, le trouble est l'ensemble du réseau.\n\n③ Les concepts.\nLes nœuds sont les symptômes ; les liens, leurs interactions, plus ou moins intenses.\nLe nœud central a le plus d'interconnexions.\nLe champ externe contient les facteurs qui influencent le réseau, comme les événements négatifs de la vie.\n\n④ La comorbidité.\nElle est une règle plutôt qu'une exception : les interactions entre symptômes ne s'arrêtent pas à la frontière du diagnostic.\nL'insomnie et la fatigue sont communes à la dépression et à l'anxiété généralisée. Ces symptômes « pont » relient les deux réseaux.\n\n⑤ Les implications cliniques.\nOn ne vise plus le trouble, mais les difficultés décrites par la personne et leurs interactions.\nOn cible les symptômes centraux et on crée des réseaux personnalisés.\nCibler un symptôme « pont », comme l'insomnie, peut avoir un effet plus large.",
       "criteres": [
         {
           "texte": "Principe : symptômes interconnectés, causes les uns des autres, boucle de rétroaction",
@@ -740,7 +771,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "L'effet plus large d'une intervention sur l'insomnie est un lien fait entre les symptômes « pont » et les implications cliniques.",
+      "explication": "Principe : section 3. Rupture : section 2. Concepts : sections 4 à 6. Comorbidité : section 7. Implications cliniques : section 9.\nL'effet plus large d'une intervention sur l'insomnie est un lien fait entre les symptômes « pont » (section 7) et les implications cliniques (section 9).",
       "difficulte": 3,
       "source": "INT, Approche par réseau, dias 1-23, 31",
       "origine": "generee",
@@ -754,8 +785,8 @@
       "notion": "INT-C05-N16",
       "type": "flash",
       "enonce": "Quelles sont les quatre implications cliniques de l'approche par réseau citées au cours ?",
-      "reponse": "① Viser les difficultés de la personne et leurs interactions, plus le trouble\n② Mieux cibler, par exemple les symptômes centraux\n③ Créer des réseaux personnalisés\n④ Cibler les symptômes « pont »",
-      "explication": "À ne pas confondre avec les quatre implications théoriques de Borsboom (2017).",
+      "reponse": "① Changer de cible\n② Mieux cibler les interventions\n③ Créer des réseaux personnalisés\n④ Cibler les symptômes « pont »",
+      "explication": "① La cible n'est plus le trouble, mais les difficultés décrites par la personne et leurs interactions.\n② Par exemple, sur les symptômes les plus centraux.\n③ La prise en charge est individualisée, sur mesure.\n④ L'effet thérapeutique peut être plus large (section 9).\nÀ ne pas confondre avec les quatre implications centrales de Borsboom (2017), section 8.",
       "difficulte": 3,
       "source": "INT, Approche par réseau, dia 31",
       "origine": "generee"
@@ -773,7 +804,7 @@
         "La boucle de rétroaction"
       ],
       "bonne": 2,
-      "explication": "La perte du travail est un événement négatif de la vie : elle influence le réseau sans être un symptôme.\nL'insomnie, les difficultés de concentration et la fatigue sont des nœuds du réseau.",
+      "explication": "La perte du travail est un événement négatif de la vie : elle influence le réseau sans être un symptôme (section 6).\nL'insomnie, les difficultés de concentration et la fatigue sont des nœuds du réseau, c'est-à-dire des symptômes.\nLa boucle de rétroaction relie des symptômes entre eux (section 3).",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dias 16, 28",
       "origine": "generee",
@@ -792,7 +823,7 @@
         "Un symptôme « pont »"
       ],
       "bonne": 0,
-      "explication": "Le deuil est un événement du champ externe. Il agit sur plusieurs symptômes : il est trans-symptôme.\nUn facteur symptôme-spécifique n'agirait que sur un seul symptôme. Un symptôme « pont » est un symptôme, pas un facteur externe.",
+      "explication": "Le deuil est un événement du champ externe. Il agit sur plusieurs symptômes : il est trans-symptôme (section 6).\nUn facteur symptôme-spécifique n'agirait que sur un seul symptôme. Un symptôme « pont » est un symptôme, pas un facteur externe (section 7).",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dias 16-17",
       "origine": "generee",
@@ -812,7 +843,7 @@
         "Le nombre de symptômes détermine la gravité du trouble"
       ],
       "bonne": 1,
-      "explication": "Un trouble correspond à un groupe de symptômes très liés entre eux au niveau causal.\nLes liens avec les symptômes d'autres troubles existent aussi, mais ils sont moins forts.",
+      "explication": "Un trouble correspond à un groupe de symptômes très liés entre eux au niveau causal (section 8).\nLes liens avec les symptômes d'autres troubles existent aussi, mais ils sont moins forts.",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dia 29",
       "origine": "generee",
@@ -825,8 +856,8 @@
       "notion": "INT-C05-N14",
       "type": "flash",
       "enonce": "Dans l'approche par réseau, comment des connexions entre symptômes finissent-elles par donner un trouble mental ?",
-      "reponse": "Au fil du temps, elles forment une boucle de rétroaction, qui installe et maintient les symptômes.",
-      "explication": "C'est la troisième implication de Borsboom (2017), les connexions causales directes.\nExemple : perte du travail → insomnie → difficultés de concentration → fatigue → dépression.",
+      "reponse": "Un symptôme en déclenche un autre, qui renforce à son tour le premier : c'est une boucle de rétroaction.\nAu fil du temps, elle installe et maintient les symptômes.",
+      "explication": "C'est la boucle de rétroaction (section 3), et la troisième implication de Borsboom (2017), les connexions causales directes (section 8).\nExemple : perte du travail → insomnie → difficultés de concentration → fatigue → dépression.\nInstaller : les symptômes deviennent durables. Maintenir : ils continuent, parce qu'ils se renforcent.",
       "difficulte": 2,
       "source": "INT, Approche par réseau, dias 6, 28",
       "origine": "generee",
