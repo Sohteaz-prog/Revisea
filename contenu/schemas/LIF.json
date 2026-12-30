@@ -1,7 +1,7 @@
 {
  "format": 1,
  "approche": "LIF",
- "mise_a_jour": "2026-12-27",
+ "mise_a_jour": "2026-12-30",
  "schemas": [
   {
    "id": "LIF-S01",
@@ -254,7 +254,7 @@
    "chapitre": "LIF-C05",
    "dias": "Troubles anxieux, dias 25, 65, 101",
    "image": "images/LIF-S20.svg",
-   "explication": "Dans l'enquête de santé belge 2023-2024, les **75 ans et plus** sont la tranche **la moins anxieuse** au score (6,7 %), **la plus médicamentée** (24,2 % ont pris un calmant ou un somnifère) et **la moins aidée** (4,3 % ont consulté). Donc moins de troubles déclarés, plus de **médicaments** et moins de **parole**. Le GAD-7 donne un **score**, pas un diagnostic.",
+   "explication": "Dans l'enquête de santé belge 2023-2024, les **75 ans et plus** sont la tranche **la moins anxieuse** au score (6,7 %), **la plus médicamentée** (24,2 % ont pris un calmant ou un somnifère) et **la moins aidée** (4,3 % ont consulté). Donc moins de troubles déclarés, plus de **médicaments** et moins de **parole**. Le GAD-7 mesure l'anxiété des deux dernières semaines : c'est un **score**, pas un diagnostic.",
    "notions": [
     "LIF-C05-N08"
    ]

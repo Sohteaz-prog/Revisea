@@ -4,7 +4,7 @@
   "chapitre": "LIF-C06",
   "ordre": 6,
   "titre": "Solitude des personnes âgées",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 36,
     "question": 34,
@@ -839,7 +839,7 @@
     {
       "id": "LIF-C06-N13",
       "titre": "Solitude des plus âgés",
-      "definition": "Les pertes sociales et les limitations physiques deviennent trop lourdes : on n'arrive plus à combler ses besoins sociaux.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "La balance bascule :\nCôté lourd : les pertes sociales et les limitations physiques, qui pèsent de plus en plus\nCôté léger : les besoins sociaux, d'autant plus importants, que la personne n'arrive plus à combler\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La balance bascule quand on ne peut plus compenser.",
       "auteurs": [
         "Pinquart et Sörensen (2001)"
@@ -1359,7 +1359,7 @@
       "id": "LIF-C06-Q002",
       "notion": "LIF-C06-N27",
       "type": "flash",
-      "enonce": "Quelles sont les cinq étapes de la prophétie auto-réalisatrice ?",
+      "enonce": "Quelles sont les cinq étapes de la prophétie auto-réalisatrice de la solitude ?",
       "reponse": "① Solitude\n② Hypervigilance aux menaces sociales\n③ Biais cognitif\n④ Comportement confirmatoire\n⑤ Interactions sociales négatives",
       "explication": "Biais cognitif : la personne retient surtout ses expériences négatives avec les autres. Sur dix échanges, elle se focalise sur le seul qui s'est mal passé, et le monde lui paraît menaçant.\nComportement confirmatoire : retrait, froideur, méfiance.\nL'autre devient froid à son tour : la solitude est renforcée, et le cercle repart.",
       "difficulte": 3,
@@ -1508,7 +1508,7 @@
       "type": "flash",
       "enonce": "Les personnes âgées sont-elles le groupe le plus seul ? Décrivez le lien entre l'âge et la solitude.",
       "reponse": "Non : le lien forme une courbe en U.\n① Élevée chez les jeunes\n② Basse ensuite, au plus bas vers 65-74 ans\n③ À nouveau élevée chez les plus âgés, à 85 ans et plus (« oldest old »)",
-      "explication": "Ces âges viennent de l'étude danoise.\nLa dia 25 (Lim et al., 2020) place la remontée dès 65 ans : voir l'écart signalé en section 6.",
+      "explication": "Ces âges viennent de l'étude danoise.\nUne autre source du cours (Lim et al., 2020) place la remontée dès 65 ans : voir l'écart signalé en section 6.",
       "difficulte": 1,
       "source": "Solitude dias 12, 26 ; podcast 21:48",
       "refs": [
@@ -1542,8 +1542,8 @@
       "notion": "LIF-C06-N13",
       "type": "flash",
       "enonce": "Pourquoi la solitude augmente-t-elle chez les plus âgés (« oldest old ») ?",
-      "reponse": "Les pertes sociales et les limitations physiques deviennent trop lourdes : la personne n'arrive plus à compenser pour combler ses besoins sociaux.",
-      "explication": "Exemple : une perte d'audition empêche de suivre la conversation de ses petits-enfants.",
+      "reponse": "La balance bascule :\nCôté lourd : les pertes sociales et les limitations physiques, qui pèsent de plus en plus\nCôté léger : les besoins sociaux, d'autant plus importants, que la personne n'arrive plus à combler",
+      "explication": "Exemple : une perte d'audition empêche de suivre la conversation de ses petits-enfants.\nImage de la balance : Étudier, puis Schémas, « Les pertes l'emportent ».",
       "difficulte": 2,
       "source": "Solitude dia 18 ; podcast 27:35",
       "refs": [
@@ -1685,7 +1685,7 @@
         "Leur taux de cortisol est plus élevé"
       ],
       "bonne": 3,
-      "explication": "C'est l'inverse : le risque de décès est plus élevé (+ 26 %), et cet effet est plus fort à l'âge moyen que chez les plus âgés.\nHolt-Lunstad et al. (2015) : effet plus net avant 65 ans en moyenne.\nLes quatre autres sont vraies : sommeil (dia 33), déclin cognitif (dia 36), détection de la menace et cortisol (dia 37).\nCortisol : la solitude est associée à une hausse, et donc à plus d'anxiété (podcast 47:41).\nPour le sommeil, l'article de Lim et al. (2020) parle de qualité, pas de durée : voir l'écart signalé en section 14.",
+      "explication": "C'est l'inverse : le risque de décès est plus élevé (+ 26 %), et cet effet est plus fort à l'âge moyen que chez les plus âgés (section 14).\nHolt-Lunstad et al. (2015) : effet plus net avant 65 ans en moyenne.\nLes quatre autres sont vraies : sommeil (section 14) ; déclin cognitif, détection de la menace et cortisol (section 15).\nCortisol : la solitude est associée à une hausse, et donc à plus d'anxiété.\nPour le sommeil, l'article de Lim et al. (2020) parle de qualité, pas de durée : voir l'écart signalé en section 14.",
       "difficulte": 3,
       "source": "Solitude dias 33, 36-37 ; podcast 39:22-48:54",
       "refs": [

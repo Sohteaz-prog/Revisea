@@ -4,7 +4,7 @@
   "chapitre": "LIF-C02",
   "ordre": 2,
   "titre": "Douleur",
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 23,
     "question": 32,
@@ -367,7 +367,7 @@
       "id": "LIF-C02-N04",
       "titre": "Douleur et psychopathologie",
       "definition": "Influence dans les deux sens : la douleur retentit sur la psychopathologie, et la psychopathologie modifie la perception et la gestion de la douleur.",
-      "idee_cle": "Environ quatre adultes sur dix en douleur chronique sont touchés par la dépression, et autant par l'anxiété.",
+      "idee_cle": "Chez les adultes en douleur chronique : 39 % de dépression et 40 % d'anxiété (Aaron et al., 2025).",
       "auteurs": [
         "Aaron et al. (2025)"
       ],
@@ -439,7 +439,7 @@
     {
       "id": "LIF-C02-N08",
       "titre": "Pratique clinique biopsychosociale",
-      "definition": "Deux ingrédients : élargir les perspectives et faire participer activement le patient et ses proches.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Deux ingrédients :\n① Élargir les perspectives, dans l'évaluation et dans l'intervention : dimensions biologique, psychologique et sociale abordées simultanément\n② Participation active du patient (et de ses proches)\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "On n'envoie plus chez le psy seulement après l'échec du traitement somatique.",
       "sources": [
         "Douleur dia 11"
@@ -601,7 +601,7 @@
     {
       "id": "LIF-C02-N17",
       "titre": "Sensibilisation à la douleur",
-      "definition": "Augmentation de la sensibilité à la douleur après une confrontation répétée, sans guérison ni amélioration.",
+      "definition": "Augmentation de la sensibilité à la douleur après une confrontation répétée avec la maladie et la souffrance, sans guérison ni amélioration.",
       "idee_cle": "On ne s'habitue pas à la douleur répétée.",
       "pieges": [
         "Ce n'est ni une habituation, ni une désensibilisation."
@@ -841,9 +841,9 @@
       "id": "LIF-C02-Q010",
       "notion": "LIF-C02-N08",
       "type": "flash",
-      "enonce": "Qu'est-ce que le modèle biopsychosocial change dans la pratique clinique ?",
-      "reponse": "① On élargit les perspectives : les trois dimensions sont abordées en même temps, en équipe.\n② Le patient et ses proches participent activement.",
-      "explication": "La simple prescription ne suffit pas.\nOn discute les représentations du patient, avec éducation et information.",
+      "enonce": "Quels sont les deux ingrédients d'une pratique clinique qui intègre le modèle biopsychosocial ?",
+      "reponse": "① Élargir les perspectives, dans l'évaluation et dans l'intervention : dimensions biologique, psychologique et sociale abordées simultanément\n② Participation active du patient (et de ses proches)",
+      "explication": "Perspectives : le travail est interdisciplinaire. On n'envoie plus le patient chez le psy après l'échec d'une intervention somatique.\nParticipation : la simple « prescription » ne suffit pas. On discute les écarts entre représentations profanes et scientifiques, avec éducation et information.\nLa relation thérapeutique en est profondément modifiée.",
       "difficulte": 2,
       "source": "Douleur dia 11",
       "origine": "generee"
@@ -874,9 +874,9 @@
       "id": "LIF-C02-Q013",
       "notion": "LIF-C02-N17",
       "type": "flash",
-      "enonce": "Que produit une douleur répétée, sans guérison ni amélioration ?",
+      "enonce": "Que produit une confrontation répétée avec la maladie et la souffrance, sans guérison ni amélioration ?",
       "reponse": "Une sensibilisation : la sensibilité à la douleur augmente.",
-      "explication": "Ce n'est ni une habituation, ni une désensibilisation.\nPrévenir la douleur, c'est empêcher cette sensibilisation.",
+      "explication": "Ce n'est ni une habituation, ni une désensibilisation.\nPrévenir la douleur, c'est empêcher cette sensibilisation.\nÀ ne pas confondre avec le besoin non satisfait (PTR, chapitre 9, section 2) : c'est lui qui revient souvent sous une autre forme, plus fréquente et plus intense.",
       "difficulte": 2,
       "source": "Douleur dia 25",
       "origine": "generee"
@@ -1025,13 +1025,12 @@
         "La douleur peut avoir des répercussions sur la psychopathologie",
         "La psychopathologie peut influencer la perception de la douleur",
         "La fibromyalgie est un exemple cité au cours",
-        "Environ quatre adultes sur dix en douleur chronique présentent une dépression",
         "Toutes ces réponses sont correctes",
         "Aucune de ces réponses n'est correcte"
       ],
-      "bonne": 4,
+      "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Le lien va dans les deux sens.\nLa fibromyalgie est citée, comme l'arthrite ou la migraine chronique.\nAaron et al. (2025) : 39 % pour la dépression, 40 % pour l'anxiété.",
+      "explication": "Le lien va dans les deux sens.\nLa fibromyalgie est citée, comme l'arthrite ou la migraine chronique.\nÀ connaître, sans l'apprendre par cœur : 39 % de dépression et 40 % d'anxiété chez les adultes en douleur chronique (Aaron et al., 2025).",
       "difficulte": 2,
       "source": "Douleur dias 6-7",
       "refs": [

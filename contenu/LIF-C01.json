@@ -4,7 +4,7 @@
   "chapitre": "LIF-C01",
   "ordre": 1,
   "titre": "Enfance et troubles du neurodéveloppement",
-  "mise_a_jour": "2026-12-25",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 28,
     "question": 31,
@@ -886,7 +886,7 @@
       "type": "flash",
       "enonce": "Pourquoi regrouper TDAH et TSA parmi les TND, alors que leurs symptômes sont si différents ?",
       "reponse": "Parce que les fonctions exécutives sont fortement impliquées dans les deux.",
-      "explication": "Le cours pose la question (dia 36), puis y répond par les fonctions exécutives (dia 37).",
+      "explication": "Section 11 : le cours pose la question, puis y répond par les fonctions exécutives.",
       "difficulte": 2,
       "source": "Enfant et adolescent dias 36-37",
       "origine": "generee"
@@ -955,7 +955,7 @@
       "type": "flash",
       "enonce": "Quels facteurs expliquent, selon le cours, une grande partie de la hausse des diagnostics d'autisme ?",
       "reponse": "① Population élargie : aussi les enfants hors institution\n② Critères diagnostiques plus larges : formes plus légères reconnues\n③ Sensibilisation accrue des professionnels et du public",
-      "explication": "Environ 60 % de la hausse selon la dia 35.\nOn compte et on repère autrement.",
+      "explication": "Environ 60 % de la hausse, selon le cours (section 10).\nOn compte et on repère autrement.",
       "difficulte": 2,
       "source": "Enfant et adolescent dia 35",
       "origine": "generee"

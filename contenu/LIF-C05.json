@@ -4,7 +4,7 @@
   "chapitre": "LIF-C05",
   "ordre": 5,
   "titre": "Troubles anxieux dans le vieillissement",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 38,
     "question": 34,
@@ -1339,7 +1339,7 @@
     {
       "id": "LIF-C05-N33",
       "titre": "TCC du TAG chez l'aîné",
-      "definition": "Efficacité selon la comparaison :\n① Liste d'attente (pas encore de traitement) : grand effet\n② Soins usuels (suivi habituel) : effet moyen\n③ Contrôle actif (autre prise en charge) : petit effet, non significatif",
+      "definition": "Efficacité selon la comparaison :\n① Liste d'attente (pas encore de traitement) : grand effet\n② Soins usuels (suivi habituel) : effet moyen\n③ Contrôle actif (autre prise en charge structurée, comme un soutien ou une discussion) : petit effet, non significatif",
       "idee_cle": "Faire quelque chose vaut mieux que ne rien faire, et l'effet dure.",
       "auteurs": [
         "Hall et al. (2016)",
@@ -1689,7 +1689,7 @@
         "Le moins d'anxiété, le plus de médicaments, le moins de consultations"
       ],
       "bonne": 3,
-      "explication": "6,7 % ont un score élevé au GAD-7, 24,2 % ont pris un calmant ou un somnifère, 4,3 % ont consulté dans l'année.\nLe GAD-7 donne un score, pas un diagnostic.",
+      "explication": "Le GAD-7 mesure l'anxiété des deux dernières semaines, en sept questions : nervosité, inquiétudes, difficulté à se détendre…\nScore de 0 à 21 ; à partir de 10, anxiété modérée à sévère. C'est un score, pas un diagnostic.\nChez les 75 ans et plus :\n• 6,7 % ont un score de 10 ou plus\n• 24,2 % ont pris un calmant ou un somnifère\n• 4,3 % ont consulté dans l'année",
       "difficulte": 1,
       "source": "Troubles anxieux dias 25, 65, 101-104",
       "refs": [
@@ -1846,7 +1846,7 @@
         "La TCC perd tout son avantage en six mois, même face à une liste d'attente"
       ],
       "bonne": 2,
-      "explication": "La liste d'attente, ce sont des personnes qui n'ont pas encore reçu le traitement.\nGrand effet face à elle (1,10), moyen face aux soins usuels (0,67), petit et non significatif face à un contrôle actif (0,42).\nÀ six mois, l'avantage tient face aux contrôles passifs.",
+      "explication": "Contrôle actif : le groupe de comparaison reçoit une autre prise en charge structurée, comme un soutien ou une discussion.\nLa liste d'attente, ce sont des personnes qui n'ont pas encore reçu le traitement.\nGrand effet face à elle (1,10), moyen face aux soins usuels (0,67), petit et non significatif face à un contrôle actif (0,42).\nÀ six mois, l'avantage tient face aux contrôles passifs.",
       "difficulte": 3,
       "source": "Troubles anxieux dias 83-84",
       "refs": [
@@ -2049,7 +2049,7 @@
       "type": "flash",
       "enonce": "Anxiété ou dépression : quels quatre repères aident à les distinguer ?",
       "reponse": "① Temps\nAnxiété : le futur, prévoir le pire\nDépression : le passé, ruminer\n② Phrase type\nAnxiété : « Et si quelque chose arrivait ? »\nDépression : « Plus rien ne changera. »\n③ Retrait\nAnxiété : par peur\nDépression : par perte d'intérêt ou d'énergie\n④ Sommeil\nAnxiété : insomnie d'endormissement\nDépression : réveil précoce",
-      "explication": "Devant une personne qui ne sort plus, on se demande pourquoi : elle a peur, ou elle n'en a plus envie ?\nFatigue, irritabilité et concentration sont communes aux deux : elles ne tranchent pas.\nLes quatre repères réunissent deux cours : Anxiété et dépression (dia 13) et Troubles anxieux (dia 73).",
+      "explication": "Devant une personne qui ne sort plus, on se demande pourquoi : elle a peur, ou elle n'en a plus envie ?\nFatigue, irritabilité et concentration sont communes aux deux : elles ne tranchent pas.\nLes quatre repères réunissent deux cours : Anxiété et dépression (LIF, chapitre 4, section 8) et Troubles anxieux (chapitre 5, section 24).",
       "difficulte": 2,
       "source": "Troubles anxieux dia 73 ; Anxiété et dépression dia 13",
       "origine": "generee"

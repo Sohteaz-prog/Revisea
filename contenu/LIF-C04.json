@@ -4,7 +4,7 @@
   "chapitre": "LIF-C04",
   "ordre": 4,
   "titre": "Dépression de la personne âgée",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 29,
     "question": 32,
@@ -184,7 +184,7 @@
     },
     {
       "titre": "14. Risque suicidaire",
-      "texte": "**Ne jamais banaliser les paroles de mort.** Le risque suicidaire **augmente avec l'âge**, surtout chez les **hommes** (cours oral, 57:26).\n\n#### Signaux d'alerte possibles\n\n1. Désespoir, perte de perspective.\n2. Sentiment d'**être un poids**.\n3. Discours d'**adieu**, mise en ordre des affaires.\n4. Retrait inhabituel.\n5. Idées de mort, propos suicidaires.\n6. Recherche d'un moyen ou scénario.\n\n#### Des questions directes et respectueuses\n\n- « Pensez-vous parfois que vous préféreriez ne plus être là ? »\n- « Avez-vous pensé à mettre fin à vos jours ? »\n- « Avez-vous imaginé comment ? »\n\n#### Vouloir mourir ou se donner la mort ?\n\nCe sont deux choses **différentes** (cours oral, 53:51 et 56:51). Une personne peut accepter de mourir parce qu'elle est **satisfaite de sa vie**. Une autre veut mettre fin à ses jours parce qu'elle est **épuisée**. On pose donc la question.\n\n#### Cinq points à explorer\n\n1. l'**intention** ;\n2. le **scénario** ;\n3. l'**accès aux moyens** ;\n4. les **antécédents** ;\n5. les **facteurs de protection**.\n\n**Attention** : le risque est aussi possible chez une personne avec une **démence** (**impulsivité**).\n\n**Risque immédiat** : ne pas laisser la personne seule, et organiser une **évaluation urgente** selon les procédures locales.",
+      "texte": "**Ne jamais banaliser les paroles de mort.** Le risque suicidaire **augmente avec l'âge**, surtout chez les **hommes** (cours oral, 57:26).\n\n#### Signaux d'alerte possibles\n\n1. Désespoir, perte de perspective.\n2. Sentiment d'**être un poids**.\n3. Discours d'**adieu**, mise en ordre des affaires.\n4. Retrait inhabituel.\n5. Idées de mort, propos suicidaires.\n6. Recherche d'un moyen ou scénario.\n\n#### Des questions directes et respectueuses\n\n- « Pensez-vous parfois que vous préféreriez ne plus être là ? »\n- « Avez-vous pensé à mettre fin à vos jours ? »\n- « Avez-vous imaginé comment ? »\n\n#### Vouloir mourir ou se donner la mort ?\n\nCe sont deux choses **différentes** (cours oral, 53:51 et 56:51). Une personne peut accepter de mourir parce qu'elle est **satisfaite de sa vie**. Une autre veut mettre fin à ses jours parce qu'elle est **épuisée**. On pose donc la question.\n\n#### Cinq points à explorer\n\n1. l'**intention** : la personne pense-t-elle à mettre fin à ses jours ?\n2. le **scénario** : a-t-elle imaginé comment ?\n3. l'**accès aux moyens** : a-t-elle de quoi le faire à sa portée ?\n4. les **antécédents** : a-t-elle déjà fait une tentative ?\n5. les **facteurs de protection** : qu'est-ce qui la retient (proches, raisons de vivre) ?\n\nLe cours cite seulement les cinq termes. Les explications des points 3 à 5 sont ajoutées pour comprendre.\n\n**Attention** : le risque est aussi possible chez une personne avec une **démence** (**impulsivité**).\n\n**Risque immédiat** : ne pas laisser la personne seule, et organiser une **évaluation urgente** selon les procédures locales.",
       "notions": [
         "LIF-C04-N21"
       ],
@@ -682,7 +682,7 @@
     {
       "id": "LIF-C04-N21",
       "titre": "Risque suicidaire de la personne âgée",
-      "definition": "À explorer :\n① intention\n② scénario\n③ accès aux moyens\n④ antécédents\n⑤ facteurs de protection",
+      "definition": "À explorer :\n① Intention : la personne pense-t-elle à mettre fin à ses jours ?\n② Scénario : a-t-elle imaginé comment ?\n③ Accès aux moyens : a-t-elle de quoi le faire à sa portée ?\n④ Antécédents : a-t-elle déjà fait une tentative ?\n⑤ Facteurs de protection : qu'est-ce qui la retient (proches, raisons de vivre) ?",
       "idee_cle": "On pose des questions directes et respectueuses, sans banaliser.",
       "pieges": [
         "Le risque est aussi possible en cas de démence (impulsivité)."
@@ -979,7 +979,7 @@
         "Aucun outil de dépistage n'existe pour cet âge"
       ],
       "bonne": 4,
-      "explication": "Faux : la GDS-15 est un outil de dépistage conçu pour les personnes âgées (dia 31).\nLe cours cite quatre raisons (dia 22) : attribution au vieillissement, présentation centrée sur le corps, humeur peu verbalisée, maladies et traitements multiples.",
+      "explication": "Faux : la GDS-15 est un outil de dépistage conçu pour les personnes âgées (section 15).\nLe cours cite quatre raisons (section 11) : attribution au vieillissement, présentation centrée sur le corps, humeur peu verbalisée, maladies et traitements multiples.",
       "difficulte": 2,
       "source": "Anxiété et dépression dias 22, 31",
       "origine": "generee"
@@ -1048,8 +1048,8 @@
       "notion": "LIF-C04-N21",
       "type": "flash",
       "enonce": "Face à des idées suicidaires, quels sont les cinq éléments à explorer ?",
-      "reponse": "① Intention\n② Scénario\n③ Accès aux moyens\n④ Antécédents\n⑤ Facteurs de protection",
-      "explication": "Les questions sont directes et respectueuses.\nEn cas de risque immédiat, on ne laisse pas la personne seule et on organise une évaluation urgente.",
+      "reponse": "① Intention : la personne pense-t-elle à mettre fin à ses jours ?\n② Scénario : a-t-elle imaginé comment ?\n③ Accès aux moyens : a-t-elle de quoi le faire à sa portée ?\n④ Antécédents : a-t-elle déjà fait une tentative ?\n⑤ Facteurs de protection : qu'est-ce qui la retient (proches, raisons de vivre) ?",
+      "explication": "Le cours cite seulement les cinq termes : ce sont eux qu'il faut retenir.\nLes questions 1 et 2 viennent de la même dia. Les trois autres sont des précisions ajoutées pour comprendre.\nLes questions sont directes et respectueuses.\nEn cas de risque immédiat, on ne laisse pas la personne seule et on organise une évaluation urgente.",
       "difficulte": 3,
       "source": "Anxiété et dépression dia 29",
       "origine": "generee"

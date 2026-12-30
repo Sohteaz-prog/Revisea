@@ -4,7 +4,7 @@
   "chapitre": "LIF-C03",
   "ordre": 3,
   "titre": "Introduction à la psychogérontologie",
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 28,
     "question": 30,
@@ -236,7 +236,7 @@
     },
     {
       "titre": "17. Soutenir les aidants",
-      "texte": "La **santé mentale** des aidants informels est **trop peu prise en considération**. Pourtant, un **soutien psychologique ou psychoéducatif individuel** est efficace.\n\n#### Mittelman et al. (2006)\n\n| | Services habituels | Services renforcés |\n|---|---|---|\n| **Jours avant l'entrée** en maison de repos | 874 | **1 203** |\n\n- **Coût** : environ **600 €**.\n- **Bénéfice** : environ **24 000 €**.\n\n> **Complément (Mittelman et al., 2006)** : l'étude porte sur les conjoints de malades d'Alzheimer. Quand elle tient compte de tous les facteurs, le délai gagné est de **557 jours**. L'effet passe surtout par le bien-être de l'aidant : soutien social, réaction aux troubles du comportement, humeur.\n\n#### Les rapports du KCE (centre belge d'expertise des soins de santé)\n\n- **2009 (111B)** : dans la maladie d'Alzheimer, l'efficacité de nombreuses interventions, avec ou sans médicaments, est **sujette à caution**, **sauf le soutien aux soignants**.\n- **2011 (160B)** : parmi les interventions non pharmacologiques, le **soutien et la formation des aidants** sont les mieux recommandés. Ils retardent notamment l'**institutionnalisation**.",
+      "texte": "La **santé mentale** des aidants informels est **trop peu prise en considération**. Pourtant, un **soutien psychologique ou psychoéducatif individuel** est efficace.\n\n#### Mittelman et al. (2006)\n\n| | Services habituels | Services renforcés |\n|---|---|---|\n| **Jours avant l'entrée** en maison de repos | 874 | **1 203** |\n\n- **Coût** : environ **600 €**.\n- **Bénéfice** : environ **24 000 €**.\n\n> **Complément (Mittelman et al., 2006)** : l'étude porte sur les conjoints de malades d'Alzheimer. Quand elle tient compte de tous les facteurs, le délai gagné est de **557 jours**. L'effet passe surtout par le bien-être de l'aidant : soutien social, réaction aux troubles du comportement, humeur.\n\n#### Les rapports du KCE (Centre fédéral d'expertise des soins de santé)\n\n- **2009 (111B)** : dans la maladie d'Alzheimer, l'efficacité de nombreuses interventions, avec ou sans médicaments, est **sujette à caution**, **sauf le soutien aux soignants**.\n- **2011 (160B)** : parmi les interventions non pharmacologiques, le **soutien et la formation des aidants** sont les mieux recommandés. Ils retardent notamment l'**institutionnalisation**.",
       "notions": [
         "LIF-C03-N25"
       ],
@@ -1358,7 +1358,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Mittelman et al. (2006) : 1 203 jours avant l'entrée, contre 874 avec les services habituels.\nLe coût est d'environ 600 €, pour un bénéfice d'environ 24 000 €.\nLe rapport du KCE de 2011 en fait l'intervention non pharmacologique la mieux recommandée.",
+      "explication": "Mittelman et al. (2006) : 1 203 jours avant l'entrée, contre 874 avec les services habituels.\nLe coût est d'environ 600 €, pour un bénéfice d'environ 24 000 €.\nKCE : Centre fédéral d'expertise des soins de santé, un organisme public belge qui fait des études pour aider à décider en matière de soins.\nSon rapport de 2011 en fait l'intervention non pharmacologique la mieux recommandée.",
       "difficulte": 2,
       "source": "Psychogérontologie dias 115-118",
       "refs": [
