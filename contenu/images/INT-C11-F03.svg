@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="Contrôle de la réalité et biais d&#x27;externalisation">
+<title>Contrôle de la réalité et biais d&#x27;externalisation</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="240" fill="#FFFFFF"/>
+<rect x="160" y="14" width="240" height="54" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="20" y="130" width="170" height="84" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="370" y="130" width="170" height="84" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="280" y="48" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contrôle de la réalité</text>
+<path d="M215,68 L130,126" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M345,68 L430,126" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M194,172 L364,172" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="105" y="165" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Interne</text>
+<text x="105" y="186" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ex. : imaginé</text>
+<text x="455" y="165" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Externe</text>
+<text x="455" y="186" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ex. : perçu</text>
+<text x="279" y="160" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">biais</text>
+<text x="279" y="195" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">d&#x27;externalisation</text>
+</svg>
