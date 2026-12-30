@@ -7,8 +7,8 @@
 <ellipse cx="280" cy="84" rx="136" ry="45" fill="#E6DCF8" fill-opacity="0.6" stroke="#7A4CCF" stroke-width="2"/>
 <ellipse cx="410" cy="84" rx="136" ry="45" fill="#D3C2F3" fill-opacity="0.55" stroke="#7A4CCF" stroke-width="2"/>
 <text x="74" y="90" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contrôles</text>
-<text x="280" y="80" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Groupes</text>
-<text x="280" y="99" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">religieux</text>
+<text paint-order="stroke" stroke="#E6DCF8" stroke-width="5" stroke-linejoin="round" x="280" y="80" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Groupes</text>
+<text paint-order="stroke" stroke="#E6DCF8" stroke-width="5" stroke-linejoin="round" x="280" y="99" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">religieux</text>
 <text x="484" y="90" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Psychotiques</text>
 <path d="M20,146 L540,146" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
 <text x="280" y="196" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Conviction : les groupes se recouvrent</text>
