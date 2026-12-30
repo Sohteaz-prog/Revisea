@@ -4,7 +4,7 @@
   "chapitre": "INT-C04",
   "ordre": 4,
   "titre": "Approche dimensionnelle",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 15,
     "question": 17,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Dimension ou catégorie ?",
-      "texte": "L'approche dimensionnelle est **opposée à l'approche catégorielle**.\n\n#### Deux façons de voir\n\n**Approche catégorielle**\n\n- Le diagnostic est **présent ou absent**.\n- Les troubles sont des entités **discrètes**, c'est-à-dire séparées les unes des autres.\n\n**Approche dimensionnelle**\n\n- Les individus sont « ordonnés » sur des **dimensions**, selon l'**intensité** de leurs caractéristiques ou de leurs symptômes.\n- Les états sont **continus**. Ils ne diffèrent pas par essence, mais se situent sur un **spectre**, par exemple entre le normal et le pathologique.\n\n#### Avantages de l'approche dimensionnelle\n\n1. Elle permet des **distinctions plus subtiles** que l'approche catégorielle.\n2. Elle permet de décrire les états psychopathologiques d'une façon **très détaillée et complexe**.\n3. Elle reconnaît d'autres caractéristiques, comme la **comorbidité** et l'**hétérogénéité** des troubles.\n\nLe cours l'illustre surtout avec les **idées délirantes**.¹",
+      "texte": "L'approche dimensionnelle est **opposée à l'approche catégorielle**.\n\n#### Approche catégorielle\n\n- Le diagnostic est présent ou absent.\n- Les troubles sont des entités **discrètes**, c'est-à-dire séparées les unes des autres.\n\n#### Approche dimensionnelle\n\n- Les symptômes sont placés sur une ligne continue, un **continuum**, plutôt qu'en présent / absent.¹\n- Les individus y sont « ordonnés » selon l'**intensité** de leurs caractéristiques ou de leurs symptômes. Cette ligne est une « dimension ».\n- Les états sont continus. Ils ne diffèrent pas par essence, mais se situent sur un **spectre** : il y a une continuité entre le normal et le pathologique.¹\n\n#### Avantages de l'approche dimensionnelle\n\n1. Elle permet des distinctions plus subtiles que l'approche catégorielle.\n2. Elle permet de décrire les états psychopathologiques d'une façon très détaillée et complexe.\n3. Elle reconnaît d'autres caractéristiques, comme la comorbidité et l'hétérogénéité des troubles.\n\nLe cours l'illustre surtout avec les idées délirantes.¹",
       "notions": [
         "INT-C04-N01",
         "INT-C04-N02"
@@ -24,21 +24,20 @@
       ]
     },
     {
-      "titre": "2. Idées délirantes : définition et prévalence",
-      "texte": "#### Définition\n\nLes idées délirantes sont des **convictions erronées**, maintenues **malgré la présence de preuves évidentes de leur irréalité**.\n\nElles ne sont **pas spécifiques à un trouble** ou à une catégorie psychiatrique. On les trouve dans la schizophrénie, les troubles de la personnalité, la dépression, les populations neurologiques…\n\n#### Prévalence dans la population normale\n\n- **Eaton et al. (1991)** : 4 à 8 %.\n- **Van Os et al. (2000)** : 16 %.\n- **Kendler et al. (1996)** : 28,4 %.\n- **Verdoux et al. (1998)** : 5 à 70 %. Par exemple, 10 % des personnes ont déjà eu le sentiment d'être victimes d'une conspiration, et 25 % celui d'être persécutées d'une manière ou d'une autre.\n\n**Ce qu'il faut en retenir** : les chiffres varient beaucoup d'une étude à l'autre, mais une partie importante de la population générale a déjà vécu ce type d'expérience.²\n\nIl y a donc une **continuité entre normalité et psychopathologie**.",
+      "titre": "2. Un exemple : les idées délirantes",
+      "texte": "Les idées délirantes servent ici d'exemple, pour illustrer le continuum. Elles sont étudiées pour elles-mêmes dans le chapitre 12.\n\n- Définition : des convictions erronées, maintenues malgré la présence de preuves évidentes de leur irréalité.\n- Elles ne sont pas spécifiques à un trouble ou à une catégorie psychiatrique.\n- On en trouve aussi dans la population normale : Eaton et al. (1991), 4 à 8 % ; Van Os et al. (2000), 16 % ; Kendler et al. (1996), 28,4 % ; Verdoux et al. (1998), 5 à 70 %. Ces chiffres ne sont pas à retenir.\n\nIl y a donc une **continuité entre normalité et psychopathologie**.",
       "notions": [
         "INT-C04-N03",
         "INT-C04-N04"
       ],
       "sources": [
         "INT, Approche dimensionnelle, dias 4-5",
-        "Notes de cours, module 4, p. 1",
-        "² Synthèse d'Amel, 2025-2026, p. 272"
+        "Notes de cours, module 4, p. 1"
       ]
     },
     {
       "titre": "3. Hiérarchie de la paranoïa (Freeman et al., 2005)",
-      "texte": "Cette pyramide illustre le continuum avec un seul thème : la paranoïa.\n\n![Hiérarchie de la paranoïa, cinq niveaux. Redessiné d'après Freeman et al. (2005), libellés traduits et raccourcis.](images/INT-C04-F01.svg)\n\n#### Les cinq niveaux, de bas en haut\n\n1. **Préoccupations d'évaluation sociale** : peur du rejet, sentiment de vulnérabilité, idée que le monde est potentiellement dangereux.\n2. **Idées de référence** : des gens parlent de moi, on me surveille.\n3. **Menace légère** : des gens cherchent à me causer une petite détresse, comme de l'irritation.\n4. **Menace modérée** : des gens font tout pour m'atteindre.\n5. **Menace sévère** : des gens cherchent à me causer un tort physique, psychologique ou social important ; complots connus d'un public plus large.\n\n#### Comment la lire\n\n- **En bas**, les formes sont innocentes et vécues par beaucoup de personnes.¹\n- **En haut**, les formes sont sévères et vécues par peu de personnes.¹\n- On passe d'un niveau à l'autre **sans rupture** : c'est l'idée de continuum.\n\n> **Complément (Freeman et al., 2005)** : l'étude porte sur une population non clinique. Pour les auteurs, les pensées soupçonneuses sont courantes, et les plus sévères se construiraient sur des préoccupations émotionnelles ordinaires.",
+      "texte": "Cette pyramide illustre le continuum avec un seul thème : la paranoïa.\n\n![Hiérarchie de la paranoïa, cinq niveaux. Redessiné d'après Freeman et al. (2005), libellés traduits et raccourcis.](images/INT-C04-F01.svg)\n\n#### Les cinq niveaux, de bas en haut\n\n1. Préoccupations d'évaluation sociale : peur du rejet, sentiment de vulnérabilité, idée que le monde est potentiellement dangereux.\n2. Idées de référence : des gens parlent de moi, on me surveille.\n3. Menace légère : des gens cherchent à me causer une petite détresse, comme de l'irritation.\n4. Menace modérée : des gens font tout pour m'atteindre.\n5. Menace sévère : des gens cherchent à me causer un tort physique, psychologique ou social important ; complots connus d'un public plus large.\n\n#### Comment la lire\n\n- En bas, les formes sont innocentes et vécues par **beaucoup** de personnes.¹\n- En haut, les formes sont sévères et vécues par **peu** de personnes.¹\n- Les niveaux se suivent en continuité.¹\n\n> **Complément (Freeman et al., 2005)** : l'étude porte sur une population non clinique. Pour les auteurs, les pensées soupçonneuses sont courantes, et les plus sévères se construiraient sur des préoccupations émotionnelles ordinaires.",
       "notions": [
         "INT-C04-N05"
       ],
@@ -52,7 +51,7 @@
     },
     {
       "titre": "4. Étude de Strauss (1969)",
-      "texte": "#### L'étude\n\n- **Participants** : 119 patients psychiatriques.\n- **Méthode** : on évalue leurs symptômes (idées délirantes, hallucinations) avec un système « **présent / absent** ».\n\n#### Le résultat\n\nPour beaucoup de symptômes, il est **difficile de décider** s'ils sont présents ou absents.\n\n- **Idées délirantes** : 142 sont « **questionnables** », 269 sont avérées.\n- **Patients** : 74 ont des idées délirantes questionnables, 91 des idées délirantes avérées.\n\n**Ce qu'il faut en retenir** : les cas douteux sont nombreux. Un système en « oui / non » laisse donc une grande zone grise.\n\n#### Deux implications\n\n1. **Implication méthodologique : un nouveau système d'évaluation.** Il faut éviter présence / absence, et utiliser une **dimension**.\n2. **Implication théorique : une nouvelle conceptualisation des symptômes.** Ce ne sont pas des catégories (« oui » ou « non »), mais plutôt des **points sur un continuum**, entre l'absence claire et la présence claire de l'idée délirante.\n\nPour ne pas les confondre : la première change la façon de **mesurer**, la seconde la façon de **penser** le symptôme.\n\n#### Ce que le cours ajoute\n\n- **Pourquoi une dimension ?** Le système est plus sophistiqué, plus fin, plus complexe. Il donne plus de nuances et beaucoup d'informations.\n- **Faut-il jeter les catégories ?** Non : on évite présence / absence, sans la « jeter à la poubelle ». On peut récolter l'information avec des dimensions **au début**, puis passer à une catégorie **ensuite**. Les deux sont **complémentaires**.\n- **Est-ce valable pour d'autres symptômes ?** Oui : les hallucinations et les idées délirantes sont des exemples. Le cours se demande si cela vaut pour tous les symptômes.\n\n#### Une dimension, ou des dimensions ?\n\n- Utiliser **une** dimension donne plus de **nuances**.\n- Utiliser **des** dimensions donne plus d'**informations**.\n\nPar exemple : de très fréquent à pas fréquent ; de peu convaincu à très convaincu.",
+      "texte": "#### L'étude\n\n- Participants : 119 patients psychiatriques.\n- Méthode : on évalue leurs symptômes (idées délirantes, hallucinations) avec un système « **présent / absent** ».\n\n#### Le résultat\n\nPour beaucoup de symptômes, il est **difficile de décider** s'ils sont présents ou absents.\n\n- Idées délirantes : 142 sont « questionnables », 269 sont avérées.\n- Patients : 74 ont des idées délirantes questionnables, 91 des idées délirantes avérées.\n\nCe qu'il faut en retenir : les cas douteux sont nombreux. Un système en « oui / non » laisse donc une grande zone grise.\n\n#### Implication méthodologique : un nouveau système d'évaluation\n\n- Il faut éviter présence / absence.\n- Il faut utiliser une **dimension**.\n\n#### Implication théorique : une nouvelle conceptualisation des symptômes\n\n- Les symptômes ne sont pas des catégories (« oui » ou « non »).\n- Ce sont plutôt des **points sur un continuum**, entre l'absence claire et la présence claire de l'idée délirante.\n\nPour ne pas les confondre : la première change la façon de mesurer, la seconde la façon de penser le symptôme.\n\n#### Pourquoi une dimension ?\n\nLe système est plus sophistiqué, plus fin et plus complexe. Il donne plus de nuances et beaucoup d'informations.\n\n#### Faut-il jeter les catégories ?\n\nNon : on évite présence / absence, sans la « jeter à la poubelle ». On peut récolter l'information avec des dimensions au début, puis passer à une catégorie ensuite. Les deux sont **complémentaires**.\n\n#### Est-ce valable pour d'autres symptômes ?\n\nOui : les hallucinations et les idées délirantes sont des exemples. Le cours se demande si cela vaut pour tous les symptômes.\n\n#### Une dimension, ou des dimensions ?\n\n- Utiliser une dimension donne plus de **nuances**.\n- Utiliser des dimensions donne plus d'**informations**.\n\nPar exemple : de très fréquent à pas fréquent ; de peu convaincu à très convaincu.",
       "notions": [
         "INT-C04-N06",
         "INT-C04-N07"
@@ -67,7 +66,7 @@
     },
     {
       "titre": "5. Le PDI : mesurer les idées délirantes avec des dimensions",
-      "texte": "Le **PDI** est le *Peters et al. Delusions Inventory* : un questionnaire sur les idées délirantes. On peut l'utiliser chez des patients, mais aussi dans la population générale.²\n\n#### Des exemples d'items\n\n- « Avez-vous déjà eu l'impression qu'il y avait un complot dirigé contre vous ? »\n- « Avez-vous déjà eu l'impression que l'on disait à la télé ou que l'on écrivait dans les journaux des choses spécialement pour vous ? »\n- « Vous est-il déjà arrivé de penser que les gens peuvent communiquer par télépathie ? »\n\nLe cours en montre quinze. Dix autres demandent si la personne a déjà eu l'impression :\n\n- que des gens insinuaient des choses ou parlaient avec un double sens ;\n- que certaines personnes n'étaient pas ce qu'elles semblaient être ;\n- que l'on cherchait volontairement à lui nuire ;\n- d'être quelqu'un de spécial, hors du commun ;\n- que des appareils électriques pouvaient influencer ses pensées à distance ;\n- d'avoir été élue par Dieu ;\n- que les gens la regardaient bizarrement à cause de son apparence ;\n- que ses pensées étaient enlevées de sa tête ;\n- d'avoir des pensées qu'elle ne reconnaissait pas comme les siennes ;\n- d'entendre ses pensées répétées, comme par un écho.\n\nLes deux derniers demandent :\n\n- si elle est souvent préoccupée par l'idée que son conjoint puisse être infidèle ;\n- si ses pensées ont déjà été si intenses qu'elle a craint que d'autres personnes puissent les entendre.\n\n#### Le principe\n\n1. La personne répond d'abord **oui ou non**.\n2. Si elle répond **non**, on passe à l'item suivant.\n3. Si elle répond **oui**, elle évalue **trois dimensions**, de 1 à 5.\n\n#### Les trois dimensions\n\n- La **détresse** : de « pas de détresse » à « beaucoup de détresse ».\n- La **préoccupation** : de « pas du tout préoccupé » (elle n'y pense presque jamais) à « très préoccupé » (elle y pense tout le temps).\n- La **conviction** : de « je n'y crois pas » à « j'y crois ».\n\nLe PDI combine donc une catégorie (oui / non) et des dimensions (lien fait avec l'étude de Strauss, 1969).",
+      "texte": "Le **PDI** est le *Peters et al. Delusions Inventory* : un questionnaire sur les idées délirantes. On peut l'utiliser chez des patients, mais aussi dans la population générale.²\n\nCette section présente l'outil. Il sert ensuite dans les deux études de Peters et al. : 1999a (section 6) et 1999b (section 7).\n\n#### Des exemples d'items\n\n- « Avez-vous déjà eu l'impression qu'il y avait un complot dirigé contre vous ? »\n- « Avez-vous déjà eu l'impression que l'on disait à la télé ou que l'on écrivait dans les journaux des choses spécialement pour vous ? »\n- « Vous est-il déjà arrivé de penser que les gens peuvent communiquer par télépathie ? »\n\nLe cours en montre quinze. Dix autres demandent si la personne a déjà eu l'impression :\n\n- que des gens insinuaient des choses ou parlaient avec un double sens ;\n- que certaines personnes n'étaient pas ce qu'elles semblaient être ;\n- que l'on cherchait volontairement à lui nuire ;\n- d'être quelqu'un de spécial, hors du commun ;\n- que des appareils électriques pouvaient influencer ses pensées à distance ;\n- d'avoir été élue par Dieu ;\n- que les gens la regardaient bizarrement à cause de son apparence ;\n- que ses pensées étaient enlevées de sa tête ;\n- d'avoir des pensées qu'elle ne reconnaissait pas comme les siennes ;\n- d'entendre ses pensées répétées, comme par un écho.\n\nLes deux derniers demandent :\n\n- si elle est souvent préoccupée par l'idée que son conjoint puisse être infidèle ;\n- si ses pensées ont déjà été si intenses qu'elle a craint que d'autres personnes puissent les entendre.\n\n#### Le principe\n\n1. La personne répond d'abord oui ou non.\n2. Si elle répond non, on passe à l'item suivant.\n3. Si elle répond oui, elle évalue trois dimensions, de 1 à 5.\n\n#### Les trois dimensions\n\n- La détresse : de « pas de détresse » à « beaucoup de détresse ».\n- La préoccupation : de « pas du tout préoccupé » (elle n'y pense presque jamais) à « très préoccupé » (elle y pense tout le temps).\n- La conviction : de « je n'y crois pas » à « j'y crois ».\n\nLe PDI combine donc une catégorie (oui / non) et des dimensions (lien fait avec l'étude de Strauss, 1969, section 4).",
       "notions": [
         "INT-C04-N08"
       ],
@@ -80,14 +79,14 @@
       ]
     },
     {
-      "titre": "6. Peters et al. (1999a) : personnes non cliniques et patients",
-      "texte": "#### Symptômes cliniques ou non cliniques ?\n\n- Les symptômes **cliniques** sont rapportés par des patients.²\n- Les symptômes **non cliniques** sont rapportés par des personnes sans diagnostic.²\n\n#### L'étude\n\n275 sujets normaux et 20 patients psychotiques remplissent le **PDI**.\n\n#### Les résultats\n\n| Score au PDI | Moyenne | Étendue |\n|---|---|---|\n| **Sujets normaux** | 9,7 | 0 à 31 |\n| **Patients** | 20,7 | 2 à 35 |\n\n1. Les patients psychotiques ont des scores **plus hauts**, y compris pour la détresse, la préoccupation et la conviction. C'est aussi le cas à deux autres échelles du tableau (personnalité schizotypique et pensée magique).\n2. Les variations dans les deux groupes sont **pratiquement identiques**.\n3. Il y a donc **deux distributions qui se recouvrent**.\n\n> **Écart avec la source (Peters et al., 1999a)** : le cours parle de variations « (écart type) » pratiquement identiques. Dans l'article, ce sont les **étendues** (0 à 31, 2 à 35). Les écarts types diffèrent : 6,7 et 9,0, dans le tableau que montre le cours. Le cours annonce 275 sujets normaux ; le score au PDI est calculé sur 272. La conclusion ne change pas : les distributions se recouvrent. Aucune question ne porte sur ce détail.\n\n#### Le même constat en 2004\n\n![Répartition des scores au PDI : personnes saines (bleu) et patients avec idées délirantes (rouge), d'après Peters et al. (2004). Figure reprise du cours.](images/INT-C04-F02.png)\n\n- La plupart des personnes saines ont un score bas, avec un pic à 3.\n- Mais **quelques personnes saines ont un score très haut**, et **quelques patients un score bas**.\n\n#### Le recouvrement\n\n![Les scores des personnes non cliniques et cliniques se recouvrent. Redessiné d'après le cours.](images/INT-C04-F03.svg)\n\nDans une approche catégorielle, il n'y aurait aucun recouvrement : les personnes seraient rangées dans deux boîtes distinctes.²\n\n> **Complément (Peters et al., 2004)** : 11 % des adultes sains ont un score plus haut que la moyenne des patients.",
+      "titre": "6. Peters et al. (1999a) : sujets normaux et patients psychotiques",
+      "texte": "Le cours oppose les symptômes cliniques et les symptômes non cliniques :\n\n- Symptômes **cliniques** : ils sont rapportés par des patients.²\n- Symptômes **non cliniques** : ils sont rapportés par des personnes sans diagnostic.²\n\n#### L'étude\n\n275 sujets normaux (groupe non clinique) et 20 patients psychotiques (groupe clinique) remplissent le PDI.\n\n#### Les résultats\n\n| Score au PDI | Moyenne | Étendue |\n|---|---|---|\n| Sujets normaux | 9,7 | 0 à 31 |\n| Patients psychotiques | 20,7 | 2 à 35 |\n\n1. Les patients psychotiques ont des scores **plus hauts**, y compris pour la détresse, la préoccupation et la conviction. C'est aussi le cas à deux autres échelles du tableau (personnalité schizotypique et pensée magique).\n2. Les variations dans les deux groupes sont pratiquement identiques.\n3. Il y a donc **deux distributions qui se recouvrent**.\n\n> **Écart avec la source (Peters et al., 1999a)** : le cours parle de variations « (écart type) » pratiquement identiques. Dans l'article, ce sont les **étendues** (0 à 31, 2 à 35). Les écarts types diffèrent : 6,7 et 9,0, dans le tableau que montre le cours. Le cours annonce 275 sujets normaux ; le score au PDI est calculé sur 272. La conclusion ne change pas : les distributions se recouvrent. Aucune question ne porte sur ce détail.\n\n#### Le même constat en 2004\n\n![Répartition des scores au PDI : personnes saines (bleu) et patients avec idées délirantes (rouge), d'après Peters et al. (2004). Figure reprise du cours.](images/INT-C04-F02.png)\n\n- La plupart des sujets sains ont un score bas, avec un pic à 3.\n- Mais quelques sujets sains ont un score très haut, et quelques patients un score bas.\n\n#### Le recouvrement\n\n![Les scores des personnes non cliniques et cliniques se recouvrent. Redessiné d'après le cours.](images/INT-C04-F03.svg)\n\n- Certains sujets sains présentent des symptômes sévères, et certains patients psychotiques des symptômes faibles.¹\n- La tendance reste pourtant différente : le groupe clinique se situe plus haut sur le continuum.¹ ²\n- Dans une approche catégorielle, il n'y aurait aucun recouvrement : les personnes seraient rangées dans deux boîtes distinctes.²\n\n> **Complément (Peters et al., 2004)** : 11 % des adultes sains ont un score plus haut que la moyenne des patients.",
       "notions": [
         "INT-C04-N09"
       ],
       "sources": [
         "INT, Approche dimensionnelle, dias 14-15, 19-22",
-        "Notes de cours, module 4, p. 2",
+        "¹ Notes de cours, module 4, p. 2",
         "² Synthèse d'Amel, 2025-2026, p. 274-275"
       ],
       "refs": [
@@ -96,8 +95,8 @@
       ]
     },
     {
-      "titre": "7. Peters et al. (1999b) : mouvements religieux et patients",
-      "texte": "#### L'étude\n\nLe **PDI** compare trois groupes :\n\n1. Des membres de **mouvements religieux nouveaux** (par exemple : Hare Krishna).\n2. Des **patients psychotiques** avec idées délirantes.\n3. Des **groupes contrôles** : sujets normaux non religieux, et sujets normaux religieux.\n\n#### Les résultats : mouvements religieux et patients\n\n| Pas de différence significative | Différence significative |\n|---|---|\n| Score **total** | Degré de **détresse** |\n| Degré de **conviction** | Degré de **préoccupation** |\n\nLes patients ont plus de détresse et sont plus préoccupés.²\n\nAutrement dit, les membres de mouvements religieux ont autant d'idées, et y croient autant. Ce qui change, c'est la **détresse** et la **préoccupation**.\n\n#### Les implications\n\n- **Une dimension** : les groupes se placent sur un même continuum, des sujets normaux aux membres de mouvements religieux, puis aux patients psychotiques.\n- **Des dimensions** : on peut différencier les groupes avec des dimensions différentes, comme la préoccupation et la détresse, et **pas simplement avec la présence** des idées (le score total).\n\n![Quand les groupes se recouvrent, et quand ils se séparent. Redessiné d'après trois schémas du cours.](images/INT-C04-F06.svg)\n\nLes groupes se recouvrent pour la conviction, mais se séparent pour la préoccupation et la détresse.",
+      "titre": "7. Peters et al. (1999b) : mouvements religieux et patients psychotiques",
+      "texte": "#### L'étude\n\nLe PDI compare trois groupes :\n\n1. Des membres de **mouvements religieux nouveaux** (par exemple : Hare Krishna).\n2. Des **patients psychotiques**, avec idées délirantes.\n3. Des groupes contrôles : sujets normaux non religieux, et sujets normaux religieux.\n\n#### Les résultats : mouvements religieux et patients psychotiques\n\n| Pas de différence significative | Différence significative |\n|---|---|\n| Score total | Degré de détresse |\n| Degré de conviction | Degré de préoccupation |\n\nLes patients psychotiques ont plus de détresse et sont plus préoccupés.²\n\nAutrement dit, les membres de mouvements religieux ont autant d'idées, et y croient autant. Ce qui change, c'est la **détresse** et la **préoccupation**.\n\n#### Les implications\n\n- Une dimension : les groupes se placent sur un même continuum, des sujets normaux aux membres de mouvements religieux, puis aux patients psychotiques.\n- Des dimensions : on peut différencier les groupes avec des dimensions différentes, comme la préoccupation et la détresse, et pas simplement avec la présence des idées (le score total).\n\n![Quand les groupes se recouvrent, et quand ils se séparent. Redessiné d'après trois schémas du cours.](images/INT-C04-F06.svg)\n\nSur les deux derniers schémas, les groupes religieux font partie des non cliniques (lien fait entre deux parties du cours). Les groupes se recouvrent pour la conviction, mais se séparent pour la préoccupation et la détresse.\n\nLe schéma de la conviction sert surtout à montrer le recouvrement. Il place les non cliniques vers « pas du tout convaincu », alors que les groupes religieux y croient autant que les patients psychotiques.",
       "notions": [
         "INT-C04-N10"
       ],
@@ -112,7 +111,7 @@
     },
     {
       "titre": "8. Hypothèse de continuum des idées délirantes",
-      "texte": "#### Le raisonnement\n\nOn trouve des **similitudes** entre les personnes non cliniques et les populations cliniques avec idées délirantes. D'où l'**hypothèse de continuum** : les idées délirantes s'étendent du normal au pathologique.\n\n#### L'idée centrale\n\n- Il n'y a **pas de différences qualitatives** entre les idées délirantes « cliniques » et « non cliniques ».\n- Il y a **plutôt des différences quantitatives**.\n\n**Qualitatif ou quantitatif ?** Une différence qualitative serait une différence de nature, comme deux boîtes séparées. Une différence quantitative est une différence de degré : fréquence, niveau de détresse, niveau de conviction…²\n\n#### Au-delà des idées délirantes\n\nL'hypothèse vaut aussi pour d'autres expériences ou états psychopathologiques : hallucinations, expériences dissociatives, dépression, phobie sociale…",
+      "texte": "#### Le raisonnement\n\nOn trouve des similitudes entre les personnes non cliniques et les populations cliniques avec idées délirantes. D'où l'**hypothèse de continuum** : les idées délirantes s'étendent du normal au pathologique.\n\n#### L'idée centrale\n\nEntre les idées délirantes « cliniques » et « non cliniques » :\n\n- il n'y a **pas de différences qualitatives** ;\n- il y a plutôt des **différences quantitatives**.\n\n#### Qualitatif ou quantitatif ?\n\n- Une différence qualitative serait une différence de nature, comme deux boîtes séparées.²\n- Une différence quantitative est une différence de degré : fréquence, niveau de détresse, niveau de conviction…² L'intensité des symptômes en fait partie : c'est elle qui ordonne les individus sur une dimension (section 1).\n\n#### Au-delà des idées délirantes\n\nL'hypothèse vaut aussi pour d'autres expériences ou états psychopathologiques : hallucinations, expériences dissociatives, dépression, phobie sociale…",
       "notions": [
         "INT-C04-N04",
         "INT-C04-N11"
@@ -124,7 +123,7 @@
     },
     {
       "titre": "9. Johns et Van Os (2001) : du diabète au seuil",
-      "texte": "Leur article s'intitule « La continuité des expériences psychotiques dans la population générale ».\n\n#### 1. L'analogie : la tolérance au glucose et le diabète\n\n1. La **tolérance au glucose** est une caractéristique répartie sur un **continuum** dans la population générale.\n2. Il faut traiter les cas pathologiques. On fixe donc des niveaux, **arbitraires**, et on crée une **catégorie** : le diabète.\n3. Le diabète est simplement un **extrême** d'une caractéristique qui existe dans la nature.\n4. Il faut donc étudier **tout le continuum** : les cas pathologiques **et** non pathologiques.\n\n#### 2. La même chose pour les idées délirantes\n\n- La caractéristique est la **propension aux idées délirantes**. Chacun se situe quelque part entre le normal et le pathologique.²\n- Le cas clinique correspond aux idées délirantes **problématiques**.\n- Il faut étudier à la fois les idées délirantes cliniques **et** non cliniques.\n\n#### 3. Deux modèles : continuité ou discontinuité\n\nLa question devient : quand les symptômes psychotiques augmentent, comment évolue le **besoin de soins**, c'est-à-dire le trouble ?\n\n![Deux modèles de la relation entre le niveau de symptômes psychotiques et le besoin de soins. Redessiné d'après le cours, libellés traduits ; la ligne « Seuil » est ajoutée.](images/INT-C04-F05.svg)\n\n**Modèle A, continuité**\n\n- La relation entre les symptômes et le trouble est **vraiment continue**.\n- Plus les symptômes augmentent, plus le besoin de soins augmente, **de façon régulière**.\n- Le cours **barre ce modèle**, jugé trop simpliste.¹\n\n**Modèle B, discontinuité**\n\n- La relation est **quasi continue** : c'est une relation « **continuum-seuil** » (*continuum-threshold relationship*).\n- Sous le seuil, le besoin de soins augmente peu.\n- Au-delà d'un **certain seuil**, le risque de psychose augmente de façon **exponentielle**.\n\n#### 4. Qu'est-ce qui fait passer le seuil ?\n\nDes facteurs importants pourraient être :\n\n- l'**exposition à des facteurs de risque** ;\n- le niveau de **détresse** et de **préoccupation** associé aux expériences de type psychotique.\n\nSans facteur de ce type, il n'y a pas de raison de devenir un cas clinique.²\n\n> **Écart avec la source (Johns et Van Os, 2001)** : l'article est plus nuancé. Il ne rejette pas le modèle A ; il dit que le modèle B est le plus probable « selon certains ». Il envisage aussi que les symptômes, au-delà d'une valeur critique, suffisent à créer un besoin de soins. Pour l'examen, la version du cours compte : le modèle B est retenu.\n\nDétresse et préoccupation sont aussi les deux dimensions qui séparent les patients des membres de mouvements religieux chez Peters et al. (1999b) (lien fait entre deux parties du cours).\n\n#### Le piège du mot « discontinuité »\n\nLe modèle B n'est **pas un retour aux catégories**. Les symptômes restent sur un continuum ; c'est le **besoin de soins** qui augmente brusquement à partir d'un seuil.",
+      "texte": "Leur article s'intitule « La continuité des expériences psychotiques dans la population générale ».\n\n#### 1. L'analogie : la tolérance au glucose et le diabète\n\n1. La tolérance au glucose est une caractéristique répartie sur un continuum dans la population générale.\n2. Il faut traiter les cas pathologiques. On fixe donc des niveaux, arbitraires, et on crée une **catégorie** : le diabète.\n3. Le diabète est simplement un **extrême** d'une caractéristique qui existe dans la nature.\n4. Il faut donc étudier **tout le continuum** : les cas pathologiques et non pathologiques.\n\n#### 2. La même chose pour les idées délirantes\n\n- La caractéristique est la **propension aux idées délirantes**. Chacun se situe quelque part entre le normal et le pathologique.²\n- Le cas clinique correspond aux idées délirantes problématiques.\n- Il faut étudier à la fois les idées délirantes cliniques et non cliniques.\n\n#### 3. Deux modèles : continuité ou discontinuité\n\nLa question devient : quand les symptômes psychotiques augmentent, comment évolue le **besoin de soins**, c'est-à-dire le trouble ?\n\n![Deux modèles de la relation entre le niveau de symptômes psychotiques et le besoin de soins. Redessiné d'après le cours, libellés traduits ; la ligne « Seuil » est ajoutée.](images/INT-C04-F05.svg)\n\n#### Modèle A, continuité\n\n- La relation entre les symptômes et le trouble est vraiment continue.\n- Plus les symptômes augmentent, plus le besoin de soins augmente, de façon régulière.\n- Le cours barre ce modèle, jugé trop simpliste.¹\n\n#### Modèle B, discontinuité\n\n- La relation est quasi continue : c'est une relation « **continuum-seuil** » (*continuum-threshold relationship*).\n- Sous le seuil, le besoin de soins augmente peu.\n- Au-delà d'un certain seuil, le risque de psychose augmente de façon **exponentielle**.\n\n#### 4. Qu'est-ce qui fait passer le seuil ?\n\nDes facteurs importants pourraient être :\n\n- l'exposition à des facteurs de risque ;\n- le niveau de détresse et de préoccupation associé aux expériences de type psychotique.\n\nSans facteur de ce type, il n'y a pas de raison de devenir un cas clinique.²\n\n> **Écart avec la source (Johns et Van Os, 2001)** : l'article est plus nuancé. Il ne rejette pas le modèle A ; il dit que le modèle B est le plus probable « selon certains ». Il envisage aussi que les symptômes, au-delà d'une valeur critique, suffisent à créer un besoin de soins. Pour l'examen, la version du cours compte : le modèle B est retenu.\n\nDétresse et préoccupation sont aussi les deux dimensions qui séparent les patients psychotiques des membres de mouvements religieux chez Peters et al. (1999b), section 7 (lien fait entre deux parties du cours).\n\n#### Le piège du mot « discontinuité »\n\nLe modèle B n'est pas un retour aux catégories. Les symptômes restent sur un continuum ; c'est le besoin de soins qui augmente brusquement à partir d'un seuil.",
       "notions": [
         "INT-C04-N12",
         "INT-C04-N13",
@@ -141,7 +140,7 @@
     },
     {
       "titre": "10. Van Os et al. (2009) : la psychose le long d'un continuum",
-      "texte": "![Psychose : variations le long d'un continuum. Redessiné d'après Van Os et al. (2009).](images/INT-C04-F04.svg)\n\nTrois ensembles sont emboîtés, du plus large au plus petit :\n\n1. Les **expériences de psychose** : 8 %.\n2. Les **symptômes de psychose** : 4 %.\n3. Les **troubles psychotiques** : 3 %.\n\n> **Complément (Van Os et al., 2009)** : les expériences peuvent exister sans détresse et sans demande d'aide. Les symptômes s'accompagnent d'une certaine détresse ou d'une demande d'aide, sans être forcément un trouble. Le trouble psychotique est le niveau clinique. Pour les auteurs, on passe de l'un à l'autre de façon continue.\n\n**Ce qu'il faut en retenir** : les troubles psychotiques sont une petite partie d'un phénomène plus large. Beaucoup de personnes ont des expériences de psychose sans avoir de trouble.\n\nLe cours montre ensuite la même figure debout. Elle rappelle alors la pyramide de Freeman et al. (2005) : large en bas, étroite en haut (interprétation, non expliquée dans le cours).",
+      "texte": "![Psychose : variations le long d'un continuum. Redessiné d'après Van Os et al. (2009).](images/INT-C04-F04.svg)\n\nTrois ensembles sont emboîtés, du plus large au plus petit :\n\n1. Les expériences de psychose : 8 %.\n2. Les symptômes de psychose : 4 %.\n3. Les troubles psychotiques : 3 %.\n\n> **Complément (Van Os et al., 2009)** : les expériences peuvent exister sans détresse et sans demande d'aide. Les symptômes s'accompagnent d'une certaine détresse ou d'une demande d'aide, sans être forcément un trouble. Le trouble psychotique est le niveau clinique. Pour les auteurs, on passe de l'un à l'autre de façon continue.\n\nCe qu'il faut en retenir : les troubles psychotiques sont une **petite partie** d'un phénomène plus large. Beaucoup de personnes ont des expériences de psychose sans avoir de trouble.\n\nLe cours montre ensuite la même figure debout. Elle rappelle alors la pyramide de Freeman et al. (2005), section 3 : large en bas, étroite en haut (interprétation, non expliquée dans le cours).",
       "notions": [
         "INT-C04-N15"
       ],
@@ -154,7 +153,7 @@
     },
     {
       "titre": "11. Vue d'ensemble : ce que chaque auteur apporte",
-      "texte": "| Auteurs | Apport à l'hypothèse de continuum |\n|---|---|\n| **Strauss (1969)** | « Présent / absent » ne suffit pas : il faut une dimension |\n| **Peters et al. (1999a)** | Les scores des patients et des sujets normaux se recouvrent |\n| **Peters et al. (1999b)** | Détresse et préoccupation distinguent les patients ; le score total et la conviction, non |\n| **Johns et Van Os (2001)** | Continuum avec un seuil : modèle B |\n| **Freeman et al. (2005)** | Cinq niveaux de paranoïa, du plus courant au plus rare |\n| **Van Os et al. (2009)** | Expériences, symptômes et troubles emboîtés |\n\nCe tableau regroupe des parties du chapitre.",
+      "texte": "| Auteurs | Apport à l'hypothèse de continuum |\n|---|---|\n| Strauss (1969) | « Présent / absent » ne suffit pas : il faut une dimension |\n| Peters et al. (1999a) | Les scores des sujets normaux et des patients psychotiques se recouvrent |\n| Peters et al. (1999b) | Détresse et préoccupation distinguent les patients psychotiques des mouvements religieux ; le score total et la conviction, non |\n| Johns et Van Os (2001) | Continuum avec un seuil : modèle B |\n| Freeman et al. (2005) | Pyramide : cinq niveaux de paranoïa, du plus courant (base) au plus rare (sommet) |\n| Van Os et al. (2009) | Expériences, symptômes et troubles emboîtés |\n\nCe tableau regroupe des parties du chapitre.",
       "notions": [
         "INT-C04-N05",
         "INT-C04-N06",
@@ -216,7 +215,7 @@
     {
       "id": "INT-C04-N01",
       "titre": "Approche dimensionnelle",
-      "definition": "Approche opposée à l'approche catégorielle : les individus sont ordonnés sur des dimensions, selon l'intensité de leurs caractéristiques ou symptômes.\nLes états sont continus : ils se situent sur un spectre, par exemple entre le normal et le pathologique.",
+      "definition": "① Approche catégorielle\nLe diagnostic est présent ou absent. Les troubles sont des entités discrètes, séparées.\n② Approche dimensionnelle\nLes symptômes sont sur une ligne continue. Les individus y sont ordonnés selon l'intensité de leurs caractéristiques ou symptômes.\nLes états se situent sur un spectre, en continuité entre le normal et le pathologique.",
       "idee_cle": "Un spectre, pas des boîtes.",
       "sources": [
         "INT, Approche dimensionnelle, dia 1",
@@ -260,7 +259,7 @@
     {
       "id": "INT-C04-N04",
       "titre": "Hypothèse de continuum",
-      "definition": "Il n'y a pas de différences qualitatives entre les idées délirantes cliniques et non cliniques, mais plutôt des différences quantitatives (de degré).\nElle vaut aussi pour les hallucinations, les expériences dissociatives, la dépression, la phobie sociale…",
+      "definition": "Il n'y a pas de différences qualitatives entre les idées délirantes cliniques et non cliniques, mais plutôt des différences quantitatives (de degré : intensité, fréquence, détresse…).\nElle vaut aussi pour les hallucinations, les expériences dissociatives, la dépression, la phobie sociale…",
       "idee_cle": "Une différence de degré, pas de nature.",
       "sources": [
         "INT, Approche dimensionnelle, dias 5, 30-32",
@@ -300,7 +299,7 @@
     {
       "id": "INT-C04-N06",
       "titre": "Étude de Strauss (1969)",
-      "definition": "119 patients psychiatriques, symptômes évalués en « présent / absent ».\nPour beaucoup de symptômes, il est difficile de décider : 142 idées délirantes questionnables, 269 avérées.\nDeux implications :\n① méthodologique : un nouveau système d'évaluation, avec une dimension ;\n② théorique : une nouvelle conceptualisation, des points sur un continuum.",
+      "definition": "119 patients psychiatriques, symptômes évalués en « présent / absent ».\nPour beaucoup de symptômes, il est difficile de décider : 142 idées délirantes questionnables, 269 avérées.\n① Implication méthodologique\nUn nouveau système d'évaluation : éviter présence / absence, utiliser une dimension.\n② Implication théorique\nUne nouvelle conceptualisation des symptômes : des points sur un continuum, pas des catégories.",
       "idee_cle": "La zone grise oblige à mesurer et à penser autrement.",
       "auteurs": [
         "Strauss (1969)"
@@ -362,7 +361,7 @@
     {
       "id": "INT-C04-N09",
       "titre": "Peters et al. (1999a)",
-      "definition": "275 sujets normaux et 20 patients psychotiques remplissent le PDI.\nLes patients ont des scores plus hauts, mais les deux distributions se recouvrent.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "275 sujets normaux et 20 patients psychotiques remplissent le PDI.\nLes patients psychotiques ont des scores plus hauts, mais les deux distributions se recouvrent : certains sujets normaux ont un score élevé, certains patients un score bas.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Des moyennes différentes, des distributions qui se recouvrent.",
       "auteurs": [
         "Peters et al. (1999a)"
@@ -384,7 +383,7 @@
     {
       "id": "INT-C04-N10",
       "titre": "Peters et al. (1999b)",
-      "definition": "Le PDI compare des membres de mouvements religieux nouveaux, des patients psychotiques et des groupes contrôles.\nMouvements religieux et patients :\npas de différence pour le score total et la conviction ;\ndifférence pour la détresse et la préoccupation, plus fortes chez les patients.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Le PDI compare des membres de mouvements religieux nouveaux, des patients psychotiques et des groupes contrôles.\nMouvements religieux et patients psychotiques :\npas de différence pour le score total et la conviction ;\ndifférence pour la détresse et la préoccupation, plus fortes chez les patients psychotiques.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Autant d'idées, autant de conviction, mais pas la même détresse.",
       "auteurs": [
         "Peters et al. (1999b)"
@@ -408,7 +407,7 @@
     {
       "id": "INT-C04-N11",
       "titre": "Différence qualitative ou quantitative",
-      "definition": "Qualitative : différence de nature, comme deux boîtes séparées.\nQuantitative : différence de degré (fréquence, détresse, conviction…).\nL'hypothèse de continuum retient la seconde.",
+      "definition": "① Différence qualitative\nUne différence de nature, comme deux boîtes séparées.\n② Différence quantitative\nUne différence de degré : intensité, fréquence, détresse, conviction…\nL'hypothèse de continuum retient la seconde.",
       "idee_cle": "Nature ou degré.",
       "sources": [
         "INT, Approche dimensionnelle, dia 32",
@@ -443,7 +442,7 @@
     {
       "id": "INT-C04-N13",
       "titre": "Modèles de continuité et de discontinuité",
-      "definition": "Relation entre le niveau de symptômes psychotiques et le besoin de soins :\nA. Continuité : relation vraiment continue, le besoin augmente régulièrement. Modèle écarté, trop simpliste.\nB. Discontinuité : relation quasi continue, « continuum-seuil ». Au-delà d'un certain seuil, le risque de psychose augmente de façon exponentielle.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Relation entre le niveau de symptômes psychotiques et le besoin de soins.\nA. Continuité\nRelation vraiment continue : le besoin augmente régulièrement. Modèle écarté, jugé trop simpliste.\nB. Discontinuité\nRelation quasi continue, « continuum-seuil ». Au-delà d'un certain seuil, le risque de psychose augmente de façon exponentielle.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Le modèle retenu est B : un continuum avec un seuil.",
       "auteurs": [
         "Johns et Van Os (2001)"
@@ -509,8 +508,8 @@
       "notion": "INT-C04-N06",
       "type": "flash",
       "enonce": "Quelles sont les deux implications de l'étude de Strauss (1969), l'une méthodologique et l'autre théorique ?",
-      "reponse": "Méthodologique : un nouveau système d'évaluation, qui évite présence / absence et utilise une dimension.\nThéorique : une nouvelle conceptualisation des symptômes, comme des points sur un continuum et non des catégories.",
-      "explication": "La première change la façon de mesurer, la seconde la façon de penser le symptôme.\nLe sujet est tombé en janvier 2024, en question ouverte.",
+      "reponse": "① Implication méthodologique\nUn nouveau système d'évaluation : éviter présence / absence, utiliser une dimension.\n② Implication théorique\nUne nouvelle conceptualisation : des points sur un continuum, pas des catégories.",
+      "explication": "La première change la façon de mesurer, la seconde la façon de penser le symptôme (section 4).\nLe sujet est tombé en janvier 2024, en question ouverte.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 9",
       "origine": "generee",
@@ -522,9 +521,9 @@
       "id": "INT-C04-Q002",
       "notion": "INT-C04-N13",
       "type": "flash",
-      "enonce": "Johns et Van Os (2001) : quelle est la différence entre le modèle de continuité (A) et le modèle de discontinuité (B) ?",
-      "reponse": "A. Continuité : le besoin de soins augmente régulièrement avec les symptômes.\nB. Discontinuité : relation quasi continue, avec un seuil. Au-delà, le risque de psychose augmente de façon exponentielle.",
-      "explication": "Le modèle retenu est B. Le cours barre le modèle A, trop simpliste.\nDans les deux cas, on relie le niveau de symptômes psychotiques au besoin de soins (au trouble).",
+      "enonce": "Johns et Van Os (2001) proposent deux modèles de la relation entre les symptômes psychotiques et le besoin de soins. Explique chacun : A. continuité ; B. discontinuité.",
+      "reponse": "A. Continuité\nLe besoin de soins augmente régulièrement avec les symptômes.\nB. Discontinuité\nLa relation est quasi continue, avec un seuil. Au-delà, le risque de psychose augmente de façon exponentielle.",
+      "explication": "La différence : le seuil. Le modèle retenu est B ; le cours barre le modèle A, jugé trop simpliste (section 9).\nExponentielle : de plus en plus vite.\nBesoin de soins : ici, le fait d'avoir un trouble qui demande une aide.",
       "difficulte": 3,
       "source": "INT, Approche dimensionnelle, dias 40-43",
       "origine": "generee",
@@ -538,7 +537,7 @@
       "type": "flash",
       "enonce": "Que dit l'hypothèse de continuum des idées délirantes ?",
       "reponse": "Entre les idées délirantes cliniques et non cliniques, il n'y a pas de différences qualitatives, mais plutôt des différences quantitatives.",
-      "explication": "Qualitatif : différence de nature. Quantitatif : différence de degré, comme la fréquence ou la détresse.",
+      "explication": "Qualitatif : différence de nature. Quantitatif : différence de degré, comme l'intensité, la fréquence ou la détresse.\nL'hypothèse vaut aussi pour d'autres états : hallucinations, expériences dissociatives, dépression, phobie sociale (section 8).",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 32",
       "origine": "generee"
@@ -568,7 +567,7 @@
         }
       ],
       "longueur": "10 à 12 lignes",
-      "explication": "Les nombres exacts (119, 142, 269) ne sont pas indispensables : l'idée des cas « questionnables » suffit.\nSujet tombé en janvier 2024.",
+      "explication": "Les nombres exacts (119, 142, 269) ne sont pas indispensables : l'idée des cas « questionnables », c'est-à-dire douteux, suffit (section 4).\nSujet tombé en janvier 2024.",
       "difficulte": 3,
       "source": "Examen janvier 2024, Q3 ; INT, Approche dimensionnelle, dias 8-12",
       "origine": "examen",
@@ -581,7 +580,7 @@
       "notion": "INT-C04-N13",
       "type": "ouverte",
       "enonce": "Expliquez l'hypothèse du continuum selon Johns et Van Os (2001), en comparant leurs modèles de continuité et de discontinuité.",
-      "reponse_modele": "① L'hypothèse.\nLes expériences psychotiques existent dans la population générale, du normal au pathologique.\nEntre idées délirantes cliniques et non cliniques, les différences sont quantitatives, pas qualitatives.\n\n② L'analogie.\nLa tolérance au glucose varie sur un continuum. Pour traiter, on fixe un niveau arbitraire et on crée une catégorie : le diabète, qui est un extrême.\nDe même, il faut étudier tout le continuum des idées délirantes, cliniques et non cliniques.\n\n③ Le modèle A, continuité.\nLe besoin de soins augmente régulièrement avec le niveau de symptômes psychotiques. Ce modèle est trop simpliste.\n\n④ Le modèle B, discontinuité.\nLa relation est quasi continue : c'est un continuum avec un seuil. Au-delà du seuil, le risque de psychose augmente de façon exponentielle.\nCe n'est pas un retour aux catégories : les symptômes restent sur un continuum.\n\n⑤ Ce qui fait passer le seuil.\nL'exposition à des facteurs de risque, et le niveau de détresse et de préoccupation. Ces deux dimensions distinguent aussi les patients des membres de mouvements religieux (Peters et al., 1999b).",
+      "reponse_modele": "① L'hypothèse.\nLes expériences psychotiques existent dans la population générale, du normal au pathologique.\nEntre idées délirantes cliniques et non cliniques, les différences sont quantitatives, pas qualitatives.\n\n② L'analogie.\nLa tolérance au glucose varie sur un continuum. Pour traiter, on fixe un niveau arbitraire et on crée une catégorie : le diabète, qui est un extrême.\nDe même, il faut étudier tout le continuum des idées délirantes, cliniques et non cliniques.\n\n③ Le modèle A, continuité.\nLe besoin de soins augmente régulièrement avec le niveau de symptômes psychotiques. Ce modèle est trop simpliste.\n\n④ Le modèle B, discontinuité.\nLa relation est quasi continue : c'est un continuum avec un seuil. Au-delà du seuil, le risque de psychose augmente de façon exponentielle.\nCe n'est pas un retour aux catégories : les symptômes restent sur un continuum.\n\n⑤ Ce qui fait passer le seuil.\nL'exposition à des facteurs de risque, et le niveau de détresse et de préoccupation. Ces deux dimensions distinguent aussi les patients psychotiques des membres de mouvements religieux (Peters et al., 1999b).",
       "criteres": [
         {
           "texte": "Hypothèse : continuum du normal au pathologique, différences quantitatives",
@@ -605,7 +604,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Sujet tombé en août 2026. Les étudiants citaient un autre titre d'article ; celui du cours est « The continuity of psychotic experiences in the general population ».\nLe lien avec Peters et al. (1999b) relie deux parties du cours.",
+      "explication": "Sujet tombé en août 2026. Les étudiants citaient un autre titre d'article ; celui du cours est « The continuity of psychotic experiences in the general population ».\nL'hypothèse est en section 8, l'analogie et les deux modèles en section 9.\nLe lien avec Peters et al. (1999b), section 7, relie deux parties du cours : la détresse et la préoccupation y distinguent les patients psychotiques.",
       "difficulte": 3,
       "source": "BDQ août 2026, question ouverte ; INT, Approche dimensionnelle, dias 32-43",
       "origine": "examen",
@@ -626,7 +625,7 @@
         "Le score total et la préoccupation"
       ],
       "bonne": 1,
-      "explication": "Les patients ont plus de détresse et de préoccupation.\nLe score total et la conviction ne diffèrent pas : les membres de mouvements religieux ont autant d'idées, et y croient autant.",
+      "explication": "Les patients psychotiques ont plus de détresse et de préoccupation (section 7).\nLe score total et la conviction ne diffèrent pas : les membres de mouvements religieux ont autant d'idées, et y croient autant.\nPDI : questionnaire sur les idées délirantes (section 5). Préoccupation : combien de fois la personne y pense.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 25",
       "origine": "generee",
@@ -639,8 +638,8 @@
       "notion": "INT-C04-N01",
       "type": "flash",
       "enonce": "Quelle est la différence entre une approche catégorielle et une approche dimensionnelle ?",
-      "reponse": "Catégorielle : le diagnostic est présent ou absent ; les troubles sont des entités discrètes.\nDimensionnelle : les individus sont ordonnés selon l'intensité de leurs symptômes ; les états sont continus.",
-      "explication": "Ordonner les individus sur un spectre permet des distinctions plus subtiles.",
+      "reponse": "① Approche catégorielle\nLe diagnostic est présent ou absent. Les troubles sont des entités discrètes.\n② Approche dimensionnelle\nLes symptômes sont sur un continuum, selon leur intensité.",
+      "explication": "Discrètes : séparées les unes des autres. Continuum : ligne continue, ici du normal au pathologique.\nOrdonner les individus sur un spectre permet des distinctions plus subtiles (section 1).",
       "difficulte": 1,
       "source": "INT, Approche dimensionnelle, dia 1",
       "origine": "generee"
@@ -651,7 +650,7 @@
       "type": "flash",
       "enonce": "PDI (Peters et al. Delusions Inventory) : quand une personne répond « oui » à un item, quelles trois dimensions évalue-t-elle ensuite ?",
       "reponse": "① La détresse\n② La préoccupation\n③ La conviction",
-      "explication": "Chaque dimension va de 1 à 5. Avec un « non », on passe à l'item suivant.",
+      "explication": "Chaque dimension va de 1 à 5. Avec un « non », on passe à l'item suivant (section 5).\nPréoccupation : combien de fois la personne y pense. Conviction : à quel point elle y croit.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dias 17-18",
       "origine": "generee",
@@ -671,7 +670,7 @@
         "Le besoin de soins cesse d'augmenter"
       ],
       "bonne": 1,
-      "explication": "C'est une relation « continuum-seuil » : quasi continue, puis une augmentation brusque.\nUne augmentation régulière correspond au modèle A. Le mot « discontinuité » porte sur le besoin de soins : les symptômes restent sur un continuum.",
+      "explication": "C'est une relation « continuum-seuil » : quasi continue, puis une augmentation brusque (section 9).\nUne augmentation régulière correspond au modèle A. Le mot « discontinuité » porte sur le besoin de soins : les symptômes restent sur un continuum.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dias 42-43",
       "origine": "generee",
@@ -691,7 +690,7 @@
         "La catégorie est un extrême d'une caractéristique continue"
       ],
       "bonne": 3,
-      "explication": "La tolérance au glucose est continue. On fixe un niveau, arbitraire, pour pouvoir traiter : la catégorie « diabète » en est un extrême.\nLes idées délirantes suivent la même logique, d'où l'intérêt d'étudier aussi les formes non cliniques.",
+      "explication": "La tolérance au glucose (la façon dont le corps gère le sucre) est continue. On fixe un niveau, arbitraire, pour pouvoir traiter : la catégorie « diabète » en est un extrême (section 9).\nLes idées délirantes suivent la même logique, d'où l'intérêt d'étudier aussi les formes non cliniques.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dias 35-37",
       "origine": "generee",
@@ -705,13 +704,13 @@
       "type": "qcm",
       "enonce": "Peters et al. (1999a) comparent 275 sujets normaux et 20 patients psychotiques avec le PDI. Que montrent les résultats ?",
       "choix": [
-        "Les deux groupes ont les mêmes scores",
-        "Les patients ont des scores plus hauts, sans recouvrement",
-        "Les patients ont des scores plus hauts, avec un recouvrement",
-        "Seuls les patients rapportent des idées délirantes"
+        "Les deux groupes ont en moyenne les mêmes scores",
+        "Les patients psychotiques ont des scores plus hauts, sans recouvrement",
+        "Les patients psychotiques ont des scores plus hauts, avec un recouvrement",
+        "Seuls les patients psychotiques répondent « oui » à des items du PDI"
       ],
       "bonne": 2,
-      "explication": "Les patients ont en moyenne des scores plus hauts, mais certaines personnes saines ont un score élevé et certains patients un score bas.\nC'est ce recouvrement qui soutient l'hypothèse de continuum.",
+      "explication": "Les patients psychotiques ont en moyenne des scores plus hauts. Mais certains sujets normaux ont un score élevé, et certains patients un score bas : c'est le recouvrement (section 6).\nLes sujets normaux répondent donc aussi « oui » à des items : leur moyenne est de 9,7.\nCe recouvrement soutient l'hypothèse de continuum (section 8). PDI : questionnaire sur les idées délirantes (section 5).",
       "difficulte": 1,
       "source": "INT, Approche dimensionnelle, dias 19-22",
       "origine": "generee",
@@ -731,7 +730,7 @@
         "Elle ne peut pas être évaluée avec le PDI"
       ],
       "bonne": 2,
-      "explication": "L'expérience de Karim est non clinique. Selon l'hypothèse, elle diffère de l'expérience clinique par le degré : ici, la détresse et la préoccupation sont faibles.\nUne différence de nature serait une différence qualitative, que l'hypothèse écarte.",
+      "explication": "L'expérience de Karim est non clinique. Selon l'hypothèse, elle diffère de l'expérience clinique par le degré : ici, la détresse et la préoccupation sont faibles (sections 7 et 8).\nUne différence de nature serait une différence qualitative, que l'hypothèse écarte.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dias 25-32",
       "origine": "generee"
@@ -750,7 +749,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Le cours cite les trois avantages.",
+      "explication": "Le cours cite les trois avantages (section 1).\nComorbidité : plusieurs troubles chez une même personne. Hétérogénéité : des personnes avec le même diagnostic ont des symptômes différents.",
       "difficulte": 1,
       "source": "INT, Approche dimensionnelle, dia 1",
       "origine": "generee"
@@ -766,7 +765,7 @@
         "Les membres de mouvements religieux ont peu de détresse"
       ],
       "bonne": 0,
-      "explication": "Beaucoup d'idées délirantes étaient « questionnables » : on ne pouvait pas trancher entre présent et absent.\nLes groupes religieux et la détresse viennent de Peters et al. (1999b).",
+      "explication": "Beaucoup d'idées délirantes étaient « questionnables » : on ne pouvait pas trancher entre présent et absent (section 4).\nLes groupes religieux et la détresse viennent de Peters et al. (1999b), section 7.",
       "difficulte": 1,
       "source": "INT, Approche dimensionnelle, dia 8",
       "origine": "generee",
@@ -780,7 +779,7 @@
       "type": "flash",
       "enonce": "Johns et Van Os (2001) : qu'est-ce qui pourrait expliquer le changement brusque au-delà du seuil ?",
       "reponse": "① L'exposition à des facteurs de risque\n② Le niveau de détresse associé aux expériences\n③ Le niveau de préoccupation associé aux expériences",
-      "explication": "La détresse et la préoccupation distinguent aussi les patients des membres de mouvements religieux chez Peters et al. (1999b).",
+      "explication": "Facteur de risque : ce qui augmente la probabilité d'avoir le trouble. Le cours dit « pourrait » : ce sont des pistes (section 9).\nLa détresse et la préoccupation distinguent aussi les patients psychotiques des membres de mouvements religieux chez Peters et al. (1999b), section 7.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 43",
       "origine": "generee",
@@ -800,7 +799,7 @@
         "Les menaces sévères et les complots"
       ],
       "bonne": 1,
-      "explication": "À la base : des préoccupations d'évaluation sociale (peur du rejet, vulnérabilité), innocentes et vécues par beaucoup de personnes.\nEn montant : idées de référence, puis menaces légère, modérée et sévère, de plus en plus rares.",
+      "explication": "À la base : des préoccupations d'évaluation sociale (peur du rejet, vulnérabilité), innocentes et vécues par beaucoup de personnes (section 3).\nEn montant : idées de référence (croire que des gens parlent de soi ou nous surveillent), puis menaces légère, modérée et sévère, de plus en plus rares.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 6",
       "origine": "generee",
@@ -814,7 +813,7 @@
       "type": "flash",
       "enonce": "Selon le cours, qu'apporte une dimension, et qu'apportent plusieurs dimensions, pour évaluer un symptôme ?",
       "reponse": "Une dimension : plus de nuances.\nDes dimensions : plus d'informations.",
-      "explication": "Exemple : la conviction seule nuance ; en ajoutant la détresse et la préoccupation, on voit ce qui distingue les patients (Peters et al., 1999b).\nLes catégories ne sont pas rejetées : on peut récolter l'information avec des dimensions, puis passer à une catégorie. Les deux sont complémentaires.",
+      "explication": "Exemple : la conviction seule nuance ; en ajoutant la détresse et la préoccupation, on voit ce qui distingue les patients psychotiques (section 7).\nLes catégories ne sont pas rejetées : on peut récolter l'information avec des dimensions, puis passer à une catégorie. Les deux sont complémentaires (section 4).",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 12",
       "origine": "generee"
