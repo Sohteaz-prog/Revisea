@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Anxiété et évitements répétés">
+<title>Anxiété et évitements répétés</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="360" fill="#FFFFFF"/>
+<path d="M60,310 L60,30" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M60,310 L575,310" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="70" y="24" font-size="18" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété</text>
+<text x="570" y="340" font-size="18" fill="#1A1C20" text-anchor="end" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Temps</text>
+<path d="M62,288 C130,320 150,300 190,230 C230,175 270,150 330,150 C362,150 366,180 372,306" stroke="#C62828" stroke-width="4" fill="none"/>
+<path d="M62,286 C130,320 150,300 190,224 C230,140 270,115 330,115 C362,115 366,145 372,306" stroke="#1F5FA8" stroke-width="4" fill="none" stroke-dasharray="12 6"/>
+<path d="M62,284 C130,320 150,300 190,218 C230,105 270,80 330,80 C362,80 366,110 372,306" stroke="#2E7D32" stroke-width="4" fill="none" stroke-dasharray="3 6"/>
+<path d="M330,40 L330,310" stroke="#555" stroke-width="2" fill="none"/>
+<text x="336" y="56" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">moment de l&#x27;évitement</text>
+<path d="M400,89 L440,89" stroke="#2E7D32" stroke-width="4" stroke-dasharray="3 6"/>
+<text x="448" y="95" font-size="18" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3e évitement</text>
+<path d="M400,124 L440,124" stroke="#1F5FA8" stroke-width="4" stroke-dasharray="12 6"/>
+<text x="448" y="130" font-size="18" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2e évitement</text>
+<path d="M400,159 L440,159" stroke="#C62828" stroke-width="4" />
+<text x="448" y="165" font-size="18" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1er évitement</text>
+</svg>

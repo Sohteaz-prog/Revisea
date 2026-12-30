@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Les pensées négatives répétitives">
+<title>Les pensées négatives répétitives</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="400" fill="#FFFFFF"/>
+<rect x="110" y="12" width="380" height="96" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="300.0" y="44.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pensées négatives répétitives</text>
+<text x="300.0" y="65.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">processus psychologiques ;</text>
+<text x="300.0" y="86.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mode de pensée abstrait, décontextualisé</text>
+<rect x="8" y="160" width="285" height="122" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="150.5" y="195.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ruminations</text>
+<text x="150.5" y="216.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dépression, tournées vers le passé</text>
+<text x="150.5" y="237.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Pourquoi j&#x27;ai ces symptômes ? »</text>
+<text x="150.5" y="258.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Qu&#x27;ai-je fait pour mériter ça ? »</text>
+<rect x="307" y="160" width="285" height="122" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="449.5" y="195.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Inquiétudes</text>
+<text x="449.5" y="216.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anxiété, tournées vers le futur</text>
+<text x="449.5" y="237.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Que va-t-il arriver ? »</text>
+<text x="449.5" y="258.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Que vont-ils penser de moi ? »</text>
+<path d="M230,108 L160,160" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M370,108 L440,160" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M20,296 L20,310 L580,310 L580,296" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M300,310 L300,326" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="300" y="348" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs de vulnérabilité et de maintien des deux troubles,</text>
+<text x="300" y="369" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">indicateurs de leur sévérité,</text>
+<text x="300" y="390" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">facteurs explicatifs de leur comorbidité</text>
+</svg>
