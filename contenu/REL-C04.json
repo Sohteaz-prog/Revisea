@@ -1,0 +1,1468 @@
+{
+  "format": 1,
+  "approche": "REL",
+  "chapitre": "REL-C04",
+  "ordre": 4,
+  "titre": "Conflit, triangulation et jeux psychotiques",
+  "mise_a_jour": "2026-12-30",
+  "dernier_id": {
+    "notion": 26,
+    "question": 34,
+    "reference": 12
+  },
+  "cours": [
+    {
+      "titre": "1. Interactions et relations",
+      "texte": "Dans le cours : axe interactionnel (PDF 6), première partie. La fin du PDF, sur la séparation conjugale, est dans le chapitre « Séparation conjugale et aliénation parentale ».\n\n#### Interaction ou relation ?\n\n- **Interaction** : des échanges communicatifs spécifiques. C'est le niveau **comportemental**.\n- **Relation** : un lien **durable** entre individus (professionnel, amical, amoureux). C'est la dimension **temporelle**.\n\n#### Le système interactionnel\n\nC'est un objet d'observation particulier au sein des relations. Il se compose d'au moins six éléments :\n\n1. les « interactants »\n2. le **conditionnement** de chacun : psychologique, sociologique, éducatif, culturel, biologique, génétique, physiologique\n3. l'**émergence** : le système a des propriétés nouvelles, que ses composants n'ont pas quand on les isole ou quand on les agence autrement\n4. les conditionnements organisationnels, qui régissent les complémentarités entre les éléments et l'ordre du système\n5. la dyade **complémentarité / antagonisme** : on agit ensemble pour l'homéostasie, et on se différencie\n6. l'historique de la relation en cours, donc le temps\n\nIl se caractérise par trois propriétés :\n\n1. **La circularité** : la communication passe de l'un à l'autre, les points de vue se répondent, et la nouveauté met le système en mouvement.\n2. **L'influence et le renforcement réciproques** : les partenaires sont interdépendants. Les comportements se perpétuent grâce aux renforcements qui se produisent dans le système.\n3. **Les redondances** : elles permettent d'organiser, de prévoir et de dépenser moins d'énergie.",
+      "notions": [
+        "REL-C04-N01",
+        "REL-C04-N02"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 1-3"
+      ]
+    },
+    {
+      "titre": "2. La gestion du conflit dans le couple : trois lectures",
+      "texte": "#### Pourquoi observer les conflits ?\n\nObserver les relations renseigne sur les **patterns communicationnels**. La gestion des désaccords et des conflits est un angle particulièrement riche.\n\nLes stratégies du couple, et surtout du couple parental, ont des implications à deux niveaux :\n\n1. le bien-être personnel des **partenaires**, lié à la satisfaction relationnelle perçue (Proulx et al., 2007)\n2. le bien-être des **enfants**, lié à la stabilité relationnelle du couple (van Eldik et al., 2023)\n\n#### Les trois lectures du cours\n\n| Lecture | Caractéristiques et modèle |\n|---|---|\n| **1. Patterns fonctionnels** | Ils favorisent l'échange, la compréhension mutuelle, la recherche de solutions. **Modèle** : approche bidimensionnelle valence-intensité (Erica Woodin) |\n| **2. Escalade du conflit** | Des patterns négatifs prédisent la détérioration de la relation. **Modèle** : quatre cavaliers de l'apocalypse (John Gottman) |\n| **3. Conflit « nié »** | Évitement, déviation de la communication. **Modèle** : triangulation et jeux psychotiques (Mara Selvini Palazzoli) |\n\nUn bon couple se dispute aussi, c'est normal. Ce qui compte est la **façon de gérer** la dispute.¹",
+      "notions": [
+        "REL-C04-N03"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 4",
+        "¹ Notes de cours, PDF 6, dias 11-12"
+      ],
+      "refs": [
+        "REL-C04-R01",
+        "REL-C04-R02"
+      ]
+    },
+    {
+      "titre": "3. Approche bidimensionnelle des conflits (Woodin)",
+      "texte": "#### L'idée\n\nOn observe les comportements d'un couple pendant un conflit. On cherche ceux qui sont le plus liés à la **satisfaction relationnelle** des partenaires.\n\nCes comportements s'organisent autour de deux dimensions :\n\n1. **La valence** : la tonalité affective du comportement, positive ou négative.\n2. **L'intensité** : la force avec laquelle le comportement s'exprime.\n\n![Cinq comportements selon la valence et l'intensité ; en vert plus foncé, les plus liés à la satisfaction](images/REL-C04-F01.svg)\n\n#### Les cinq comportements\n\n| Comportement | Définition et exemples |\n|---|---|\n| **Hostilité** | Émotions négatives « **dures** », communication non constructive, attaque ou domination. **Ex.** : colère, exigence, attribution d'intentions négatives, non-coopération |\n| **Détresse** | Émotions négatives « **douces** » : vulnérabilité ou blessure, sans attaque. **Ex.** : anxiété, peur, inconfort physique, tristesse, humour crispé, plaintes |\n| **Retrait** | Évitement, détachement de la discussion. **Ex.** : pas de contact visuel, mur de silence (*stonewalling*), fermeture |\n| **Résolution de problèmes** | Communication constructive, à tonalité affective neutre. **Ex.** : métacommunication, propositions de solutions, description du problème, demandes de clarification |\n| **Intimité** | Affects et communication positifs, proximité ou compréhension. **Ex.** : curiosité, humour, attribution d'intentions positives, dévoilement de soi, validation |\n\nLa résolution de problèmes est une forme de *coping* dyadique : le couple fait face au stress à deux.¹\n\n#### Les résultats (méta-analyse, 5 071 couples)\n\n1. Les comportements les plus fortement liés à la satisfaction, ou à l'insatisfaction, sont ceux de **haute intensité** : hostilité et intimité.\n2. Parmi les comportements de faible intensité, la **résolution de problèmes** est plus fortement associée à la satisfaction que la détresse. Une lecture dyadique est donc pertinente.\n3. La force de ces associations est **comparable entre hommes et femmes**.\n4. La **période de vie du couple** module ce lien.\n\n#### À quoi cela sert\n\nCes comportements sont des indicateurs pour évaluer les patterns communicationnels du système. On les lit dans leur valence, leur intensité **et** la réponse qu'ils suscitent chez l'autre.\n\n> **Complément (Woodin, 2011)** : d'après le résumé, l'hostilité, l'intimité et la résolution de problèmes ont un effet moyen sur la satisfaction. La détresse et le retrait ont un petit effet.",
+      "notions": [
+        "REL-C04-N04",
+        "REL-C04-N05"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 5-8",
+        "¹ Notes de cours, PDF 6, dias 6-8"
+      ],
+      "refs": [
+        "REL-C04-R03"
+      ]
+    },
+    {
+      "titre": "4. Communication non violente (Rosenberg)",
+      "texte": "C'est un outil souvent rencontré dans la pratique, chez les professionnels et dans le grand public. Cette approche communicationnelle se base sur les principes de la non-violence. Elle est conçue pour **augmenter l'empathie** et améliorer la qualité de vie.\n\n#### Ce qu'elle apporte\n\n- Elle favorise l'expression authentique de soi.\n- Elle se centre sur les **besoins** plus que sur le clivage « raison / tort ».\n- Elle aide à la concentration et à la reconnexion avec soi-même.\n\n#### Ses quatre principes\n\n1. **Observation** (et non jugement) : vérifier les faits en profondeur, pour étayer nos perceptions. On décrit les faits sans juger.\n2. **Sentiments** (et non évaluation) : mobiliser l'empathie cognitive pour identifier et reconnaître ses émotions et celles de l'autre. On parle en « je » : « Dans ce moment-là, je me sens… »\n3. **Besoin** (et non stratégie) : il est strictement lié aux émotions. On l'exprime en termes de nécessité, sans craindre le jugement : « De quoi aurais-je besoin pour apaiser ces émotions ? »\n4. **Demande** (et non exigence) : « Est-ce que tu pourrais… »\n\nIl faut être au clair avec ses propres besoins pour pouvoir les partager. Sinon, la communication risque d'être moins efficace.¹",
+      "notions": [
+        "REL-C04-N06"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 9",
+        "¹ Notes de cours, PDF 6, dia 9"
+      ]
+    },
+    {
+      "titre": "5. Sound Relationship House (Gottman)",
+      "texte": "#### L'idée\n\nJohn Gottman a cherché les patterns de comportement qui **différencient** les relations « réussies » des relations « non réussies ». La *Sound Relationship House* est la base empirique de sa thérapie de couple. Elle résulte de plus de 45 années de recherche et de pratique clinique.\n\n![Sound Relationship House : une maison à lire de bas en haut, portée par deux piliers](images/REL-C04-F02.svg)\n\nLa carte du tendre est la base de tout le reste. La confiance et l'engagement sont les piliers.¹\n\n#### Les fondements : le système de l'amitié\n\n1. **Construire des cartes du tendre** : connaître le monde psychologique intérieur de l'autre, s'y intéresser.\n2. **Nourrir tendresse et admiration** : exprimer respect et appréciation. Le partenaire se sent davantage soigné et valorisé.\n3. **Se tourner l'un vers l'autre** : répondre positivement aux tentatives de connexion.\n\nL'absence d'admiration est un signal d'alerte.¹\n\n#### Ce que l'amitié permet : une perspective positive\n\n- un bon équilibre relationnel\n- une représentation positive de l'autre et de la relation\n- une meilleure gestion des conflits et de meilleures réparations\n\n#### Gérer le conflit, plutôt que le « résoudre »\n\nLa gestion **constructive** des conflits demande de :\n\n- rester doux et éviter le blâme\n- accepter l'influence de l'autre\n- désamorcer et faire des compromis\n- réparer les interactions négatives, et garder des interactions positives pendant le conflit\n- pouvoir parler des problèmes récurrents ou chroniques\n- pouvoir parler des différences sous-jacentes\n\n#### Les deux derniers niveaux\n\n- **Réaliser ses rêves de vie** : exprimer ses espoirs et ses aspirations individuelles.²\n- **Sens partagé** : partager des projets, des objectifs, des valeurs et des rituels de connexion.²",
+      "notions": [
+        "REL-C04-N07",
+        "REL-C04-N08"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 10-12",
+        "¹ Notes de cours, PDF 6, dias 11-12",
+        "² Synthèse d'Amel, 2025-2026, p. 247"
+      ],
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "titre": "6. Les quatre cavaliers de l'apocalypse (Gottman)",
+      "texte": "#### L'idée\n\nCe sont quatre patterns d'interactions négatives, observés dans la gestion des conflits du couple. Ils peuvent être néfastes pour la relation. Ils prédisent souvent son **déclin** ou sa **dissolution**.\n\nIls empêchent le conflit de s'apaiser et augmentent la tension.¹\n\n#### Les quatre cavaliers\n\n**1. La critique**\n\n- Hostilité, blâme, désapprobation du **caractère** de l'autre, attaque de sa personnalité (irritabilité, colère).\n- « Tu t'en fous toujours, tu te laisses faire, tu ne prends jamais de position… »\n- Elle manque de nuance : « toujours », « jamais ».¹\n\n**2. Le mépris**\n\n- Un des plus **destructeurs** : sarcasme, dérision, insultes, non-verbal hostile.\n- Ces messages rabaissent et humilient l'autre. L'objectif est de le blesser psychologiquement.\n- « Ne t'inquiète surtout pas des courses, ce serait trop généreux de ta part… »\n\n**3. L'attitude défensive**\n\n- C'est typiquement une réponse à la critique perçue : victimisation ou contre-attaque.\n- Elle ne répond pas réellement à la plainte ou à la préoccupation du partenaire.\n- Elle mène à l'escalade et au blocage : pas de résolution possible.\n- « Le problème, ce n'est pas moi, c'est toi. »\n\n**4. La dérobade**\n\n- On se retire de la relation : évitement, silence, manque de réaction, impassibilité.\n- On décroche de la conversation, on quitte la pièce ou la maison.\n\n#### Une nuance sur la dérobade\n\nSe retirer peut sembler utile, si la tension retombe avant de revenir calmement sur le problème. C'est problématique quand c'est **systématique** et que le problème est ignoré : la frustration monte, avec un risque d'explosion plus tard.¹\n\n#### Ne pas confondre\n\n- **Critique ou mépris ?** La critique attaque le caractère. Le mépris rabaisse et humilie.\n- **Dérobade et retrait** : le mur de silence figure aussi chez Woodin, dans le retrait.",
+      "notions": [
+        "REL-C04-N09"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 13",
+        "¹ Notes de cours, PDF 6, dia 13"
+      ],
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "titre": "7. Du couple à la triade : effets sur l'enfant",
+      "texte": "#### Trois unités d'observation\n\nDans un système complexe, on examine les interactions à travers :\n\n1. la **dyade** : couple conjugal, dyade mère-bébé\n2. la **triade** : parent, parent, enfant ou enfants\n3. le système dans sa **totalité**\n\n#### Le lien entre couple et enfant\n\nLa relation conjugale peut impacter l'adaptation des enfants (van Eldik et al., 2020). Ce n'est **pas seulement** le cas dans un conflit ouvert. Le retrait, le détachement ou le manque de collaboration peuvent aussi entraîner des troubles intériorisés et extériorisés.\n\n#### Cinq mécanismes qui peuvent l'expliquer\n\n1. **Débordement** (*spillover effect*) : la détresse du couple déborde sur la relation parent-enfant et sur la coparentalité.\n2. **Frontières familiales perturbées** : la triangulation et la parentification transmettent à l'enfant des façons pathogènes de comprendre, d'exprimer et de gérer les émotions.\n3. **Sensibilisation** : l'exposition répétée intensifie progressivement la réactivité de l'enfant. Le conflit devient la norme pour lui.¹\n4. **Accumulation** : les problèmes non résolus nourrissent un climat de conflit récurrent.\n5. **Contagion émotionnelle** : cycles d'hostilité et comportements extériorisés.",
+      "notions": [
+        "REL-C04-N10"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 14",
+        "¹ Notes de cours, PDF 6, dia 14"
+      ],
+      "refs": [
+        "REL-C04-R05"
+      ]
+    },
+    {
+      "titre": "8. Triangle et triangulation (Bowen)",
+      "texte": "#### Le triangle\n\nC'est un concept clé de la théorie bowenienne des systèmes familiaux. Le triangle est la **façon naturelle** dont les forces émotionnelles de tout système relationnel s'organisent.\n\n![Triangulation : la tension entre deux personnes se propage à une troisième](images/REL-C04-F03.svg)\n\n#### La triangulation\n\nQuand la détresse est trop élevée, les tensions d'une dyade peuvent se propager à d'autres membres de la famille. C'est le risque de **débordement triangulaire**.\n\n1. Une dyade sous stress, par exemple les parents, a tendance à **recruter une troisième personne**, par exemple un enfant.\n2. Le but est de réduire l'anxiété et de stabiliser le système, en formant une coalition.\n3. Le triangle devient l'**unité de base** du système.\n\n#### Les conséquences\n\n- Les conflits de la dyade ont **moins de chances d'être résolus**.\n- C'est un obstacle à l'**autonomie** de l'enfant triangulé.",
+      "notions": [
+        "REL-C04-N11"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 15-17"
+      ],
+      "refs": [
+        "REL-C04-R06"
+      ]
+    },
+    {
+      "titre": "9. Triangle pervers ou coalition transgénérationnelle (Haley)",
+      "texte": "Pour Jay Haley, la triangulation pathologique est une forme particulière de conflit à **deux générations**.\n\n#### Ses caractéristiques\n\n1. Au moins deux personnes de **générations différentes** sont en alliance, par exemple un parent et l'enfant.\n2. Cette alliance est dirigée **contre une troisième** personne, par exemple l'autre parent.\n3. La coalition est **déniée** ou activement **cachée**.\n\n#### Exemple : les cauchemars\n\nUn enfant fait régulièrement des cauchemars. Sa mère le prend chaque nuit dans le lit conjugal et relègue le père dans la chambre des enfants.\n\n- **Motivation explicite** : l'enfant passe des nuits plus calmes.\n- **Hypothèse d'une alliance niée** : y a-t-il un conflit de couple ?",
+      "notions": [
+        "REL-C04-N12"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 18"
+      ],
+      "refs": [
+        "REL-C04-R07"
+      ]
+    },
+    {
+      "titre": "10. Déviation du conflit conjugal (Minuchin)",
+      "texte": "Pour Salvador Minuchin, la triangulation pathologique est le **déplacement** ou la **déviation** du conflit conjugal. L'enfant est triangulé : les parents l'utilisent pour dissimuler ou dévier leur propre conflit. On contourne le problème d'origine.¹\n\n#### Deux triades rigides\n\n| Triade | Ce qui se passe |\n|---|---|\n| **Déviation / attaque** | Un parent a un compte à régler avec son conjoint. Il lui est parfois inconsciemment plus facile de reprocher à l'enfant ce qu'il n'ose pas dire au conjoint. L'enfant est le **bouc émissaire** |\n| **Déviation / soutien** | Les parents étouffent leurs tensions et se focalisent sur l'enfant, identifié comme « malade ». L'enfant est le **patient désigné** |\n\n#### Deux points d'attention pour l'intervenant\n\n1. **Les « alliances de façade »** : dans une impasse familiale, il faut investiguer les relations conjugales apparemment solides et non conflictuelles.\n2. **Sa propre position** : « Avec qui je me sens en alliance ? Avec qui pourrais-je me trouver en conflit ? » Les réponses sont des indices précieux sur les rigidités relationnelles de la famille.",
+      "notions": [
+        "REL-C04-N13"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 19",
+        "¹ Notes de cours, PDF 6, dias 17-19"
+      ],
+      "refs": [
+        "REL-C04-R08"
+      ]
+    },
+    {
+      "titre": "11. Selvini Palazzoli et le jeu familial",
+      "texte": "#### L'auteure\n\nMara Selvini Palazzoli (1916-1999) est une psychiatre formée à la psychanalyse et à la systémique.\n\n- **1967** : *Centro per lo studio della famiglia*, à Milan.\n- Elle travaille avec des familles à **fonctionnement rigide**, en présence de pathologies lourdes : psychose et anorexie.\n- **1988** : publication de *Les jeux psychotiques dans la famille*.\n\n#### Ce que le modèle cherche à dévoiler : le jeu familial\n\n1. Comprendre les **jeux systémiques complexes** qui peuvent prédisposer au fonctionnement pathologique du patient, à son symptôme et à sa **perpétuation**.\n2. Comprendre comment la problématique familiale s'inscrit dans une **histoire transgénérationnelle**.\n\n#### Les six étapes\n\n1. Le pat du couple\n2. L'enchaînement de l'enfant dans le jeu du couple\n3. Le comportement inhabituel de l'enfant\n4. La volte-face de l'allié présumé\n5. L'explosion de la psychose\n6. Les stratégies basées sur le symptôme",
+      "notions": [
+        "REL-C04-N14"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 20-35"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "12. Jeux psychotiques, étape 1 : le pat du couple",
+      "texte": "C'est la première étape du processus psychotique.\n\n#### La situation\n\nLes processus de triangulation dévoilent un jeu. Les deux parents y sont vus comme deux **adversaires** destinés à s'affronter éternellement, dans une situation **sans issue**. Le mot « pat » vient des échecs : une partie bloquée, sans vainqueur.\n\n- **Le parent « fort »** est le provocateur **actif**.\n- **Le parent « victime »** est le provocateur **passif**.\n\n#### Un malaise qui doit rester caché\n\nLe malaise croît, mais il doit rester **occulté**, par peur de l'escalade et du schisme. Le couple peut donc paraître **idéal** de l'extérieur. Le conflit est présent, mais il n'éclate pas et n'est pas abordé.¹\n\n« En thérapie, les familles nous mentent de la même façon qu'elles se mentent à elles-mêmes. »\n\n#### Pourquoi « provocateur » passif ?\n\nEn apparence, ce parent ne fait rien. Mais sa passivité alimente l'énervement et le stress de l'autre.²\n\n#### Le rôle de l'intervenant\n\nIl aide à reconnaître cette souffrance, et/ou à abandonner l'idéalisation des parents (« fort » et « victime »), pour les accompagner vers le changement.",
+      "notions": [
+        "REL-C04-N15"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 22-23",
+        "¹ Notes de cours, PDF 6, dias 21-23",
+        "² Synthèse d'Amel, 2025-2026, p. 249"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "13. Jeux psychotiques, étape 2 : l'enchaînement de l'enfant",
+      "texte": "Le futur **patient désigné** se range du côté d'un des parents : le parent « victime ».\n\n#### Une erreur de lecture de l'enfant\n\n1. Il a du mal à voir le rôle de provocateur passif de ce parent.\n2. Il attribue les raisons et les torts de façon **linéaire**.\n\n#### La promesse ambiguë du parent\n\nLe parent « victime » envoie des communications **implicites et analogiques** de « séduction ». Il recherche activement la solidarité de l'enfant. Une relation privilégiée s'établit : c'est une **coalition**.\n\nL'enfant s'allie pour rétablir un équilibre.¹\n\n#### Le jeu de l'instigation\n\nUn parent se présente à l'enfant comme la **victime impuissante** des comportements de son conjoint.\n\nC'est une **demande implicite**. Cette posture incite l'enfant à se retourner contre l'autre parent, pour trois raisons :\n\n1. rééquilibrer le couple\n2. défendre le parent « victime »\n3. le venger de ces injustices\n\n> **Écart avec la source (Selvini Palazzoli et al., 1988)** : le cours décrit l'action d'un parent envers l'enfant. Dans la lecture, l'instigation est un processus **circulaire**, à trois au moins : quelqu'un pousse quelqu'un contre un tiers. L'instigué pousse à son tour l'instigateur, et la distinction entre eux disparaît (p. 111-112).\n\n#### Explorer ce que l'enfant perçoit\n\n« Si demain matin tu te réveillais à la place de ton papa (puis de ta maman), que ferais-tu de différent par rapport à ce qu'il fait avec ta mère (puis avec ton père) ? »\n\nDans sa réponse, l'enfant tend à modifier seulement le comportement d'un des parents : le **provocateur actif**.\n\n#### Ne pas confondre avec l'aliénation parentale\n\nL'instigation est **implicite**. L'aliénation parentale est une **campagne de dénigrement**.¹",
+      "notions": [
+        "REL-C04-N16",
+        "REL-C04-N17"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 24-26",
+        "¹ Notes de cours, PDF 6, dias 24-26"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "14. Jeux psychotiques, étape 3 : le comportement inhabituel",
+      "texte": "La solidarité de l'enfant avec le parent « victime » devient **explicite**. Elle se manifeste par un comportement que le cours appelle « pathologique » :\n\n- hostilité marquée à l'égard du parent « fort »\n- comportement difficile, crises\n- non-respect des règles\n- difficultés scolaires\n\nAu cours oral, ce comportement est décrit comme « inhabituel » et « difficile ».¹\n\n#### Les deux objectifs de l'enfant\n\n1. **Se rebeller** contre l'arrogance du parent « fort ».\n2. **Montrer** au parent « victime » comment il pourrait se rebeller.\n\n> **Écart avec la source (Selvini Palazzoli et al., 1988)** : la lecture décrit un comportement étrange, « sans caractère pathologique » (p. 171). Ce peut même être une prise d'autonomie normale (p. 172). La psychose n'éclate qu'à l'étape 5. Le titre de l'étape, lui, est le même : comportement « inhabituel ».",
+      "notions": [
+        "REL-C04-N18"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 27",
+        "¹ Notes de cours, PDF 6, dia 27"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "15. Jeux psychotiques, étape 4 : la volte-face et l'imbroglio",
+      "texte": "#### La volte-face de l'allié présumé\n\n1. Les deux objectifs de l'enfant ne sont **pas atteints**.\n2. Le parent « victime » ne sort pas de son rôle.\n3. Il reste **passif** quand le parent « fort » réagit à la rébellion de l'enfant. Le parent « fort » recadre l'enfant, et le parent « victime » ne le défend pas.¹\n\nLa fausse alliance est dévoilée : c'est le **dévoilement de l'imbroglio**.\n\n#### L'imbroglio\n\nC'est un processus interactif complexe, basé sur une **tactique comportementale** : l'affichage d'une relation dyadique intergénérationnelle **privilégiée**, qui en fait **ne l'est pas**.\n\n**L'enfant pseudo-privilégié** est un enfant impliqué et instrumentalisé de manière voilée et pernicieuse dans les problèmes de ses parents.\n\n> **Écart avec la source (Selvini Palazzoli et al., 1988)** : les dias présentent l'imbroglio à l'étape 4. Dans la lecture, il existe déjà à l'étape 2 (p. 170). Écris qu'il est **dévoilé** à l'étape 4.\n\n#### Pourquoi l'enfant ne peut pas en parler\n\nLe cours donne deux traits communs à l'imbroglio **et** à l'instigation :\n\n1. **Une organisation interactive construite sur le mode analogique.** Tout est largement inaccessible à la verbalisation. La relation privilégiée est **ressentie** et non affirmée. Il en résulte une confusion des sentiments.\n2. **Une alliance et une connivence.** L'alliance est **illicite et déloyale**, ce qui fait obstacle à la verbalisation. C'est le **piège de la connivence**. Résultat possible : silence et vengeance cachée, qui peut donner lieu au **symptôme**.\n\n« Analogique » veut dire : par les comportements et le ressenti, pas par les mots. Le contraire est la communication **digitale**, celle des mots.",
+      "notions": [
+        "REL-C04-N19",
+        "REL-C04-N20",
+        "REL-C04-N21"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 28-32",
+        "¹ Notes de cours, PDF 6, dias 28-30"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "16. Jeux psychotiques, étape 5 : l'explosion de la psychose",
+      "texte": "#### Un sentiment de solitude et d'abandon\n\n1. **Composante dépressive** : liée à la trahison et à l'impuissance.\n2. **Composante agressive** : liée à l'envie d'attaquer le parent vainqueur.\n3. **Confusion psychotique** : perte de sens, bouleversement des fondements logiques.\n\n#### L'impossibilité d'abandonner le jeu\n\nL'enfant ne peut pas abandonner le jeu, car il ne peut pas le **déclarer**. La symptomatologie psychotique devient l'**arme extrême** qui met le parent à genoux.\n\n#### Les conditions pour éviter le symptôme\n\nL'enfant devrait être capable de :\n\n1. **traduire en mots** le jeu interactif complexe\n2. confesser l'alliance et les actes de connivence\n3. dénoncer la trahison subie\n\nUne piste d'intervention : offrir la possibilité de verbaliser le jeu, pour libérer l'enfant.¹",
+      "notions": [
+        "REL-C04-N22"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 33-34",
+        "¹ Notes de cours, PDF 6, dia 33"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "17. Jeux psychotiques, étape 6 : les stratégies basées sur le symptôme",
+      "texte": "#### Trois issues possibles\n\n1. **Rémission spontanée** : un changement a lieu à l'intérieur de la famille. L'épisode psychotique reste isolé.\n2. **Changement du jeu** : la famille fait appel à un professionnel. Un processus d'évolution positive commence.\n3. **Chronicisation** : une structure familiale se consolide autour du symptôme, ce qui a pour effet de le **maintenir**.\n\n#### Ce que produit la chronicisation\n\n- une résistance à la thérapie\n- le maintien du *statu quo*\n- garder le certain et fuir l'incertain : le pat du couple risquerait d'être dévoilé\n\n> **Écart avec la source (Selvini Palazzoli et al., 1988)** : dans la lecture, la sixième étape proprement dite est la **chronicisation** (p. 175). Les deux autres issues suivent l'étape 5, sans passer par la sixième.\n\n#### Le but de l'intervention thérapeutique\n\n1. **Repérer** les jeux systémiques, pour les assouplir.\n2. **Redistribuer les rôles**. La famille libère le patient désigné de sa place. Le patient désigné peut « se dégager du jeu », donc sortir de la triangulation.",
+      "notions": [
+        "REL-C04-N23",
+        "REL-C04-N24"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 35-36"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "18. Penser la théorie des jeux psychotiques aujourd'hui",
+      "texte": "#### Trois regards critiques\n\n**1. L'évolution de l'école de Milan (Codecà et al., 2024)**\n\n- Elle propose la théorie des « sept portes » en psychopathologie. Le cours ne l'explique pas.\n- Le patient n'est **pas** vu comme un *produit* du jeu familial. On considère sa souffrance.\n\n**2. Le risque de nourrir l'hostilité (Matteo Selvini, 2014)**\n\n- L'instigation, l'imbroglio et le comportement inhabituel risquent de renforcer une lecture en **lutte de pouvoir** : « il le fait pour me provoquer ».\n- L'hostilité risque de nier la souffrance.\n- On lit plutôt le symptôme comme une limite, une souffrance, un drame existentiel. Il peut être affronté, parfois résolu.\n\n**3. Penser « comme si » (Salamino et Gusmini, 2025)**\n\n- Le jeu n'est qu'une **métaphore**. Elle favorise un discours qui intègre variables individuelles et relationnelles, dans un processus temporel.\n- Elle ne doit pas être une hypothèse causale unique. Elle permet de parler du phénomène : « tout se passe comme si… »\n- Son utilité est d'ouvrir la parole sur le processus.\n\n#### Ce que cette théorie apprend\n\n1. Considérer les alliances cachées, et pas seulement les coalitions visibles.\n2. Ouvrir les yeux sur ce qui ne peut pas être dit, comme le conflit nié qui se déplace sur un tiers.\n3. Voir le symptôme comme un message, ou une tentative de solution.\n4. Connaître les tactiques de l'instigation et de l'imbroglio.\n5. Réfléchir à la position du psychologue dans le « jeu » des alliances.",
+      "notions": [
+        "REL-C04-N25"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 37"
+      ],
+      "refs": [
+        "REL-C04-R10",
+        "REL-C04-R11",
+        "REL-C04-R12"
+      ]
+    },
+    {
+      "titre": "19. Lecture : Selvini Palazzoli et al. (1988), Les jeux psychotiques dans la famille",
+      "texte": "Mara Selvini Palazzoli, Stefano Cirillo, Matteo Selvini et Anna Maria Sorrentino. *Lecture obligatoire, extraits.*\n\n#### L'idée centrale\n\nLa psychose d'un enfant est comprise comme l'aboutissement d'un **jeu familial** qui se déroule dans le temps. Le modèle a six stades.\n\n#### Points à retenir\n\n1. **Le point de départ est arbitraire** : on choisit le couple, mais on pourrait remonter aux familles d'origine (p. 166).\n2. **Le provocateur passif** est le plus difficile à repérer. Exemple : un mari qui cède tout, sauf un point, sur lequel il frustre toujours sa femme (p. 167).\n3. **La connivence** : tous participent au jeu, chacun avec son but. L'enfant aussi, car il est flatté (p. 84).\n4. **Le parent passif garde son conjoint pour vrai centre d'intérêt**, pas l'enfant (p. 170).\n5. **La lecture de l'enfant peut s'inverser**, surtout à l'adolescence : il change alors de camp (p. 171).\n6. **Une issue existe avant la psychose** : un parent « apprend la leçon ». Le vainqueur recule, ou le perdant défend enfin son enfant (p. 174).\n7. **À l'étape 6, les deux parents** peuvent s'opposer à la thérapie (p. 176).\n\n#### Imbroglio ou triangle pervers ?\n\nLes deux coalitions sont cachées, niées et à deux générations. Le modèle des jeux psychotiques ajoute deux aspects (p. 170) :\n\n1. la coalition est **instrumentale** : le parent s'en sert contre le « provocateur actif »\n2. elle prend place dans une **succession d'étapes** (dimension diachronique), ce qui explique pourquoi la psychose éclate à ce moment-là\n\n#### L'exemple de Giorgio, 15 ans\n\nIl tourmente sa mère, qui rentrait tard du travail. Il exprime la colère que son père n'ose pas dire. Le thérapeute se demande : qui l'enfant a-t-il le plus de plaisir à tourmenter ? (p. 122-127)\n\n#### Au-delà de trois personnes\n\nLes frères et sœurs compliquent le jeu. Un enfant « prestigieux » peut devenir le premier modérateur du couple. Le futur patient arrive alors dans une triade déjà formée (p. 177).\n\n#### Lien avec le cours\n\nLa lecture suit les mêmes six étapes. Elle précise la connivence, l'issue avant la psychose et le rôle des deux parents. Les quatre écarts sont signalés dans les étapes 2, 3, 4 et 6.",
+      "notions": [
+        "REL-C04-N26",
+        "REL-C04-N15",
+        "REL-C04-N16",
+        "REL-C04-N20",
+        "REL-C04-N21",
+        "REL-C04-N23"
+      ],
+      "sources": [
+        "REL, LECTURE Selvini Palazzoli et al. (1988), p. 83-88, 94-98, 107-112, 122-127, 133-135 et 165-179"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "titre": "20. Vue d'ensemble",
+      "texte": "#### Les modèles\n\n| Auteur | À retenir |\n|---|---|\n| **Woodin** | Valence et intensité, cinq comportements |\n| **Rosenberg** | Observation, sentiments, besoin, demande |\n| **Gottman** | *Sound Relationship House* ; quatre cavaliers |\n| **Bowen** | Une dyade sous stress recrute un tiers pour réduire l'anxiété |\n| **Haley** | Coalition cachée entre deux générations, contre un tiers |\n| **Minuchin** | Conflit dévié sur l'enfant : bouc émissaire ou patient désigné |\n| **Selvini Palazzoli** | Six étapes du jeu psychotique, instigation, imbroglio |\n\n#### Les six étapes en une ligne chacune\n\n| Étape | L'essentiel |\n|---|---|\n| **1. Pat du couple** | Affrontement sans issue, malaise occulté |\n| **2. Enchaînement** | L'enfant se range avec le parent « victime » : instigation |\n| **3. Comportement inhabituel** | La solidarité devient explicite, deux objectifs |\n| **4. Volte-face** | Le parent « victime » reste passif : l'imbroglio est dévoilé |\n| **5. Explosion** | Solitude, trahison, confusion ; le symptôme comme arme |\n| **6. Stratégies** | Rémission, changement du jeu ou chronicisation |\n\n#### Ne pas confondre\n\n- **Provocateur actif** : le parent « fort ». **Provocateur passif** : le parent « victime ».\n- **Instigation** : le parent se pose en victime et incite l'enfant, sans le dire.\n- **Imbroglio** : le parent affiche une relation privilégiée qui n'en est pas une.",
+      "notions": [
+        "REL-C04-N03",
+        "REL-C04-N14",
+        "REL-C04-N17",
+        "REL-C04-N20",
+        "REL-C04-N09",
+        "REL-C04-N11",
+        "REL-C04-N12",
+        "REL-C04-N13"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 4-35"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "REL-C04-R01",
+      "citation": "Proulx et al. (2007).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C04-R02",
+      "citation": "van Eldik et al. (2023).",
+      "note": "Mention du cours ; référence complète non trouvée"
+    },
+    {
+      "id": "REL-C04-R03",
+      "citation": "Woodin, E. M. (2011). A two-dimensional approach to relationship conflict: Meta-analytic findings. *Journal of Family Psychology*, 25(3), 325-335.",
+      "note": "Résumé consulté"
+    },
+    {
+      "id": "REL-C04-R04",
+      "citation": "Gottman, J.",
+      "note": "Mention du cours, sans année"
+    },
+    {
+      "id": "REL-C04-R05",
+      "citation": "van Eldik, W. M., de Haan, A. D., Parry, L. Q., Davies, P. T., Luijk, M. P. C. M., Arends, L. R. et Prinzie, P. (2020). The interparental relationship: Meta-analytic associations with children's maladjustment and responses to interparental conflict. *Psychological Bulletin*, 146(7), 553-594.",
+      "note": "Résumé consulté"
+    },
+    {
+      "id": "REL-C04-R06",
+      "citation": "Bowen, M.",
+      "note": "Mention du cours, sans année"
+    },
+    {
+      "id": "REL-C04-R07",
+      "citation": "Haley, J.",
+      "note": "Mention du cours, sans année"
+    },
+    {
+      "id": "REL-C04-R08",
+      "citation": "Minuchin, S.",
+      "note": "Mention du cours, sans année"
+    },
+    {
+      "id": "REL-C04-R09",
+      "citation": "Selvini Palazzoli, M., Cirillo, S., Selvini, M. et Sorrentino, A.-M. (1988). *Les jeux psychotiques dans la famille*. Traduction française, ESF.",
+      "note": "Lecture obligatoire, extraits lus en entier ; 1988 est la date donnée par le cours"
+    },
+    {
+      "id": "REL-C04-R10",
+      "citation": "Codecá, L., Russon, J. et Selvini, M. (2024). The systemic-family-individual approach: The heritage and continuation of Mara Selvini Palazzoli's work in integrative psychotherapy. *Journal of Marital and Family Therapy*, 50(3), 706-725.",
+      "note": "Résumé consulté ; les « sept portes » n'y sont pas citées"
+    },
+    {
+      "id": "REL-C04-R11",
+      "citation": "Selvini, Matteo (2014).",
+      "note": "Mention du cours ; référence complète non trouvée"
+    },
+    {
+      "id": "REL-C04-R12",
+      "citation": "Salamino, F. et Gusmini, E. (2025). Case report: Keeping the Milan approach legacy alive? Paradox and counterparadox working therapeutically with non-suicidal self-injury. *Frontiers in Child and Adolescent Psychiatry*, 4, 1657395.",
+      "lien": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1657395/pdf",
+      "note": "Article en accès libre, passages utiles consultés"
+    }
+  ],
+  "notions": [
+    {
+      "id": "REL-C04-N01",
+      "titre": "Interaction et relation",
+      "definition": "Interaction : échanges communicatifs spécifiques, niveau comportemental.\nRelation : lien durable entre individus (professionnel, amical, amoureux), dimension temporelle.",
+      "idee_cle": "L'interaction se voit dans le comportement, la relation s'inscrit dans le temps.",
+      "sources": [
+        "REL, Axe interactionnel, dia 3"
+      ],
+      "liens": [
+        "REL-C04-N02"
+      ]
+    },
+    {
+      "id": "REL-C04-N02",
+      "titre": "Système interactionnel",
+      "definition": "Objet d'observation particulier au sein des relations. Il se caractérise par :\n① La circularité\n② L'influence et le renforcement réciproques\n③ Les redondances\nIl se compose des interactants, du conditionnement de chacun, de l'émergence, des conditionnements organisationnels, de la dyade complémentarité / antagonisme et de l'historique de la relation.",
+      "idee_cle": "Le système a des propriétés que ses membres n'ont pas isolément.",
+      "sources": [
+        "REL, Axe interactionnel, dia 3"
+      ],
+      "liens": [
+        "REL-C04-N01"
+      ]
+    },
+    {
+      "id": "REL-C04-N03",
+      "titre": "Trois lectures de la gestion du conflit",
+      "definition": "① Patterns fonctionnels : échange, compréhension mutuelle, recherche de solutions (approche bidimensionnelle, Woodin)\n② Escalade du conflit : patterns négatifs qui prédisent la détérioration de la relation (quatre cavaliers, Gottman)\n③ Conflit « nié » : évitement, déviation de la communication (triangulation et jeux psychotiques, Selvini Palazzoli)",
+      "idee_cle": "Le conflit peut être géré, s'escalader ou être nié.",
+      "auteurs": [
+        "Woodin",
+        "Gottman",
+        "Selvini Palazzoli"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 4"
+      ],
+      "liens": [
+        "REL-C04-N04",
+        "REL-C04-N09",
+        "REL-C04-N14"
+      ]
+    },
+    {
+      "id": "REL-C04-N04",
+      "titre": "Approche bidimensionnelle des conflits",
+      "definition": "Deux dimensions (Woodin) :\nValence : tonalité affective du comportement, positive ou négative\nIntensité : force avec laquelle il s'exprime\nCinq comportements :\n① Hostilité : négative, haute intensité\n② Intimité : positive, haute intensité\n③ Détresse : négative, faible intensité\n④ Résolution de problèmes : positive, faible intensité\n⑤ Retrait : négatif, le moins intense\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Tonalité et force d'un comportement pendant le conflit.",
+      "auteurs": [
+        "Woodin (2011)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 6-7"
+      ],
+      "liens": [
+        "REL-C04-N03",
+        "REL-C04-N05"
+      ],
+      "pieges": "Hostilité : émotions négatives « dures ». Détresse : émotions négatives « douces », sans attaque.",
+      "refs": [
+        "REL-C04-R03"
+      ]
+    },
+    {
+      "id": "REL-C04-N05",
+      "titre": "Conflit et satisfaction relationnelle",
+      "definition": "Méta-analyse de Woodin, 5 071 couples :\n① Les comportements de haute intensité (hostilité, intimité) sont les plus fortement liés à la satisfaction ou à l'insatisfaction.\n② Parmi ceux de faible intensité, la résolution de problèmes y est plus fortement associée que la détresse.\n③ La force des associations est comparable entre hommes et femmes.\n④ La période de vie du couple module ce lien.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La haute intensité compte le plus, en positif comme en négatif.",
+      "auteurs": [
+        "Woodin (2011)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 8"
+      ],
+      "liens": [
+        "REL-C04-N04"
+      ],
+      "refs": [
+        "REL-C04-R03"
+      ]
+    },
+    {
+      "id": "REL-C04-N06",
+      "titre": "Communication non violente",
+      "definition": "Méthode conçue pour augmenter l'empathie et améliorer la qualité de vie, centrée sur les besoins plus que sur le clivage « raison / tort » (Rosenberg).\nQuatre principes :\n① Observation : décrire les faits, sans jugement\n② Sentiments : reconnaître ses émotions et celles de l'autre, parler en « je »\n③ Besoin : l'exprimer en termes de nécessité\n④ Demande : demander sans exiger",
+      "idee_cle": "Observer, ressentir, dire son besoin, demander.",
+      "auteurs": [
+        "Rosenberg"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 9"
+      ],
+      "liens": [
+        "REL-C04-N08"
+      ]
+    },
+    {
+      "id": "REL-C04-N07",
+      "titre": "Sound Relationship House",
+      "definition": "Base empirique de la thérapie de couple de Gottman. De bas en haut :\n① Carte du tendre\n② Tendresse et estime\n③ Se tourner l'un vers l'autre\n④ Perspective positive\n⑤ Gérer les conflits\n⑥ Réaliser ses rêves de vie\n⑦ Sens partagé\nDeux piliers : confiance et engagement.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une maison bâtie sur l'amitié du couple.",
+      "auteurs": [
+        "Gottman"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 11-12"
+      ],
+      "liens": [
+        "REL-C04-N08",
+        "REL-C04-N09"
+      ],
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-N08",
+      "titre": "Système de l'amitié",
+      "definition": "Fondements d'une relation de couple fonctionnelle (Gottman) :\n① Construire des cartes du tendre : connaître le monde psychologique intérieur de l'autre, s'y intéresser\n② Nourrir tendresse et admiration : exprimer respect et appréciation\n③ Se tourner l'un vers l'autre : répondre positivement aux tentatives de connexion\nEffet : une perspective positive, une meilleure gestion des conflits et de meilleures réparations.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "L'amitié permet de mieux gérer et réparer les conflits.",
+      "auteurs": [
+        "Gottman"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 12"
+      ],
+      "liens": [
+        "REL-C04-N06",
+        "REL-C04-N07"
+      ],
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-N09",
+      "titre": "Quatre cavaliers de l'apocalypse",
+      "definition": "Patterns d'interactions négatives, souvent prédicteurs du déclin ou de la dissolution de la relation (Gottman) :\n① Critique : attaquer le caractère, la personnalité de l'autre\n② Mépris : sarcasme, dérision, insultes ; rabaisser et humilier, pour blesser\n③ Attitude défensive : victimisation ou contre-attaque, sans répondre à la plainte\n④ Dérobade : se retirer, silence, impassibilité",
+      "idee_cle": "Critique, mépris, défense, dérobade.",
+      "auteurs": [
+        "Gottman"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 13"
+      ],
+      "liens": [
+        "REL-C04-N03",
+        "REL-C04-N07"
+      ],
+      "pieges": "La critique attaque le caractère. Le mépris rabaisse et humilie.",
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-N10",
+      "titre": "Effets du conflit conjugal sur l'enfant",
+      "definition": "Cinq mécanismes :\n① Débordement : la détresse du couple déborde sur la relation parent-enfant et la coparentalité\n② Frontières familiales perturbées : triangulation, parentification\n③ Sensibilisation : l'exposition répétée intensifie la réactivité de l'enfant\n④ Accumulation : les problèmes non résolus nourrissent un climat de conflit récurrent\n⑤ Contagion émotionnelle : cycles d'hostilité et comportements extériorisés\nL'effet existe aussi sans conflit ouvert : retrait, détachement, manque de collaboration.",
+      "idee_cle": "Le conflit du couple touche l'enfant, même s'il n'est pas ouvert.",
+      "auteurs": [
+        "van Eldik et al. (2020)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 14"
+      ],
+      "liens": [
+        "REL-C04-N11"
+      ],
+      "refs": [
+        "REL-C04-R05"
+      ]
+    },
+    {
+      "id": "REL-C04-N11",
+      "titre": "Triangle et triangulation (Bowen)",
+      "definition": "Triangle : façon naturelle dont les forces émotionnelles de tout système relationnel s'organisent.\nTriangulation : une dyade sous stress recrute une troisième personne, pour réduire l'anxiété et stabiliser le système en formant une coalition.\nConséquences : les conflits de la dyade ont moins de chances d'être résolus, et l'autonomie de l'enfant triangulé est entravée.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "On stabilise le couple à deux en recrutant un tiers.",
+      "auteurs": [
+        "Bowen"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 17"
+      ],
+      "liens": [
+        "REL-C04-N10",
+        "REL-C04-N12",
+        "REL-C04-N13"
+      ],
+      "refs": [
+        "REL-C04-R06"
+      ]
+    },
+    {
+      "id": "REL-C04-N12",
+      "titre": "Triangle pervers (Haley)",
+      "definition": "Ou coalition transgénérationnelle, une forme de conflit à deux générations :\n① Au moins deux personnes de générations différentes en alliance\n② Contre une troisième\n③ Une coalition déniée ou activement cachée",
+      "idee_cle": "Une alliance cachée entre deux générations, contre un tiers.",
+      "auteurs": [
+        "Haley"
+      ],
+      "exemple": "Une mère prend chaque nuit son enfant dans le lit conjugal et relègue le père dans la chambre des enfants.",
+      "sources": [
+        "REL, Axe interactionnel, dia 18"
+      ],
+      "liens": [
+        "REL-C04-N11",
+        "REL-C04-N13",
+        "REL-C04-N26"
+      ],
+      "refs": [
+        "REL-C04-R07"
+      ]
+    },
+    {
+      "id": "REL-C04-N13",
+      "titre": "Déviation du conflit conjugal (Minuchin)",
+      "definition": "L'enfant est utilisé par les parents pour dissimuler ou dévier leur propre conflit.\nDéviation / attaque : un parent reproche à l'enfant ce qu'il n'ose pas dire au conjoint ; l'enfant est le bouc émissaire.\nDéviation / soutien : les parents étouffent leurs tensions et se focalisent sur l'enfant « malade » ; l'enfant est le patient désigné.\nAttention aux « alliances de façade » : investiguer les couples apparemment solides.",
+      "idee_cle": "Le conflit du couple se déplace sur l'enfant.",
+      "auteurs": [
+        "Minuchin"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 19"
+      ],
+      "liens": [
+        "REL-C04-N11",
+        "REL-C04-N12"
+      ],
+      "refs": [
+        "REL-C04-R08"
+      ]
+    },
+    {
+      "id": "REL-C04-N14",
+      "titre": "Jeux psychotiques : six étapes",
+      "definition": "Processus décrit par Selvini Palazzoli et al. (1988) :\n① Le pat du couple\n② L'enchaînement de l'enfant dans le jeu du couple\n③ Le comportement inhabituel de l'enfant\n④ La volte-face de l'allié présumé\n⑤ L'explosion de la psychose\n⑥ Les stratégies basées sur le symptôme",
+      "idee_cle": "Du couple bloqué au symptôme de l'enfant.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 21-35"
+      ],
+      "liens": [
+        "REL-C04-N03",
+        "REL-C04-N15",
+        "REL-C04-N16",
+        "REL-C04-N18",
+        "REL-C04-N19",
+        "REL-C04-N22",
+        "REL-C04-N23",
+        "REL-C04-N25"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N15",
+      "titre": "Pat du couple",
+      "definition": "Première étape. Deux parents adversaires, destinés à s'affronter éternellement dans une situation sans issue.\nParent « fort » : provocateur actif.\nParent « victime » : provocateur passif.\nLe malaise croît mais reste occulté, par peur de l'escalade et du schisme. Le couple peut paraître idéal de l'extérieur.",
+      "idee_cle": "Un affrontement sans issue, et caché.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "exemple": "Un mari cède tout, sauf un point, toujours le même, sur lequel il frustre sa femme (lecture, p. 167).",
+      "sources": [
+        "REL, Axe interactionnel, dias 22-23"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N16"
+      ],
+      "pieges": "Le parent « victime » provoque aussi, mais passivement.",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N16",
+      "titre": "Enchaînement de l'enfant",
+      "definition": "Deuxième étape. Le futur patient désigné se range du côté du parent « victime ».\nErreur de lecture : il ne voit pas son rôle de provocateur passif et attribue les torts de façon linéaire.\nPromesse ambiguë du parent : séduction implicite et analogique, recherche de la solidarité de l'enfant, relation privilégiée (coalition).",
+      "idee_cle": "L'enfant prend parti, sur une erreur de lecture.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 24-25"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N15",
+        "REL-C04-N17"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N17",
+      "titre": "Instigation",
+      "definition": "Dans le cours : un parent se présente à l'enfant comme la victime impuissante des comportements de son conjoint.\nC'est une demande implicite : l'enfant est incité à se retourner contre l'autre parent, pour rééquilibrer le couple, le défendre et le venger.\nÀ ne pas confondre avec l'aliénation parentale, qui est une campagne de dénigrement.",
+      "idee_cle": "Pousser l'enfant contre l'autre parent, sans le dire.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 26"
+      ],
+      "liens": [
+        "REL-C04-N16",
+        "REL-C04-N20",
+        "REL-C04-N21"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N18",
+      "titre": "Comportement inhabituel de l'enfant",
+      "definition": "Troisième étape. La solidarité avec le parent « victime » devient explicite : hostilité envers le parent « fort », crises, non-respect des règles, difficultés scolaires.\nPremier objectif : se rebeller contre l'arrogance du parent « fort ».\nSecond objectif : montrer au parent « victime » comment il pourrait se rebeller.\nDans la lecture : ce comportement est étrange, mais « sans caractère pathologique ».",
+      "idee_cle": "L'enfant se rebelle, et montre l'exemple.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 27",
+        "LECTURE Selvini Palazzoli et al. (1988), p. 171"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N19"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N19",
+      "titre": "Volte-face de l'allié présumé",
+      "definition": "Quatrième étape. Les deux objectifs de l'enfant ne sont pas atteints.\nLe parent « victime » ne sort pas de son rôle : il reste passif quand le parent « fort » réagit à la rébellion de l'enfant.\nLa fausse alliance est dévoilée : dévoilement de l'imbroglio.",
+      "idee_cle": "L'enfant découvre que l'alliance était fausse.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 28"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N18",
+        "REL-C04-N20"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N20",
+      "titre": "Imbroglio et enfant pseudo-privilégié",
+      "definition": "Imbroglio : processus interactif complexe, basé sur une tactique comportementale. Un parent affiche une relation dyadique intergénérationnelle privilégiée, qui en fait ne l'est pas.\nEnfant pseudo-privilégié : impliqué et instrumentalisé de manière voilée et pernicieuse dans les problèmes de ses parents.",
+      "idee_cle": "Un privilège affiché, qui n'en est pas un.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 29-30"
+      ],
+      "liens": [
+        "REL-C04-N17",
+        "REL-C04-N19",
+        "REL-C04-N21",
+        "REL-C04-N26"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N21",
+      "titre": "Mode analogique et connivence",
+      "definition": "Deux traits communs à l'imbroglio et à l'instigation :\nMode analogique, et non digital : tout est largement inaccessible à la verbalisation ; la relation est ressentie et non affirmée ; confusion des sentiments.\nAlliance et connivence : l'alliance est illicite et déloyale, ce qui empêche d'en parler ; silence et vengeance cachée, qui peut donner lieu au symptôme.",
+      "idee_cle": "Ce jeu se joue sans mots, et l'enfant s'y sent complice.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 31-32"
+      ],
+      "liens": [
+        "REL-C04-N17",
+        "REL-C04-N20",
+        "REL-C04-N22"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N22",
+      "titre": "Explosion de la psychose",
+      "definition": "Cinquième étape. Solitude et abandon, avec trois composantes :\n① Dépressive : trahison et impuissance\n② Agressive : envie d'attaquer le parent vainqueur\n③ Confusion psychotique : perte de sens, bouleversement des fondements logiques\nL'enfant ne peut pas abandonner le jeu, car il ne peut pas le déclarer. Le symptôme est l'arme extrême.\nPour éviter le symptôme : traduire le jeu en mots, confesser l'alliance et la connivence, dénoncer la trahison subie.",
+      "idee_cle": "Trahi et seul, l'enfant n'a plus que le symptôme.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dias 33-34"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N21",
+        "REL-C04-N23"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N23",
+      "titre": "Stratégies basées sur le symptôme",
+      "definition": "Sixième étape. Trois issues dans le cours :\n① Rémission spontanée : un changement dans la famille, épisode isolé\n② Changement du jeu : appel à un professionnel, évolution positive\n③ Chronicisation : une structure familiale se consolide autour du symptôme et le maintient\nLa chronicisation entraîne résistance à la thérapie et maintien du statu quo : garder le certain, fuir l'incertain.",
+      "idee_cle": "La famille change, ou s'organise autour du symptôme.",
+      "auteurs": [
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 35"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N22",
+        "REL-C04-N24"
+      ],
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-N24",
+      "titre": "But de l'intervention thérapeutique",
+      "definition": "① Repérer les jeux systémiques, pour les assouplir\n② Permettre à la famille de libérer le patient désigné de cette place\n③ Permettre au patient désigné de « se dégager du jeu », donc de sortir de la triangulation",
+      "idee_cle": "Assouplir le jeu et redistribuer les rôles.",
+      "sources": [
+        "REL, Axe interactionnel, dia 36"
+      ],
+      "liens": [
+        "REL-C04-N23",
+        "REL-C04-N25"
+      ]
+    },
+    {
+      "id": "REL-C04-N25",
+      "titre": "Regards critiques sur les jeux psychotiques",
+      "definition": "① Codecà et al. (2024) : le patient n'est pas un produit du jeu familial, on considère sa souffrance.\n② Matteo Selvini (2014) : ces concepts risquent de nourrir l'hostilité, par une lecture en lutte de pouvoir, et de nier la souffrance.\n③ Salamino et Gusmini (2025) : le jeu est une métaphore, « tout se passe comme si… », pas une hypothèse causale unique.",
+      "idee_cle": "Une métaphore utile, pas une cause unique.",
+      "auteurs": [
+        "Codecà et al. (2024)",
+        "Matteo Selvini (2014)",
+        "Salamino et Gusmini (2025)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 37"
+      ],
+      "liens": [
+        "REL-C04-N14",
+        "REL-C04-N24"
+      ],
+      "refs": [
+        "REL-C04-R10",
+        "REL-C04-R11",
+        "REL-C04-R12"
+      ]
+    },
+    {
+      "id": "REL-C04-N26",
+      "titre": "Imbroglio ou triangle pervers",
+      "definition": "Point commun : une coalition cachée, niée, à deux générations.\nCe que le modèle des jeux psychotiques ajoute (lecture) :\nUne coalition instrumentale : le parent s'en sert contre l'autre parent.\nUne succession d'étapes (dimension diachronique), qui explique pourquoi la psychose éclate à ce moment-là.",
+      "idee_cle": "L'imbroglio ajoute l'instrumentalisation et le temps.",
+      "auteurs": [
+        "Haley",
+        "Selvini Palazzoli et al. (1988)"
+      ],
+      "sources": [
+        "REL, Axe interactionnel, dia 18",
+        "LECTURE Selvini Palazzoli et al. (1988), p. 170"
+      ],
+      "liens": [
+        "REL-C04-N12",
+        "REL-C04-N20"
+      ],
+      "refs": [
+        "REL-C04-R07",
+        "REL-C04-R09"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "REL-C04-Q001",
+      "notion": "REL-C04-N14",
+      "type": "flash",
+      "enonce": "Quelles sont, dans l'ordre, les six étapes des jeux psychotiques (Selvini Palazzoli et al., 1988) ?",
+      "reponse": "① Le pat du couple\n② L'enchaînement de l'enfant dans le jeu du couple\n③ Le comportement inhabituel de l'enfant\n④ La volte-face de l'allié présumé\n⑤ L'explosion de la psychose\n⑥ Les stratégies basées sur le symptôme",
+      "explication": "Couple bloqué, enfant qui prend parti, rébellion, trahison, symptôme, puis organisation de la famille autour du symptôme.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 21-35",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q002",
+      "notion": "REL-C04-N21",
+      "type": "qcm",
+      "enonce": "« L'imbroglio et l'instigation sont basés sur un système de communication digitale. » Cette affirmation est :",
+      "choix": [
+        "Vraie",
+        "Fausse"
+      ],
+      "bonne": 1,
+      "explication": "Ils sont construits sur le mode analogique : le comportement et le ressenti, pas les mots.\nTout est donc largement inaccessible à la verbalisation. La communication digitale est celle des mots.",
+      "difficulte": 1,
+      "source": "BDQ janvier 2026, QCM 2 ; REL, Axe interactionnel, dia 31",
+      "origine": "examen",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q003",
+      "notion": "REL-C04-N20",
+      "type": "flash",
+      "enonce": "Qu'est-ce que l'imbroglio (Selvini Palazzoli et al., 1988) ?",
+      "reponse": "Un processus interactif basé sur une tactique : un parent affiche avec l'enfant une relation privilégiée, qui en fait ne l'est pas.",
+      "explication": "L'enfant « pseudo-privilégié » est impliqué et instrumentalisé de manière voilée dans les problèmes de ses parents.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 29-30",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q004",
+      "notion": "REL-C04-N15",
+      "type": "flash",
+      "enonce": "Dans le pat du couple (jeux psychotiques), quels sont les deux rôles des parents, et quelle est l'issue de leur affrontement ?",
+      "reponse": "Parent « fort » : provocateur actif.\nParent « victime » : provocateur passif.\nLa situation est sans issue : ils semblent destinés à s'affronter éternellement.",
+      "explication": "Le malaise reste occulté, par peur de l'escalade et du schisme. Le couple peut paraître idéal de l'extérieur.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dias 22-23",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q005",
+      "notion": "REL-C04-N26",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui distingue l'imbroglio du triangle pervers de Haley, selon Selvini Palazzoli et al. (1988) ?",
+      "choix": [
+        "La coalition est niée ou activement cachée par ceux qui la forment.",
+        "La coalition réunit deux personnes de générations différentes.",
+        "La coalition est dirigée contre une troisième personne.",
+        "La coalition est instrumentale et prend place dans une suite d'étapes."
+      ],
+      "bonne": 3,
+      "explication": "Les deux sont des coalitions cachées, niées et à deux générations.\nLes auteurs ajoutent deux aspects : le parent se sert du lien contre l'autre parent, et la coalition s'inscrit dans une succession d'étapes.\nL'exclusion d'un tiers existe dans les deux.",
+      "difficulte": 3,
+      "source": "LECTURE Selvini Palazzoli et al. (1988), p. 170",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R07",
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q006",
+      "notion": "REL-C04-N09",
+      "type": "flash",
+      "enonce": "Quels sont les quatre cavaliers de l'apocalypse (Gottman) ?",
+      "reponse": "① La critique\n② Le mépris\n③ L'attitude défensive\n④ La dérobade",
+      "explication": "Critique : attaque du caractère.\nMépris : sarcasme, insultes, humiliation.\nAttitude défensive : victimisation ou contre-attaque.\nDérobade : retrait, silence.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 13",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-Q007",
+      "notion": "REL-C04-N09",
+      "type": "qcm",
+      "enonce": "« Bravo, tu as réussi à vider le lave-vaisselle, quel exploit pour quelqu'un comme toi ! » Quel cavalier de Gottman reconnaît-on ?",
+      "choix": [
+        "La critique",
+        "L'attitude défensive",
+        "Le mépris",
+        "La dérobade"
+      ],
+      "bonne": 2,
+      "explication": "Le sarcasme rabaisse et humilie l'autre : c'est le mépris, un des plus destructeurs.\nLa critique attaque aussi la personne, mais par le blâme, sans sarcasme : « tu ne ranges jamais rien ».",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 13 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-Q008",
+      "notion": "REL-C04-N11",
+      "type": "flash",
+      "enonce": "Selon Bowen, qu'est-ce que la triangulation ?",
+      "reponse": "Une dyade sous stress recrute une troisième personne, pour réduire l'anxiété et stabiliser le système en formant une coalition.",
+      "explication": "Conséquences : les conflits de la dyade ont moins de chances d'être résolus, et l'autonomie de l'enfant triangulé est entravée.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 17",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R06"
+      ]
+    },
+    {
+      "id": "REL-C04-Q009",
+      "notion": "REL-C04-N12",
+      "type": "flash",
+      "enonce": "Quelles sont les trois caractéristiques du triangle pervers, ou coalition transgénérationnelle (Haley) ?",
+      "reponse": "① Au moins deux personnes de générations différentes sont en alliance\n② Contre une troisième\n③ La coalition est déniée ou activement cachée",
+      "explication": "Exemple : une mère prend chaque nuit son enfant dans le lit conjugal et relègue le père dans la chambre des enfants.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 18",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R07"
+      ]
+    },
+    {
+      "id": "REL-C04-Q010",
+      "notion": "REL-C04-N13",
+      "type": "flash",
+      "enonce": "Quels sont les deux types de triades rigides selon Minuchin, et quelle place l'enfant y a-t-il ?",
+      "reponse": "Déviation / attaque : l'enfant est le bouc émissaire.\nDéviation / soutien : l'enfant est le patient désigné.",
+      "explication": "Attaque : un parent reproche à l'enfant ce qu'il n'ose pas dire au conjoint.\nSoutien : les parents étouffent leurs tensions et se focalisent sur l'enfant « malade ».",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 19",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R08"
+      ]
+    },
+    {
+      "id": "REL-C04-Q011",
+      "notion": "REL-C04-N13",
+      "type": "qcm",
+      "enonce": "Des parents ne parlent jamais de leurs tensions. Ils consacrent toute leur énergie à leur fille, qu'ils décrivent comme « fragile et malade ». Quelle triangulation reconnaît-on ?",
+      "choix": [
+        "La déviation / soutien (Minuchin)",
+        "La déviation / attaque (Minuchin)",
+        "Le triangle pervers (Haley)",
+        "L'imbroglio (Selvini Palazzoli)"
+      ],
+      "bonne": 0,
+      "explication": "Les parents étouffent leurs tensions et se focalisent sur l'enfant « malade » : déviation / soutien, l'enfant est le patient désigné.\nDans la déviation / attaque, un parent ferait des reproches à l'enfant.\nDans le triangle pervers, un parent s'allierait avec l'enfant contre l'autre.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 18-19 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R08"
+      ]
+    },
+    {
+      "id": "REL-C04-Q012",
+      "notion": "REL-C04-N04",
+      "type": "flash",
+      "enonce": "Quelles sont les deux dimensions de l'approche de Woodin, et que mesurent-elles ?",
+      "reponse": "La valence : la tonalité affective du comportement, positive ou négative.\nL'intensité : la force avec laquelle il s'exprime.",
+      "explication": "Elles permettent de classer cinq comportements : hostilité, intimité, détresse, résolution de problèmes et retrait.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 7",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R03"
+      ]
+    },
+    {
+      "id": "REL-C04-Q013",
+      "notion": "REL-C04-N05",
+      "type": "qcm",
+      "enonce": "D'après la méta-analyse de Woodin, quels comportements sont les plus fortement liés à la satisfaction ou à l'insatisfaction des partenaires ?",
+      "choix": [
+        "La détresse et le retrait",
+        "L'hostilité et l'intimité",
+        "La résolution de problèmes et la détresse",
+        "Le retrait et l'hostilité"
+      ],
+      "bonne": 1,
+      "explication": "Les comportements de haute intensité, l'hostilité et l'intimité, sont les plus fortement liés à la satisfaction ou à l'insatisfaction.\nLa détresse, le retrait et la résolution de problèmes sont de faible intensité. Parmi eux, le cours retient surtout la résolution de problèmes.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 8",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R03"
+      ]
+    },
+    {
+      "id": "REL-C04-Q014",
+      "notion": "REL-C04-N16",
+      "type": "flash",
+      "enonce": "Dans les jeux psychotiques, sur quelle erreur de lecture l'enfant se range-t-il du côté du parent « victime » ?",
+      "reponse": "Il ne voit pas son rôle de provocateur passif.\nIl attribue les raisons et les torts de façon linéaire.",
+      "explication": "Le parent « victime » renforce cette erreur par une promesse ambiguë : séduction implicite et recherche de la solidarité de l'enfant.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 24-25",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q015",
+      "notion": "REL-C04-N18",
+      "type": "qcm",
+      "enonce": "Dans l'étape du comportement inhabituel (jeux psychotiques), quels sont les deux objectifs de l'enfant ?",
+      "choix": [
+        "Se rebeller contre le parent « victime » et gagner l'estime du parent « fort »",
+        "Réconcilier ses parents et reprendre une place d'enfant dans la famille",
+        "Détourner l'attention du conflit et éviter la séparation de ses parents",
+        "Se rebeller contre le parent « fort » et montrer au parent « victime » comment le faire"
+      ],
+      "bonne": 3,
+      "explication": "L'enfant se rebelle contre l'arrogance du parent « fort » et montre au parent « victime » comment il pourrait se rebeller.\nRéconcilier les parents ou les séparer n'est pas décrit : l'enfant est déjà allié à l'un des deux.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 27",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q016",
+      "notion": "REL-C04-N19",
+      "type": "flash",
+      "enonce": "Que se passe-t-il lors de la volte-face de l'allié présumé (jeux psychotiques) ?",
+      "reponse": "Le parent « victime » reste passif quand le parent « fort » réagit à la rébellion de l'enfant.\nLa fausse alliance, donc l'imbroglio, est dévoilée.",
+      "explication": "L'enfant découvre que l'alliance était fausse. Il a servi d'instrument dans les problèmes de ses parents.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 28",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q017",
+      "notion": "REL-C04-N22",
+      "type": "flash",
+      "enonce": "Quelles sont les trois composantes de l'explosion de la psychose (jeux psychotiques) ?",
+      "reponse": "① Une composante dépressive\n② Une composante agressive\n③ Une confusion psychotique",
+      "explication": "Dépressive : trahison et impuissance.\nAgressive : envie d'attaquer le parent vainqueur.\nConfusion : perte de sens, bouleversement des fondements logiques.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 33",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q018",
+      "notion": "REL-C04-N22",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui permettrait à l'enfant d'éviter le symptôme, à l'étape de l'explosion de la psychose ?",
+      "choix": [
+        "Mettre le jeu en mots et reconnaître sa propre connivence",
+        "Renforcer son alliance avec le parent « victime »",
+        "Garder le secret pour protéger le couple de ses parents",
+        "Se ranger enfin du côté du parent « fort »"
+      ],
+      "bonne": 0,
+      "explication": "Il devrait traduire le jeu en mots, confesser l'alliance et la connivence, et dénoncer la trahison subie.\nL'alliance illicite l'en empêche : il se tait, et la vengeance cachée peut donner lieu au symptôme.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 32-34",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q019",
+      "notion": "REL-C04-N17",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui distingue l'instigation, dans les jeux psychotiques, de l'aliénation parentale ?",
+      "choix": [
+        "Elle vise l'enfant, alors que l'aliénation vise le conjoint.",
+        "Elle retourne l'enfant contre un parent, ce que l'aliénation ne fait pas.",
+        "Elle est implicite, alors que l'aliénation est une campagne de dénigrement."
+      ],
+      "bonne": 2,
+      "explication": "L'instigation est implicite : le parent se pose en victime impuissante, sans demander ouvertement quoi que ce soit.\nL'aliénation parentale est une campagne de dénigrement.\nDans les deux cas, l'enfant peut se retourner contre un parent.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 26 et 42 ; Notes de cours, PDF 6, dias 24-26",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q020",
+      "notion": "REL-C04-N15",
+      "type": "qcm",
+      "enonce": "Un mari cède sur tout, avec douceur. Mais il ne cède jamais sur un point qui compte pour sa femme, et évite d'en parler. Elle s'énerve, il reste calme. Quel rôle a-t-il dans le pat du couple ?",
+      "choix": [
+        "L'allié présumé",
+        "Le provocateur actif",
+        "Le bouc émissaire",
+        "Le provocateur passif",
+        "Le patient désigné"
+      ],
+      "bonne": 3,
+      "explication": "Il paraît victime, mais son inertie relance le conflit : c'est le provocateur passif.\nLe provocateur actif est celui dont les attaques sont visibles, ici sa femme.",
+      "difficulte": 2,
+      "source": "LECTURE Selvini Palazzoli et al. (1988), p. 166-167 ; REL, Axe interactionnel, dia 22",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q021",
+      "notion": "REL-C04-N03",
+      "type": "flash",
+      "enonce": "Quelles sont les trois lectures de la gestion du conflit dans le cours, et le modèle de chacune ?",
+      "reponse": "① Patterns fonctionnels : approche bidimensionnelle (Woodin)\n② Escalade du conflit : quatre cavaliers (Gottman)\n③ Conflit « nié » : triangulation et jeux psychotiques (Selvini Palazzoli)",
+      "explication": "La première favorise l'échange, la deuxième prédit la détérioration de la relation, la troisième repose sur l'évitement et la déviation de la communication.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 4",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C04-Q022",
+      "notion": "REL-C04-N08",
+      "type": "flash",
+      "enonce": "Quels sont les trois fondements du système de l'amitié, dans la Sound Relationship House (Gottman) ?",
+      "reponse": "① Construire des cartes du tendre\n② Nourrir tendresse et admiration\n③ Se tourner l'un vers l'autre",
+      "explication": "Ils permettent une perspective positive : meilleure gestion des conflits et meilleures réparations.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 12",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-Q023",
+      "notion": "REL-C04-N08",
+      "type": "qcm",
+      "enonce": "Un homme connaît les soucis, les goûts et les projets de sa compagne, et continue de s'y intéresser. À quel élément de la Sound Relationship House (Gottman) cela correspond-il ?",
+      "choix": [
+        "Le sens partagé",
+        "Se tourner l'un vers l'autre",
+        "La carte du tendre",
+        "La perspective positive"
+      ],
+      "bonne": 2,
+      "explication": "Les cartes du tendre : connaître le monde psychologique intérieur de l'autre et s'y intéresser.\nSe tourner l'un vers l'autre, c'est répondre à une tentative de connexion.\nLe sens partagé porte sur ce que le couple construit ensemble.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 12 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R04"
+      ]
+    },
+    {
+      "id": "REL-C04-Q024",
+      "notion": "REL-C04-N06",
+      "type": "flash",
+      "enonce": "Quels sont les quatre principes de la communication non violente (Rosenberg) ?",
+      "reponse": "① Observation\n② Sentiments\n③ Besoin\n④ Demande",
+      "explication": "Observer les faits sans jugement, nommer ses émotions, exprimer son besoin, demander sans exiger.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 9",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C04-Q025",
+      "notion": "REL-C04-N10",
+      "type": "flash",
+      "enonce": "Quels sont les cinq mécanismes qui peuvent expliquer l'effet de la relation conjugale sur l'enfant ?",
+      "reponse": "① Débordement (spillover effect)\n② Frontières familiales perturbées\n③ Sensibilisation\n④ Accumulation\n⑤ Contagion émotionnelle",
+      "explication": "Cet effet existe aussi sans conflit ouvert : retrait, détachement, manque de collaboration.",
+      "difficulte": 3,
+      "source": "REL, Axe interactionnel, dia 14",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R05"
+      ]
+    },
+    {
+      "id": "REL-C04-Q026",
+      "notion": "REL-C04-N10",
+      "type": "qcm",
+      "enonce": "Un enfant exposé aux disputes de ses parents réagit de plus en plus fort, même à une petite tension. Quel mécanisme cela illustre-t-il ?",
+      "choix": [
+        "L'accumulation",
+        "La sensibilisation",
+        "Le débordement",
+        "La contagion émotionnelle",
+        "Les frontières familiales perturbées"
+      ],
+      "bonne": 1,
+      "explication": "La sensibilisation : l'exposition répétée intensifie progressivement la réactivité de l'enfant.\nL'accumulation concerne les problèmes non résolus du couple, qui nourrissent un climat de conflit.\nLe débordement touche la relation parent-enfant.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 14 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R05"
+      ]
+    },
+    {
+      "id": "REL-C04-Q027",
+      "notion": "REL-C04-N01",
+      "type": "qcm",
+      "enonce": "Quelle est la différence entre une interaction et une relation, dans le cours ?",
+      "choix": [
+        "L'interaction est comportementale, la relation est un lien durable dans le temps.",
+        "L'interaction est un lien durable, la relation est un échange ponctuel.",
+        "L'interaction concerne le couple, la relation concerne toute la famille."
+      ],
+      "bonne": 0,
+      "explication": "L'interaction, ce sont des échanges communicatifs spécifiques : niveau comportemental.\nLa relation est un lien durable entre individus : dimension temporelle.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 3",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C04-Q028",
+      "notion": "REL-C04-N25",
+      "type": "qcm",
+      "enonce": "Que veut dire penser les jeux psychotiques « comme si » (Salamino et Gusmini, 2025) ?",
+      "choix": [
+        "Le patient fait semblant d'être malade pour garder sa place dans le jeu.",
+        "Les parents agissent comme s'ils s'entendaient bien devant le thérapeute.",
+        "Le jeu familial est la cause principale et démontrée du symptôme.",
+        "Le jeu est une métaphore qui ouvre la parole, pas une cause unique."
+      ],
+      "bonne": 3,
+      "explication": "Le jeu est une métaphore qui permet de parler du phénomène et d'ouvrir la parole.\nElle ne doit pas constituer une hypothèse causale unique.\nLe risque de lecture en lutte de pouvoir est la critique de Matteo Selvini (2014).",
+      "difficulte": 3,
+      "source": "REL, Axe interactionnel, dia 37",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R12"
+      ]
+    },
+    {
+      "id": "REL-C04-Q029",
+      "notion": "REL-C04-N24",
+      "type": "flash",
+      "enonce": "Quels sont les buts de l'intervention thérapeutique face à une triangulation (école de Milan) ?",
+      "reponse": "Repérer les jeux systémiques, pour les assouplir.\nRedistribuer les rôles : libérer le patient désigné de sa place.",
+      "explication": "Le patient désigné peut alors « se dégager du jeu », donc sortir de la triangulation.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 36",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q030",
+      "notion": "REL-C04-N14",
+      "type": "ouverte",
+      "enonce": "Expliquez comment un conflit de couple « nié » peut mener à l'explosion de la psychose chez un enfant, selon le modèle des jeux psychotiques (Selvini Palazzoli et al., 1988).",
+      "reponse_modele": "① Pat du couple : les parents s'affrontent dans une situation sans issue. Le parent « fort » est le provocateur actif, le parent « victime » le provocateur passif. Le malaise reste occulté, par peur de l'escalade et du schisme.\n② Enchaînement : l'enfant se range du côté du parent « victime », sur une erreur de lecture (attribution linéaire des torts). Le parent l'y incite de façon implicite : c'est l'instigation.\n③ Comportement inhabituel : la solidarité devient explicite. L'enfant veut se rebeller contre le parent « fort » et montrer au parent « victime » comment le faire.\n④ Volte-face : le parent « victime » reste passif. L'imbroglio est dévoilé : la relation privilégiée n'en était pas une.\n⑤ Explosion : solitude et abandon, avec une composante dépressive, une composante agressive et une confusion psychotique.\nL'enfant ne peut pas déclarer le jeu : il s'est joué sur le mode analogique, et son alliance était illicite. Le symptôme devient son arme extrême.\nNuance : le jeu est une métaphore, pas une cause unique (Salamino et Gusmini, 2025).",
+      "criteres": [
+        {
+          "texte": "Pat du couple : deux provocateurs, sans issue, malaise occulté",
+          "points": 2
+        },
+        {
+          "texte": "Enchaînement de l'enfant : erreur de lecture, instigation implicite",
+          "points": 2
+        },
+        {
+          "texte": "Comportement inhabituel : solidarité explicite, deux objectifs",
+          "points": 1
+        },
+        {
+          "texte": "Volte-face et dévoilement de l'imbroglio",
+          "points": 2
+        },
+        {
+          "texte": "Explosion : trois composantes, symptôme comme arme",
+          "points": 2
+        },
+        {
+          "texte": "Obstacles à la parole : mode analogique, alliance illicite",
+          "points": 1
+        }
+      ],
+      "longueur": "environ 1 page",
+      "explication": "Suis l'ordre des étapes et dis ce que l'enfant comprend à chaque moment. Termine par ce qui l'empêche de parler.",
+      "difficulte": 3,
+      "source": "REL, Axe interactionnel, dias 22-34",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q031",
+      "notion": "REL-C04-N11",
+      "type": "ouverte",
+      "enonce": "Comparez la triangulation selon Bowen, Haley et Minuchin. Donnez la place de l'enfant et un exemple pour l'un des trois.",
+      "reponse_modele": "Point commun : une tension entre deux personnes touche une troisième, souvent un enfant.\nBowen : une dyade sous stress recrute un tiers, pour réduire l'anxiété et stabiliser le système. Les conflits de la dyade ont moins de chances d'être résolus, et l'autonomie de l'enfant est entravée.\nHaley : le triangle pervers est une coalition entre deux générations, contre une troisième personne. Elle est déniée ou cachée. L'enfant est l'allié d'un parent contre l'autre.\nMinuchin : le conflit conjugal est dévié sur l'enfant. En déviation / attaque, il est le bouc émissaire. En déviation / soutien, il est le patient désigné.\nExemple (Haley) : une mère prend chaque nuit son enfant, qui fait des cauchemars, dans le lit conjugal et relègue le père dans la chambre des enfants.",
+      "criteres": [
+        {
+          "texte": "Point commun : une tension à deux qui touche un tiers",
+          "points": 1
+        },
+        {
+          "texte": "Bowen : recruter un tiers pour réduire l'anxiété, conséquences",
+          "points": 3
+        },
+        {
+          "texte": "Haley : coalition entre deux générations, contre un tiers, cachée",
+          "points": 3
+        },
+        {
+          "texte": "Minuchin : conflit dévié, bouc émissaire ou patient désigné",
+          "points": 2
+        },
+        {
+          "texte": "Un exemple juste",
+          "points": 1
+        }
+      ],
+      "longueur": "environ 1/2 page",
+      "explication": "Un paragraphe par auteur, puis le point commun.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dias 17-19",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R06",
+        "REL-C04-R07",
+        "REL-C04-R08"
+      ]
+    },
+    {
+      "id": "REL-C04-Q032",
+      "notion": "REL-C04-N17",
+      "type": "flash",
+      "enonce": "Dans le cours, que fait le parent dans l'instigation (jeux psychotiques) ?",
+      "reponse": "Il se présente à l'enfant comme la victime impuissante des comportements de son conjoint.",
+      "explication": "C'est une demande implicite : l'enfant est incité à se retourner contre l'autre parent.\nSi la question cite la lecture (Selvini Palazzoli et al., 1988), ajoute que le processus est circulaire, à trois au moins.",
+      "difficulte": 1,
+      "source": "REL, Axe interactionnel, dia 26 ; LECTURE Selvini Palazzoli et al. (1988), p. 111-112",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q033",
+      "notion": "REL-C04-N18",
+      "type": "qcm",
+      "enonce": "Selon la lecture de Selvini Palazzoli et al. (1988), comment est le comportement inhabituel de l'enfant, à la troisième étape ?",
+      "choix": [
+        "Étrange, mais sans caractère pathologique",
+        "Psychotique, avec une perte de sens",
+        "Conforme à ses habitudes, mais plus discret",
+        "Dépressif, avec un sentiment d'abandon"
+      ],
+      "bonne": 0,
+      "explication": "La lecture le décrit comme étrange, mais « sans caractère pathologique ». La psychose n'éclate qu'à la cinquième étape.\nLa dia 27, elle, écrit « pathologique ». Le mot « inhabituel » convient aux deux : c'est le titre de l'étape.",
+      "difficulte": 2,
+      "source": "LECTURE Selvini Palazzoli et al. (1988), p. 171 ; REL, Axe interactionnel, dia 27",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    },
+    {
+      "id": "REL-C04-Q034",
+      "notion": "REL-C04-N23",
+      "type": "flash",
+      "enonce": "Quelles sont, dans le cours, les trois issues possibles face à la symptomatologie psychotique (jeux psychotiques, sixième étape) ?",
+      "reponse": "① Rémission spontanée : la famille change, l'épisode reste isolé\n② Changement du jeu : appel à un professionnel, évolution positive\n③ Chronicisation : une structure familiale se consolide autour du symptôme et le maintient",
+      "explication": "Dans la lecture (Selvini Palazzoli et al., 1988), la sixième étape proprement dite est la chronicisation.",
+      "difficulte": 2,
+      "source": "REL, Axe interactionnel, dia 35 ; LECTURE Selvini Palazzoli et al. (1988), p. 175",
+      "origine": "generee",
+      "refs": [
+        "REL-C04-R09"
+      ]
+    }
+  ]
+}
