@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" role="img" aria-label="Deux réseaux de cinq nœuds : sans flèches, avec des flèches">
+<title>Deux réseaux de cinq nœuds : sans flèches, avec des flèches</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B6B6B"/></marker></defs>
+<rect width="560" height="330" fill="#FFFFFF"/>
+<text x="140" y="32" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">A : sans flèches</text>
+<text x="424" y="32" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">B : avec des flèches</text>
+<path d="M128.9,99.1 L65.9,144.3" stroke="#6B6B6B" stroke-width="4" fill="none"/>
+<path d="M170.2,100.3 L223.0,143.0" stroke="#6B6B6B" stroke-width="4" fill="none"/>
+<path d="M142.4,108.9 L95.9,262.2" stroke="#6B6B6B" stroke-width="4" fill="none"/>
+<path d="M223.9,176.5 L108.9,270.9" stroke="#6B6B6B" stroke-width="4" fill="none"/>
+<path d="M52.5,184.6 L79.2,262.5" stroke="#6B6B6B" stroke-width="4" fill="none"/>
+<path d="M114.0,288.0 L185.0,288.0" stroke="#6B6B6B" stroke-width="4" fill="none"/>
+<path d="M412.9,99.1 L349.9,144.3" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M336.5,184.6 L363.2,262.5" stroke="#6B6B6B" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M419.7,106.8 L373.2,260.1" stroke="#6B6B6B" stroke-width="2.2" fill="none" marker-end="url(#g)"/>
+<path d="M386.3,265.2 L432.8,111.9" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M512.2,138.2 L459.4,95.5" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M449.8,105.8 L502.6,148.5" stroke="#6B6B6B" stroke-width="1.6" fill="none" marker-end="url(#g)"/>
+<path d="M507.9,176.5 L392.9,270.9" stroke="#1A1C20" stroke-width="6" fill="none" marker-end="url(#f)"/>
+<path d="M470.0,288.0 L399.0,288.0" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<circle cx="150" cy="84" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="150" y="90" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">A</text>
+<circle cx="44" cy="160" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="44" y="166" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E</text>
+<circle cx="244" cy="160" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="244" y="166" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">B</text>
+<circle cx="88" cy="288" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="88" y="294" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">D</text>
+<circle cx="212" cy="288" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="212" y="294" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">C</text>
+<circle cx="434" cy="84" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="434" y="90" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">A</text>
+<circle cx="328" cy="160" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="328" y="166" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">E</text>
+<circle cx="528" cy="160" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="528" y="166" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">B</text>
+<circle cx="372" cy="288" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="372" y="294" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">D</text>
+<circle cx="496" cy="288" r="24" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/><text x="496" y="294" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">C</text>
+</svg>
