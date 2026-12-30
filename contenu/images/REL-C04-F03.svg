@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Schéma de la triangulation : tension entre deux personnes, qui se propage à une troisième">
+<title>Schéma de la triangulation : tension entre deux personnes, qui se propage à une troisième</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="400" fill="#FFFFFF"/>
+<rect x="20" y="40" width="170" height="84" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="410" y="40" width="170" height="84" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="200" y="300" width="200" height="84" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="105" y="76" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parent</text>
+<text x="105" y="102" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(p. ex.)</text>
+<text x="495" y="76" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parent</text>
+<text x="495" y="102" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(p. ex.)</text>
+<text x="300" y="336" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Enfant</text>
+<text x="300" y="362" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(p. ex.)</text>
+<path d="M198,96 L402,96" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M212,84 L226,48 L240,84 L256,40 L272,84 L286,50 L300,84 L316,42 L332,84 L346,52 L360,84 L374,56 L388,84" stroke="#C62828" stroke-width="3" fill="none"/>
+<text x="300" y="26" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Tension</text>
+<path d="M130,130 L238,292" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M470,130 L362,292" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>
