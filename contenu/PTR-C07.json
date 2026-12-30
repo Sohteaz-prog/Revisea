@@ -4,7 +4,7 @@
   "chapitre": "PTR-C07",
   "ordre": 7,
   "titre": "Trauma vicariant",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "dernier_id": {
     "notion": 43,
     "question": 31,
@@ -700,7 +700,7 @@
     {
       "id": "PTR-C07-N12",
       "titre": "Cinq questions de l'intervenant",
-      "definition": "Point de départ de l'épuisement, selon Figley.\nLa victime se les pose ; l'intervenant essaie d'y répondre lui aussi.\n① Qu'est-ce qui s'est passé ?\n② Pourquoi ?\n③ Pourquoi ai-je réagi ainsi ?\n④ Pourquoi est-ce que je continue ?\n⑤ Serais-je capable de résister la prochaine fois ?\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Point de départ de l'épuisement, selon Figley.\nLa victime se les pose ; l'intervenant essaie d'y répondre lui aussi.\n① Qu'est-ce qui s'est passé ?\n② Pourquoi ?\n③ Pourquoi ai-je réagi ainsi ?\n④ Pourquoi est-ce que je continue à réagir ainsi ?\n⑤ Si cela devait à nouveau arriver, serais-je capable de résister ?\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Il cherche à répondre aux questions que la victime se pose.",
       "auteurs": [
         "Figley (1995)"
