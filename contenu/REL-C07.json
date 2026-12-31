@@ -3,8 +3,8 @@
   "approche": "REL",
   "chapitre": "REL-C07",
   "ordre": 7,
-  "titre": "Séparation conjugale et aliénation parentale",
-  "mise_a_jour": "2026-12-30",
+  "titre": "Axe interactionnel : séparation conjugale",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 13,
     "question": 16,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Contexte : les séparations conflictuelles",
-      "texte": "Dans le cours : axe interactionnel (PDF 6), partie « Conflit et triangulation dans le contexte de la séparation conjugale ».\n\nCette partie parle des séparations et des divorces **conflictuels**.\n\n#### L'hébergement partagé\n\nL'hébergement partagé augmente depuis les années 90 (Biland et Schütz, 2013). Ses objectifs :\n\n1. Préserver une **relation coparentale fonctionnelle** malgré la rupture de la relation conjugale, afin de répondre aux besoins des enfants (Feinberg, 2003).\n2. Favoriser la **double filiation** (Cigoli, 2010), c'est-à-dire le lien avec les deux parents et leurs lignées.\n3. Garder deux parents capables de se respecter et de dialoguer ensemble de leurs problèmes, « en bonne intelligence ». Pour se structurer, les enfants ont besoin de leurs deux parents (Juston, 2011).\n4. Répondre aux besoins des enfants dont les parents se séparent (Scali, 2011).\n\n#### Les besoins de l'enfant (Scali, 2011)\n\n- la continuité des liens familiaux\n- être reconnu comme fils ou fille, et être aimé\n- être **autorisé à aimer ses deux parents**, sans devoir choisir\n\n#### La conséquence\n\nLes **litiges** sur la garde des enfants augmentent devant les tribunaux.\n\n> **Complément (Biland et Schütz, 2013)** : l'étude porte sur le Québec. La garde partagée y passe d'environ 8 % des ordonnances en 1998 à environ 20 % en 2008.",
+      "texte": "Ce chapitre explique le **conflit sévère de séparation** et l'**aliénation parentale**.\n\nDans le cours : axe interactionnel (PDF 6), partie « Conflit et triangulation dans le contexte de la séparation conjugale ».\n\nCette partie parle des séparations et des divorces **conflictuels**.\n\n#### L'hébergement partagé\n\nL'hébergement partagé augmente depuis les années 90 (Biland et Schütz, 2013). Ses objectifs :\n\n1. Préserver une **relation coparentale fonctionnelle** malgré la rupture de la relation conjugale, afin de répondre aux besoins des enfants (Feinberg, 2003).\n2. Favoriser la **double filiation** (Cigoli, 2010), c'est-à-dire le lien avec les deux parents et leurs lignées (explication ajoutée).\n3. Garder deux parents capables de se **respecter** et de **dialoguer** ensemble de leurs problèmes, « en bonne intelligence ». Pour se structurer, les enfants ont besoin de leurs deux parents (Juston, 2011).\n4. Répondre aux **besoins des enfants** dont les parents se séparent (Scali, 2011).\n\n#### Les besoins de l'enfant (Scali, 2011)\n\n- la **continuité** des liens familiaux\n- être **reconnu** comme fils ou fille, et être aimé\n- être **autorisé à aimer ses deux parents**, sans devoir choisir\n\n#### La conséquence\n\nLes **litiges** sur la garde des enfants augmentent devant les tribunaux.\n\n> **Complément (Biland et Schütz, 2013)** : l'étude porte sur le Québec. La garde partagée y passe d'environ 8 % des ordonnances en 1998 à environ 20 % en 2008.",
       "notions": [
         "REL-C07-N11"
       ],
@@ -30,7 +30,7 @@
     },
     {
       "titre": "2. Du conflit faible au conflit sévère",
-      "texte": "Dans une séparation conjugale, la gravité du conflit est un **continuum** : elle varie par degrés.\n\n1. **Faible** : on se centre sur les problèmes. La négociation est possible. Chacun reconnaît sa part.\n2. **Modéré** : on se centre sur l'autre plutôt que sur les enjeux. Il y a des reproches, du ressentiment et de la méfiance.\n3. **Sévère** : les échanges négatifs sont omniprésents. Il y a du blâme et un désir de vengeance. Le parent distingue difficilement ses besoins de ceux de l'enfant.\n\n#### Le conflit sévère de séparation (Malo et Rivard, 2013)\n\nC'est une **organisation relationnelle** entre les membres d'une famille nucléaire. La définition contient quatre idées :\n\n1. **Quand** : elle se met en place avant, pendant et après la séparation conjugale.\n2. **Qui** : chacun des parents participe, simultanément ou en alternance.\n3. **Comment** : par le **dénigrement persistant** et la **disqualification** de l'autre parent.\n4. **Avec quel effet** : au point d'en devenir **insensible aux besoins de l'enfant**.\n\n#### Quand le litige se prolonge\n\nDans les litiges prolongés sur la garde, un schéma comportemental s'observe de plus en plus fréquemment chez les enfants : **hostilité, aliénation et distorsion cognitive**.\n\nCes réactions sont généralement dirigées contre le parent qui voit **le moins souvent** les enfants.",
+      "texte": "Dans une séparation conjugale, la gravité du conflit est un **continuum** : elle varie par degrés.\n\n1. **Faible** : on se centre sur les **problèmes**. La négociation est possible. Chacun reconnaît sa part.\n2. **Modéré** : on se centre sur **l'autre** plutôt que sur les enjeux. Il y a des reproches, du ressentiment et de la méfiance.\n3. **Sévère** : les échanges négatifs sont omniprésents. Il y a du **blâme** et un désir de **vengeance**. Le parent distingue difficilement ses besoins de ceux de l'enfant.\n\n#### Le conflit sévère de séparation (Malo et Rivard, 2013)\n\nC'est une **organisation relationnelle** entre les membres d'une famille nucléaire. La définition contient quatre idées :\n\n1. **Quand** : elle se met en place avant, pendant et après la séparation conjugale.\n2. **Qui** : chacun des parents participe, simultanément ou en alternance.\n3. **Comment** : par le **dénigrement persistant** et la **disqualification** de l'autre parent.\n4. **Avec quel effet** : au point d'en devenir **insensible aux besoins de l'enfant**.\n\n#### Quand le litige se prolonge\n\nDans les litiges prolongés sur la garde, un schéma comportemental s'observe de plus en plus fréquemment chez les enfants : **hostilité**, **aliénation** et **distorsion cognitive**. Une distorsion cognitive est une façon déformée de voir la réalité (explication ajoutée).\n\nCes réactions sont généralement dirigées contre le parent qui voit le moins souvent les enfants.",
       "notions": [
         "REL-C07-N07",
         "REL-C07-N06"
@@ -44,7 +44,7 @@
     },
     {
       "titre": "3. Six réactions possibles de l'enfant",
-      "texte": "Face au conflit, plusieurs réactions sont possibles chez l'enfant :\n\n1. **Affinité** : il préfère un parent, et cette préférence évolue avec l'âge.\n2. **Alliance** : sa préférence est constante, mais il reste ambivalent. Il ne rejette pas complètement l'autre parent.\n3. **Conflit de loyauté** : il est pris entre les deux parents. Il peut rejeter l'un pour faire baisser la tension.\n4. **Frontières diffuses** : il devient le confident ou le protecteur d'un parent vulnérable. C'est la **parentification**.\n5. **Éloignement réaliste** : il réagit de façon **adaptée** à des violences ou à des compétences parentales insuffisantes.\n6. **Aliénation** : il rejette un parent de façon **injustifiée**, sans ambivalence ni culpabilité.\n\n#### Ne pas confondre\n\n- **Alliance ou aliénation** : dans l'alliance, il reste de l'ambivalence et le rejet n'est pas complet. Dans l'aliénation, il n'y a ni ambivalence ni culpabilité.\n- **Éloignement réaliste ou aliénation** : dans l'éloignement réaliste, l'enfant a de vraies raisons de s'éloigner. Dans l'aliénation, le rejet est injustifié.\n\nLe cours relie par une flèche les degrés du conflit et ces réactions au conflit sévère de séparation. Il n'explique pas ce lien.",
+      "texte": "Face au conflit, plusieurs réactions sont possibles chez l'enfant.\n\nÊtre **ambivalent**, c'est avoir en même temps des sentiments opposés envers une personne (explication ajoutée).\n\n1. **Affinité** : il préfère un parent, et cette préférence évolue avec l'âge.\n2. **Alliance** : sa préférence est constante, mais il reste ambivalent. Il ne rejette pas complètement l'autre parent.\n3. **Conflit de loyauté** : il est pris entre les deux parents. Il peut rejeter l'un pour faire baisser la tension (C08, section 5).\n4. **Frontières diffuses** : il devient le confident ou le protecteur d'un parent vulnérable. C'est la **parentification** (C08, section 5). Frontière diffuse : la tension de l'un gagne très vite les autres (C08, section 4).\n5. **Éloignement réaliste** : il réagit de façon adaptée à des violences ou à des compétences parentales insuffisantes.\n6. **Aliénation** : il rejette un parent de façon injustifiée, sans ambivalence ni culpabilité.\n\n#### À ne pas confondre\n\n- **Alliance ou aliénation** : dans l'alliance, il reste de l'ambivalence et le rejet n'est pas complet. Dans l'aliénation, il n'y a ni ambivalence ni culpabilité.\n- **Éloignement réaliste ou aliénation** : dans l'éloignement réaliste, l'enfant a de vraies raisons de s'éloigner. Dans l'aliénation, le rejet est injustifié.",
       "notions": [
         "REL-C07-N05"
       ],
@@ -54,7 +54,7 @@
     },
     {
       "titre": "4. Le syndrome d'aliénation parentale de Gardner",
-      "texte": "Dans le contexte des séparations conflictuelles, on parle encore aujourd'hui d'**aliénation parentale**.\n\n#### L'idée\n\n![Schéma : le parent aliénant et le parent aliéné sont en conflit. L'enfant est relié aux deux parents.](images/REL-C07-F01.svg)\n\nL'aliénation parentale est une tentative d'**éradiquer la relation** entre l'enfant et le parent « target » (cible), **sans justification raisonnable**.\n\n- Le parent **aliénant** est celui qui tente d'éradiquer cette relation.\n- Le parent **aliéné** est le parent cible, celui que l'enfant rejette.\n\nLe cours ne donne pas de légende pour les flèches du schéma.\n\n#### Le syndrome d'aliénation parentale (SAP), selon Richard A. Gardner (1998)\n\n1. C'est un **trouble de l'enfance**. Il survient presque exclusivement dans une dispute sur le droit de garde.\n2. Sa principale manifestation est une **campagne de dénigrement** de l'enfant contre un parent. Rien ne la justifie : il n'y a pas, par exemple, de véritable maltraitance ni de négligence parentale.\n3. Il résulte d'une **combinaison** : la programmation par le parent endoctrinant (« lavage de cerveau »), et la contribution de l'enfant lui-même à la diffamation du parent cible.\n4. C'est une forme de **maltraitance psychologique**.\n\nL'instigation des jeux psychotiques est différente : elle est implicite, alors que l'aliénation est une campagne de dénigrement.¹\n\n#### Son statut\n\nLe DSM n'a **pas reconnu** ce syndrome comme pathologie psychiatrique.\n\nIl est pourtant **encore utilisé en Belgique** par plusieurs professionnels, auprès de familles qui traversent une séparation hautement conflictuelle. C'est pourquoi il faut le connaître.\n\n> **Complément (Berger, 2021)** : le terme a aussi été refusé dans la CIM-11, faute de fondement scientifique. Pour cet auteur, il ne doit pas être utilisé : il mène à des erreurs d'évaluation qui mettent des enfants en danger.",
+      "texte": "Dans le contexte des séparations conflictuelles, on parle encore aujourd'hui d'**aliénation parentale**.\n\n#### L'idée\n\n![Schéma : le parent aliénant et le parent aliéné sont en conflit. L'enfant est relié aux deux parents.](images/REL-C07-F01.svg)\n\nL'aliénation parentale est une tentative d'**éradiquer la relation** entre l'enfant et le parent « target » (cible), **sans justification raisonnable**.\n\n- Le parent **aliénant** est celui qui tente d'éradiquer cette relation.\n- Le parent **aliéné** est le parent cible, celui que l'enfant rejette.\n\n#### Le syndrome d'aliénation parentale (SAP), selon Richard A. Gardner (1998)\n\n1. C'est un **trouble de l'enfance**. Il survient presque exclusivement dans une dispute sur le droit de garde.\n2. Sa principale manifestation est une **campagne de dénigrement** de l'enfant contre un parent. Rien ne la justifie : il n'y a pas, par exemple, de véritable maltraitance ni de négligence parentale.\n3. Il résulte d'une **combinaison** : la programmation par le parent endoctrinant (« lavage de cerveau »), et la contribution de l'enfant lui-même à la diffamation du parent cible.\n4. C'est une forme de **maltraitance psychologique**.\n\nL'**instigation** des jeux psychotiques (C04, section 13) est différente : elle est implicite, alors que l'aliénation est une campagne de dénigrement.¹\n\n#### Son statut\n\nLe DSM n'a **pas reconnu** ce syndrome comme pathologie psychiatrique.\n\nIl est pourtant **encore utilisé en Belgique** par plusieurs professionnels, auprès de familles qui traversent une séparation hautement conflictuelle. C'est pourquoi il faut le connaître.\n\n> **Complément (Berger, 2021)** : le terme a aussi été refusé dans la CIM-11, faute de fondement scientifique. La CIM-11 est la 11e version de la Classification internationale des maladies, publiée par l'OMS (explication ajoutée). Pour cet auteur, il ne doit pas être utilisé : il mène à des erreurs d'évaluation qui mettent des enfants en danger.",
       "notions": [
         "REL-C07-N01"
       ],
@@ -69,7 +69,7 @@
     },
     {
       "titre": "5. Les critères du SAP : chez l'enfant ou chez le parent ?",
-      "texte": "Gardner n'a pas toujours placé les critères au même endroit :\n\n- Dans ses **premières** conceptualisations, le diagnostic devait se baser sur les symptômes **chez l'enfant**.\n- Dans d'autres publications, il propose un schéma basé presque entièrement sur les caractéristiques du **parent aliénant**.\n\nD'autres auteurs, comme Bone et Walsh (1999), incluent trois éléments : les actions du parent aliénant, l'historique de la relation entre l'enfant et le parent aliéné, et le comportement de l'enfant.\n\n#### Critères chez l'enfant (Gardner, 1998)\n\n1. une campagne de dénigrement à l'encontre du parent cible\n2. des rationalisations absurdes, peu convaincantes ou frivoles, pour justifier le dénigrement\n3. une absence d'ambivalence\n4. le phénomène de « penseur indépendant » ou « libre penseur »\n5. le support inconditionnel du parent aliénant dans le conflit parental\n6. l'absence de culpabilité face à la cruauté envers le parent aliéné, ou à son exploitation\n7. la présence de scénarios d'emprunt\n8. l'extension de l'animosité aux amis ou à la famille étendue du parent aliéné\n\n> **Complément (Gardner, 1998, expliqué par Baker, 2008)** : « penseur indépendant » : l'enfant affirme que le rejet est sa propre décision, sans influence. « Scénarios d'emprunt » : ses accusations semblent récitées, avec des mots ou des idées qu'il ne paraît pas comprendre.\n\n#### Critères chez les parents (Gardner, 1998)\n\n1. une psychopathologie sévère **avant** la séparation\n2. la fréquence des pensées d'endoctrinement\n3. la fréquence des verbalisations d'endoctrinement\n4. la fréquence des manœuvres d'endoctrinement\n5. la fréquence des plaintes auprès de la police et des services de protection de l'enfance\n6. des litiges\n7. des épisodes « hystériques » (mot du cours)\n8. la fréquence de violations des décisions judiciaires\n9. le succès dans la manipulation du système légal\n10. le risque d'intensification du « lavage de cerveau » (*brainwashing*) en cas de garde exclusive\n\n**À retenir** : chez l'enfant, le dénigrement sans ambivalence ni culpabilité. Chez les parents, l'endoctrinement et l'usage de la police et de la justice.\n\n> **Complément (Bone et Walsh, 1999)** : leurs quatre critères sont le blocage des contacts, des allégations de maltraitance non fondées, une relation qui se détériore depuis la séparation, et une peur intense de l'enfant de déplaire au parent aliénant.",
+      "texte": "Gardner n'a pas toujours placé les critères au même endroit :\n\n- Dans ses premières conceptualisations, le diagnostic devait se baser sur les symptômes **chez l'enfant**.\n- Dans d'autres publications, il propose un schéma basé presque entièrement sur les caractéristiques du **parent aliénant**.\n\nD'autres auteurs, comme Bone et Walsh (1999), incluent trois éléments : les actions du parent aliénant, l'historique de la relation entre l'enfant et le parent aliéné, et le comportement de l'enfant.\n\n#### Critères chez l'enfant (Gardner, 1998)\n\n1. une **campagne de dénigrement** à l'encontre du parent cible\n2. des **rationalisations absurdes**, peu convaincantes ou frivoles, pour justifier le dénigrement\n3. une **absence d'ambivalence**\n4. le phénomène de « **penseur indépendant** » ou « libre penseur »\n5. le **support inconditionnel** du parent aliénant dans le conflit parental\n6. l'**absence de culpabilité** face à la cruauté envers le parent aliéné, ou à son exploitation\n7. la présence de **scénarios d'emprunt**\n8. l'**extension de l'animosité** aux amis ou à la famille étendue du parent aliéné\n\n> **Complément (Gardner, 1998, expliqué par Baker, 2008)** : « penseur indépendant » : l'enfant affirme que le rejet est sa propre décision, sans influence. « Scénarios d'emprunt » : ses accusations semblent récitées, avec des mots ou des idées qu'il ne paraît pas comprendre.\n\n#### Critères chez les parents (Gardner, 1998)\n\n1. une **psychopathologie sévère** avant la séparation\n2. la fréquence des **pensées** d'endoctrinement\n3. la fréquence des **verbalisations** d'endoctrinement\n4. la fréquence des **manœuvres** d'endoctrinement\n5. la fréquence des **plaintes** auprès de la police et des services de protection de l'enfance\n6. des **litiges**\n7. des épisodes « **hystériques** » (mot du cours)\n8. la fréquence de **violations** des décisions judiciaires\n9. le succès dans la **manipulation du système légal**\n10. le risque d'**intensification** du « lavage de cerveau » (*brainwashing*) en cas de garde exclusive\n\nÀ retenir : chez l'enfant, le dénigrement sans ambivalence ni culpabilité. Chez les parents, l'endoctrinement et l'usage de la police et de la justice (explication ajoutée).\n\n> **Complément (Bone et Walsh, 1999)** : leurs quatre critères sont le blocage des contacts, des allégations de maltraitance non fondées, une relation qui se détériore depuis la séparation, et une peur intense de l'enfant de déplaire au parent aliénant.",
       "notions": [
         "REL-C07-N03",
         "REL-C07-N12"
@@ -84,7 +84,7 @@
     },
     {
       "titre": "6. Une vision plus nuancée de l'aliénation parentale",
-      "texte": "Cette vision s'appuie sur Berger (2021). Dans cette section, « AP » veut dire aliénation parentale.\n\n#### La définition\n\nL'AP est une **condition psychologique particulière d'un enfant**, dont les parents sont habituellement engagés dans une séparation très conflictuelle.\n\n- L'enfant **s'allie** fortement à l'un de ses parents, le **parent préféré**.\n- Il **rejette** la relation avec l'autre parent, le parent aliéné, **sans raison légitime**.\n\nLe schéma reste celui de la section 4, mais un mot change : le parent « aliénant » devient le parent « **préféré** ».\n\n#### Pourquoi l'enfant s'allie-t-il à un parent ?\n\nC'est une manière de résoudre une **dissonance cognitive**. Cette dissonance, une tension entre deux idées difficiles à concilier, découle de la tentative de respecter la **loyauté** vis-à-vis des deux parents.\n\n#### Quelle est la faute du parent préféré ?\n\nSa faute n'est **pas de manipuler** l'enfant. Elle est plutôt :\n\n1. d'accommoder son attitude\n2. d'épouser la souffrance de l'enfant\n3. de se solidariser avec lui\n\n#### Quand faut-il exclure l'AP ?\n\nDes **carences ou des maltraitances antérieures** au rejet devraient faire exclure le diagnostic d'AP. Dans ce cas, l'enfant a une raison légitime.\n\n#### Quatre points d'attention sur « l'absence de raison légitime »\n\n1. **Le parent coopératif** : attention à la tendance à aller en faveur du parent qui se montre le plus coopératif sur les droits de garde de l'autre parent.\n2. **Le biais de genre** : attention à l'existence, dans les décisions judiciaires, d'un biais en faveur du père. Le père est à l'origine des plaintes pour AP dans 82 % des cas.\n3. **L'aspect développemental** : certains symptômes sont transitoires.\n4. **Les allégations de maltraitance ou de violence** : attention à la tendance à ne pas les croire, en expliquant tout par le lavage de cerveau du parent aliénant.\n\n#### Que penser des allégations ?\n\nLes fausses allégations de maltraitance ou de négligence sont **marginales** : entre 0,8 % et 5 %.\n\nUne allégation **peu crédible** n'est pas toujours un mensonge. Selon les cas, elle peut être :\n\n1. un **mensonge**, par haine\n2. une **erreur de bonne foi**, par angoisse disproportionnée\n3. une **situation intermédiaire** : exagération due au désespoir de ne pas être entendu, autosuggestion, surinterprétation de déclarations fragiles, etc.\n\n**À retenir des chiffres** : les plaintes pour AP viennent surtout des pères, et les fausses allégations de maltraitance sont rares.\n\n> **Complément (Berger, 2021)** : dans deux études longitudinales, 81 % des mineurs reprennent spontanément contact avec le parent refusé. Parmi les autres, la plupart ont des raisons valables de le refuser.\n\n> **Complément (Meier, 2013)** : une autre étude trouve un taux plus haut, 12 % d'allégations volontairement fausses, dans les litiges sur le droit de visite. Elles restent donc minoritaires.",
+      "texte": "Cette vision s'appuie sur Berger (2021). Dans cette section, « AP » veut dire aliénation parentale.\n\n#### La définition\n\nL'AP est une **condition psychologique particulière d'un enfant**, dont les parents sont habituellement engagés dans une séparation très conflictuelle.\n\n- L'enfant **s'allie** fortement à l'un de ses parents, le **parent préféré**.\n- Il **rejette** la relation avec l'autre parent, le parent aliéné, **sans raison légitime**.\n\nLe schéma reste celui de la section 4, mais un mot change : le parent « aliénant » devient le parent « **préféré** ».\n\n#### Pourquoi l'enfant s'allie-t-il à un parent ?\n\nC'est une manière de résoudre une **dissonance cognitive**. Cette dissonance, une tension entre deux idées difficiles à concilier (explication ajoutée), découle de la tentative de respecter la **loyauté** vis-à-vis des deux parents. C'est proche du conflit de loyauté (section 3 ; C08, section 5).\n\n#### Quelle est la faute du parent préféré ?\n\nSa faute n'est **pas de manipuler** l'enfant. Elle est plutôt :\n\n1. d'**accommoder** son attitude\n2. d'**épouser la souffrance** de l'enfant\n3. de se **solidariser** avec lui\n\n#### Quand faut-il exclure l'AP ?\n\nDes **carences ou des maltraitances antérieures** au rejet devraient faire exclure le diagnostic d'AP. Dans ce cas, l'enfant a une raison légitime : c'est l'éloignement réaliste (section 3 ; explication ajoutée).\n\n#### Quatre points d'attention sur « l'absence de raison légitime »\n\n1. Le **parent coopératif** : attention à la tendance à aller en faveur du parent qui se montre le plus coopératif sur les droits de garde de l'autre parent.\n2. Le **biais de genre** : attention à l'existence, dans les décisions judiciaires, d'un biais en faveur du père. Le père est à l'origine des plaintes pour AP dans 82 % des cas.\n3. L'**aspect développemental** : certains symptômes sont transitoires.\n4. Les **allégations** de maltraitance ou de violence : attention à la tendance à ne pas les croire, en expliquant tout par le lavage de cerveau du parent aliénant.\n\n#### Que penser des allégations ?\n\nLes fausses allégations de maltraitance ou de négligence sont **marginales** : entre 0,8 % et 5 %.\n\nUne allégation **peu crédible** n'est pas toujours un mensonge. Selon les cas, elle peut être :\n\n1. un **mensonge**, par haine\n2. une **erreur de bonne foi**, par angoisse disproportionnée\n3. une **situation intermédiaire** : exagération due au désespoir de ne pas être entendu, autosuggestion, surinterprétation de déclarations fragiles, etc.\n\nCe qu'il faut en retenir : les plaintes pour AP viennent surtout des pères, et les fausses allégations de maltraitance sont rares (explication ajoutée).\n\n> **Complément (Berger, 2021)** : dans deux études longitudinales, 81 % des mineurs reprennent spontanément contact avec le parent refusé. Parmi les autres, la plupart ont des raisons valables de le refuser.\n\n> **Complément (Meier, 2013)** : une autre étude trouve un taux plus haut, 12 % d'allégations volontairement fausses, dans les litiges sur le droit de visite. Elles restent donc minoritaires.",
       "notions": [
         "REL-C07-N02",
         "REL-C07-N04"
@@ -99,7 +99,7 @@
     },
     {
       "titre": "7. Les dangers pour l'enfant triangulé",
-      "texte": "Un enfant **triangulé** est pris dans le conflit de ses parents. Cigoli (2006) décrit trois **risques majeurs** pour les enfants dont les parents vivent une séparation conflictuelle.\n\n#### 1. Une lutte sans fin\n\nLes enfants sont pris au milieu d'une lutte sans fin pour leur **possession** et pour la **loyauté** envers une partie.\n\nLe mineur devient un « **bien familial** ». Il est investi d'une valeur et d'un sens qui dépassent sa subjectivité et l'échange affectif qui peut exister avec lui.\n\n#### 2. La fracture du lien avec une lignée\n\nSoit un parent disparaît. Soit une des lignées a englobé l'enfant et lui interdit l'accès à l'autre lignée.\n\nL'enfant se retrouve alors avec un « **trou aux origines** ».\n\n#### 3. L'indifférence envers le destin de l'enfant\n\nLes adultes revendiquent de vivre pleinement leur vie. Ils ont alors des difficultés à assumer leurs responsabilités parentales.\n\nLes enfants vivent « **suspendus** ». Ils ne ressentent plus d'appartenance familiale.",
+      "texte": "Un enfant **triangulé** est pris dans le conflit de ses parents. La triangulation est expliquée en C04, sections 7 à 10.\n\nCigoli (2006) décrit trois **risques majeurs** pour les enfants dont les parents vivent une séparation conflictuelle.\n\n#### 1. Une lutte sans fin\n\nLes enfants sont pris au milieu d'une lutte sans fin pour leur **possession** et pour la **loyauté** envers une partie.\n\nLe mineur devient un « **bien familial** ». Il est investi d'une valeur et d'un sens qui dépassent sa subjectivité et l'échange affectif qui peut exister avec lui.\n\n#### 2. La fracture du lien avec une lignée\n\nSoit un parent disparaît. Soit une des lignées a englobé l'enfant et lui interdit l'accès à l'autre lignée.\n\nL'enfant se retrouve alors avec un « **trou aux origines** ».\n\n#### 3. L'indifférence envers le destin de l'enfant\n\nLes adultes revendiquent de vivre pleinement leur vie. Ils ont alors des difficultés à assumer leurs responsabilités parentales.\n\nLes enfants vivent « **suspendus** ». Ils ne ressentent plus d'appartenance familiale.",
       "notions": [
         "REL-C07-N08"
       ],
@@ -112,7 +112,7 @@
     },
     {
       "titre": "8. Les signes qui devraient alerter les professionnels",
-      "texte": "Les dynamiques relationnelles sont très complexes. Quatre groupes de signes devraient attirer l'attention des professionnels :\n\n1. **La maltraitance psychologique par le parent** (Baker et Ben-Ami, 2011 ; Baker et Verrocchio, 2013, 2015).\n2. **Les carences de soins et l'hyperprotection** (Baker et Verrocchio, 2015). Exemples donnés : négligence, indisponibilité émotionnelle, rejet, exploitation, terroriser.\n3. **Certaines conduites du parent** (Verrocchio et al., 2015), détaillées plus bas.\n4. **La triangulation pathologique et les conflits de loyauté.**\n\n#### Les conduites décrites par Verrocchio et al. (2015)\n\n- manquer d'empathie\n- encourager la désobéissance chez les enfants\n- blâmer l'autre parent pour son comportement, ou le rabaisser, en présence de l'enfant\n- partager des informations excessives avec l'enfant\n- promouvoir la parentification\n\n> **Complément (Baker et Verrocchio, 2015)** : chez 739 adultes italiens, les conduites d'aliénation parentale vécues dans l'enfance sont associées à la maltraitance psychologique. C'est une association, pas une preuve de cause.",
+      "texte": "Les dynamiques relationnelles sont très complexes. Quatre groupes de signes devraient attirer l'attention des professionnels :\n\n1. La **maltraitance psychologique** par le parent (Baker et Ben-Ami, 2011 ; Baker et Verrocchio, 2013, 2015).\n2. Les **carences de soins** et l'**hyperprotection** (Baker et Verrocchio, 2015). Exemples donnés : négligence, indisponibilité émotionnelle, rejet, exploitation, terroriser.\n3. Certaines **conduites du parent** (Verrocchio et al., 2015), détaillées plus bas.\n4. La **triangulation pathologique** (C04, sections 7 à 10) et les **conflits de loyauté** (C08, section 5).\n\n#### Les conduites décrites par Verrocchio et al. (2015)\n\n- manquer d'**empathie**\n- encourager la **désobéissance** chez les enfants\n- **blâmer** l'autre parent pour son comportement, ou le rabaisser, en présence de l'enfant\n- partager des **informations excessives** avec l'enfant\n- promouvoir la **parentification**\n\n> **Complément (Baker et Verrocchio, 2015)** : chez 739 adultes italiens, les conduites d'aliénation parentale vécues dans l'enfance sont associées à la maltraitance psychologique. C'est une association, pas une preuve de cause.",
       "notions": [
         "REL-C07-N09"
       ],
@@ -131,7 +131,7 @@
     },
     {
       "titre": "9. La pratique clinique",
-      "texte": "Une **évaluation approfondie et systématique** est nécessaire dans chaque cas. Les questionnaires existants ont des limites.\n\nLe cours donne ensuite trois principes (Juston, 2011 ; Ordway et al., 2020).\n\n#### 1. L'unicité de chaque cas\n\nIl ne faut pas faire du « prêt-à-porter », mais du « **sur-mesure** ». Il est primordial de faire preuve d'imagination dans la décision, pour tenir compte de chaque situation familiale.\n\n#### 2. La transdisciplinarité\n\n- un trio juges, avocats et médiateurs qui travaillent de concert\n- des cellules de réflexion dans chaque juridiction\n\n#### 3. La prévention\n\n- la médiation familiale\n- l'intervention de groupe pour les parents en conflit de séparation\n- la guidance parentale\n- le travail sur la coparentalité\n- la psychoéducation sur le vécu des enfants et les risques associés\n- la thérapie familiale ou conjugale, dans les cas graves\n\n#### Deux facteurs à ajouter\n\n- le facteur **temporel**\n- les facteurs **macro-sociétaux et historiques**\n\n#### Se repérer dans le temps\n\nCigoli (2010, p. 111) ne voit pas le divorce comme un événement, mais comme un **passage** entre des états et des situations familiales. Ce passage réussit parfois, et parfois il échoue. Dans ce dernier cas, il laisse « des douleurs insurmontables et des victimes sur le terrain ».",
+      "texte": "Une **évaluation approfondie et systématique** est nécessaire dans chaque cas. Les questionnaires existants ont des limites.\n\nLe cours donne ensuite trois principes (Juston, 2011 ; Ordway et al., 2020).\n\n#### 1. L'unicité de chaque cas\n\nIl ne faut pas faire du « prêt-à-porter », mais du « **sur-mesure** ». Il est primordial de faire preuve d'imagination dans la décision, pour tenir compte de chaque situation familiale.\n\n#### 2. La transdisciplinarité\n\n- un **trio** juges, avocats et médiateurs qui travaillent de concert\n- des **cellules de réflexion** dans chaque juridiction\n\n#### 3. La prévention\n\n- la **médiation familiale**\n- l'**intervention de groupe** pour les parents en conflit de séparation\n- la **guidance parentale**\n- le travail sur la **coparentalité**\n- la **psychoéducation** sur le vécu des enfants et les risques associés\n- la **thérapie** familiale ou conjugale, dans les cas graves\n\n#### Deux facteurs à ajouter\n\n- le facteur **temporel**\n- les facteurs **macro-sociétaux et historiques**\n\n#### Se repérer dans le temps\n\nCigoli (2010, p. 111) ne voit pas le divorce comme un événement, mais comme un **passage** entre des états et des situations familiales. Ce passage ressemble à une transition du cycle de vie (C02, section 8 ; explication ajoutée). Il réussit parfois, et parfois il échoue. Dans ce dernier cas, il laisse « des douleurs insurmontables et des victimes sur le terrain ».",
       "notions": [
         "REL-C07-N10",
         "REL-C07-N13"
@@ -147,7 +147,7 @@
     },
     {
       "titre": "10. Vue d'ensemble : deux façons de voir l'aliénation parentale",
-      "texte": "| Gardner (1998) | Vision plus nuancée (Berger, 2021) |\n|---|---|\n| **Nature** : un syndrome, trouble de l'enfance | **Nature** : une condition psychologique particulière de l'enfant |\n| **L'autre parent** : « aliénant », il endoctrine l'enfant | **L'autre parent** : « préféré », il épouse la souffrance de l'enfant |\n| **Rôle de l'enfant** : il contribue à la diffamation | **Rôle de l'enfant** : il s'allie pour résoudre une dissonance cognitive |\n| **Rejet** : sans justification | **Rejet** : sans raison légitime, à vérifier avec prudence |\n\nLe point commun : si l'enfant a vécu une vraie maltraitance, on ne parle pas d'aliénation parentale.\n\nCe tableau réunit des idées de plusieurs parties du cours. Le cours ne les compare pas lui-même.",
+      "texte": "| Gardner (1998), section 4 | Vision plus nuancée (Berger, 2021), section 6 |\n|---|---|\n| **Nature** : un syndrome, trouble de l'enfance | **Nature** : une condition psychologique particulière de l'enfant |\n| **L'autre parent** : « aliénant », il endoctrine l'enfant | **L'autre parent** : « préféré », il épouse la souffrance de l'enfant |\n| **Rôle de l'enfant** : il contribue à la diffamation | **Rôle de l'enfant** : il s'allie pour résoudre une dissonance cognitive |\n| **Rejet** : sans justification | **Rejet** : sans raison légitime, à vérifier avec prudence |\n\nLe point commun : si l'enfant a vécu une vraie maltraitance, on ne parle pas d'aliénation parentale.\n\nCe tableau réunit des idées de plusieurs parties du cours. Le cours ne les compare pas lui-même (explication ajoutée).",
       "notions": [
         "REL-C07-N01",
         "REL-C07-N02"
@@ -162,7 +162,7 @@
     },
     {
       "titre": "11. Facultatif : pour aller plus loin",
-      "texte": "Le cours recommande ces lectures aux étudiants qui veulent en savoir plus. Elles ne sont **pas obligatoires** pour l'examen.\n\n- Gardner (1998) et Gardner (2003) : le syndrome d'aliénation parentale\n- Doğan et Aytekin (2021) : l'aliénation parentale vue par la théorie des systèmes écologiques\n- Berger (2021) : le refus de contact d'un enfant avec un parent\n- Templer et al. (2017) : recommandations de bonne pratique\n- Meier (2013) : revue de recherches\n- Romano et Hayez (2025) : l'usage du syndrome de Münchhausen par procuration en protection de l'enfance",
+      "texte": "Le cours recommande ces lectures aux étudiants qui veulent en savoir plus. Elles ne sont **pas obligatoires** pour l'examen.\n\n- Gardner (1998) et Gardner (2003) : le syndrome d'aliénation parentale\n- Doğan et Aytekin (2021) : l'aliénation parentale vue par la théorie des systèmes écologiques\n- Berger (2021) : le refus de contact d'un enfant avec un parent\n- Templer et al. (2017) : recommandations de bonne pratique\n- Meier (2013) : revue de recherches\n- Romano et Hayez (2025) : l'usage du syndrome de Münchhausen par procuration (un parent invente ou provoque la maladie de son enfant : explication ajoutée) en protection de l'enfance",
       "notions": [
         "REL-C07-N13"
       ],
@@ -571,7 +571,7 @@
       "type": "flash",
       "enonce": "Quelles sont les quatre caractéristiques du syndrome d'aliénation parentale selon Gardner (1998) ? Pense à sa nature, à sa manifestation et à son origine.",
       "reponse": "① Trouble de l'enfance, presque exclusivement dans une dispute sur le droit de garde\n② Campagne de dénigrement de l'enfant contre un parent, sans justification\n③ Programmation par un parent, combinée à la contribution de l'enfant\n④ Forme de maltraitance psychologique",
-      "explication": "« Lavage de cerveau » du parent endoctrinant, plus contribution de l'enfant à la diffamation : il faut les deux.\nSans justification veut dire, par exemple, sans véritable maltraitance ni négligence parentale.",
+      "explication": "Repère : ① dit la nature, ② la manifestation, ③ l'origine, ④ la façon de la qualifier (section 4).\n« Lavage de cerveau » du parent endoctrinant, plus contribution de l'enfant à la diffamation : il faut les deux.\nSans justification veut dire, par exemple, sans véritable maltraitance ni négligence parentale.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 42",
       "origine": "generee",
@@ -585,7 +585,7 @@
       "type": "flash",
       "enonce": "Dans la vision plus nuancée (Berger, 2021), comment définit-on l'aliénation parentale ?",
       "reponse": "Une condition psychologique particulière d'un enfant :\n① Il s'allie fortement au parent préféré.\n② Il rejette la relation avec l'autre parent.\n③ Ce rejet est sans raison légitime.",
-      "explication": "Le parent « aliénant » de Gardner devient ici le parent « préféré ».\nHabituellement, les parents sont engagés dans une séparation très conflictuelle.",
+      "explication": "Le parent « aliénant » de Gardner devient ici le parent « préféré » (section 6).\nHabituellement, les parents sont engagés dans une séparation très conflictuelle.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 44",
       "origine": "generee",
@@ -605,7 +605,7 @@
         "Il n'est pas reconnu par le DSM, et il n'est plus utilisé en Belgique par les professionnels."
       ],
       "bonne": 2,
-      "explication": "Le DSM ne l'a pas reconnu comme pathologie psychiatrique.\nPlusieurs professionnels l'utilisent encore en Belgique auprès de familles en séparation hautement conflictuelle. C'est pourquoi il faut le connaître.",
+      "explication": "Le DSM ne l'a pas reconnu comme pathologie psychiatrique (section 4).\nPlusieurs professionnels l'utilisent encore en Belgique auprès de familles en séparation hautement conflictuelle. C'est pourquoi il faut le connaître.",
       "difficulte": 1,
       "source": "REL, Axe interactionnel, dia 42",
       "origine": "generee",
@@ -625,7 +625,7 @@
         "Il revendique de vivre pleinement sa vie, sans assumer ses responsabilités parentales."
       ],
       "bonne": 0,
-      "explication": "Sa faute n'est pas de manipuler l'enfant, mais d'accommoder son attitude, d'épouser sa souffrance et de se solidariser avec lui.\nLe lavage de cerveau est l'explication de Gardner (1998). Faire de l'enfant un protecteur correspond aux frontières diffuses. Vivre pleinement sa vie aux dépens de l'enfant correspond au troisième risque de Cigoli (2006).",
+      "explication": "Sa faute n'est pas de manipuler l'enfant, mais d'accommoder son attitude, d'épouser sa souffrance et de se solidariser avec lui (section 6).\nLe lavage de cerveau est l'explication de Gardner (1998). Faire de l'enfant un protecteur correspond aux frontières diffuses (section 3). Vivre pleinement sa vie aux dépens de l'enfant correspond au troisième risque de Cigoli (2006, section 7).",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 44",
       "origine": "generee",
@@ -639,7 +639,7 @@
       "type": "flash",
       "enonce": "Dans la vision plus nuancée (Berger, 2021), à quoi sert à l'enfant le fait de s'allier fortement à un seul parent ?",
       "reponse": "À résoudre une dissonance cognitive : elle découle de la tentative de respecter la loyauté vis-à-vis des deux parents.",
-      "explication": "Tant qu'il essaie d'être loyal envers les deux, l'enfant vit une tension. Choisir un parent y met fin.",
+      "explication": "Tant qu'il essaie d'être loyal envers les deux, l'enfant vit une tension. Choisir un parent y met fin (section 6).",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 44",
       "origine": "generee",
@@ -653,7 +653,7 @@
       "type": "flash",
       "enonce": "Quelles sont les six réactions possibles d'un enfant face au conflit de ses parents qui se séparent ?",
       "reponse": "① Affinité\n② Alliance\n③ Conflit de loyauté\n④ Frontières diffuses\n⑤ Éloignement réaliste\n⑥ Aliénation",
-      "explication": "Frontières diffuses : l'enfant devient confident ou protecteur d'un parent vulnérable (parentification).\nPour « Connu », quatre réactions suffisent.",
+      "explication": "Repère : ① et ② sont des préférences. En ③ et ④, l'enfant est pris dans les tensions ou les besoins des adultes. En ⑤ et ⑥, il s'éloigne d'un parent, avec de vraies raisons (⑤) ou sans (⑥) (section 3).\nFrontières diffuses : l'enfant devient confident ou protecteur d'un parent vulnérable (parentification).\nPour « Connu », quatre réactions suffisent.",
       "difficulte": 3,
       "source": "REL, Axe interactionnel, dia 40",
       "origine": "generee"
@@ -671,7 +671,7 @@
         "Une alliance"
       ],
       "bonne": 3,
-      "explication": "L'éloignement réaliste est une réaction adaptée à des violences ou à des compétences parentales insuffisantes.\nCe n'est pas une aliénation : le rejet y est injustifié, et des maltraitances antérieures devraient faire exclure ce diagnostic.\nDans le conflit de loyauté, l'enfant rejette un parent pour faire baisser la tension.",
+      "explication": "L'éloignement réaliste est une réaction adaptée à des violences ou à des compétences parentales insuffisantes (section 3).\nCe n'est pas une aliénation : le rejet y est injustifié, et des maltraitances antérieures devraient faire exclure ce diagnostic (section 6).\nDans le conflit de loyauté, l'enfant rejette un parent pour faire baisser la tension.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dias 40 et 44 (exemple inventé)",
       "origine": "generee"
@@ -688,7 +688,7 @@
         "Dans l'aliénation, le rejet est justifié par des violences ; dans l'alliance, il est injustifié."
       ],
       "bonne": 1,
-      "explication": "Dans l'alliance, la préférence est constante, mais l'enfant reste ambivalent et ne rejette pas complètement l'autre parent.\nDans l'aliénation, le rejet est injustifié, sans ambivalence ni culpabilité.\nUne préférence qui évolue avec l'âge est l'affinité.",
+      "explication": "Dans l'alliance, la préférence est constante, mais l'enfant reste ambivalent et ne rejette pas complètement l'autre parent (section 3).\nDans l'aliénation, le rejet est injustifié, sans ambivalence ni culpabilité.\nUne préférence qui évolue avec l'âge est l'affinité.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 40",
       "origine": "generee"
@@ -705,7 +705,7 @@
         "Chacun des parents, avant, pendant et après la séparation"
       ],
       "bonne": 3,
-      "explication": "C'est une organisation relationnelle : chacun des parents y participe, simultanément ou en alternance.\nElle se met en place avant, pendant et après la séparation conjugale, au point de rendre insensible aux besoins de l'enfant.",
+      "explication": "C'est une organisation relationnelle : chacun des parents y participe, simultanément ou en alternance (section 2).\nElle se met en place avant, pendant et après la séparation conjugale, au point de rendre insensible aux besoins de l'enfant.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 40",
       "origine": "generee",
@@ -719,7 +719,7 @@
       "type": "flash",
       "enonce": "Quels sont les trois degrés de gravité du conflit dans une séparation conjugale, et sur quoi se centrent les parents à chaque degré ?",
       "reponse": "① Faible : sur les problèmes\n② Modéré : sur l'autre plutôt que sur les enjeux\n③ Sévère : échanges négatifs omniprésents, blâme, désir de vengeance",
-      "explication": "Faible : la négociation est possible, chacun reconnaît sa part.\nModéré : reproches, ressentiment, méfiance.\nSévère : le parent distingue difficilement ses besoins de ceux de l'enfant.",
+      "explication": "Faible : la négociation est possible, chacun reconnaît sa part (section 2).\nModéré : reproches, ressentiment, méfiance.\nSévère : le parent distingue difficilement ses besoins de ceux de l'enfant.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 40",
       "origine": "generee"
@@ -730,7 +730,7 @@
       "type": "flash",
       "enonce": "Quels sont les trois risques majeurs pour l'enfant d'une séparation conflictuelle, selon Cigoli (2006) ? Donne la conséquence de chacun.",
       "reponse": "① Lutte sans fin pour sa possession et sa loyauté : il devient un « bien familial ».\n② Fracture du lien avec une lignée : il a un « trou aux origines ».\n③ Indifférence envers son destin : il vit « suspendu », sans appartenance familiale.",
-      "explication": "Fracture du lien : un parent disparaît, ou une lignée englobe l'enfant et lui interdit l'autre.\nIndifférence : les adultes revendiquent de vivre pleinement leur vie et assument difficilement leurs responsabilités parentales.",
+      "explication": "Fracture du lien : un parent disparaît, ou une lignée englobe l'enfant et lui interdit l'autre (section 7).\nIndifférence : les adultes revendiquent de vivre pleinement leur vie et assument difficilement leurs responsabilités parentales.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 47",
       "origine": "generee",
@@ -750,7 +750,7 @@
         "Des plaintes auprès de la police"
       ],
       "bonne": 1,
-      "explication": "Les « scénarios d'emprunt » font partie des huit critères chez l'enfant.\nLes trois autres propositions sont des critères chez les parents : ils concernent l'endoctrinement, la psychopathologie d'avant la séparation, et l'usage de la police et de la justice.",
+      "explication": "Les « scénarios d'emprunt » font partie des huit critères chez l'enfant (section 5).\nLes trois autres propositions sont des critères chez les parents : ils concernent l'endoctrinement, la psychopathologie d'avant la séparation, et l'usage de la police et de la justice.",
       "difficulte": 1,
       "source": "REL, Axe interactionnel, dia 43",
       "origine": "generee",
@@ -764,7 +764,7 @@
       "type": "flash",
       "enonce": "Avant de conclure qu'un enfant rejette un parent « sans raison légitime », quels sont les quatre points d'attention (Berger, 2021) ?",
       "reponse": "① Tendance à favoriser le parent le plus coopératif\n② Biais de genre en faveur du père\n③ Aspect développemental\n④ Tendance à ne pas croire les allégations de maltraitance ou de violence",
-      "explication": "Certains symptômes sont transitoires au cours du développement.\nNe pas croire les allégations, c'est tout expliquer par le lavage de cerveau. Or les fausses allégations de maltraitance sont marginales.",
+      "explication": "Repère : ① et ② mettent en garde contre un avantage donné à un parent. ③ regarde l'enfant. ④ met en garde contre une maltraitance qu'on ne croit pas (section 6).\nCertains symptômes sont transitoires au cours du développement.\nNe pas croire les allégations, c'est tout expliquer par le lavage de cerveau. Or les fausses allégations de maltraitance sont marginales.",
       "difficulte": 3,
       "source": "REL, Axe interactionnel, dia 45",
       "origine": "generee",
@@ -786,7 +786,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Les trois sont possibles, selon les cas : un mensonge (haine), une erreur de bonne foi (angoisse disproportionnée) ou une situation intermédiaire, comme l'exagération.\nPeu crédible ne veut donc pas dire mensonge.",
+      "explication": "Les trois sont possibles, selon les cas : un mensonge (haine), une erreur de bonne foi (angoisse disproportionnée) ou une situation intermédiaire, comme l'exagération (section 6).\nPeu crédible ne veut donc pas dire mensonge.",
       "difficulte": 1,
       "source": "REL, Axe interactionnel, dia 45",
       "origine": "generee",
@@ -800,7 +800,7 @@
       "type": "flash",
       "enonce": "Quels sont les trois principes de la pratique clinique dans les séparations conflictuelles (Juston, 2011 ; Ordway et al., 2020) ?",
       "reponse": "① Unicité de chaque cas : du « sur-mesure »\n② Transdisciplinarité : juges, avocats et médiateurs de concert\n③ Prévention",
-      "explication": "Une évaluation approfondie et systématique est nécessaire dans chaque cas.\nPrévention : par exemple la médiation familiale, la guidance parentale ou le travail sur la coparentalité.\nLe cours ajoute le facteur temporel et les facteurs macro-sociétaux et historiques.",
+      "explication": "Une évaluation approfondie et systématique est nécessaire dans chaque cas (section 9).\nPrévention : par exemple la médiation familiale, la guidance parentale ou le travail sur la coparentalité.\nLe cours ajoute le facteur temporel et les facteurs macro-sociétaux et historiques.",
       "difficulte": 2,
       "source": "REL, Axe interactionnel, dia 49",
       "origine": "generee",
@@ -838,7 +838,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Lien entre les dias 42 à 45 : le cours présente les deux visions l'une après l'autre, sans les comparer lui-même.\nPour « Connu », deux points d'attention suffisent.",
+      "explication": "Gardner : section 4. Vision nuancée et précautions : section 6. Tableau comparatif : section 10.\nLe cours présente les deux visions l'une après l'autre, sans les comparer lui-même : le lien est ajouté.\nPour « Connu », deux points d'attention suffisent.",
       "difficulte": 3,
       "source": "REL, Axe interactionnel, dias 41-45",
       "origine": "generee",
