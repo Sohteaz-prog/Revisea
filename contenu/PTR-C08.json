@@ -4,7 +4,7 @@
   "chapitre": "PTR-C08",
   "ordre": 8,
   "titre": "Évaluation et aspects médico-légaux",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 19,
     "question": 21,
@@ -25,7 +25,7 @@
     },
     {
       "titre": "2. Victime dans le système judiciaire",
-      "texte": "#### Ce qu'elle vit et ce qu'elle attend\n\n- Elle est **convaincue de son droit**.\n- Pour elle, l'**auteur** est coupable, mais les **institutions** le sont aussi.\n- Elle attend qu'on **sanctionne** le ou les coupables, qu'on **indemnise** ses préjudices et qu'on **reconnaisse** les torts subis.\n- Elle se sent **abandonnée** et **perdue** dans la procédure.\n\n#### Attentes et réponses ne se rencontrent pas toujours\n\nLa prise en compte des victimes a évolué. Mais leurs demandes sont **très grandes**, et la justice a une **capacité de réponse** et un **cadre d'intervention** limités.\n\nLa victime sort donc souvent **meurtrie** des décisions : elle doit accepter les ambitions **sociales ou pédagogiques** de la peine. Exemple : une peine **réparatrice** au bénéfice de la **collectivité**, en réponse à un préjudice **individuel**.",
+      "texte": "#### Ce qu'elle attend\n\n1. **Sanctionner** le ou les coupables.\n2. **Indemniser** ses préjudices.\n3. **Reconnaître** les torts subis.\n\n#### Ce qu'elle vit\n\n- Elle est **convaincue de son droit**.\n- Pour elle, l'**auteur** est coupable, mais les **institutions** le sont aussi.\n- Elle se sent **abandonnée** et **perdue** dans la procédure.\n\n#### Attentes et réponses ne se rencontrent pas toujours\n\nLa prise en compte des victimes a évolué. Mais leurs demandes sont **très grandes**, et la justice a une **capacité de réponse** et un **cadre d'intervention** limités.\n\nLa victime sort donc souvent **meurtrie** des décisions : elle doit accepter les ambitions **sociales ou pédagogiques** de la peine. Exemple : une peine **réparatrice** au bénéfice de la **collectivité**, en réponse à un préjudice **individuel**.",
       "notions": [
         "PTR-C08-N03"
       ],
@@ -308,7 +308,7 @@
     {
       "id": "PTR-C08-N03",
       "titre": "Attentes de la victime",
-      "definition": "① Sanctionner le coupable\n② Indemniser les préjudices\n③ Reconnaître les torts subis\nLa justice a une capacité de réponse et un cadre limités.",
+      "definition": "① Sanctionner le ou les coupables\n② Indemniser les préjudices\n③ Reconnaître les torts subis\nLa justice a une capacité de réponse et un cadre limités.",
       "idee_cle": "Attentes et réponses ne se rencontrent pas toujours.",
       "exemple": "Une peine réparatrice au bénéfice de la collectivité, pour un préjudice individuel.",
       "sources": [
@@ -897,7 +897,7 @@
       "type": "flash",
       "enonce": "Qu'attend une victime du système judiciaire ?",
       "reponse": "① Sanctionner le ou les coupables\n② Indemniser ses préjudices\n③ Reconnaître les torts subis",
-      "explication": "Elle a aussi droit à l'information.\nSes attentes et les réponses de la justice ne se rencontrent pas toujours.",
+      "explication": "Ses attentes et les réponses de la justice ne se rencontrent pas toujours (section 2).\nElle a aussi droit à l'information (section 1).",
       "difficulte": 2,
       "source": "Évaluation dias 3-5",
       "origine": "generee"

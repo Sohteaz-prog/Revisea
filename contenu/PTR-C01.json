@@ -4,10 +4,10 @@
   "chapitre": "PTR-C01",
   "ordre": 1,
   "titre": "Historique du psychotraumatisme",
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 15,
-    "question": 14,
+    "question": 15,
     "reference": 14
   },
   "cours": [
@@ -580,7 +580,8 @@
       "explication": "Shell shock : choc des tranchées, ou obusite, pendant la guerre 14-18.\nLe cours parle de « PTSD » chez ces soldats, mais ce diagnostic n'existe que depuis 1980.\nSans être touché, le soldat court déjà un risque psychologique.",
       "difficulte": 2,
       "source": "Historique dia 7",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "PTR-C01-Q006",
@@ -662,16 +663,15 @@
       "id": "PTR-C01-Q012",
       "notion": "PTR-C01-N13",
       "type": "qcm",
-      "enonce": "Que change la création du PTSD, en 1980 ?",
+      "enonce": "Qu'apporte la création du PTSD dans le DSM-III, en 1980 ?",
       "choix": [
-        "Il réserve le diagnostic aux vétérans du Vietnam",
-        "Il remplace la notion de stress par celle de névrose",
-        "Il fait entrer le shell shock dans le DSM-III",
-        "Il synthétise les syndromes du viol, des femmes battues et des vétérans",
-        "Il ouvre les premières études sur le viol, les femmes et les enfants"
+        "Un diagnostic réservé aux vétérans du Vietnam",
+        "Le retour de la notion de névrose, à la place du stress",
+        "Les premières études sur les femmes et les enfants",
+        "Un diagnostic qui synthétise tous les syndromes traumatiques"
       ],
       "bonne": 3,
-      "explication": "Le PTSD synthétise tous les syndromes traumatiques, et la notion de stress remplace celle de névrose.\nLe shell shock (1915) et le syndrome traumatique du viol (1974) existaient déjà.",
+      "explication": "Le PTSD réunit des syndromes étudiés à part jusque-là : viol, femmes battues, vétérans du Vietnam (section 6).\nVétérans : ils en font partie, mais le diagnostic ne leur est pas réservé.\nNévrose : c'est l'inverse, le stress remplace la névrose (section 7).\nFemmes et enfants : les premières études datent des années 70, avant le PTSD (section 6).",
       "difficulte": 2,
       "source": "Historique dias 17, 19",
       "origine": "generee"
@@ -711,6 +711,26 @@
       "difficulte": 2,
       "source": "Historique dia 5",
       "origine": "generee"
+    },
+    {
+      "id": "PTR-C01-Q015",
+      "notion": "PTR-C01-N04",
+      "type": "qcm",
+      "enonce": "Myers (1915) observe les symptômes du shell shock chez des soldats non exposés directement aux tirs. Qu'en conclut-il ?",
+      "choix": [
+        "Des changements moléculaires du système nerveux central produisent ces symptômes",
+        "Les perturbations émotionnelles seules suffisent à expliquer ces symptômes",
+        "Ces soldats simulent des symptômes pour ne pas retourner au front",
+        "Des désirs réprimés, qui menacent le Moi, provoquent ces symptômes"
+      ],
+      "bonne": 1,
+      "explication": "Ces soldats n'ont pas été exposés directement aux tirs, et ils ont pourtant les symptômes : Myers réfute donc la théorie exclusivement organiciste (section 3).\nChangements moléculaires : c'est Oppenheim (1889), position organiciste (section 3).\nSimulation : c'est Babinski (section 4).\nDésirs réprimés : c'est la deuxième théorie de Freud (section 5).\nShell shock : choc des tranchées, ou obusite, pendant la guerre 14-18.",
+      "difficulte": 2,
+      "source": "Historique dia 7",
+      "origine": "generee",
+      "refs": [
+        "PTR-C01-R04"
+      ]
     }
   ]
 }

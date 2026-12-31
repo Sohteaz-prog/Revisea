@@ -4,7 +4,7 @@
   "chapitre": "PTR-C07",
   "ordre": 7,
   "titre": "Trauma vicariant",
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 43,
     "question": 31,
@@ -1067,7 +1067,7 @@
     {
       "id": "PTR-C07-N32",
       "titre": "Signes généraux et spécifiques",
-      "definition": "Généraux : manque de temps ou d'énergie pour soi, repli, cynisme, désespoir.\nSpécifiques : identité, points de vue sur le monde, spiritualité.",
+      "definition": "Signes de base du traumatisme vicariant.\n\nChangements généraux :\n① Manque de temps ou d'énergie pour soi\n② Repli social\n③ Cynisme\n④ Désespoir général\n\nChangements spécifiques :\n① Identité\n② Points de vue sur le monde\n③ Spiritualité",
       "idee_cle": "Spécifique = ce qui touche au sens.",
       "auteurs": [
         "Saakvitne et Pearlman (CISR, 2004)"

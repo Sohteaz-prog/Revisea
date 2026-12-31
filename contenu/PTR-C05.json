@@ -4,7 +4,7 @@
   "chapitre": "PTR-C05",
   "ordre": 5,
   "titre": "Facteurs de risque et de protection",
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 35,
     "question": 31,
@@ -917,7 +917,7 @@
     {
       "id": "PTR-C05-N28",
       "titre": "Deux stratégies de coping",
-      "definition": "① Centré sur le problème : le résoudre\n② Centré sur les émotions : soulager la tension\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Centré sur le problème (ou sur la tâche) : le résoudre\n② Centré sur les émotions : soulager la tension\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "On les combine souvent.",
       "sources": [
         "Facteurs dia 44"
@@ -1486,7 +1486,7 @@
       "type": "flash",
       "enonce": "Quelles sont les deux grandes stratégies de coping, et que vise chacune ?",
       "reponse": "① Centré sur le problème : résoudre le problème\n② Centré sur les émotions : soulager la tension",
-      "explication": "Elles ne s'excluent pas : on les combine selon la situation.",
+      "explication": "Le cours écrit « centré sur le problème (ou sur la tâche) ».\nLa situation sert à choisir : si on peut la modifier, plutôt le problème ; sinon, plutôt les émotions (section 21).\nLes deux stratégies ne s'excluent pas : on les combine.",
       "difficulte": 1,
       "source": "Facteurs dia 44",
       "origine": "generee"

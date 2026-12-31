@@ -4,7 +4,7 @@
   "chapitre": "PTR-C02",
   "ordre": 2,
   "titre": "Définitions et diagnostic du trauma",
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 40,
     "question": 38,
@@ -40,10 +40,9 @@
       ]
     },
     {
-      "titre": "3. CIM et DSM : comment le trauma y entre",
-      "texte": "#### CIM (ou ICD), la classification de l'OMS\n\n| Version | Ce qu'elle dit |\n|---|---|\n| **CIM-6** (1948) | réactions psychologiques au traumatisme |\n| **CIM-9** | « réaction aiguë au stress » : réponse **psychologique** d'un individu **sain** à un événement stressant, voire traumatisant |\n| **CIM-10** (1992) | **ESPT**, réaction à un facteur de stress important et troubles de l'adaptation |\n| **CIM-11** | **TSPT** et **TSPT complexe** (notes d'une étudiante) |\n\nLa CIM-10 contient **trois concepts** :\n\n1. la réaction **aiguë** à un facteur de stress ;\n2. l'**état de stress post-traumatique** ;\n3. la **modification durable de la personnalité**.\n\nLa CIM insiste plus que le DSM sur le fait que la personne **change** après l'événement (synthèse).\n\n**Et la névrose traumatique ?** Ce n'est pas l'un des trois concepts de la CIM-10. C'est un terme plus ancien, que le cours traduit ainsi : **névrose traumatique = ESPT + modification durable de la personnalité**.\n\n#### DSM, la classification américaine\n\nD'une version à l'autre, c'est surtout le **classement du PTSD** qui change :\n\n- **DSM-I** : trouble anxieux.\n- **DSM-II** : supprimé.\n- **DSM-III** : trouble anxieux résultant de l'exposition à un événement stressant.\n- **DSM-5** : il quitte les troubles anxieux (voir la section « PTSD : sa place dans les DSM »).\n\n> **Écart avec la source (Crocq et Crocq, 2000)** : le DSM-I parlait de « réaction majeure au stress » (*gross stress reaction*), et non d'un trouble anxieux. La suppression dans le DSM-II est confirmée.\n\n#### DSM-IV (1994) et CIM-10 : ce qu'on leur reproche\n\n- La définition est **descriptive et a-théorique**.\n- Elle ne couvre pas **tous les champs** de l'observation clinique.\n- La démarche est **diagnostique**, pas **étiologique** : elle nomme, sans expliquer la cause.",
+      "titre": "3. CIM et DSM : comment le trauma y entre",
+      "texte": "#### CIM (ou ICD), la classification de l'OMS\n\n| Version | Ce qu'elle dit |\n|---|---|\n| **CIM-6** (1948) | réactions psychologiques au traumatisme |\n| **CIM-9** | « réaction aiguë au stress » : réponse **psychologique** d'un individu **sain** à un événement stressant, voire traumatisant |\n| **CIM-10** (1992) | **ESPT**, réaction à un facteur de stress important et troubles de l'adaptation |\n| **CIM-11** | **TSPT** et **TSPT complexe** (notes d'une étudiante) |\n\nLa CIM-10 contient **trois concepts** :\n\n1. la réaction **aiguë** à un facteur de stress ;\n2. l'**état de stress post-traumatique** ;\n3. la **modification durable de la personnalité**.\n\nLa CIM insiste plus que le DSM sur le fait que la personne **change** après l'événement (synthèse).\n\n**Et la névrose traumatique ?** Ce n'est pas l'un des trois concepts de la CIM-10. C'est un terme plus ancien, que le cours traduit ainsi : **névrose traumatique = ESPT + modification durable de la personnalité**.\n\n#### DSM, la classification américaine\n\nD'une version à l'autre, c'est surtout le **classement du PTSD** qui change :\n\n- **DSM-I** : trouble anxieux.\n- **DSM-II** : supprimé.\n- **DSM-III** : trouble anxieux résultant de l'exposition à un événement stressant.\n- **DSM-5** : il quitte les troubles anxieux (voir la section « PTSD : sa place dans les DSM »).\n\n> **Écart avec la source (Crocq et Crocq, 2000)** : le DSM-I parlait de « réaction majeure au stress » (*gross stress reaction*), et non d'un trouble anxieux. La suppression dans le DSM-II est confirmée.\n\n#### DSM-IV (1994) et CIM-10 : ce qu'on leur reproche\n\n- La définition est **descriptive et a-théorique**.\n- Elle ne couvre pas **tous les champs** de l'observation clinique.\n- La démarche est **diagnostique**, pas **étiologique** : elle nomme, sans expliquer la cause.",
       "notions": [
-        "PTR-C02-N12",
         "PTR-C02-N15"
       ],
       "sources": [
@@ -569,7 +568,7 @@
     {
       "id": "PTR-C02-N04",
       "titre": "Définition élargie de l'événement",
-      "definition": "① Vécu comme bouleversant : dépasse ou submerge les capacités développementales\n② Porte atteinte à l'intégrité physique ou psychologique\n③ Produit des symptômes psychologiques qui perdurent",
+      "definition": "Trois critères :\n① Vécu : bouleversant, il dépasse ou submerge les capacités développementales de la personne\n② Atteinte : à l'intégrité physique ou psychologique\n③ Suites : des symptômes psychologiques qui perdurent",
       "idee_cle": "Le vécu compte, pas seulement la menace de mort.",
       "auteurs": [
         "Briere et Scott (2014)",
@@ -703,7 +702,7 @@
     {
       "id": "PTR-C02-N12",
       "titre": "Névrose traumatique et post-traumatique",
-      "definition": "Névrose traumatique : le traumatisme lui-même, resté actuel (reviviscence, évitement).\nNévrose post-traumatique : des troubles secondaires au traumatisme, et non sa rémanence (troubles dépressifs, anxieux, phobiques).",
+      "definition": "Névrose traumatique :\nle traumatisme lui-même, resté actuel.\nExemples : reviviscence, évitement.\n\nNévrose post-traumatique :\ndes troubles secondaires au traumatisme, et non sa rémanence.\nExemples : troubles dépressifs, anxieux, phobiques.",
       "idee_cle": "Le traumatisme toujours là, ou ses suites ?",
       "exemple": "Revivre l'accident chaque nuit : névrose traumatique. Devenir dépressif après l'accident, sans le revivre : névrose post-traumatique.",
       "sources": [
@@ -1043,7 +1042,8 @@
       ],
       "refs": [
         "PTR-C02-R09"
-      ]
+      ],
+      "pieges": "« Primaire, secondaire, tertiaire » dit qui est touché, pas de quel type d'événement il s'agit (chapitre Trauma vicariant)."
     },
     {
       "id": "PTR-C02-N32",
@@ -1267,7 +1267,7 @@
       "id": "PTR-C02-Q002",
       "notion": "PTR-C02-N31",
       "type": "qcm",
-      "enonce": "Un événement imprévisible et isolé correspond à :",
+      "enonce": "Un événement imprévisible et isolé correspond à :",
       "choix": [
         "Un trauma de type I",
         "Un trauma de type II",
@@ -1275,7 +1275,7 @@
         "Un trauma complexe"
       ],
       "bonne": 0,
-      "explication": "Type I : isolé, imprévu, limité dans le temps.\nLe type II est répété ou prolongé.\n« Primaire » vient de la banque de questions : ce mot dit qui est touché (la personne elle-même), pas combien de fois.",
+      "explication": "Type I : isolé, imprévu, limité dans le temps (section 24).\nLe type II est répété ou prolongé.\n« Primaire » ne décrit pas l'événement : ce mot dit qui est touché.\nVictime primaire : elle a vécu l'événement. Secondaire : elle est au contact de la victime. Tertiaire : elle écoute son récit (chapitre Trauma vicariant, section 2).\nLe cours dit « victime primaire » ; « trauma primaire » vient de l'examen.",
       "difficulte": 1,
       "source": "BDQ janvier 2026, QCM 6",
       "origine": "examen",
@@ -1494,8 +1494,8 @@
       "notion": "PTR-C02-N12",
       "type": "flash",
       "enonce": "Quelle différence le cours fait-il entre névrose traumatique et névrose post-traumatique ?",
-      "reponse": "Névrose traumatique : le traumatisme lui-même, resté actuel. Exemples : reviviscence, évitement.\nNévrose post-traumatique : des troubles secondaires au traumatisme, et non sa rémanence. Exemples : troubles dépressifs, anxieux, phobiques.",
-      "explication": "Pour les distinguer : le traumatisme est-il toujours présent, ou voit-on ses suites ?\nRémanence : le traumatisme persiste, comme s'il était encore là.\nSelon le cours, cette distinction a disparu, mais elle reste utile.",
+      "reponse": "Névrose traumatique :\nle traumatisme reste actuel\n\nNévrose post-traumatique :\ndes troubles secondaires au traumatisme",
+      "explication": "Névrose traumatique : le traumatisme est comme encore là. Exemples : reviviscence, évitement.\nNévrose post-traumatique : on voit ses suites, et non sa rémanence. Exemples : troubles dépressifs, anxieux, phobiques.\nRémanence : le traumatisme persiste.\nSelon le cours, cette distinction a disparu, mais elle reste utile (section 13).",
       "difficulte": 2,
       "source": "Diagnostic dia 35",
       "origine": "generee"
@@ -1533,14 +1533,14 @@
       "id": "PTR-C02-Q019",
       "notion": "PTR-C02-N25",
       "type": "qcm",
-      "enonce": "Quand un stress adapté devient-il un stress dépassé ?",
+      "enonce": "Quand un stress adapté devient-il un stress dépassé ?",
       "choix": [
         "Dès qu'il touche le corps",
         "Quand il est trop intense, prolongé ou répété",
         "Quand il vient de processus internes et non externes"
       ],
       "bonne": 1,
-      "explication": "Le stress est d'abord utile : il mobilise les ressources.\nIl devient dépassé s'il est trop intense, prolongé ou répété.\nUn stress interne ou nouveau peut rester adapté.",
+      "explication": "Le stress est d'abord utile : il mobilise les ressources (section 20).\nIl devient dépassé s'il est trop intense, prolongé ou répété.\nUn stress interne ou nouveau peut rester adapté.\nÀ ne pas confondre : dépasser les capacités développementales est un critère de l'événement traumatique, dans sa définition élargie (section 6).",
       "difficulte": 1,
       "source": "Diagnostic dias 63-66",
       "origine": "generee"
@@ -1750,9 +1750,9 @@
       "id": "PTR-C02-Q032",
       "notion": "PTR-C02-N04",
       "type": "flash",
-      "enonce": "La définition de l'événement dans le DSM-5 est jugée trop restreinte. Selon la définition élargie proposée, à quels trois critères un événement est-il traumatique ?",
-      "reponse": "① Vécu comme bouleversant, dépassant ou submergeant les capacités développementales\n② Atteinte à l'intégrité physique ou psychologique\n③ Symptômes psychologiques qui perdurent",
-      "explication": "Briere et Scott (2014) ; Nirit et Alpert (2012).\nLa menace de mort n'est plus indispensable : le vécu de la personne et ses suites comptent.",
+      "enonce": "Quels sont les trois critères de la définition élargie de l'événement traumatique (Briere et Scott, 2014) ?",
+      "reponse": "① Vécu : bouleversant, il dépasse les capacités développementales\n② Atteinte : à l'intégrité physique ou psychologique\n③ Suites : des symptômes psychologiques qui perdurent",
+      "explication": "Vécu : l'événement dépasse ou submerge les capacités développementales de la personne à composer avec cette expérience (section 6).\nPourquoi une définition élargie ? Celle du DSM-5 est jugée trop restreinte.\nLa menace de mort n'est plus indispensable : le vécu de la personne et ses suites comptent.\nLe cours cite aussi Nirit et Alpert (2012).",
       "difficulte": 2,
       "source": "Diagnostic dia 13",
       "origine": "generee",

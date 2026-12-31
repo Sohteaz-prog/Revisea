@@ -4,7 +4,7 @@
   "chapitre": "PTR-C03",
   "ordre": 3,
   "titre": "Modèles explicatifs du PTSD",
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 24,
     "question": 30,
@@ -595,7 +595,7 @@
     {
       "id": "PTR-C03-N20",
       "titre": "Attributions qui protègent",
-      "definition": "Temporaire : protège beaucoup. Spécifique : protège aussi.\nNi interne ni externe ne protège.\nProfil le plus à risque : interne, stable et globale. Pour les symptômes anxieux : externe, stable et globale.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Temporaire : protège beaucoup\n② Spécifique : protège aussi\nInterne ou externe : aucune des deux ne protège, mais la réaction est différente (plutôt dépressive ou plutôt anxieuse).\nProfil le plus à risque : interne, stable et globale. Pour les symptômes anxieux : externe, stable et globale.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Mauvais endroit, mauvais moment : cela protège.",
       "auteurs": [
         "Joseph, Williams et Yule (1995)"
@@ -922,11 +922,11 @@
       "id": "PTR-C03-Q013",
       "notion": "PTR-C03-N20",
       "type": "flash",
-      "enonce": "Selon Joseph, Williams et Yule (1995), quelles attributions causales protègent du trauma, et lesquelles ne protègent pas ?",
-      "reponse": "Protègent : temporaire surtout, et spécifique.\nNe protègent pas : ni interne, ni externe.",
-      "explication": "« J'étais au mauvais endroit, au mauvais moment. »\nInterne et externe donnent des symptômes différents, plutôt dépressifs ou plutôt anxieux.",
+      "enonce": "Selon Joseph, Williams et Yule (1995), quelles sont les deux attributions causales qui protègent du trauma ?",
+      "reponse": "① Temporaire : protège beaucoup\n② Spécifique : protège aussi",
+      "explication": "Temporaire : « j'étais au mauvais endroit, au mauvais moment ».\nSpécifique : « je n'ai peur que des pitbulls », et pas de tous les chiens.\nInterne ou externe : aucune des deux ne protège, mais la réaction est différente. Interne : estime de soi en baisse, versant plutôt dépressif. Externe : évitements et reviviscences, versant plutôt anxieux.\nDétail en section 8.",
       "difficulte": 2,
-      "source": "Modèles dia 24 ; notes de cours, p. 4",
+      "source": "Modèles dia 24 ; notes de cours, p. 4",
       "origine": "generee",
       "refs": [
         "PTR-C03-R04"
