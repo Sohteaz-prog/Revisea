@@ -1,0 +1,1351 @@
+{
+  "format": 1,
+  "approche": "REL",
+  "chapitre": "REL-C02",
+  "ordre": 2,
+  "titre": "Dimension développementale",
+  "mise_a_jour": "2026-12-31",
+  "dernier_id": {
+    "notion": 24,
+    "question": 31,
+    "reference": 12
+  },
+  "cours": [
+    {
+      "titre": "1. Psychopathologie développementale",
+      "texte": "Ce chapitre explique le **cycle de vie familiale** : ses étapes, ses transitions et leur lien avec les symptômes.\n\nDans le cours : dimension temporelle et développementale en psychopathologie (PDF 4).\n\n#### Où trouver quoi\n\n- **Développement et vulnérabilité** : sections 1 à 4\n- **Cycle de vie familiale et ses étapes** : sections 5 à 7\n- **Transitions, événements critiques et symptôme** : sections 8 à 10\n- **Cycles emboîtés, stress, tâches non résolues** : sections 11 à 13\n- **Lectures obligatoires** : sections 14 et 15\n\n#### La psychopathologie développementale\n\nCette discipline s'intéresse à la pathologie et à ses relations avec le comportement et le développement **normaux**. Sa perspective est évolutive : enfance, adolescence, âge adulte.\n\n#### Ce qu'elle étudie\n\n1. les **origines développementales** des comportements pathologiques qui apparaissent à l'âge adulte\n2. les **trajectoires** de la pathologie et du fonctionnement « sain »\n3. les **processus du développement normal**, tout au long de la vie\n\n#### Une question type\n\nDes enfants ont des troubles du comportement. Pourquoi certains fonctionnent-ils normalement à l'âge adulte, alors que d'autres développent une pathologie grave ?\n\n#### L'idée de fond\n\nElle suppose une **continuité** entre le développement normal et le développement pathologique.",
+      "notions": [
+        "REL-C02-N01"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 1-3"
+      ]
+    },
+    {
+      "titre": "2. Une compréhension dynamique de la psychopathologie",
+      "texte": "#### Le développement psychologique\n\nC'est un processus **transactionnel**. Sa complexité et son organisation sont croissantes.\n\n1. Il se fait par étapes.\n2. Chaque nouvelle étape donne une nouvelle structure.\n3. Il comporte des **tâches normatives**.\n\n« Transactionnel » veut dire que la personne et son environnement s'influencent l'un l'autre, sans arrêt (explication ajoutée).\n\n#### Deux pôles d'un même processus\n\n- **Développement normal** : le résultat d'une série d'**adaptations** de la personne à son environnement.\n- **Psychopathologie** : un **échec** des processus récursifs et homéostatiques à atteindre un ré-équilibre adaptatif.\n\nEntre les deux agissent des facteurs de **vulnérabilité** et de **risque**.\n\n« Récursif » veut dire que l'effet revient sur sa cause, en boucle (explication ajoutée). « Homéostatique » veut dire que le système cherche à rester stable (C01, section 2).",
+      "notions": [
+        "REL-C02-N02"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 4"
+      ]
+    },
+    {
+      "titre": "3. La vulnérabilité, modératrice du risque (Bosma, 2006)",
+      "texte": "Ce schéma explique pourquoi le même stress n'a pas le même effet sur tout le monde.\n\nLa vulnérabilité est **modératrice** entre le facteur de risque et la psychopathologie : elle rend l'effet du risque plus fort ou plus faible (modérateur : INT C08, section 3).\n\n![Le seuil de perturbation monte de la vulnérabilité vers la résilience](images/REL-C02-F01.svg)\n\n#### Comment lire le schéma\n\n1. **Axe horizontal** : un continuum, de la vulnérabilité à la résilience.\n2. **Axe vertical** : le niveau de stress, de faible à très élevé.\n3. **Diagonale** : le **seuil de perturbation**. Au-dessus, des troubles apparaissent.\n\n#### Ce qu'il montre\n\n- **Personne vulnérable** : un stress faible suffit pour des troubles légers. Un stress très élevé donne des troubles **sévères**.\n- **Personne résiliente** : il faut un stress très élevé, et les troubles restent **légers**.\n\n> **Complément (Bosma, 2006)** : le risque augmente la probabilité d'un trouble. La vulnérabilité désigne des facteurs internes à la personne, stables, d'origine génétique ou environnementale.",
+      "notions": [
+        "REL-C02-N03"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 5"
+      ],
+      "refs": [
+        "REL-C02-R01"
+      ]
+    },
+    {
+      "titre": "4. La dimension diachronique",
+      "texte": "L'approche systémique considère l'individu comme inscrit dans des **systèmes sociaux évolutifs**. C'est l'idée du **chronosystème** de Bronfenbrenner, la dimension temporelle du développement (C01, section 8).\n\n1. Cette évolution se fait par **étapes** de développement.\n2. Le non-respect de ces étapes peut conduire à la pathologie.\n\n#### Deux dimensions à combiner\n\n- **Diachronique** : les aspects **évolutifs**, dans le temps.\n- **Synchronique** : les aspects **structurels**, à un moment donné.\n\nOn attend de l'individu des **rôles** et des **règles** différents, selon l'étape du cycle de vie qu'il traverse.",
+      "notions": [
+        "REL-C02-N04"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 6-7"
+      ]
+    },
+    {
+      "titre": "5. La théorie du cycle de vie familiale",
+      "texte": "C'est le modèle théorique de référence de ce chapitre. Il décrit comment une famille se développe, **étape par étape**.\n\n#### L'idée\n\nLa famille est vue comme un « ensemble de cycles de vie individuels », mais **interdépendants**.\n\n#### La tâche développementale\n\nC'est une tâche qui concerne **tous les membres** du système. Elle vise une croissance, une progression, dans une période donnée de la vie de la famille.\n\nExemple : avec un premier enfant, le couple doit lui faire de la place, et les grands-parents trouvent un nouveau rôle (section 6).\n\n#### Des étapes différentes, des tâches différentes\n\nLes étapes se découpent selon des **événements nodaux** : l'entrée d'un membre dans la famille, ou sa sortie.\n\n#### Deux découpages à ne pas confondre\n\n| Modèle | Étapes |\n|---|---|\n| **Duvall et Miller (1985)** | **Huit** : mariage ; premier enfant ; enfants d'âge préscolaire ; enfants d'âge scolaire ; adolescents ; départ des enfants ; parents d'âge moyen et « nid vide » ; conjoints vieillissants |\n| **Carter et McGoldrick (2005)** | **Six** : jeune adulte célibataire ; couple ; jeunes enfants ; adolescents ; départ des enfants ; troisième âge |\n\nLa différence principale : le premier modèle commence au **mariage**. Le second commence avant le couple, quand le **jeune adulte quitte le foyer**.\n\nLes étapes de Duvall et Miller sont peu représentatives aujourd'hui. Le mariage et les enfants ne sont plus nécessaires pour commencer un cycle de vie familiale.²\n\n#### Une grille de lecture, pas une norme\n\nLes étapes sont « théoriquement » normatives. Elles correspondent à des **défis souvent rencontrés** selon la période de la vie.¹\n\n1. Elles ne conviennent pas à tout le monde. Elles ne sont pas « la » trajectoire de vie.¹\n2. Tout dépend de la façon d'utiliser la théorie. En faire une **norme** risque de mettre la personne sous pression.¹\n3. C'est un **outil** pour répondre à la difficulté du patient : une **grille de lecture**, avec des pistes sur ce qu'il peut traverser.¹\n\nLes deux lectures vont dans le même sens : pas d'étapes identiques pour toutes les familles (section 14), et un modèle à utiliser avec souplesse (section 15).",
+      "notions": [
+        "REL-C02-N05",
+        "REL-C02-N06",
+        "REL-C02-N07"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 8-10",
+        "¹ Notes de cours, PDF 4, dias 8-10",
+        "² Synthèse de Mammano, 2026-2027, chapitre 3"
+      ],
+      "refs": [
+        "REL-C02-R02",
+        "REL-C02-R03",
+        "REL-C02-R04",
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "titre": "6. Les six étapes (Carter et McGoldrick, 2005)",
+      "texte": "Pour chaque étape, les auteures définissent des tâches développementales « typiques », de l'enfance au vieillissement.\n\n- **Processus** : le processus émotionnel de la transition, son principe clé.\n- **Changements** : les changements de **second ordre** du statut familial, nécessaires pour progresser. Ils modifient l'organisation du système, pas seulement un comportement (explication ajoutée).\n\n#### 1. Quitter le foyer : jeunes adultes célibataires\n\n**Processus** : assumer sa **responsabilité** émotionnelle et financière.\n\n- se **différencier** de sa famille d'origine : rester soi-même dans une relation proche (C08, section 6)\n- développer des relations intimes avec des pairs\n- s'insérer professionnellement et devenir indépendant financièrement\n\n#### 2. L'union de deux familles par le mariage : le nouveau couple\n\n**Processus** : **s'engager** dans un nouveau système.\n\n- former le **système conjugal**\n- réorganiser les relations avec la famille élargie et les amis, pour y inclure le conjoint\n\n#### 3. Familles avec jeunes enfants\n\n**Processus** : accepter de **nouveaux membres** dans le système.\n\n- ajuster le système conjugal pour faire de la **place aux enfants**\n- participer à l'éducation des enfants, aux tâches financières et ménagères\n- réorganiser les relations avec la famille élargie, pour y inclure les rôles parentaux et grands-parentaux\n\n#### 4. Familles avec adolescents\n\n**Processus** : rendre les **frontières familiales plus flexibles**, pour intégrer l'indépendance des enfants et la fragilité des grands-parents. Une frontière est une règle qui dit qui participe à un sous-système, et comment (C08, section 4).\n\n- modifier les relations parents-enfants, pour permettre à l'adolescent d'**entrer dans le système et d'en sortir**\n- se recentrer sur les questions conjugales et professionnelles du milieu de vie\n- commencer à prendre en charge la génération plus âgée\n\n#### 5. Départ des enfants et poursuite de la vie\n\n**Processus** : accepter de multiples **sorties et entrées** dans le système familial.\n\n- renégocier le système conjugal en tant que **dyade**, c'est-à-dire à deux\n- développer des relations d'**adulte à adulte** entre les enfants devenus adultes et leurs parents\n- réorganiser les relations, pour y inclure la belle-famille et les petits-enfants\n- faire face à la perte d'autonomie et au décès des parents (les grands-parents)\n\n#### 6. Familles au troisième âge\n\n**Processus** : accepter le changement des **rôles générationnels**.\n\n- maintenir son fonctionnement et/ou celui du couple face au déclin physiologique : explorer de nouvelles options familiales et sociales\n- soutenir la **génération du milieu** dans un rôle plus central\n- faire de la place à la sagesse et à l'expérience des personnes âgées, et les soutenir sans les surprotéger\n- faire face à la **perte** du conjoint, des frères et sœurs et d'autres pairs, et se préparer à la mort\n\n#### Ne pas confondre\n\n« Entrer dans le système et en sortir » : c'est l'**adolescent** (étape 4). Les relations « d'adulte à adulte » viennent au **départ des enfants** (étape 5).",
+      "notions": [
+        "REL-C02-N07",
+        "REL-C02-N08",
+        "REL-C02-N09",
+        "REL-C02-N10",
+        "REL-C02-N11",
+        "REL-C02-N12"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 11-14"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "titre": "7. Les évolutions contemporaines du cycle de vie",
+      "texte": "Le parcours classique connaît des variantes (Dupont, 2018) :\n\n1. **Séparation conjugale et famille recomposée** : une branche s'ajoute au parcours. Elle passe par la dissolution de la première union, la constitution d'un nouveau couple, puis la recomposition familiale.\n2. **Procréation médicalement assistée** : le chemin jusqu'aux jeunes enfants est particulier. Il part du couple, ou d'une personne seule.\n3. **Famille homoparentale** : les étapes sont les mêmes. Le cours met en avant le passage du jeune adulte au couple.\n\n#### Les tâches de la famille recomposée (Malagoli Togliatti et Lubrano Lavadera, 2010)\n\n| Niveau | Tâches développementales |\n|---|---|\n| **Conjugal** | Construire une identité de couple solide et mûre ; construire un sentiment d'appartenance à la nouvelle unité familiale ; définir les relations avec les partenaires précédents |\n| **Parental** | Entretenir les relations entre les enfants et les parents non cohabitants ; développer des relations adéquates entre beaux-parents, beaux-enfants, beaux-frères et belles-sœurs |\n| **Psycho-social** | Entretenir les relations avec les familles élargies des parents biologiques ; en développer avec la famille élargie du beau-parent |\n\n#### Les défis spécifiques\n\n- **Au niveau conjugal** : vivre la « lune de miel » au milieu de la foule.\n- **Au niveau parental** : garder le lien avec le parent biologique et sa famille, et protéger le lien des enfants avec les deux familles.\n- **Avec toute la famille** : il faut aussi soigner les nouvelles relations avec toute la famille élargie, et normaliser les relations avec les nouveaux frères et sœurs.\n\nÀ retenir : travailler dans une logique **dynamique et cumulative**, et non substitutive et alternative. Le beau-parent s'ajoute, il ne remplace pas (explication ajoutée).",
+      "notions": [
+        "REL-C02-N13"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 15-16"
+      ],
+      "refs": [
+        "REL-C02-R06",
+        "REL-C02-R07"
+      ]
+    },
+    {
+      "titre": "8. Les transitions clés de la vie familiale",
+      "texte": "Comment le cycle de vie aide-t-il à comprendre les troubles psychologiques ? La réponse occupe les sections 8 à 13. Elle commence par les transitions.\n\n#### Définition\n\nLes transitions clés sont les **passages cruciaux** de l'histoire de la famille. Des événements critiques, prévisibles ou imprévisibles, les déclenchent. Elles sont marquées par :\n\n- l'acquisition de **nouveaux membres**\n- la **perte**\n- de **nouvelles relations** avec le monde social\n\n#### Deux caractéristiques\n\n1. **Déstabilisantes** : elles agitent toute l'organisation familiale et remettent en question ses équilibres.\n2. **Révélatrices** : elles mettent en lumière la dynamique familiale. On peut observer comment la famille s'adapte, et donc la nature et la qualité des relations.\n\n#### Le déroulement d'une transition (Scabini et Iafrate, 2019)\n\n![Une période de désorganisation, une période de recherche de solutions, puis trois issues. Redessiné de haut en bas ; dans le cours, il se lit de gauche à droite.](images/REL-C02-F02.svg)\n\nRepère : la famille perd son équilibre, en cherche un autre, puis le trouve ou non (explication ajoutée).\n\n1. Une période de **désorganisation**.\n2. Une période de **recherche de solutions**.\n3. Une issue : **impasse**, **réorganisation** ou **dissolution**.",
+      "notions": [
+        "REL-C02-N14"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 17-18"
+      ],
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "titre": "9. Les événements « critiques »",
+      "texte": "#### Définition\n\nToute transition est déclenchée par un événement dit « **critique** », car il est potentiellement porteur de « **crise** ».\n\n1. C'est un événement **saillant** et symboliquement prégnant, c'est-à-dire chargé de sens (explication ajoutée). Il provoque un passage qui implique **tout le groupe familial**.\n2. C'est un **point de non-retour** : un chapitre se ferme, un autre s'ouvre.\n3. Qu'il soit positif ou négatif, il demande de **redéfinir les rôles**, et la représentation de soi et de l'autre (Gilli et Rosnati, 1995).\n4. Les anciens modes de fonctionnement ne sont plus adéquats. La famille puise dans ses **ressources**, internes ou externes, pour se restructurer.\n\n#### Quatre types d'événements\n\n| Type | Choisi ou non |\n|---|---|\n| **Normatif** : il caractérise une phase du cycle de vie (naissance, entrée à l'école, départ des enfants, perte des parents) | **Choisi** : le mariage. **Non choisi** : la mort d'un parent âgé |\n| **Non normatif** : imprévisible, la famille ne l'anticipe pas (catastrophe naturelle, maladie grave, séparation due à la guerre) | **Choisi** : la séparation conjugale. **Non choisi** : une mort prématurée, un accident soudain |\n\n#### Un terme voisin : la perturbation (Nigg, 2023)\n\nCertains auteurs appellent « **perturbation** » toute pression assez forte pour nécessiter une réponse psychobiologique adaptative. C'est un facteur chimique ou social qui vient de l'**exposome**. Il est assez intense pour exiger une compensation adaptative.\n\n**Exposome** : la diversité des expositions que l'individu rencontre tout au long de son développement. Elles vont des facteurs chimiques et alimentaires aux facteurs psychosociaux.",
+      "notions": [
+        "REL-C02-N15",
+        "REL-C02-N16",
+        "REL-C02-N17"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 19-20"
+      ],
+      "refs": [
+        "REL-C02-R08",
+        "REL-C02-R09",
+        "REL-C02-R10"
+      ]
+    },
+    {
+      "titre": "10. Le symptôme et le moment de la demande d'aide",
+      "texte": "#### Des « fenêtres temporelles »\n\nPendant une transition, un ensemble de variables individuelles doit se réarranger. Cela peut mener à un autre niveau d'organisation (Brent, 1984).\n\nToute nouvelle phase impose des nouveautés. Elle peut donc déclencher une forme de **détresse** ou des difficultés.\n\n#### Le sens du symptôme (Scabini et Iafrate, 2019)\n\nLe symptôme est une **déviation** ou une **interruption** du cours normal du cycle de vie d'une famille. Il exprime le dysfonctionnement **temporaire** d'un système qui ne parvient pas à surmonter un certain événement.\n\n#### Ce que le clinicien en fait\n\nC'est **le moment de la demande d'aide**. Analyser la phase du cycle de vie devient donc fondamental :\n\n1. pour **comprendre** les difficultés et les besoins\n2. pour **recontextualiser** le problème, c'est-à-dire le replacer dans l'histoire de la famille (explication ajoutée)\n\nCela répond à la question « **Pourquoi maintenant ?** ».²",
+      "notions": [
+        "REL-C02-N18"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 21-22",
+        "² Synthèse de Mammano, 2026-2027, chapitre 3"
+      ],
+      "refs": [
+        "REL-C02-R08",
+        "REL-C02-R11"
+      ]
+    },
+    {
+      "titre": "11. Un emboîtement de cycles (Dupont, 2018)",
+      "texte": "Le temps familial articule **plusieurs temporalités**. L'image est celle d'un engrenage : quand une roue tourne, les autres tournent aussi (explication ajoutée).\n\n#### Les cycles\n\n- **famille et couple** : un cycle pour chacun\n- **individus** : le père, la mère et chaque enfant\n- **fratrie** des enfants\n- **familles d'origine** : les deux familles, et les fratries paternelle et maternelle\n\n#### La synchronisation\n\nLa **synchronisation** des rythmes entre les membres d'une dyade ou d'un groupe est un facteur clé de la qualité des relations. Par exemple :\n\n- les rythmes individuels s'ajustent quand un couple se forme\n- le rythme du couple ou de la famille s'ajuste à l'arrivée d'un enfant\n\nL'incapacité de se synchroniser peut faire émerger un **malaise**, qui peut être source de pathologie.\n\nExemple : dans une séparation conjugale, les adultes et les enfants n'avancent pas au même rythme. Leurs besoins sont donc différents.",
+      "notions": [
+        "REL-C02-N19"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 23"
+      ],
+      "refs": [
+        "REL-C02-R06"
+      ]
+    },
+    {
+      "titre": "12. Le stress vertical et horizontal (Carter et McGoldrick, 2005)",
+      "texte": "Ce modèle explique d'où vient le stress d'une famille, et pourquoi il devient parfois trop lourd.\n\nPour comprendre l'individu et son évolution, il faut l'examiner dans son contexte familial et culturel. Ces contextes évoluent aussi.\n\n![Le stress traverse l'individu, la famille et la société selon deux axes](images/REL-C02-F03.svg)\n\n#### Les deux axes, à trois niveaux\n\n| Niveau | Contenu des axes |\n|---|---|\n| **Individu** | **Vertical** : héritage biologique, tempérament, troubles génétiques. **Horizontal** : développement social, cognitif, affectif, relationnel |\n| **Famille** | **Vertical** : histoire familiale, transmissions multigénérationnelles, tabous. **Horizontal** : développement à travers les étapes du cycle de vie |\n| **Culture** | **Vertical** : histoire culturelle, stéréotypes, héritage de traumas. **Horizontal** : liens communautaires, événements actuels |\n\n#### Les stresseurs horizontaux\n\n1. **Développementaux** : transitions du cycle de vie, migration.\n2. **Imprévisibles** : mort prématurée, maladie chronique, accident, chômage.\n3. **Historiques** : guerre, dépression économique, climat politique, catastrophes naturelles.\n\n#### Les stresseurs verticaux, du plus large au plus proche\n\nChaque groupe correspond à un cercle du schéma (figure d'origine, lecture p. 6).\n\n1. **Société** : racisme, sexisme, classisme, âgisme, homophobie, consumérisme, pauvreté\n2. **Communauté** : disparition de la communauté, plus de travail, moins de loisirs, travail peu flexible, pas de temps pour les amis\n3. **Famille élargie** : patterns émotionnels familiaux, mythes, triangles, secrets, héritages, pertes\n4. **Famille proche** : violence, dépendances, ignorance, dépression, manque d'expression spirituelle ou de rêves\n5. **Individu** : bagage génétique, capacités et handicaps\n\n> **Écart avec la source (Carter et McGoldrick, 2005, p. 6)** : sur la dia, un trait relie le groupe 4 (violence, dépendances…) à la communauté. Dans la figure d'origine, il va avec la famille proche.\n\n#### À ne pas confondre\n\n- **Vertical** : ce qu'on hérite du passé (explication ajoutée).\n- **Horizontal** : ce qui survient avec le temps (explication ajoutée).",
+      "notions": [
+        "REL-C02-N20"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 24",
+        "LECTURE Carter et McGoldrick (2005), p. 6-7"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "titre": "13. Des tâches non résolues aux symptômes : trois liens",
+      "texte": "Le cours donne trois situations où des tâches développementales non résolues peuvent mener à des symptômes.\n\n1. **Deux événements en même temps** : un événement familial important survient en même temps qu'un autre. Exemple : la mort d'un grand-parent et la naissance d'un enfant.\n2. **Le croisement des deux axes** (section 12) : un stress horizontal, même normatif ou petit, s'ajoute à un stress vertical intense. Les stresseurs s'accumulent. Exemple : si la parentalité était dysfonctionnelle dans la famille d'origine, devenir parent peut produire plus de stress.\n3. **Une étape mal préparée** : accomplir une tâche permet de maîtriser le présent et de préparer les étapes suivantes. Exemple : si l'individuation de l'enfant est déficitaire, c'est-à-dire s'il devient mal une personne distincte (explication ajoutée), une relation fusionnelle est plus probable quand il forme un couple.\n\n> **Écart avec la source (Bradley et Pauzé, 2008 ; Carter et McGoldrick, 2005)** : le cours ne dit pas quand les symptômes du premier lien apparaissent. Selon les lectures, c'est à une transition **bien plus tardive**. L'enfant né au moment du deuil peut aller mal quand il quitte la famille.",
+      "notions": [
+        "REL-C02-N21"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 25"
+      ],
+      "refs": [
+        "REL-C02-R04",
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "titre": "14. Lecture : Carter et McGoldrick (2005), The expanded family life cycle",
+      "texte": "Betty Carter et Monica McGoldrick. *Lecture obligatoire, chapitre 1, en anglais.*\n\n#### L'idée centrale\n\nL'individu se développe dans le cycle de vie de sa famille, elle-même prise dans une culture et une époque. La thérapie vise à remettre la famille **en mouvement** (p. 1).\n\n#### Points à retenir\n\n1. La famille est un **système qui avance dans le temps**, sur trois générations au moins. Les rôles se remplacent, mais les relations sont irremplaçables (p. 1-3).\n2. Les étapes sont en partie **arbitraires**. Elles varient selon la culture et l'époque. Les auteures refusent des étapes identiques pour toutes les familles, mais gardent l'idée d'étapes prévisibles et souples (p. 4-5).\n3. Une famille en difficulté perd le **sens du temps**. Elle reste figée sur le présent, ou sur un moment futur redouté ou espéré (p. 4-5).\n4. Le stress culmine souvent aux **points de transition** (p. 7).\n5. Une question **non résolue** est emportée dans les étapes suivantes et les gêne (p. 7).\n6. Avec assez de **stress horizontal**, n'importe quelle famille paraît très dysfonctionnelle. Si l'axe vertical est chargé, un petit stress horizontal suffit (p. 7).\n7. Aucune forme de famille n'est **meilleure en soi**. Le divorce restructure la famille mais n'y met pas fin : on parle de famille **binucléaire** (p. 10).\n8. Un développement sain équilibre lien et séparation. La maturité est une **interdépendance** (p. 9-10).\n\n#### Un exemple : devenir parent (p. 7)\n\nLes propres parents ont bien vécu ce rôle : le stress est celui, normal, d'une famille qui s'agrandit. La parentalité posait problème dans la famille d'origine et n'a pas été travaillée : l'anxiété du couple peut monter. C'est le croisement des deux axes (section 13).\n\n#### En pratique (p. 16-17)\n\nL'évaluation porte sur cinq niveaux : individu, foyer, famille élargie, communauté, société. Un outil central est le **génogramme**, sur trois ou quatre générations : un arbre familial qui montre aussi les relations (explication ajoutée).\n\n#### Lien avec le cours\n\nLe tableau des six étapes (section 6) et la figure des deux axes (section 12) viennent de ce chapitre. La lecture précise ce que contient chaque axe, et le délai avant les symptômes.",
+      "notions": [
+        "REL-C02-N07",
+        "REL-C02-N20",
+        "REL-C02-N21"
+      ],
+      "sources": [
+        "REL, LECTURE Carter et McGoldrick (2005), p. 1-24"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "titre": "15. Lecture : Bradley et Pauzé (2008), cycle de vie et anorexie",
+      "texte": "Marie-France Bradley et Robert Pauzé. *Lecture obligatoire.*\n\n#### L'idée centrale\n\nRésoudre une tâche donne les compétences pour les suivantes. Une tâche non résolue rend la famille plus vulnérable. Le **cumul** des échecs est associé à des dysfonctionnements, des crises et des symptômes chez un membre (p. 336).\n\n#### Pourquoi tenir compte du cycle de vie en psychopathologie ? (déjà tombé en août 2026)\n\n1. Chaque stade a ses **tâches**. Situer la famille aide à faire vite des **hypothèses** et à repérer ses vulnérabilités (p. 339).\n2. Une tâche **résolue** prépare la suivante. Une tâche **non résolue** fragilise la famille (p. 336).\n3. Les échecs **se cumulent**. Ils sont associés à des symptômes, souvent lors d'une transition (p. 336, 349-350).\n4. Le modèle **normalise** les difficultés. Il décrit les crises d'une façon moins pathologique (p. 339).\n5. Le **stade** éclaire le symptôme. Selon Haley, il compte plus que le classement du symptôme (p. 349).\n6. Des **limites** demeurent : c'est un modèle normatif, à utiliser avec souplesse (p. 340-341). C'est une grille de lecture, pas une norme (section 5).\n\n#### Deux concepts\n\n- **Pseudo-transition** (Root et al., 1986) : le stade semble franchi, mais ne l'est qu'en apparence. La difficulté réapparaît plus tard. La famille stagne, et une pathologie peut naître (p. 350).\n- **Liens limitants** (*limited linkages*, Aldous, 1996) : les réussites et les échecs passés réduisent les options du présent. Des parents toujours autoritaires auront du mal à être plus égalitaires à l'adolescence (p. 350).\n\n#### La cascade (McGoldrick et Carter, p. 350)\n\n1. Le jeune adulte a du mal à s'individuer.\n2. Il forme un couple fusionnel : les personnes se mélangent (C08, section 6).\n3. Le premier enfant menace cet équilibre fragile.\n4. Le couple se centre sur l'enfant : la triangulation devient stable (C04, section 8).\n5. L'autonomie de l'adolescent est vécue comme une menace. Les parents contrôlent davantage.\n6. Le symptôme apparaît : le jeune est pris entre se conformer à sa famille et gagner son autonomie.\n\nTous les cas ne suivent pas cette trajectoire.\n\n#### L'exemple de l'anorexie à l'adolescence (p. 351-352)\n\n- Les difficultés commenceraient à l'arrivée des enfants. La vie conjugale s'appauvrit au profit du rôle parental.\n- Les tensions du couple sont palpables, mais le conflit est évité.\n- Attention : ce lien est une **hypothèse**. Il vient d'observations cliniques, pas d'une preuve.\n\n#### Avantages et limites du modèle\n\n| Avantages (p. 339) | Critiques d'Erickson, 1998 (p. 340-341) |\n|---|---|\n| Souple, pour plusieurs types de familles | Manque de fondement, proche du mythe |\n| Aide à faire vite des hypothèses | Normatif, centré sur les déficits |\n| Normalise les difficultés | Expérience des femmes marginalisée |\n| Rend prévisible, donne des repères, réduit le stress | Maintien du statu quo ; contexte historique et culturel négligé |\n\nDeux excès à éviter : appliquer le modèle trop rigidement, ou ne voir que l'unicité de chaque famille (p. 341).\n\n#### Lien avec le cours\n\nLa lecture explique le troisième lien du cours, une étape mal préparée (section 13). Elle illustre aussi la triangulation de l'enfant.",
+      "notions": [
+        "REL-C02-N22",
+        "REL-C02-N23",
+        "REL-C02-N24",
+        "REL-C02-N06",
+        "REL-C02-N21"
+      ],
+      "sources": [
+        "REL, LECTURE Bradley et Pauzé (2008), p. 335-353"
+      ],
+      "refs": [
+        "REL-C02-R12",
+        "REL-C02-R05"
+      ]
+    },
+    {
+      "titre": "16. Vue d'ensemble",
+      "texte": "| Modèle ou auteur | À retenir |\n|---|---|\n| **Bosma (2006)** | La vulnérabilité modère l'effet du risque (section 3) |\n| **Duvall et Miller (1985)** | Huit étapes, à partir du mariage (section 5) |\n| **Carter et McGoldrick (2005)** | Six étapes, axes vertical et horizontal (sections 5, 6 et 12) |\n| **Scabini et Iafrate (2019)** | Transitions, événements critiques, sens du symptôme (sections 8 à 10) |\n| **Dupont (2018)** | Variantes contemporaines, emboîtement de cycles (sections 7 et 11) |\n| **Malagoli Togliatti et Lubrano Lavadera (2010)** | Tâches de la famille recomposée (section 7) |\n| **Bradley et Pauzé (2008)** | Cumul de tâches non résolues, hypothèse sur l'anorexie (section 15) |\n\n#### Le fil du chapitre\n\n1. La famille traverse des **étapes**, chacune avec ses tâches.\n2. Un **événement critique** ouvre une **transition**. Elle déstabilise la famille et la révèle.\n3. Si la transition échoue, un **symptôme** peut apparaître, par exemple quand les stresseurs des deux axes se croisent.\n4. Situer la famille dans son cycle aide donc à comprendre « pourquoi maintenant ».\n\nCe fil relie des parties que le cours présente l'une après l'autre (explication ajoutée).",
+      "notions": [
+        "REL-C02-N03",
+        "REL-C02-N07",
+        "REL-C02-N14",
+        "REL-C02-N15",
+        "REL-C02-N18",
+        "REL-C02-N20",
+        "REL-C02-N22"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 5-25"
+      ],
+      "refs": [
+        "REL-C02-R01",
+        "REL-C02-R02",
+        "REL-C02-R04",
+        "REL-C02-R08",
+        "REL-C02-R06",
+        "REL-C02-R07",
+        "REL-C02-R12"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "REL-C02-R01",
+      "citation": "Bosma, H. A. (2006). Introduction à la psychopathologie développementale. *L'orientation scolaire et professionnelle*, 35(2), 251-268.",
+      "note": "Article en accès libre, passages utiles consultés"
+    },
+    {
+      "id": "REL-C02-R02",
+      "citation": "Duvall, E. M. et Miller, B. C. (1985). *Marriage and Family Development* (6e éd.).",
+      "note": "Livre non lu ; couverture montrée au cours"
+    },
+    {
+      "id": "REL-C02-R03",
+      "citation": "McGoldrick et Shibusawa (2012).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C02-R04",
+      "citation": "Carter, B. et McGoldrick, M. (2005). *The Expanded Family Life Cycle: Individual, Family, and Social Perspectives* (3e éd.), chapitre 1 : Overview, p. 1-26.",
+      "note": "Lecture obligatoire, lue en entier"
+    },
+    {
+      "id": "REL-C02-R05",
+      "citation": "Erickson, M. J. (1998). Re-visioning the family life cycle theory and paradigm in marriage and family therapy. *The American Journal of Family Therapy*, 26, 341-356.",
+      "note": "Citée par Bradley et Pauzé (2008), non lue"
+    },
+    {
+      "id": "REL-C02-R06",
+      "citation": "Dupont (2018).",
+      "note": "Mention du cours ; référence complète non trouvée"
+    },
+    {
+      "id": "REL-C02-R07",
+      "citation": "Malagoli Togliatti, M. et Lubrano Lavadera, A. (2010).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C02-R08",
+      "citation": "Scabini, E. et Iafrate, R. (2019). *Psicologia dei legami familiari*. Il Mulino.",
+      "note": "Livre en italien, non lu"
+    },
+    {
+      "id": "REL-C02-R09",
+      "citation": "Gilli et Rosnati (1995), p. 139.",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C02-R10",
+      "citation": "Nigg (2023).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C02-R11",
+      "citation": "Brent (1984).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C02-R12",
+      "citation": "Bradley, M.-F. et Pauzé, R. (2008). Cycle de vie familiale, échec dans la résolution des tâches développementales et apparition de l'anorexie à l'adolescence. *Thérapie familiale*, 29(3), 335-353.",
+      "note": "Lecture obligatoire, lue en entier"
+    }
+  ],
+  "notions": [
+    {
+      "id": "REL-C02-N01",
+      "titre": "Psychopathologie développementale",
+      "definition": "Discipline qui étudie la pathologie en lien avec le développement normal, dans une perspective évolutive :\n① Origines développementales de la pathologie adulte\n② Trajectoires de la pathologie et du fonctionnement « sain »\n③ Processus du développement normal\nElle suppose une continuité entre développement normal et pathologique.",
+      "idee_cle": "Comprendre la pathologie à partir du développement.",
+      "sources": [
+        "REL, Dimension développementale, dia 3"
+      ],
+      "liens": [
+        "REL-C02-N02"
+      ]
+    },
+    {
+      "id": "REL-C02-N02",
+      "titre": "Développement normal et psychopathologie",
+      "definition": "Le développement psychologique est un processus transactionnel, par étapes, avec des tâches normatives.\nDéveloppement normal : résultat d'une série d'adaptations de la personne à son environnement.\nPsychopathologie : échec des processus récursifs et homéostatiques à atteindre un ré-équilibre adaptatif.",
+      "idee_cle": "S'adapter, ou échouer à retrouver un équilibre.",
+      "sources": [
+        "REL, Dimension développementale, dia 4"
+      ],
+      "liens": [
+        "REL-C02-N01",
+        "REL-C02-N03"
+      ]
+    },
+    {
+      "id": "REL-C02-N03",
+      "titre": "Vulnérabilité, modératrice du risque",
+      "definition": "La vulnérabilité est modératrice entre le facteur de risque et la psychopathologie (Bosma, 2006).\nPersonne vulnérable : un stress faible suffit pour des troubles légers, un stress très élevé donne des troubles sévères.\nPersonne résiliente : il faut un stress très élevé, et les troubles restent légers.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Le même stress n'a pas le même effet sur tous.",
+      "auteurs": [
+        "Bosma (2006)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 5"
+      ],
+      "liens": [
+        "REL-C02-N02",
+        "REL-C02-N20"
+      ],
+      "refs": [
+        "REL-C02-R01"
+      ]
+    },
+    {
+      "id": "REL-C02-N04",
+      "titre": "Dimensions diachronique et synchronique",
+      "definition": "Diachronique : les aspects évolutifs, dans le temps.\nSynchronique : les aspects structurels, à un moment donné.\nLe non-respect des étapes de développement peut conduire à la pathologie. Les rôles et les règles attendus dépendent de l'étape du cycle de vie.",
+      "idee_cle": "Le temps et la structure, à lire ensemble.",
+      "sources": [
+        "REL, Dimension développementale, dia 7"
+      ],
+      "liens": [
+        "REL-C02-N05"
+      ]
+    },
+    {
+      "id": "REL-C02-N05",
+      "titre": "Théorie du cycle de vie familiale",
+      "definition": "La famille est un « ensemble de cycles de vie individuels », mais interdépendants.\nElle traverse des étapes, chacune avec ses tâches développementales.\nLes étapes se découpent selon des événements nodaux : l'entrée ou la sortie d'un membre.\nDuvall et Miller (1985) : huit étapes, à partir du mariage.\nCarter et McGoldrick (2005) : six étapes, à partir du départ du jeune adulte.\nC'est une grille de lecture, pas une norme.",
+      "idee_cle": "La famille se développe par étapes, comme une personne.",
+      "auteurs": [
+        "Duvall et Miller (1985)",
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 8-10",
+        "Notes de cours, PDF 4, dias 8-10"
+      ],
+      "liens": [
+        "REL-C02-N04",
+        "REL-C02-N06",
+        "REL-C02-N07",
+        "REL-C02-N13",
+        "REL-C02-N19",
+        "REL-C02-N24"
+      ],
+      "refs": [
+        "REL-C02-R02",
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N06",
+      "titre": "Tâche développementale",
+      "definition": "Tâche qui concerne tous les membres du système et vise une croissance, une progression, dans une période donnée de la vie de la famille.\nLa résoudre permet de maîtriser le présent et de préparer les étapes suivantes.",
+      "idee_cle": "Ce que toute la famille doit réussir pour avancer.",
+      "exemple": "À l'adolescence, modifier les relations parents-enfants pour que le jeune puisse entrer dans le système et en sortir.",
+      "sources": [
+        "REL, Dimension développementale, dias 10 et 25"
+      ],
+      "liens": [
+        "REL-C02-N05",
+        "REL-C02-N07",
+        "REL-C02-N21",
+        "REL-C02-N22"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N07",
+      "titre": "Six étapes du cycle de vie familiale",
+      "definition": "Carter et McGoldrick (2005) :\n① Quitter le foyer : jeunes adultes célibataires\n② Union de deux familles par le mariage : nouveau couple\n③ Familles avec jeunes enfants\n④ Familles avec adolescents\n⑤ Départ des enfants et poursuite de la vie\n⑥ Familles au troisième âge",
+      "idee_cle": "Du jeune adulte qui part à la famille âgée.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 11-14"
+      ],
+      "liens": [
+        "REL-C02-N05",
+        "REL-C02-N06",
+        "REL-C02-N08",
+        "REL-C02-N09",
+        "REL-C02-N10",
+        "REL-C02-N11",
+        "REL-C02-N12"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N08",
+      "titre": "Étapes 1 et 2 : jeune adulte et nouveau couple",
+      "definition": "Quitter le foyer. Processus : assumer sa responsabilité émotionnelle et financière. Changements : se différencier de sa famille d'origine, relations intimes avec des pairs, travail et indépendance financière.\nNouveau couple. Processus : s'engager dans un nouveau système. Changements : former le système conjugal, réorganiser les relations avec la famille élargie et les amis pour inclure le conjoint.",
+      "idee_cle": "Se différencier, puis s'engager.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 11"
+      ],
+      "liens": [
+        "REL-C02-N07"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N09",
+      "titre": "Étape 3 : familles avec jeunes enfants",
+      "definition": "Processus : accepter de nouveaux membres dans le système.\nChangements :\n① Ajuster le système conjugal pour faire de la place aux enfants\n② Participer à l'éducation, aux tâches financières et ménagères\n③ Réorganiser les relations avec la famille élargie, pour y inclure les rôles parentaux et grands-parentaux",
+      "idee_cle": "Faire de la place aux nouveaux membres.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 12"
+      ],
+      "liens": [
+        "REL-C02-N07"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N10",
+      "titre": "Étape 4 : familles avec adolescents",
+      "definition": "Processus : accroître la flexibilité des frontières familiales, pour intégrer l'indépendance des enfants et la fragilité des grands-parents.\nChangements :\n① Permettre à l'adolescent d'entrer dans le système et d'en sortir\n② Se recentrer sur les questions conjugales et professionnelles du milieu de vie\n③ Commencer à prendre en charge la génération plus âgée",
+      "idee_cle": "Assouplir les frontières.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 12"
+      ],
+      "liens": [
+        "REL-C02-N07",
+        "REL-C02-N11"
+      ],
+      "pieges": "Les relations d'adulte à adulte appartiennent à l'étape suivante, le départ des enfants.",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N11",
+      "titre": "Étape 5 : départ des enfants",
+      "definition": "Processus : accepter de multiples sorties et entrées dans le système familial.\nChangements :\n① Renégocier le système conjugal en tant que dyade\n② Développer des relations d'adulte à adulte entre enfants et parents\n③ Inclure la belle-famille et les petits-enfants\n④ Faire face à la perte d'autonomie et au décès des parents",
+      "idee_cle": "Redevenir deux, accueillir et laisser partir.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 13"
+      ],
+      "liens": [
+        "REL-C02-N07",
+        "REL-C02-N10"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N12",
+      "titre": "Étape 6 : familles au troisième âge",
+      "definition": "Processus : accepter le changement des rôles générationnels.\nChangements :\n① Maintenir son fonctionnement et/ou celui du couple face au déclin physiologique\n② Soutenir la génération du milieu dans un rôle plus central\n③ Faire de la place à la sagesse des personnes âgées, sans les surprotéger\n④ Faire face aux pertes et se préparer à la mort",
+      "idee_cle": "Les rôles entre générations changent.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 14"
+      ],
+      "liens": [
+        "REL-C02-N07"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N13",
+      "titre": "Famille recomposée",
+      "definition": "Trois niveaux de tâches (Malagoli Togliatti et Lubrano Lavadera, 2010) :\n① Conjugal : une identité de couple et une nouvelle appartenance\n② Parental : des liens avec les parents non cohabitants et entre beaux-parents, beaux-enfants, beaux-frères et belles-sœurs\n③ Psycho-social : des liens avec les familles élargies\nLogique à suivre : dynamique et cumulative, et non substitutive et alternative.",
+      "idee_cle": "On ajoute des liens, on ne les remplace pas.",
+      "auteurs": [
+        "Malagoli Togliatti et Lubrano Lavadera (2010)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 16"
+      ],
+      "liens": [
+        "REL-C02-N05"
+      ],
+      "refs": [
+        "REL-C02-R07"
+      ]
+    },
+    {
+      "id": "REL-C02-N14",
+      "titre": "Transition clé",
+      "definition": "Passage crucial de l'histoire de la famille, déclenché par un événement critique.\nDéstabilisante : elle remet en question les équilibres.\nRévélatrice : elle met en lumière la dynamique familiale.\nDéroulement :\n① Désorganisation\n② Recherche de solutions\n③ Impasse, réorganisation ou dissolution\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un passage qui déstabilise et qui révèle.",
+      "auteurs": [
+        "Scabini et Iafrate (2019)"
+      ],
+      "exemple": "La naissance d'un premier enfant : le couple devient une famille, et son équilibre est à refaire.",
+      "sources": [
+        "REL, Dimension développementale, dia 18"
+      ],
+      "liens": [
+        "REL-C02-N15",
+        "REL-C02-N18"
+      ],
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-N15",
+      "titre": "Événement critique",
+      "definition": "Événement saillant et symboliquement prégnant, potentiellement porteur de crise. Il déclenche une transition qui implique tout le groupe familial.\nC'est un point de non-retour.\nPositif ou négatif, il demande de redéfinir les rôles et la représentation de soi et de l'autre.\nLa famille puise dans ses ressources, internes ou externes, pour restructurer son fonctionnement.",
+      "idee_cle": "Un chapitre se ferme, un autre s'ouvre.",
+      "auteurs": [
+        "Scabini et Iafrate (2019)"
+      ],
+      "exemple": "Le mariage, la mort d'un parent âgé, une séparation, un accident.",
+      "sources": [
+        "REL, Dimension développementale, dia 19"
+      ],
+      "liens": [
+        "REL-C02-N14",
+        "REL-C02-N16",
+        "REL-C02-N17"
+      ],
+      "refs": [
+        "REL-C02-R08",
+        "REL-C02-R09"
+      ]
+    },
+    {
+      "id": "REL-C02-N16",
+      "titre": "Événements normatifs et non normatifs",
+      "definition": "Normatif : il caractérise une phase du cycle de vie. Choisi : le mariage. Non choisi : la mort d'un parent âgé.\nNon normatif : imprévisible, la famille ne l'anticipe pas. Choisi : la séparation conjugale. Non choisi : une mort prématurée, un accident soudain.",
+      "idee_cle": "Attendu ou non, choisi ou non.",
+      "auteurs": [
+        "Scabini et Iafrate (2019)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 20"
+      ],
+      "liens": [
+        "REL-C02-N15"
+      ],
+      "pieges": "« Non normatif » ne veut pas dire « non choisi » : une séparation conjugale est non normative, mais choisie.",
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-N17",
+      "titre": "Perturbation et exposome",
+      "definition": "Perturbation : toute pression assez forte pour nécessiter une réponse psychobiologique adaptative. C'est un facteur chimique ou social provenant de l'exposome.\nExposome : la diversité des expositions auxquelles l'individu est confronté tout au long de son développement (chimiques, alimentaires, psychosociales).",
+      "idee_cle": "Une exposition assez intense pour exiger une adaptation.",
+      "auteurs": [
+        "Nigg (2023)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 19"
+      ],
+      "liens": [
+        "REL-C02-N15"
+      ],
+      "refs": [
+        "REL-C02-R10"
+      ]
+    },
+    {
+      "id": "REL-C02-N18",
+      "titre": "Symptôme dans le cycle de vie",
+      "definition": "Déviation ou interruption du cours normal du cycle de vie d'une famille.\nIl exprime le dysfonctionnement temporaire d'un système qui ne parvient pas à surmonter un certain événement.\nC'est le moment de la demande d'aide : analyser la phase du cycle de vie aide à comprendre les besoins et à recontextualiser.",
+      "idee_cle": "Le signe d'une famille bloquée dans un passage.",
+      "auteurs": [
+        "Scabini et Iafrate (2019)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dias 21-22"
+      ],
+      "liens": [
+        "REL-C02-N14",
+        "REL-C02-N21"
+      ],
+      "refs": [
+        "REL-C02-R08",
+        "REL-C02-R11"
+      ]
+    },
+    {
+      "id": "REL-C02-N19",
+      "titre": "Emboîtement de cycles et synchronisation",
+      "definition": "Le temps familial articule plusieurs temporalités : cycles de la famille, du couple, des individus, des fratries et des familles d'origine (Dupont, 2018).\nLa synchronisation des rythmes est un facteur clé de la qualité des relations.\nL'incapacité de se synchroniser peut faire émerger un malaise, qui peut être source de pathologie.",
+      "idee_cle": "Des rythmes à accorder.",
+      "auteurs": [
+        "Dupont (2018)"
+      ],
+      "exemple": "Dans une séparation, les adultes et les enfants n'avancent pas au même rythme.",
+      "sources": [
+        "REL, Dimension développementale, dia 23"
+      ],
+      "liens": [
+        "REL-C02-N05"
+      ],
+      "refs": [
+        "REL-C02-R06"
+      ]
+    },
+    {
+      "id": "REL-C02-N20",
+      "titre": "Axes vertical et horizontal du stress",
+      "definition": "Vertical : ce qui est hérité (tempérament, histoire familiale, stéréotypes).\nHorizontal : ce qui survient avec le temps.\n① Stresseurs développementaux : transitions, migration\n② Imprévisibles : mort prématurée, maladie, accident, chômage\n③ Historiques : guerre, crise économique, catastrophes\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Hérité du passé, ou survenu en chemin.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 24"
+      ],
+      "liens": [
+        "REL-C02-N03",
+        "REL-C02-N21"
+      ],
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-N21",
+      "titre": "Trois liens entre tâches non résolues et symptômes",
+      "definition": "① Deux événements familiaux importants en même temps\n② Un stress horizontal, même petit ou normatif, qui s'ajoute à un stress vertical intense\n③ Une tâche mal accomplie, qui ne prépare pas les étapes suivantes\nSelon les deux lectures, les symptômes du premier lien apparaissent bien plus tard, à une autre transition.",
+      "idee_cle": "Simultanéité, croisement des axes, étape mal préparée.",
+      "auteurs": [
+        "Carter et McGoldrick (2005)",
+        "Bradley et Pauzé (2008)"
+      ],
+      "exemple": "Mort d'un grand-parent et naissance d'un enfant ; parentalité difficile dans la famille d'origine ; individuation déficitaire, puis couple fusionnel.",
+      "sources": [
+        "REL, Dimension développementale, dia 25",
+        "LECTURE Carter et McGoldrick (2005), p. 7",
+        "LECTURE Bradley et Pauzé (2008), p. 349"
+      ],
+      "liens": [
+        "REL-C02-N06",
+        "REL-C02-N18",
+        "REL-C02-N20",
+        "REL-C02-N22"
+      ],
+      "refs": [
+        "REL-C02-R04",
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-N22",
+      "titre": "Cumul des tâches non résolues",
+      "definition": "Résoudre une tâche donne les compétences pour les suivantes. Une tâche non résolue rend la famille plus vulnérable.\nLe cumul des échecs est associé à des dysfonctionnements, des crises et des symptômes chez un membre.\nExemple étudié : l'anorexie à l'adolescence. Ce lien est une hypothèse, tirée d'observations cliniques.",
+      "idee_cle": "Les échecs s'additionnent d'un stade à l'autre.",
+      "auteurs": [
+        "Bradley et Pauzé (2008)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 25",
+        "LECTURE Bradley et Pauzé (2008), p. 336 et 349-352"
+      ],
+      "liens": [
+        "REL-C02-N06",
+        "REL-C02-N21",
+        "REL-C02-N23",
+        "REL-C02-N24"
+      ],
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-N23",
+      "titre": "Pseudo-transition et liens limitants",
+      "definition": "Pseudo-transition (Root et al., 1986) : un stade franchi en apparence seulement. La difficulté réapparaît plus tard, la famille stagne et une pathologie peut naître.\nLiens limitants (Aldous, 1996) : les réussites et les échecs passés réduisent les options présentes de la famille.",
+      "idee_cle": "Le passé mal réglé pèse sur la suite.",
+      "auteurs": [
+        "Root et al. (1986)",
+        "Aldous (1996)"
+      ],
+      "exemple": "Des parents toujours autoritaires auront du mal à être plus égalitaires à l'adolescence.",
+      "sources": [
+        "REL, Dimension développementale, dia 25",
+        "LECTURE Bradley et Pauzé (2008), p. 350"
+      ],
+      "liens": [
+        "REL-C02-N22"
+      ],
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-N24",
+      "titre": "Avantages et limites du modèle",
+      "definition": "Avantages (Bradley et Pauzé, 2008) :\n① Souple, pour plusieurs types de familles\n② Aide à faire vite des hypothèses et à repérer les vulnérabilités\n③ Normalise les difficultés\nCritiques (Erickson, 1998) :\n① Manque de fondement\n② Normatif, centré sur les déficits\n③ Expérience des femmes marginalisée\n④ Maintien du statu quo\n⑤ Contexte historique et culturel négligé",
+      "idee_cle": "Utile, à condition de rester souple.",
+      "auteurs": [
+        "Bradley et Pauzé (2008)",
+        "Erickson (1998)"
+      ],
+      "sources": [
+        "REL, Dimension développementale, dia 10",
+        "LECTURE Bradley et Pauzé (2008), p. 339-341"
+      ],
+      "liens": [
+        "REL-C02-N05",
+        "REL-C02-N22"
+      ],
+      "refs": [
+        "REL-C02-R12",
+        "REL-C02-R05"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "REL-C02-Q001",
+      "notion": "REL-C02-N06",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'une tâche développementale, dans la théorie du cycle de vie familiale ?",
+      "reponse": "Une tâche qui concerne tous les membres du système et vise une progression, dans une période donnée de la vie de la famille.",
+      "explication": "Exemple : avec des adolescents, modifier les relations parents-enfants pour que le jeune puisse entrer dans le système et en sortir (sections 5 et 6).\nUne tâche accomplie prépare les étapes suivantes.",
+      "difficulte": 1,
+      "source": "Examen janvier 2024, question 13a ; examen janvier 2025, question 5 ; REL, Dimension développementale, dia 10",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q002",
+      "notion": "REL-C02-N15",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'un événement critique, dans le modèle du cycle de vie de la famille ?",
+      "reponse": "Un événement saillant, potentiellement porteur de crise, qui déclenche une transition pour tout le groupe familial.",
+      "explication": "C'est un point de non-retour. Positif ou négatif, il demande de redéfinir les rôles (section 9).\nExemples : le mariage, la mort d'un parent âgé, une séparation, un accident.",
+      "difficulte": 2,
+      "source": "Examen janvier 2025, question 5 ; REL, Dimension développementale, dia 19",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-Q003",
+      "notion": "REL-C02-N20",
+      "type": "qcm",
+      "enonce": "Quels stresseurs font partie de l'axe vertical (Carter et McGoldrick, 2005) ?",
+      "choix": [
+        "La guerre et le climat politique",
+        "La maladie chronique et l'accident",
+        "Les patterns familiaux et l'hérédité",
+        "La migration et les transitions du cycle de vie",
+        "Toutes ces réponses sont correctes."
+      ],
+      "bonne": 2,
+      "fin_fixe": 1,
+      "explication": "L'axe vertical contient ce qui est hérité : bagage génétique, patterns familiaux, secrets, stéréotypes (section 12).\nLa guerre et le climat politique (historiques), la maladie et l'accident (imprévisibles), la migration (développementale) sont sur l'axe horizontal.",
+      "difficulte": 2,
+      "source": "BDQ janvier 2026, QCM 29, propositions reformulées ; REL, Dimension développementale, dia 24",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q004",
+      "notion": "REL-C02-N10",
+      "type": "qcm",
+      "enonce": "Quel changement caractérise les familles avec adolescents (Carter et McGoldrick, 2005) ?",
+      "choix": [
+        "Développer des relations d'adulte à adulte entre parents et enfants",
+        "Permettre au jeune d'entrer dans le système et d'en sortir",
+        "Renégocier le système conjugal en tant que dyade",
+        "Soutenir la génération du milieu dans un rôle plus central"
+      ],
+      "bonne": 1,
+      "explication": "À l'adolescence, les frontières familiales deviennent plus flexibles : le jeune entre dans le système et en sort (section 6).\nLes relations d'adulte à adulte et le couple à renégocier appartiennent au départ des enfants.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 25, propositions complétées ; REL, Dimension développementale, dias 12-13",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q005",
+      "notion": "REL-C02-N07",
+      "type": "flash",
+      "enonce": "Quelles sont, dans l'ordre, les six étapes du cycle de vie familiale (Carter et McGoldrick, 2005) ?",
+      "reponse": "① Jeune adulte célibataire\n② Nouveau couple\n③ Jeunes enfants\n④ Adolescents\n⑤ Départ des enfants\n⑥ Troisième âge",
+      "explication": "Repère : des entrées et des sorties. On quitte le foyer (1), on forme un couple (2), on accueille des enfants (3), on assouplit les frontières (4), on les laisse partir (5), puis les rôles changent entre générations (6) (sections 5 et 6).\nDuvall et Miller (1985) en décrivent huit, à partir du mariage. Carter et McGoldrick commencent avant le couple.",
+      "difficulte": 1,
+      "source": "REL, Dimension développementale, dias 11-14",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q006",
+      "notion": "REL-C02-N20",
+      "type": "flash",
+      "enonce": "Quelle est la différence entre l'axe vertical et l'axe horizontal du stress (Carter et McGoldrick, 2005) ?",
+      "reponse": "Vertical : ce qui est hérité du passé.\nHorizontal : ce qui survient avec le temps.",
+      "explication": "Vertical : hérédité, histoire familiale, tabous, stéréotypes (section 12).\nHorizontal : transitions du cycle de vie, événements imprévisibles, événements historiques.",
+      "difficulte": 1,
+      "source": "Examen janvier 2024, question 13c ; REL, Dimension développementale, dia 24",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q007",
+      "notion": "REL-C02-N21",
+      "type": "flash",
+      "enonce": "Selon le cours, dans quelles trois situations des tâches développementales non résolues peuvent-elles mener à des symptômes ?",
+      "reponse": "① Deux événements familiaux en même temps\n② Le croisement du stress horizontal et du stress vertical\n③ Une étape mal préparée",
+      "explication": "① Exemple : la mort d'un grand-parent et la naissance d'un enfant (section 13).\n② Un stress horizontal, même petit ou normatif, s'ajoute à un stress vertical intense. Exemple : devenir parent, quand la parentalité était dysfonctionnelle dans la famille d'origine.\n③ Une tâche mal accomplie ne prépare pas les étapes suivantes. Exemple : une individuation déficitaire, puis un couple fusionnel.",
+      "difficulte": 3,
+      "source": "REL, Dimension développementale, dia 25",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04",
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q008",
+      "notion": "REL-C02-N14",
+      "type": "flash",
+      "enonce": "Comment se déroule une transition familiale (Scabini et Iafrate, 2019) ?",
+      "reponse": "① Une période de désorganisation\n② Une période de recherche de solutions\n③ Une issue : impasse, réorganisation ou dissolution",
+      "explication": "La transition est déclenchée par un événement critique. Elle est déstabilisante et révélatrice (section 8).",
+      "difficulte": 2,
+      "source": "Examen janvier 2024, question 13b ; REL, Dimension développementale, dia 18",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-Q009",
+      "notion": "REL-C02-N16",
+      "type": "qcm",
+      "enonce": "Un couple décide de se séparer. Comment classer cet événement critique, selon le cours ?",
+      "choix": [
+        "Normatif et choisi",
+        "Normatif et non choisi",
+        "Non normatif et choisi",
+        "Non normatif et non choisi"
+      ],
+      "bonne": 2,
+      "explication": "La séparation conjugale est donnée comme un événement non normatif, mais choisi (section 9).\nUn événement normatif choisi est, par exemple, le mariage. Un accident soudain est non normatif et non choisi.",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dia 20",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-Q010",
+      "notion": "REL-C02-N18",
+      "type": "flash",
+      "enonce": "Dans la théorie du cycle de vie familiale, que représente le symptôme (Scabini et Iafrate, 2019) ?",
+      "reponse": "Une déviation ou une interruption du cours normal du cycle de vie d'une famille.",
+      "explication": "Il exprime le dysfonctionnement temporaire d'un système qui ne parvient pas à surmonter un certain événement (section 10).\nC'est le moment de la demande d'aide : analyser la phase du cycle de vie aide à comprendre les besoins et à recontextualiser.",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dias 21-22",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-Q011",
+      "notion": "REL-C02-N21",
+      "type": "qcm",
+      "enonce": "Une femme négligée par ses parents n'en a jamais parlé. À la naissance de son enfant, désirée et sans complication, elle devient très anxieuse. Quel lien du cours explique le mieux son anxiété ?",
+      "choix": [
+        "Deux événements familiaux importants surviennent en même temps.",
+        "Un événement non normatif et non choisi frappe la famille.",
+        "Un stress vertical récent s'ajoute à un stress horizontal hérité.",
+        "Un stress horizontal s'ajoute à un stress vertical intense."
+      ],
+      "bonne": 3,
+      "explication": "La naissance est un stress horizontal, normatif. Il s'ajoute à un stress vertical intense, hérité de la famille d'origine (section 13).\nIl n'y a pas ici deux événements familiaux en même temps.",
+      "difficulte": 3,
+      "source": "REL, Dimension développementale, dia 25 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q012",
+      "notion": "REL-C02-N10",
+      "type": "flash",
+      "enonce": "Quel est le processus émotionnel clé des familles avec adolescents (Carter et McGoldrick, 2005) ?",
+      "reponse": "Accroître la flexibilité des frontières familiales.",
+      "explication": "Le but est d'intégrer l'indépendance des enfants et la fragilité des grands-parents (section 6).\nL'adolescent peut alors entrer dans le système et en sortir. Les parents commencent aussi à s'occuper de la génération plus âgée.",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dia 12",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q013",
+      "notion": "REL-C02-N09",
+      "type": "qcm",
+      "enonce": "Quel est le processus émotionnel clé des familles avec jeunes enfants (Carter et McGoldrick, 2005) ?",
+      "choix": [
+        "Accepter de nouveaux membres dans le système",
+        "S'engager dans un nouveau système",
+        "Accepter le changement des rôles générationnels",
+        "Accepter de multiples sorties et entrées dans le système",
+        "Assumer sa responsabilité émotionnelle et financière"
+      ],
+      "bonne": 0,
+      "explication": "À cette étape, il s'agit d'accepter de nouveaux membres dans le système (section 6).\nS'engager dans un nouveau système correspond au nouveau couple. Accepter de multiples sorties et entrées correspond au départ des enfants.",
+      "difficulte": 1,
+      "source": "REL, Dimension développementale, dias 11-14",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q014",
+      "notion": "REL-C02-N12",
+      "type": "qcm",
+      "enonce": "Quelle tâche appartient aux familles au troisième âge (Carter et McGoldrick, 2005) ?",
+      "choix": [
+        "Commencer à prendre en charge la génération plus âgée",
+        "Se recentrer sur la vie conjugale et professionnelle",
+        "Soutenir la génération du milieu dans un rôle central",
+        "Inclure la belle-famille et les petits-enfants"
+      ],
+      "bonne": 2,
+      "explication": "À cette étape, on soutient la génération du milieu dans un rôle plus central, et on fait de la place à la sagesse des personnes âgées, sans les surprotéger (section 6).\nCommencer à prendre en charge la génération plus âgée est une tâche des familles avec adolescents.",
+      "difficulte": 3,
+      "source": "REL, Dimension développementale, dias 12-14",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q015",
+      "notion": "REL-C02-N03",
+      "type": "flash",
+      "enonce": "Quel rôle la vulnérabilité joue-t-elle entre le facteur de risque et la psychopathologie (Bosma, 2006) ?",
+      "reponse": "Elle est modératrice : le même stress n'a pas le même effet selon la vulnérabilité de la personne.",
+      "explication": "Plus une personne est vulnérable, plus le seuil de perturbation est bas : un stress faible suffit (section 3).",
+      "difficulte": 1,
+      "source": "REL, Dimension développementale, dia 5",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R01"
+      ]
+    },
+    {
+      "id": "REL-C02-Q016",
+      "notion": "REL-C02-N03",
+      "type": "qcm",
+      "enonce": "D'après le schéma de Bosma (2006), que se passe-t-il chez une personne résiliente exposée à un stress très élevé ?",
+      "choix": [
+        "Elle ne développe aucun trouble.",
+        "Elle développe des troubles sévères.",
+        "Elle développe des troubles légers."
+      ],
+      "bonne": 2,
+      "explication": "Près du pôle de la résilience, le seuil de perturbation est haut : il faut un stress très élevé, et les troubles restent légers (section 3).\nLes troubles sévères apparaissent chez une personne vulnérable exposée au même stress.",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dia 5",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R01"
+      ]
+    },
+    {
+      "id": "REL-C02-Q017",
+      "notion": "REL-C02-N02",
+      "type": "flash",
+      "enonce": "Comment le cours définit-il le développement normal et la psychopathologie, dans une compréhension dynamique ?",
+      "reponse": "Développement normal : une série d'adaptations de la personne à son environnement.\nPsychopathologie : un échec à atteindre un ré-équilibre adaptatif.",
+      "explication": "L'échec est celui des processus récursifs et homéostatiques (section 2).\nLe développement est un processus transactionnel, par étapes, avec des tâches normatives. Des facteurs de vulnérabilité et de risque agissent entre les deux pôles.",
+      "difficulte": 3,
+      "source": "REL, Dimension développementale, dia 4",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C02-Q018",
+      "notion": "REL-C02-N01",
+      "type": "qcm",
+      "enonce": "Que suppose la psychopathologie développementale ?",
+      "choix": [
+        "Une rupture nette entre développement normal et pathologique",
+        "Une continuité entre développement normal et pathologique",
+        "Une origine de la pathologie limitée à l'âge adulte",
+        "Une évolution identique pour tous les enfants en difficulté"
+      ],
+      "bonne": 1,
+      "explication": "Elle suppose une continuité entre le développement normal et le développement pathologique (section 1).\nElle étudie les deux trajectoires, de l'enfance à l'âge adulte.",
+      "difficulte": 1,
+      "source": "REL, Dimension développementale, dia 3",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C02-Q019",
+      "notion": "REL-C02-N04",
+      "type": "flash",
+      "enonce": "Quelle est la différence entre la dimension diachronique et la dimension synchronique ?",
+      "reponse": "Diachronique : les aspects évolutifs, dans le temps.\nSynchronique : les aspects structurels, à un moment donné.",
+      "explication": "Les rôles et les règles attendus de l'individu dépendent de l'étape du cycle de vie qu'il traverse : il faut lire les deux dimensions ensemble (section 4).",
+      "difficulte": 1,
+      "source": "REL, Dimension développementale, dia 7",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C02-Q020",
+      "notion": "REL-C02-N13",
+      "type": "qcm",
+      "enonce": "Dans une famille recomposée, quelle logique le cours recommande-t-il pour travailler les liens ?",
+      "choix": [
+        "Une logique substitutive : le beau-parent prend la place du parent absent.",
+        "Une logique alternative : l'enfant choisit la famille où il investit.",
+        "Une logique normative : la famille suit les étapes d'une première union.",
+        "Une logique cumulative : les nouveaux liens s'ajoutent aux anciens."
+      ],
+      "bonne": 3,
+      "explication": "La logique est dynamique et cumulative : les nouveaux liens s'ajoutent aux anciens (section 7).\nLa logique substitutive et alternative remplace un lien par un autre, par exemple un parent par un beau-parent.",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dia 16",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R07"
+      ]
+    },
+    {
+      "id": "REL-C02-Q021",
+      "notion": "REL-C02-N19",
+      "type": "flash",
+      "enonce": "Que veut dire l'emboîtement de cycles, et quel est le risque si les rythmes ne se synchronisent pas (Dupont, 2018) ?",
+      "reponse": "Emboîtement : les cycles des individus, du couple et des familles s'articulent.\nRisque : un malaise, qui peut être source de pathologie.",
+      "explication": "Exemple : dans une séparation conjugale, les adultes et les enfants n'avancent pas au même rythme et ont des besoins différents (section 11).",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dia 23",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R06"
+      ]
+    },
+    {
+      "id": "REL-C02-Q022",
+      "notion": "REL-C02-N14",
+      "type": "qcm",
+      "enonce": "Une transition familiale est dite « révélatrice ». Pourquoi ?",
+      "choix": [
+        "Elle montre comment la famille s'adapte et la qualité de ses relations.",
+        "Elle agite l'organisation familiale et remet en question ses équilibres.",
+        "Elle fait apparaître un trouble qui existait depuis l'enfance d'un membre.",
+        "Elle dévoile le secret familial transmis par la génération précédente."
+      ],
+      "bonne": 0,
+      "explication": "Elle met en lumière la dynamique familiale : on observe comment la famille s'adapte, et donc la qualité des relations (section 8).\nAgiter l'organisation et remettre en question les équilibres, c'est son caractère déstabilisant.",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dia 18",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-Q023",
+      "notion": "REL-C02-N23",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'une pseudo-transition (Root et al., 1986, dans Bradley et Pauzé, 2008) ?",
+      "reponse": "Un stade franchi en apparence seulement : la difficulté réapparaît lors des stades suivants.",
+      "explication": "La famille finit par stagner, et une pathologie peut naître (section 15).",
+      "difficulte": 2,
+      "source": "LECTURE Bradley et Pauzé (2008), p. 350",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q024",
+      "notion": "REL-C02-N22",
+      "type": "qcm",
+      "enonce": "Quel est le statut du lien entre cycle de vie familiale et anorexie à l'adolescence, dans Bradley et Pauzé (2008) ?",
+      "choix": [
+        "Une relation causale démontrée par une étude contrôlée",
+        "Une hypothèse appuyée sur des observations cliniques",
+        "Une critique du modèle de Carter et McGoldrick",
+        "Une règle valable pour toutes les familles fusionnelles"
+      ],
+      "bonne": 1,
+      "explication": "Les auteurs proposent une hypothèse, appuyée sur des observations cliniques. Le cumul de tâches non résolues est associé à des symptômes, il n'en est pas la cause prouvée (section 15).",
+      "difficulte": 3,
+      "source": "LECTURE Bradley et Pauzé (2008), p. 336 et 351-352",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q025",
+      "notion": "REL-C02-N24",
+      "type": "qcm",
+      "enonce": "Laquelle de ces affirmations est un avantage du modèle du cycle de vie familiale, et non une critique (Bradley et Pauzé, 2008) ?",
+      "choix": [
+        "Il propose une norme centrée sur les déficits.",
+        "Il maintient le statu quo d'une époque.",
+        "Il néglige le contexte historique et culturel.",
+        "Il normalise les difficultés des familles.",
+        "Il marginalise l'expérience des femmes."
+      ],
+      "bonne": 3,
+      "explication": "Le modèle normalise les difficultés : il décrit les crises d'une façon moins pathologique (section 15).\nLes autres propositions sont des critiques d'Erickson (1998).",
+      "difficulte": 2,
+      "source": "LECTURE Bradley et Pauzé (2008), p. 339-341",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q026",
+      "notion": "REL-C02-N24",
+      "type": "flash",
+      "enonce": "Quels sont trois avantages du modèle du cycle de vie familiale en clinique (Bradley et Pauzé, 2008) ?",
+      "reponse": "① Il est souple, pour plusieurs types de familles\n② Il aide à faire vite des hypothèses et à repérer les vulnérabilités\n③ Il normalise les difficultés",
+      "explication": "Il faut éviter deux excès : l'appliquer trop rigidement, ou ne voir que l'unicité de chaque famille (section 15).",
+      "difficulte": 2,
+      "source": "LECTURE Bradley et Pauzé (2008), p. 339-341",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q027",
+      "notion": "REL-C02-N05",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui distingue les étapes de Carter et McGoldrick (2005) de celles de Duvall et Miller (1985) ?",
+      "choix": [
+        "Elles commencent avant la formation du couple.",
+        "Elles s'arrêtent au départ des enfants.",
+        "Elles sont plus nombreuses, avec huit étapes.",
+        "Elles excluent les familles au troisième âge."
+      ],
+      "bonne": 0,
+      "explication": "Carter et McGoldrick commencent quand le jeune adulte quitte le foyer. Duvall et Miller commencent au mariage et comptent huit étapes (section 5).",
+      "difficulte": 2,
+      "source": "REL, Dimension développementale, dias 8-9",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R02",
+        "REL-C02-R04"
+      ]
+    },
+    {
+      "id": "REL-C02-Q028",
+      "notion": "REL-C02-N22",
+      "type": "ouverte",
+      "enonce": "Pourquoi est-il important de tenir compte du cycle de vie familial en psychopathologie ? Appuyez-vous sur l'article de Bradley et Pauzé (2008).",
+      "reponse_modele": "① Le cycle de vie découpe l'histoire de la famille en stades. Chaque stade a ses tâches développementales.\n② Résoudre une tâche prépare la suivante. Une tâche non résolue rend la famille plus vulnérable.\n③ Le cumul des échecs est associé à des dysfonctionnements et à des symptômes chez un membre, souvent lors d'une transition. Une transition peut aussi être franchie en apparence seulement : c'est une pseudo-transition.\n④ En clinique, situer la famille dans son cycle aide à faire vite des hypothèses, à repérer ses vulnérabilités et à répondre à la question « pourquoi maintenant ? ». Le modèle normalise aussi les difficultés.\n⑤ Exemple : l'anorexie à l'adolescence. Un couple fusionnel se centre sur l'enfant. Son autonomie est vécue comme une menace, le contrôle augmente, et le symptôme apparaît. C'est une hypothèse, pas une preuve.\n⑥ Limite : le modèle est normatif. Il faut l'utiliser avec souplesse, comme une grille de lecture et non comme une norme.",
+      "criteres": [
+        {
+          "texte": "Des stades, avec leurs tâches développementales",
+          "points": 2
+        },
+        {
+          "texte": "Une tâche résolue prépare la suivante, une tâche non résolue fragilise",
+          "points": 2
+        },
+        {
+          "texte": "Cumul des échecs associé à des symptômes",
+          "points": 2
+        },
+        {
+          "texte": "Intérêt clinique : hypothèses, vulnérabilités, normaliser",
+          "points": 2
+        },
+        {
+          "texte": "Exemple de l'anorexie, présenté comme une hypothèse",
+          "points": 1
+        },
+        {
+          "texte": "Une limite du modèle",
+          "points": 1
+        }
+      ],
+      "longueur": "environ 1 page",
+      "explication": "La réponse est réunie en section 15.\nDonne d'abord l'idée du cumul, puis l'intérêt clinique, l'exemple et la limite.",
+      "difficulte": 3,
+      "source": "BDQ août 2026, question ouverte ; LECTURE Bradley et Pauzé (2008), p. 336-352 ; REL, Dimension développementale, dias 21-25",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q029",
+      "notion": "REL-C02-N20",
+      "type": "ouverte",
+      "enonce": "Expliquez et illustrez trois notions de la théorie du cycle de vie de Carter et McGoldrick : la tâche développementale, la phase de transition, les stresseurs de l'axe horizontal et de l'axe vertical.",
+      "reponse_modele": "Tâche développementale : elle concerne tous les membres du système et vise une progression, dans une période donnée de la vie de la famille.\nExemple : à l'adolescence, assouplir les frontières pour que le jeune puisse entrer dans le système et en sortir.\nPhase de transition : passage crucial déclenché par un événement critique, prévisible ou non. Elle est déstabilisante et révélatrice. Une période de désorganisation est suivie d'une recherche de solutions, puis d'une impasse, d'une réorganisation ou d'une dissolution.\nExemple : la naissance du premier enfant.\nAxe vertical : ce qui est hérité (tempérament, patterns et tabous familiaux, stéréotypes, traumas).\nAxe horizontal : ce qui survient avec le temps (transitions du cycle de vie, événements imprévisibles, événements historiques).\nLien : un petit stress horizontal suffit à produire des symptômes, si l'axe vertical est très chargé.\nExemple : devenir parent, quand la parentalité était dysfonctionnelle dans la famille d'origine.",
+      "criteres": [
+        {
+          "texte": "Tâche développementale : définition et exemple",
+          "points": 2
+        },
+        {
+          "texte": "Transition : événement critique, déroulement et exemple",
+          "points": 3
+        },
+        {
+          "texte": "Axe vertical : hérité, avec un exemple",
+          "points": 2
+        },
+        {
+          "texte": "Axe horizontal : survient avec le temps, avec un exemple",
+          "points": 2
+        },
+        {
+          "texte": "Croisement des deux axes et symptômes",
+          "points": 1
+        }
+      ],
+      "longueur": "environ 1 page",
+      "explication": "Tâche : section 5. Transition : section 8. Axes : section 12. Croisement : section 13.\nPour chaque notion : une définition, puis un exemple. Termine par le croisement des deux axes.",
+      "difficulte": 3,
+      "source": "Examen janvier 2024, question 13 ; REL, Dimension développementale, dias 10, 18, 24 et 25",
+      "origine": "examen",
+      "refs": [
+        "REL-C02-R04",
+        "REL-C02-R08"
+      ]
+    },
+    {
+      "id": "REL-C02-Q030",
+      "notion": "REL-C02-N21",
+      "type": "qcm",
+      "enonce": "Un grand-parent meurt au moment où un enfant naît. Selon Bradley et Pauzé (2008), d'après Walsh, quand des symptômes peuvent-ils apparaître chez cet enfant ?",
+      "choix": [
+        "Dès les premiers mois, pendant le deuil des parents",
+        "À l'entrée à l'école, première séparation d'avec les parents",
+        "Bien plus tard, par exemple quand il quitte la famille",
+        "À la naissance du prochain enfant de la fratrie"
+      ],
+      "bonne": 2,
+      "explication": "Les symptômes peuvent apparaître lors d'une transition beaucoup plus éloignée, par exemple quand il quitte la famille (section 13).\nCarter et McGoldrick (2005) rapportent la même observation. Le cours cite la simultanéité des deux événements, sans donner de délai.",
+      "difficulte": 2,
+      "source": "LECTURE Bradley et Pauzé (2008), p. 349 ; LECTURE Carter et McGoldrick (2005), p. 7 ; REL, Dimension développementale, dia 25",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04",
+        "REL-C02-R12"
+      ]
+    },
+    {
+      "id": "REL-C02-Q031",
+      "notion": "REL-C02-N05",
+      "type": "flash",
+      "enonce": "Comment utiliser les étapes du cycle de vie familiale avec un patient, selon le cours ?",
+      "reponse": "Comme une grille de lecture, pas comme une norme.",
+      "explication": "Elles correspondent à des défis souvent rencontrés selon la période de la vie. Elles ne conviennent pas à tout le monde (section 5).\nEn faire une norme risque de mettre la personne sous pression.\nBradley et Pauzé (2008) demandent aussi d'utiliser ce modèle avec souplesse (section 15).",
+      "difficulte": 1,
+      "source": "Notes de cours, PDF 4, dias 8-10",
+      "origine": "generee",
+      "refs": [
+        "REL-C02-R04",
+        "REL-C02-R12"
+      ]
+    }
+  ]
+}
