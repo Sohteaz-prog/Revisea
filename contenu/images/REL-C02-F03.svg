@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 600" width="632" height="600" role="img" aria-label="Flux vertical et horizontal du stress dans le cycle de vie, d&#x27;après Carter et McGoldrick (2005)">
+<title>Flux vertical et horizontal du stress dans le cycle de vie, d&#x27;après Carter et McGoldrick (2005)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="632" height="600" fill="#FFFFFF"/>
+<circle cx="330" cy="350" r="224" fill="#A9CB92" stroke="#5B9A2B" stroke-width="2"/>
+<text x="330" y="151" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Société</text>
+<circle cx="330" cy="350" r="182" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="330" y="193" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Communauté</text>
+<circle cx="330" cy="350" r="140" fill="#DCEBD2" stroke="#5B9A2B" stroke-width="2"/>
+<text x="330" y="235" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille élargie</text>
+<circle cx="330" cy="350" r="98" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="330" y="285" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille proche</text>
+<circle cx="330" cy="350" r="42" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="330" y="341" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Individu</text>
+<path d="M150,364 L600,364" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="592" y="394" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Temps</text>
+<rect x="150" y="8" width="360" height="72" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="330" y="38" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Axe vertical : stresseurs hérités</text>
+<text x="330" y="63" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">du passé vers le présent</text>
+<path d="M330,82 L330,124" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="4" y="318" width="146" height="94" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="77" y="346" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Axe horizontal :</text>
+<text x="77" y="370" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">stresseurs qui</text>
+<text x="77" y="394" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">surviennent</text>
+</svg>

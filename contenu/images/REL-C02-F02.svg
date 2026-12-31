@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" width="440" height="400" role="img" aria-label="Déroulement d&#x27;une transition, de haut en bas : désorganisation, recherche de solutions, trois issues">
+<title>Déroulement d&#x27;une transition, de haut en bas : désorganisation, recherche de solutions, trois issues</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="440" height="400" fill="#FFFFFF"/>
+<rect x="110" y="10" width="220" height="80" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="220" y="44" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Période de</text>
+<text x="220" y="70" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">désorganisation</text>
+<path d="M220,94 L220,134" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="110" y="138" width="220" height="104" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="220" y="170" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Période de</text>
+<text x="220" y="196" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">recherche de</text>
+<text x="220" y="222" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">solutions</text>
+<rect x="4" y="322" width="112" height="62" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="60.0" y="360" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Impasse</text>
+<path d="M170,246 L60.0,317" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="124" y="322" width="184" height="62" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="216.0" y="360" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Réorganisation</text>
+<path d="M218,246 L217,317" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="316" y="322" width="120" height="62" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="376.0" y="360" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dissolution</text>
+<path d="M270,246 L376.0,317" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>
