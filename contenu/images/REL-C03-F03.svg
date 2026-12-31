@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440" role="img" aria-label="Balance entre risques et ressources selon la fréquence des symptômes de burnout parental : la courbe des pères reste au-dessus de zéro, celle des mères passe sous zéro dans les deux catégories les plus sévères">
+<title>Balance entre risques et ressources selon la fréquence des symptômes de burnout parental : la courbe des pères reste au-dessus de zéro, celle des mères passe sous zéro dans les deux catégories les plus sévères</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="440" fill="#FFFFFF"/>
+<path d="M80,55.0 L560,55.0" stroke="#BBBBBB" stroke-width="1.2"/>
+<text x="72" y="61.0" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">100</text>
+<path d="M80,135.0 L560,135.0" stroke="#BBBBBB" stroke-width="1.2"/>
+<text x="72" y="141.0" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">50</text>
+<path d="M80,215.0 L560,215.0" stroke="#1A1C20" stroke-width="2.4"/>
+<text x="72" y="221.0" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">0</text>
+<path d="M80,295.0 L560,295.0" stroke="#BBBBBB" stroke-width="1.2"/>
+<text x="72" y="301.0" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">−50</text>
+<path d="M110,79 L210,138 L310,153 L410,189 L510,201" stroke="#5B9A2B" stroke-width="4" fill="none"/>
+<path d="M110,159 L210,188 L310,205 L410,233 L510,277" stroke="#1A1C20" stroke-width="4" fill="none" stroke-dasharray="9 6"/>
+<text x="372" y="162" font-size="19" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Pères</text>
+<text x="480" y="246" font-size="19" fill="#1A1C20" text-anchor="start" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mères</text>
+<text x="16" y="28" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Ressources plus lourdes que les risques</text>
+<text x="90" y="285.0" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Risques plus lourds</text>
+<text x="110" y="330" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">jamais ou</text>
+<text x="110" y="349" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qqs fois</text>
+<text x="110" y="368" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">par an</text>
+<text x="210" y="330" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1 fois par</text>
+<text x="210" y="349" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mois ou</text>
+<text x="210" y="368" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">moins</text>
+<text x="310" y="330" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qqs fois</text>
+<text x="310" y="349" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">par mois</text>
+<text x="410" y="330" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qqs fois</text>
+<text x="410" y="349" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">par semaine</text>
+<text x="510" y="330" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">chaque</text>
+<text x="510" y="349" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">jour</text>
+<text x="300" y="415" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fréquence des symptômes de burnout parental</text>
+</svg>

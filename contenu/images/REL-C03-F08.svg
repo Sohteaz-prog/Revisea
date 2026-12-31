@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" width="600" height="210" role="img" aria-label="Continuum de contrôle : de l&#x27;évitement, incapacité de contrôle, à la confrontation, capacité de contrôle ; flexibilité au centre, rigidité aux extrémités">
+<title>Continuum de contrôle : de l&#x27;évitement, incapacité de contrôle, à la confrontation, capacité de contrôle ; flexibilité au centre, rigidité aux extrémités</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="210" fill="#FFFFFF"/>
+<text x="300" y="28" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Continuum de contrôle</text>
+<path d="M20,100 L580,100" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<circle cx="300" cy="100" r="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="110" y="82" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement</text>
+<text x="490" y="82" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Confrontation</text>
+<text x="300" y="82" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Flexibilité</text>
+<text x="110" y="130" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Incapacité</text>
+<text x="110" y="151" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de contrôle</text>
+<text x="490" y="130" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Capacité</text>
+<text x="490" y="151" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de contrôle</text>
+<text x="50" y="196" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rigidité</text>
+<text x="550" y="196" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">rigidité</text>
+<text x="300" y="196" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">envers soi, les autres, le monde</text>
+</svg>

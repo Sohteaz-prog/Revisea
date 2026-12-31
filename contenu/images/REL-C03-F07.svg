@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" width="600" height="470" role="img" aria-label="Cercle du couple : la solution de chacun nourrit la perception de l&#x27;autre">
+<title>Cercle du couple : la solution de chacun nourrit la perception de l&#x27;autre</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="470" fill="#FFFFFF"/>
+<rect x="8" y="14" width="262" height="140" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="139" y="42" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Solutions du partenaire 2</text>
+<text x="139" y="70" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">retient l&#x27;information</text>
+<text x="139" y="92" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">se replie davantage</text>
+<text x="139" y="114" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">cache des détails</text>
+<text x="139" y="136" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qu&#x27;il juge anodins</text>
+<rect x="336" y="14" width="256" height="140" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="464" y="42" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Perception du partenaire 1</text>
+<text x="464" y="80" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Il n&#x27;est pas assez</text>
+<text x="464" y="103" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ouvert avec moi »</text>
+<rect x="336" y="300" width="256" height="140" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="464" y="328" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Solutions du partenaire 1</text>
+<text x="464" y="358" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">pose plus de questions</text>
+<text x="464" y="382" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">surveille davantage</text>
+<text x="464" y="406" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">vérifie les activités</text>
+<rect x="8" y="300" width="262" height="140" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="139" y="328" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Perception du partenaire 2</text>
+<text x="139" y="358" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Elle est trop intrusive »</text>
+<text x="139" y="382" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ou</text>
+<text x="139" y="406" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Elle est trop anxieuse »</text>
+<path d="M272,84 L332,84" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M464,156 L464,296" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M334,370 L274,370" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M139,298 L139,158" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>

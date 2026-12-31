@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" width="600" height="560" role="img" aria-label="Épistémologie d&#x27;un système : le passé nourrit les valeurs et croyances partagées et les mythes, qui forment la construction du monde partagée ; celle-ci influence tout le fonctionnement du système">
+<title>Épistémologie d&#x27;un système : le passé nourrit les valeurs et croyances partagées et les mythes, qui forment la construction du monde partagée ; celle-ci influence tout le fonctionnement du système</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="560" fill="#FFFFFF"/>
+<rect x="8" y="10" width="584" height="112" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="300" y="40" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille · Prédécesseurs</text>
+<text x="300" y="68" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Contexte socioculturel · Événements marquants</text>
+<text x="300" y="96" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Relations vécues par le passé</text>
+<rect x="8" y="176" width="270" height="92" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="322" y="176" width="270" height="92" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="143" y="216" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Système de valeurs</text>
+<text x="143" y="241" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et croyances partagées</text>
+<text x="457" y="229" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mythes</text>
+<path d="M143,124 L143,172" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M457,124 L457,172" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="70" y="322" width="460" height="100" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="356" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Épistémologie d&#x27;un système</text>
+<text x="300" y="382" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">construction du monde partagée</text>
+<text x="300" y="408" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">par ses membres</text>
+<path d="M143,270 L200,318" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M457,270 L400,318" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M300,424 L300,468" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="40" y="472" width="520" height="80" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="300" y="504" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trame de fond : climat relationnel,</text>
+<text x="300" y="530" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">organisation, flexibilité…</text>
+</svg>

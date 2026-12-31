@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-label="L&#x27;évitement dans la phobie : phobie, évitement, confirmation des croyances dysfonctionnelles, relation à soi-même et perception de soi impactées, production du symptôme">
+<title>L&#x27;évitement dans la phobie : phobie, évitement, confirmation des croyances dysfonctionnelles, relation à soi-même et perception de soi impactées, production du symptôme</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="560" fill="#FFFFFF"/>
+<rect x="60" y="10" width="440" height="60" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="280" y="47.0" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phobie</text>
+<path d="M280,72 L280,108" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="60" y="112" width="440" height="60" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="280" y="149.0" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement</text>
+<path d="M280,174 L280,210" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="60" y="214" width="440" height="84" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="280" y="250.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Confirmation des croyances dysfonctionnelles</text>
+<text x="280" y="276.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Je ne suis pas capable d&#x27;affronter cela »</text>
+<path d="M280,300 L280,336" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="60" y="340" width="440" height="84" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="280" y="376.0" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Relation à soi-même et</text>
+<text x="280" y="402.0" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">perception de soi impactées</text>
+<path d="M280,426 L280,462" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="60" y="466" width="440" height="60" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="280" y="503.0" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Production du symptôme</text>
+</svg>
