@@ -3,8 +3,8 @@
   "approche": "REL",
   "chapitre": "REL-C01",
   "ordre": 1,
-  "titre": "Approche systémique et hypothèse complexe",
-  "mise_a_jour": "2026-12-30",
+  "titre": "Fondamentaux et approche systémique",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 20,
     "question": 32,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Qu'est-ce que la psychopathologie relationnelle ?",
-      "texte": "Dans le cours : présentation du module (PDF 1), rappel des fondamentaux (PDF 2) et psychopathologie selon une approche systémique (PDF 3).\n\n#### Le but de cette partie du cours\n\nDécouvrir les principes de l'**hypothèse complexe en psychopathologie**, selon l'approche systémique.\n\nÀ la fin, il faut savoir :\n\n1. analyser la souffrance psychologique dans son **contexte relationnel**\n2. formuler des hypothèses sur le rôle des facteurs relationnels dans la prévention, le développement et le maintien de la psychopathologie\n\n#### Une complexité multiple\n\nDans la pratique, trois choses sont complexes :\n\n1. l'**histoire** que nous découvrons\n2. le **raisonnement** qui s'active pour la comprendre\n3. la **prise de décision** sur l'orientation à donner\n\nLe cours veut donner des outils pour se guider dans cette complexité.\n\n#### La définition, mot par mot\n\n- **Psychopathologie** : étude scientifique des troubles mentaux. Elle porte sur leurs fondements théoriques, leur étiologie, leur évolution, leur symptomatologie, leur diagnostic et leur traitement.\n- **Relationnelle** : qui concerne une association continue et engagée entre deux ou plusieurs personnes, comme la famille, les amis ou le couple. Chacun y a un certain degré d'influence sur les pensées, les sentiments et les actions des autres.\n\nCes deux définitions viennent de l'*APA Dictionary of Psychology*.\n\n**En une phrase** : c'est adopter un **point de vue systémique** dans l'étude de la psychopathologie.",
+      "texte": "Ce chapitre présente l'approche systémique, le modèle écologique et l'hypothèse complexe.\n\nDans le cours : présentation du module (PDF 1), rappel des fondamentaux (PDF 2) et psychopathologie selon une approche systémique (PDF 3).\n\n#### Le but de cette partie du cours\n\nDécouvrir les principes de l'**hypothèse complexe en psychopathologie**, selon l'approche systémique.\n\nÀ la fin, il faut savoir :\n\n1. analyser la souffrance psychologique dans son **contexte relationnel**\n2. formuler des hypothèses sur le rôle des facteurs relationnels dans la prévention, le développement et le maintien de la psychopathologie\n\n#### Une complexité multiple\n\nDans la pratique, trois choses sont complexes :\n\n1. l'**histoire** que nous découvrons\n2. le **raisonnement** qui s'active pour la comprendre\n3. la **prise de décision** sur l'orientation à donner\n\nLe cours veut donner des outils pour se guider dans cette complexité.\n\n#### La définition, mot par mot\n\n- **Psychopathologie** : étude scientifique des troubles mentaux. Elle porte sur leurs fondements théoriques, leur étiologie, leur évolution, leur symptomatologie, leur diagnostic et leur traitement.\n- **Relationnelle** : qui concerne une association continue et engagée entre deux ou plusieurs personnes, comme la famille, les amis ou le couple. Chacun y a un certain degré d'influence sur les pensées, les sentiments et les actions des autres.\n\nCes deux définitions viennent de l'*APA Dictionary of Psychology*.\n\n**En une phrase** : c'est adopter un **point de vue systémique** dans l'étude de la psychopathologie.",
       "notions": [
         "REL-C01-N06"
       ],
