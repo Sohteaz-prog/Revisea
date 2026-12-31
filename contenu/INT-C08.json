@@ -4,7 +4,7 @@
   "chapitre": "INT-C08",
   "ordre": 8,
   "titre": "Modèle de Kinderman",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 9,
     "question": 9,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Le point de départ : le modèle biopsychosocial",
-      "texte": "Kinderman (2005) propose un **modèle psychologique de la maladie mentale**. Il part d'une critique du **modèle biopsychosocial**.\n\n#### Ce que dit le modèle biopsychosocial\n\nLa figure du cours relie directement trois sortes de facteurs au trouble mental :\n\n1. les facteurs **biologiques** ;\n2. les facteurs **sociaux** ;\n3. les facteurs **circonstanciels**.\n\nCes facteurs sont aussi reliés entre eux. La figure est dessinée en section 4, à côté de celle de Kinderman.\n\n#### Et le facteur « psycho » ?\n\nIl n'apparaît pas dans cette figure, qui vient de l'article de Kinderman. Le modèle biopsychosocial habituel, vu dans l'approche transversale, cite les facteurs biologiques, **psychologiques** et sociaux.",
+      "texte": "Kinderman (2005) propose un **modèle psychologique de la maladie mentale**. Il part d'une critique du **modèle biopsychosocial**.\n\n#### Ce que dit le modèle biopsychosocial\n\n![Le modèle biopsychosocial. Redessiné d'après la figure de Kinderman (2005) reprise au cours, libellés traduits ; dans l'original aussi, les liens sont des traits sans flèche.](images/INT-C08-F03.svg)\n\nTrois sortes de facteurs sont reliées directement au trouble mental :\n\n1. les facteurs **biologiques** ;\n2. les facteurs **sociaux** ;\n3. les facteurs **circonstanciels**.\n\nCes facteurs sont aussi reliés entre eux.\n\n#### Et le facteur « psycho » ?\n\nIl n'apparaît pas dans ce schéma, qui est celui de Kinderman (2005). Le modèle biopsychosocial vu dans l'approche transversale cite les facteurs biologiques, **psychologiques** et sociaux.",
       "notions": [
         "INT-C08-N01"
       ],
@@ -28,7 +28,7 @@
     },
     {
       "titre": "2. Les critiques de Kinderman (2005)",
-      "texte": "1. **Quelles relations entre les trois facteurs ?** Le modèle ne le précise pas.\n2. Il dit **simplement** que ces trois facteurs **doivent être pris en compte**.\n3. **En pratique, l'approche biomédicale domine.** Les facteurs **biologiques** sont vus comme les **causes**. Les variables « **psycho-sociales** » viennent ensuite, comme de **simples modérateurs**.\n\nCette domination du biologique va contre l'idée qu'aucune approche ne devrait avoir préséance sur l'autre, défendue par Bentall.²\n\n> **Complément (Kinderman, 2005)** : l'auteur ne rejette pas la biologie. Il refuse de réduire le trouble à elle, et demande de préciser le rôle propre des processus psychologiques.",
+      "texte": "Kinderman critique le modèle biopsychosocial sur trois points :\n\n1. Les **relations entre les trois facteurs** ne sont **pas précisées**. Il pose la question : quelles relations y a-t-il entre eux ?\n2. Le modèle dit **simplement** que ces trois facteurs doivent être **pris en compte**.\n3. En pratique, l'**approche biomédicale domine**. Les facteurs **biologiques** sont vus comme les **causes**. Les variables « **psycho-sociales** » viennent ensuite, comme de **simples modérateurs**.\n\nLes deux premiers points visent le **modèle lui-même** : il est trop vague. Le troisième vise la **façon dont on l'utilise**.\n\nCette domination du biologique va contre l'idée qu'aucune approche ne devrait avoir préséance sur l'autre, défendue par Bentall.²\n\n> **Complément (Kinderman, 2005)** : l'auteur ne rejette pas la biologie. Il refuse de réduire le trouble à elle, et demande de préciser le rôle propre des processus psychologiques.",
       "notions": [
         "INT-C08-N02"
       ],
@@ -43,7 +43,7 @@
     },
     {
       "titre": "3. Modérateur ou médiateur ?",
-      "texte": "C'est la distinction centrale du chapitre. Dans les deux cas, on étudie l'effet d'une variable X (indépendante) sur une variable Y (dépendante), et le rôle d'une troisième variable, Z.\n\n![Variable modératrice et variable médiatrice. Redessiné d'après trois schémas du cours.](images/INT-C08-F01.svg)\n\n#### Variable modératrice\n\nElle **module le sens et/ou la force** de l'effet de X sur Y.\n\n**Dans la pratique critiquée par Kinderman** : les facteurs biologiques (X) agissent sur la maladie mentale (Y). Les variables psycho-sociales (Z) modulent seulement la **force** de cet effet. Leur rôle est **secondaire**.¹\n\n#### Variable médiatrice\n\nElle permet d'expliquer **la manière, ou le processus, par lequel X influence Y**.\n\nElle répond à la question « **comment, pourquoi** » l'effet de X sur Y existe. L'effet passe par elle : X → Z → Y.\n\n#### Ce que propose Kinderman\n\nLes variables **psychologiques** ne sont plus de simples modérateurs. Elles deviennent des **médiateurs**.¹\n\n#### Pour les retenir\n\n| Variable | Question à se poser |\n|---|---|\n| **Modératrice** | L'effet est-il **plus fort, plus faible ou inversé** selon Z ? |\n| **Médiatrice** | **Par où** passe l'effet ? |",
+      "texte": "C'est la distinction centrale du chapitre. Dans les deux cas, on étudie l'effet d'une variable X (indépendante) sur une variable Y (dépendante), et le rôle d'une troisième variable, Z.\n\n![Variable modératrice et variable médiatrice. Redessiné d'après trois schémas du cours.](images/INT-C08-F01.svg)\n\n#### Variable modératrice\n\nElle **module le sens et/ou la force** de l'effet de X sur Y.\n\nDans la pratique critiquée par Kinderman, les facteurs biologiques (X) agissent sur la maladie mentale (Y). Les variables psycho-sociales (Z) modulent seulement la **force** de cet effet. Leur rôle est **secondaire**.¹\n\n#### Variable médiatrice\n\nElle permet d'expliquer **la manière, ou le processus, par lequel X influence Y**.\n\nElle répond à la question « **comment, pourquoi** » l'effet de X sur Y existe. L'effet passe par elle : X agit sur Z, et Z agit sur Y.\n\n#### Ce que propose Kinderman\n\nLes variables **psychologiques** ne sont plus de simples modérateurs. Elles deviennent des **médiateurs**.¹\n\n#### Pour les retenir\n\n| Variable | Question à se poser |\n|---|---|\n| **Modératrice** | L'effet est-il **plus fort, plus faible ou inversé** selon Z ? |\n| **Médiatrice** | **Par où** passe l'effet ? |",
       "notions": [
         "INT-C08-N03",
         "INT-C08-N04"
@@ -58,7 +58,7 @@
     },
     {
       "titre": "4. Le modèle psychologique de Kinderman (2005)",
-      "texte": "#### L'idée\n\nLes facteurs biologiques, sociaux et circonstanciels ne mènent pas directement au trouble mental. Ils passent par une **perturbation des processus psychologiques**.\n\n![Du modèle biopsychosocial au modèle psychologique de Kinderman (2005). Redessiné d'après le cours, libellés traduits ; comme dans l'original, les liens n'ont pas de flèche.](images/INT-C08-F02.svg)\n\n#### Les trois sortes de facteurs\n\n**1. Facteurs biologiques**\n\n- Génétique.\n- Anormalités biochimiques ou neuroanatomiques, etc.\n\n**2. Facteurs sociaux**\n\n- Chômage.\n- Pauvreté.\n- Mauvaises conditions de logement, etc.\n\nIls tiennent à une situation sociale plutôt **stable**, partagée par une tranche de la population.¹\n\n**3. Facteurs circonstanciels**\n\n- Abus.\n- Agressions.\n- **Harcèlement**.\n- (Troubles de l')attachement, etc.\n\nCe sont des **événements vécus**, liés à l'individu.¹\n\n#### Les processus psychologiques\n\nCe sont les **médiateurs**. Le titre de la figure parle de leur **rôle central**.\n\n#### Comment le modèle explique le trouble\n\n1. Les maladies mentales ont des **causes multiples** et des **prédicteurs multiples**.\n2. Les facteurs **prédisposants** (biologiques, sociaux, circonstanciels) agissent **de façon causale** sur le développement d'un trouble mental.\n3. Ils agissent **via leur effet de perturbation des processus psychologiques (normaux)** : c'est l'effet médiateur.\n\nLes trois sortes de facteurs sont donc causales, et plus seulement les facteurs biologiques.²\n\n#### À quoi sert ce modèle ?\n\nC'est un modèle « **vide** », ou « vierge », selon l'avis du professeur : on le remplit en fonction d'un trouble spécifique.²\n\n> **Complément (Kinderman, 2005)** : l'auteur donne l'exemple des hallucinations. Les facteurs éloignés ne les « causent » pas directement : ils perturbent des processus psychologiques, comme celui qui permet de reconnaître la source de ce que l'on perçoit.\n\n#### Le piège tombé à l'examen\n\n- Le **harcèlement** est un facteur **circonstanciel**.\n- Le **chômage** et les faibles revenus (pauvreté) sont des facteurs **sociaux**.",
+      "texte": "#### L'idée\n\nLes facteurs biologiques, sociaux et circonstanciels ne mènent pas directement au trouble mental. Ils passent par une **perturbation des processus psychologiques**.\n\n![Le modèle psychologique de Kinderman (2005). Redessiné d'après le cours, libellés traduits ; dans l'original aussi, les liens sont des traits sans flèche.](images/INT-C08-F02.svg)\n\nLe schéma se lit de gauche à droite : les facteurs, puis les processus psychologiques perturbés, puis le trouble mental.\n\n#### Les trois sortes de facteurs\n\n**1. Facteurs biologiques**\n\n- Génétique.\n- Anormalités biochimiques ou neuroanatomiques, etc.\n\n**2. Facteurs sociaux**\n\n- Chômage.\n- Pauvreté.\n- Mauvaises conditions de logement, etc.\n\nIls tiennent à une situation sociale plutôt **stable**, partagée par une tranche de la population.¹\n\n**3. Facteurs circonstanciels**\n\n- Abus.\n- Agressions.\n- **Harcèlement**.\n- (Troubles de l')attachement, etc.\n\nCe sont des **événements vécus**, liés à l'individu.¹\n\n#### Les processus psychologiques\n\nCe sont les **médiateurs**. Ils ont le **rôle central**.\n\nIci, ils forment **un seul ensemble**. Leur division en deux, **intra-individuels** et **interpersonnels**, vient de l'approche transversale (section 5).\n\n#### Comment le modèle explique le trouble\n\n1. Les maladies mentales ont des **causes multiples** et des **prédicteurs multiples**.\n2. Les facteurs **prédisposants** (biologiques, sociaux, circonstanciels) agissent **de façon causale** sur le développement d'un trouble mental.\n3. Ils agissent **via leur effet de perturbation des processus psychologiques (normaux)** : c'est l'effet médiateur.\n\nLes trois sortes de facteurs sont donc causales, et plus seulement les facteurs biologiques.²\n\n#### À quoi sert ce modèle ?\n\nC'est un modèle « **vide** », ou « vierge », selon l'avis du professeur : on le remplit en fonction d'un trouble spécifique.²\n\n> **Complément (Kinderman, 2005)** : l'auteur donne l'exemple des hallucinations. Les facteurs éloignés ne les « causent » pas directement : ils perturbent des processus psychologiques, comme celui qui permet de reconnaître la source de ce que l'on perçoit.\n\n#### Le piège tombé à l'examen\n\n- Le **harcèlement** est un facteur **circonstanciel**.\n- Le **chômage** et les faibles revenus (pauvreté) sont des facteurs **sociaux**.",
       "notions": [
         "INT-C08-N05",
         "INT-C08-N06",
@@ -76,8 +76,8 @@
       ]
     },
     {
-      "titre": "5. Deux versions du modèle dans le cours",
-      "texte": "Le modèle de Kinderman apparaît aussi dans l'approche transversale, dans une version plus récente (Kinderman et Tai, 2007). Les deux versions **ne se contredisent pas**.\n\n**Ce qui est commun**\n\n- Trois sortes de facteurs : biologiques, sociaux, circonstanciels.\n- Les processus psychologiques sont les **médiateurs**.\n\n**Ce que la version transversale ajoute**\n\n- Deux noms : causes **distales** (les trois facteurs) et causes **proximales** (les processus psychologiques).\n- Deux sortes de processus : intra-individuels et interpersonnels.\n- Une étape finale : les problèmes secondaires.\n\n**Ce que la version intégrative ajoute**\n\n- Les critiques du modèle biopsychosocial.\n- La distinction entre **modérateur** et **médiateur**.\n\nÀ l'examen, si la question vient de la partie intégrative, réponds avec la version de 2005. Cette comparaison relie deux parties du cours.",
+      "titre": "5. Le modèle de Kinderman dans deux approches du cours",
+      "texte": "Le cours présente ce modèle deux fois : dans l'approche **intégrative** (Kinderman, 2005) et dans l'approche **transversale** (Kinderman et Tai, 2007). Les deux présentations **ne se contredisent pas**.\n\n![Le modèle de Kinderman tel que le présentent l'approche intégrative et l'approche transversale. Deux schémas du cours, redessinés dans une même image ; les couleurs sont ajoutées : une même couleur montre la même étape.](images/INT-C08-F04.svg)\n\n#### Ce qui est commun\n\n- Trois sortes de facteurs : biologiques, sociaux, circonstanciels.\n- Les processus psychologiques sont les **médiateurs**, entre ces facteurs et le trouble.\n\n#### Seulement dans l'approche transversale\n\n- Deux noms : causes **distales**, c'est-à-dire éloignées (les trois facteurs), et causes **proximales**, c'est-à-dire proches (les processus psychologiques).\n- Deux sortes de processus, qui s'influencent en boucle : **intra-individuels** et **interpersonnels**.\n- Une étape finale : les problèmes secondaires.\n- Des flèches, qui donnent le sens des liens.\n\n#### Seulement dans l'approche intégrative\n\n- Les critiques du modèle biopsychosocial.\n- La distinction entre **modérateur** et **médiateur**.\n\nÀ l'examen, réponds avec la présentation de l'approche sur laquelle porte la question. Cette comparaison relie deux parties du cours.",
       "notions": [
         "INT-C08-N07",
         "INT-C08-N08"
@@ -108,7 +108,7 @@
     {
       "id": "INT-C08-N01",
       "titre": "Modèle biopsychosocial",
-      "definition": "Il relie directement des facteurs au trouble mental.\nFigure du cours, tirée de Kinderman (2005) : facteurs biologiques, sociaux et circonstanciels.\nVersion habituelle : facteurs biologiques, psychologiques et sociaux.",
+      "definition": "Il relie directement plusieurs facteurs au trouble mental.\nChez Kinderman (2005) : facteurs biologiques, sociaux et circonstanciels.\nDans l'approche transversale : facteurs biologiques, psychologiques et sociaux.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Plusieurs facteurs, sans dire comment ils agissent ensemble.",
       "sources": [
         "INT, Modèle de Kinderman, dias 1-2",
@@ -125,7 +125,7 @@
     {
       "id": "INT-C08-N02",
       "titre": "Critiques du modèle biopsychosocial",
-      "definition": "① Les relations entre les trois facteurs ne sont pas précisées.\n② Il dit simplement que ces facteurs doivent être pris en compte.\n③ En pratique, l'approche biomédicale domine : le biologique est la cause, les variables psycho-sociales de simples modérateurs.",
+      "definition": "① Relations entre les trois facteurs non précisées\n② Il dit simplement de les prendre en compte\n③ En pratique, l'approche biomédicale domine, le reste est simple modérateur",
       "idee_cle": "Trois facteurs en théorie, le biologique d'abord en pratique.",
       "auteurs": [
         "Kinderman (2005)"
@@ -160,7 +160,7 @@
     {
       "id": "INT-C08-N04",
       "titre": "Variable médiatrice",
-      "definition": "Variable (Z) qui permet d'expliquer la manière, ou le processus, par lequel X influence Y.\nElle répond à la question « comment, pourquoi » l'effet existe : X → Z → Y.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Variable (Z) qui permet d'expliquer la manière, ou le processus, par lequel X influence Y.\nElle répond à la question « comment, pourquoi » l'effet existe.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'effet passe par elle.",
       "sources": [
         "INT, Modèle de Kinderman, dia 6",
@@ -174,7 +174,7 @@
     {
       "id": "INT-C08-N05",
       "titre": "Modèle psychologique de Kinderman (2005)",
-      "definition": "Trois sortes de facteurs (biologiques, sociaux, circonstanciels) → processus psychologiques perturbés → trouble mental.\nLes facteurs prédisposants sont causaux, mais ils agissent via la perturbation des processus psychologiques.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "① Trois sortes de facteurs : biologiques, sociaux, circonstanciels\n② Ils perturbent les processus psychologiques, qui sont les médiateurs\n③ Cette perturbation mène au trouble mental\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Tous les facteurs passent par les processus psychologiques.",
       "auteurs": [
         "Kinderman (2005)"
@@ -292,7 +292,7 @@
       ],
       "bonne": 0,
       "fin_fixe": 2,
-      "explication": "Le harcèlement est un événement vécu : il est circonstanciel, comme les abus et les agressions.\nLe chômage et les faibles revenus sont des facteurs sociaux. En janvier 2026, plusieurs étudiants les ont choisis à tort, ou ont répondu « Toutes ».",
+      "explication": "Le harcèlement est un événement vécu : il est circonstanciel, comme les abus et les agressions (section 4).\nLe chômage et les faibles revenus sont des facteurs sociaux. En janvier 2026, plusieurs étudiants les ont choisis à tort, ou ont répondu « Toutes ».\nUne anormalité biochimique est un facteur biologique.",
       "difficulte": 2,
       "source": "BDQ janvier 2026, QCM 37, propositions complétées ; INT, Modèle de Kinderman, dias 11, 13",
       "origine": "examen",
@@ -306,7 +306,7 @@
       "type": "flash",
       "enonce": "Modèle de Kinderman (2005) : quelles sont les trois sortes de facteurs, avec deux exemples pour chacune ?",
       "reponse": "① Biologiques : génétique, anormalités biochimiques\n② Sociaux : chômage, pauvreté\n③ Circonstanciels : abus, harcèlement",
-      "explication": "Autres exemples du cours : anormalités neuroanatomiques ; mauvaises conditions de logement ; agressions, (troubles de l')attachement.\nRepère : social = situation plutôt stable ; circonstanciel = événement vécu.",
+      "explication": "Autres exemples (section 4) : anormalités neuroanatomiques, c'est-à-dire de la structure du cerveau ; mauvaises conditions de logement ; agressions, (troubles de l')attachement.\nPour les distinguer : un facteur social est une situation plutôt stable ; un facteur circonstanciel est un événement vécu.",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dia 13",
       "origine": "generee",
@@ -318,9 +318,9 @@
       "id": "INT-C08-Q003",
       "notion": "INT-C08-N02",
       "type": "flash",
-      "enonce": "Quelles sont les trois critiques de Kinderman (2005) envers le modèle biopsychosocial ?",
-      "reponse": "① Les relations entre les trois facteurs ne sont pas précisées.\n② Il dit simplement de prendre ces facteurs en compte.\n③ En pratique, le biologique domine, et les variables psycho-sociales sont de simples modérateurs.",
-      "explication": "D'où sa proposition : donner aux processus psychologiques le rôle de médiateurs.",
+      "enonce": "Quelles sont les trois critiques que Kinderman (2005) fait au modèle biopsychosocial ?",
+      "reponse": "① Relations entre les trois facteurs non précisées\n② Il dit simplement de les prendre en compte\n③ En pratique, l'approche biomédicale domine",
+      "explication": "Repère : ① et ② visent le modèle, trop vague ; ③ vise la façon dont on l'utilise (section 2).\nApproche biomédicale : les facteurs biologiques sont vus comme les causes, et les variables psycho-sociales comme de simples modérateurs, c'est-à-dire des variables qui changent seulement la force ou le sens de l'effet.\nD'où sa proposition : donner aux processus psychologiques le rôle de médiateurs (section 4).",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dia 3",
       "origine": "generee",
@@ -333,8 +333,8 @@
       "notion": "INT-C08-N04",
       "type": "flash",
       "enonce": "Quelle différence y a-t-il entre une variable modératrice et une variable médiatrice ?",
-      "reponse": "Modératrice : elle module le sens et/ou la force de l'effet de X sur Y.\nMédiatrice : elle explique comment, ou pourquoi, X influence Y.",
-      "explication": "Médiateur : l'effet passe par Z (X → Z → Y).\nModérateur : l'effet existe sans passer par Z, mais Z le rend plus fort, plus faible ou inversé.",
+      "reponse": "Modératrice : elle module le sens et/ou la force de l'effet de X sur Y.\nMédiatrice : elle explique comment X influence Y.",
+      "explication": "Z est la variable modératrice ou médiatrice ; X est la variable indépendante, Y la variable dépendante (section 3).\nModératrice : l'effet existe sans passer par Z, mais Z le rend plus fort, plus faible ou inversé.\nMédiatrice : l'effet passe par Z. Elle répond à la question « comment, pourquoi ».",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dias 4-6",
       "origine": "generee"
@@ -351,7 +351,7 @@
         "Il est la variable indépendante"
       ],
       "bonne": 1,
-      "explication": "Le soutien social change la force de l'effet : c'est un modérateur.\nPour être un médiateur, il devrait expliquer comment le facteur génétique mène à la dépression : le gène agirait sur le soutien social, qui agirait sur la dépression.",
+      "explication": "Le soutien social change la force de l'effet : c'est un modérateur (section 3).\nPour être un médiateur, il devrait expliquer comment le facteur génétique mène à la dépression : le gène agirait sur le soutien social, qui agirait sur la dépression.\nLien avec Kinderman (2005) : c'est la vision qu'il critique, où le biologique est la cause et le social un simple modérateur (section 2). L'exemple est ajouté par Claude.",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dias 4-6",
       "origine": "generee"
@@ -368,7 +368,7 @@
         "Elle ne le peut pas : seul le biologique est une cause"
       ],
       "bonne": 2,
-      "explication": "La pauvreté est un facteur social. Comme tous les facteurs, elle agit de façon causale, via la perturbation des processus psychologiques.\nDire qu'elle module seulement l'effet du biologique, c'est la vision que Kinderman critique.",
+      "explication": "La pauvreté est un facteur social. Comme tous les facteurs, elle agit de façon causale, via la perturbation des processus psychologiques (section 4).\nDire qu'elle module seulement l'effet du biologique, c'est la vision que Kinderman critique (section 2).",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dias 11, 16",
       "origine": "generee",
@@ -388,7 +388,7 @@
         "Les facteurs biologiques n'y sont jamais des causes"
       ],
       "bonne": 1,
-      "explication": "En pratique, l'approche biomédicale domine : le biologique est vu comme la cause, et les variables psycho-sociales comme de simples modérateurs.\nLes autres propositions inversent les rôles, ou décrivent son propre modèle.",
+      "explication": "En pratique, l'approche biomédicale domine : le biologique est vu comme la cause, et les variables psycho-sociales comme de simples modérateurs (section 2).\nLes processus psychologiques comme médiateurs, c'est ce que propose Kinderman (section 4). Les deux autres propositions inversent les rôles.",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dia 3",
       "origine": "generee",
@@ -408,7 +408,7 @@
         "Les facteurs prédisposants perturbent les processus psychologiques"
       ],
       "bonne": 2,
-      "explication": "Dans ce modèle, les facteurs sociaux et circonstanciels ont un rôle causal, comme les facteurs biologiques. En faire de simples modérateurs, c'est la pratique que Kinderman critique.\nLes trois autres propositions sont celles du cours.",
+      "explication": "Dans ce modèle, les facteurs sociaux et circonstanciels ont un rôle causal, comme les facteurs biologiques (section 4). En faire de simples modérateurs, c'est la pratique que Kinderman critique (section 2).\nPrédicteur : ce qui annonce un risque plus élevé. Facteur prédisposant : ce qui rend le trouble plus probable.\nLes trois autres propositions sont celles du cours.",
       "difficulte": 2,
       "source": "INT, Modèle de Kinderman, dias 3, 15-16",
       "origine": "generee",
@@ -445,7 +445,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Le schéma se dit en une phrase : facteurs biologiques, sociaux et circonstanciels → processus psychologiques perturbés → trouble mental.\nPour « Connu », un exemple juste par type de facteur suffit.",
+      "explication": "Critiques : section 2. Modérateur et médiateur : section 3. Modèle : section 4.\nRepère : la réponse va de la critique (①) au modèle qui y répond (② et ③), puis à sa conséquence (④).\nLe schéma se dit en une phrase : les facteurs biologiques, sociaux et circonstanciels perturbent les processus psychologiques, et cette perturbation mène au trouble mental.\nPour « Connu », un exemple juste par type de facteur suffit.",
       "difficulte": 3,
       "source": "INT, Modèle de Kinderman, dias 2-17",
       "origine": "generee",
