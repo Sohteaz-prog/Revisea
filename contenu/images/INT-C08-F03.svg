@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 214" width="600" height="214" role="img" aria-label="Modèle biopsychosocial, figure de Kinderman (2005)">
+<title>Modèle biopsychosocial, figure de Kinderman (2005)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="214" fill="#FFFFFF"/>
+<rect x="15" y="15" width="240" height="52" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="135" y="47" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs biologiques</text>
+<path d="M255,41 L415,107" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="15" y="81" width="240" height="52" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="135" y="113" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs sociaux</text>
+<path d="M255,107 L415,107" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="15" y="147" width="240" height="52" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="135" y="179" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs circonstanciels</text>
+<path d="M255,173 L415,107" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M135,67 L135,81" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M135,133 L135,147" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="415" y="73" width="170" height="68" rx="10" fill="#FCE3C5" stroke="#7A4CCF" stroke-width="2"/>
+<text x="500" y="101" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble</text>
+<text x="500" y="122" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mental</text>
+</svg>

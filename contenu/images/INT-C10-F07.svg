@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-label="Épisode dépressif majeur et trouble panique : réunis dans l&#x27;internalisation">
+<title>Épisode dépressif majeur et trouble panique : réunis dans l&#x27;internalisation</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="330" fill="#FFFFFF"/>
+<rect x="120" y="12" width="360" height="56" rx="6" fill="#EBC3BF" stroke="#7A4CCF" stroke-width="4"/>
+<text x="300" y="47" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Internalisation</text>
+<text x="300" y="96" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(spectre)</text>
+<rect x="30" y="136" width="220" height="62" rx="6" fill="#F8E8E4" stroke="#1A1C20" stroke-width="1.8"/>
+<text x="140" y="162" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Détresse</text>
+<text x="140" y="186" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(sous-facteur)</text>
+<rect x="350" y="136" width="220" height="62" rx="6" fill="#F8E8E4" stroke="#1A1C20" stroke-width="1.8"/>
+<text x="460" y="162" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur</text>
+<text x="460" y="186" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(sous-facteur)</text>
+<path d="M140,136 L200,69" stroke="#1A1C20" stroke-width="2.2" fill="none"/>
+<path d="M460,136 L400,69" stroke="#1A1C20" stroke-width="2.2" fill="none"/>
+<rect x="15" y="250" width="250" height="64" rx="6" fill="#DCE9F3" stroke="#B3261E" stroke-width="4"/>
+<text x="140" y="276" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Épisode</text>
+<text x="140" y="300" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dépressif majeur</text>
+<rect x="335" y="250" width="250" height="64" rx="6" fill="#DCE9F3" stroke="#1F6FB5" stroke-width="4"/>
+<text x="460" y="288" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble panique</text>
+<path d="M140,250 L140,198" stroke="#1A1C20" stroke-width="2.2" fill="none"/>
+<path d="M460,250 L460,198" stroke="#1A1C20" stroke-width="2.2" fill="none"/>
+</svg>
