@@ -4,16 +4,16 @@
   "chapitre": "INT-C11",
   "ordre": 11,
   "titre": "Hallucinations",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 29,
-    "question": 33,
+    "question": 39,
     "reference": 19
   },
   "cours": [
     {
       "titre": "1. Deux définitions",
-      "texte": "Les hallucinations servent d'exemple à **trois approches** du cours :\n\n- l'approche par modèles théoriques ;\n- l'approche symptôme unique ;\n- l'approche transdiagnostique / processuelle.\n\n#### Définition générale\n\nUne hallucination est une perception sensorielle revêtant **tous les attributs de la réalité**, **sans stimulation objective** de l'organe correspondant.\n\nLa personne perçoit donc quelque chose qui lui paraît réel, alors que rien ne stimule son oreille ou son œil.\n\n#### Définition cognitive\n\nLes hallucinations apparaissent lorsqu'un **événement cognitif interne / auto-généré** est **faussement attribué à une autre source** : une source externe, non-interne, non-self…\n\nLa personne a des **difficultés à reconnaître ses propres pensées**.\n\n#### Les sigles\n\n- **HA** : hallucinations auditives.\n- **HAV** : hallucinations auditives verbales, ou auditivo-verbales : des voix.\n- *AH* et *AVH* : les mêmes sigles en anglais.",
+      "texte": "Les hallucinations servent d'exemple à **trois approches** du cours :\n\n- l'approche par modèles théoriques ;\n- l'approche symptôme unique ;\n- l'approche transdiagnostique / processuelle.\n\nLe cours donne **deux définitions**. La première décrit ce que la personne perçoit. La seconde explique d'où vient l'erreur (distinction ajoutée).\n\n#### Définition générale\n\nUne hallucination est une perception sensorielle revêtant **tous les attributs de la réalité**, **sans stimulation objective** de l'organe correspondant.\n\nLa personne perçoit donc quelque chose qui lui paraît réel, alors que rien ne stimule son oreille ou son œil.\n\n#### Définition cognitive\n\nLes hallucinations apparaissent lorsqu'un **événement cognitif interne / auto-généré** est **faussement attribué à une autre source** : une source externe, non-interne, non-self…\n\nLa personne a des **difficultés à reconnaître ses propres pensées**.\n\n#### Les sigles\n\n- **HA** : hallucinations auditives.\n- **HAV** : hallucinations auditives verbales, ou auditivo-verbales : des voix.\n- *AH* et *AVH* : les mêmes sigles en anglais.",
       "notions": [
         "INT-C11-N01",
         "INT-C11-N02"
@@ -25,7 +25,7 @@
     },
     {
       "titre": "2. Waters et al. (2012) : le modèle intégré",
-      "texte": "**Question d'examen (janvier 2024)** : décrire le modèle des hallucinations auditivo-verbales de Waters et al. (2012). Une autre liste de questions précise « et ses cinq composantes ».\n\n#### L'idée\n\nC'est un **modèle intégré des mécanismes cognitifs** des hallucinations auditives, dans la schizophrénie **et** en dehors d'elle.\n\nUne hallucination vient de la rencontre entre deux choses :\n\n- un **signal auditif anormal**, très saillant (il s'impose à l'attention) ;\n- des **mécanismes descendants** (*top-down*), qui transforment ce signal.\n\nL'**émotion** agit à tous les niveaux.\n\n![Modèle intégré de Waters et al. (2012). Redessiné et traduit d'après le cours. Les numéros, ajoutés, suivent l'ordre du cours.](images/INT-C11-F01.svg)\n\n#### Le point de départ\n\nUne **activation anormale du réseau auditif** produit des signaux auditifs très saillants. Un « **premier choc** » traumatique (*first hit*) mène à cette activation.\n\n#### Les quatre mécanismes descendants\n\n1. **Déficits de détection du signal** : le signal est accepté comme réel.\n2. **Déficits d'inhibition intentionnelle** : le signal n'est pas écarté.\n3. **Histoire personnelle**, imagerie mentale, imagination, souvenirs : ils donnent un contenu au signal.\n4. **Insight et croyances délirantes** : attentes, hypervigilance.\n\n#### La modulation émotionnelle\n\nL'émotion influence chaque mécanisme, dans le même ordre :\n\n1. hypervigilance et biais ;\n2. surtout pour l'information négative ;\n3. trauma, dépression, anxiété, souvenirs négatifs ;\n4. dépression, anxiété, paranoïa, peur.\n\n#### Ce que chaque étape donne à l'hallucination\n\nEn bas du schéma, le cours encadre les **caractéristiques phénoménologiques** : la façon dont l'hallucination est vécue.\n\n| Étape | Caractéristique |\n|---|---|\n| **Activation anormale** du réseau auditif | Voix ou son non verbal, à l'intérieur ou à l'extérieur, selon les voies « quoi » (ventrale) et « où » (dorsale) |\n| **Détection du signal** | Erreurs dans le traitement des informations self et non-self |\n| **Inhibition** | Moins de contrôle sur la survenue et la fréquence |\n| **Histoire, souvenirs** | Expérience auditive très personnalisée, perçue comme réelle |\n| **Insight, croyances** | Croyances au sujet des hallucinations |\n\n#### Lire les flèches\n\n- « Premier choc » → activation anormale du réseau auditif.\n- Détection du signal → inhibition → histoire personnelle ↔ insight et croyances.\n- Chaque mécanisme traverse la modulation émotionnelle, puis agit sur le signal auditif.\n- Une flèche revient de l'insight et des croyances vers le début de la chaîne : les attentes influencent la façon d'accepter le signal suivant (la flèche est dans le schéma, l'explication est ajoutée).\n\n#### Les cinq composantes détaillées par le cours\n\nLe cours encadre cinq endroits du schéma, puis les explique un par un :\n\n1. l'activation anormale du réseau auditif ;\n2. les erreurs dans le traitement des informations self et non-self ;\n3. la modulation émotionnelle ;\n4. les déficits d'inhibition, avec l'histoire personnelle et les souvenirs ;\n5. les croyances au sujet des hallucinations.\n\n> **Complément (Waters et al., 2012)** : les cases grises montrent ce qui serait plus typique de la schizophrénie et qui distinguerait les hallucinations cliniques des non cliniques. La voie « quoi » sert à identifier le son, la voie « où » à le situer dans la tête ou au-dehors. L'idée du « premier choc » est qu'un traumatisme crée une vulnérabilité, à laquelle s'ajoute ensuite un déficit cognitif.",
+      "texte": "**Question d'examen (janvier 2024)** : décrire le modèle des hallucinations auditivo-verbales de Waters et al. (2012). Une autre liste de questions précise « et ses cinq composantes ».\n\nÀ l'examen, décris tout le schéma, dans l'ordre des **cinq composantes** données à la fin de cette section. Elles permettent de passer par toutes ses cases.\n\n#### L'idée\n\nC'est un **modèle intégré des mécanismes cognitifs** des hallucinations auditives, dans la schizophrénie et en dehors d'elle.\n\nUne hallucination vient de la rencontre entre deux choses :\n\n- un **signal auditif anormal**, très saillant (il s'impose à l'attention) ;\n- des **mécanismes descendants** (*top-down*), qui transforment ce signal.\n\nL'**émotion** agit à tous les niveaux.\n\n![Modèle intégré de Waters et al. (2012). Redessiné et traduit d'après le cours. Les numéros, ajoutés, suivent l'ordre du cours.](images/INT-C11-F01.svg)\n\n#### Le point de départ\n\nUne **activation anormale du réseau auditif** produit des signaux auditifs très saillants. Un « **premier choc** » traumatique (*first hit*) mène à cette activation.\n\n#### Les quatre mécanismes descendants\n\n1. **Déficits de détection du signal** : le signal est accepté comme réel.\n2. **Déficits d'inhibition intentionnelle** : le signal n'est pas écarté.\n3. **Histoire personnelle**, imagerie mentale, imagination, souvenirs : ils donnent un contenu au signal.\n4. **Insight et croyances délirantes** : attentes, hypervigilance. L'**insight** est la conscience de son trouble (définition ajoutée).\n\nRepère : le signal est accepté (1), il n'est pas arrêté (2), il reçoit un contenu (3), puis un sens (4).\n\n#### La modulation émotionnelle\n\nL'émotion influence chaque mécanisme, dans le même ordre :\n\n1. hypervigilance et biais ;\n2. surtout pour l'information négative ;\n3. trauma, dépression, anxiété, souvenirs négatifs ;\n4. dépression, anxiété, paranoïa, peur.\n\n#### Ce que chaque étape donne à l'hallucination\n\nLe bas du schéma montre les **caractéristiques phénoménologiques** : la façon dont l'hallucination est vécue.\n\n| Étape | Caractéristique |\n|---|---|\n| **Activation anormale** du réseau auditif | Voix ou son non verbal, à l'intérieur ou à l'extérieur, selon les voies « quoi » (ventrale) et « où » (dorsale) |\n| **Détection du signal** | Erreurs dans le traitement des informations self et non-self |\n| **Inhibition** | Moins de contrôle sur la survenue et la fréquence |\n| **Histoire, souvenirs** | Expérience auditive très personnalisée, perçue comme réelle |\n| **Insight, croyances** | Croyances au sujet des hallucinations |\n\n#### Lire les flèches\n\n- « Premier choc » → activation anormale du réseau auditif.\n- Détection du signal → inhibition → histoire personnelle ↔ insight et croyances.\n- Chaque mécanisme traverse la modulation émotionnelle, puis agit sur le signal auditif.\n- Une flèche revient de l'insight et des croyances vers le début de la chaîne. Les attentes et l'hypervigilance font accepter plus facilement le signal suivant comme réel (expliqué dans l'article de Waters et al., 2012).\n\n#### Les cinq composantes détaillées par le cours\n\n1. L'**activation anormale** du réseau auditif : sections 3 et 4.\n2. Les **erreurs** dans le traitement des informations **self et non-self** : sections 5 à 8.\n3. La **modulation émotionnelle** : sections 9 à 12.\n4. Les **déficits d'inhibition**, avec l'**histoire personnelle** et les **souvenirs** : section 13.\n5. Les **croyances** au sujet des hallucinations : sections 14 à 16.\n\nRepère : un signal apparaît (1), il n'est pas reconnu comme venant de soi (2), l'émotion agit partout (3), le signal n'est pas inhibé (4), la personne y croit (5).\n\n> **Complément (Waters et al., 2012)** : l'article ne parle pas de « cinq composantes ». Il décrit un signal auditif et cinq mécanismes descendants : les quatre du haut du schéma, plus l'émotion. Les deux façons de compter couvrent les mêmes cases.\n>\n> L'article résume aussi le modèle en quatre mots : la source (le signal auditif), la forme et le contenu (détection du signal, inhibition, attentes et souvenirs), et le sens (insight, croyances). L'émotion agit sur les quatre.\n\n> **Complément (Waters et al., 2012)** : les cases grises montrent ce qui serait plus typique de la schizophrénie et qui distinguerait les hallucinations cliniques des non cliniques. La voie « quoi » sert à identifier le son, la voie « où » à le situer dans la tête ou au-dehors. L'idée du « premier choc » est qu'un traumatisme crée une vulnérabilité, à laquelle s'ajoute ensuite un déficit cognitif.",
       "notions": [
         "INT-C11-N03",
         "INT-C11-N04",
@@ -42,7 +42,7 @@
     },
     {
       "titre": "3. Composante 1 : l'activation anormale du réseau auditif",
-      "texte": "#### L'idée\n\nD'après les études de **neuroimagerie**, l'activation cérébrale pendant une hallucination **égale** l'activation observée quand la personne **entend réellement une voix**.\n\nLes systèmes neuronaux impliqués dans les hallucinations sont donc **les mêmes que ceux de la perception normale**.\n\nPour les hallucinations auditives, ces soubassements cérébraux sont :\n\n- les aires auditives primaires et secondaires ;\n- d'autres régions cérébrales.\n\n#### Lennox et al. (2000)\n\n**Méthode** : quatre patients avec hallucinations auditives, en IRM fonctionnelle.\n\n**Régions activées**, de la plus forte à la plus faible :\n\n1. gyrus temporal supérieur gauche ;\n2. gyrus temporal supérieur droit ;\n3. gyrus frontal moyen gauche ;\n4. région pariétale inférieure gauche.\n\n#### Kompus et al. (2011)\n\nC'est une méta-analyse de deux groupes d'études :\n\n- **traitement endogène** (12 études) : des personnes ont des hallucinations, sans son extérieur ;\n- **traitement exogène** (11 études) : des patients avec schizophrénie et des personnes contrôles écoutent de vrais sons (mots, phrases, syllabes, tonalités…).\n\n**Résultat** : une région est commune aux deux analyses, dans le **gyrus temporal supérieur gauche**. Elle correspond au **cortex auditif primaire**.\n\n**Ce qu'il faut en retenir** : le cerveau traite la voix hallucinée dans la région qui traite les vraies voix. Cela aide à comprendre pourquoi elle paraît réelle (lien ajouté).\n\n> **Complément (Kompus et al., 2011)** : le titre parle d'un engagement « paradoxal ». Chez les patients, cette région s'active pendant les hallucinations, mais elle répond **moins** que chez les personnes contrôles quand un vrai son est présenté.",
+      "texte": "![Où se trouve la composante 1 dans le modèle de Waters et al. (2012). Texte des cases raccourci, complet en section 2.](images/INT-C11-F07.svg)\n\n#### L'idée\n\nD'après les études de **neuroimagerie**, l'activation cérébrale pendant une hallucination égale l'activation observée quand la personne **entend réellement une voix**.\n\nLes systèmes neuronaux impliqués dans les hallucinations sont donc **les mêmes que ceux de la perception normale**.\n\nPour les hallucinations auditives, ces soubassements cérébraux sont :\n\n- les aires auditives primaires et secondaires ;\n- d'autres régions cérébrales.\n\n#### Lennox et al. (2000)\n\n**Méthode** : quatre patients avec hallucinations auditives, en IRM fonctionnelle.\n\n**Régions activées**, de la plus forte à la plus faible :\n\n1. gyrus temporal supérieur gauche ;\n2. gyrus temporal supérieur droit ;\n3. gyrus frontal moyen gauche ;\n4. région pariétale inférieure gauche.\n\n#### Kompus et al. (2011)\n\nC'est une méta-analyse de deux groupes d'études :\n\n- **traitement endogène** (12 études) : des personnes ont des hallucinations, sans son extérieur ;\n- **traitement exogène** (11 études) : des patients avec schizophrénie et des personnes contrôles écoutent de vrais sons (mots, phrases, syllabes, tonalités…).\n\n**Résultat** : une région est commune aux deux analyses, dans le **gyrus temporal supérieur gauche**. Elle correspond au **cortex auditif primaire**.\n\n**Ce qu'il faut en retenir** : le cerveau traite la voix hallucinée dans la région qui traite les vraies voix. Cela aide à comprendre pourquoi elle paraît réelle (lien ajouté).\n\n#### Faut-il retenir les régions ?\n\nConseil, non donné par le cours : retiens l'idée (**mêmes aires que pour une vraie voix**) et une région, le **gyrus temporal supérieur gauche**. La liste de Lennox et al. (2000) sert d'illustration.\n\n> **Complément (Kompus et al., 2011)** : le titre parle d'un engagement « paradoxal ». Chez les patients, cette région s'active pendant les hallucinations, mais elle répond **moins** que chez les personnes contrôles quand un vrai son est présenté.",
       "notions": [
         "INT-C11-N07"
       ],
@@ -57,7 +57,7 @@
     },
     {
       "titre": "4. Les autres régions : Jardri et al. (2011)",
-      "texte": "**Question** : quelles régions cérébrales sont impliquées pendant des hallucinations auditives ?\n\n**Méthode** : méta-analyse de 10 études (1990-2009), en TEP et en IRM fonctionnelle, avec 68 patients.\n\n**Résultat** : un **réseau étendu, en cinq groupes de régions** (*clusters*).\n\n| Groupe | Régions |\n|---|---|\n| **A**, gauche | Circonvolution de Broca, insula antérieure, gyrus précentral |\n| **B**, gauche | Hippocampe / gyrus parahippocampique |\n| **C**, droite | Insula antérieure, opercule frontal |\n| **D**, gauche | Gyri temporaux supérieur et moyen |\n| **E**, gauche | Gyrus supramarginal |\n\nLe cours en retient deux ensembles :\n\n- les **réseaux langagiers** : circonvolution de Broca, gyri temporaux supérieur et moyen, gyrus supramarginal ;\n- une **région mnésique** : hippocampe / gyrus parahippocampique.\n\n**Ce qu'il faut en retenir** : une voix hallucinée ne mobilise pas seulement l'audition. Elle mobilise aussi le **langage** et la **mémoire**. Cela va avec la définition cognitive : le discours interne et les souvenirs sont des événements internes qui peuvent être attribués à une autre source (lien fait entre deux parties du cours).",
+      "texte": "**Question** : quelles régions cérébrales sont impliquées pendant des hallucinations auditives ?\n\n**Méthode** : méta-analyse de 10 études (1990-2009), en TEP et en IRM fonctionnelle, avec 68 patients.\n\n**Résultat** : un **réseau étendu, en cinq groupes de régions** (*clusters*).\n\n| Groupe | Régions |\n|---|---|\n| **A**, gauche | Circonvolution de Broca, insula antérieure, gyrus précentral |\n| **B**, gauche | Hippocampe / gyrus parahippocampique |\n| **C**, droite | Insula antérieure, opercule frontal |\n| **D**, gauche | Gyri temporaux supérieur et moyen |\n| **E**, gauche | Gyrus supramarginal |\n\nLe cours en retient deux ensembles :\n\n- les **réseaux langagiers** : circonvolution de Broca, gyri temporaux supérieur et moyen, gyrus supramarginal ;\n- une **région mnésique** : hippocampe / gyrus parahippocampique.\n\n**Ce qu'il faut en retenir** : une voix hallucinée ne mobilise pas seulement l'audition. Elle mobilise aussi le **langage** et la **mémoire**. Ces deux mots suffisent : les noms de régions servent d'illustration (conseil, non donné par le cours).\n\nCela va avec la définition cognitive : le discours interne et les souvenirs sont des événements internes qui peuvent être attribués à une autre source (lien fait entre deux parties du cours).",
       "notions": [
         "INT-C11-N08"
       ],
@@ -71,7 +71,7 @@
     },
     {
       "titre": "5. Composante 2 : les erreurs self / non-self",
-      "texte": "Le cours reprend ici la **définition cognitive**, avec un schéma de Larøi et Woodward (2007).\n\n- **Événement cognitif interne / auto-généré** : un souvenir, une pensée intrusive, un discours interne…\n- **Autre source** : externe, non-interne, non-self…\n\nL'hallucination se produit quand le premier est **attribué à** la seconde.\n\n![Un événement interne est attribué à une autre source. Redessiné d'après le cours ; titres ajoutés.](images/INT-C11-F02.svg)\n\n#### Deux temps\n\nDans les dias, le contour de l'événement interne passe d'un trait plein à un trait pointillé, puis la flèche apparaît. Le cours n'explique pas ce changement. On peut le lire ainsi (interprétation) :\n\n1. l'événement interne est **mal reconnu** comme venant de soi ;\n2. il est **attribué à une autre source**.\n\nLes deux méta-analyses de la section 8 sont placées dans cet ordre : la première porte sur la reconnaissance de soi, la seconde sur l'externalisation.",
+      "texte": "![Où se trouve la composante 2 dans le modèle de Waters et al. (2012). Texte des cases raccourci, complet en section 2.](images/INT-C11-F08.svg)\n\nOn retrouve ici la **définition cognitive** (section 1). Le schéma vient de Larøi et Woodward (2007).\n\n- **Événement cognitif interne / auto-généré** : un souvenir, une pensée intrusive, un discours interne…\n- **Autre source** : externe, non-interne, non-self…\n\nL'hallucination se produit quand le premier est **attribué à** la seconde.\n\n![Un événement interne est attribué à une autre source. Redessiné d'après le cours ; titres ajoutés. Le contour en pointillé montre que l'événement n'est plus reconnu comme venant de soi.](images/INT-C11-F02.svg)\n\n#### Deux étapes\n\n1. L'événement interne **n'est pas reconnu** comme venant de soi.\n2. Il est **attribué à une autre source**.\n\nLe cours montre ces deux étapes en images, sans les nommer. Il présente ensuite une méta-analyse pour chacune (section 8).\n\n> **Complément (Waters, Woodward et al., 2012)** : l'article distingue aussi ces deux étapes. D'abord, ne pas reconnaître ce que l'on a produit. Ensuite, l'attribuer à une source externe. La seconde pourrait découler de la première, mais en partie seulement.",
       "notions": [
         "INT-C11-N09"
       ],
@@ -80,12 +80,13 @@
         "Notes de cours, module A, p. 1"
       ],
       "refs": [
-        "INT-C11-R05"
+        "INT-C11-R05",
+        "INT-C11-R09"
       ]
     },
     {
       "titre": "6. Contrôle de la source et contrôle de la réalité",
-      "texte": "#### Le contrôle de la source (*source monitoring*)\n\n**Johnson et al. (1993)** : la source d'un souvenir est **l'ensemble des informations qui spécifient l'origine** de ce souvenir.\n\nContrôler la source, c'est distinguer :\n\n1. **Externe / externe** : est-ce que je l'ai lu dans le journal, ou est-ce que quelqu'un me l'a dit ?²\n2. **Interne / interne** : est-ce que je l'ai imaginé, ou est-ce que je l'ai rêvé ?²\n3. **Externe / interne** : c'est le **contrôle de la réalité**.\n\n#### Le contrôle de la réalité\n\nIl permet de discriminer si l'origine de l'information est **interne ou externe** : imaginé ou vu, par exemple.\n\nPrends la phrase « Notre équipe a gagné son dernier match ». Est-ce que je l'ai **imaginé** (interne) ou **perçu** (externe) ?\n\n![Contrôle de la réalité et biais d'externalisation. Redessiné d'après le cours.](images/INT-C11-F03.svg)\n\n#### Bentall (1990)\n\n- Les hallucinations **seraient** le résultat d'une **confusion** entre une source interne (imaginé) et une source externe (perçu).\n- De plus, il y a un **biais d'externalisation** : la confusion va dans un sens, de la source interne **vers** la source externe.\n\n#### Pour ne pas les confondre\n\n- **Contrôle de la source** : le terme large, avec trois distinctions.\n- **Contrôle de la réalité** : une seule d'entre elles, interne ou externe.\n- **Biais d'externalisation** : l'erreur qui va toujours dans le même sens, interne pris pour externe.",
+      "texte": "#### Le contrôle de la source (*source monitoring*)\n\n**Johnson et al. (1993)** : la source d'un souvenir est **l'ensemble des informations qui spécifient l'origine** de ce souvenir.\n\nContrôler la source, c'est distinguer :\n\n1. **Externe / externe** : est-ce que je l'ai lu dans le journal, ou est-ce que quelqu'un me l'a dit ?²\n2. **Interne / interne** : est-ce que je l'ai imaginé, ou est-ce que je l'ai rêvé ?²\n3. **Externe / interne** : c'est le **contrôle de la réalité**.\n\n#### Le contrôle de la réalité\n\nIl permet de discriminer si l'origine de l'information est **interne ou externe** : imaginé ou vu, par exemple.\n\nPrends la phrase « Notre équipe a gagné son dernier match ». Est-ce que je l'ai **imaginé** (interne) ou **perçu** (externe) ?\n\n![Contrôle de la réalité et biais d'externalisation. Redessiné d'après le cours.](images/INT-C11-F03.svg)\n\n#### Bentall (1990)\n\n- Les hallucinations **seraient** le résultat d'une **confusion** entre une source interne (imaginé) et une source externe (perçu).\n- De plus, il y a un **biais d'externalisation** : ce qui vient de l'intérieur est pris pour quelque chose qui vient de l'extérieur.\n\n#### Pour ne pas les confondre\n\n| Terme | En bref |\n|---|---|\n| **Contrôle de la source** | « D'où vient cette information ? » Toutes les sources possibles |\n| **Contrôle de la réalité** | « Imaginé ou perçu ? » Seulement interne ou externe |\n| **Biais d'externalisation** | L'erreur : imaginé, mais pris pour perçu |\n\nUn exemple (ajouté) : tu penses que l'examen est déplacé.\n\n- Tu cherches qui te l'a dit, ou si tu l'as lu : c'est le **contrôle de la source**.\n- Tu te demandes si tu l'as entendu ou seulement imaginé : c'est le **contrôle de la réalité**.\n- Tu l'as imaginé, mais tu es sûr de l'avoir entendu : c'est le **biais d'externalisation**.",
       "notions": [
         "INT-C11-N10",
         "INT-C11-N11",
@@ -103,7 +104,7 @@
     },
     {
       "titre": "7. Larøi, Van der Linden et Marczewski (2004) : une tâche de contrôle de la réalité",
-      "texte": "#### Les participants\n\nIls sont répartis selon leur score à l'**échelle de Launay-Slade** (*Launay-Slade Hallucinations Scale*) :\n\n- score **haut** : personnes **avec** propension aux hallucinations (HALL) ;\n- score **bas** : personnes **sans** propension aux hallucinations (NONHALL).\n\nLes seize items de l'échelle sont à la fin du chapitre.\n\n#### Phase d'étude\n\nL'expérimentateur dit un mot, le participant répond par un autre mot. Il y a trois sortes de mots :\n\n- **neutres** : « maison » → « table » ;\n- **positifs** : « vacances » → « soleil » ;\n- **négatifs** : « maladie » → « cancer ».\n\n#### Phase de reconnaissance\n\nL'expérimentateur présente des mots, anciens ou nouveaux.\n\n1. « Est-ce que vous avez vu ce mot auparavant ? » Pour « voiture », la réponse juste est non.\n2. Si oui : « Qui a dit le mot, moi ou vous ? » Pour « cancer », c'est le **participant** qui l'avait dit. S'il répond « vous », il attribue son propre mot à l'expérimentateur.\n\n#### Résultats\n\nLes personnes avec propension aux hallucinations ont **plus tendance à attribuer à l'expérimentateur, à tort, les mots qu'elles ont elles-mêmes générés**, en particulier les mots **émotionnels**.\n\n| Mots | Erreurs, avec / sans propension |\n|---|---|\n| Positifs | 2,9 / 1,4 |\n| Neutres | 2,3 / 1,7 |\n| Négatifs | 4,4 / 2,5 |\n\nCes nombres sont lus sur le graphique, donc approximatifs. Le cours encadre les mots positifs et négatifs.\n\n**Ce qu'il faut en retenir** : c'est une erreur interne → externe, donc un **biais d'externalisation**, chez des personnes sans trouble. L'émotion l'augmente.\n\n> **Complément (Larøi et al., 2004)** : l'étude porte sur 100 personnes non cliniques ; les groupes comparés sont les 25 scores les plus hauts et les 25 plus bas. L'erreur augmente aussi quand trouver le mot demande plus d'effort cognitif, et elle va avec les croyances métacognitives (section 15).",
+      "texte": "#### Les participants\n\nIls sont répartis selon leur score à l'**échelle de Launay-Slade** (*Launay-Slade Hallucinations Scale*) :\n\n- score **haut** : personnes **avec** propension aux hallucinations (HALL) ;\n- score **bas** : personnes **sans** propension aux hallucinations (NONHALL).\n\nLes seize items de l'échelle sont à la fin du chapitre.\n\n#### Phase d'étude\n\nL'expérimentateur dit un mot, le participant répond par un autre mot. Il y a trois sortes de mots :\n\n- **neutres** : « maison » → « table » ;\n- **positifs** : « vacances » → « soleil » ;\n- **négatifs** : « maladie » → « cancer ».\n\n#### Phase de reconnaissance\n\nL'expérimentateur présente des mots, anciens ou nouveaux.\n\n1. « Est-ce que vous avez vu ce mot auparavant ? » Pour « voiture », la réponse juste est non.\n2. Si oui : « Qui a dit le mot, moi ou vous ? » Pour « cancer », c'est le **participant** qui l'avait dit. S'il répond « vous », il attribue son propre mot à l'expérimentateur.\n\n#### Résultats\n\nLes personnes avec propension aux hallucinations attribuent plus souvent à l'expérimentateur, à tort, **les mots qu'elles ont elles-mêmes générés**. C'est vrai en particulier pour les mots **émotionnels**, positifs ou négatifs.\n\n**Ce qu'il faut en retenir** : c'est un **biais d'externalisation** (section 6), chez des personnes sans trouble. L'émotion l'augmente.\n\n> **Complément (Larøi et al., 2004)** : l'étude porte sur 100 personnes non cliniques ; les groupes comparés sont les 25 scores les plus hauts et les 25 plus bas. L'erreur augmente aussi quand trouver le mot demande plus d'effort cognitif, et elle va avec les croyances métacognitives (section 15).",
       "notions": [
         "INT-C11-N13",
         "INT-C11-N29"
@@ -118,7 +119,7 @@
     },
     {
       "titre": "8. Deux méta-analyses de 2012",
-      "texte": "#### Waters, Woodward, Allen, Aleman et Sommer (2012) : reconnaître ce qui vient de soi\n\n- 23 études, avec au moins une condition d'**auto-génération** : le participant produit lui-même une partie du matériel.\n- Différences significatives entre :\n\n1. les patients avec schizophrénie **et** les personnes contrôles ;\n2. les patients avec schizophrénie **avec** hallucinations **et** ceux **sans** hallucinations.\n\nLa seconde différence compte le plus : le déficit va avec les hallucinations, pas seulement avec la schizophrénie (explication ajoutée).\n\n#### Brookwell, Bentall et Varese (2012) : attribuer à l'extérieur\n\n- 15 études cliniques et 9 études non cliniques.\n- Taille d'effet **modérée à large** (0,59 et 0,80).\n- Association significative entre les hallucinations et la **tendance à mal attribuer des événements générés en interne**.\n\n**Ce qu'il faut en retenir** : le lien entre hallucinations et erreurs de source se retrouve chez des patients **et** chez des personnes non cliniques.\n\n#### Attention aux deux « Waters et al. (2012) »\n\n- Le **modèle intégré** (section 2).\n- La **méta-analyse** sur la reconnaissance de soi (ici).\n\n> **Complément (Waters, Woodward et al., 2012)** : sur les 23 études, qui comparent patients et personnes contrôles, 9 comparent aussi des patients avec et sans hallucinations. Le déficit est propre au matériel produit par soi-même : les patients avec hallucinations ne reconnaissent pas moins bien l'information externe nouvelle.\n\n> **Complément (Brookwell et al., publié en 2013)** : dans cette méta-analyse, l'effet est de taille semblable pour le matériel émotionnel et pour le matériel neutre. C'est une nuance au résultat de Larøi et al. (2004).",
+      "texte": "Chaque méta-analyse teste une des deux étapes de l'erreur self / non-self (section 5).\n\n#### Étape 1, reconnaître ce qui vient de soi : Waters, Woodward, Allen, Aleman et Sommer (2012)\n\n**La question** : les personnes qui hallucinent reconnaissent-elles moins bien ce qu'elles ont produit elles-mêmes ?\n\n**La méthode** : 23 études, avec au moins une condition d'**auto-génération**. Le participant produit donc lui-même une partie du matériel, un mot par exemple.\n\n**Les résultats** : il y a des différences significatives entre deux paires de groupes.\n\n1. Patients avec schizophrénie et personnes contrôles.\n2. Patients avec schizophrénie **avec** hallucinations et patients **sans** hallucinations.\n\n**Son intérêt** : la seconde comparaison. Les deux groupes ont une schizophrénie, seule l'hallucination change. La difficulté va donc avec les **hallucinations**, et pas seulement avec la schizophrénie (explication ajoutée).\n\n#### Étape 2, attribuer à l'extérieur : Brookwell, Bentall et Varese (2012)\n\n**La méthode** : 15 études cliniques et 9 études non cliniques.\n\n**Le résultat** : une association significative entre les hallucinations et la **tendance à mal attribuer des événements générés en interne**. La taille d'effet est **modérée à large** (0,59 et 0,80).\n\n**Ce qu'il faut en retenir** : les deux étapes sont liées aux hallucinations. Le lien se retrouve chez des patients et chez des personnes non cliniques.\n\n#### Attention aux deux « Waters et al. (2012) »\n\n- Le **modèle intégré** (section 2).\n- La **méta-analyse** sur la reconnaissance de soi (ici).\n\n> **Complément (Waters, Woodward et al., 2012)** : sur les 23 études, qui comparent patients et personnes contrôles, 9 comparent aussi des patients avec et sans hallucinations. Le problème porte sur le matériel produit par soi-même : les patients avec hallucinations ne reconnaissent pas moins bien l'information externe nouvelle.\n\n> **Complément (Brookwell et al., publié en 2013)** : dans cette méta-analyse, l'effet est de taille semblable pour le matériel émotionnel et pour le matériel neutre. C'est une nuance au résultat de Larøi et al. (2004).",
       "notions": [
         "INT-C11-N14"
       ],
@@ -133,7 +134,7 @@
     },
     {
       "titre": "9. Composante 3 : la modulation émotionnelle",
-      "texte": "L'émotion joue **trois rôles** dans les hallucinations auditives :\n\n1. **Déclencheur** : le stress.\n2. **Réaction** aux hallucinations : détresse, anxiété, dépression, confiance en soi basse.\n3. **Contenu négatif** : des voix qui critiquent la personne, etc.\n\nLes deux derniers rôles sont détaillés dans les sections 10 et 11.\n\n#### Rôle 1 : l'émotion comme déclencheur\n\n**Stress → déclenche → hallucinations auditives verbales.**\n\n#### Trauma et psychose : Varese et al. (2012)\n\n- Méta-analyse de 36 études.\n- Association significative entre **psychose** et **événements négatifs dans l'enfance**.\n- Une personne exposée a **2,8 fois** plus de chances de développer une psychose.\n- « 33 % moins de patients », écrit le cours : si l'on supprimait ces événements, il y aurait un tiers de patients en moins (formulation expliquée d'après l'article).\n\n| Événement dans l'enfance | Rapport de cotes |\n|---|---|\n| Abus émotionnel | 3,40 |\n| Abus physique | 2,95 |\n| Négligence | 2,90 |\n| Harcèlement | 2,39 |\n| Abus sexuel | 2,38 |\n| Décès d'un parent | 1,70, non significatif |\n\n**Ce qu'il faut en retenir** : tous les types de maltraitance étudiés vont avec un risque plus élevé de psychose. Pour le décès d'un parent, le lien n'est pas significatif.\n\n#### Plus spécifiquement : trauma et voix\n\nUne relation existe aussi entre **trauma** et **hallucinations auditivo-verbales** chez des patients avec psychoses (Read et al., 2005 ; Longden et al., 2012 ; Sheffield et al., 2013 ; Bentall et al., 2012).\n\n> **Complément (Varese et al., 2012)** : les 33 % sont un « risque attribuable dans la population ». Ce calcul suppose que le lien est causal et que les autres facteurs de risque ne changent pas. Deux synthèses écrivent « 33 % de patients en plus » : c'est une erreur de lecture.",
+      "texte": "![Où se trouve la composante 3 dans le modèle de Waters et al. (2012). Texte des cases raccourci, complet en section 2.](images/INT-C11-F09.svg)\n\nL'émotion joue **trois rôles** dans les hallucinations auditives :\n\n1. **Déclencheur** : le stress.\n2. **Réaction** aux hallucinations : détresse, anxiété, dépression, confiance en soi basse.\n3. **Contenu négatif** : des voix qui critiquent la personne, etc.\n\nLes deux derniers rôles sont détaillés dans les sections 10 et 11.\n\n#### Rôle 1 : l'émotion comme déclencheur\n\nLe **stress** déclenche des hallucinations auditives verbales (HAV). L'émotion est donc ici le stress, présent avant la voix.\n\n#### Trauma et psychose : Varese et al. (2012)\n\n- Méta-analyse de 36 études.\n- Association significative entre **psychose** et **événements négatifs dans l'enfance**.\n- Une personne exposée a **2,8 fois** plus de chances de développer une psychose.\n- Si l'on supprimait ces événements, il y aurait 33 % de patients en moins (formulation du cours, expliquée d'après l'article).\n\n| Événement dans l'enfance | Rapport de cotes |\n|---|---|\n| Abus émotionnel | 3,40 |\n| Abus physique | 2,95 |\n| Négligence | 2,90 |\n| Harcèlement | 2,39 |\n| Abus sexuel | 2,38 |\n| Décès d'un parent | 1,70, non significatif |\n\n**Ce qu'il faut en retenir** : tous les types de maltraitance étudiés vont avec un risque plus élevé de psychose. C'est une **association** : on peut avoir une psychose sans trauma, et un trauma sans psychose. Pour le décès d'un parent, le lien n'est pas significatif.\n\n#### Plus spécifiquement : trauma et voix\n\nUne relation existe aussi entre **trauma** et **hallucinations auditivo-verbales** chez des patients avec psychoses (Read et al., 2005 ; Longden et al., 2012 ; Sheffield et al., 2013 ; Bentall et al., 2012).\n\n> **Complément (Varese et al., 2012)** : les 33 % sont un « risque attribuable dans la population ». Ce calcul suppose que le lien est causal et que les autres facteurs de risque ne changent pas. Deux synthèses écrivent « 33 % de patients en plus » : c'est une erreur de lecture.",
       "notions": [
         "INT-C11-N15",
         "INT-C11-N16"
@@ -148,7 +149,7 @@
     },
     {
       "titre": "10. Rôle 2 : l'émotion comme réaction, et le modèle ABC",
-      "texte": "**Hallucinations auditives verbales → provoquent → émotions négatives.**\n\nLe cours construit le modèle en trois étapes.\n\n#### Étape 1 : une version simple\n\nL'expérience → réactions émotionnelles → réactions comportementales.\n\nDans cette version, la voix provoque directement l'émotion.\n\n#### Étape 2 : l'évaluation s'ajoute\n\nL'expérience → **évaluation / explication** → réactions émotionnelles → réactions comportementales.\n\nC'est le **modèle ABC** :\n\n- **A**, événement activateur : l'expérience.\n- **B**, croyances et évaluations : l'évaluation / explication.\n- **C**, conséquences : les réactions émotionnelles, puis comportementales.\n\n#### Étape 3 : l'émotion agit en retour\n\n![Modèle ABC et boucles de rétroaction. Redessiné d'après le cours, qui montre le modèle ABC et les boucles sur deux dias.](images/INT-C11-F04.svg)\n\nLes **réactions émotionnelles** agissent en retour sur :\n\n- **l'expérience** elle-même ;\n- **l'évaluation / explication**.\n\nL'émotion vécue change donc la façon de vivre l'expérience et de l'évaluer.¹ Un cercle vicieux peut s'installer (explication ajoutée).\n\n**Ce qu'il faut en retenir** : ce n'est pas seulement la voix qui provoque l'émotion, c'est la façon dont la personne l'évalue.",
+      "texte": "Les hallucinations auditives verbales provoquent des **émotions négatives**. L'émotion vient ici après la voix.\n\nLe modèle se construit en trois étapes.\n\n#### Étape 1 : une version simple\n\nL'expérience → réactions émotionnelles → réactions comportementales.\n\nDans cette version, la voix provoque directement l'émotion.\n\n#### Étape 2 : l'évaluation s'ajoute\n\nL'expérience → **évaluation / explication** → réactions émotionnelles → réactions comportementales.\n\nC'est le **modèle ABC** :\n\n- **A**, événement activateur : l'expérience.\n- **B**, croyances et évaluations : l'évaluation / explication. Les croyances concernant la voix sont détaillées en section 14.\n- **C**, conséquences : les réactions émotionnelles, puis comportementales.\n\n#### Étape 3 : l'émotion agit en retour\n\n![Modèle ABC et boucles de rétroaction. Redessiné d'après le cours, qui montre le modèle ABC et les boucles sur deux dias.](images/INT-C11-F04.svg)\n\nLes **réactions émotionnelles** agissent en retour sur :\n\n- **l'expérience** elle-même ;\n- **l'évaluation / explication**.\n\nL'émotion vécue change donc la façon de vivre l'expérience et de l'évaluer.¹ Un cercle vicieux peut s'installer (explication ajoutée).\n\n**Ce qu'il faut en retenir** : ce n'est pas seulement la voix qui provoque l'émotion, c'est la façon dont la personne l'évalue.",
       "notions": [
         "INT-C11-N17"
       ],
@@ -159,7 +160,7 @@
     },
     {
       "titre": "11. Rôle 3 : le contenu négatif des voix",
-      "texte": "Le contenu négatif est une **caractéristique importante** des hallucinations auditives verbales chez les patients atteints de schizophrénie. La personne entend des voix qui **menacent, effraient, critiquent ou insultent**.\n\n#### Nayani et David (1996)\n\n- 77 % des participants rapportent un contenu **critique** : « Tu n'arrives jamais à rien faire correctement ».\n- 70 %, un contenu **injurieux** : « Sale pute ».\n- 66 %, un contenu **effrayant** : « Nous allons te tuer ».\n\n**Ce qu'il faut en retenir** : ces trois contenus sont rapportés par une majorité de participants.\n\n#### Implications cliniques\n\nIl y en a plusieurs. Le contenu négatif **pourrait** notamment expliquer l'association entre les hallucinations auditives verbales et un **risque accru de suicide** chez les personnes diagnostiquées avec une schizophrénie (Kjelby et al., 2015).\n\n#### Pas seulement dans la schizophrénie\n\nDes voix à contenu négatif sont également observées dans :\n\n- les troubles liés à l'usage de substances ;\n- le trouble de la personnalité borderline ;\n- le trouble bipolaire ;\n- le trouble de stress post-traumatique ;\n- les troubles dissociatifs.\n\nC'est un argument pour l'approche **transdiagnostique** (lien fait entre deux parties du cours).\n\n> **Complément (Kjelby et al., 2015)** : chez 124 patients admis avec une psychose, les hallucinations allaient avec les idées suicidaires. Le résumé ne parle pas du contenu des voix : le lien avec le contenu négatif est une hypothèse.",
+      "texte": "Le contenu négatif est une **caractéristique importante** des hallucinations auditives verbales chez les patients atteints de schizophrénie. La personne entend des voix qui **menacent, effraient, critiquent ou insultent**.\n\n#### Nayani et David (1996)\n\n- 77 % des participants rapportent un contenu **critique** : « Tu n'arrives jamais à rien faire correctement ».\n- 70 %, un contenu **injurieux** : « Sale pute ».\n- 66 %, un contenu **effrayant** : « Nous allons te tuer ».\n\n**Ce qu'il faut en retenir** : ces trois contenus sont rapportés par une majorité de participants.\n\n#### Pourquoi un contenu négatif ?\n\nDans cette partie, le cours le constate, sans l'expliquer. Le modèle de Waters et al. (2012) donne une piste (section 2) : l'**émotion** y agit « surtout pour l'information négative », et les **souvenirs négatifs** peuvent donner leur contenu aux voix (lien fait entre deux parties du cours).\n\n> **Complément (Waters et al., 2012)** : les personnes seraient trop attentives aux signaux émotionnels qui les concernent. Ces signaux ressembleraient alors à des remarques critiques.\n\n#### Implications cliniques\n\nIl y en a plusieurs. Le contenu négatif **pourrait** notamment expliquer l'association entre les hallucinations auditives verbales et un **risque accru de suicide** chez les personnes diagnostiquées avec une schizophrénie (Kjelby et al., 2015).\n\n#### Pas seulement dans la schizophrénie\n\nDes voix à contenu négatif sont également observées dans :\n\n- les troubles liés à l'usage de substances ;\n- le trouble de la personnalité borderline ;\n- le trouble bipolaire ;\n- le trouble de stress post-traumatique ;\n- les troubles dissociatifs.\n\nC'est un argument pour l'approche **transdiagnostique** (lien fait entre deux parties du cours).\n\n> **Complément (Kjelby et al., 2015)** : chez 124 patients admis avec une psychose, les hallucinations allaient avec les idées suicidaires. Le résumé ne parle pas du contenu des voix : le lien avec le contenu négatif est une hypothèse.",
       "notions": [
         "INT-C11-N18"
       ],
@@ -169,12 +170,13 @@
       ],
       "refs": [
         "INT-C11-R12",
-        "INT-C11-R13"
+        "INT-C11-R13",
+        "INT-C11-R01"
       ]
     },
     {
       "titre": "12. Entendre des voix avec ou sans besoin de soins : Johns et al. (2014)",
-      "texte": "On peut entendre des voix **sans avoir besoin de soins**. Johns et al. (2014) comparent les deux situations.\n\n#### Ce qui diffère\n\n| Sans besoin de soins | Avec besoin de soins |\n|---|---|\n| Contenu neutre ou plaisant | Contenu négatif ou déplaisant |\n| Contrôle élevé sur les voix | Contrôle faible |\n| Peu de détresse | Détresse élevée |\n| Fréquence en général basse | Fréquence en général élevée |\n| Fonctionnement non affecté | Fonctionnement affecté |\n| Durée en général courte | Durée en général longue |\n| Voix peu puissantes | Voix très puissantes |\n| Lien fort avec les circonstances, comme un deuil | Lien faible avec les circonstances |\n| Début précoce, vers 12 ans | Début tardif, vers 21 ans |\n| Pas de lien avec des anomalies durables du sens de soi et de l'identité | Lien avec ces anomalies |\n\n#### Ce qui se ressemble\n\n1. L'intensité sonore.\n2. La localisation.\n3. Le nombre de voix.\n4. La personnification : la voix est celle de quelqu'un.\n5. Le genre.\n6. L'identité.\n7. L'activité cérébrale sous-jacente.\n\n**Ce qu'il faut en retenir** : la voix elle-même se ressemble. Ce qui change surtout, c'est le **contenu**, le **contrôle**, la **détresse** et l'effet sur la vie quotidienne.\n\nCela va avec l'approche **dimensionnelle** : les mêmes expériences existent avec et sans besoin de soins (lien fait entre deux parties du cours).",
+      "texte": "On peut entendre des voix **sans avoir besoin de soins**. Johns et al. (2014) comparent les deux situations.\n\n#### Ce qui diffère\n\n| Sans besoin de soins | Avec besoin de soins |\n|---|---|\n| **Contenu** neutre ou plaisant | Contenu négatif ou déplaisant |\n| Voix peu **puissantes** | Voix très puissantes |\n| **Fréquence** en général basse | Fréquence en général élevée |\n| **Durée** en général courte | Durée en général longue |\n| **Contrôle** élevé sur les voix | Contrôle faible |\n| Peu de **détresse** | Détresse élevée |\n| **Fonctionnement** non affecté | Fonctionnement affecté |\n| Lien fort avec les **circonstances**, comme un deuil | Lien faible avec les circonstances |\n| **Début** précoce, vers 12 ans | Début tardif, vers 21 ans |\n| Pas de lien avec des anomalies durables du **sens de soi** et de l'identité | Lien avec ces anomalies |\n\nRepère, en trois groupes (classement ajouté) :\n\n1. **La voix** : contenu, puissance, fréquence, durée.\n2. **L'effet sur la personne** : contrôle, détresse, fonctionnement.\n3. **L'histoire de la personne** : circonstances, âge de début, sens de soi.\n\n#### Ce qui se ressemble\n\n1. L'intensité sonore.\n2. La localisation.\n3. Le nombre de voix.\n4. La personnification : la voix est celle de quelqu'un.\n5. Le genre.\n6. L'identité.\n7. L'activité cérébrale sous-jacente.\n\n**Ce qu'il faut en retenir** : la voix elle-même se ressemble. Ce qui change surtout, c'est le **contenu**, le **contrôle**, la **détresse** et l'effet sur la vie quotidienne.\n\nCela va avec l'approche **dimensionnelle** : les mêmes expériences existent avec et sans besoin de soins (lien fait entre deux parties du cours).",
       "notions": [
         "INT-C11-N19"
       ],
@@ -187,7 +189,7 @@
     },
     {
       "titre": "13. Composante 4 : inhibition et mémoire du contexte, Waters et al. (2006)",
-      "texte": "#### L'idée : des déficits multiples\n\nLes hallucinations sont dues à **deux déficits ensemble** :\n\n1. un déficit d'inhibition ;\n2. un déficit de mémoire du contexte.\n\nDes patients **sans** hallucinations peuvent avoir **un** des deux déficits. D'après le cours, seuls les patients avec hallucinations auditives ont **les deux**.\n\n#### Des intrusions décontextualisées\n\nLes hallucinations sont comme des **intrusions décontextualisées** :\n\n- **activation non intentionnelle** de souvenirs ;\n- **incapacité d'inhiber** ces souvenirs.\n\n#### Ce que chaque déficit explique\n\n- **Inhibition** : les hallucinations sont souvent **intrusives**. Ce sont des événements privés, autogénérés, sur lesquels la personne a peu de contrôle.\n- **Mémoire du contexte** : la personne est dans la **confusion sur l'origine** d'un événement. C'est le lien avec le contrôle de la réalité.\n\n#### Mesurer l'inhibition : la tâche de Hayling\n\n*Hayling Sentence Completion Task* : compléter une phrase par un mot.\n\n- **Partie A, contrôle** : « Il a posté sa lettre en oubliant de mettre un … ». On donne le mot attendu, « timbre » (réponse ajoutée).\n- **Partie B, inhibition** : « Le taux de criminalité a augmenté cette … ». Les mots attendus (année, après-midi, heure) sont **barrés** : il faut les inhiber et en donner un autre.\n\n#### Mesurer la mémoire du contexte\n\nDes paires d'objets sont assemblées pendant deux sessions.\n\n- **Mémoire de source** : qui a assemblé la paire ? Le sujet lui-même, ou l'expérimentateur qu'il regardait ?\n- **Mémoire temporelle** : à quelle session, la 1 ou la 2 ?\n\nPhase de reconnaissance : « Déjà vu la paire auparavant ? » Si oui, « Qui ? » et « Quelle session ? »\n\n#### Résultats\n\nPourcentage de patients en déficit, avec hallucinations actuelles (19) et sans (24).\n\n| Seuil : 1 écart type | Avec / sans HA |\n|---|---|\n| Inhibition | 100 % / 45,8 % |\n| Mémoire du contexte | 89,5 % / 62,5 % |\n| **Les deux** | **89,5 % / 33,3 %** |\n\n| Seuil : 2 écarts types | Avec / sans HA |\n|---|---|\n| Inhibition | 84,2 % / 37,5 % |\n| Mémoire du contexte | 63,2 % / 41,7 %, non significatif |\n| **Les deux** | **52,6 % / 16,7 %** |\n\nLes patients avec les **deux déficits** ont **6,12 fois** plus de chances d'avoir des hallucinations auditives.\n\nLes deux groupes se ressemblent pour l'âge, la scolarité, la durée de la maladie, la dépression ou les symptômes négatifs. Ceux qui hallucinent ont seulement plus de symptômes positifs.\n\n**Ce qu'il faut en retenir** : c'est la **combinaison** des deux déficits qui augmente fortement le risque.\n\n> **Écart dans le cours** : le cours réserve d'abord les deux déficits aux patients avec hallucinations. Son tableau montre pourtant que 33,3 % des patients sans hallucinations actuelles les ont aussi (16,7 % au seuil strict), et le résumé de l'article le dit. À retenir : les deux ensemble sont **beaucoup plus fréquents** avec des hallucinations.",
+      "texte": "![Où se trouve la composante 4 dans le modèle de Waters et al. (2012). Texte des cases raccourci, complet en section 2.](images/INT-C11-F10.svg)\n\n#### L'idée : des déficits multiples\n\nLes hallucinations sont dues à **deux déficits ensemble** :\n\n1. un **déficit d'inhibition** ;\n2. un **déficit de mémoire du contexte**.\n\nDes patients **sans** hallucinations peuvent avoir **un** des deux déficits. D'après le cours, seuls les patients avec hallucinations auditives ont **les deux**.\n\n#### Des intrusions décontextualisées\n\nLes hallucinations sont comme des **intrusions décontextualisées** : des souvenirs qui s'imposent, séparés de leur origine.\n\n- Activation **non intentionnelle** de souvenirs.\n- **Incapacité d'inhiber** ces souvenirs.\n\n#### Ce que chaque déficit explique\n\n- **Inhibition** : les hallucinations sont souvent **intrusives**. Ce sont des événements privés, autogénérés, sur lesquels la personne a peu de contrôle.\n- **Mémoire du contexte** : la personne est dans la **confusion sur l'origine** d'un événement. C'est le lien avec le contrôle de la réalité.\n\n#### Mesurer l'inhibition : la tâche de Hayling\n\n*Hayling Sentence Completion Task* : compléter une phrase par un mot.\n\n- **Partie A, contrôle** : « Il a posté sa lettre en oubliant de mettre un … ». On donne le mot attendu, « timbre » (réponse ajoutée).\n- **Partie B, inhibition** : « Le taux de criminalité a augmenté cette … ». Les mots attendus (année, après-midi, heure) sont barrés : il faut les inhiber et en donner un autre.\n\n#### Mesurer la mémoire du contexte\n\nLe contexte d'un souvenir, c'est **qui** et **quand**. Il a donc deux mesures.\n\nDes paires d'objets sont assemblées pendant deux sessions.\n\n- **Mémoire de source** : qui a assemblé la paire ? Le sujet lui-même, ou l'expérimentateur qu'il regardait ?\n- **Mémoire temporelle** : à quelle session, la 1 ou la 2 ?\n\nPhase de reconnaissance : « Déjà vu la paire auparavant ? » Si oui, « Qui ? » et « Quelle session ? »\n\n#### Résultats\n\nPourcentage de patients en déficit, avec hallucinations actuelles (19) et sans (24).\n\n| Seuil : 1 écart type | Avec / sans HA |\n|---|---|\n| Inhibition | 100 % / 45,8 % |\n| Mémoire du contexte | 89,5 % / 62,5 % |\n| **Les deux** | **89,5 % / 33,3 %** |\n\n| Seuil : 2 écarts types | Avec / sans HA |\n|---|---|\n| Inhibition | 84,2 % / 37,5 % |\n| Mémoire du contexte | 63,2 % / 41,7 %, non significatif |\n| **Les deux** | **52,6 % / 16,7 %** |\n\nLes patients avec les **deux déficits** ont **6,12 fois** plus de chances d'avoir des hallucinations auditives.\n\nLes deux groupes se ressemblent pour l'âge, la scolarité, la durée de la maladie, la dépression ou les symptômes négatifs. Ceux qui hallucinent ont seulement plus de symptômes positifs.\n\n**Ce qu'il faut en retenir** : c'est la **combinaison** des deux déficits qui augmente fortement le risque.\n\n> **Écart dans le cours** : le cours réserve d'abord les deux déficits aux patients avec hallucinations. Son tableau montre pourtant que 33,3 % des patients sans hallucinations actuelles les ont aussi (16,7 % au seuil strict), et le résumé de l'article le dit. À retenir : les deux ensemble sont **beaucoup plus fréquents** avec des hallucinations.",
       "notions": [
         "INT-C11-N20",
         "INT-C11-N21",
@@ -202,7 +204,7 @@
     },
     {
       "titre": "14. Composante 5 : les croyances concernant les voix",
-      "texte": "Le cours distingue deux sortes de **croyances** :\n\n1. les croyances **concernant les voix** (ici) ;\n2. les croyances **métacognitives** (sections 15 et 16).\n\n#### Leur place dans le modèle ABC\n\n![Les croyances concernant les voix, entre l'évaluation et l'émotion. Redessiné d'après le cours.](images/INT-C11-F05.svg)\n\nL'évaluation / explication produit des **croyances concernant ses voix**. Ce sont elles qui mènent aux réactions émotionnelles, puis comportementales.\n\nSur le schéma du cours, la flèche directe entre l'évaluation et l'émotion porte un éclat rouge. On peut le lire ainsi : l'émotion passe **par les croyances** (interprétation, non expliquée dans le cours).\n\n#### Le modèle cognitif des voix pénibles\n\n- **A**, événement activateur : l'**activité des voix**.\n- **B**, croyances sur les voix : leur **pouvoir**, leur **identité**, leur **intention**.\n- **C**, conséquences : conséquences **émotionnelles**, réponses **comportementales**.\n\n#### Les mesurer : le BAVQ-R\n\n*Beliefs About Voices Questionnaire*, version révisée (Chadwick et al., 2000 ; traduction de Favrod, 2004). Il donne cinq scores :\n\n1. pouvoir ;\n2. malveillance ;\n3. bienveillance ;\n4. résistance ;\n5. engagement.\n\nLes trois premiers sont des croyances, les deux derniers des réponses à la voix (regroupement ajouté).\n\n#### Peters et al. (2012)\n\n**Titre** : « Ce n'est pas ce que tu entends, c'est la façon dont tu y penses » (traduction).\n\n**Méthode** : 46 patients avec hallucinations. On utilise le BAVQ-R et des mesures de détresse, de dépression, d'anxiété, d'estime de soi et d'idées suicidaires.\n\n**Résultats** : les voix jugées **omnipotentes** (toutes-puissantes) et **malveillantes** vont avec :\n\n- plus de détresse ;\n- plus de dépression ;\n- plus d'anxiété ;\n- une estime de soi basse ;\n- la présence d'idées suicidaires.\n\nMais ces croyances ne sont **pas** associées de façon significative à la sévérité, à la fréquence ni à l'intensité des voix.\n\n**Ce qu'il faut en retenir** : la façon d'interpréter la voix compte plus, pour l'état émotionnel, que ses caractéristiques.²\n\n> **Écart avec la source (Peters et al., 2012)** : le cours met l'omnipotence et la malveillance au même niveau. D'après le résumé, c'est l'**omnipotence** qui va le plus avec toutes les mesures de détresse ; la malveillance va surtout avec la résistance. Autre précision : la sévérité, la fréquence et l'intensité ne sont plus liées à la détresse **une fois les croyances prises en compte**. À l'examen, garder la version du cours.",
+      "texte": "![Où se trouve la composante 5 dans le modèle de Waters et al. (2012). Texte des cases raccourci, complet en section 2.](images/INT-C11-F11.svg)\n\nLe cours distingue deux sortes de **croyances** :\n\n1. les croyances **concernant les voix** (ici) ;\n2. les croyances **métacognitives** (sections 15 et 16).\n\n#### Leur place dans le modèle ABC\n\nLe « B » du modèle ABC réunit croyances et évaluations (section 10). Cette section précise les croyances.\n\n![Les croyances concernant les voix, entre l'évaluation et l'émotion. Redessiné d'après le cours.](images/INT-C11-F05.svg)\n\nL'évaluation / explication produit des **croyances concernant ses voix**. Ce sont elles qui mènent aux réactions émotionnelles, puis comportementales.\n\nL'évaluation ne mène donc pas directement à l'émotion : elle passe **par les croyances** (lecture du schéma, non expliquée dans le cours).\n\n#### Le modèle cognitif des voix pénibles\n\n- **A**, événement activateur : l'**activité des voix**.\n- **B**, croyances sur les voix : leur **pouvoir**, leur **identité**, leur **intention**.\n- **C**, conséquences : conséquences **émotionnelles**, réponses **comportementales**.\n\n#### Les mesurer : le BAVQ-R\n\n*Beliefs About Voices Questionnaire*, version révisée (Chadwick et al., 2000 ; traduction de Favrod, 2004). Il donne cinq scores :\n\n1. pouvoir ;\n2. malveillance ;\n3. bienveillance ;\n4. résistance ;\n5. engagement.\n\nLes trois premiers sont des croyances, les deux derniers des réponses à la voix (regroupement ajouté).\n\n#### Peters et al. (2012)\n\n**Titre** : « Ce n'est pas ce que tu entends, c'est la façon dont tu y penses » (traduction).\n\n**Méthode** : 46 patients avec hallucinations. On utilise le BAVQ-R et des mesures de détresse, de dépression, d'anxiété, d'estime de soi et d'idées suicidaires.\n\n**Résultats** : les voix jugées **omnipotentes** (toutes-puissantes) et **malveillantes** (qui veulent du mal) vont avec :\n\n- plus de détresse ;\n- plus de dépression ;\n- plus d'anxiété ;\n- une estime de soi basse ;\n- la présence d'idées suicidaires.\n\nMais ces croyances ne sont **pas** associées de façon significative à la sévérité, à la fréquence ni à l'intensité des voix.\n\n**Ce qu'il faut en retenir** : la façon d'interpréter la voix compte plus, pour l'état émotionnel, que ses caractéristiques.²\n\n> **Écart avec la source (Peters et al., 2012)** : le cours met l'omnipotence et la malveillance au même niveau. D'après le résumé, c'est l'**omnipotence** qui va le plus avec toutes les mesures de détresse ; la malveillance va surtout avec la résistance. Autre précision : la sévérité, la fréquence et l'intensité ne sont plus liées à la détresse **une fois les croyances prises en compte**. À l'examen, garder la version du cours.",
       "notions": [
         "INT-C11-N23",
         "INT-C11-N24"
@@ -218,7 +220,7 @@
     },
     {
       "titre": "15. Les croyances métacognitives",
-      "texte": "#### Définition\n\nCe sont « des croyances concernant ses propres processus ou contenus mentaux ».\n\nElles portent donc sur la **pensée** elle-même, et non sur la voix.\n\n#### Les évaluer : le MCQ\n\nLe **questionnaire de croyances métacognitives** (MCQ) a cinq dimensions :\n\n1. **Croyances positives** : « Si je ne me tracassais pas, je ferais plus d'erreurs ».\n2. **Croyances négatives** (contrôle et dangers correspondants) : « Le fait de m'inquiéter pourrait me rendre malade ».\n3. **Confiance cognitive** : « J'ai une mauvaise mémoire ».\n4. **Croyances négatives** (superstition, punition, responsabilité) : « Si je ne parvenais pas à contrôler mes pensées, je deviendrais fou ».\n5. **Conscience métacognitive** : « Je réfléchis beaucoup sur mes pensées ».\n\n#### Pour ne pas les confondre\n\n- Croyance **concernant la voix** : « Cette voix est toute-puissante ».\n- Croyance **métacognitive** : « Je dois contrôler mes pensées, sinon je deviendrai fou ».",
+      "texte": "#### Définition\n\nCe sont « des croyances concernant ses propres processus ou contenus mentaux ».\n\nElles portent donc sur la **pensée** elle-même, et non sur la voix.\n\n#### Les évaluer : le MCQ\n\nLe **questionnaire de croyances métacognitives** (MCQ) a cinq dimensions :\n\n1. **Croyances positives** : « Si je ne me tracassais pas, je ferais plus d'erreurs ».\n2. **Croyances négatives** (contrôle et dangers correspondants) : « Le fait de m'inquiéter pourrait me rendre malade ».\n3. **Confiance cognitive** : « J'ai une mauvaise mémoire ».\n4. **Croyances négatives** (superstition, punition, responsabilité) : « Si je ne parvenais pas à contrôler mes pensées, je deviendrais fou ».\n5. **Conscience métacognitive** : « Je réfléchis beaucoup sur mes pensées ».\n\nLe cours a bien deux dimensions négatives. Repère, d'après ses exemples : la 2 dit « m'inquiéter est dangereux », la 4 dit « ne pas contrôler mes pensées aurait de graves conséquences ».\n\n**Ce qu'il faut en retenir** : la définition et un exemple. La croyance 4 sert dans la section suivante.\n\n#### Pour ne pas les confondre\n\n- Croyance **concernant la voix** : « Cette voix est toute-puissante ».\n- Croyance **métacognitive** : « Je dois contrôler mes pensées, sinon je deviendrai fou ».",
       "notions": [
         "INT-C11-N25",
         "INT-C11-N26"
@@ -229,7 +231,7 @@
     },
     {
       "titre": "16. Morrison et al. (1995) : comment une pensée devient une voix",
-      "texte": "#### L'idée\n\nMorrison et al. (1995) proposent une conceptualisation du rôle des croyances métacognitives. Elles interviennent dans le **développement** et le **maintien** des hallucinations.\n\n![De la dissonance à l'externalisation. Dessiné d'après les dias, qui montrent les étapes l'une après l'autre ; la dernière case vient de la définition cognitive.](images/INT-C11-F06.svg)\n\n#### Les étapes\n\n1. La personne a une **croyance métacognitive** : « Si je ne parvenais pas à contrôler mes pensées, je deviendrais fou ».\n2. Une **pensée involontaire** arrive.\n3. Les deux se contredisent : c'est une **dissonance**.\n4. Pour la réduire, la personne avec propension aux hallucinations peut :\n\n- soit **modifier la croyance** métacognitive ;\n- soit **externaliser la pensée intrusive**.\n\nLe cours souligne la seconde solution. La pensée est attribuée à une autre source : c'est la définition cognitive de l'hallucination (lien fait entre deux parties du cours).\n\n**Pourquoi cela maintient les hallucinations** : externaliser réduit la dissonance, donc la personne n'a plus de raison de changer sa croyance (explication ajoutée, dans le sens du résumé de l'article).\n\n#### Que dit la recherche ? Varese et Bentall (2011)\n\n- Méta-analyse de 25 études, chez des patients et des personnes non cliniques.\n- Association significative entre croyances métacognitives et hallucinations.\n- Mais **beaucoup de variation** entre les études.\n- Et une **influence importante d'autres symptômes comorbides** : anxiété, idées délirantes, dépression, TOC.\n\n> **Écart avec la source (Varese et Bentall, 2011)** : les auteurs concluent plus sévèrement que le cours. Quand ils tiennent compte des symptômes comorbides, l'association devient **faible**. Ils trouvent donc peu d'appui pour un lien **spécifique** entre hallucinations et croyances métacognitives. À l'examen : citer l'association, puis ses deux limites.",
+      "texte": "#### L'idée\n\nMorrison et al. (1995) proposent une conceptualisation du rôle des croyances métacognitives. Elles interviennent dans le **développement** et le **maintien** des hallucinations.\n\n![De la dissonance à l'externalisation. Dessiné d'après les dias, qui montrent les étapes l'une après l'autre ; la dernière case vient de la définition cognitive.](images/INT-C11-F06.svg)\n\n#### Les étapes\n\n1. La personne a une **croyance métacognitive** : « Si je ne parvenais pas à contrôler mes pensées, je deviendrais fou ».\n2. Une **pensée involontaire** arrive.\n3. Les deux se contredisent : c'est une **dissonance**.\n4. Pour la réduire, la personne avec propension aux hallucinations peut :\n\n- soit **modifier la croyance** métacognitive ;\n- soit **externaliser la pensée intrusive**.\n\nC'est la **seconde solution** qui mène à l'hallucination. La pensée est attribuée à une autre source : c'est la définition cognitive de l'hallucination (lien fait entre deux parties du cours).\n\n**Pourquoi cela maintient les hallucinations** : externaliser réduit la dissonance, donc la personne n'a plus de raison de changer sa croyance (explication ajoutée, dans le sens du résumé de l'article).\n\n#### Que dit la recherche ? Varese et Bentall (2011)\n\n- Méta-analyse de 25 études, chez des patients et des personnes non cliniques.\n- Association significative entre croyances métacognitives et hallucinations.\n- Mais **beaucoup de variation** entre les études.\n- Et une **influence importante d'autres symptômes comorbides** : anxiété, idées délirantes, dépression, trouble obsessionnel compulsif.\n\n> **Écart avec la source (Varese et Bentall, 2011)** : les auteurs concluent plus sévèrement que le cours. Quand ils tiennent compte des symptômes comorbides, l'association devient **faible**. Ils trouvent donc peu d'appui pour un lien **spécifique** entre hallucinations et croyances métacognitives. À l'examen : citer l'association, puis ses deux limites.",
       "notions": [
         "INT-C11-N27",
         "INT-C11-N28"
@@ -244,7 +246,7 @@
     },
     {
       "titre": "17. Vue d'ensemble : les composantes et leurs études",
-      "texte": "Ce tableau regroupe les sections précédentes.\n\n| Composante | Études et idée |\n|---|---|\n| **1. Activation anormale du réseau auditif** | Lennox et al. (2000), Kompus et al. (2011) : mêmes aires que pour une vraie voix. Jardri et al. (2011) : langage et mémoire |\n| **2. Erreurs self / non-self** | Johnson et al. (1993), Bentall (1990) : contrôle de la réalité, biais d'externalisation. Larøi et al. (2004), Waters, Woodward et al. (2012), Brookwell et al. (2012) : preuves |\n| **3. Modulation émotionnelle** | Déclencheur : Varese et al. (2012). Réaction : modèle ABC. Contenu négatif : Nayani et David (1996) |\n| **4. Inhibition, histoire et souvenirs** | Waters et al. (2006) : deux déficits, intrusions décontextualisées |\n| **5. Croyances** | Sur les voix : Peters et al. (2012). Métacognitives : Morrison et al. (1995), Varese et Bentall (2011) |\n\n#### Ce que les hallucinations illustrent dans le cours\n\n- **Modèles théoriques** : Waters et al. (2012) réunit des facteurs cérébraux, cognitifs et émotionnels.\n- **Symptôme unique** : on compare des patients avec schizophrénie, avec et sans hallucinations.\n- **Transdiagnostique / processuelle** : les voix négatives existent dans plusieurs troubles, et les mêmes processus se retrouvent chez des personnes non cliniques.\n\nCes rapprochements sont des liens faits entre plusieurs parties du cours.",
+      "texte": "Ce tableau regroupe les sections précédentes.\n\n| Composante | Idées à retenir |\n|---|---|\n| **1. Activation anormale** (sections 3-4) | **Mêmes aires que pour une vraie voix** (Lennox et al., 2000 ; Kompus et al., 2011) |\n| | **Langage et mémoire** (Jardri et al., 2011) |\n| **2. Erreurs self / non-self** (5-8) | **Contrôle de la source et de la réalité** (Johnson et al., 1993) |\n| | **Biais d'externalisation** (Bentall, 1990 ; Larøi et al., 2004) |\n| | **Étape 1, non-reconnaissance de soi** (Waters, Woodward et al., 2012) |\n| | **Étape 2, mauvaise attribution** (Brookwell et al., 2012) |\n| **3. Modulation émotionnelle** (9-12) | **Déclencheur** (Varese et al., 2012) |\n| | **Réaction** : modèle ABC |\n| | **Contenu négatif** (Nayani et David, 1996) |\n| | **Avec ou sans besoin de soins** (Johns et al., 2014) |\n| **4. Inhibition, histoire et souvenirs** (13) | **Deux déficits ensemble** (Waters et al., 2006) |\n| **5. Croyances** (14-16) | **Sur les voix** (Peters et al., 2012) |\n| | **Métacognitives** (Morrison et al., 1995 ; Varese et Bentall, 2011) |\n\n#### Ce que les hallucinations illustrent dans le cours\n\n- **Approche par modèles théoriques** : Waters et al. (2012) proposent un modèle intégré des mécanismes cognitifs. Il tient aussi compte de l'activation du réseau auditif et de l'émotion.\n- **Approche symptôme unique** : on compare des patients avec schizophrénie, avec et sans hallucinations.\n- **Approche transdiagnostique / processuelle** : les voix négatives existent dans plusieurs troubles, et des personnes non cliniques font les mêmes erreurs de source.\n\nCes rapprochements sont des liens faits entre plusieurs parties du cours.",
       "notions": [
         "INT-C11-N03",
         "INT-C11-N04"
@@ -400,7 +402,7 @@
         "INT-C11-N09",
         "INT-C11-N12"
       ],
-      "pieges": "La définition générale parle de perception ; la définition cognitive parle d'attribution."
+      "pieges": "Le cours donne deux définitions. La générale parle de perception ; la cognitive parle d'attribution."
     },
     {
       "id": "INT-C11-N03",
@@ -426,8 +428,8 @@
     {
       "id": "INT-C11-N04",
       "titre": "Cinq composantes du modèle de Waters et al. (2012)",
-      "definition": "Les cinq endroits du schéma que le cours encadre et explique :\n① Activation anormale du réseau auditif\n② Erreurs dans le traitement des informations self et non-self\n③ Modulation émotionnelle\n④ Déficits d'inhibition, avec l'histoire personnelle et les souvenirs\n⑤ Croyances au sujet des hallucinations\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Signal, self, émotion, inhibition et souvenirs, croyances.",
+      "definition": "① Activation anormale du réseau auditif\n② Erreurs dans le traitement des informations self et non-self\n③ Modulation émotionnelle\n④ Déficits d'inhibition, avec l'histoire personnelle et les souvenirs\n⑤ Croyances au sujet des hallucinations\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un signal apparaît (1), il n'est pas reconnu comme venant de soi (2), l'émotion agit partout (3), le signal n'est pas inhibé (4), la personne y croit (5).",
       "auteurs": [
         "Waters et al. (2012)"
       ],
@@ -449,8 +451,8 @@
     {
       "id": "INT-C11-N05",
       "titre": "Mécanismes descendants (top-down)",
-      "definition": "Quatre mécanismes qui agissent sur le signal auditif :\n① Déficits de détection du signal : le signal est accepté comme réel\n② Déficits d'inhibition intentionnelle\n③ Histoire personnelle, imagerie mentale, imagination, souvenirs\n④ Insight et croyances délirantes : attentes, hypervigilance\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Accepter, ne pas inhiber, donner un contenu, interpréter.",
+      "definition": "Quatre mécanismes qui agissent sur le signal auditif :\n① Déficits de détection du signal\n② Déficits d'inhibition intentionnelle\n③ Histoire personnelle, imagerie, souvenirs\n④ Insight et croyances délirantes\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Le signal est accepté (1), il n'est pas arrêté (2), il reçoit un contenu (3), puis un sens (4).",
       "auteurs": [
         "Waters et al. (2012)"
       ],
@@ -461,6 +463,7 @@
         "INT-C11-N03",
         "INT-C11-N06"
       ],
+      "pieges": "L'émotion n'est pas dans cette liste : elle agit sur les quatre.",
       "refs": [
         "INT-C11-R01"
       ]
@@ -468,7 +471,7 @@
     {
       "id": "INT-C11-N06",
       "titre": "Caractéristiques phénoménologiques des hallucinations",
-      "definition": "Ce que chaque étape du modèle donne à l'expérience :\n① Activation anormale : verbal ou non verbal, intérieur ou extérieur\n② Détection du signal : erreurs self / non-self\n③ Inhibition : moins de contrôle sur la survenue et la fréquence\n④ Histoire et souvenirs : expérience très personnalisée, perçue comme réelle\n⑤ Insight et croyances : croyances au sujet des hallucinations\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "La façon dont l'hallucination est vécue :\n① Activation anormale → verbal ou non, intérieur ou extérieur\n② Détection du signal → erreurs self / non-self\n③ Inhibition → moins de contrôle\n④ Histoire, souvenirs → expérience très personnalisée\n⑤ Insight, croyances → croyances au sujet des hallucinations\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "À chaque mécanisme correspond une façon de vivre la voix.",
       "auteurs": [
         "Waters et al. (2012)"
@@ -487,7 +490,7 @@
     {
       "id": "INT-C11-N07",
       "titre": "Activation anormale du réseau auditif",
-      "definition": "L'activation cérébrale pendant une hallucination égale celle d'une personne qui entend réellement une voix.\nSont impliquées les aires auditives primaires et secondaires, plus d'autres régions.\nKompus et al. (2011) : région commune dans le gyrus temporal supérieur gauche (cortex auditif primaire).",
+      "definition": "L'activation cérébrale pendant une hallucination égale celle d'une personne qui entend réellement une voix.\nSont impliquées les aires auditives primaires et secondaires, plus d'autres régions.\nRégion à retenir : le gyrus temporal supérieur gauche (Kompus et al., 2011).\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Les mêmes systèmes neuronaux que pour la perception normale.",
       "auteurs": [
         "Lennox et al. (2000)",
@@ -508,7 +511,7 @@
     {
       "id": "INT-C11-N08",
       "titre": "Réseau étendu selon Jardri et al. (2011)",
-      "definition": "Méta-analyse de 10 études, 68 patients : cinq groupes de régions actives pendant des hallucinations auditives. Le cours en retient :\n① Des réseaux langagiers : Broca, gyri temporaux supérieur et moyen, gyrus supramarginal\n② Une région mnésique : hippocampe / gyrus parahippocampique",
+      "definition": "En plus des aires auditives :\n① des réseaux langagiers\n② une région mnésique (hippocampe / gyrus parahippocampique)",
       "idee_cle": "Pas seulement l'audition : aussi le langage et la mémoire.",
       "auteurs": [
         "Jardri et al. (2011)"
@@ -526,10 +529,11 @@
     {
       "id": "INT-C11-N09",
       "titre": "Erreurs self / non-self",
-      "definition": "Un événement interne (souvenir, pensée intrusive, discours interne) est mal reconnu, puis attribué à une autre source : externe, non-interne, non-self.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Un événement interne (souvenir, pensée intrusive, discours interne) :\n① n'est pas reconnu comme venant de soi ;\n② est attribué à une autre source (externe, non-interne, non-self).\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Ce qui vient de soi est pris pour non-self.",
       "auteurs": [
-        "Larøi et Woodward (2007)"
+        "Larøi et Woodward (2007)",
+        "Waters, Woodward et al. (2012)"
       ],
       "sources": [
         "INT, Hallucinations, dias 22-27, 57-58"
@@ -541,7 +545,8 @@
         "INT-C11-N14"
       ],
       "refs": [
-        "INT-C11-R05"
+        "INT-C11-R05",
+        "INT-C11-R09"
       ]
     },
     {
@@ -610,7 +615,7 @@
     {
       "id": "INT-C11-N13",
       "titre": "Étude de Larøi et al. (2004)",
-      "definition": "Tâche de contrôle de la réalité : le participant dit un mot en réponse à celui de l'expérimentateur, puis doit dire qui l'avait dit.\nLes personnes avec propension aux hallucinations attribuent plus souvent, à tort, leurs propres mots à l'expérimentateur, en particulier les mots émotionnels.",
+      "definition": "Les personnes avec propension aux hallucinations attribuent plus souvent, à tort, leurs propres mots à l'expérimentateur, en particulier les mots émotionnels.",
       "idee_cle": "Mes mots deviennent les tiens, surtout s'ils sont émotionnels.",
       "auteurs": [
         "Larøi, Van der Linden et Marczewski (2004)"
@@ -630,8 +635,8 @@
     {
       "id": "INT-C11-N14",
       "titre": "Deux méta-analyses sur les erreurs de source",
-      "definition": "① Waters, Woodward et al. (2012), 23 études : la reconnaissance de soi diffère entre patients avec schizophrénie et personnes contrôles, et entre patients avec et sans hallucinations.\n② Brookwell et al. (2012), 15 études cliniques et 9 non cliniques : les hallucinations vont avec la tendance à mal attribuer des événements générés en interne (effet modéré à large).",
-      "idee_cle": "Le lien vaut chez les patients et chez les personnes non cliniques.",
+      "definition": "① Waters, Woodward et al. (2012) : les patients qui hallucinent reconnaissent moins bien ce qui vient d'eux que les patients sans hallucinations.\n② Brookwell et al. (2012) : les hallucinations vont avec la tendance à mal attribuer des événements générés en interne.",
+      "idee_cle": "Une méta-analyse par étape : ne pas se reconnaître, puis attribuer ailleurs.",
       "auteurs": [
         "Waters, Woodward, Allen, Aleman et Sommer (2012)",
         "Brookwell, Bentall et Varese (2012)"
@@ -643,6 +648,7 @@
         "INT-C11-N09",
         "INT-C11-N13"
       ],
+      "pieges": "Waters, Woodward et al. (2012) n'est pas l'article du modèle à cinq composantes, publié la même année.",
       "refs": [
         "INT-C11-R09",
         "INT-C11-R10"
@@ -651,8 +657,8 @@
     {
       "id": "INT-C11-N15",
       "titre": "Trois rôles de l'émotion dans les hallucinations",
-      "definition": "① Déclencheur : le stress\n② Réaction aux hallucinations : détresse, anxiété, dépression, confiance en soi basse\n③ Contenu négatif : des voix qui critiquent la personne",
-      "idee_cle": "Avant, après et dans la voix.",
+      "definition": "① Déclencheur : le stress\n② Réaction : détresse, anxiété, dépression, confiance en soi basse\n③ Contenu négatif : des voix qui critiquent\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Avant la voix, après la voix, dans la voix.",
       "sources": [
         "INT, Hallucinations, dias 60-62, 67, 73"
       ],
@@ -666,7 +672,7 @@
     {
       "id": "INT-C11-N16",
       "titre": "Trauma et psychose",
-      "definition": "Varese et al. (2012), méta-analyse de 36 études : la psychose est associée aux événements négatifs dans l'enfance (2,8 fois plus de chances de développer une psychose).\nPlus spécifiquement, le trauma est aussi lié aux hallucinations auditivo-verbales chez des patients avec psychoses.",
+      "definition": "La psychose est associée aux événements négatifs dans l'enfance : environ 2,8 fois plus de chances.\nLe trauma est aussi lié aux hallucinations auditivo-verbales chez des patients avec psychoses.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'émotion comme déclencheur : l'adversité dans l'enfance augmente le risque.",
       "auteurs": [
         "Varese et al. (2012)"
@@ -677,6 +683,7 @@
       "liens": [
         "INT-C11-N15"
       ],
+      "pieges": "C'est une association : le trauma n'est ni nécessaire ni suffisant.",
       "refs": [
         "INT-C11-R11"
       ]
@@ -684,7 +691,7 @@
     {
       "id": "INT-C11-N17",
       "titre": "Modèle ABC appliqué aux voix",
-      "definition": "A, événement activateur : l'expérience (la voix)\nB, croyances et évaluations : l'évaluation / explication\nC, conséquences : réactions émotionnelles, puis comportementales\nLes réactions émotionnelles agissent en retour sur l'expérience et sur l'évaluation.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "A, événement activateur : la voix\nB, croyances et évaluations : l'évaluation / explication de la voix\nC, conséquences : réactions émotionnelles, puis comportementales\nLes réactions émotionnelles agissent en retour sur l'expérience et sur l'évaluation.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Entre la voix et l'émotion, il y a l'évaluation.",
       "sources": [
         "INT, Hallucinations, dias 67-72, 92"
@@ -697,7 +704,7 @@
     {
       "id": "INT-C11-N18",
       "titre": "Contenu négatif des voix",
-      "definition": "Voix qui menacent, effraient, critiquent ou insultent.\nNayani et David (1996) : contenu critique (77 %), injurieux (70 %), effrayant (66 %).\nIl pourrait expliquer le lien entre voix et risque accru de suicide dans la schizophrénie (Kjelby et al., 2015).\nOn l'observe aussi dans d'autres troubles : usage de substances, borderline, bipolaire, stress post-traumatique, troubles dissociatifs.",
+      "definition": "Voix qui menacent, effraient, critiquent ou insultent.\nIl pourrait expliquer le lien entre voix et risque accru de suicide dans la schizophrénie.\nOn l'observe aussi dans d'autres troubles, comme le trouble bipolaire.",
       "idee_cle": "Fréquent dans la schizophrénie, mais pas propre à elle.",
       "auteurs": [
         "Nayani et David (1996)",
@@ -718,7 +725,7 @@
     {
       "id": "INT-C11-N19",
       "titre": "Voix avec ou sans besoin de soins",
-      "definition": "Avec besoin de soins : contenu négatif, contrôle faible, détresse élevée, fréquence et durée plus grandes, voix puissantes, fonctionnement affecté, début plus tardif (vers 21 ans).\nSans besoin de soins : l'inverse, avec un lien plus fort avec les circonstances (un deuil, par exemple).\nSe ressemblent : intensité sonore, localisation, nombre de voix, personnification, genre, identité, activité cérébrale.",
+      "definition": "Ce qui change, avec besoin de soins :\n① la voix : plus négative, plus puissante, plus fréquente, plus longue\n② l'effet : peu de contrôle, détresse, fonctionnement affecté\n③ l'histoire : début plus tardif, moins de lien avec les circonstances, sens de soi touché\nCe qui se ressemble : intensité, localisation, nombre de voix, activité cérébrale…",
       "idee_cle": "La voix se ressemble ; le contenu, le contrôle et la détresse changent.",
       "auteurs": [
         "Johns et al. (2014)"
@@ -729,6 +736,7 @@
       "liens": [
         "INT-C11-N18"
       ],
+      "pieges": "Les trois groupes sont un classement ajouté pour retenir les dix différences du cours.",
       "refs": [
         "INT-C11-R14"
       ]
@@ -736,7 +744,7 @@
     {
       "id": "INT-C11-N20",
       "titre": "Déficits multiples selon Waters et al. (2006)",
-      "definition": "Les hallucinations auditives sont dues à deux déficits ensemble :\n① un déficit d'inhibition\n② un déficit de mémoire du contexte\nElles sont comme des intrusions décontextualisées : des souvenirs activés sans intention, que la personne n'arrive pas à inhiber.\nAvec les deux déficits, il y a 6,12 fois plus de chances d'avoir des hallucinations.",
+      "definition": "Les hallucinations auditives sont dues à deux déficits ensemble :\n① un déficit d'inhibition\n② un déficit de mémoire du contexte\nElles sont comme des intrusions décontextualisées : des souvenirs activés sans intention, que la personne n'arrive pas à inhiber.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "C'est la combinaison des deux qui compte.",
       "auteurs": [
         "Waters et al. (2006)"
@@ -757,7 +765,7 @@
     {
       "id": "INT-C11-N21",
       "titre": "Déficit d'inhibition",
-      "definition": "Il explique le caractère intrusif des hallucinations : des événements privés, autogénérés, sur lesquels la personne a peu de contrôle.\nMesure : tâche de Hayling. Partie A, compléter la phrase par le mot attendu ; partie B, inhiber le mot attendu.",
+      "definition": "Il explique le caractère intrusif des hallucinations : des événements privés, autogénérés, sur lesquels la personne a peu de contrôle.\nMesure : la tâche de Hayling.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Pourquoi la voix s'impose.",
       "auteurs": [
         "Waters et al. (2006)"
@@ -776,7 +784,7 @@
     {
       "id": "INT-C11-N22",
       "titre": "Déficit de mémoire du contexte",
-      "definition": "Il explique la confusion sur l'origine d'un événement, en lien avec le contrôle de la réalité.\nMesure :\n① mémoire de source : qui a assemblé la paire d'objets ?\n② mémoire temporelle : pendant quelle session ?",
+      "definition": "Il explique la confusion sur l'origine d'un événement, en lien avec le contrôle de la réalité.\nLe contexte d'un souvenir :\n① la source : qui ?\n② le temps : quand ?\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Pourquoi la voix ne semble pas venir de soi.",
       "auteurs": [
         "Waters et al. (2006)"
@@ -796,7 +804,7 @@
     {
       "id": "INT-C11-N23",
       "titre": "Croyances concernant les voix",
-      "definition": "Dans le modèle cognitif des voix pénibles (ABC), les croyances (B) portent sur :\n① le pouvoir de la voix\n② son identité\n③ son intention\nElles se placent entre l'évaluation de l'expérience et les réactions émotionnelles.\nMesure : BAVQ-R (pouvoir, malveillance, bienveillance, résistance, engagement).\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Elles portent sur :\n① le pouvoir de la voix\n② son identité\n③ son intention\nCe sont elles qui mènent aux réactions émotionnelles.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Que peut la voix, qui est-elle, que veut-elle ?",
       "auteurs": [
         "Chadwick et al. (2000)"
@@ -817,8 +825,8 @@
     {
       "id": "INT-C11-N24",
       "titre": "Étude de Peters et al. (2012)",
-      "definition": "46 patients avec hallucinations.\nLes voix jugées omnipotentes et malveillantes vont avec plus de détresse, de dépression et d'anxiété, une estime de soi basse et des idées suicidaires.\nElles ne sont pas associées à la sévérité, à la fréquence ni à l'intensité des voix.\nSchéma : bouton « Voir dans le cours ».",
-      "idee_cle": "Ce n'est pas ce qu'on entend, c'est ce qu'on en pense.",
+      "definition": "Les voix jugées omnipotentes et malveillantes vont avec plus de détresse, de dépression et d'anxiété, une estime de soi basse et des idées suicidaires.\nElles ne sont pas associées à la sévérité, à la fréquence ni à l'intensité des voix.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La détresse va avec la croyance, pas avec la fréquence.",
       "auteurs": [
         "Peters et al. (2012)"
       ],
@@ -859,7 +867,7 @@
       "liens": [
         "INT-C11-N25"
       ],
-      "pieges": "« Confiance cognitive » : l'exemple du cours est un manque de confiance, « J'ai une mauvaise mémoire »."
+      "pieges": "Liste secondaire : retiens surtout la définition et un exemple. « Confiance cognitive » : l'exemple du cours est un manque de confiance, « J'ai une mauvaise mémoire »."
     },
     {
       "id": "INT-C11-N27",
@@ -884,7 +892,7 @@
     {
       "id": "INT-C11-N28",
       "titre": "Méta-analyse de Varese et Bentall (2011)",
-      "definition": "25 études, patients et personnes non cliniques : association significative entre croyances métacognitives et hallucinations.\nDeux limites :\n① beaucoup de variation entre les études\n② influence importante d'autres symptômes comorbides (anxiété, idées délirantes, dépression, TOC)\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "25 études, patients et personnes non cliniques : association significative entre croyances métacognitives et hallucinations.\nDeux limites :\n① beaucoup de variation entre les études\n② influence importante d'autres symptômes comorbides (anxiété, idées délirantes, dépression, trouble obsessionnel compulsif)\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Une association, mais à prendre avec prudence.",
       "auteurs": [
         "Varese et Bentall (2011)"
@@ -947,7 +955,7 @@
         }
       ],
       "longueur": "15 à 20 lignes",
-      "explication": "Pour « Connu » : le signal anormal, les mécanismes descendants, l'émotion, et au moins trois exemples de ce que le modèle explique.\nLes études ne sont pas demandées, mais une ou deux renforcent la réponse.",
+      "explication": "Pour « Connu » : le signal anormal, les mécanismes descendants, l'émotion, et au moins trois des cinq composantes.\nLe schéma est en section 2, le résumé en section 17.\nLes études ne sont pas demandées, mais une ou deux renforcent la réponse.",
       "difficulte": 3,
       "source": "Examen janvier 2024, question 4 ; BDQ intégrative (« et ses cinq composantes ») ; INT, Hallucinations, dias 4-9, 106",
       "origine": "examen",
@@ -959,9 +967,9 @@
       "id": "INT-C11-Q002",
       "notion": "INT-C11-N04",
       "type": "flash",
-      "enonce": "Quelles sont les cinq composantes du modèle de Waters et al. (2012) expliquées par le cours ?",
+      "enonce": "Quelles sont les cinq composantes du modèle de Waters et al. (2012) ?",
       "reponse": "① Activation anormale du réseau auditif\n② Erreurs self / non-self\n③ Modulation émotionnelle\n④ Déficits d'inhibition, histoire et souvenirs\n⑤ Croyances au sujet des hallucinations",
-      "explication": "Ce sont les cinq endroits encadrés sur le schéma du cours.\nLe schéma complet compte aussi la détection du signal et le « premier choc » traumatique.",
+      "explication": "Repère : un signal apparaît (1), il n'est pas reconnu comme venant de soi (2), l'émotion agit partout (3), le signal n'est pas inhibé (4), la personne y croit (5).\nVue d'ensemble : section 2.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 9, 22, 60, 77, 87, 106 ; BDQ intégrative",
       "origine": "examen",
@@ -973,15 +981,15 @@
       "id": "INT-C11-Q003",
       "notion": "INT-C11-N03",
       "type": "qcm",
-      "enonce": "Dans le modèle de Waters et al. (2012), comment naît une hallucination auditive ?",
+      "enonce": "Dans le modèle de Waters et al. (2012), d'où vient une hallucination auditive ?",
       "choix": [
-        "Un traumatisme crée directement une voix",
-        "Des croyances délirantes créent le signal auditif",
-        "Un signal auditif anormal est transformé par des mécanismes descendants",
-        "Un bruit extérieur réel est mal interprété"
+        "D'un traumatisme, qui suffit à créer la voix",
+        "De croyances délirantes, qui créent le signal auditif",
+        "D'un signal auditif anormal, transformé par des mécanismes descendants",
+        "D'un bruit extérieur réel, que la personne interprète mal"
       ],
       "bonne": 2,
-      "explication": "Le modèle réunit un signal (activation anormale du réseau auditif) et des mécanismes descendants, comme le déficit d'inhibition.\nUn traumatisme peut y mener (« premier choc »), mais il ne suffit pas à lui seul. Les croyances interviennent sur l'interprétation, elles ne créent pas le signal.",
+      "explication": "Le modèle réunit un signal auditif anormal et des mécanismes descendants, comme le déficit d'inhibition (section 2).\nUn traumatisme peut mener au signal (« premier choc »), mais le modèle demande aussi les mécanismes descendants. Les croyances donnent un sens à la voix, elles ne créent pas le signal. Et il n'y a pas de bruit extérieur : c'est la définition de l'hallucination (section 1).\nMécanisme descendant : attentes, souvenirs ou contrôle qui agissent sur ce que l'on perçoit.",
       "difficulte": 1,
       "source": "INT, Hallucinations, dias 5-9",
       "origine": "generee",
@@ -993,9 +1001,9 @@
       "id": "INT-C11-Q004",
       "notion": "INT-C11-N01",
       "type": "flash",
-      "enonce": "Quelle est la définition générale d'une hallucination ?",
+      "enonce": "Le cours donne deux définitions de l'hallucination. Quelle est la définition générale, celle qui décrit la perception ?",
       "reponse": "Une perception sensorielle revêtant tous les attributs de la réalité, sans stimulation objective de l'organe correspondant.",
-      "explication": "« Tous les attributs de la réalité » : la personne la perçoit comme réelle.\n« Sans stimulation objective » : rien, à l'extérieur, ne stimule l'oreille ou l'œil.",
+      "explication": "L'autre est la définition cognitive : elle explique d'où vient l'erreur (section 1).\n« Tous les attributs de la réalité » : la personne la perçoit comme réelle.\n« Sans stimulation objective » : rien, à l'extérieur, ne stimule l'oreille ou l'œil.",
       "difficulte": 1,
       "source": "INT, Hallucinations, dia 2",
       "origine": "generee"
@@ -1006,7 +1014,7 @@
       "type": "flash",
       "enonce": "Selon la définition cognitive, quand une hallucination apparaît-elle ?",
       "reponse": "Lorsqu'un événement cognitif interne / auto-généré est faussement attribué à une autre source (externe, non-interne, non-self).",
-      "explication": "Exemples d'événements internes : un souvenir, une pensée intrusive, le discours interne.\nLa personne a des difficultés à reconnaître ses propres pensées.",
+      "explication": "Exemples d'événements internes : un souvenir, une pensée intrusive, le discours interne.\nLa personne a des difficultés à reconnaître ses propres pensées (sections 1 et 5).",
       "difficulte": 1,
       "source": "INT, Hallucinations, dias 3, 23-24",
       "origine": "generee"
@@ -1016,8 +1024,8 @@
       "notion": "INT-C11-N15",
       "type": "flash",
       "enonce": "Quels sont les trois rôles de l'émotion dans les hallucinations auditives ?",
-      "reponse": "① Déclencheur : le stress\n② Réaction aux hallucinations : détresse, anxiété, dépression, confiance en soi basse\n③ Contenu négatif : des voix qui critiquent la personne",
-      "explication": "Repère : l'émotion est avant la voix (déclencheur), après elle (réaction) ou en elle (contenu).",
+      "reponse": "① Déclencheur\n② Réaction\n③ Contenu négatif",
+      "explication": "Repère : avant la voix (déclencheur), après elle (réaction), en elle (contenu).\n① Le stress. ② Détresse, anxiété, dépression, confiance en soi basse. ③ Des voix qui critiquent la personne.\nDétails : sections 9, 10 et 11.",
       "difficulte": 1,
       "source": "INT, Hallucinations, dias 61-62, 67, 73",
       "origine": "generee"
@@ -1055,7 +1063,7 @@
         }
       ],
       "longueur": "15 lignes",
-      "explication": "Pour « Connu » : les trois rôles bien distingués, avec un résultat ou un modèle pour au moins deux d'entre eux. Les pourcentages exacts ne sont pas indispensables.",
+      "explication": "Pour « Connu » : les trois rôles bien distingués, avec un résultat ou un modèle pour au moins deux d'entre eux. Les pourcentages exacts ne sont pas indispensables.\nTout se trouve dans les sections 9 à 11.",
       "difficulte": 3,
       "source": "INT, Hallucinations, dias 60-74",
       "origine": "generee",
@@ -1094,7 +1102,7 @@
         }
       ],
       "longueur": "15 lignes",
-      "explication": "Les deux sortes de croyances n'agissent pas au même moment : les croyances métacognitives aident à comprendre l'apparition de la voix, les croyances concernant les voix aident à comprendre la détresse.\nCette opposition est un résumé fait à partir de deux parties du cours ; Morrison et al. (1995) parlent aussi du maintien.",
+      "explication": "Les deux sortes de croyances n'agissent pas au même moment : les croyances métacognitives aident à comprendre l'apparition de la voix, les croyances concernant les voix aident à comprendre la détresse.\nCe lien réunit les sections 14 et 16 ; Morrison et al. (1995) parlent aussi du maintien.",
       "difficulte": 3,
       "source": "INT, Hallucinations, dias 87-105",
       "origine": "generee",
@@ -1109,8 +1117,8 @@
       "notion": "INT-C11-N20",
       "type": "flash",
       "enonce": "Selon Waters et al. (2006), quels sont les deux déficits à l'origine des hallucinations auditives, et qu'explique chacun ?",
-      "reponse": "① Déficit d'inhibition : le caractère intrusif, le peu de contrôle\n② Déficit de mémoire du contexte : la confusion sur l'origine de l'événement",
-      "explication": "C'est la combinaison des deux qui augmente fortement le risque (6,12 fois).\nUn patient sans hallucinations peut avoir un des deux déficits.",
+      "reponse": "① Déficit d'inhibition : la voix s'impose (caractère intrusif)\n② Déficit de mémoire du contexte : confusion sur l'origine",
+      "explication": "Il faut les deux ensemble. Un patient sans hallucinations peut avoir un des deux déficits.\nLe contexte d'un souvenir, c'est qui et quand. Sans lui, un souvenir ne semble plus être un souvenir (section 13).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 78, 83, 85",
       "origine": "generee",
@@ -1122,15 +1130,15 @@
       "id": "INT-C11-Q010",
       "notion": "INT-C11-N06",
       "type": "qcm",
-      "enonce": "Dans le modèle de Waters et al. (2012), quelle caractéristique de l'hallucination correspond aux déficits d'inhibition intentionnelle ?",
+      "enonce": "Dans le modèle de Waters et al. (2012), quel est l'effet d'un déficit d'inhibition sur les voix ?",
       "choix": [
-        "Une voix très personnelle, perçue comme réelle",
-        "Moins de contrôle sur la survenue et la fréquence",
-        "Une erreur entre ce qui vient de soi et le reste",
-        "Une voix située à l'intérieur ou à l'extérieur"
+        "Leur contenu devient très personnel",
+        "La personne contrôle moins leur venue",
+        "La personne ne sait plus qu'elles viennent d'elle",
+        "Elles semblent venir de l'intérieur ou de l'extérieur"
       ],
       "bonne": 1,
-      "explication": "Sans inhibition, la voix s'impose : la personne contrôle mal quand elle vient et combien de fois.\nLe caractère très personnel vient de l'histoire et des souvenirs ; les erreurs self / non-self vont avec la détection du signal ; la distinction intérieur / extérieur, avec l'activation du réseau auditif.",
+      "explication": "Inhiber, c'est empêcher quelque chose de venir à l'esprit. Sans inhibition, la voix s'impose.\nLes autres effets viennent d'ailleurs dans le modèle (section 2) :\n– le contenu très personnel vient de l'histoire et des souvenirs ;\n– l'erreur sur l'origine va avec la détection du signal ;\n– l'impression d'une voix intérieure ou extérieure va avec l'activation du réseau auditif.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 5, 7",
       "origine": "generee",
@@ -1143,8 +1151,8 @@
       "notion": "INT-C11-N05",
       "type": "flash",
       "enonce": "Dans le modèle de Waters et al. (2012), quels sont les quatre mécanismes descendants (top-down) ?",
-      "reponse": "① Déficits de détection du signal\n② Déficits d'inhibition intentionnelle\n③ Histoire personnelle, imagerie mentale, imagination, souvenirs\n④ Insight et croyances délirantes : attentes, hypervigilance",
-      "explication": "Dans l'ordre du schéma : détection → inhibition → histoire personnelle ↔ insight et croyances.",
+      "reponse": "① Détection du signal\n② Inhibition intentionnelle\n③ Histoire personnelle et souvenirs\n④ Insight et croyances délirantes",
+      "explication": "Repère : le signal est accepté (1), il n'est pas arrêté (2), il reçoit un contenu (3), puis un sens (4).\nInsight : la conscience de son trouble. L'émotion agit sur les quatre (section 2).",
       "difficulte": 3,
       "source": "INT, Hallucinations, dias 5-6",
       "origine": "generee",
@@ -1164,7 +1172,7 @@
         "D'un biais d'externalisation"
       ],
       "bonne": 2,
-      "explication": "Imaginé (interne) ou entendu (externe) : c'est le contrôle de la réalité, une des trois distinctions du contrôle de la source.\nUn biais d'externalisation serait de prendre la phrase imaginée pour une phrase entendue : ici, Karim hésite encore.",
+      "explication": "Imaginé (interne) ou entendu (externe) : c'est le contrôle de la réalité, une des trois distinctions du contrôle de la source.\nUn biais d'externalisation serait de prendre la phrase imaginée pour une phrase entendue : ici, Karim hésite encore.\nLe tableau de la section 6 compare les trois termes.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 28-35",
       "origine": "generee",
@@ -1176,9 +1184,9 @@
       "id": "INT-C11-Q013",
       "notion": "INT-C11-N10",
       "type": "flash",
-      "enonce": "Qu'est-ce que la source d'un souvenir selon Johnson et al. (1993), et quelles trois distinctions demande le contrôle de la source ?",
-      "reponse": "L'ensemble des informations qui spécifient l'origine du souvenir.\n① Externe / externe\n② Interne / interne\n③ Externe / interne : contrôle de la réalité",
-      "explication": "Le contrôle de la réalité est la distinction ③. C'est elle qui sert à expliquer les hallucinations.",
+      "enonce": "Quelles trois distinctions fait le contrôle de la source ?",
+      "reponse": "① Externe / externe\n② Interne / interne\n③ Externe / interne : contrôle de la réalité",
+      "explication": "La source d'un souvenir est l'ensemble des informations qui spécifient son origine (Johnson et al., 1993).\n① Paul ou Marie me l'a dit ? ② L'ai-je pensé ou dit ? ③ L'ai-je imaginé ou entendu ? (exemples ajoutés)\nLa troisième sert à expliquer les hallucinations (section 6).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 28-29",
       "origine": "generee",
@@ -1192,7 +1200,7 @@
       "type": "flash",
       "enonce": "Comment Bentall (1990) explique-t-il les hallucinations, et qu'ajoute le biais d'externalisation ?",
       "reponse": "Elles seraient le résultat d'une confusion entre une source interne (imaginé) et une source externe (perçu).\nBiais d'externalisation : la source interne est prise pour une source externe.",
-      "explication": "La confusion pourrait aller dans les deux sens. Le biais dit que l'erreur va de l'interne vers l'externe.",
+      "explication": "La confusion pourrait aller dans les deux sens. Le biais dit que l'erreur va de l'interne vers l'externe (section 6).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 30-31",
       "origine": "generee",
@@ -1212,7 +1220,7 @@
         "Reconnaître comme anciens des mots nouveaux"
       ],
       "bonne": 2,
-      "explication": "Elles attribuent à l'autre ce qu'elles ont généré elles-mêmes, surtout pour les mots émotionnels : c'est un biais d'externalisation.\nL'erreur inverse (s'attribuer les mots de l'expérimentateur) serait une internalisation : ce n'est pas le résultat rapporté.",
+      "explication": "Elles attribuent à l'autre ce qu'elles ont généré elles-mêmes, surtout pour les mots émotionnels : c'est un biais d'externalisation.\nL'erreur inverse (s'attribuer les mots de l'expérimentateur) serait une internalisation : ce n'est pas le résultat rapporté (section 7).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 36-52",
       "origine": "generee",
@@ -1241,15 +1249,16 @@
       "refs": [
         "INT-C11-R09",
         "INT-C11-R10"
-      ]
+      ],
+      "retiree": true
     },
     {
       "id": "INT-C11-Q017",
       "notion": "INT-C11-N08",
       "type": "flash",
-      "enonce": "D'après Jardri et al. (2011), quelles régions s'ajoutent aux aires auditives pendant les hallucinations ? Donne les deux ensembles retenus par le cours.",
-      "reponse": "① Des réseaux langagiers (Broca, gyri temporaux supérieur et moyen, gyrus supramarginal)\n② Une région mnésique (hippocampe / gyrus parahippocampique)",
-      "explication": "Cela va avec la définition cognitive : discours interne et souvenirs sont des événements internes.",
+      "enonce": "Pendant une hallucination auditive, quels deux autres réseaux ou régions s'activent en plus des aires auditives ?",
+      "reponse": "① Des réseaux langagiers\n② Une région mnésique",
+      "explication": "Ce résultat vient de Jardri et al. (2011), section 4.\nCela va avec la définition cognitive (section 1) : discours interne et souvenirs sont des événements internes (lien entre les deux sections, non fait par le cours).\nMnésique : qui concerne la mémoire.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 17-20",
       "origine": "generee",
@@ -1269,7 +1278,7 @@
         "L'activation est limitée aux aires visuelles et frontales"
       ],
       "bonne": 0,
-      "explication": "L'activation pendant une hallucination égale celle observée quand la personne entend réellement une voix. Les aires auditives primaires et secondaires sont actives, avec d'autres régions.\nLes réseaux du langage et de la mémoire s'ajoutent aux aires auditives, ils ne les remplacent pas.",
+      "explication": "L'activation pendant une hallucination égale celle observée quand la personne entend réellement une voix. Les aires auditives primaires et secondaires sont actives, avec d'autres régions.\nLes réseaux du langage et de la mémoire s'ajoutent aux aires auditives, ils ne les remplacent pas (sections 3 et 4).",
       "difficulte": 1,
       "source": "INT, Hallucinations, dias 10-16",
       "origine": "generee",
@@ -1282,15 +1291,15 @@
       "id": "INT-C11-Q019",
       "notion": "INT-C11-N16",
       "type": "qcm",
-      "enonce": "Que conclut la méta-analyse de Varese et al. (2012) ?",
+      "enonce": "Quel lien la méta-analyse de Varese et al. (2012) trouve-t-elle entre les événements négatifs dans l'enfance et la psychose ?",
       "choix": [
-        "La psychose augmente le risque de vivre un traumatisme adulte",
-        "Les événements négatifs dans l'enfance sont associés à la psychose",
-        "Un traumatisme dans l'enfance est nécessaire à toute psychose",
-        "Le décès d'un parent est le facteur le plus fortement lié à la psychose"
+        "Sans ces événements, il n'y a pas de psychose",
+        "Ces événements vont avec un risque plus élevé de psychose",
+        "Ces événements mènent toujours à une psychose",
+        "Il n'y a pas de lien entre ces événements et la psychose"
       ],
       "bonne": 1,
-      "explication": "La méta-analyse (36 études) trouve une association significative : environ 2,8 fois plus de chances de développer une psychose.\nUne association n'est pas une condition nécessaire : la psychose peut exister sans traumatisme.",
+      "explication": "C'est une association : le risque est plus élevé, environ 2,8 fois (section 9).\nUne association n'est pas une règle. On peut avoir une psychose sans trauma dans l'enfance, et un trauma dans l'enfance sans psychose.",
       "difficulte": 1,
       "source": "INT, Hallucinations, dias 64-65",
       "origine": "generee",
@@ -1302,9 +1311,9 @@
       "id": "INT-C11-Q020",
       "notion": "INT-C11-N17",
       "type": "flash",
-      "enonce": "Applique le modèle ABC aux voix : que représentent A, B et C ?",
-      "reponse": "A, événement activateur : l'expérience (la voix)\nB, croyances et évaluations : comment la personne explique la voix\nC, conséquences : réactions émotionnelles, puis comportementales",
-      "explication": "L'évaluation (B) se place entre la voix et l'émotion.\nLes réactions émotionnelles agissent ensuite en retour sur l'expérience et sur l'évaluation.",
+      "enonce": "Dans le modèle ABC appliqué aux voix, que sont A, B et C ?",
+      "reponse": "A : la voix (événement activateur)\nB : son évaluation / explication (croyances, évaluations)\nC : les réactions émotionnelles, puis comportementales",
+      "explication": "B réunit les croyances et les évaluations : c'est la façon d'expliquer la voix (section 10). Les croyances concernant la voix, comme son pouvoir, sont détaillées plus loin (section 14).\nLes réactions émotionnelles agissent ensuite en retour sur l'expérience et sur l'évaluation.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 71-72, 92",
       "origine": "generee"
@@ -1321,7 +1330,7 @@
         "Sur les réactions comportementales seulement"
       ],
       "bonne": 2,
-      "explication": "Deux flèches partent des réactions émotionnelles et remontent : l'une vers l'expérience, l'autre vers l'évaluation / explication.\nLes réactions comportementales sont en bas de la chaîne : elles suivent l'émotion, ce n'est pas un retour.",
+      "explication": "L'émotion change la façon de vivre l'expérience, et la façon de l'évaluer.\nLes réactions comportementales sont en bas de la chaîne : elles suivent l'émotion, ce n'est pas un retour (section 10).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dia 72",
       "origine": "generee"
@@ -1341,7 +1350,7 @@
       ],
       "bonne": 4,
       "fin_fixe": 2,
-      "explication": "Le cours cite les troubles liés à l'usage de substances, le trouble de la personnalité borderline, le trouble bipolaire, le trouble de stress post-traumatique et les troubles dissociatifs.\nLes quatre propositions sont donc justes : le contenu négatif n'est pas propre à la schizophrénie.",
+      "explication": "Le cours cite les troubles liés à l'usage de substances, le trouble de la personnalité borderline, le trouble bipolaire, le trouble de stress post-traumatique et les troubles dissociatifs.\nLes quatre propositions sont donc justes : le contenu négatif n'est pas propre à la schizophrénie (section 11).",
       "difficulte": 1,
       "source": "INT, Hallucinations, dia 74",
       "origine": "generee"
@@ -1350,9 +1359,9 @@
       "id": "INT-C11-Q023",
       "notion": "INT-C11-N18",
       "type": "flash",
-      "enonce": "Quels sont les trois types de contenu négatif des voix rapportés par Nayani et David (1996), et quelle implication clinique le cours en tire-t-il ?",
-      "reponse": "① Critique\n② Injurieux\n③ Effrayant\nCe contenu pourrait expliquer le lien entre les voix et un risque accru de suicide dans la schizophrénie.",
-      "explication": "Du plus au moins fréquent : 77 %, 70 % et 66 % des participants. Les chiffres exacts sont secondaires.\n« Pourrait » : c'est une explication possible, pas un résultat établi.",
+      "enonce": "Que disent les voix à contenu négatif, et quelle implication clinique le cours en tire-t-il ?",
+      "reponse": "Elles menacent, effraient, critiquent ou insultent.\nCela pourrait expliquer le lien avec un risque accru de suicide.",
+      "explication": "Pour Nayani et David (1996), une majorité de participants rapportent un contenu critique, injurieux ou effrayant. Les chiffres exacts sont secondaires (section 11).\n« Pourrait » : c'est une explication possible, pas un résultat établi.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dia 74",
       "origine": "generee",
@@ -1373,7 +1382,7 @@
         "Le nombre de voix"
       ],
       "bonne": 3,
-      "explication": "Se ressemblent : intensité sonore, localisation, nombre de voix, personnification, genre, identité et activité cérébrale sous-jacente.\nLa détresse, le contrôle et l'âge de début diffèrent.",
+      "explication": "Se ressemblent : intensité sonore, localisation, nombre de voix, personnification, genre, identité et activité cérébrale sous-jacente.\nLa détresse, le contrôle et l'âge de début diffèrent (section 12).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dia 75",
       "origine": "generee",
@@ -1385,9 +1394,9 @@
       "id": "INT-C11-Q025",
       "notion": "INT-C11-N19",
       "type": "flash",
-      "enonce": "Selon Johns et al. (2014), en quoi les voix des personnes avec besoin de soins diffèrent-elles de celles des autres ? Donne quatre différences.",
+      "enonce": "Le cours cite dix différences entre les voix avec et sans besoin de soins (Johns et al., 2014). Donne-en quatre, pour les voix avec besoin de soins.",
       "reponse": "① Contenu négatif ou déplaisant\n② Contrôle faible sur les voix\n③ Détresse élevée\n④ Fonctionnement affecté",
-      "explication": "Quatre suffisent. Autres différences : voix très puissantes, fréquence et durée plus grandes, lien plus faible avec les circonstances (un deuil), début plus tardif (vers 21 ans contre 12), lien avec des anomalies durables du sens de soi.",
+      "explication": "Ces quatre-là suffisent : le contenu, puis ce que la voix fait à la personne.\nLes six autres : puissance, fréquence, durée, lien avec les circonstances, âge de début, anomalies du sens de soi (section 12).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dia 75",
       "origine": "generee",
@@ -1413,7 +1422,8 @@
       "origine": "generee",
       "refs": [
         "INT-C11-R15"
-      ]
+      ],
+      "retiree": true
     },
     {
       "id": "INT-C11-Q027",
@@ -1427,7 +1437,8 @@
       "origine": "generee",
       "refs": [
         "INT-C11-R15"
-      ]
+      ],
+      "retiree": true
     },
     {
       "id": "INT-C11-Q028",
@@ -1441,7 +1452,7 @@
         "La sévérité des voix"
       ],
       "bonne": 2,
-      "explication": "Le titre de l'article le résume : ce n'est pas ce que l'on entend, c'est la façon dont on y pense.\nDans le cours, croire la voix omnipotente et malveillante va avec la détresse, mais pas avec la sévérité, la fréquence ni l'intensité des voix.\nL'article précise que ces trois caractéristiques ne sont plus liées à la détresse une fois les croyances prises en compte.",
+      "explication": "Le titre de l'article le résume : ce n'est pas ce que l'on entend, c'est la façon dont on y pense.\nDans le cours, croire la voix omnipotente et malveillante va avec la détresse, mais pas avec la sévérité, la fréquence ni l'intensité des voix.\nL'article précise que ces trois caractéristiques ne sont plus liées à la détresse une fois les croyances prises en compte (section 14).",
       "difficulte": 1,
       "source": "INT, Hallucinations, dias 94-96",
       "origine": "generee",
@@ -1453,9 +1464,9 @@
       "id": "INT-C11-Q029",
       "notion": "INT-C11-N23",
       "type": "flash",
-      "enonce": "Dans le modèle cognitif des voix pénibles, sur quels trois aspects de la voix portent les croyances ?",
+      "enonce": "Une personne entend une voix. Selon le modèle cognitif des voix pénibles, ses croyances sur cette voix portent sur trois points. Lesquels ?",
       "reponse": "① Son pouvoir\n② Son identité\n③ Son intention",
-      "explication": "Ces croyances sont le « B » du modèle ABC : A, activité des voix ; C, conséquences émotionnelles et réponses comportementales.\nLe BAVQ-R mesure notamment le pouvoir, la malveillance et la bienveillance.",
+      "explication": "Que peut la voix ? Qui est-elle ? Que veut-elle ?\nCes croyances sont le « B » du modèle ABC (sections 10 et 14). Elles mènent aux réactions émotionnelles, comme la détresse.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 92-93",
       "origine": "generee"
@@ -1466,7 +1477,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce qu'une croyance métacognitive ? Donne un exemple.",
       "reponse": "Une croyance concernant ses propres processus ou contenus mentaux.\nExemple : « Si je ne parvenais pas à contrôler mes pensées, je deviendrais fou ».",
-      "explication": "À ne pas confondre avec une croyance concernant la voix, comme « Cette voix est toute-puissante ».",
+      "explication": "À ne pas confondre avec une croyance concernant la voix, comme « Cette voix est toute-puissante » (sections 14 et 15).",
       "difficulte": 1,
       "source": "INT, Hallucinations, dia 98",
       "origine": "generee"
@@ -1480,7 +1491,8 @@
       "explication": "Exemples du cours, dans l'ordre :\n① « Si je ne me tracassais pas, je ferais plus d'erreurs »\n② « Le fait de m'inquiéter pourrait me rendre malade »\n③ « J'ai une mauvaise mémoire »\n④ « Si je ne parvenais pas à contrôler mes pensées, je deviendrais fou »\n⑤ « Je réfléchis beaucoup sur mes pensées »",
       "difficulte": 3,
       "source": "INT, Hallucinations, dia 99",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "INT-C11-Q032",
@@ -1488,7 +1500,7 @@
       "type": "flash",
       "enonce": "Selon Morrison et al. (1995), comment une croyance métacognitive peut-elle mener à une hallucination ?",
       "reponse": "① La personne croit qu'elle doit contrôler ses pensées\n② Une pensée involontaire crée une dissonance\n③ Pour la réduire, elle externalise cette pensée",
-      "explication": "L'autre façon de réduire la dissonance serait de modifier la croyance métacognitive.\nLe passage de la pensée externalisée à l'hallucination relie cette partie à la définition cognitive.",
+      "explication": "L'autre façon de réduire la dissonance serait de modifier la croyance métacognitive.\nExternaliser, c'est attribuer sa pensée à l'extérieur : on retrouve la définition cognitive (lien entre les sections 16 et 1).",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 100-104",
       "origine": "generee",
@@ -1508,12 +1520,127 @@
         "Elle ne trouve aucune association"
       ],
       "bonne": 1,
-      "explication": "La méta-analyse trouve une association, mais avec beaucoup de variation entre les études et une influence importante de l'anxiété, des idées délirantes, de la dépression et du TOC.\nElle réunit 25 études, avec des patients et des personnes non cliniques.",
+      "explication": "La méta-analyse trouve une association, mais avec beaucoup de variation entre les études et une influence importante de l'anxiété, des idées délirantes, de la dépression et du trouble obsessionnel compulsif (section 16).\nElle réunit 25 études, avec des patients et des personnes non cliniques.",
       "difficulte": 3,
       "source": "INT, Hallucinations, dia 105",
       "origine": "generee",
       "refs": [
         "INT-C11-R19"
+      ]
+    },
+    {
+      "id": "INT-C11-Q034",
+      "notion": "INT-C11-N09",
+      "type": "flash",
+      "enonce": "Une pensée vient de soi, mais la personne la prend pour une voix extérieure. Quelles sont les deux étapes de cette erreur self / non-self ?",
+      "reponse": "① La pensée n'est pas reconnue comme venant de soi\n② Elle est attribuée à une autre source",
+      "explication": "Le cours présente une méta-analyse pour chaque étape (section 8).\nLa seconde étape seule s'appelle aussi biais d'externalisation, quand l'autre source est externe (lien entre les sections 5 et 6).",
+      "difficulte": 2,
+      "source": "INT, Hallucinations, dias 22-27, 53-58",
+      "origine": "generee",
+      "refs": [
+        "INT-C11-R05",
+        "INT-C11-R09"
+      ]
+    },
+    {
+      "id": "INT-C11-Q035",
+      "notion": "INT-C11-N06",
+      "type": "qcm",
+      "enonce": "Dans le modèle de Waters et al. (2012), que se passe-t-il quand la détection du signal est en déficit ?",
+      "choix": [
+        "Le signal est accepté comme réel",
+        "Le signal arrive sans que la personne le contrôle",
+        "Le signal prend le contenu d'un souvenir personnel",
+        "Le signal reste trop faible pour être perçu"
+      ],
+      "bonne": 0,
+      "explication": "Le signal auditif est accepté comme réel. Il en résulte des erreurs entre ce qui vient de soi et ce qui n'en vient pas (section 2).\nLe manque de contrôle vient du déficit d'inhibition ; le contenu très personnel, de l'histoire et des souvenirs.",
+      "difficulte": 2,
+      "source": "INT, Hallucinations, dias 5, 7, 22",
+      "origine": "generee",
+      "refs": [
+        "INT-C11-R01"
+      ]
+    },
+    {
+      "id": "INT-C11-Q036",
+      "notion": "INT-C11-N15",
+      "type": "qcm",
+      "enonce": "Dans le modèle de Waters et al. (2012), à quel niveau l'émotion agit-elle ?",
+      "choix": [
+        "Avant la voix seulement, comme déclencheur",
+        "Après la voix seulement, comme réaction",
+        "Dans le contenu de la voix seulement",
+        "À tous les niveaux du modèle"
+      ],
+      "bonne": 3,
+      "explication": "L'émotion agit sur chaque mécanisme : hypervigilance, attention à l'information négative, souvenirs négatifs, peur (section 2).\nElle peut donc être avant la voix, après elle ou dans son contenu (section 9).",
+      "difficulte": 1,
+      "source": "INT, Hallucinations, dias 5, 60",
+      "origine": "generee",
+      "refs": [
+        "INT-C11-R01"
+      ]
+    },
+    {
+      "id": "INT-C11-Q037",
+      "notion": "INT-C11-N04",
+      "type": "qcm",
+      "enonce": "À quelle composante du modèle de Waters et al. (2012) se rattache le biais d'externalisation ?",
+      "choix": [
+        "L'activation anormale du réseau auditif",
+        "Les erreurs self / non-self",
+        "La modulation émotionnelle",
+        "Les croyances au sujet des hallucinations"
+      ],
+      "bonne": 1,
+      "explication": "Le biais d'externalisation, c'est prendre une source interne pour une source externe : une erreur entre soi et non-soi (section 6).\nLe résumé de la section 17 range chaque idée dans sa composante.",
+      "difficulte": 2,
+      "source": "INT, Hallucinations, dias 22, 31, 57-58",
+      "origine": "generee",
+      "refs": [
+        "INT-C11-R07"
+      ]
+    },
+    {
+      "id": "INT-C11-Q038",
+      "notion": "INT-C11-N04",
+      "type": "qcm",
+      "enonce": "Une personne pense que sa voix est toute-puissante et qu'elle lui veut du mal. De quelle composante du modèle de Waters et al. (2012) s'agit-il ?",
+      "choix": [
+        "Les erreurs self / non-self",
+        "Les déficits d'inhibition, l'histoire et les souvenirs",
+        "La modulation émotionnelle",
+        "Les croyances au sujet des hallucinations"
+      ],
+      "bonne": 3,
+      "explication": "Le pouvoir et l'intention de la voix sont des croyances concernant la voix (section 14).\nLa détresse qui suit relève, elle, de l'émotion comme réaction (section 10).",
+      "difficulte": 2,
+      "source": "INT, Hallucinations, dias 87-94",
+      "origine": "generee",
+      "refs": [
+        "INT-C11-R17"
+      ]
+    },
+    {
+      "id": "INT-C11-Q039",
+      "notion": "INT-C11-N22",
+      "type": "qcm",
+      "enonce": "Dans l'étude de Waters et al. (2006), des paires d'objets sont assemblées pendant deux sessions. Quelle question teste la mémoire du contexte ?",
+      "choix": [
+        "As-tu déjà vu cette paire d'objets ?",
+        "Qui a assemblé cette paire, et pendant quelle session ?",
+        "Quel autre mot que le mot attendu peut finir la phrase ?",
+        "Combien d'objets as-tu vus en tout ?"
+      ],
+      "bonne": 1,
+      "explication": "Le contexte d'un souvenir, c'est qui (mémoire de source) et quand (mémoire temporelle), section 13.\n« As-tu déjà vu cette paire ? » teste seulement la reconnaissance : on la pose avant.\nTrouver un autre mot que le mot attendu teste l'inhibition, l'autre déficit.",
+      "difficulte": 2,
+      "source": "INT, Hallucinations, dia 80",
+      "origine": "generee",
+      "refs": [
+        "INT-C11-R15"
       ]
     }
   ]
