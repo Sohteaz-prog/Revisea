@@ -912,7 +912,7 @@
       "type": "flash",
       "enonce": "Selon la balance des risques et des ressources (BR²), d'où vient le burnout ? Et pourquoi ce modèle est-il dit transdiagnostique ?",
       "reponse": "D'un déséquilibre entre tous les facteurs de risque et toutes les ressources.\nTransdiagnostique : même processus pour le burnout professionnel et parental.",
-      "explication": "Dans le cours : trop de stress, trop longtemps, avec pas assez de ressources.\nLe processus est commun, mais le contenu de chaque balance est propre à chacun.",
+      "explication": "Dans le cours : trop de stress, trop longtemps, avec pas assez de ressources (sections 5 et 10).\nLe processus est commun, mais le contenu de chaque balance est propre à chacun.",
       "difficulte": 1,
       "source": "REL, Burnout, dia 18 ; LECTURE Roskam et Mikolajczak (2020), p. 147",
       "origine": "generee",
@@ -947,7 +947,7 @@
         "Il explique le burnout par un besoin excessif de reconnaissance."
       ],
       "bonne": 1,
-      "explication": "Le modèle additionne les risques, sans regarder ce qui les compense. C'est ce manque que la balance BR² corrige.\nTester les facteurs deux par deux est une limite du JDR. Le contrôle vient du DCM, l'hyperinvestissement de l'ERI.",
+      "explication": "Le modèle additionne les risques, sans regarder ce qui les compense. C'est ce manque que la balance BR² corrige (sections 7 et 10).\nTester les facteurs deux par deux est une limite du JDR. Le contrôle vient du DCM, l'hyperinvestissement de l'ERI.",
       "difficulte": 2,
       "source": "REL, LECTURE Roskam et Mikolajczak (2020), p. 146 ; BDQ août 2026, QCM 47 (auteurs corrigés)",
       "origine": "examen",
@@ -967,7 +967,7 @@
         "La personne qui boit remplace l'alcool par une autre substance."
       ],
       "bonne": 2,
-      "explication": "La codépendance concerne l'entourage : focus excessif sur l'autre, sacrifice de soi, contrôle, négligence de ses propres besoins.\nCacher les bouteilles sans s'oublier soi-même relève de la fermeté, une tentative de solution de l'entourage.",
+      "explication": "La codépendance concerne l'entourage : focus excessif sur l'autre, sacrifice de soi, contrôle, négligence de ses propres besoins (section 14).\nCacher les bouteilles sans s'oublier soi-même relève de la fermeté, une tentative de solution de l'entourage.",
       "difficulte": 1,
       "source": "REL, Tentatives de solution, dia 10 ; BDQ janvier 2026, QCM 43 ; BDQ août 2026, QCM 29",
       "origine": "examen",
@@ -981,7 +981,7 @@
       "type": "flash",
       "enonce": "Quels sont les quatre éléments qui caractérisent la codépendance (Dear, Roberts et Lange, 2005) ?",
       "reponse": "① Focus excessif sur l'autre\n② Sacrifice de soi\n③ Tentatives obsessionnelles de contrôle\n④ Répression ou négligence de ses propres besoins et émotions",
-      "explication": "C'est un pattern relationnel chez un proche, pas chez la personne dépendante.\nRepère : ① et ③ se tournent vers l'autre, ② et ④ parlent de soi.\nPour « Connu », trois éléments suffisent, dont le contrôle et l'oubli de soi.",
+      "explication": "C'est un pattern relationnel chez un proche, pas chez la personne dépendante (section 14).\nRepère : ① et ③ se tournent vers l'autre, ② et ④ parlent de soi.\nPour « Connu », trois éléments suffisent, dont le contrôle et l'oubli de soi.",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 10",
       "origine": "generee",
@@ -995,7 +995,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce qu'une tentative de solution dysfonctionnelle, selon l'école de Palo Alto ?",
       "reponse": "Une action que la personne applique comme solution à sa difficulté et qui, au lieu de la résoudre, la complique et/ou la maintient.",
-      "explication": "C'est le paradoxe par excellence : la solution entretient le problème.\nExemple classique : éviter ce qui fait peur, dans la phobie.",
+      "explication": "C'est le paradoxe par excellence : la solution entretient le problème (section 12).\nExemple classique : éviter ce qui fait peur, dans la phobie.",
       "difficulte": 1,
       "source": "REL, Tentatives de solution, dia 4",
       "origine": "generee"
@@ -1006,7 +1006,7 @@
       "type": "flash",
       "enonce": "Selon chacun de ces quatre modèles, d'où vient le burnout : DCM, ERI, JDR, risque cumulé ?",
       "reponse": "① DCM : charge forte sans contrôle\n② ERI : efforts sans récompenses\n③ JDR : déséquilibre entre demandes et ressources\n④ Risque cumulé : accumulation des risques",
-      "explication": "DCM : Demand-Control Model. ERI : Effort-Reward Imbalance. JDR : Job Demands-Resources.\nRepère : les deux premiers opposent une charge à ce qui manque, contrôle ou récompense. Les deux derniers regardent plusieurs facteurs, et le BR² les combine.",
+      "explication": "DCM : Demand-Control Model. ERI : Effort-Reward Imbalance. JDR : Job Demands-Resources.\nRepère : les deux premiers opposent une charge à ce qui manque, contrôle ou récompense. Les deux derniers regardent plusieurs facteurs, et le BR² les combine (section 10).",
       "difficulte": 3,
       "source": "REL, LECTURE Roskam et Mikolajczak (2020), p. 139-146",
       "origine": "generee",
@@ -1026,7 +1026,7 @@
         "Il teste les demandes et les ressources deux par deux."
       ],
       "bonne": 3,
-      "explication": "Ses tests portent sur une demande et une ressource à la fois. Ils ne disent rien de l'ensemble.\nIgnorer les ressources est le reproche fait au risque cumulé. Le JDR s'applique au contraire à beaucoup de métiers.",
+      "explication": "Ses tests portent sur une demande et une ressource à la fois. Ils ne disent rien de l'ensemble (section 10).\nIgnorer les ressources est le reproche fait au risque cumulé. Le JDR s'applique au contraire à beaucoup de métiers.",
       "difficulte": 3,
       "source": "REL, LECTURE Roskam et Mikolajczak (2020), p. 141-142",
       "origine": "generee",
@@ -1045,7 +1045,7 @@
         "Modèle du risque cumulé"
       ],
       "bonne": 1,
-      "explication": "L'ERI oppose les efforts et les récompenses : salaire, reconnaissance, carrière.\nLe DCM parlerait d'un manque de contrôle sur ses tâches.",
+      "explication": "L'ERI oppose les efforts et les récompenses : salaire, reconnaissance, carrière (section 10).\nLe DCM parlerait d'un manque de contrôle sur ses tâches.",
       "difficulte": 2,
       "source": "REL, LECTURE Roskam et Mikolajczak (2020), p. 139 (exemple inventé)",
       "origine": "generee",
@@ -1079,7 +1079,7 @@
         "La distanciation affective"
       ],
       "bonne": 0,
-      "explication": "Le contraste compare le parent d'avant et celui d'aujourd'hui.\nLa saturation serait : « Je n'en peux plus d'être mère. » La distanciation affective : « Je fais les gestes, sans rien leur montrer. »",
+      "explication": "Le contraste compare le parent d'avant et celui d'aujourd'hui (section 2).\nLa saturation serait : « Je n'en peux plus d'être mère. » La distanciation affective : « Je fais les gestes, sans rien leur montrer. »",
       "difficulte": 2,
       "source": "REL, Burnout, dia 9 (exemple inventé)",
       "origine": "generee",
@@ -1093,7 +1093,7 @@
       "type": "flash",
       "enonce": "Quels sont les deux critères qui aident à distinguer un burnout d'un stress ordinaire ?",
       "reponse": "La nature chronique de la réponse au stress, et la nature multidimensionnelle des symptômes.",
-      "explication": "Le type de stresseur ne suffit pas : face aux mêmes stresseurs, tous les professionnels et tous les parents ne développent pas un burnout.",
+      "explication": "Le type de stresseur ne suffit pas : face aux mêmes stresseurs, tous les professionnels et tous les parents ne développent pas un burnout (section 3).",
       "difficulte": 1,
       "source": "REL, Burnout, dia 13",
       "origine": "generee"
@@ -1104,7 +1104,7 @@
       "type": "flash",
       "enonce": "Quelles sont les trois phases du burnout, vu comme un processus développemental ?",
       "reponse": "① Surinvestissement\n② Ambivalence ou confusion\n③ Frustration",
-      "explication": "Le processus est souvent linéaire, ou fait de mouvements de va-et-vient.\nIl commence par un excès d'engagement, pas par un désengagement.",
+      "explication": "Le processus est souvent linéaire, ou fait de mouvements de va-et-vient (section 4).\nIl commence par un excès d'engagement, pas par un désengagement.",
       "difficulte": 2,
       "source": "REL, Burnout, dia 15",
       "origine": "generee"
@@ -1156,7 +1156,7 @@
         "Monoparentalité : facteur sociodémographique"
       ],
       "bonne": 3,
-      "explication": "Le perfectionnisme parental est un facteur personnel, comme l'attachement et la personnalité.\nLes facteurs parentaux sont les pratiques éducatives, la restriction de rôle et le sentiment de compétence parentale.",
+      "explication": "Le perfectionnisme parental est un facteur personnel, comme l'attachement et la personnalité (section 6).\nLes facteurs parentaux sont les pratiques éducatives, la restriction de rôle et le sentiment de compétence parentale.",
       "difficulte": 3,
       "source": "REL, Burnout, dia 19",
       "origine": "generee",
@@ -1176,7 +1176,7 @@
         "La non-sommativité"
       ],
       "bonne": 2,
-      "explication": "Un même facteur a des effets différents selon l'organisation du système où il opère : c'est la multifinalité.\nL'équifinalité est l'inverse : des trajectoires différentes mènent au même résultat.",
+      "explication": "Un même facteur a des effets différents selon l'organisation du système où il opère : c'est la multifinalité (section 7).\nL'équifinalité est l'inverse : des trajectoires différentes mènent au même résultat.",
       "difficulte": 2,
       "source": "REL, Burnout, dia 23 (exemple inventé)",
       "origine": "generee",
@@ -1190,7 +1190,7 @@
       "type": "flash",
       "enonce": "Quelles sont les deux implications cliniques du modèle du risque cumulé ?",
       "reponse": "N'ignorer et ne sous-estimer aucun facteur de risque, même mineur.\nCibler plusieurs facteurs simultanément pour être plus efficace.",
-      "explication": "L'accumulation de facteurs négligeables en eux-mêmes peut augmenter significativement le risque de burnout parental.",
+      "explication": "L'accumulation de facteurs négligeables en eux-mêmes peut augmenter significativement le risque de burnout parental (section 7).",
       "difficulte": 2,
       "source": "REL, Burnout, dia 25",
       "origine": "generee",
@@ -1210,7 +1210,7 @@
         "Elle est légèrement positive chez les mères comme chez les pères."
       ],
       "bonne": 0,
-      "explication": "Les pères atteignent un burnout sévère alors que leur balance est encore un peu positive. Ils semblent plus vulnérables au déséquilibre.\nCela ne veut pas dire qu'ils sont plus souvent touchés.",
+      "explication": "Les pères atteignent un burnout sévère alors que leur balance est encore un peu positive. Ils semblent plus vulnérables au déséquilibre (section 8).\nCela ne veut pas dire qu'ils sont plus souvent touchés.",
       "difficulte": 3,
       "source": "REL, Burnout, dias 28-29",
       "origine": "generee",
@@ -1225,7 +1225,7 @@
       "type": "flash",
       "enonce": "Quelles sont les quatre pistes du changement pour rééquilibrer la balance dans le burnout ?",
       "reponse": "① Retirer des stresseurs inutiles\n② Alléger des stresseurs\n③ Mieux utiliser des ressources déjà présentes\n④ Ajouter des ressources pas encore présentes",
-      "explication": "Repère : ① et ② agissent sur les stresseurs, ③ et ④ sur les ressources.\nRetirer : moins d'activités extrascolaires. Alléger : école des devoirs.\nMieux utiliser : faire davantage appel aux grands-parents. Ajouter : des relations amicales.",
+      "explication": "Repère : ① et ② agissent sur les stresseurs, ③ et ④ sur les ressources (section 9).\nRetirer : moins d'activités extrascolaires. Alléger : école des devoirs.\nMieux utiliser : faire davantage appel aux grands-parents. Ajouter : des relations amicales.",
       "difficulte": 1,
       "source": "REL, Burnout, dia 33",
       "origine": "generee",
@@ -1245,7 +1245,7 @@
         "Aux stresseurs irréductibles et aux ressources inaccessibles"
       ],
       "bonne": 3,
-      "explication": "On accepte activement ce qui ne peut pas changer : un stresseur irréductible, une ressource inaccessible.\nCe qui peut changer relève du développement : renforcer ou ajouter des ressources, éliminer ou réduire des stresseurs.",
+      "explication": "On accepte activement ce qui ne peut pas changer : un stresseur irréductible, une ressource inaccessible (section 9).\nCe qui peut changer relève du développement : renforcer ou ajouter des ressources, éliminer ou réduire des stresseurs.",
       "difficulte": 2,
       "source": "REL, Burnout, dia 31",
       "origine": "generee",
@@ -1276,7 +1276,7 @@
         "Elles n'apprennent rien d'utile au thérapeute."
       ],
       "bonne": 0,
-      "explication": "Elles ont fonctionné dans le passé ou dans d'autres situations : elles ont donc du sens pour lui.\nElles ne sont pas nécessairement illogiques, et ce ne sont pas des signes de mauvaise volonté.",
+      "explication": "Elles ont fonctionné dans le passé ou dans d'autres situations : elles ont donc du sens pour lui (section 12).\nElles ne sont pas nécessairement illogiques, et ce ne sont pas des signes de mauvaise volonté.",
       "difficulte": 1,
       "source": "REL, Tentatives de solution, dia 4",
       "origine": "generee"
@@ -1287,7 +1287,7 @@
       "type": "flash",
       "enonce": "Pourquoi dit-on que la consommation d'alcool est à la fois problème et solution ?",
       "reponse": "À l'origine, elle est un remède : elle donne du plaisir et anesthésie les sensations négatives.\nAvec le temps, elle aggrave ce qu'elle devait soulager.",
-      "explication": "Fonction du symptôme : augmenter le plaisir et anesthésier la peur, la honte, la colère, la douleur et les difficultés récurrentes.",
+      "explication": "Fonction du symptôme : augmenter le plaisir et anesthésier la peur, la honte, la colère, la douleur et les difficultés récurrentes (section 13).",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 9",
       "origine": "generee"
@@ -1304,7 +1304,7 @@
         "Elle fait disparaître la fonction du symptôme."
       ],
       "bonne": 2,
-      "explication": "L'interdiction crée le désir : la personne lutte jusqu'à une tentation extrême, puis perd le contrôle.\nSa volonté est alors mise en échec.",
+      "explication": "L'interdiction crée le désir : la personne lutte jusqu'à une tentation extrême, puis perd le contrôle (section 13).\nSa volonté est alors mise en échec.",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 9",
       "origine": "generee"
@@ -1315,7 +1315,7 @@
       "type": "flash",
       "enonce": "Dans la lecture par les tentatives de solution, d'où vient la souffrance du burnout professionnel ?",
       "reponse": "D'une rigidité qui accompagne l'adaptation.\nElle résulte de trois éléments : évitement, contrôle, croyance.",
-      "explication": "Le burnout est ici un ensemble d'effets cumulatifs des tentatives de solution mises en œuvre pour s'adapter au travail.\nLa rigidité bloque les mécanismes de régulation, dans la relation aux autres et à soi-même.",
+      "explication": "Le burnout est ici un ensemble d'effets cumulatifs des tentatives de solution mises en œuvre pour s'adapter au travail (section 15).\nLa rigidité bloque les mécanismes de régulation, dans la relation aux autres et à soi-même.",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 12",
       "origine": "generee"
@@ -1332,7 +1332,7 @@
         "Un manque de compétences pour le poste"
       ],
       "bonne": 2,
-      "explication": "La peur est alimentée par l'anticipation des conséquences de l'échec. Il en résulte de la honte, qui renforce la peur.\nLe déséquilibre entre efforts et récompenses est l'explication d'un autre modèle, l'ERI.",
+      "explication": "La peur est alimentée par l'anticipation des conséquences de l'échec. Il en résulte de la honte, qui renforce la peur (section 15).\nLe déséquilibre entre efforts et récompenses est l'explication d'un autre modèle, l'ERI.",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 13",
       "origine": "generee"
@@ -1343,7 +1343,7 @@
       "type": "flash",
       "enonce": "Quelles sont les deux tentatives de solution de la personne en burnout professionnel ? Qu'évite-t-elle ainsi de ressentir ?",
       "reponse": "Éviter ses faiblesses, et toujours dire « oui » en faisant toujours plus.\nElle agit pour ne pas ressentir la peur, la douleur et la culpabilité.",
-      "explication": "Éviter ses faiblesses crée un besoin d'être parfait : le perfectionnisme devient inquiétudes perfectionnistes.\nDire oui vient de la peur du conflit et du plaisir de se sentir performant.",
+      "explication": "Éviter ses faiblesses crée un besoin d'être parfait : le perfectionnisme devient inquiétudes perfectionnistes (section 15).\nDire oui vient de la peur du conflit et du plaisir de se sentir performant.",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 14",
       "origine": "generee"
@@ -1360,7 +1360,7 @@
         "Une baisse de sa peur du conflit"
       ],
       "bonne": 1,
-      "explication": "Proposer une solution confirme la croyance de ne pas être à la hauteur.\nLe sentiment d'incompréhension vient plutôt quand on rassure : « C'est transitoire ! »",
+      "explication": "Proposer une solution confirme la croyance de ne pas être à la hauteur (section 15).\nLe sentiment d'incompréhension vient plutôt quand on rassure : « C'est transitoire ! »",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dia 14",
       "origine": "generee"
@@ -1379,7 +1379,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 1,
-      "explication": "Se focaliser sur l'origine du cercle est justement ce qui bloque le couple.\nPour chacun, c'est le comportement de l'autre qui doit être corrigé : désigner un responsable entretient le cercle.",
+      "explication": "Se focaliser sur l'origine du cercle est justement ce qui bloque le couple (section 16).\nPour chacun, c'est le comportement de l'autre qui doit être corrigé : désigner un responsable entretient le cercle.",
       "difficulte": 2,
       "source": "REL, Tentatives de solution, dias 17-18",
       "origine": "generee",
@@ -1393,7 +1393,7 @@
       "type": "flash",
       "enonce": "Que trouve-t-on aux deux extrémités et au centre du continuum de contrôle (Vitry et al., 2024) ?",
       "reponse": "① Une extrémité : l'évitement (incapacité de contrôle)\n② L'autre extrémité : la confrontation (capacité de contrôle)\n③ Au centre : la flexibilité",
-      "explication": "Aux extrémités, le fonctionnement est rigide : on évite tout, ou on veut tout contrôler.\nLes deux pôles peuvent se combiner, comme dans l'anorexie.",
+      "explication": "Aux extrémités, le fonctionnement est rigide : on évite tout, ou on veut tout contrôler (section 17).\nLes deux pôles peuvent se combiner, comme dans l'anorexie.",
       "difficulte": 2,
       "source": "REL, LECTURE Vitry et al. (2024), PDF p. 6",
       "origine": "generee",
@@ -1413,7 +1413,7 @@
         "L'évitement augmente la confiance en soi ; le contrôle la diminue."
       ],
       "bonne": 0,
-      "explication": "Évitement, logique de contradiction : un soulagement, puis une angoisse.\nContrôle, logique paradoxale : « Sois spontané » demande deux choses incompatibles au même moment.",
+      "explication": "Évitement, logique de contradiction : un soulagement, puis une angoisse (section 17).\nContrôle, logique paradoxale : « Sois spontané » demande deux choses incompatibles au même moment.",
       "difficulte": 3,
       "source": "REL, LECTURE Vitry et al. (2024), PDF p. 7",
       "origine": "generee",
@@ -1470,7 +1470,7 @@
         }
       ],
       "longueur": "15 à 20 lignes",
-      "explication": "À l'examen de janvier 2026 : 5 lignes pour l'étiologie, 15 lignes au plus pour les apports.\nPour « Connu », il suffit de citer les limites d'au moins trois modèles et au moins trois apports.",
+      "explication": "À l'examen de janvier 2026 : 5 lignes pour l'étiologie (section 5), 15 lignes au plus pour les apports (section 10).\nPour « Connu », il suffit de citer les limites d'au moins trois modèles et au moins trois apports.",
       "difficulte": 3,
       "source": "REL, LECTURE Roskam et Mikolajczak (2020), p. 137-153 ; Burnout, dias 18-22 ; BDQ janvier 2026, question ouverte",
       "origine": "examen",
