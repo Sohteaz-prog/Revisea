@@ -4,7 +4,7 @@
   "chapitre": "INT-C02",
   "ordre": 2,
   "titre": "Approche centrée sur la personne",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 12,
     "question": 17,
@@ -73,7 +73,7 @@
     },
     {
       "titre": "6. Rétablissement : deux définitions",
-      "texte": "#### Définition orientée service (*service-based*)\n\n1. **Rémission des symptômes** : score de 44 sur les items de symptômes positifs et négatifs de l'échelle BPRS.\n2. **Implication dans le travail ou l'école**, à temps plein ou partiel.\n3. **Vie indépendante**, sans supervision de la famille ou d'aidants suppléants.\n4. **Ne pas être entièrement dépendant** du soutien financier de l'assurance invalidité.\n5. **Avoir des amis** avec qui des activités sont partagées régulièrement.\n\n> **L'échelle BPRS** (*Brief Psychiatric Rating Scale*, Overall et Gorham, 1962 ; complément) : un clinicien y note la gravité des symptômes psychiatriques. Chaque symptôme reçoit une note de 1 (absent) à 7 (extrêmement sévère).\n\n> **Écart avec la source probable (Schrank et Slade, 2007)** : l'article donne les mêmes critères, avec un score de **4 ou moins** (« ≤ 4 »), pas 44. Dans son PDF, le signe « ≤ » se copie comme un « 4 » : c'est sans doute l'origine du « 44 ». Une note de 4 correspond à un symptôme modéré. Aucune question ne porte sur ce chiffre.\n\n#### Définition orientée utilisateur (*user-based*)\n\n- Établissement d'une **vie épanouissante et significative**.\n- **Sens positif de l'identité**, fondé sur l'**espoir** et l'**autodétermination**.\n\n#### Ce qui les distingue\n\nLa première liste des **critères à remplir**, en commençant par les symptômes. La seconde part du **sens** que la personne donne à sa vie, sans parler des symptômes. Le cours donne les deux définitions sans les commenter.\n\nL'approche centrée sur la personne place la rémission symptomatique au second plan. Son « rétablissement » est donc plus proche de la définition orientée utilisateur (lien fait entre deux parties du cours).\n\n> **Complément (Schrank et Slade, 2007)** : la définition orientée utilisateur peut inclure la rémission des symptômes ou le retour à un fonctionnement normal, mais ne les exige pas.",
+      "texte": "#### Définition orientée service (*service-based*)\n\n1. **Rémission des symptômes** : score de 4 ou moins sur les items de symptômes positifs et négatifs de l'échelle BPRS.\n2. **Implication dans le travail ou l'école**, à temps plein ou partiel.\n3. **Vie indépendante**, sans supervision de la famille ou d'aidants suppléants.\n4. **Ne pas être entièrement dépendant** du soutien financier de l'assurance invalidité.\n5. **Avoir des amis** avec qui des activités sont partagées régulièrement.\n\n> **L'échelle BPRS** (*Brief Psychiatric Rating Scale*, Overall et Gorham, 1962 ; complément) : un clinicien y note la gravité des symptômes psychiatriques. Chaque symptôme reçoit une note de 1 (absent) à 7 (extrêmement sévère) ; 4 correspond à un symptôme modéré.\n\n> **Écart avec la source probable (Schrank et Slade, 2007)** : le cours écrit « score de 44 ». C'est une erreur de copie : l'article écrit « ≤ 4 », et dans son PDF le signe « ≤ » se copie comme un « 4 ». Si une question cite « 44 », c'est donc ce critère du cours. Aucune question de Revisea ne porte sur ce chiffre.\n\n#### Définition orientée utilisateur (*user-based*)\n\n- Établissement d'une **vie épanouissante et significative**.\n- **Sens positif de l'identité**, fondé sur l'**espoir** et l'**autodétermination**.\n\n#### Ce qui les distingue\n\nLa première liste des **critères à remplir**, en commençant par les symptômes. La seconde part du **sens** que la personne donne à sa vie, sans parler des symptômes. Le cours donne les deux définitions sans les commenter.\n\nL'approche centrée sur la personne place la rémission symptomatique au second plan. Son « rétablissement » est donc plus proche de la définition orientée utilisateur (lien fait entre deux parties du cours).\n\n> **Complément (Schrank et Slade, 2007)** : la définition orientée utilisateur peut inclure la rémission des symptômes ou le retour à un fonctionnement normal, mais ne les exige pas.",
       "notions": [
         "INT-C02-N07",
         "INT-C02-N08"
@@ -262,7 +262,7 @@
         "INT-C02-N03",
         "INT-C02-N08"
       ],
-      "pieges": "Le score de 44 à l'échelle BPRS est sans doute une erreur : la source probable dit 4 ou moins."
+      "pieges": "Le « 44 » du cours est une erreur de copie : le score à l'échelle BPRS est de 4 ou moins."
     },
     {
       "id": "INT-C02-N08",
@@ -327,7 +327,8 @@
         "INT-C02-N09",
         "INT-C02-N10",
         "INT-C02-N12"
-      ]
+      ],
+      "pieges": "Dans la pair-aidance, le patient s'adresse à d'autres patients. Dans la consultance, il s'adresse aux institutions, à la politique, à l'enseignement ou à la recherche."
     },
     {
       "id": "INT-C02-N12",
@@ -384,9 +385,9 @@
       "id": "INT-C02-Q003",
       "notion": "INT-C02-N08",
       "type": "flash",
-      "enonce": "Rétablissement : quelle est la définition orientée utilisateur (« user-based ») ?",
+      "enonce": "Rétablissement : que veut-il dire selon la définition orientée utilisateur (« user-based ») ? Deux éléments.",
       "reponse": "① Établissement d'une vie épanouissante et significative\n② Sens positif de l'identité, fondé sur l'espoir et l'autodétermination",
-      "explication": "La définition orientée service liste des critères à remplir, dont la rémission des symptômes. Celle-ci n'en parle pas.",
+      "explication": "« Définition » est le mot du cours. C'est plutôt une façon de concevoir le rétablissement : le sens que la personne donne à sa vie, sans critère à cocher (section 6).\nLa définition orientée service, au contraire, liste cinq critères, dont la rémission des symptômes.\nAutodétermination : décider soi-même de sa vie.",
       "difficulte": 2,
       "source": "INT, Approche centrée sur la personne, dia 16",
       "origine": "generee"
@@ -397,7 +398,7 @@
       "type": "flash",
       "enonce": "Rétablissement orienté service (« service-based ») : cite les cinq critères.",
       "reponse": "① Rémission des symptômes\n② Travail ou école, à temps plein ou partiel\n③ Vie indépendante, sans supervision\n④ Pas entièrement dépendant de l'assurance invalidité\n⑤ Amis et activités partagées régulièrement",
-      "explication": "Aide : symptômes, travail ou école, autonomie, argent, amis.\nLe score donné par le cours pour les symptômes (44 à l'échelle BPRS) est sans doute une erreur : ne l'apprends pas.",
+      "explication": "Aide : symptômes, travail ou école, autonomie, argent, amis.\nLe score de 44 à l'échelle BPRS, donné par le cours, est une erreur de copie pour « 4 ou moins » (section 6). BPRS : échelle où un clinicien note la gravité des symptômes psychiatriques.",
       "difficulte": 3,
       "source": "INT, Approche centrée sur la personne, dia 16",
       "origine": "generee"
@@ -571,9 +572,9 @@
       "id": "INT-C02-Q014",
       "notion": "INT-C02-N11",
       "type": "flash",
-      "enonce": "Quelle est la différence entre la pair-aidance et la consultance ?",
-      "reponse": "Pair-aidance : le patient aide d'autres patients, en partageant ses expériences psychiatriques.\nConsultance : le patient conseille les institutions, la politique, l'enseignement ou la recherche.",
-      "explication": "Les deux s'appuient sur le vécu du patient. Ce qui change, c'est à qui il s'adresse.",
+      "enonce": "Quelle est la différence entre la pair-aidance et la consultance ? Dis à qui s'adresse le patient dans chacune.",
+      "reponse": "① Pair-aidance\nIl aide d'autres patients.\n② Consultance\nIl conseille les institutions, la politique, l'enseignement ou la recherche.",
+      "explication": "Pair-aidance : il est membre du personnel, et partage ses propres expériences psychiatriques avec des personnes qui vivent des situations similaires (section 8).\nConsultance : il est consultant, on lui demande son avis (section 9).\nPoint commun : les deux s'appuient sur le vécu du patient.",
       "difficulte": 2,
       "source": "INT, Approche centrée sur la personne, dias 19-21",
       "origine": "generee"
