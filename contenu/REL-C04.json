@@ -3,8 +3,8 @@
   "approche": "REL",
   "chapitre": "REL-C04",
   "ordre": 4,
-  "titre": "Conflit, triangulation et jeux psychotiques",
-  "mise_a_jour": "2026-12-30",
+  "titre": "Axe interactionnel",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 26,
     "question": 34,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Interactions et relations",
-      "texte": "Dans le cours : axe interactionnel (PDF 6), première partie. La fin du PDF, sur la séparation conjugale, est dans le chapitre « Séparation conjugale et aliénation parentale ».\n\n#### Interaction ou relation ?\n\n- **Interaction** : des échanges communicatifs spécifiques. C'est le niveau **comportemental**.\n- **Relation** : un lien **durable** entre individus (professionnel, amical, amoureux). C'est la dimension **temporelle**.\n\n#### Le système interactionnel\n\nC'est un objet d'observation particulier au sein des relations. Il se compose d'au moins six éléments :\n\n1. les « interactants »\n2. le **conditionnement** de chacun : psychologique, sociologique, éducatif, culturel, biologique, génétique, physiologique\n3. l'**émergence** : le système a des propriétés nouvelles, que ses composants n'ont pas quand on les isole ou quand on les agence autrement\n4. les conditionnements organisationnels, qui régissent les complémentarités entre les éléments et l'ordre du système\n5. la dyade **complémentarité / antagonisme** : on agit ensemble pour l'homéostasie, et on se différencie\n6. l'historique de la relation en cours, donc le temps\n\nIl se caractérise par trois propriétés :\n\n1. **La circularité** : la communication passe de l'un à l'autre, les points de vue se répondent, et la nouveauté met le système en mouvement.\n2. **L'influence et le renforcement réciproques** : les partenaires sont interdépendants. Les comportements se perpétuent grâce aux renforcements qui se produisent dans le système.\n3. **Les redondances** : elles permettent d'organiser, de prévoir et de dépenser moins d'énergie.",
+      "texte": "Ce chapitre parle du conflit dans le couple, de la triangulation et des jeux psychotiques.\n\nDans le cours : axe interactionnel (PDF 6), première partie. La fin du PDF est dans le chapitre « Axe interactionnel : séparation conjugale » (C07).\n\n#### Interaction ou relation ?\n\n- **Interaction** : des échanges communicatifs spécifiques. C'est le niveau **comportemental**.\n- **Relation** : un lien **durable** entre individus (professionnel, amical, amoureux). C'est la dimension **temporelle**.\n\n#### Le système interactionnel\n\nC'est un objet d'observation particulier au sein des relations. Il se compose d'au moins six éléments :\n\n1. les « interactants »\n2. le **conditionnement** de chacun : psychologique, sociologique, éducatif, culturel, biologique, génétique, physiologique\n3. l'**émergence** : le système a des propriétés nouvelles, que ses composants n'ont pas quand on les isole ou quand on les agence autrement\n4. les conditionnements organisationnels, qui régissent les complémentarités entre les éléments et l'ordre du système\n5. la dyade **complémentarité / antagonisme** : on agit ensemble pour l'homéostasie, et on se différencie\n6. l'historique de la relation en cours, donc le temps\n\nIl se caractérise par trois propriétés :\n\n1. **La circularité** : la communication passe de l'un à l'autre, les points de vue se répondent, et la nouveauté met le système en mouvement.\n2. **L'influence et le renforcement réciproques** : les partenaires sont interdépendants. Les comportements se perpétuent grâce aux renforcements qui se produisent dans le système.\n3. **Les redondances** : elles permettent d'organiser, de prévoir et de dépenser moins d'énergie.",
       "notions": [
         "REL-C04-N01",
         "REL-C04-N02"
@@ -409,7 +409,7 @@
     {
       "id": "REL-C04-N04",
       "titre": "Approche bidimensionnelle des conflits",
-      "definition": "Deux dimensions (Woodin) :\nValence : tonalité affective du comportement, positive ou négative\nIntensité : force avec laquelle il s'exprime\nCinq comportements :\n① Hostilité : négative, haute intensité\n② Intimité : positive, haute intensité\n③ Détresse : négative, faible intensité\n④ Résolution de problèmes : positive, faible intensité\n⑤ Retrait : négatif, le moins intense\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Deux dimensions (Woodin) :\nValence : tonalité affective du comportement, positive ou négative\nIntensité : force avec laquelle il s'exprime\nCinq comportements :\n① Hostilité : négative, haute intensité\n② Intimité : positive, haute intensité\n③ Détresse : négative, faible intensité\n④ Résolution de problèmes : tonalité affective neutre (tableau du cours), placée du côté positif et à faible intensité sur le schéma\n⑤ Retrait : négatif, le moins intense\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Tonalité et force d'un comportement pendant le conflit.",
       "auteurs": [
         "Woodin (2011)"
@@ -971,8 +971,8 @@
       "bonne": 2,
       "explication": "Le sarcasme rabaisse et humilie l'autre : c'est le mépris, un des plus destructeurs.\nLa critique attaque aussi la personne, mais par le blâme, sans sarcasme : « tu ne ranges jamais rien ».",
       "difficulte": 2,
-      "source": "REL, Axe interactionnel, dia 13 (exemple inventé)",
-      "origine": "generee",
+      "source": "BDQ août 2026, QCM 28 ; REL, Axe interactionnel, dia 13 (exemple inventé)",
+      "origine": "examen",
       "refs": [
         "REL-C04-R04"
       ]
@@ -1442,7 +1442,7 @@
         "Dépressif, avec un sentiment d'abandon"
       ],
       "bonne": 0,
-      "explication": "La lecture le décrit comme étrange, mais « sans caractère pathologique ». La psychose n'éclate qu'à la cinquième étape.\nLa dia 27, elle, écrit « pathologique ». Le mot « inhabituel » convient aux deux : c'est le titre de l'étape.",
+      "explication": "La lecture le décrit comme étrange, mais « sans caractère pathologique » (section 14). La psychose n'éclate qu'à la cinquième étape (section 16).\nLe cours, lui, écrit « pathologique » (section 14). Le mot « inhabituel » convient aux deux : c'est le titre de l'étape.",
       "difficulte": 2,
       "source": "LECTURE Selvini Palazzoli et al. (1988), p. 171 ; REL, Axe interactionnel, dia 27",
       "origine": "generee",
