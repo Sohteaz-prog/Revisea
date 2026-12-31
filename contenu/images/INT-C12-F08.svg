@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 880" width="640" height="880" role="img" aria-label="Développement puis maintien, résumé des deux schémas de Freeman et al. (2002)">
+<title>Développement puis maintien, résumé des deux schémas de Freeman et al. (2002)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="640" height="880" fill="#FFFFFF"/>
+<text x="92" y="34" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">DÉVELOPPEMENT</text>
+<text x="92" y="600" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">MAINTIEN</text>
+<rect x="200" y="10" width="240" height="48" rx="10" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="39.95" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteur précipitant</text>
+<rect x="4" y="100" width="176" height="70" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="92.0" y="130.45" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Émotions, croyances</text>
+<text x="92.0" y="151.45" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sur soi, autrui, monde</text>
+<rect x="212" y="100" width="216" height="70" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="130.45" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Expérience</text>
+<text x="320.0" y="151.45" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anormale</text>
+<rect x="460" y="100" width="176" height="70" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="548.0" y="140.95" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Biais cognitifs</text>
+<rect x="190" y="216" width="260" height="48" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="245.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Recherche d&#x27;une signification</text>
+<rect x="190" y="310" width="260" height="48" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="339.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sélection d&#x27;une explication</text>
+<rect x="200" y="410" width="240" height="64" rx="10" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="449.0" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Croyance menaçante</text>
+<path d="M260,58 L130,96" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M320,58 L320,96" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M380,58 L510,96" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M183,135 L209,135" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M431,135 L457,135" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M320,170 L320,212" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M320,264 L320,306" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M320,358 L320,406" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M92,170 L186,326" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M548,170 L454,326" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="28" y="620" width="168" height="72" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="112.0" y="661.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1. Renforcement</text>
+<rect x="222" y="620" width="196" height="72" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="651.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2. Preuves</text>
+<text x="320.0" y="672.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">qui confirment</text>
+<rect x="444" y="620" width="168" height="72" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="528.0" y="651.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3. Rejet des</text>
+<text x="528.0" y="672.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">preuves contraires</text>
+<rect x="100" y="790" width="160" height="56" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="180.0" y="823.95" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dépression</text>
+<rect x="400" y="790" width="160" height="56" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="480.0" y="823.95" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété</text>
+<path d="M320,618 L320,500" stroke="#7A4CCF" stroke-width="8" fill="none"/>
+<path d="M305,502 l15,-24 l15,24 z" fill="#7A4CCF"/>
+<path d="M150,618 L228,498" stroke="#7A4CCF" stroke-width="8" fill="none"/>
+<path d="M212,494 l28,-16 l-3,32 z" fill="#7A4CCF"/>
+<path d="M490,618 L412,498" stroke="#7A4CCF" stroke-width="8" fill="none"/>
+<path d="M428,494 l-28,-16 l3,32 z" fill="#7A4CCF"/>
+<path d="M200,452 L10,452 L10,818 L96,818" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M440,452 L630,452 L630,818 L564,818" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M200,790 L270,696" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M440,790 L370,696" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M510,790 L524,696" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>
