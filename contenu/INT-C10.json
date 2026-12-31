@@ -4,7 +4,7 @@
   "chapitre": "INT-C10",
   "ordre": 10,
   "titre": "HiTOP",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-31",
   "dernier_id": {
     "notion": 18,
     "question": 16,
@@ -13,7 +13,7 @@
   "cours": [
     {
       "titre": "1. Une réaction aux limites du DSM",
-      "texte": "**HiTOP** veut dire *Hierarchical Taxonomy of Psychopathology* : la **taxonomie hiérarchique de la psychopathologie**. Une taxonomie est une classification.\n\nLe travail commence en **2015**. Le premier modèle est publié en **2017** (Kotov et al., 2017).\n\n#### Les limites du système DSM (et de la CIM)\n\nLa HiTOP réagit à cinq limites :\n\n1. **Tous les troubles mentaux sont des catégories.** Or, il y a des preuves de **continuité** entre normalité et psychopathologie.\n2. **La fiabilité est réduite**, entre classificateurs ou juges, et au test-retest. C'est une conséquence des catégories.\n3. **Les troubles sont considérés comme des conditions indépendantes.** Or, il y a de la **comorbidité**.\n4. **L'hétérogénéité est importante à l'intérieur des catégories.**\n5. **De nombreux patients n'atteignent pas les catégories diagnostiques.** Ils vont dans « autre trouble non spécifié », ou sont dits subcliniques.\n\n#### Fiabilité réduite : est-ce contraire à l'introduction du cours ?\n\nL'introduction dit que le DSM a « plus insisté sur la fidélité que sur la validité ». Ici, on lui reproche une fiabilité réduite. Les deux idées se tiennent : la fidélité était un **but**, et le **résultat** reste insuffisant (lien fait entre deux parties du cours).\n\n**Test-retest** : on obtient le même résultat quand on évalue la même personne une seconde fois.",
+      "texte": "**HiTOP** veut dire *Hierarchical Taxonomy of Psychopathology* : la **taxonomie hiérarchique de la psychopathologie**. Une taxonomie est une classification.\n\nLe travail commence en **2015**. Le premier modèle est publié en **2017** (Kotov et al., 2017).\n\n#### Les limites du système DSM (et de la CIM)\n\nLa HiTOP réagit à cinq limites :\n\n1. Tous les troubles mentaux sont des **catégories**. Or, il y a des preuves de **continuité** entre normalité et psychopathologie.\n2. La **fiabilité** est **réduite**, entre classificateurs ou juges, et au test-retest. C'est une conséquence des catégories.\n3. Les troubles sont considérés comme des conditions **indépendantes**. Or, il y a de la **comorbidité**.\n4. L'**hétérogénéité** est importante à l'intérieur des catégories.\n5. De nombreux patients **n'atteignent pas** les catégories diagnostiques. Ils vont dans « autre trouble non spécifié », ou sont dits subcliniques.\n\n#### Fiabilité, fidélité, validité : quelle différence ?\n\n**Fiabilité** et **fidélité** sont ici deux mots pour la même idée (*reliability* en anglais) : obtient-on le même diagnostic à chaque fois ?\n\n- **Entre juges** : deux cliniciens posent le même diagnostic pour le même patient.\n- **Test-retest** : on obtient le même diagnostic en évaluant la même personne une seconde fois.\n\nLa **validité** pose une autre question : la catégorie correspond-elle à un vrai trouble, bien délimité ?\n\nUn exemple : une balance qui affiche toujours 3 kg de trop est **fidèle**, mais pas **valide**. Elle donne chaque fois le même résultat, et ce résultat est faux.\n\n#### Est-ce contraire à l'introduction du cours ?\n\nNon. L'introduction dit que le DSM a « plus insisté sur la fidélité » que sur la validité. C'était sa **priorité** : des critères précis, pour que les cliniciens soient d'accord entre eux. La HiTOP répond que, même là, le **résultat** reste insuffisant.\n\nPourquoi des catégories réduisent-elles la fiabilité ? À cause du **seuil**. Il faut cinq symptômes pour un épisode dépressif majeur. Si un clinicien en compte cinq et un autre quatre, l'un dit « présent » et l'autre « absent ». Sur une dimension, cinq et quatre restent deux résultats proches.\n\nLe lien avec l'introduction et ces deux exemples sont ajoutés par Claude.\n\n> **Complément (Kotov et al., 2017)** : dans les essais de terrain du DSM-5, 40 % des diagnostics n'atteignaient pas un accord acceptable entre cliniciens. Mesurés comme des dimensions, les mêmes troubles avaient souvent une excellente fiabilité.",
       "notions": [
         "INT-C10-N01",
         "INT-C10-N02"
@@ -29,7 +29,7 @@
     },
     {
       "titre": "2. Les cinq postulats fondamentaux",
-      "texte": "1. Les **diagnostics traditionnels** ont des **limitations importantes**.\n2. Les **concepts dérivés statistiquement** (quantitatifs, par exemple par **analyse factorielle**) peuvent répondre à bon nombre de ces limitations.\n3. Il est utile d'organiser les concepts de manière **hiérarchique**, du **spécifique** au **général**.\n4. La psychopathologie est mieux caractérisée par des **dimensions**.\n5. Seuls les concepts qui ont un **soutien empirique suffisant** devraient être inclus dans le modèle.\n\nL'**analyse factorielle** est une méthode statistique. Elle regroupe les symptômes qui varient ensemble.\n\nLe cours illustre surtout le postulat 3 (sections 3, 4 et 6) et le postulat 4 (section 7).",
+      "texte": "1. Les **diagnostics traditionnels** ont des **limitations importantes**.\n2. Les **concepts dérivés statistiquement** (quantitatifs, par exemple par **analyse factorielle**) peuvent répondre à bon nombre de ces limitations.\n3. Il est utile d'organiser les concepts de manière **hiérarchique**, du **spécifique** au **général**.\n4. La psychopathologie est mieux caractérisée par des **dimensions**.\n5. Seuls les concepts qui ont un **soutien empirique suffisant** devraient être inclus dans le modèle.\n\nL'**analyse factorielle** est une méthode statistique. Elle regroupe les symptômes qui varient ensemble.\n\nRepère : le postulat 1 dit le **problème**. Les postulats 2, 3 et 4 disent **comment y répondre**. Le postulat 5 dit **ce que l'on accepte** dans le modèle.\n\nLe cours illustre surtout le postulat 3 (sections 3, 4 et 6) et le postulat 4 (section 7).",
       "notions": [
         "INT-C10-N03"
       ],
@@ -43,7 +43,7 @@
     },
     {
       "titre": "3. La structure hiérarchique",
-      "texte": "#### Les niveaux\n\n![Les niveaux de la HiTOP. Schéma simplifié d'après Conway et al. (2021) et Gauld et al. (2022).](images/INT-C10-F01.svg)\n\nDu plus général au plus spécifique :\n\n1. **Super-spectre** : le degré de psychopathologie générale¹, ou **facteur p**. La figure en français écrit « dimensions d'ordre élevé ».\n2. **Spectres** : six grands ensembles, qui ressortent des analyses factorielles.¹\n3. **Sous-facteurs** : des groupes de symptômes, comme la peur ou la détresse.¹\n4. **Syndromes / troubles** : des sous-groupes proches des catégories diagnostiques.¹\n5. **Composantes symptomatiques et traits inadaptés**.\n6. **Signes et symptômes**.\n\n#### Trois règles de lecture\n\n1. Les signes et les symptômes sont « **en bas** », le facteur p est « **en haut** ».\n2. Plus on « **remonte** », plus les dimensions sont **larges**.\n3. Plus une dimension est large, plus elle est **riche** en quantité de symptômes.\n\n#### Le modèle complet\n\n![La HiTOP complète, d'après Gauld et al. (2022). Figure reprise du cours. En pointillé : le spectre somatoforme, provisoire.](images/INT-C10-F02.jpg)\n\nLe détail des troubles est en section 12, facultative.\n\nDans la figure, les flèches descendent. Pourtant, la classification est construite à partir du bas (section 8).\n\nLa figure de Conway et al. (2021) montre la même structure, en anglais. Elle s'arrête aux composantes et aux traits, sans ligne à part pour les signes et les symptômes.",
+      "texte": "#### Les niveaux\n\n![Les niveaux de la HiTOP. Schéma simplifié d'après Conway et al. (2021) et Gauld et al. (2022). Les flèches montrent le sens de la construction.](images/INT-C10-F01.svg)\n\nDu plus général au plus spécifique :\n\n1. **Super-spectre** : le degré de psychopathologie générale¹, ou **facteur p**. La grande figure ci-dessous écrit « dimensions d'ordre élevé ».\n2. **Spectres** : six grands ensembles, qui ressortent des analyses factorielles.¹\n3. **Sous-facteurs** : des groupes de symptômes, comme la peur ou la détresse.¹\n4. **Syndromes / troubles** : des sous-groupes proches des catégories diagnostiques.¹\n5. **Composantes symptomatiques et traits inadaptés**.\n6. **Signes et symptômes**.\n\n#### Trois règles de lecture\n\n1. Les signes et les symptômes sont « **en bas** », le facteur p est « **en haut** ».\n2. Plus on « **remonte** », plus les dimensions sont **larges**.\n3. Plus une dimension est large, plus elle est **riche** en quantité de symptômes.\n\n#### Le modèle complet\n\n![La HiTOP complète, d'après Gauld et al. (2022). Figure du cours redessinée à l'identique : touche-la pour l'agrandir. En pointillé : ce qui est provisoire.](images/INT-C10-F02.svg)\n\nLe détail des troubles, avec les sigles expliqués, est en section 12, facultative.\n\nLe détail des troubles n'est pas à apprendre. L'important est de retrouver les **niveaux** et les **six spectres**.\n\n#### Pourquoi les flèches descendent-elles, si l'approche est ascendante ?\n\nLa figure montre la classification **une fois terminée**. Une flèche se lit « **se divise en** » : l'internalisation se divise en peur, détresse, etc. On lit donc du général au spécifique.\n\nLa **construction**, elle, est partie du bas : les symptômes d'abord, puis des groupes de plus en plus larges (section 8). C'est le sens des flèches du premier schéma.\n\n> **Complément (Kotov et al., 2017 ; Conway et al., 2021)** : la figure de 2017, que celle du cours reprend en français, a déjà ces flèches vers le bas. Le texte de l'article décrit pourtant une construction ascendante : les symptômes sont regroupés en syndromes, puis les syndromes en spectres. Conway et al. relient les mêmes niveaux par de simples traits, et écrivent que les spectres se divisent quand on descend. La lecture « se divise en » vient de là : l'article de 2017 n'explique pas ses flèches.",
       "notions": [
         "INT-C10-N04",
         "INT-C10-N05"
@@ -53,13 +53,14 @@
         "¹ Notes de cours, module 11, p. 1"
       ],
       "refs": [
+        "INT-C10-R01",
         "INT-C10-R02",
         "INT-C10-R03"
       ]
     },
     {
       "titre": "4. Le facteur p : la psychopathologie générale",
-      "texte": "Le **facteur p** (*p-factor*) est tout en haut de la hiérarchie : c'est le **super-spectre**. « p » renvoie à psychopathologie.\n\nLe cours en donne trois descriptions :\n\n1. « **Dysfonction, détresse ou démoralisation** communes à toutes les formes de psychopathologie ».\n2. « Une **mauvaise adaptation fonctionnelle** globale ».\n3. « Représentation de la **vulnérabilité générale** à la psychopathologie ou de la **sévérité globale** de la psychopathologie ».\n\nL'idée commune est celle de quelque chose de **partagé par tous les troubles**.\n\n#### À ne pas confondre\n\n- Le **facteur p** (HiTOP) : la psychopathologie en général.\n- Le « **C-factor** » (Abramovitch et al., 2021) : le dysfonctionnement **cognitif**, commun aux troubles.",
+      "texte": "Le **facteur p** (*p-factor*) est tout en haut de la hiérarchie : c'est le **super-spectre**. « p » renvoie à psychopathologie.\n\nLe cours en donne trois descriptions :\n\n1. « **Dysfonction, détresse ou démoralisation** communes à toutes les formes de psychopathologie ».\n2. « Une **mauvaise adaptation fonctionnelle** globale ».\n3. « Représentation de la **vulnérabilité générale** à la psychopathologie ou de la **sévérité globale** de la psychopathologie ».\n\nL'idée commune est celle de quelque chose de **partagé par tous les troubles**.\n\n#### À ne pas confondre avec le « C-factor »\n\nLe « **C-factor** » est vu dans le **chapitre 7**, « Approche transdiagnostique », **section 5**. Le C renvoie à « cognitif ».\n\nRappel : Abramovitch et al. (2021) montrent que le dysfonctionnement cognitif (attention, mémoire, etc.) est lié à la psychopathologie **en général**, et pas à un trouble précis.\n\n- **Facteur p** : la psychopathologie en général.\n- **C-factor** : le dysfonctionnement **cognitif**, commun aux troubles.",
       "notions": [
         "INT-C10-N06"
       ],
@@ -74,7 +75,7 @@
     },
     {
       "titre": "5. Les six spectres",
-      "texte": "1. **Internalisation** (affectivité négative) : émotions négatives **à l'intérieur** de la personne.\n2. **Désorganisation de la pensée** : pensée excentrique, psychose floride, c'est-à-dire manifeste.¹\n3. **Désinhibition externe** : comportements impulsifs attribués à un **manque de contrôle de soi**.\n4. **Externalisation antagoniste** : comportements impulsifs attribués à l'**antagonisme envers les autres** (hostilité, indifférence¹).\n5. **Détachement** : désengagement vis-à-vis des autres.\n6. **Somatoforme** : manifestation de symptômes physiques.\n\n#### Un spectre provisoire\n\nLe spectre **somatoforme** est **provisoire** : il a besoin de plus de recherche. Il est donc en pointillé dans la figure.\n\n> **Complément (Conway et al., 2021)** : les auteurs jugent les cinq autres spectres particulièrement bien validés. Le soutien du somatoforme est plus modeste.\n\n#### Deux spectres impulsifs, une différence\n\nDans les deux cas, les comportements sont **impulsifs**. Ce qui change, c'est ce à quoi on les attribue :\n\n- un manque de **contrôle de soi** : désinhibition externe ;\n- un antagonisme **envers les autres** : externalisation antagoniste.\n\n#### Les mêmes spectres, d'autres noms\n\nLes figures du cours emploient parfois d'autres mots :\n\n- « Désinhibition externe » y devient « **externalisation désinhibée** ».\n- « Désorganisation de la pensée » y devient « **troubles de la pensée** ».",
+      "texte": "1. **Internalisation** (affectivité négative) : émotions négatives **à l'intérieur** de la personne.\n2. **Désorganisation de la pensée** : pensée excentrique, psychose floride, c'est-à-dire manifeste.¹\n3. **Désinhibition externe** : comportements impulsifs attribués à un **manque de contrôle de soi**.\n4. **Externalisation antagoniste** : comportements impulsifs attribués à l'**antagonisme envers les autres** (hostilité, indifférence¹).\n5. **Détachement** : désengagement vis-à-vis des autres.\n6. **Somatoforme** : manifestation de symptômes physiques.\n\n#### Un spectre provisoire\n\nLe spectre **somatoforme** est **provisoire** : il a besoin de plus de recherche. Il est donc en pointillé dans le modèle complet de la section 3.\n\n> **Complément (Conway et al., 2021)** : les auteurs jugent les cinq autres spectres particulièrement bien validés. Le soutien du somatoforme est plus modeste.\n\n#### Deux spectres impulsifs, une différence\n\nDans les deux cas, les comportements sont **impulsifs**. Ce qui change, c'est ce à quoi on les attribue :\n\n- un manque de **contrôle de soi** : désinhibition externe ;\n- un antagonisme **envers les autres** : externalisation antagoniste.\n\n#### Les mêmes spectres, d'autres noms\n\nLa figure de la section 3 emploie d'autres mots :\n\n- « Désinhibition externe » y devient « **externalisation désinhibée** ».\n- « Désorganisation de la pensée » y devient « **troubles de la pensée** ».",
       "notions": [
         "INT-C10-N07",
         "INT-C10-N08",
@@ -91,7 +92,7 @@
     },
     {
       "titre": "6. Exemple de hiérarchie : l'anxiété sociale (Conway et al., 2021)",
-      "texte": "Cet exemple illustre le postulat 3 : aller du **spécifique** au **général**.\n\n![L'anxiété sociale, organisée de façon hiérarchique. Redessiné d'après Conway et al. (2021), libellés traduits.](images/INT-C10-F03.svg)\n\n#### De bas en haut\n\n1. **Des expériences précises**, qui provoquent une peur ou un malaise forts. Par exemple : manger en étant observé, rencontrer de nouvelles personnes.\n2. **Deux groupes** : l'anxiété de **performance** et l'anxiété liée aux **interactions sociales**.\n3. **L'anxiété sociale**.\n\n#### Et au-dessus ?\n\nL'anxiété sociale, ou phobie sociale, appartient au sous-facteur **peur**.¹ Celui-ci appartient au spectre **internalisation**, puis au **facteur p**.",
+      "texte": "Cet exemple illustre le postulat 3 : aller du **spécifique** au **général**.\n\n![L'anxiété sociale, organisée de façon hiérarchique. Redessiné d'après Conway et al. (2021), libellés traduits.](images/INT-C10-F03.svg)\n\n#### De bas en haut\n\n1. **Des expériences précises**, qui provoquent une peur ou un malaise forts. Par exemple : manger en étant observé, rencontrer de nouvelles personnes.\n2. Deux groupes : l'anxiété de **performance** et l'anxiété liée aux **interactions sociales**.\n3. **L'anxiété sociale**.\n\n#### Et au-dessus ?\n\nL'anxiété sociale, ou phobie sociale, appartient au sous-facteur **peur**.¹ Ce sous-facteur appartient au spectre **internalisation**, puis au **facteur p**.",
       "notions": [
         "INT-C10-N10"
       ],
@@ -120,13 +121,14 @@
     },
     {
       "titre": "8. Une approche ascendante, à l'inverse du DSM",
-      "texte": "#### HiTOP : ascendante (*bottom-up*)\n\nLa hiérarchisation impose que **chaque niveau inférieur soit contenu dans le niveau supérieur**. On part des signes et des symptômes, et on **remonte** vers des dimensions plus larges.\n\n#### DSM : descendante (*top-down*)\n\n1. Les catégories sont **d'abord créées**, par **consensus entre experts-cliniciens**.\n2. **Ensuite**, elles sont validées sur des **échantillons cliniques**.\n\n#### Pour les retenir\n\n| Classification | Point de départ |\n|---|---|\n| **HiTOP**, ascendante | Les symptômes, regroupés par la statistique |\n| **DSM**, descendante | Les catégories, décidées par des experts |\n\n#### Attention au piège\n\nLa **construction** de la HiTOP est ascendante. Mais le clinicien peut l'**utiliser** en partant du haut, puis descendre « en cascade » (section suivante).",
+      "texte": "#### HiTOP : ascendante (*bottom-up*)\n\nLa hiérarchisation impose que **chaque niveau inférieur soit contenu dans le niveau supérieur**. On part des signes et des symptômes, et on **remonte** vers des dimensions plus larges.\n\n#### DSM : descendante (*top-down*)\n\n1. Les catégories sont **d'abord créées**, par **consensus entre experts-cliniciens**.\n2. **Ensuite**, elles sont validées sur des **échantillons cliniques**.\n\n#### Pour les retenir\n\n| Classification | Point de départ |\n|---|---|\n| **HiTOP**, ascendante | Les symptômes, regroupés par la **statistique** |\n| **DSM**, descendante | Les catégories, décidées par des **experts** |\n\n#### Construire et utiliser : deux sens différents\n\nLa **construction** de la HiTOP est ascendante. Mais le clinicien peut l'**utiliser** en partant du haut, puis descendre « en cascade » (section suivante).\n\n#### Et « transdiagnostique » ?\n\nLa HiTOP l'est aussi : ses dimensions dépassent les diagnostics, et la page officielle du cours parle de « traits transdiagnostiques ». Mais ce mot dit **ce qu'elle décrit**. « Ascendante » dit **comment elle est construite**.\n\nÀ l'examen, si les deux mots sont proposés, regarde ce que demande l'énoncé. S'il ne précise rien, « **ascendante** » est le mot que le cours emploie pour qualifier l'approche de la HiTOP.",
       "notions": [
         "INT-C10-N12"
       ],
       "sources": [
         "INT, HiTOP, dia 17",
-        "Notes de cours, module 11, p. 3"
+        "Notes de cours, module 11, p. 3",
+        "Engagements pédagogiques 2026-2027"
       ],
       "refs": [
         "INT-C10-R03"
@@ -134,7 +136,7 @@
     },
     {
       "titre": "9. Deux avantages cliniques de la hiérarchie",
-      "texte": "#### 1. Mieux prendre en compte la comorbidité\n\nOn pourrait choisir une **dimension** qui regroupe convenablement les symptômes.\n\n**Exemple** : un patient présente un **épisode dépressif majeur** et un **trouble panique**.\n\n- **Avec le DSM** : ce sont deux troubles, donc une comorbidité.\n- **Avec la HiTOP** : le trouble panique ne serait pas considéré comme « comorbide ». Les deux troubles feraient partie d'une même dimension supérieure, l'**internalisation**.\n\nDans la figure, l'épisode dépressif majeur est sous le sous-facteur **détresse**, et le trouble panique sous le sous-facteur **peur**. Ils se rejoignent un niveau plus haut, dans l'internalisation.\n\nL'approche par réseau répond aussi à la comorbidité¹, mais autrement : par des symptômes « **pont** » entre les troubles (lien fait entre deux parties du cours).\n\n#### 2. Permettre une approche plus fine, ou sophistiquée\n\nLe clinicien pourrait procéder « **en cascade** », vers le bas :\n\n1. Il utilise d'abord l'un des niveaux les **plus élevés**. Par exemple, le facteur p permet d'affirmer que le patient relève de la psychiatrie.\n2. Il **affine** ensuite son diagnostic et sa prise en charge, vers des niveaux plus spécifiques.",
+      "texte": "#### 1. Mieux prendre en compte la comorbidité\n\nOn pourrait choisir une **dimension** qui regroupe convenablement les symptômes.\n\nExemple : un patient présente un **épisode dépressif majeur** et un **trouble panique**.\n\n- **Avec le DSM** : ce sont deux troubles, donc une comorbidité.\n- **Avec la HiTOP** : le trouble panique ne serait pas considéré comme « comorbide ». Les deux troubles feraient partie d'une même dimension supérieure, l'**internalisation**.\n\n![L'épisode dépressif majeur et le trouble panique, réunis dans l'internalisation. Extrait simplifié du modèle complet ; mêmes couleurs que les flèches du cours : rouge, bleu et violet.](images/INT-C10-F07.svg)\n\nL'épisode dépressif majeur est dans le sous-facteur **détresse**, le trouble panique dans le sous-facteur **peur**. Détresse et peur se rejoignent un niveau plus haut, dans l'**internalisation**.\n\nL'approche par réseau répond aussi à la comorbidité¹, mais autrement : par des symptômes « **pont** » entre les troubles (lien fait entre deux parties du cours).\n\n#### 2. Permettre une approche plus fine, ou sophistiquée\n\nLe clinicien pourrait procéder « **en cascade** », vers le bas :\n\n1. Il utilise d'abord l'un des niveaux les **plus élevés**. Par exemple, le facteur p permet d'affirmer que le patient relève de la psychiatrie.\n2. Il **affine** ensuite son diagnostic et sa prise en charge, vers des niveaux plus spécifiques.",
       "notions": [
         "INT-C10-N13",
         "INT-C10-N14"
@@ -150,7 +152,7 @@
     },
     {
       "titre": "10. HiTOP et DSM",
-      "texte": "![La HiTOP et les troubles du DSM. Figure reprise du cours, d'après Conway et al. (2021).](images/INT-C10-F05.jpg)\n\nLa figure place les troubles du DSM, un par un, **sous** la structure de la HiTOP. Chaque trouble a la couleur du spectre auquel il se rattache.\n\n#### Ce que l'on voit\n\n- Le DSM a **beaucoup de cases**, et beaucoup d'entre elles sont **proches** par leurs symptômes.¹\n- La HiTOP **regroupe** ces cases voisines dans des dimensions de plus en plus larges.\n\n#### Les différences\n\n**DSM**\n\n- Des **catégories** : présent ou absent.\n- Une construction **descendante**, par consensus d'experts.\n- Des troubles considérés comme **indépendants**.\n\n**HiTOP**\n\n- Des **dimensions**.\n- Une construction **ascendante**, à partir d'analyses statistiques.\n- Des troubles **reliés** dans une hiérarchie.",
+      "texte": "![La HiTOP et les troubles du DSM. Figure reprise du cours, d'après Conway et al. (2021).](images/INT-C10-F05.jpg)\n\nLa figure place les troubles du DSM, un par un, sous la structure de la HiTOP. Chaque trouble a la couleur du spectre auquel il se rattache.\n\n#### Ce que l'on voit\n\n- Le DSM a **beaucoup de cases**, et beaucoup d'entre elles sont **proches** par leurs symptômes.¹\n- La HiTOP **regroupe** ces cases voisines dans des dimensions de plus en plus larges.\n\n#### Les différences\n\n**DSM**\n\n- Des **catégories** : présent ou absent.\n- Une construction **descendante**, par **consensus d'experts**.\n- Des troubles considérés comme **indépendants**.\n\n**HiTOP**\n\n- Des **dimensions**.\n- Une construction **ascendante**, à partir d'**analyses statistiques**.\n- Des troubles **reliés** dans une hiérarchie.",
       "notions": [
         "INT-C10-N15"
       ],
@@ -166,7 +168,7 @@
     },
     {
       "titre": "11. HiTOP et RDoC",
-      "texte": "#### Comparer les deux cadres\n\n**Ce qu'ils ont en commun**\n\n- Ils sont nés des **limites du DSM**.\n- Ils utilisent des **dimensions**.\n- Ils dépassent les catégories diagnostiques.\n\n**RDoC**\n\n- C'est un cadre de **recherche**.\n- Il part de **domaines de fonctionnement** et de mécanismes, biologiques et psychologiques.\n- Sa forme est une **matrice** : six domaines, croisés avec des unités d'analyse.\n\n**HiTOP**\n\n- C'est une **classification** (taxonomie).\n- Elle part des **signes et des symptômes**, regroupés par la statistique.\n- Sa forme est une **hiérarchie** : des symptômes au facteur p.\n\n> **Complément (Michelini et al., 2021)** : les auteurs jugent les deux cadres complémentaires. Le RDoC peut éclairer les bases des dimensions de la HiTOP. La HiTOP peut donner à la recherche du RDoC des cibles cliniques solides. Les dimensions du RDoC viennent d'un consensus d'experts, celles de la HiTOP de la statistique.\n\n#### Leurs liens (Michelini et al., 2021)\n\n![Associations principales entre les spectres de la HiTOP et les domaines du RDoC. Redessiné d'après Michelini et al. (2021), libellés traduits.](images/INT-C10-F06.svg)\n\n- **Internalisation** : association **positive** avec la valence négative. Association positive et négative avec l'éveil et la régulation, selon l'aspect étudié.\n- **Externalisation antagoniste** et **détachement** : association **négative** avec les processus sociaux.\n- **Désorganisation de la pensée** : association **négative** avec les processus sociaux et la cognition.\n- **Externalisation désinhibée** : association **négative** avec la cognition. Association positive et négative avec la valence positive.\n- **Somatoforme** et **sensoriel-moteur** : aucun lien dans la figure, les deux sont en pointillé.\n\n**Un lien à retenir** : l'**internalisation** (émotions négatives) va avec la **valence négative** (peur, anxiété, perte).",
+      "texte": "#### Comparer les deux cadres\n\n**Ce qu'ils ont en commun**\n\n- Ils sont nés des **limites du DSM**.\n- Ils utilisent des **dimensions**.\n- Ils dépassent les catégories diagnostiques : ils sont **transdiagnostiques**.\n\n**RDoC**\n\n- C'est un cadre de **recherche**.\n- Il part de **domaines de fonctionnement** et de mécanismes, biologiques et psychologiques.\n- Sa forme est une **matrice** : six domaines, croisés avec des unités d'analyse.\n\n**HiTOP**\n\n- C'est une **classification** (taxonomie).\n- Elle part des **signes et des symptômes**, regroupés par la statistique.\n- Sa forme est une **hiérarchie** : des symptômes au facteur p.\n\n> **Complément (Michelini et al., 2021)** : les auteurs jugent les deux cadres complémentaires. Le RDoC peut éclairer les bases des dimensions de la HiTOP. La HiTOP peut donner à la recherche du RDoC des cibles cliniques solides. Les dimensions du RDoC viennent d'un consensus d'experts, celles de la HiTOP de la statistique.\n\n#### Leurs liens (Michelini et al., 2021)\n\n![Associations principales entre les spectres de la HiTOP et les domaines du RDoC. Redessiné d'après Michelini et al. (2021), libellés traduits.](images/INT-C10-F06.svg)\n\n- **Internalisation** : association **positive** avec la valence négative. Association positive et négative avec l'éveil et la régulation, selon l'aspect étudié.\n- **Externalisation antagoniste** et **détachement** : association **négative** avec les processus sociaux.\n- **Désorganisation de la pensée** : association **négative** avec les processus sociaux et la cognition.\n- **Externalisation désinhibée** : association **négative** avec la cognition. Association positive et négative avec la valence positive.\n- **Somatoforme** et **sensoriel-moteur** : aucun lien dans la figure, les deux sont en pointillé.\n\nUn lien à retenir : l'**internalisation** (émotions négatives) va avec la **valence négative** (peur, anxiété, perte).",
       "notions": [
         "INT-C10-N16",
         "INT-C10-N17"
@@ -182,7 +184,7 @@
     },
     {
       "titre": "12. Facultatif · Quels troubles dans quel spectre ?",
-      "texte": "**Cette section est facultative.** Elle recopie en texte la figure de Gauld et al. (2022), projetée sans commentaire écrit. Aucune question ne porte sur ce détail.\n\n#### Internalisation\n\n- **Troubles sexuels** : diminution du désir, troubles de l'intérêt pour l'activité sexuelle, fonction orgasmique, douleur sexuelle.\n- **Troubles alimentaires** : anorexie mentale, boulimie, accès hyperphagiques.\n- **Peur** : phobie sociale, agoraphobie, phobie spécifique, anxiété de séparation, trouble panique, TOC.\n- **Détresse** : épisode dépressif majeur, dysthymie, trouble anxieux généralisé, état de stress post-traumatique, personnalité état-limite.\n- **Manie** : trouble bipolaire de type I et II. Ce sous-facteur est aussi relié à la désorganisation de la pensée, en pointillé dans les deux cas.\n\n#### Désorganisation de la pensée\n\n- Trouble du spectre de la schizophrénie, trouble de l'humeur avec psychose.\n- Personnalités schizotypique, schizoïde, paranoïde.\n\n#### Désinhibition externe\n\n- **Abus de substance** : trouble de l'usage d'une substance.\n- **Comportement antisocial** : personnalité antisociale, troubles des conduites, TOP, TDAH, trouble explosif intermittent. Ce sous-facteur appartient aussi à l'externalisation antagoniste.\n\n« TOP » désigne le trouble oppositionnel avec provocation.\n\n#### Externalisation antagoniste\n\n- Personnalités narcissique, histrionique, paranoïde, état-limite.\n\n#### Détachement\n\n- Personnalités schizoïde, évitante, histrionique. Pour la dernière, un signe « – » indique un lien inverse.\n\n#### Somatoforme (provisoire)\n\n- Trouble à symptomatologie somatique, « trouble anxieux ».\n\n> **Écart entre les deux figures du cours** : là où Gauld et al. (2022) écrivent « trouble anxieux » dans le spectre somatoforme, Conway et al. (2021) écrivent *Illness Anxiety Disorder*, la crainte excessive d'avoir une maladie. C'est plus logique pour ce spectre. Les deux figures diffèrent aussi sur quelques troubles : Conway et al. ajoutent la personnalité dépendante au détachement, et placent la personnalité schizoïde seulement dans ce spectre.",
+      "texte": "Cette section est **facultative**. Elle recopie en texte la grande figure de la section 3, avec les sigles écrits en entier. Aucune question ne porte sur ce détail.\n\n« TP » veut dire trouble de la personnalité.\n\n#### Internalisation\n\n- **Troubles sexuels** : diminution du désir, troubles de l'intérêt pour l'activité sexuelle, fonction orgasmique, douleur sexuelle.\n- **Troubles alimentaires** : anorexie mentale, boulimie, accès hyperphagiques.\n- **Peur** : phobie sociale, agoraphobie, phobie spécifique, anxiété de séparation, trouble panique, trouble obsessionnel compulsif (TOC).\n- **Détresse** : épisode dépressif majeur (EDM), dysthymie, trouble anxieux généralisé (TAG), état de stress post-traumatique (ESPT), personnalité état-limite.\n- **Manie** : trouble bipolaire de type I et II. Ce sous-facteur est aussi relié à la désorganisation de la pensée, en pointillé dans les deux cas.\n\n#### Désorganisation de la pensée\n\n- Trouble du spectre de la schizophrénie, trouble de l'humeur avec psychose.\n- Personnalités schizotypique, schizoïde, paranoïde.\n\n#### Désinhibition externe\n\n- **Abus de substance** : trouble de l'usage d'une substance.\n- **Comportement antisocial** : personnalité antisociale, troubles des conduites, trouble oppositionnel avec provocation (TOP), trouble déficit de l'attention avec ou sans hyperactivité (TDAH), trouble explosif intermittent. Ce sous-facteur appartient aussi à l'externalisation antagoniste.\n\n#### Externalisation antagoniste\n\n- Personnalités narcissique, histrionique, paranoïde, état-limite.\n\n#### Détachement\n\n- Personnalités schizoïde, évitante, histrionique. Pour la dernière, un signe « – » indique un lien inverse.\n\n#### Somatoforme (provisoire)\n\n- Trouble à symptomatologie somatique, « trouble anxieux » (voir plus bas).\n\n#### « Trouble anxieux » dans le somatoforme\n\nC'est très probablement une **erreur de traduction** dans la figure en français. La figure d'origine (Kotov et al., 2017) écrit *Illness Anxiety Disorder* : l'anxiété liée à la maladie, c'est-à-dire la crainte excessive d'être malade. Les troubles anxieux, eux, sont dans l'internalisation.\n\n#### Une autre figure du cours\n\nLa figure de Conway et al. (2021), en section 10, diffère sur quelques troubles. Elle ajoute la personnalité dépendante au détachement, et place la personnalité schizoïde seulement dans ce spectre.",
       "notions": [
         "INT-C10-N18"
       ],
@@ -190,6 +192,7 @@
         "INT, HiTOP, dias 5-6, 9, 19-21, 26"
       ],
       "refs": [
+        "INT-C10-R01",
         "INT-C10-R02",
         "INT-C10-R03"
       ]
@@ -198,7 +201,8 @@
   "references": [
     {
       "id": "INT-C10-R01",
-      "citation": "Kotov, R., Krueger, R. F., Watson, D., Achenbach, T. M., Althoff, R. R., Bagby, R. M., et al. (2017). The Hierarchical Taxonomy of Psychopathology (HiTOP): a dimensional alternative to traditional nosologies. *Journal of Abnormal Psychology*, 126(4), 454-477."
+      "citation": "Kotov, R., Krueger, R. F., Watson, D., Achenbach, T. M., Althoff, R. R., Bagby, R. M., et al. (2017). The Hierarchical Taxonomy of Psychopathology (HiTOP): a dimensional alternative to traditional nosologies. *Journal of Abnormal Psychology*, 126(4), 454-477.",
+      "lien": "https://doi.org/10.1037/abn0000258"
     },
     {
       "id": "INT-C10-R02",
@@ -229,7 +233,7 @@
     {
       "id": "INT-C10-N01",
       "titre": "HiTOP",
-      "definition": "Taxonomie hiérarchique de la psychopathologie (Hierarchical Taxonomy of Psychopathology).\nTravail commencé en 2015, premier modèle publié en 2017 (Kotov et al., 2017).\nC'est une classification dimensionnelle, en réaction aux limites du DSM et de la CIM.",
+      "definition": "Taxonomie hiérarchique de la psychopathologie (Hierarchical Taxonomy of Psychopathology).\nTravail commencé en 2015, premier modèle publié en 2017 (Kotov et al., 2017).\nC'est une classification en dimensions, construite par la statistique, en réaction aux limites du DSM et de la CIM.",
       "idee_cle": "Une classification en dimensions, organisée en hiérarchie.",
       "auteurs": [
         "Kotov et al. (2017)"
@@ -253,7 +257,7 @@
     {
       "id": "INT-C10-N02",
       "titre": "Limites du DSM selon la HiTOP",
-      "definition": "① Des catégories, malgré les preuves de continuité entre normalité et psychopathologie\n② Fiabilité réduite (inter-juges, test-retest)\n③ Troubles dits indépendants, malgré la comorbidité\n④ Hétérogénéité importante dans les catégories\n⑤ De nombreux patients n'atteignent pas les catégories",
+      "definition": "① Des catégories, malgré les preuves de continuité entre normalité et psychopathologie\n② Fiabilité, ou fidélité, réduite (inter-juges, test-retest)\n③ Troubles dits indépendants, malgré la comorbidité\n④ Hétérogénéité importante dans les catégories\n⑤ De nombreux patients n'atteignent pas les catégories",
       "idee_cle": "Des boîtes trop rigides pour la réalité clinique.",
       "sources": [
         "INT, HiTOP, dia 2",
@@ -336,7 +340,7 @@
         "INT-C10-N07",
         "INT-C10-N14"
       ],
-      "pieges": "À ne pas confondre avec le « C-factor », qui concerne le dysfonctionnement cognitif.",
+      "pieges": "À ne pas confondre avec le « C-factor » (chapitre 7, section 5), qui concerne le dysfonctionnement cognitif.",
       "refs": [
         "INT-C10-R02"
       ]
@@ -395,7 +399,7 @@
     {
       "id": "INT-C10-N10",
       "titre": "Anxiété sociale, exemple de hiérarchie",
-      "definition": "Expériences précises → anxiété de performance ou anxiété liée aux interactions sociales → anxiété sociale.\nAu-dessus : sous-facteur peur, spectre internalisation, facteur p.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "De bas en haut :\n① des expériences précises\n② l'anxiété de performance et l'anxiété liée aux interactions sociales\n③ l'anxiété sociale\nAu-dessus : sous-facteur peur, spectre internalisation, facteur p.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Du comportement précis à la dimension large.",
       "auteurs": [
         "Conway et al. (2021)"
@@ -450,7 +454,7 @@
         "INT-C10-N14",
         "INT-C10-N15"
       ],
-      "pieges": "La construction de la HiTOP est ascendante, même si le clinicien peut l'utiliser en cascade vers le bas.",
+      "pieges": "La construction de la HiTOP est ascendante, même si le clinicien peut l'utiliser en cascade vers le bas. « Transdiagnostique » est vrai aussi, mais ne décrit pas la construction.",
       "refs": [
         "INT-C10-R03"
       ]
@@ -458,7 +462,7 @@
     {
       "id": "INT-C10-N13",
       "titre": "HiTOP et comorbidité",
-      "definition": "On pourrait choisir une dimension qui regroupe convenablement les symptômes.\nExemple : trouble panique et épisode dépressif majeur ne seraient plus deux troubles « comorbides », mais feraient partie d'une même dimension, l'internalisation.",
+      "definition": "On pourrait choisir une dimension qui regroupe convenablement les symptômes.\nExemple : trouble panique et épisode dépressif majeur ne seraient plus deux troubles « comorbides », mais feraient partie d'une même dimension, l'internalisation.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Deux troubles, une dimension supérieure.",
       "auteurs": [
         "Gauld et al. (2022)"
@@ -479,7 +483,7 @@
     {
       "id": "INT-C10-N14",
       "titre": "Diagnostic « en cascade »",
-      "definition": "Le clinicien part d'un niveau élevé (le facteur p, qui dit que le patient relève de la psychiatrie), puis affine son diagnostic et sa prise en charge vers le bas.",
+      "definition": "Le clinicien part d'un niveau élevé (le facteur p, qui dit que le patient relève de la psychiatrie), puis affine son diagnostic et sa prise en charge vers le bas.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Du général au précis, pour une approche plus fine.",
       "sources": [
         "INT, HiTOP, dia 22",
@@ -494,7 +498,7 @@
     {
       "id": "INT-C10-N15",
       "titre": "HiTOP et DSM",
-      "definition": "DSM : catégories, construction descendante, troubles indépendants.\nHiTOP : dimensions, construction ascendante, troubles reliés dans une hiérarchie.\nLes nombreuses cases du DSM, souvent proches, se regroupent sous les spectres de la HiTOP.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "DSM : catégories, décidées par consensus d'experts, troubles indépendants.\nHiTOP : dimensions, tirées d'analyses statistiques, troubles reliés dans une hiérarchie.\nLes nombreuses cases du DSM, souvent proches, se regroupent sous les spectres de la HiTOP.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Des cases séparées ou des dimensions emboîtées.",
       "auteurs": [
         "Conway et al. (2021)"
@@ -584,7 +588,7 @@
         "Transversale"
       ],
       "bonne": 0,
-      "explication": "Chaque niveau inférieur est contenu dans le niveau supérieur : on part des symptômes et on remonte (bottom-up).\nL'approche descendante est celle du DSM : des catégories créées par consensus d'experts, puis validées. La HiTOP dépasse les catégories, mais « transdiagnostique » ne décrit pas sa construction.",
+      "explication": "Chaque niveau inférieur est contenu dans le niveau supérieur : on part des symptômes et on remonte, « bottom-up » (section 8).\nL'approche descendante est celle du DSM : des catégories créées par consensus d'experts, puis validées.\nLa HiTOP est bien transdiagnostique aussi : ses dimensions dépassent les diagnostics. Mais ce mot dit ce qu'elle décrit, pas comment elle est construite.",
       "difficulte": 1,
       "source": "BDQ août 2026, QCM 33, énoncé précisé ; INT, HiTOP, dia 17",
       "origine": "examen",
@@ -596,11 +600,11 @@
       "id": "INT-C10-Q002",
       "notion": "INT-C10-N01",
       "type": "flash",
-      "enonce": "Qu'est-ce que la HiTOP ? Donne le sens du nom et ce qui la distingue du DSM.",
-      "reponse": "Taxonomie hiérarchique de la psychopathologie.\nUne classification faite de dimensions organisées en hiérarchie, et non de catégories.",
-      "explication": "Premier modèle publié en 2017 (Kotov et al., 2017), en réaction aux limites du DSM et de la CIM.",
+      "enonce": "Que signifie HiTOP, et quelles sont ses deux grandes différences avec le DSM ?",
+      "reponse": "Taxonomie hiérarchique de la psychopathologie\n① Des dimensions, et non des catégories\n② Construite par la statistique, et non par consensus d'experts",
+      "explication": "Taxonomie : classification (section 1).\n① Les dimensions sont organisées en hiérarchie, du spécifique au général (section 3).\n② La HiTOP part des symptômes, regroupés par analyse factorielle ; dans le DSM, des experts créent d'abord les catégories (section 8).\nPremier modèle publié en 2017 (Kotov et al., 2017), en réaction aux limites du DSM et de la CIM.",
       "difficulte": 1,
-      "source": "INT, HiTOP, dias 1-3",
+      "source": "INT, HiTOP, dias 1-3, 17",
       "origine": "generee",
       "refs": [
         "INT-C10-R01"
@@ -612,7 +616,7 @@
       "type": "flash",
       "enonce": "Quels sont les six spectres de la HiTOP ?",
       "reponse": "① Internalisation\n② Désorganisation de la pensée\n③ Désinhibition externe\n④ Externalisation antagoniste\n⑤ Détachement\n⑥ Somatoforme",
-      "explication": "Internalisation : émotions négatives à l'intérieur de la personne.\nLe somatoforme est provisoire.\n« Désinhibition externe » est appelée « externalisation désinhibée » dans la figure.",
+      "explication": "Définitions : section 5.\nRepère : ① ce que l'on ressent, ② ce que l'on pense, ③ et ④ ce que l'on fait, ⑤ le lien aux autres, ⑥ le corps.\n③ et ④ sont deux formes d'impulsivité : manque de contrôle de soi, ou antagonisme envers les autres.\nLe somatoforme est provisoire. « Désinhibition externe » s'appelle aussi « externalisation désinhibée ».",
       "difficulte": 2,
       "source": "INT, HiTOP, dia 16",
       "origine": "generee"
@@ -622,8 +626,8 @@
       "notion": "INT-C10-N03",
       "type": "flash",
       "enonce": "Quels sont les cinq postulats fondamentaux de la HiTOP ?",
-      "reponse": "① Les diagnostics traditionnels sont limités.\n② Des concepts dérivés statistiquement peuvent y répondre.\n③ Organisation hiérarchique\n④ Dimensions\n⑤ Soutien empirique suffisant",
-      "explication": "Hiérarchique : du spécifique au général.\nConcepts dérivés statistiquement : par exemple par analyse factorielle.\nPour « Connu », quatre postulats suffisent.",
+      "reponse": "① Diagnostics traditionnels limités\n② Concepts dérivés statistiquement\n③ Organisation hiérarchique\n④ Dimensions\n⑤ Soutien empirique suffisant",
+      "explication": "Repère : ① le problème ; ②, ③ et ④ comment y répondre ; ⑤ ce que l'on accepte dans le modèle (section 2).\nConcepts dérivés statistiquement : par exemple par analyse factorielle, qui regroupe les symptômes variant ensemble.\nHiérarchique : du spécifique au général.\nPour « Connu », quatre postulats suffisent.",
       "difficulte": 3,
       "source": "INT, HiTOP, dia 3",
       "origine": "generee"
@@ -634,7 +638,7 @@
       "type": "flash",
       "enonce": "Que représente le facteur p dans la HiTOP, et où se trouve-t-il ?",
       "reponse": "La psychopathologie générale, commune à tous les troubles.\nIl est tout en haut de la hiérarchie : c'est le super-spectre.",
-      "explication": "Le cours le décrit comme une dysfonction, une détresse ou une démoralisation communes, une mauvaise adaptation globale, ou une vulnérabilité générale.",
+      "explication": "Le cours le décrit comme une dysfonction, une détresse ou une démoralisation communes, une mauvaise adaptation globale, ou une vulnérabilité générale (section 4).\nÀ ne pas confondre avec le « C-factor », le dysfonctionnement cognitif commun aux troubles (chapitre 7, section 5).",
       "difficulte": 1,
       "source": "INT, HiTOP, dias 13-14",
       "origine": "generee",
@@ -648,7 +652,7 @@
       "type": "flash",
       "enonce": "Cite les niveaux de la HiTOP, du plus général au plus spécifique.",
       "reponse": "① Super-spectre (facteur p)\n② Spectres\n③ Sous-facteurs\n④ Syndromes / troubles\n⑤ Composantes et traits inadaptés\n⑥ Signes et symptômes",
-      "explication": "Plus on remonte, plus les dimensions sont larges et riches en symptômes.",
+      "explication": "Repère : du plus large au plus précis. Plus on remonte, plus les dimensions sont larges et riches en symptômes (section 3).\nExemple : facteur p, internalisation, peur, phobie sociale, anxiété de performance, peur de manger en étant observé.",
       "difficulte": 2,
       "source": "INT, HiTOP, dias 4-5, 17",
       "origine": "generee",
@@ -662,8 +666,8 @@
       "notion": "INT-C10-N12",
       "type": "flash",
       "enonce": "Pourquoi dit-on que la HiTOP est « ascendante » et le DSM « descendant » ?",
-      "reponse": "HiTOP : on part des symptômes ; chaque niveau est contenu dans le niveau supérieur.\nDSM : des experts créent les catégories, puis on les valide sur des échantillons cliniques.",
-      "explication": "Bottom-up : du bas vers le haut. Top-down : du haut vers le bas.",
+      "reponse": "HiTOP : on part des symptômes, et on remonte\nDSM : des experts créent les catégories, puis on les valide",
+      "explication": "Bottom-up : du bas vers le haut. Top-down : du haut vers le bas (section 8).\nHiTOP : chaque niveau inférieur est contenu dans le niveau supérieur.\nDSM : la validation se fait sur des échantillons cliniques.",
       "difficulte": 2,
       "source": "INT, HiTOP, dia 17",
       "origine": "generee",
@@ -683,7 +687,7 @@
         "Un seul trouble, car la dépression cause le trouble panique"
       ],
       "bonne": 1,
-      "explication": "Les deux troubles font partie d'une même dimension supérieure, l'internalisation. Le trouble panique n'est donc plus « comorbide ».\nParler de deux troubles indépendants, c'est la logique du DSM.",
+      "explication": "Les deux troubles font partie d'une même dimension supérieure, l'internalisation. Le trouble panique n'est donc plus « comorbide » (section 9).\nIl suffit de connaître les six spectres : l'internalisation regroupe les émotions négatives à l'intérieur de la personne, le détachement est un désengagement vis-à-vis des autres (section 5). La liste des troubles de chaque spectre n'est pas à apprendre.\nParler de deux troubles indépendants, c'est la logique du DSM.",
       "difficulte": 2,
       "source": "INT, HiTOP, dia 18",
       "origine": "generee",
@@ -704,7 +708,7 @@
         "La désorganisation de la pensée"
       ],
       "bonne": 2,
-      "explication": "C'est la désinhibition externe, ou externalisation désinhibée.\nDans l'externalisation antagoniste, les comportements sont aussi impulsifs, mais attribués à l'antagonisme envers les autres.",
+      "explication": "C'est la désinhibition externe, ou externalisation désinhibée (section 5).\nDans l'externalisation antagoniste, les comportements sont aussi impulsifs, mais attribués à l'antagonisme envers les autres.",
       "difficulte": 2,
       "source": "INT, HiTOP, dia 16",
       "origine": "generee"
@@ -721,7 +725,7 @@
         "La désorganisation de la pensée"
       ],
       "bonne": 2,
-      "explication": "Le spectre somatoforme est en pointillé dans la figure : il a besoin de plus de recherche.\nLes cinq autres spectres y sont en trait plein.",
+      "explication": "Le spectre somatoforme (symptômes physiques) a besoin de plus de recherche : il est en pointillé dans le modèle complet (sections 3 et 5).\nLes cinq autres spectres y sont en trait plein.",
       "difficulte": 1,
       "source": "INT, HiTOP, dia 6",
       "origine": "generee",
@@ -743,7 +747,7 @@
       ],
       "bonne": 3,
       "fin_fixe": 2,
-      "explication": "Les trois limites sont citées dans le cours, avec la fiabilité réduite et l'existence de catégories malgré les preuves de continuité.",
+      "explication": "Les trois limites sont citées dans le cours (section 1), avec la fiabilité réduite et l'existence de catégories malgré les preuves de continuité.\nFiabilité réduite : deux cliniciens, ou deux évaluations, ne donnent pas toujours le même diagnostic.\nHétérogénéité : des patients très différents reçoivent le même diagnostic.",
       "difficulte": 1,
       "source": "INT, HiTOP, dia 2",
       "origine": "generee"
@@ -760,7 +764,7 @@
         "Les dimensions perdent leur soutien empirique"
       ],
       "bonne": 0,
-      "explication": "Vers le haut, les dimensions sont plus larges et plus riches en quantité de symptômes. Vers le bas, elles sont plus étroites et plus spécifiques.",
+      "explication": "Vers le haut, les dimensions sont plus larges et plus riches en quantité de symptômes. Vers le bas, elles sont plus étroites et plus spécifiques (section 3).",
       "difficulte": 1,
       "source": "INT, HiTOP, dia 17",
       "origine": "generee"
@@ -777,7 +781,7 @@
         "Elle associe toujours thérapie et antidépresseur"
       ],
       "bonne": 1,
-      "explication": "L'anxiété sociale est une dimension : l'intervention va d'aucune à une thérapie combinée à un antidépresseur, selon la sévérité.\nRéserver l'intervention aux cas sévères, ou à un seuil unique, serait une logique de catégorie.",
+      "explication": "L'anxiété sociale est une dimension : l'intervention va d'aucune à une thérapie combinée à un antidépresseur, selon la sévérité (section 7).\nRéserver l'intervention aux cas sévères, ou à un seuil unique, serait une logique de catégorie.",
       "difficulte": 2,
       "source": "INT, HiTOP, dia 12",
       "origine": "generee",
@@ -797,7 +801,7 @@
         "Le RDoC critique le DSM, la HiTOP le prolonge"
       ],
       "bonne": 2,
-      "explication": "Le RDoC est un cadre de recherche, présenté en matrice. La HiTOP est une classification hiérarchique, construite à partir des symptômes.\nLes deux sont dimensionnels, et les deux sont nés des limites du DSM.",
+      "explication": "Le RDoC est un cadre de recherche, présenté en matrice. La HiTOP est une classification hiérarchique, construite à partir des symptômes (section 11).\nLes deux sont dimensionnels, et les deux sont nés des limites du DSM.",
       "difficulte": 2,
       "source": "INT, HiTOP, dias 1-3, 17 ; INT, RDoC, dias 1-4",
       "origine": "generee",
@@ -810,8 +814,8 @@
       "notion": "INT-C10-N14",
       "type": "flash",
       "enonce": "HiTOP : comment le clinicien peut-il procéder « en cascade » ?",
-      "reponse": "Il part d'un niveau élevé, comme le facteur p, puis il affine son diagnostic et sa prise en charge vers le bas.",
-      "explication": "Le facteur p permet d'affirmer que le patient relève de la psychiatrie.\nLa construction de la HiTOP est ascendante ; ici, c'est son utilisation qui part du haut.",
+      "reponse": "① Il part d'un niveau élevé, comme le facteur p\n② Il affine son diagnostic et sa prise en charge vers le bas",
+      "explication": "Le facteur p permet d'affirmer que le patient relève de la psychiatrie (section 9).\nLa construction de la HiTOP est ascendante ; ici, c'est son utilisation qui part du haut.",
       "difficulte": 2,
       "source": "INT, HiTOP, dia 22",
       "origine": "generee"
@@ -845,7 +849,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Pour « Connu », deux limites du DSM et quatre spectres suffisent.",
+      "explication": "Limites du DSM : section 1. Structure : sections 3 à 5. Construction : section 8. Comorbidité : section 9.\nRepère : la réponse va du problème (①) à la solution (② et ③), puis à son avantage (④).\nPour « Connu », deux limites du DSM et quatre spectres suffisent.",
       "difficulte": 3,
       "source": "INT, HiTOP, dias 1-21",
       "origine": "generee",
