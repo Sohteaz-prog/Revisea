@@ -1,0 +1,1341 @@
+{
+  "format": 1,
+  "approche": "REL",
+  "chapitre": "REL-C06",
+  "ordre": 6,
+  "titre": "Dépression et systèmes",
+  "mise_a_jour": "2026-12-31",
+  "dernier_id": {
+    "notion": 22,
+    "question": 31,
+    "reference": 15
+  },
+  "cours": [
+    {
+      "titre": "1. Les troubles dépressifs dans le DSM-5",
+      "texte": "Dans le cours : dépression et systèmes (PDF 8).\n\n#### Où trouver quoi\n\n- **Le trouble dépressif et son cadre** : sections 1 à 3\n- **Lecture sociologique** : section 4\n- **Attentes totalisantes** : sections 5 à 8\n- **Perspective fonctionnelle** : section 9\n- **Appartenance niée** : sections 10 à 13\n- **Recherche, puis lecture obligatoire** : sections 14 et 15\n\n#### Plusieurs formes\n\nIl existe plusieurs formes de dépression : trouble dépressif caractérisé, dysthymie, trouble disruptif avec dysrégulation émotionnelle, trouble dysphorique prémenstruel.\n\n#### Trouble dépressif caractérisé (TDC)\n\nC'est la forme classique, dite aussi « majeure »¹ : **humeur dépressive** persistante, souvent quotidienne, et/ou diminution de l'intérêt (**anhédonie**).\n\n**Critère A** : au moins 5 symptômes sur 9, pendant 2 semaines, dont l'humeur dépressive ou la perte d'intérêt.\n\n1. **humeur** dépressive (irritable chez l'enfant et l'adolescent)\n2. **sommeil** modifié\n3. perte d'**intérêt** ou de plaisir\n4. **culpabilité** ou dévalorisation\n5. baisse d'**énergie**\n6. difficulté à se **concentrer** ou à décider\n7. **appétit** ou poids modifiés\n8. agitation ou ralentissement **psychomoteur**\n9. **pensées de mort** récurrentes, idées ou tentative de suicide\n\n**Critère B** : une souffrance cliniquement significative et une altération du fonctionnement.\n\n**Critère C, selon le cours** : distinguer la tristesse intense **en réaction à une perte** de la pathologie. Ruminations, insomnie, perte d'appétit et de poids peuvent ressembler à un épisode dépressif. Le jugement clinique tient compte de l'**histoire développementale** et des **normes culturelles** d'expression de la détresse.\n\nLa question à se poser : quand le symptôme se manifeste-t-il, et **pourquoi maintenant** ?¹ C'est aussi la question du cycle de vie familiale (C02, section 10).\n\n> **Écart avec la source (DSM-5, page PsychDB citée par le cours)** : le critère C y dit que l'épisode n'est dû ni à une substance, ni à une autre maladie. La distinction avec une réaction à une perte est une note, placée juste après.\n\n#### Trouble dépressif persistant (TDP, ou dysthymie)\n\nC'est une forme plus chronique. L'humeur est dépressive la majeure partie de la journée, plus d'un jour sur deux, pendant **au moins deux ans** (un an chez l'enfant et l'adolescent). Il réunit le trouble dépressif majeur chronique et le trouble dysthymique du DSM-IV.\n\nIl faut au moins deux symptômes parmi six :\n\n1. **désespoir**\n2. baisse d'**énergie** ou fatigue\n3. faible **estime de soi**\n4. **sommeil** diminué ou augmenté\n5. **appétit** réduit ou hyperphagie (manger trop)\n6. difficulté à **décider** ou à se concentrer\n\n#### Des facteurs de risque relationnels\n\n| Trouble | Dimensions relationnelles |\n|---|---|\n| **TDC** | Pas de relations étroites, divorce ou séparation ; événements traumatiques dans l'enfance ; un parent au premier degré atteint. Le névrosisme élevé (tendance aux émotions négatives) est aussi un facteur de risque |\n| **TDP** | Perte précoce d'un parent ou séparation des parents ; plus de parents au premier degré atteints de TDP |\n\nChiffres du cours : risque 2 à 4 fois plus élevé pour la famille au premier degré, héritabilité du TDC estimée à 40 %. Ce qu'il faut en retenir : la famille compte, mais l'hérédité n'explique pas tout (explication ajoutée).\n\nLe DSM lui-même demande de considérer le **développement temporel** des symptômes et leurs **dimensions relationnelles**.\n\nLes définitions entre parenthèses sont ajoutées.",
+      "notions": [
+        "REL-C06-N01",
+        "REL-C06-N02",
+        "REL-C06-N03"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 1-6",
+        "¹ Notes de cours, PDF 8, dias 3-4"
+      ],
+      "refs": [
+        "REL-C06-R01"
+      ]
+    },
+    {
+      "titre": "2. Les limites d'une lecture centrée sur les symptômes",
+      "texte": "#### Les questionnaires\n\nLes instruments les plus utilisés pour le diagnostic (PHQ-9, MADRS, QIDS) ne tiennent pas compte des **facteurs relationnels**. Ce sont trois questionnaires de dépression (explication ajoutée). Ils portent sur les symptômes et leur fréquence.¹\n\n- **Avantage** : ils aident à repérer les symptômes et à mesurer la sévérité.\n- **Risque**, si on les utilise seuls : simplifier, et/ou négliger les aspects relationnels et contextuels.\n\n#### Le poids de la psychiatrie biologique\n\nLe DSM-5 vient en partie d'une lecture critique du DSM-III et du DSM-IV. Ces éditions étaient très influencées par la **psychiatrie biologique** des années 1990.\n\n1. **La cause** : la dépression est vue comme la conséquence d'une carence de sérotonine. Les études qui confirment ce sens de causalité sont insuffisantes.\n2. **Le traitement** : les médicaments agissant sur la sérotonine deviennent le traitement préférentiel. Pourtant, des études en double aveugle (ni le patient ni le soignant ne savent qui reçoit le médicament : explication ajoutée) soulèvent des doutes sur leur efficacité ou leurs effets secondaires.\n3. **Le diagnostic** : on se centre trop sur l'indicateur biologique. Il manque des critères partagés pour distinguer dépression majeure, dysthymie et tristesse.\n\nCe regard très médicalisé fait donc perdre des nuances. Or, accepter la tristesse fait partie du bien-être.¹\n\n« La psychiatrie a trouvé le cerveau, mais a perdu la personne, avec sa famille et sa communauté » (Dan Blazer, 2005).\n\n#### Le matériel et le logiciel (Linares, 2011)\n\nLe cerveau fournit le *hardware* indispensable. Mais le *software* entre par les organes sensoriels, qui transmettent la **communication** et la **relation**.",
+      "notions": [
+        "REL-C06-N04"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 7-9",
+        "¹ Notes de cours, PDF 8, dias 5-9"
+      ],
+      "refs": [
+        "REL-C06-R02",
+        "REL-C06-R03",
+        "REL-C06-R04"
+      ]
+    },
+    {
+      "titre": "3. Un regard systémique et intersubjectif",
+      "texte": "Le cours défend une *forma mentis*, c'est-à-dire une façon de penser, **systémique** et **intersubjective** (qui porte sur la relation entre les personnes : explication ajoutée).\n\n| Regard | Objectifs |\n|---|---|\n| **Systémique** | Définir la hiérarchie des facteurs d'influence ; définir les priorités thérapeutiques ; identifier les facteurs que l'on peut changer |\n| **Intersubjectif** | Prêter attention à l'histoire relationnelle passée et actuelle ; considérer la **dimension adaptative** du symptôme ; trouver des manières efficaces d'entrer en relation avec la personne, selon son fonctionnement et sa souffrance |\n\n#### Pourquoi la dépression est « un trouble fourmillant de relationnel »\n\n1. Le patient déprimé est capable, plus que d'autres patients, d'établir et de maintenir des **relations solides** et stables.\n2. La maladie a un **impact** énorme sur ses relations. On peut se demander ce que cela fait d'être l'enfant ou le partenaire de cette personne.¹\n3. L'approche relationnelle est **efficace** dans son traitement. La thérapie de couple permet par exemple d'activer des comportements compensatoires.¹\n\nLa question du cours : des **patterns relationnels** sont-ils le facteur commun de ce trouble aux formes multiples ? Quatre lectures systémiques y répondent :\n\n1. **sociologique** (section 4)\n2. **attentes totalisantes** (sections 5 à 8)\n3. **fonctionnelle** (section 9)\n4. **appartenance niée** (sections 10 à 13)",
+      "notions": [
+        "REL-C06-N05"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 10-11",
+        "¹ Notes de cours, PDF 8, dia 10"
+      ]
+    },
+    {
+      "titre": "4. Lecture sociologique : la dépression à l'époque postmoderne",
+      "texte": "C'est la première lecture, **sociologique** (Pontaldi, 2011). Elle explique comment la culture change le visage de la dépression.\n\n| Époque | Société et dépression |\n|---|---|\n| **Moderne** | **Société** stable, structures rigides. L'individu se définit par son rôle social et familial. La famille, l'Église, l'école et l'État sont des ancrages. **Dépression** : tension entre attentes personnelles et normes rigides, **culpabilité** de ne pas respecter le cadre |\n| **Postmoderne** | **Société** de liberté et d'individualisation. Les identités sont fluides, les liens instables. Les soutiens traditionnels perdent en solidité. **Dépression** : « symptôme de l'individualisme », **« fatigue d'être soi-même »**, sentiments de ne pas être **à la hauteur**, de ne pas être assez, insuffisance, perte de sens |\n\n#### De la liberté à la fatigue\n\nLa liberté absolue peut être difficile à manier :¹\n\n1. « Qu'est-ce que je veux être ? » : la personne se sent **perdue**.\n2. Il devient difficile de **se projeter**, surtout pour un adolescent ou un jeune adulte.\n3. « Si je me trompe, c'est ma **responsabilité**. »\n4. Viennent la **fatigue** et le vide, puis la **perte de sens**.\n\n#### La famille postmoderne\n\n1. Sa position est **ambivalente** : elle reste une source de soutien, mais la fragmentation des repères réduit sa centralité.\n2. Elle est vue moins comme une institution contraignante que comme une configuration **flexible**, parfois temporaire, qui dépend des besoins de réalisation personnelle.\n3. Elle entre davantage en conflit avec les autres institutions : l'école, le couple, la médecine.\n\n#### Le culte de l'individualisme\n\n- La culture valorise l'autodétermination, l'autoréalisation et l'indépendance.\n- L'extrême autonomie mène à une identité sans ancrage stable ni sentiment d'appartenance.\n- Paradoxalement, cette « liberté » peut mener à l'**isolement émotionnel** et à une fragmentation de l'identité.\n- Construire son identité devient une tâche individuelle, souvent source d'anxiété et d'insécurité.\n\n#### Le lien avec la dépression\n\n1. Les structures familiales s'affaiblissent. L'isolement relationnel augmente, et les liens sont désinvestis, au nom d'une indépendance absolue.\n2. Le soutien familial devient précaire. La vulnérabilité aux troubles psychiques augmente. La dépression se manifeste alors en réponse à la **solitude** et au manque de soutien continu.\n3. La dépression peut être une réponse au manque de liens profonds et à la surcharge de responsabilité dans la **définition de soi**.\n\n#### Ce que l'individualisme cache\n\nLe « familial » reste pourtant un fondement de l'identité, et un cadre solide quand la communauté n'a plus de codes normatifs. Il est très présent dans les demandes d'aide : quand il est problématique, il cause encore une grande souffrance.",
+      "notions": [
+        "REL-C06-N06",
+        "REL-C06-N07"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 12-15",
+        "¹ Notes de cours, PDF 8, dia 12"
+      ],
+      "refs": [
+        "REL-C06-R05"
+      ]
+    },
+    {
+      "titre": "5. Les attentes dans la pensée systémique",
+      "texte": "C'est le début de la deuxième lecture, les **attentes totalisantes** (Loriedo et Jedlowski, 2011). Elle explique comment des attentes trop absolues peuvent mener à la dépression (sections 5 à 8).\n\n#### Qu'est-ce qu'une attente ?\n\nUne prédiction **raisonnablement réaliste** d'un individu ou d'un groupe social. Elle porte sur son comportement ou celui d'autres membres de la société, dans un contexte d'**incertitude**.\n\n- **Avantage** : elle oriente les choix. Elle simplifie, ce qui renforce le sentiment de maîtrise de la réalité.\n- **Risque** : dans un contexte émotionnellement intense, elle peut se transformer en **prétention** et engendrer de l'insécurité.\n\n#### Quatre auteurs systémiques\n\n1. **Virginia Satir** : trois types d'attentes. Elles vont vers nous-mêmes, vers les autres, et des autres vers nous. Non remplies, elles engendrent démoralisation, tristesse, colère, chagrin, impuissance et perte d'estime de soi.\n2. **Carl Whitaker** : les attentes des **familles d'origine** expliquent des problèmes individuels ou de couple, quand elles sont discordantes. La question est : « Qu'est-ce qu'on attend de moi ? »¹\n3. **Murray Bowen** : dans les relations **fusionnelles** (C08, section 6), on accepte les attentes pour obtenir l'approbation du groupe.\n4. **Boszormenyi-Nagy** : les attentes parentales peuvent créer des obligations, par des délégations tacites ou des liens de **loyauté** (C08, section 5). Chaque transgression peut provoquer de la culpabilité.\n\n#### L'idée commune\n\nÀ l'origine, l'attente est une **force systémique**, nécessaire pour maintenir l'appartenance. Elle conduit à une **intériorisation** des attentes, qui influence l'individu, son expérience et ses choix.",
+      "notions": [
+        "REL-C06-N08",
+        "REL-C06-N09"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 16",
+        "¹ Notes de cours, PDF 8, dia 16"
+      ],
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "titre": "6. Six types d'attentes qui facilitent la dépression",
+      "texte": "Ces attentes ont montré une plus grande tendance à faciliter le développement de la dépression (Loriedo et Jedlowski, 2011).\n\n| Type | Mécanisme et effets |\n|---|---|\n| **Négatives confirmées** | On prévoit le pire, et il arrive. Effets : sentiment de maîtrise, mais baisse de l'estime de soi, dévalorisation, culpabilité, attentes d'échec |\n| **Auto-validantes** | L'attente elle-même facilite sa réalisation. Effets : désarroi, dévalorisation renforcée |\n| **Non satisfaites** | Décalage entre l'attente et la réalité. Effets : frustration, déception |\n| **En conflit** | Mes attentes sur moi et celles des autres s'opposent, et je peux difficilement me soustraire aux secondes. Effets : tensions relationnelles, déception, démoralisation, regret, rancœur ; ou malheur d'accepter des attentes qui ne sont pas les miennes |\n| **Intériorisées** | Je poursuis des attentes qui ne m'appartiennent pas, avec un risque de sacrifice de soi. Effets : le succès n'est jamais personnel ; l'échec est vécu comme personnel, et comme celui d'une partie de la famille ; culpabilité, auto-dévalorisation, suppression de ses propres attentes |\n| **Secrètes** | Je poursuis des attentes des autres, jamais déclarées ouvertement, souvent sur la vengeance ou la justice. Effet : l'attente est héritée sans conscience de son origine. Exemple : un mythe familial (C05, section 7)¹ |\n\nRepère : les trois premiers types opposent l'attente et la **réalité**. Les trois derniers viennent des **attentes des autres** (explication ajoutée).\n\n#### À ne pas confondre\n\n- **Intériorisée** : l'attente vient d'un autre, et je l'ai faite mienne.\n- **Secrète** : l'attente n'a jamais été dite, et je ne sais pas d'où elle vient (explication ajoutée).",
+      "notions": [
+        "REL-C06-N10"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 17",
+        "¹ Notes de cours, PDF 8, dia 17"
+      ],
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "titre": "7. Les attentes totalisantes",
+      "texte": "#### Comment elles se construisent\n\nLa réponse pathologique dépend de deux facteurs : l'**intensité** des attentes et leurs **effets sur les relations**. Ils se renforcent mutuellement.\n\n1. La relation est tendue et inconfortable.\n2. On se tient alors à ses attentes, pour mieux contrôler la situation ou retrouver un terrain d'entente.\n3. Poussé à l'extrême, ce processus a deux issues : les attentes deviennent **absolues**, ou elles **s'effondrent**.\n\nLe réflexe est de **s'accrocher** encore plus à ses attentes, parce que cela rassure. La personne n'arrive plus à lâcher prise et devient plus rigide. Sa réaction est alors plus dépressive.¹\n\n#### Définition\n\nUne attente est « **totalisante** » quand elle est absolue : elle n'admet **ni limites ni exceptions**.\n\nElle est aussi relationnelle : c'est le désir d'entrer et de rester à jamais dans **toutes les pensées des autres**. La personne attend donc des **relations totalisantes**.\n\nPour le patient, ce n'est pas un jeu pervers, c'est un **besoin** : que l'autre soit là « à 100 % pour moi ».¹\n\n#### Pourquoi sont-elles un facteur de risque de dépression ? (déjà tombé en janvier 2025)\n\n1. Elles sont **facilement déçues**.\n2. Une déception **partielle** suffit à créer un échec **total**.\n3. Elles sont alors remplacées par des attentes **négatives** totalisantes (dévalorisation, culpabilité, perte de l'estime de soi), ou toutes les attentes **s'effondrent** (désespoir, désarroi).\n\nCela rejoint la pensée dichotomique (*dichotomous thinking*) de Beck (1979) : une vision en noir ou blanc.\n\n#### Six exemples\n\n| Attente | Phrase |\n|---|---|\n| Succès total | « Je dois toujours réussir » |\n| Amour total | « Tu dois m'aimer totalement » |\n| Ne jamais faire d'erreur | « Je ne dois jamais me tromper » |\n| Approbation inconditionnelle | « Tu dois valider et valoriser tout ce que je fais » |\n| Position toujours dominante | « Je dois toujours avoir un rôle principal » |\n| Compréhension absolue | « Tu dois me comprendre toujours et totalement » |",
+      "notions": [
+        "REL-C06-N11"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 18-20",
+        "¹ Notes de cours, PDF 8, dias 18-19"
+      ],
+      "refs": [
+        "REL-C06-R06",
+        "REL-C06-R07"
+      ]
+    },
+    {
+      "titre": "8. Travailler les attentes en thérapie",
+      "texte": "#### L'objectif principal\n\n**Redimensionner** et **relativiser** les attentes exagérées. C'est l'autorisation à vivre une vie « **comme les autres** ».\n\n#### Sept moyens\n\n1. **Relativiser les attentes** : réduire leur valeur absolue, leur importance et leurs effets ; remettre en question les préjugés.\n2. **Les remplacer par des attentes réalistes** : « Qu'est-ce qui est réellement atteignable dans ma situation ? »\n3. **Réduire la pression** : les pressions mutuelles, et les pressions internes (sa sensibilité aux pressions externes).\n4. **Se préparer à la déception** : éviter qu'elle entraîne automatiquement une baisse de l'estime de soi ou une hausse des exigences.\n5. **Accepter l'incertitude** : un résultat inattendu peut aussi améliorer une situation.\n6. **Abandonner les attentes intériorisées des autres**, et gagner en autonomie.\n7. **Réveiller ses attentes personnelles**, et les développer enfin.\n\nRepère : les moyens 1 à 5 **assouplissent** l'attente. Les moyens 6 et 7 remplacent les attentes des autres par les **siennes** (explication ajoutée).",
+      "notions": [
+        "REL-C06-N12"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 21"
+      ],
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "titre": "9. Une perspective fonctionnelle de la dépression",
+      "texte": "C'est la troisième lecture, **fonctionnelle**. Elle explique à quoi la dépression peut servir dans les relations (Ugazio, 2011).\n\nLa recherche sur le caractère **cyclique** de la dépression suggère un mécanisme interpersonnel (Pettit et Joiner, 2006). La dépression aurait donc une **fonction**.\n\n![Un cycle en trois temps entre conflit, épisode dépressif et rémission](images/REL-C06-F01.svg)\n\n#### Le cycle\n\n1. **Conflit** : dans la dépression chronique et cyclique, les symptômes apparaissent souvent après un cycle de comportements interpersonnels très conflictuels et agressifs.\n2. **Épisode dépressif** : le ralentissement typique mettrait radicalement fin à ce cycle. Il contribuerait à jeter les bases d'une **réparation** des relations.\n3. **Rémission** : les symptômes diminuent. Les conflits et l'agressivité réapparaissent, et le cycle recommence.\n\n#### Trois façons de comprendre cette fonction\n\n1. **Un mécanisme de freinage** (*breaking mechanism*) de la conflictualité (Hammen, 1999).\n2. **Une stratégie involontaire de subordination** : des messages de « non-attaque » découragent l'agressivité de l'autre (Price et Gardner, 1999).\n3. **Un signal d'alarme** : il faut changer de stratégie.\n\n#### En thérapie\n\n1. On s'intéresse à la **qualité des relations** en cours du patient.¹\n2. On identifie la **fonction** du symptôme.¹\n3. On cherche **d'autres stratégies**, pour ne pas laisser le patient et son système dans des stratégies dysfonctionnelles.¹\n\n#### À ne pas confondre\n\nAvoir une fonction ne veut pas dire être choisi (explication ajoutée). Le cours parle d'une stratégie **involontaire**.",
+      "notions": [
+        "REL-C06-N13",
+        "REL-C06-N14"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 22",
+        "¹ Notes de cours, PDF 8, dia 22"
+      ],
+      "refs": [
+        "REL-C06-R08",
+        "REL-C06-R09",
+        "REL-C06-R10",
+        "REL-C06-R11"
+      ]
+    },
+    {
+      "titre": "10. La théorie des polarités sémantiques (Ugazio)",
+      "texte": "C'est la quatrième lecture : l'**appartenance niée** dans l'organisation dépressive (Ugazio, 2018). Elle explique pourquoi certaines personnes se sentent prises entre appartenir et être dignes.\n\n#### L'idée\n\n1. Dans les familles, le sens est organisé de façon à rendre les membres **interdépendants**. Il se présente sous forme de sens antagonistes : les **polarités sémantiques**.\n2. Chaque membre se **positionne** dans les polarités saillantes de son système. Il prend une position par rapport aux autres, dans le récit partagé.\n3. Des troubles psychiques différents émergent dans des contextes où des sens spécifiques **dominent**.\n\nUne polarité est **saillante** quand elle ressort dans cette famille en particulier. C'est une grille de lecture commune : un thème qui donne du sens, avec deux pôles pour évaluer le monde.¹\n\nOn la repère en analysant le **discours** et tout ce qui en émerge. La notion est proche du mythe familial (C05, section 7).¹\n\nDans l'organisation dépressive, la sémantique familiale est celle de l'**appartenance**.\n\n#### Une théorie qui en réunit deux\n\n- **La perspective systémique** : les croyances, les mythes (C05).\n- **La vision cognitivo-constructiviste** : il existe des organisations de significations personnelles de type dépressif (Guidano, 1991 ; Neimeyer et Raskin, 2000). Elles se marquent par une image de soi négative, l'anticipation de la perte, la colère et le désespoir.\n\n**L'hypothèse relationnelle** relie les deux : ces personnes viennent de contextes familiaux où les polarités de l'appartenance prédominent dans la conversation.\n\n> **Écart avec la source (Ugazio et al., 2015)** : le cours parle de « l'organisation dépressive » en général. Selon la lecture, cette sémantique ne caractérise que **certaines** dépressions, surtout la dépression chronique et le trouble bipolaire de type II (p. 298).",
+      "notions": [
+        "REL-C06-N15",
+        "REL-C06-N22"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 23-24",
+        "¹ Notes de cours, PDF 8, dias 23-24"
+      ],
+      "refs": [
+        "REL-C06-R12",
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "titre": "11. La sémantique de l'appartenance",
+      "texte": "#### Ce qui compte dans ces familles\n\n- Être respecté et enraciné dans ses groupes d'appartenance est le **bien suprême**.\n- Être expulsé du groupe est un **déshonneur irréparable**.\n\n#### Les deux pôles\n\n| Dimension | Inclusion ⇄ exclusion |\n|---|---|\n| **Valeurs** | Inclusion, honneur, reconnaissance, gloire ⇄ exclusion, honte ou humiliation, rejet, ruine |\n| **Définition de soi, des autres, de la relation** | Intégré, digne, élu, reconnaissant, vigoureux ⇄ exclu, indigne, colérique, inactif |\n| **Actes relationnels** | Inclure, honorer, gâter ou combler, adorer ⇄ exclure, déshonorer, spolier, ignorer |\n| **Émotions et ressentis** | Joie, reconnaissance ⇄ désespoir ou colère, rancœur |\n\n#### Ce qu'on observe souvent\n\n1. Des **ruptures** fréquentes avec les parents, la famille et/ou la communauté.\n2. Une opposition marquée entre les « **élus** » et les seuls, les rejetés.\n\nCes événements génèrent colère et désarroi, ou joie et bonheur. Ils sont lus en termes d'exclusion et d'inclusion.\n\n> **Écart avec la source (Ugazio et al., 2015)** : le cours range la « gloire » du côté de l'inclusion. Selon la lecture, elle n'est pas directement liée à l'appartenance : un exclu peut garder honneur et dignité, et même atteindre la gloire (p. 298).",
+      "notions": [
+        "REL-C06-N16"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 25"
+      ],
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "titre": "12. Le positioning et le dilemme du patient dépressif",
+      "texte": "#### Le positioning (déjà tombé en janvier 2024)\n\nC'est la **place** que chacun prend, par rapport aux autres, dans les polarités dominantes de sa famille (section 10).\n\n1. La dominance de la sémantique de l'appartenance est une condition **nécessaire mais pas suffisante** pour une organisation dépressive.\n2. C'est le *positioning* qui contribue de manière **décisive** au développement de la psychopathologie.\n\n#### Le dilemme\n\n« Appartenir est pour eux inconciliable avec le fait d'être dignes de respect et estime. » Mais être exclu, seul, c'est renoncer au statut d'être humain.\n\nÊtre exclu, c'est aussi perdre la **valeur suprême** : appartenir à son groupe.¹\n\nDans les cas extrêmes, il ne reste que deux solutions, toutes deux **inacceptables** :\n\n1. **maintenir** la relation, mais se sentir indigne\n2. **sortir** de la relation, et sortir ainsi du monde humain\n\n#### L'apparition du symptôme\n\n- Le symptôme n'est pas automatique. La rupture enclenche la souffrance liée au dilemme.¹\n- Souvent, il suit la **rupture** d'une relation importante.\n- Il apparaît juste après ou, plus souvent, **plus tard** : la colère diminue, et le désarroi prend toute la place.\n\n#### À ne pas confondre\n\n- **Dilemme** : deux désirs opposés, sur le même plan.\n- **Double contrainte** : deux messages contraires, sur des plans différents (C08, section 2).",
+      "notions": [
+        "REL-C06-N17",
+        "REL-C06-N18"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 26",
+        "¹ Notes de cours, PDF 8, dia 26"
+      ],
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "titre": "13. Prendre en charge l'appartenance niée",
+      "texte": "#### Reconstruire le contexte intersubjectif\n\nOn montre au patient le caractère **relatif** de son *positioning*. Les autres membres de la famille contribuent aussi à le construire.\n\n#### Se centrer sur les nouvelles relations\n\n1. Ses **appartenances** ont été niées dans la famille. Le patient investit donc fortement les mondes extérieurs : amis, communauté, et surtout le **couple**.\n2. Dans le couple, il cherche un amour romantique et **fusionnel**, avec des attentes démesurées.\n3. Si l'on se focalise sur la **famille d'origine**, on risque de ne pas savoir arrêter ou modifier les dynamiques d'exclusion et de rejet.\n4. Le travail sur le **couple** a montré des résultats particulièrement positifs. L'intimité est cruciale pour dépasser la dépression, et les deux partenaires sont très motivés à réparer la relation.",
+      "notions": [
+        "REL-C06-N19"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 27"
+      ],
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "titre": "14. Ce que dit la recherche sur la thérapie de couple",
+      "texte": "#### L'efficacité\n\nUne méta-analyse de 2020 montre que la thérapie de couple est **efficace** quand un partenaire souffre de dépression : réduction des symptômes et rémission. C'est surtout le cas quand il y a des **désaccords** ou des conflits dans le couple.\n\n> **Complément (Barbato et D'Avanzo, 2020)** : 14 essais, 651 participants. La thérapie de couple et la thérapie individuelle réduisent toutes deux les symptômes, sans différence claire. La thérapie de couple réduit davantage la détresse relationnelle. La qualité des preuves est faible.\n\n#### L'alliance\n\nUne seconde étude porte sur le lien entre la satisfaction de couple et les symptômes dépressifs. Elle montre le rôle crucial de l'**alliance thérapeutique**.\n\n> **Écart avec la source (Wu et al., 2020)** : le cours présente cette étude comme une méta-analyse. D'après son résumé, c'est une étude longitudinale de 108 couples en thérapie. Quand l'alliance est faible, les couples qui allaient le plus mal au départ gardent des symptômes plus sévères.",
+      "notions": [
+        "REL-C06-N20"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 28"
+      ],
+      "refs": [
+        "REL-C06-R14",
+        "REL-C06-R15"
+      ]
+    },
+    {
+      "titre": "15. Lecture : Ugazio et al. (2015), la sémantique de l'appartenance",
+      "texte": "Valeria Ugazio, Attà Negri et Lisa Fellin. *Lecture obligatoire, en anglais. Seule la sémantique de l'appartenance est matière d'examen.*\n\n#### L'idée centrale\n\nDans certaines familles, la conversation tourne surtout autour de l'inclusion et de l'exclusion. Cette sémantique ne suffit pas à rendre malade : c'est la **position** de la personne qui compte (p. 294).\n\n#### Points à retenir (p. 297-298)\n\n1. **Deux dimensions** centrales : inclusion ou exclusion, honneur ou honte.\n2. Les **émotions** de base : joie et gaieté, ou désespoir et colère.\n3. **Colère** et **désespoir** n'ont pas le même effet. La colère rend actif et réactif. Le désespoir laisse sans défense, devant un malheur jugé inévitable.\n4. L'**exclusion** est vécue comme une disgrâce, un dommage irréparable à la dignité.\n5. L'appartenance **ne se gagne pas** par l'effort. Elle vient de la naissance ou de l'élection.\n6. On peut **refuser** d'être inclus, au nom de sa dignité. Certaines inclusions font plus honte que le rejet.\n7. Le **partage** est toujours désiré, même si ces personnes s'isolent souvent.\n\n#### Normal ou pathologique ?\n\nLa sémantique est la même. La différence est la difficulté de la personne à **se positionner** dans cette sémantique. Cette difficulté ressemble à un dilemme (p. 312 ; section 12).\n\n#### Ce que l'étude montre\n\n- 60 participants, cinq groupes de 12, dont un groupe avec trouble de l'humeur.\n- Dans ce groupe, l'appartenance domine la conversation, bien plus que dans les autres.\n- **Limites** (p. 311-312) : petit échantillon, cas très typiques, position du patient non étudiée.\n\n#### En thérapie (p. 310)\n\nComprendre la sémantique du patient aide à prévoir ses relations, y compris avec le thérapeute, qui s'y trouve pris lui aussi.\n\n#### Lien avec le cours\n\nLa lecture décrit la même sémantique (section 11) et le même rôle du *positioning* (section 12). Elle précise les effets de la colère et du désespoir, et limite le modèle à certaines dépressions.",
+      "notions": [
+        "REL-C06-N21",
+        "REL-C06-N16",
+        "REL-C06-N17",
+        "REL-C06-N22"
+      ],
+      "sources": [
+        "REL, LECTURE Ugazio et al. (2015), p. 293-294, 297-298 et 309-312"
+      ],
+      "refs": [
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "titre": "16. Vue d'ensemble",
+      "texte": "#### Quatre lectures systémiques de la dépression\n\n| Lecture | L'essentiel |\n|---|---|\n| **1. Sociologique** (Pontaldi, 2011) | Individualisme, liens fragiles, fatigue d'être soi-même (section 4) |\n| **2. Attentes totalisantes** (Loriedo et Jedlowski, 2011) | Des attentes absolues, facilement déçues, qui s'effondrent (sections 5 à 8) |\n| **3. Fonctionnelle** (Pettit et Joiner, 2006) | L'épisode dépressif freinerait un cycle de conflits (section 9) |\n| **4. Appartenance niée** (Ugazio, 2018) | Un dilemme : appartenir et être indigne, ou être digne et exclu (sections 10 à 13) |\n\n#### Le point commun\n\nDans les quatre lectures, la dépression prend sens dans les **liens** : des liens qui manquent, qui déçoivent, qui s'affrontent ou qui excluent. C'est un rapprochement (explication ajoutée).\n\n#### Pour la thérapie\n\n- **Attentes** (section 8) : les relativiser, et vivre une vie « comme les autres ».\n- **Perspective fonctionnelle** (section 9) : identifier la fonction du symptôme, puis d'autres stratégies.\n- **Appartenance niée** (section 13) : relativiser le *positioning*, et travailler avec le couple.",
+      "notions": [
+        "REL-C06-N06",
+        "REL-C06-N11",
+        "REL-C06-N13",
+        "REL-C06-N16",
+        "REL-C06-N17",
+        "REL-C06-N12",
+        "REL-C06-N19"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 12-28"
+      ],
+      "refs": [
+        "REL-C06-R05",
+        "REL-C06-R06",
+        "REL-C06-R08",
+        "REL-C06-R12"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "REL-C06-R01",
+      "citation": "PsychDB, pages « Depression » et « Persistent Depressive Disorder ».",
+      "lien": "https://www.psychdb.com/mood/1-depression",
+      "note": "Pages citées par le cours ; la première a été consultée"
+    },
+    {
+      "id": "REL-C06-R02",
+      "citation": "Tebeka, S. et al. (2018). A study in the general population about sadness to disentangle the continuum from well-being to depressive disorders. *Journal of Affective Disorders*.",
+      "note": "« Lecture intéressante » du cours, non lue"
+    },
+    {
+      "id": "REL-C06-R03",
+      "citation": "Blazer, D. (2005).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C06-R04",
+      "citation": "Linares, J. L. (2011). Depressione e distimia: basi relazionali e guide per l'intervento. *Terapia Familiare*, 94, 79-94.",
+      "note": "Titre probable, d'après l'auteur, l'année et le sujet ; non lu"
+    },
+    {
+      "id": "REL-C06-R05",
+      "citation": "Pontalti, C. (2011). La nostalgia dei legami e il vuoto esistenziale: fenomenologie depressive nella civiltà ipermoderna. *Terapia Familiare*, 94, 27-40.",
+      "note": "Le cours écrit « Pontaldi » ; non lu"
+    },
+    {
+      "id": "REL-C06-R06",
+      "citation": "Loriedo, C. et Jedlowski, M. (2011). Aspettative totalizzanti e relazioni familiari nella depressione. *Terapia Familiare*, 94, 60-78.",
+      "lien": "https://iris.uniroma1.it/handle/11573/484182",
+      "note": "Résumé consulté"
+    },
+    {
+      "id": "REL-C06-R07",
+      "citation": "Beck (1979).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C06-R08",
+      "citation": "Pettit, J. W. et Joiner, T. E. (2006). *Chronic Depression: Interpersonal Sources, Therapeutic Solutions*. American Psychological Association.",
+      "note": "Livre non lu"
+    },
+    {
+      "id": "REL-C06-R09",
+      "citation": "Ugazio, V. (2011). L'appartenenza negata. Il contesto intersoggettivo delle organizzazioni depressive. *Terapia Familiare*, 94, 41-59.",
+      "lien": "https://francoangeli.it/riviste/articolo/41365",
+      "note": "Résumé consulté"
+    },
+    {
+      "id": "REL-C06-R10",
+      "citation": "Hammen (1999).",
+      "note": "Mention du cours, écrit « Hammem »"
+    },
+    {
+      "id": "REL-C06-R11",
+      "citation": "Price et Gardner (1999).",
+      "note": "Mention du cours"
+    },
+    {
+      "id": "REL-C06-R12",
+      "citation": "Ugazio, V. (2018).",
+      "note": "Mention du cours ; le livre montré est *Semantic Polarities and Psychopathologies in the Family*"
+    },
+    {
+      "id": "REL-C06-R13",
+      "citation": "Ugazio, V., Negri, A. et Fellin, L. (2015). Freedom, goodness, power, and belonging: The semantics of phobic, obsessive-compulsive, eating, and mood disorders. *Journal of Constructivist Psychology*, 28(4), 293-315.",
+      "note": "Lecture obligatoire, appartenance seulement"
+    },
+    {
+      "id": "REL-C06-R14",
+      "citation": "Barbato, A. et D'Avanzo, B. (2020). The findings of a Cochrane meta-analysis of couple therapy in adult depression: Implications for research and clinical practice. *Family Process*, 59(2), 361-375.",
+      "note": "Résumé consulté"
+    },
+    {
+      "id": "REL-C06-R15",
+      "citation": "Wu, Q., Parker, M. L., McWey, L. M. et Ledermann, T. (2020, en ligne). Couple satisfaction, depressive symptoms, and the therapeutic alliance: A systemic perspective. *Family Process*, 60(2), 393-408.",
+      "note": "Résumé consulté"
+    }
+  ],
+  "notions": [
+    {
+      "id": "REL-C06-N01",
+      "titre": "Trouble dépressif caractérisé",
+      "definition": "Humeur dépressive persistante et/ou perte d'intérêt (anhédonie), avec au moins 5 symptômes sur 9 pendant 2 semaines (DSM-5).\nLe cours insiste sur la distinction avec la tristesse intense en réaction à une perte.\nLe jugement clinique tient compte de l'histoire développementale et des normes culturelles.",
+      "idee_cle": "Distinguer la dépression d'une réaction à une perte.",
+      "sources": [
+        "REL, Dépression et systèmes, dias 3-4"
+      ],
+      "liens": [
+        "REL-C06-N02",
+        "REL-C06-N03"
+      ]
+    },
+    {
+      "id": "REL-C06-N02",
+      "titre": "Trouble dépressif persistant (dysthymie)",
+      "definition": "Humeur dépressive la majeure partie de la journée, plus d'un jour sur deux, pendant au moins deux ans (un an chez l'enfant et l'adolescent), avec au moins deux symptômes parmi six (DSM-5).\nIl réunit le trouble dépressif majeur chronique et le trouble dysthymique du DSM-IV.",
+      "idee_cle": "Une forme plus chronique.",
+      "sources": [
+        "REL, Dépression et systèmes, dia 6"
+      ],
+      "liens": [
+        "REL-C06-N01",
+        "REL-C06-N03"
+      ]
+    },
+    {
+      "id": "REL-C06-N03",
+      "titre": "Facteurs relationnels de la dépression",
+      "definition": "Parmi les facteurs de risque du DSM-5 :\n① Absence de relations étroites, divorce ou séparation\n② Événements traumatiques dans l'enfance\n③ Perte précoce d'un parent ou séparation des parents (forme persistante)\n④ Parents au premier degré atteints\nLes questionnaires les plus utilisés n'en tiennent pas compte : les utiliser seuls risque de simplifier et de négliger le contexte.",
+      "idee_cle": "Le relationnel compte, mais les échelles ne le mesurent pas.",
+      "sources": [
+        "REL, Dépression et systèmes, dias 5-7"
+      ],
+      "liens": [
+        "REL-C06-N01",
+        "REL-C06-N02",
+        "REL-C06-N04",
+        "REL-C06-N05"
+      ]
+    },
+    {
+      "id": "REL-C06-N04",
+      "titre": "Critique de la lecture biologique",
+      "definition": "Influence de la psychiatrie biologique des années 1990 sur le DSM :\n① La dépression vue comme la conséquence d'une carence de sérotonine, sans preuves suffisantes de ce sens de causalité\n② Des médicaments devenus traitement préférentiel, malgré des doutes\n③ Un manque de critères partagés pour distinguer dépression majeure, dysthymie et tristesse\nLinares (2011) : le cerveau est le hardware, la relation apporte le software.",
+      "idee_cle": "On a trouvé le cerveau, mais perdu la personne.",
+      "auteurs": [
+        "Blazer (2005)",
+        "Linares (2011)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 8-9"
+      ],
+      "liens": [
+        "REL-C06-N03",
+        "REL-C06-N05"
+      ],
+      "refs": [
+        "REL-C06-R03",
+        "REL-C06-R04"
+      ]
+    },
+    {
+      "id": "REL-C06-N05",
+      "titre": "Regard systémique et intersubjectif",
+      "definition": "Systémique : définir la hiérarchie des facteurs d'influence, les priorités thérapeutiques et les facteurs que l'on peut changer.\nIntersubjectif : prêter attention à l'histoire relationnelle, considérer la dimension adaptative du symptôme, et trouver des manières efficaces d'entrer en relation avec la personne.",
+      "idee_cle": "Hiérarchiser les facteurs, et comprendre la relation.",
+      "sources": [
+        "REL, Dépression et systèmes, dia 10"
+      ],
+      "liens": [
+        "REL-C06-N03",
+        "REL-C06-N04",
+        "REL-C06-N13"
+      ]
+    },
+    {
+      "id": "REL-C06-N06",
+      "titre": "Dépression moderne et postmoderne",
+      "definition": "Époque moderne : société stable et rigide. La dépression est liée à la culpabilité de ne pas respecter le cadre.\nÉpoque postmoderne : liberté et individualisation, liens instables. La dépression est un « symptôme de l'individualisme » : fatigue d'être soi-même, sentiment de ne pas être à la hauteur, de ne pas être assez, insuffisance, perte de sens.",
+      "idee_cle": "De la culpabilité à la fatigue d'être soi-même.",
+      "auteurs": [
+        "Pontaldi (2011)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 12 et 15"
+      ],
+      "liens": [
+        "REL-C06-N07"
+      ],
+      "refs": [
+        "REL-C06-R05"
+      ]
+    },
+    {
+      "id": "REL-C06-N07",
+      "titre": "Famille postmoderne",
+      "definition": "① Position ambivalente : source de soutien, mais moins centrale\n② Configuration flexible, parfois temporaire, plutôt qu'institution contraignante\n③ Plus de conflits avec les autres institutions (école, couple, médecine)\nConséquence : isolement relationnel accru et vulnérabilité à la dépression.\nLe « familial » reste pourtant un fondement de l'identité.",
+      "idee_cle": "Moins solide, mais toujours fondatrice.",
+      "auteurs": [
+        "Pontaldi (2011)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 13-14"
+      ],
+      "liens": [
+        "REL-C06-N06"
+      ],
+      "refs": [
+        "REL-C06-R05"
+      ]
+    },
+    {
+      "id": "REL-C06-N08",
+      "titre": "Attente",
+      "definition": "Prédiction raisonnablement réaliste d'un individu ou d'un groupe sur son comportement ou celui des autres, dans un contexte d'incertitude.\nAvantage : elle simplifie et renforce le sentiment de maîtrise de la réalité.\nRisque : dans un contexte émotionnellement intense, elle peut devenir une prétention et engendrer de l'insécurité.\nÀ l'origine, c'est une force systémique, nécessaire au maintien de l'appartenance.",
+      "idee_cle": "Prévoir rassure, exiger insécurise.",
+      "auteurs": [
+        "Loriedo et Jedlowski (2011)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 16"
+      ],
+      "liens": [
+        "REL-C06-N09",
+        "REL-C06-N10",
+        "REL-C06-N11"
+      ],
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-N09",
+      "titre": "Attentes chez quatre auteurs systémiques",
+      "definition": "Satir : trois types, vers nous-mêmes, vers les autres, et des autres vers nous.\nWhitaker : les attentes discordantes des familles d'origine expliquent des problèmes individuels ou de couple.\nBowen : on accepte les attentes pour être approuvé, dans les relations fusionnelles.\nBoszormenyi-Nagy : les attentes parentales créent des obligations et des liens de loyauté, avec culpabilité à chaque transgression.",
+      "idee_cle": "Soi et les autres, origine, fusion, loyauté.",
+      "auteurs": [
+        "Satir",
+        "Whitaker",
+        "Bowen",
+        "Boszormenyi-Nagy"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 16"
+      ],
+      "liens": [
+        "REL-C06-N08"
+      ],
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-N10",
+      "titre": "Six types d'attentes et dépression",
+      "definition": "① Négatives confirmées : le pire est prévu, et il arrive\n② Auto-validantes : l'attente facilite sa propre réalisation\n③ Non satisfaites : décalage avec la réalité\n④ En conflit : mes attentes s'opposent à celles des autres\n⑤ Intériorisées : je poursuis des attentes qui ne m'appartiennent pas\n⑥ Secrètes : attentes des autres, jamais déclarées, héritées sans conscience de leur origine",
+      "idee_cle": "Six façons d'attendre qui facilitent la dépression.",
+      "auteurs": [
+        "Loriedo et Jedlowski (2011)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 17"
+      ],
+      "liens": [
+        "REL-C06-N08",
+        "REL-C06-N11",
+        "REL-C06-N12"
+      ],
+      "pieges": "Intériorisée : l'attente d'un autre, que j'ai faite mienne. Secrète : une attente des autres, jamais dite, dont j'ignore l'origine.",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-N11",
+      "titre": "Attentes totalisantes",
+      "definition": "Attentes absolues, qui n'admettent ni limites ni exceptions. Elles sont relationnelles : la personne attend des relations totalisantes.\nPourquoi elles exposent à la dépression :\n① Elles sont facilement déçues.\n② Une déception partielle suffit à créer un échec total.\n③ Elles laissent place à des attentes négatives totalisantes (dévalorisation, culpabilité) ou à l'effondrement de toutes les attentes (désespoir).",
+      "idee_cle": "Tout ou rien : la moindre déception fait tout tomber.",
+      "auteurs": [
+        "Loriedo et Jedlowski (2011)"
+      ],
+      "exemple": "« Tu dois me comprendre toujours et totalement. »",
+      "sources": [
+        "REL, Dépression et systèmes, dias 18-20"
+      ],
+      "liens": [
+        "REL-C06-N08",
+        "REL-C06-N10",
+        "REL-C06-N12"
+      ],
+      "refs": [
+        "REL-C06-R06",
+        "REL-C06-R07"
+      ]
+    },
+    {
+      "id": "REL-C06-N12",
+      "titre": "Travail thérapeutique sur les attentes",
+      "definition": "Objectif : redimensionner et relativiser les attentes exagérées, pour s'autoriser à vivre une vie « comme les autres ».\nSept moyens :\n① Relativiser les attentes\n② Les remplacer par des attentes réalistes\n③ Réduire la pression\n④ Se préparer à la déception\n⑤ Accepter l'incertitude\n⑥ Abandonner les attentes intériorisées des autres\n⑦ Réveiller ses attentes personnelles",
+      "idee_cle": "Relativiser, puis retrouver ses propres attentes.",
+      "auteurs": [
+        "Loriedo et Jedlowski (2011)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 21"
+      ],
+      "liens": [
+        "REL-C06-N10",
+        "REL-C06-N11"
+      ],
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-N13",
+      "titre": "Perspective fonctionnelle de la dépression",
+      "definition": "Dans la dépression chronique et cyclique (Pettit et Joiner, 2006) :\n① Un cycle de comportements très conflictuels et agressifs précède souvent les symptômes\n② Le ralentissement de l'épisode dépressif y mettrait fin et contribuerait à réparer les relations\n③ À la rémission, les conflits réapparaissent\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "La dépression freinerait le conflit, puis tout recommence.",
+      "auteurs": [
+        "Pettit et Joiner (2006)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 22"
+      ],
+      "liens": [
+        "REL-C06-N05",
+        "REL-C06-N14"
+      ],
+      "refs": [
+        "REL-C06-R08"
+      ]
+    },
+    {
+      "id": "REL-C06-N14",
+      "titre": "Trois fonctions interpersonnelles de la dépression",
+      "definition": "① Mécanisme de freinage (breaking mechanism) de la conflictualité (Hammen, 1999)\n② Stratégie involontaire de subordination : des messages de « non-attaque » découragent l'agressivité de l'autre (Price et Gardner, 1999)\n③ Signal d'alarme : il faut changer de stratégie\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Freiner, se soumettre, alerter.",
+      "auteurs": [
+        "Hammen (1999)",
+        "Price et Gardner (1999)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 22"
+      ],
+      "liens": [
+        "REL-C06-N13"
+      ],
+      "pieges": "Une fonction n'est pas un choix : la stratégie est involontaire.",
+      "refs": [
+        "REL-C06-R09",
+        "REL-C06-R10",
+        "REL-C06-R11"
+      ]
+    },
+    {
+      "id": "REL-C06-N15",
+      "titre": "Polarités sémantiques familiales",
+      "definition": "Dans les familles, le sens s'organise en sens antagonistes, les polarités sémantiques, qui rendent les membres interdépendants (Ugazio).\nChaque membre se positionne dans les polarités saillantes de son système.\nDes troubles différents émergent là où des sens spécifiques dominent. Dans l'organisation dépressive, c'est l'appartenance.",
+      "idee_cle": "Chacun prend place entre deux sens opposés.",
+      "auteurs": [
+        "Ugazio (2018)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dias 23-24"
+      ],
+      "liens": [
+        "REL-C06-N16",
+        "REL-C06-N17"
+      ],
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-N16",
+      "titre": "Sémantique de l'appartenance",
+      "definition": "Le bien suprême est d'être respecté et enraciné dans ses groupes. Être expulsé est un déshonneur irréparable.\nInclusion : honneur, être digne, inclure, joie et reconnaissance.\nExclusion : honte, être indigne, exclure, désespoir, colère et rancœur.\nOn observe des ruptures fréquentes et une opposition entre les « élus » et les rejetés.",
+      "idee_cle": "Être dedans avec honneur, ou dehors avec honte.",
+      "auteurs": [
+        "Ugazio (2018)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 25"
+      ],
+      "liens": [
+        "REL-C06-N15",
+        "REL-C06-N17",
+        "REL-C06-N21",
+        "REL-C06-N22"
+      ],
+      "refs": [
+        "REL-C06-R12",
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "id": "REL-C06-N17",
+      "titre": "Positioning",
+      "definition": "Place que chacun prend, par rapport aux autres, dans les polarités dominantes de sa famille.\nLa dominance de la sémantique de l'appartenance est nécessaire mais pas suffisante : c'est le positioning qui contribue de manière décisive au développement de la psychopathologie.",
+      "idee_cle": "Ce n'est pas le thème qui rend malade, c'est la place.",
+      "auteurs": [
+        "Ugazio (2018)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 26"
+      ],
+      "liens": [
+        "REL-C06-N15",
+        "REL-C06-N16",
+        "REL-C06-N18",
+        "REL-C06-N19"
+      ],
+      "refs": [
+        "REL-C06-R12",
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "id": "REL-C06-N18",
+      "titre": "Dilemme du patient dépressif",
+      "definition": "Appartenir est inconciliable avec le fait d'être digne de respect. Mais être exclu, seul, c'est renoncer au statut d'être humain.\nDeux solutions inacceptables :\nMaintenir la relation, mais se sentir indigne.\nSortir de la relation, et sortir du monde humain.\nLe symptôme apparaît souvent après une rupture importante, plus souvent plus tard, quand la colère diminue et que le désarroi prend toute la place.",
+      "idee_cle": "Rester indigne, ou partir seul.",
+      "auteurs": [
+        "Ugazio (2018)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 26"
+      ],
+      "liens": [
+        "REL-C06-N17",
+        "REL-C06-N19"
+      ],
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-N19",
+      "titre": "Prise en charge de l'appartenance niée",
+      "definition": "① Reconstruire le contexte intersubjectif et montrer le caractère relatif du positioning\n② Se centrer sur les nouvelles relations, surtout le couple\n③ Se méfier d'une focalisation sur la famille d'origine : on risque de ne pas savoir arrêter les dynamiques d'exclusion\nLe travail sur le couple donne des résultats particulièrement positifs : l'intimité est cruciale.",
+      "idee_cle": "Travailler là où la personne a réinvesti : le couple.",
+      "auteurs": [
+        "Ugazio (2018)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 27"
+      ],
+      "liens": [
+        "REL-C06-N17",
+        "REL-C06-N18",
+        "REL-C06-N20"
+      ],
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-N20",
+      "titre": "Thérapie de couple et dépression",
+      "definition": "Efficace quand un partenaire souffre de dépression, surtout en cas de désaccords ou de conflits dans le couple.\nL'alliance thérapeutique joue un rôle crucial dans le lien entre satisfaction de couple et symptômes dépressifs.",
+      "idee_cle": "Le couple aide, si l'alliance est bonne.",
+      "auteurs": [
+        "Barbato et D'Avanzo (2020)",
+        "Wu et al. (2020)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 28"
+      ],
+      "liens": [
+        "REL-C06-N19"
+      ],
+      "refs": [
+        "REL-C06-R14",
+        "REL-C06-R15"
+      ]
+    },
+    {
+      "id": "REL-C06-N21",
+      "titre": "Appartenance : précisions de la lecture",
+      "definition": "L'appartenance ne se gagne pas par l'effort : elle vient de la naissance ou de l'élection.\nOn peut refuser une inclusion au nom de sa dignité.\nLa colère rend actif et réactif. Le désespoir laisse sans défense devant un malheur jugé inévitable.",
+      "idee_cle": "On naît dedans ou on est élu, on ne le mérite pas.",
+      "auteurs": [
+        "Ugazio et al. (2015)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 25",
+        "LECTURE Ugazio et al. (2015), p. 297-298"
+      ],
+      "liens": [
+        "REL-C06-N16"
+      ],
+      "refs": [
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "id": "REL-C06-N22",
+      "titre": "Portée du modèle de l'appartenance",
+      "definition": "Dans le cours : la sémantique de l'appartenance caractérise l'organisation dépressive.\nDans la lecture : elle ne caractérise que certaines dépressions, surtout la dépression chronique et le trouble bipolaire de type II.",
+      "idee_cle": "Certaines dépressions, pas toutes.",
+      "auteurs": [
+        "Ugazio (2018)",
+        "Ugazio et al. (2015)"
+      ],
+      "sources": [
+        "REL, Dépression et systèmes, dia 23",
+        "LECTURE Ugazio et al. (2015), p. 298"
+      ],
+      "liens": [
+        "REL-C06-N16"
+      ],
+      "refs": [
+        "REL-C06-R12",
+        "REL-C06-R13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "REL-C06-Q001",
+      "notion": "REL-C06-N11",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'une attente totalisante (Loriedo et Jedlowski, 2011) ?",
+      "reponse": "Une attente absolue, qui n'admet ni limites ni exceptions.",
+      "explication": "Elle est aussi relationnelle : la personne attend des relations totalisantes (section 7).\nExemple : « Tu dois me comprendre toujours et totalement. »",
+      "difficulte": 1,
+      "source": "Examen janvier 2025, question 6 ; REL, Dépression et systèmes, dia 19",
+      "origine": "examen",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q002",
+      "notion": "REL-C06-N11",
+      "type": "flash",
+      "enonce": "Pour quelles trois raisons les attentes totalisantes sont-elles un facteur de risque de dépression ?",
+      "reponse": "① Elles sont facilement déçues\n② Une déception partielle crée un échec total\n③ Des attentes négatives les remplacent, ou toutes les attentes s'effondrent",
+      "explication": "Les attentes négatives sont la dévalorisation et la culpabilité. L'effondrement mène au désespoir (section 7).\nC'est proche de la pensée en noir ou blanc décrite par Beck (1979).",
+      "difficulte": 2,
+      "source": "Examen janvier 2025, question 6 ; REL, Dépression et systèmes, dia 19",
+      "origine": "examen",
+      "refs": [
+        "REL-C06-R06",
+        "REL-C06-R07"
+      ]
+    },
+    {
+      "id": "REL-C06-Q003",
+      "notion": "REL-C06-N17",
+      "type": "flash",
+      "enonce": "Que désigne le positioning, dans la théorie des polarités sémantiques familiales (Ugazio, 2018) ?",
+      "reponse": "La place que chacun prend, par rapport aux autres, dans les polarités dominantes de sa famille.",
+      "explication": "C'est lui qui contribue de manière décisive au développement de la psychopathologie, plus que la sémantique elle-même (section 12).",
+      "difficulte": 2,
+      "source": "Examen janvier 2024, question 14 ; REL, Dépression et systèmes, dias 23 et 26",
+      "origine": "examen",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q004",
+      "notion": "REL-C06-N18",
+      "type": "flash",
+      "enonce": "Quel est le dilemme du patient dépressif, selon Ugazio (2018) ?",
+      "reponse": "Deux solutions inacceptables : maintenir la relation mais se sentir indigne, ou sortir de la relation et se retrouver exclu du monde humain.",
+      "explication": "Appartenir lui paraît inconciliable avec le fait d'être digne de respect. Être seul revient à renoncer au statut d'être humain (section 12).",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 26",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q005",
+      "notion": "REL-C06-N17",
+      "type": "qcm",
+      "enonce": "Dans une famille, la sémantique de l'appartenance domine. Que peut-on en conclure pour la dépression, selon Ugazio (2018) ?",
+      "choix": [
+        "C'est une condition suffisante : un membre deviendra dépressif.",
+        "C'est une condition nécessaire, mais pas suffisante.",
+        "C'est un facteur sans rapport avec la dépression.",
+        "C'est une conséquence de la dépression d'un membre."
+      ],
+      "bonne": 1,
+      "explication": "La dominance de cette sémantique est nécessaire, mais pas suffisante (section 12).\nC'est le positioning de la personne qui contribue de manière décisive au développement de la psychopathologie.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 26",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q006",
+      "notion": "REL-C06-N13",
+      "type": "flash",
+      "enonce": "Quel est le cycle décrit par la perspective fonctionnelle de la dépression (Pettit et Joiner, 2006) ?",
+      "reponse": "① Conflits et agressivité dans les relations\n② Épisode dépressif : le ralentissement mettrait fin au cycle\n③ Rémission : les conflits réapparaissent",
+      "explication": "Cela concerne la dépression chronique et cyclique. La dépression aurait donc une fonction dans les relations (section 9).\nLe ralentissement contribuerait aussi à jeter les bases d'une réparation des relations.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 22",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R08"
+      ]
+    },
+    {
+      "id": "REL-C06-Q007",
+      "notion": "REL-C06-N14",
+      "type": "flash",
+      "enonce": "Quelles sont les trois fonctions interpersonnelles de la dépression citées au cours ?",
+      "reponse": "① Un mécanisme de freinage de la conflictualité\n② Une stratégie involontaire de subordination\n③ Un signal d'alarme : il faut changer de stratégie",
+      "explication": "Hammen (1999) : freinage. Price et Gardner (1999) : subordination, par des messages de « non-attaque » (section 9).\nLa stratégie est involontaire : ce n'est pas un choix.",
+      "difficulte": 3,
+      "source": "REL, Dépression et systèmes, dia 22",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R09",
+        "REL-C06-R10",
+        "REL-C06-R11"
+      ]
+    },
+    {
+      "id": "REL-C06-Q008",
+      "notion": "REL-C06-N13",
+      "type": "qcm",
+      "enonce": "Selon la perspective fonctionnelle, que risque-t-il d'arriver quand les symptômes d'une dépression cyclique diminuent ?",
+      "choix": [
+        "Les relations sont réparées de façon durable.",
+        "Le ralentissement met fin aux disputes.",
+        "Les conflits et l'agressivité réapparaissent.",
+        "La personne se soumet davantage à l'autre."
+      ],
+      "bonne": 2,
+      "explication": "À la rémission, les conflits et l'agressivité réapparaissent, et le cycle peut recommencer (section 9).\nLa réparation des relations se prépare pendant l'épisode dépressif, pas à la rémission.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 22",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R08"
+      ]
+    },
+    {
+      "id": "REL-C06-Q009",
+      "notion": "REL-C06-N15",
+      "type": "flash",
+      "enonce": "Qu'est-ce qu'une polarité sémantique familiale (Ugazio, 2018) ?",
+      "reponse": "Un couple de sens antagonistes qui organise la conversation familiale et rend les membres interdépendants.",
+      "explication": "Chaque membre se positionne dans les polarités saillantes de sa famille. Dans l'organisation dépressive, la polarité dominante est celle de l'appartenance (section 10).",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 23",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q010",
+      "notion": "REL-C06-N16",
+      "type": "qcm",
+      "enonce": "Dans la sémantique de l'appartenance (Ugazio, 2018), qu'associe-t-on au pôle de l'exclusion ?",
+      "choix": [
+        "La peur du danger et le besoin de protection",
+        "La honte, le désespoir ou la colère, la rancœur",
+        "La faute morale et le besoin de pureté",
+        "La défaite et la comparaison avec les autres"
+      ],
+      "bonne": 1,
+      "explication": "L'exclusion va avec la honte, le désespoir ou la colère, et la rancœur (section 11).\nLa liberté, la bonté et le pouvoir sont d'autres sémantiques, liées à d'autres troubles.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 25",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q011",
+      "notion": "REL-C06-N06",
+      "type": "flash",
+      "enonce": "En quoi la dépression diffère-t-elle entre l'époque moderne et l'époque postmoderne (Pontaldi, 2011) ?",
+      "reponse": "Moderne : culpabilité de ne pas respecter le cadre.\nPostmoderne :\n① Fatigue d'être soi-même\n② Sentiment de ne pas être à la hauteur, de ne pas être assez\n③ Perte de sens",
+      "explication": "Distingue l'époque et la dépression (section 4).\nL'époque moderne est marquée par la stabilité et des structures rigides. L'époque postmoderne est marquée par la liberté et l'individualisation : identités fluides, liens instables.\nLa dépression de l'époque postmoderne est un « symptôme de l'individualisme ». Elle est associée à la fatigue d'être soi-même et aux sentiments de ne pas être à la hauteur et d'insuffisance.\nÀ l'examen, regarde si la question porte sur l'époque ou sur la dépression.",
+      "difficulte": 2,
+      "source": "BDQ août 2026, QCM 8 ; REL, Dépression et systèmes, dia 12",
+      "origine": "examen",
+      "refs": [
+        "REL-C06-R05"
+      ]
+    },
+    {
+      "id": "REL-C06-Q012",
+      "notion": "REL-C06-N07",
+      "type": "qcm",
+      "enonce": "Quelle affirmation décrit la famille dans la société postmoderne, selon Pontaldi (2011) ?",
+      "choix": [
+        "Elle est devenue une institution plus contraignante.",
+        "Elle reste un soutien, mais sa place est moins centrale.",
+        "Elle a perdu tout rôle dans la construction de l'identité.",
+        "Elle est en meilleur accord avec les autres institutions."
+      ],
+      "bonne": 1,
+      "explication": "Sa position est ambivalente : elle reste une source de soutien, mais la fragmentation des repères réduit sa centralité (section 4).\nElle est vue comme une configuration flexible, et elle entre plus en conflit avec l'école ou la médecine.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 13",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R05"
+      ]
+    },
+    {
+      "id": "REL-C06-Q013",
+      "notion": "REL-C06-N10",
+      "type": "flash",
+      "enonce": "Quels sont les six types d'attentes qui facilitent la dépression (Loriedo et Jedlowski, 2011) ?",
+      "reponse": "① Négatives confirmées\n② Auto-validantes\n③ Non satisfaites\n④ En conflit\n⑤ Intériorisées\n⑥ Secrètes",
+      "explication": "Repère : ①, ② et ③ opposent l'attente et la réalité. ④, ⑤ et ⑥ viennent des attentes des autres (section 6).\nLes attentes totalisantes sont le cas extrême : absolues, sans limites ni exceptions (section 7).",
+      "difficulte": 3,
+      "source": "REL, Dépression et systèmes, dia 17",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q014",
+      "notion": "REL-C06-N10",
+      "type": "qcm",
+      "enonce": "Nadia devient médecin parce que son père en rêvait. Elle attribue ses réussites à sa famille et ses échecs à elle-même. Quel type d'attente reconnaît-on (Loriedo et Jedlowski, 2011) ?",
+      "choix": [
+        "Attente intériorisée",
+        "Attente auto-validante",
+        "Attente secrète",
+        "Attente en conflit",
+        "Attente négative confirmée"
+      ],
+      "bonne": 0,
+      "explication": "Elle poursuit une attente qui ne lui appartient pas : attente intériorisée. Le succès n'est jamais personnel, l'échec l'est (section 6).\nUne attente secrète n'aurait jamais été déclarée, et elle ignorerait son origine.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 17 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q015",
+      "notion": "REL-C06-N10",
+      "type": "qcm",
+      "enonce": "« Je suis sûr qu'il va m'ignorer. » Paul arrive donc froid et distant, et l'autre l'évite. Quel type d'attente reconnaît-on (Loriedo et Jedlowski, 2011) ?",
+      "choix": [
+        "Attente non satisfaite",
+        "Attente négative confirmée",
+        "Attente auto-validante",
+        "Attente intériorisée"
+      ],
+      "bonne": 2,
+      "explication": "L'attente elle-même facilite sa réalisation : c'est une attente auto-validante (section 6).\nDans l'attente négative confirmée, le pire arrive, mais ce n'est pas l'attente qui le produit.",
+      "difficulte": 3,
+      "source": "REL, Dépression et systèmes, dia 17 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q016",
+      "notion": "REL-C06-N09",
+      "type": "qcm",
+      "enonce": "Quel auteur relie les attentes parentales à des liens de loyauté et à la culpabilité ?",
+      "choix": [
+        "Virginia Satir",
+        "Carl Whitaker",
+        "Murray Bowen",
+        "Ivan Boszormenyi-Nagy"
+      ],
+      "bonne": 3,
+      "explication": "Boszormenyi-Nagy : les attentes parentales créent des obligations, par des délégations tacites ou des liens de loyauté (section 5).\nBowen parle de l'approbation dans les relations fusionnelles, Whitaker des familles d'origine, Satir de trois types d'attentes.",
+      "difficulte": 1,
+      "source": "REL, Dépression et systèmes, dia 16",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q017",
+      "notion": "REL-C06-N08",
+      "type": "flash",
+      "enonce": "Quels sont l'avantage et le risque d'une attente, selon Loriedo et Jedlowski (2011) ?",
+      "reponse": "Avantage : elle renforce le sentiment de maîtrise de la réalité.\nRisque : elle peut devenir une prétention et créer de l'insécurité.",
+      "explication": "Une attente est une prédiction raisonnablement réaliste, dans un contexte d'incertitude (section 5).\nElle simplifie, donc elle rassure. Le risque apparaît dans un contexte émotionnellement intense.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 16",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q018",
+      "notion": "REL-C06-N11",
+      "type": "qcm",
+      "enonce": "Laquelle de ces phrases exprime une attente totalisante (Loriedo et Jedlowski, 2011) ?",
+      "choix": [
+        "« J'aimerais que tu me soutiennes pendant cet examen. »",
+        "« Je suis déçu que tu aies oublié mon anniversaire. »",
+        "« Tu dois m'aimer toujours et totalement. »",
+        "« J'espère réussir la plupart de mes projets. »"
+      ],
+      "bonne": 2,
+      "explication": "« Toujours » et « totalement » n'admettent ni limite ni exception (section 7).\nLes autres phrases expriment une déception ou un souhait qui accepte des limites.",
+      "difficulte": 1,
+      "source": "REL, Dépression et systèmes, dias 19-20",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q019",
+      "notion": "REL-C06-N12",
+      "type": "flash",
+      "enonce": "Quel est l'objectif principal du travail thérapeutique sur les attentes totalisantes ?",
+      "reponse": "Redimensionner et relativiser les attentes exagérées, pour s'autoriser à vivre une vie « comme les autres ».",
+      "explication": "Par exemple : les remplacer par des attentes réalistes, se préparer à la déception, réveiller ses attentes personnelles (section 8).",
+      "difficulte": 1,
+      "source": "REL, Dépression et systèmes, dia 21",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q020",
+      "notion": "REL-C06-N12",
+      "type": "qcm",
+      "enonce": "Quel moyen thérapeutique correspond au travail sur les attentes, selon Loriedo et Jedlowski (2011) ?",
+      "choix": [
+        "Supprimer toute attente personnelle",
+        "Se préparer à la déception",
+        "Renforcer les attentes de la famille",
+        "Augmenter le niveau d'exigence"
+      ],
+      "bonne": 1,
+      "explication": "Se préparer à la déception évite qu'elle entraîne automatiquement une baisse de l'estime de soi ou une hausse des exigences (section 8).\nIl ne s'agit pas de supprimer les attentes personnelles : on cherche au contraire à les réveiller.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 21",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R06"
+      ]
+    },
+    {
+      "id": "REL-C06-Q021",
+      "notion": "REL-C06-N05",
+      "type": "flash",
+      "enonce": "Que cherche chaque regard du cours sur la dépression, le regard systémique et le regard intersubjectif ?",
+      "reponse": "Systémique : la hiérarchie des facteurs, et ce que l'on peut changer.\nIntersubjectif : l'histoire relationnelle, et la dimension adaptative du symptôme.",
+      "explication": "Le regard systémique fixe aussi les priorités thérapeutiques. Le regard intersubjectif cherche comment entrer en relation avec la personne (section 3).\nLa « dimension adaptative du symptôme » annonce la perspective fonctionnelle (section 9).",
+      "difficulte": 3,
+      "source": "REL, Dépression et systèmes, dia 10",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C06-Q022",
+      "notion": "REL-C06-N04",
+      "type": "qcm",
+      "enonce": "Quelle critique le cours fait-il à l'explication de la dépression par une carence de sérotonine ?",
+      "choix": [
+        "Le cerveau ne joue aucun rôle dans la dépression.",
+        "Les médicaments sont sans aucun effet sur l'humeur.",
+        "Le DSM-5 a remplacé la sérotonine par la dopamine.",
+        "Les preuves de ce sens de causalité sont insuffisantes."
+      ],
+      "bonne": 3,
+      "explication": "Les études confirmant ce sens de causalité sont insuffisantes (section 2).\nLe cours ne nie pas le substrat biologique : le cerveau est le hardware, la relation apporte le software (Linares, 2011).",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dias 8-9",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R04"
+      ]
+    },
+    {
+      "id": "REL-C06-Q023",
+      "notion": "REL-C06-N03",
+      "type": "qcm",
+      "enonce": "Un clinicien pose un diagnostic de dépression avec le seul score du PHQ-9. Que risque-t-il, selon le cours ?",
+      "choix": [
+        "Négliger les aspects relationnels et contextuels",
+        "Passer à côté de la sévérité des symptômes",
+        "Donner trop de poids à l'histoire familiale"
+      ],
+      "bonne": 0,
+      "explication": "Le PHQ-9 est un questionnaire de dépression en neuf questions (section 2).\nCes questionnaires aident à repérer les symptômes et à mesurer la sévérité. Utilisés seuls, ils simplifient et négligent les aspects relationnels et contextuels.",
+      "difficulte": 1,
+      "source": "REL, Dépression et systèmes, dia 7",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C06-Q024",
+      "notion": "REL-C06-N19",
+      "type": "qcm",
+      "enonce": "Pourquoi Ugazio (2018) recommande-t-elle de travailler avec le couple plutôt que de se focaliser sur la famille d'origine ?",
+      "choix": [
+        "La famille d'origine n'a aucun rôle dans la dépression.",
+        "Le partenaire est la cause principale de la dépression.",
+        "On risque de ne pas pouvoir arrêter les dynamiques d'exclusion.",
+        "Le patient a peu investi ses relations hors de la famille."
+      ],
+      "bonne": 2,
+      "explication": "Avec la famille d'origine, on risque de ne pas savoir arrêter ou modifier les dynamiques d'exclusion et de rejet (section 13).\nLe patient a surtout investi le couple, où l'intimité aide à dépasser la dépression.",
+      "difficulte": 2,
+      "source": "REL, Dépression et systèmes, dia 27",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q025",
+      "notion": "REL-C06-N18",
+      "type": "qcm",
+      "enonce": "Après la rupture d'une relation importante, quand le symptôme dépressif apparaît-il le plus souvent (Ugazio, 2018) ?",
+      "choix": [
+        "Juste avant la rupture, quand les conflits augmentent",
+        "Plus tard, quand la colère diminue et que le désarroi domine",
+        "Aussitôt, au moment où la colère est la plus forte",
+        "Plus tard, quand une nouvelle relation commence"
+      ],
+      "bonne": 1,
+      "explication": "Il apparaît juste après ou, plus souvent, plus tard : la colère diminue et le désarroi prend toute la place (section 12).",
+      "difficulte": 3,
+      "source": "REL, Dépression et systèmes, dia 26",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q026",
+      "notion": "REL-C06-N21",
+      "type": "qcm",
+      "enonce": "Dans la sémantique de l'appartenance, comment une personne obtient-elle sa place dans le groupe (Ugazio et al., 2015) ?",
+      "choix": [
+        "Par son engagement et ses efforts",
+        "Par sa réussite face aux autres",
+        "Par la naissance ou l'élection",
+        "Par son respect des règles morales"
+      ],
+      "bonne": 2,
+      "explication": "L'appartenance ne se gagne pas par l'effort : elle vient de la naissance ou de l'élection (section 15).\nCertains la refusent même au nom de leur dignité.",
+      "difficulte": 3,
+      "source": "LECTURE Ugazio et al. (2015), p. 298",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "id": "REL-C06-Q027",
+      "notion": "REL-C06-N21",
+      "type": "flash",
+      "enonce": "Dans la sémantique de l'appartenance, quel est l'effet de la colère, et quel est celui du désespoir (Ugazio et al., 2015) ?",
+      "reponse": "La colère rend actif et réactif.\nLe désespoir laisse sans défense devant un malheur jugé inévitable.",
+      "explication": "Les deux émotions touchent les personnes exclues. Le symptôme apparaît souvent quand la colère diminue et que le désarroi domine (section 15).",
+      "difficulte": 3,
+      "source": "LECTURE Ugazio et al. (2015), p. 297 ; REL, Dépression et systèmes, dia 26",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "id": "REL-C06-Q028",
+      "notion": "REL-C06-N11",
+      "type": "ouverte",
+      "enonce": "Qu'est-ce que les attentes totalisantes ? Pourquoi sont-elles un facteur de risque pour la dépression ? Illustrez, puis dites comment les travailler en thérapie.",
+      "reponse_modele": "Une attente est une prédiction raisonnablement réaliste, dans un contexte d'incertitude. Elle rassure, car elle renforce le sentiment de maîtrise.\nUne attente totalisante est absolue : elle n'admet ni limites ni exceptions. La personne attend des relations totalisantes.\nConstruction : la relation est tendue, on s'accroche à ses attentes pour garder le contrôle, et elles deviennent absolues.\nRisque de dépression : elles sont facilement déçues. Une déception partielle suffit à créer un échec total.\nElles sont alors remplacées par des attentes négatives totalisantes (dévalorisation, culpabilité), ou toutes les attentes s'effondrent (désespoir). C'est une pensée en noir ou blanc.\nExemple : « Tu dois me comprendre toujours et totalement. » Un seul malentendu devient la preuve de ne pas être aimé.\nThérapie : redimensionner et relativiser les attentes, les remplacer par des attentes réalistes, se préparer à la déception, réveiller ses attentes personnelles.",
+      "criteres": [
+        {
+          "texte": "Attente ordinaire : prédiction raisonnablement réaliste",
+          "points": 1
+        },
+        {
+          "texte": "Totalisante : absolue, ni limites ni exceptions",
+          "points": 2
+        },
+        {
+          "texte": "Facilement déçue, une déception partielle suffit",
+          "points": 2
+        },
+        {
+          "texte": "Attentes négatives ou effondrement de toutes les attentes",
+          "points": 2
+        },
+        {
+          "texte": "Un exemple juste",
+          "points": 1
+        },
+        {
+          "texte": "Thérapie : relativiser, attentes réalistes",
+          "points": 2
+        }
+      ],
+      "longueur": "environ 1/2 page",
+      "explication": "Attente ordinaire : section 5. Attentes totalisantes : section 7. Thérapie : section 8.\nPars de la définition d'une attente ordinaire, puis montre ce qui change.",
+      "difficulte": 2,
+      "source": "Examen janvier 2025, question 6 ; REL, Dépression et systèmes, dias 16 à 21",
+      "origine": "examen",
+      "refs": [
+        "REL-C06-R06",
+        "REL-C06-R07"
+      ]
+    },
+    {
+      "id": "REL-C06-Q029",
+      "notion": "REL-C06-N16",
+      "type": "ouverte",
+      "enonce": "Expliquez la dépression selon la théorie des polarités sémantiques familiales (Ugazio, 2018) : la sémantique de l'appartenance, le positioning, le dilemme et la prise en charge.",
+      "reponse_modele": "Polarités : dans les familles, le sens s'organise en sens antagonistes. Chaque membre s'y positionne par rapport aux autres.\nSémantique de l'appartenance : la conversation tourne autour de l'inclusion et de l'exclusion, de l'honneur et de la honte. Être enraciné dans son groupe est le bien suprême, en être expulsé un déshonneur irréparable.\nPositioning : la dominance de cette sémantique est nécessaire, mais pas suffisante. C'est la place prise par la personne qui est décisive.\nDilemme : appartenir et se sentir indigne, ou sortir de la relation et se retrouver exclu du monde humain. Les deux solutions sont inacceptables.\nSymptôme : il suit souvent la rupture d'une relation importante, surtout quand la colère diminue et que le désarroi domine.\nPrise en charge : montrer le caractère relatif du positioning, et travailler avec le couple plutôt que de se focaliser sur la famille d'origine.",
+      "criteres": [
+        {
+          "texte": "Polarités sémantiques et position de chacun",
+          "points": 2
+        },
+        {
+          "texte": "Appartenance : inclusion ou exclusion, honneur ou honte",
+          "points": 2
+        },
+        {
+          "texte": "Nécessaire mais pas suffisante ; positioning décisif",
+          "points": 2
+        },
+        {
+          "texte": "Dilemme : deux solutions inacceptables",
+          "points": 2
+        },
+        {
+          "texte": "Apparition du symptôme après une rupture",
+          "points": 1
+        },
+        {
+          "texte": "Prise en charge : positioning relatif, travail sur le couple",
+          "points": 1
+        }
+      ],
+      "longueur": "environ 1 page",
+      "explication": "Polarités : section 10. Appartenance : section 11. Positioning et dilemme : section 12. Prise en charge : section 13.\nDis bien ce qui est nécessaire et ce qui est décisif.",
+      "difficulte": 3,
+      "source": "REL, Dépression et systèmes, dias 23 à 27",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R12"
+      ]
+    },
+    {
+      "id": "REL-C06-Q030",
+      "notion": "REL-C06-N22",
+      "type": "qcm",
+      "enonce": "Selon Ugazio et al. (2015), quelles dépressions la sémantique de l'appartenance caractérise-t-elle surtout ?",
+      "choix": [
+        "Toutes les dépressions, quelle que soit leur forme",
+        "La dépression chronique et le trouble bipolaire de type II",
+        "La tristesse qui suit un événement négatif de la vie",
+        "Les dépressions liées à la sémantique de la bonté"
+      ],
+      "bonne": 1,
+      "explication": "La lecture limite cette sémantique à certaines dépressions. Les autres se rencontrent souvent dans la sémantique de la bonté, parfois dans celles de la liberté ou du pouvoir (sections 10 et 15).\nLe cours, lui, parle de « l'organisation dépressive » en général.",
+      "difficulte": 3,
+      "source": "LECTURE Ugazio et al. (2015), p. 298-299 ; REL, Dépression et systèmes, dia 23",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R13"
+      ]
+    },
+    {
+      "id": "REL-C06-Q031",
+      "notion": "REL-C06-N20",
+      "type": "qcm",
+      "enonce": "Dans quel cas la thérapie de couple est-elle surtout efficace contre la dépression, selon le cours ?",
+      "choix": [
+        "Quand les deux partenaires sont dépressifs",
+        "Quand la relation de couple est récente",
+        "Quand le partenaire dépressif refuse un suivi individuel",
+        "Quand il y a des désaccords ou des conflits dans le couple"
+      ],
+      "bonne": 3,
+      "explication": "Elle est efficace quand un partenaire souffre de dépression, surtout en cas de désaccords ou de conflits dans le couple (section 14).\nL'alliance thérapeutique joue aussi un rôle crucial.",
+      "difficulte": 1,
+      "source": "REL, Dépression et systèmes, dia 28",
+      "origine": "generee",
+      "refs": [
+        "REL-C06-R14"
+      ]
+    }
+  ]
+}
