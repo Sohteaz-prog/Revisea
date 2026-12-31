@@ -1,0 +1,1374 @@
+{
+  "format": 1,
+  "approche": "REL",
+  "chapitre": "REL-C05",
+  "ordre": 5,
+  "titre": "Dimension épistémologique",
+  "mise_a_jour": "2026-12-31",
+  "dernier_id": {
+    "notion": 22,
+    "question": 34,
+    "reference": 12
+  },
+  "cours": [
+    {
+      "titre": "1. Une lecture multigénérationnelle",
+      "texte": "Ce chapitre présente les **croyances** (sections 3 à 6), les **mythes** (sections 7 à 12) et les **scripts familiaux** (sections 13 à 17). La section 18 donne une vue d'ensemble.\n\nDans le cours : dimension épistémologique (PDF 7), « La dimension épistémologique dans la lecture de la psychopathologie ».\n\n#### L'individu au croisement de plusieurs histoires\n\nLes systèmes relationnels où s'inscrit l'individu se construisent à l'intersection :\n\n1. d'histoires **individuelles**\n2. d'expériences **partagées**\n3. de liens **intergénérationnels**\n\nCes éléments se suivent dans le temps : l'histoire, les traditions et les valeurs → le présent → le projet de la génération à venir.\n\n#### Le couple : deux lignées qui se croisent\n\nQuand un couple se forme, **deux lignées** se croisent, donc deux passés. Ils contribuent à la nouvelle famille et l'influencent.\n\nCette règle ne vaut pas que pour la famille. Exemples : des services qui collaborent dans une approche multidisciplinaire, ou un nouveau manager qui arrive dans une équipe au long passé.\n\n#### Le « scénario familial » (Andolfi, 2018)\n\nOn naît dans un livre déjà peuplé de personnages et d'histoires, où les règles sont déjà écrites.\n\n- On peut **modifier** cette trame narrative. Il reste impossible d'en **effacer** les pages antérieures.\n- Ce « scénario familial » est un puissant **facteur de cohésion**.\n- Observer les dynamiques sur **trois générations** est particulièrement important : elles partagent une narration commune.\n- Les éléments du passé familial éclairent la compréhension de la réalité présente.",
+      "notions": [
+        "REL-C05-N01"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 1-5"
+      ],
+      "refs": [
+        "REL-C05-R01"
+      ]
+    },
+    {
+      "titre": "2. Deux cadres théoriques : Bowen et Boszormenyi-Nagy",
+      "texte": "C'est une brève révision du cours de psychologie systémique de Bac 2 (REL C08, sections 5 et 6). Bowen explique aussi la triangulation (C04, section 8).\n\n#### La masse indifférenciée du Moi familial (M. Bowen)\n\nC'est un état psychique caractérisé par une **fusion émotionnelle totale**.\n\n1. **L'effet** : un degré élevé de fusion entrave la capacité des membres à se percevoir comme des **sujets autonomes** en relation.\n2. **La différenciation** : c'est une séparation progressive. Elle demande un effort constant de définition de soi et d'individuation, c'est-à-dire devenir une personne distincte (explication ajoutée).\n3. **Ce qui joue** : le niveau de stress émotionnel et d'anxiété du système familial influence le degré de différenciation atteint. Il influence aussi le niveau de **maturité émotionnelle** transmis d'une génération à l'autre.\n4. **Les conflits d'aujourd'hui** peuvent être compris comme des **tentatives réparatrices**. Elles visent à corriger ou à dépasser des schémas relationnels venus des familles d'origine, devenus dysfonctionnels et encombrants.\n\n#### Les loyautés invisibles (I. Boszormenyi-Nagy)\n\nL'**éthique relationnelle** met en lumière les liens transgénérationnels : un système de **dettes** et de **crédits**, intégré dans la **balance de justice relationnelle** de chacun.\n\nCes comptes peuvent générer deux sortes de loyautés, qui s'entrecroisent :\n\n- **Loyautés verticales** : multigénérationnelles, envers les générations.\n- **Loyautés horizontales** : celles du système conjugal.\n\nLe couple apparaît donc comme un **point de convergence** : entre l'héritage des générations antérieures et ce qui sera légué aux suivantes.",
+      "notions": [
+        "REL-C05-N02",
+        "REL-C05-N03"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 6-7"
+      ]
+    },
+    {
+      "titre": "3. La dimension épistémologique d'un système",
+      "texte": "#### Deux définitions\n\n- **Épistémologie** : étude des processus de **connaissance**.\n- **Épistémologie d'un système** : la posture cognitive, la **construction du monde partagée** par ses membres. C'est la manière dont ils **perçoivent**, **décrivent** et **interprètent** la réalité.\n\n#### Un niveau plus profond : du pragmatique au sémantique\n\n1. **Niveau pragmatique** : on analyse les interactions et leur **effet** sur le comportement.\n2. **Niveau sémantique** : on analyse le **sens** attribué aux comportements.\n\nLa question change : comment les modèles d'interaction se construisent-ils **au fil du temps**, et quelle signification ont-ils pour les membres du système ?\n\nCe passage va avec trois idées :\n\n1. la **cybernétique de second ordre** : le psychologue fait lui-même partie du système dès qu'il le rencontre² (REL C08, section 1)\n2. les aspects **constructivistes** : chacun crée sa réalité depuis son point de vue (C03, section 11)\n3. surtout, la **dimension temporelle**\n\n#### D'où vient cette construction du monde ?\n\n![Schéma : le passé nourrit le système de valeurs et croyances et les mythes, qui forment l'épistémologie du système.](images/REL-C05-F01.svg)\n\n1. **Le passé** : famille, prédécesseurs, contexte socioculturel, événements marquants, relations vécues.\n2. **Deux grands ensembles** en sont nourris : le système de **valeurs et croyances partagées**, et les **mythes**.\n3. Ensemble, ils forment l'**épistémologie du système**.\n4. C'est une **trame de fond**. Elle influence les autres composantes du système : climat relationnel, organisation, flexibilité.",
+      "notions": [
+        "REL-C05-N04",
+        "REL-C05-N05"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 8-11",
+        "² Synthèse de Mammano, 2026-2027, chapitre 5"
+      ]
+    },
+    {
+      "titre": "4. Valeurs et croyances",
+      "texte": "#### Deux définitions (Beavers et Hampson, 2003 ; Bourgeois et Légaré, 2008)\n\n- **Valeurs** : des **règles de conduite** et des **repères intériorisés**. Elles orientent les actions et influencent les perceptions des membres d'un système.\n- **Croyance** : une organisation durable des **perceptions** et des **cognitions**, sur plusieurs aspects du monde d'un individu.\n\nCe système est une **boussole interne**. Il est différent des normes, qui se rapportent davantage au niveau **sociétal**.\n\n#### Deux besoins fondamentaux\n\nLe système de valeurs et de croyances partagé répond :\n\n1. au besoin d'**appartenance**\n2. au besoin de **donner un sens à l'expérience**\n\n#### D'où viennent-elles ?\n\nD'un **apprentissage** plus ou moins conscient et d'une **transmission** entre générations. Elles **peuvent évoluer** selon les événements historiques vécus.\n\n#### Exemples\n\n**Dans la famille** :\n\n- **Valeurs** : solidarité entre générations, respect des grands-parents, autonomie, réussite scolaire.\n- **Croyances** : « Le bien-être des autres passe avant tout. » « Il faut tout réussir parfaitement pour être aimé. » Croyances religieuses.\n\n**Dans une institution** :\n\n- **Valeurs** : entraide, respect des supérieurs, innovation, transparence.\n- **Croyances** : « Si on prend soin des employés, on prend soin de l'entreprise. » Célébrer le succès est bien, mais tenir compte des leçons de l'échec est plus important.",
+      "notions": [
+        "REL-C05-N06"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 12-13"
+      ],
+      "refs": [
+        "REL-C05-R02",
+        "REL-C05-R03"
+      ]
+    },
+    {
+      "titre": "5. Les croyances dysfonctionnelles",
+      "texte": "#### Ce qui les caractérise\n\n- Elles sont **rigides** et **envahissantes**. Elles reflètent des schémas profondément ancrés.\n- Elles **sous-tendent** et **maintiennent** certains comportements pathologiques.\n\n#### Exemples (Hopwood et al., 2013)\n\n| Comportement (potentiellement) dysfonctionnel | Croyances sous-jacentes |\n|---|---|\n| **Auto-suffisance excessive** | « Je n'ai besoin de personne. » « Je ne peux compter que sur moi-même. » « Se faire aider, c'est échouer. » |\n| **Méfiance récurrente** (facteur paranoïaque) | « Si les gens se montrent amicaux, ils essaient peut-être de m'exploiter. » |\n| **Perfectionnisme** (facteur obsessionnel-compulsif) | « Il faut maintenir les plus hauts standards en permanence, sinon tout s'effondrera. » |\n| **Dépendance des autres** | « Je suis incapable de me débrouiller seul(e). » « Sans les autres, je suis perdu(e). » |\n\nPour l'auto-suffisance, le cours cite deux autres croyances : mieux vaut rester dans le doute que faire face à un refus ou à une incompréhension ; les besoins des autres sont plus importants que les miens.\n\n#### En clinique\n\nCertaines croyances sont **accessibles** et peuvent être travaillées. Une fois qu'elles deviennent **conscientes**, le patient peut appliquer un raisonnement réaliste et logique pour les modifier.",
+      "notions": [
+        "REL-C05-N07"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 14"
+      ],
+      "refs": [
+        "REL-C05-R04"
+      ]
+    },
+    {
+      "titre": "6. Les croyances inconscientes : programme officiel et construction du monde (Elkaïm)",
+      "texte": "Mony Elkaïm (1989) a étudié la **double contrainte réciproque** dans la thérapie de couple. Rappel : dans une double contrainte, deux messages se contredisent à des niveaux différents (REL C08, section 2).\n\nCe modèle explique pourquoi une personne peut refuser ce qu'elle demande.\n\n#### « Si tu m'aimes, ne m'aime pas »\n\nDeux demandes opposées sont faites en même temps :\n\n1. **Au niveau verbal** : une demande d'être aimé.\n2. **Au niveau non verbal** : une demande de ne pas être aimé. La personne craint que l'amour soit toujours suivi d'abandon.\n\n#### L'explication : un être humain divisé\n\n- **Le programme officiel** : les demandes **conscientes**, telles que le patient les formule. Exemples : « j'aimerais que l'on m'écoute », « je veux qu'on m'aime ».\n- **La construction du monde** : les croyances **profondes** construites depuis l'enfance. Elles viennent d'un événement marquant, ou d'un même vécu, souvent négatif, ressenti de façon répétitive.\n\n#### Comment la construction du monde agit\n\n1. Elle crée une **zone de sensibilité**.\n2. Elle établit la certitude profonde que ce vécu va **se reproduire**.\n3. La personne est très attentive à ce qui pourrait « réveiller » cette zone douloureuse.\n4. Son réflexe est de **se protéger**.\n\nQuand ces croyances sont inconscientes, elles sont difficiles à atteindre, pour le clinicien comme pour la personne.²\n\n#### Le paradoxe intérieur\n\nLa personne souhaite quelque chose (programme officiel) tout en étant certaine que c'est irréalisable (construction du monde). Elle est **à la fois geôlier et prisonnier**.",
+      "notions": [
+        "REL-C05-N08"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 15",
+        "² Synthèse de Mammano, 2026-2027, chapitre 5"
+      ],
+      "refs": [
+        "REL-C05-R05"
+      ]
+    },
+    {
+      "titre": "7. Du mythe grec au mythe familial",
+      "texte": "#### Le mythe dans la culture grecque\n\nC'est un **récit sacré**, l'histoire des dieux et des héros. Il a trois fonctions :\n\n1. **Explicative** : expliquer les origines du monde, les phénomènes naturels, les mystères.\n2. **Morale et pédagogique** : enseigner les vertus et les défauts humains, et les sanctions de la désobéissance.\n3. **Identitaire et culturelle** : carte d'identité d'un peuple, récits fondateurs autour d'une même origine, guide des valeurs collectives.\n\n#### Le mythe familial (Ferreira, 1963)\n\nC'est une série de **croyances bien intégrées**, **partagées** par toute la famille.\n\n- Elle concerne chaque membre et leurs **positions mutuelles** dans la vie de la famille.\n- Elle fait partie de l'**image interne du groupe**. Tous les membres y contribuent et s'efforcent de la **préserver**.\n\n**En d'autres mots** : le mythe familial est une **grille de lecture de la réalité**. Elle est en partie héritée des générations passées et en partie créée dans la génération actuelle. Elle donne à chacun un **rôle** et un **destin** spécifiques, et contribue au sens de l'**identité** de la famille.\n\n#### Ce que le mythe organise\n\nIl contribue à organiser les rôles fondamentaux, tout au long de la vie : rôles sexuels, positions dans les générations, fonctions affectives et sociales.\n\n1. **Un cadre** : il définit ce qui est **autorisé** et ce qui est **interdit**. Ses représentations sont reliées à une même **éthique**, avec une cohérence générale.\n2. **Des règles prescriptives** : tous doivent s'y conformer, sans contestation possible. Elles sont **atemporelles** : elles s'inscrivent dans une histoire familiale qui renvoie à un passé traversant les générations.",
+      "notions": [
+        "REL-C05-N09"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 16-19"
+      ],
+      "refs": [
+        "REL-C05-R06",
+        "REL-C05-R02",
+        "REL-C05-R03"
+      ]
+    },
+    {
+      "titre": "8. Mythe familial ou histoire familiale ?",
+      "texte": "#### L'histoire familiale : ce qui se raconte\n\nC'est une **chronique**, un récit. Elle se compose, entre autres, de :\n\n1. **Récits ou anecdotes** : racontés pour divertir, avec un héroïsme souvent exagéré.\n2. **Contes ou histoires de couverture** : épisodes inventés, présentés comme réels. Exemple : justifier l'absence d'un membre détenu ou malade mental.\n3. **Secrets familiaux** : faits confiés en privé, avec la demande de n'en parler à personne. Chacun les transmet pourtant à un autre.\n4. **Légendes familiales** : histoires exagérées et pittoresques, transmises de génération en génération. Ce sont probablement des récits moraux, qui communiquent les règles et les obligations de la vie familiale.\n\n#### Le mythe : ce qui manque (Andolfi, 1990)\n\n- Il se développe plutôt sur le manque d'informations, les **ambiguïtés**, le **non-dit**.\n- Ces vides sont comblés par des **stéréotypes**. Ils cherchent à induire des comportements spécifiques, utiles au **maintien du lien**.\n- Sa transmission a une dimension de **tabou**. Elle lui donne une aura sacrée et renforce sa nature **incontestable**.\n\n#### À ne pas confondre\n\n| Histoire familiale | Mythe familial |\n|---|---|\n| Elle **se raconte** | Il comble le **non-dit** |\n| Anecdotes, histoires de couverture, secrets, légendes | Stéréotypes utiles au maintien du lien |\n| Un récit | Un **tabou** : il ne se discute pas |",
+      "notions": [
+        "REL-C05-N10"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 20"
+      ],
+      "refs": [
+        "REL-C05-R07"
+      ]
+    },
+    {
+      "titre": "9. Les trois fonctions du mythe familial",
+      "texte": "Chaque auteur a mis en évidence une fonction du mythe pour le système familial.\n\n#### 1. Maintenir l'homéostasie familiale (Ferreira, 1963)\n\nL'homéostasie est l'état stable que le système cherche à garder (REL C08, section 1).\n\nPersonne ne met ces croyances en question, malgré les distorsions de la réalité qu'elles impliquent. Le mythe familial est à la relation ce que les **mécanismes de défense** sont à l'individu.\n\n#### 2. Assurer l'identité (Andolfi et al., 1990)\n\nLe mythe est en partie hérité des familles d'origine, en partie élaboré dans la famille actuelle. Il correspond à ses besoins émotionnels et donne à chacun un rôle et un destin précis. Il assure l'identité de la **famille** en tant que groupe, et celle de ses **membres**.\n\n#### 3. Répondre au besoin d'appartenance (Onnis et al., 1995 ; Andolfi et al., 1990)\n\nLe sentiment d'appartenance familial se fonde sur ces croyances et valeurs partagées. L'image et les histoires partagées aident les membres à se donner une identité.",
+      "notions": [
+        "REL-C05-N11"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 21-23"
+      ],
+      "refs": [
+        "REL-C05-R06",
+        "REL-C05-R07",
+        "REL-C05-R08"
+      ]
+    },
+    {
+      "titre": "10. Le mythe : normal ou pathologique ?",
+      "texte": "*Sujet déjà tombé en janvier 2026.*\n\n**La réponse courte** : le mythe familial n'est pas pathologique en soi. Il est **normal et fondateur**. Il devient un risque quand il se **rigidifie**.\n\n#### Les premières conceptualisations : pathologique\n\nPour les premiers travaux de Ferreira, le mythe est un phénomène d'ordre **pathologique** : des croyances **irréalistes**, qui servent à **résister au changement**.\n\n#### L'évolution du concept : normal et « fondateur »\n\n1. **Fonction organisatrice** : le mythe garantit l'unité et l'équilibre essentiel au maintien du système et à son identité. Il détermine des patterns interactifs et relationnels spécifiques.\n2. **Facteur d'union et de cohésion** : le partage du mythe, social puis familial, rassemble les membres. C'est la narration de cette famille et d'aucune autre.\n3. **Mythe fondateur** : il incarne les origines de la famille et devient sa raison d'être.\n\n#### Quand devient-il un risque ?\n\nLe mythe reste **normatif** tant qu'il peut **évoluer** avec les changements que traverse la famille.\n\nLe risque psychopathologique peut venir de l'exacerbation et de la **rigidification** de ses fonctions **homéostatiques** :\n\n1. le sentiment d'appartenance et d'identité empêche la **différenciation** des membres\n2. l'**homéostasie** est conservée à tout prix et bloque l'évolution de la famille : son **cycle de vie** se bloque (C02)\n\n#### Deux exemples\n\n- **Dans une famille** : le mythe d'union et d'amour inconditionnel **à tout prix**.\n- **Au travail** : le mythe de l'indépendance, « nous ne pouvons faire confiance qu'à nous-mêmes ».",
+      "notions": [
+        "REL-C05-N12"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 24, 29"
+      ],
+      "refs": [
+        "REL-C05-R06"
+      ]
+    },
+    {
+      "titre": "11. Le mythe entre identité et appartenance",
+      "texte": "#### Une double fonction fondatrice\n\n*Sujet déjà tombé en août 2026.*\n\nSelon Ferreira, l'image que l'individu a de lui-même est comme le reflet en lui de l'image que sa famille lui a attribuée. Le mythe fonde donc :\n\n1. l'identité **familiale**, ou institutionnelle\n2. le **psychisme individuel**, ou l'identité professionnelle\n\n> **Écart avec la source (Onnis, 2015)** : dans la lecture, ce reflet vient du **mythe familial**, et non de « la famille ». C'est Onnis qui en tire l'idée de double fondation, à partir de Ferreira. L'idée est la même.\n\n#### Deux besoins liés\n\n![Schéma : l'appartenance et l'identité se rejoignent dans une dialectique ouverte.](images/REL-C05-F02.svg)\n\n**Appartenance** :\n\n- un besoin du registre de l'**affectivité**\n- elle s'exprime par la **loyauté** envers les règles et les lois du groupe\n- un sentiment créé par le mythe et l'adhésion au mythe\n\n**Identité** :\n\n- une **construction**, qui peut évoluer\n- l'expression de la **liberté** individuelle, de la responsabilité, de l'unicité\n- elle est influencée par le rôle joué dans les systèmes significatifs (« mon rôle = mon identité »)\n\n#### Comment s'articulent-elles ?\n\nL'identité **se fonde** sur le sentiment d'appartenance : les deux sont **interdépendantes**. Mais l'identité **ne devrait pas s'y réduire**. Il faut la coprésence de deux types d'individuation :\n\n1. **L'individuation « avec »** : elle valorise le partage, intègre les héritages, souligne la **similitude**.\n2. **L'individuation « contre »** : elle passe par l'opposition et insiste sur la **différence**.\n\nQuand l'identité ne repose que sur l'appartenance, le processus devient pathologique.²\n\n#### La dialectique ouverte\n\nÀ différentes étapes du cycle de vie, l'évolution des **besoins personnels** peut être associée à de **nouvelles interprétations du mythe**.\n\nL'expérience fondamentale pour l'individu : **accepter la transformation sans perdre l'unité**.",
+      "notions": [
+        "REL-C05-N13",
+        "REL-C05-N14"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 25-28",
+        "² Synthèse de Mammano, 2026-2027, chapitre 5",
+        "LECTURE Onnis (2015), p. 16"
+      ],
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "titre": "12. Lecture : Onnis (2015), appartenance et identité",
+      "texte": "Onnis (2015). « Appartenance et identité à la lumière des mythes familiaux ». *Lecture obligatoire. L'extrait fourni s'arrête à la page 21 : le cas clinique annoncé dans le résumé n'y est pas.*\n\n#### L'idée centrale\n\nLe mythe familial fonde **à la fois** l'appartenance à la famille et l'identité de chacun. Tant que la dialectique entre les deux reste **ouverte**, le mythe évolue et l'individu grandit. Quand elle se **bloque**, un symptôme peut apparaître, surtout à l'adolescence.\n\n#### Points à retenir\n\n1. **Deux individuations** : « avec » et « contre » viennent de **Stierlin** (1974). Les deux sont essentielles.\n2. **L'évolution du concept** : d'abord pathologique chez Ferreira (1963), le mythe devient une fonction **normale et fondatrice**. Ferreira l'admet lui-même en 1966.\n3. **Pourquoi ce retour du mythe** : on ne se contente plus d'observer les interactions, on cherche leur histoire et leur sens. Trois influences : le temps, le constructivisme, la cybernétique de second ordre.\n4. **Trois niveaux** sont noués par la même trame mythique : le groupe **social**, la **famille**, le psychisme **individuel**.\n5. **Appartenance et identité** ne s'opposent pas : elles sont **complémentaires**.\n\n#### Quand le mythe devient source de pathologie\n\n1. Le mythe se **rigidifie** et devient homéostatique.\n2. Les loyautés deviennent **obligées**, et rigides elles aussi.\n3. L'appartenance s'**oppose** à l'identité, au lieu de la compléter.\n4. Un membre porte le **symptôme**.\n\n#### Le double sens du symptôme\n\nLe symptôme a deux sens opposés, en même temps :\n\n1. il **protège** le mythe\n2. il dit, de façon implicite, que le mythe est **insupportable**\n\nC'est une tentative paradoxale de « concilier l'inconciliable ». Onnis refuse l'idée du sacrifice ou du **bouc émissaire** : elle est trop linéaire.\n\n#### L'apport des neurosciences\n\n- **Mémoire implicite** : elle garde des souvenirs émotionnels précoces, hors de la conscience. Il existe donc un **inconscient non refoulé**, que l'auteur associe aux mythes familiaux.\n- **Neurones miroirs** : ils pourraient expliquer comment ces souvenirs deviennent un patrimoine **partagé**. C'est une hypothèse.\n\n#### Explorer le mythe : les Sculptures du Temps Familial\n\nLa **métaphore** atteint l'émotion sans l'expliquer. La **sculpture familiale**, introduite par Virginia Satir, demande à la famille de se représenter dans l'espace, sans mots : corps, distances, regards. Chacun commente ensuite son vécu.\n\nOnnis y ajoute le **temps**. Chaque membre fait trois sculptures :\n\n1. le **présent**\n2. le **futur**, par exemple dans dix ans\n3. le **passé**, un épisode marquant\n\nLe but est de rendre le temps à un système qui semble l'avoir perdu.\n\n#### Lien avec le cours\n\nLa lecture précise trois points : le nom de Stierlin, le double sens du symptôme et le déroulement des sculptures.\n\n**Coupure de lecture possible ici.** La suite porte sur les scripts.",
+      "notions": [
+        "REL-C05-N15",
+        "REL-C05-N16",
+        "REL-C05-N14"
+      ],
+      "sources": [
+        "REL, LECTURE Onnis (2015), p. 13-21"
+      ],
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "titre": "13. Le script familial et la sécurité de base",
+      "texte": "#### L'idée (J. Byng-Hall)\n\n*Sujet déjà tombé en janvier et en août 2026.*\n\nLa métaphore du **script familial** décrit la **prévisibilité** des interactions et des comportements familiaux. Byng-Hall croise deux théories : la **mythique familiale**, c'est-à-dire les mythes de la famille (sections 7 à 12), et la théorie de l'**attachement**.¹\n\nLes scripts sont des **séquences comportementales** qui guident les actions des membres de la famille. Elles sont intégrées dès l'enfance et influencées par le sentiment de **sécurité affective** dans la famille.\n\nCes séquences sont guidées par des **attentes familiales partagées** : **comment** et **par qui** les rôles doivent être joués.\n\n#### Un canevas pour chaque situation\n\nLe script est comme un **canevas** : pour chaque situation, un départ ou un désaccord par exemple, il dit ce qu'on attend que chacun dise et fasse.¹ Il est plus **concret** que le mythe : on peut observer les comportements et leurs conséquences.¹\n\n> **Écart avec la source (Byng-Hall, 1995)** : la lecture définit le script par les **attentes** communes, et non par les comportements. Le cours réunit les deux idées. Les deux vont ensemble : des attentes partagées guident des séquences de comportements.\n\n#### Deux axes\n\n1. **Axe temporel** : le « **comment** » des interactions, dans l'instant présent et dans leur transmission entre générations. On l'analyse par le concept de **script**. Cet axe vient de la mythique : des comportements se répètent et se transmettent.¹\n2. **Axe émotionnel** : le fonctionnement **affectif**, en soi et entre les personnes. On l'analyse par le style relationnel et la **sécurité de base familiale**. Cet axe vient de la théorie de l'attachement.¹\n\n#### À quoi servent les scripts ?\n\nDans les situations routinières, ces séquences se mettent en place **automatiquement**. Cela libère une grande quantité d'énergie : c'est un fonctionnement « **économique** ».\n\n#### La sécurité de base affective\n\nC'est la capacité d'une famille à **maintenir un sentiment de sécurité** dans les relations. Elle facilite la créativité et l'improvisation. C'est l'atmosphère dans laquelle les comportements apparaissent.¹\n\n- **Avec cette sécurité** : les membres peuvent explorer de nouvelles manières de faire. « Si je suis sûr de cet attachement, je peux oser faire autrement. »¹\n- **En situation de stress ou d'angoisse** : ils se réfugient dans des comportements répétitifs.\n\nLes possibilités de **modifier** un script dépendent donc du niveau de sécurité de base affective dans la famille.",
+      "notions": [
+        "REL-C05-N17",
+        "REL-C05-N18"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 30-32",
+        "¹ Notes de cours, PDF 7, dias 31-32"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "titre": "14. Les trois types de scripts",
+      "texte": "#### 1. Le script réplicatif\n\nOn **répète** des comportements hérités de l'enfance. Il est souvent motivé par une **loyauté implicite** envers la famille d'origine (loyautés : section 2). On garde la même valeur apprise, par exemple l'autorité. C'est le script le plus « économique ».¹\n\n*Exemple* : par loyauté envers ses parents, un individu adopte un style parental strict, comme celui qu'il a connu.\n\n#### 2. Le script correctif\n\nOn choisit un comportement **opposé** à celui vécu dans l'enfance, en réaction à des expériences négatives. La personne prend ses distances et corrige son modèle de référence.¹\n\n*Exemple* : un adulte qui a grandi dans une famille autoritaire choisit une éducation permissive.\n\n#### 3. Le script improvisé\n\nFace à une situation inédite, on **improvise** ou on observe d'autres familles. On ne réfléchit plus par rapport au modèle de référence.¹ Quitter le chemin connu est **anxiogène** : la sécurité de base permet de le traverser (section 13).¹\n\nIl a deux motivations possibles :\n\n1. la **nécessité** : les anciens scripts sont inefficaces\n2. la **curiosité** : on veut explorer de nouvelles façons d'agir\n\n*Exemple* : un parent adopte une méthode éducative observée chez des amis.\n\n**À ne pas confondre** : les scripts réplicatif et correctif partent tous les deux du **passé**. L'un le répète, l'autre fait l'inverse. Le script improvisé répond à une situation **nouvelle**.\n\n> **Écart avec la source (Byng-Hall, 1995)** : dans la lecture, la fidélité à la famille d'origine n'est pas la cause du script réplicatif. C'est une façon **positive** de le présenter à la famille, utilisée par le thérapeute.",
+      "notions": [
+        "REL-C05-N19"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 33",
+        "¹ Notes de cours, PDF 7, dia 33"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "titre": "15. Scripts et pathologie : rigide, chaotique ou actuel",
+      "texte": "#### Deux scripts dysfonctionnels\n\n| Familles aux scripts rigides | Familles « chaotiques » |\n|---|---|\n| Tournées exclusivement vers le **passé** | Tournées exclusivement vers le **futur** |\n| Elles utilisent trop souvent leurs scripts, sans réussir à les adapter | Elles ne réécrivent jamais les scripts du passé |\n| Elles se rigidifient | Elles fonctionnent uniquement en **réaction** aux événements |\n| Impossible de réfléchir à des alternatives : refus, opposition¹ | Tout est un peu incohérent, proche de l'attachement désorganisé¹ |\n\n#### Le script idéal est un script actuel\n\n1. Il **s'appuie** sur les scripts du passé, réplicatifs et correctifs.\n2. Il s'en sert comme d'une **rampe de lancement**, pour créer des alternatives et des solutions mieux adaptées aux sollicitations de l'environnement.\n\nC'est ce qu'on a **hérité et transformé**.¹\n\n#### Ce qui est important pour la famille\n\n- **prendre conscience** des scripts du passé\n- **utiliser** ceux qui, pour elle, sont porteurs\n- **abandonner** ceux qui entravent son développement\n\n> **Écart avec la source (Byng-Hall, 1995)** : les scripts rigides, les familles chaotiques et le « script idéal » viennent du cours. Ils ne sont pas dans le chapitre à lire. La « rampe de lancement », elle, vient bien de la lecture.",
+      "notions": [
+        "REL-C05-N20"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 34",
+        "¹ Notes de cours, PDF 7, dia 34"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "titre": "16. Les sculpturations systémiques",
+      "texte": "Aussi appelées *Family Sculpturing* ou *Family Sculpting*.\n\n#### Ce que c'est\n\nUn membre de la famille est le **sculpteur** : il place les autres. Le but est de représenter comment les uns sont avec les autres, ce qui caractérise cette famille.¹\n\nElles font partie des **objets flottants** : un support métaphorique pour le travail clinique.\n\n#### Le principe\n\nLa **narration analogique** favorise l'émergence des **modèles** qui guident les familles et les systèmes **à leur insu**.\n\nLe langage analogique passe surtout par le non-verbal (REL C08, section 2). Il permet d'aller au-delà des mots et de montrer des choses plus profondes.¹\n\nExemple de consigne : le thérapeute propose d'imaginer qu'il ne parle pas la langue de la famille. Chacun lui explique donc par une statue ce que les membres font les uns par rapport aux autres.\n\n#### Les auteurs\n\n- **Virginia Satir** (1916-1988) : premières utilisations en psychothérapie.\n- **Luigi Onnis** (2012) et **Philippe Caillé** (1990 ; 1991) : ils ont fait évoluer la technique. Celle d'Onnis est expliquée en section 12.\n\n#### Où l'utilise-t-on ?\n\n1. dans la pratique clinique, avec les patients\n2. dans la **formation** des psychothérapeutes",
+      "notions": [
+        "REL-C05-N16"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 35",
+        "¹ Notes de cours, PDF 7, dia 35"
+      ],
+      "refs": [
+        "REL-C05-R11",
+        "REL-C05-R12"
+      ]
+    },
+    {
+      "titre": "17. Lecture : Byng-Hall (1995), suffisamment sécurisé pour improviser",
+      "texte": "Byng-Hall (1995, traduit en 2013). « Suffisamment sécurisé pour improviser ». *Lecture obligatoire, **sans le paragraphe 5.2** (p. 35 à 41), exclu par la professeure.*\n\n#### L'idée centrale\n\nUn paradoxe est au cœur de la vie familiale : la **répétition** est la rampe de lancement du **changement**. Une famille ose improviser si elle se sent assez en sécurité. Le thérapeute l'aide à trouver cette sécurité.\n\n#### Les scripts : points à retenir\n\n1. **Des attentes communes** sur la manière de jouer les rôles familiaux. Attendre, c'est anticiper, mais aussi **mettre la pression** pour que le rôle soit joué. Si quelqu'un ne joue pas son rôle, un autre peut être recruté pour le reprendre.\n2. **« Communes » ne veut pas dire identiques** : chacun peut voir les choses autrement.\n3. **Plusieurs générations** : le terme « script familial » concerne plus d'une génération.\n4. **Les trois types s'entrelacent** dans les scripts actuels.\n5. **L'effet d'âge** : un épisode vécu par un parent à l'âge actuel de son enfant a plus de chances de se répéter.\n\n#### Quand la solution devient le problème\n\nChacun agit pour éviter un résultat qu'il redoute, et la scène se répète. L'auteur parle donc de « scénarios de **tentative de solution** », et non de « scénarios de problème ».\n\n#### Sécurité d'abord, exploration ensuite\n\nL'auteur s'appuie sur la théorie de l'**attachement** (Bowlby). Devant l'inconnu, il y a deux réponses :\n\n- **En sécurité**, l'objet inconnu est « **nouveau** » : on l'explore.\n- **En insécurité**, il est « **étrange** » : on l'évite.\n\nIl en va de même pour un comportement inattendu dans une relation. Une relation sécurisée soutient les deux formes d'improvisation, par nécessité et par curiosité.\n\n#### Le rôle du thérapeute\n\n1. Il peut devenir une **figure d'attachement temporaire** : il offre une **base de sécurité provisoire**.\n2. Il établit une relation à peu près **symétrique** avec chacun, pour que personne ne se sente rejeté.\n3. Il fixe un objectif et des règles simples, bloque les solutions qui ont déjà échoué, et laisse la famille trouver sa solution.\n4. S'il dirige trop, la famille joue son script à lui.\n\n#### L'exemple de la famille Morton\n\n- **La scène** : Jason, 5 ans, est incontrôlable et frappe son petit frère. Son père, Frank, le calme en jouant comme un frère. Sa mère, Annabel, se sent exclue et explose.\n- **Script réplicatif de Frank** : enfant, à la mort de son père, il s'était tourné vers son frère jumeau. Il recrée ce lien avec Jason.\n- **Script correctif de Frank** : il veut être présent pour ses fils, car son père n'a pas pu l'être.\n- **Script correctif d'Annabel** : jalouse de son petit frère quand elle était enfant, elle protège aujourd'hui le cadet.\n- **L'improvisation** : le thérapeute demande aux parents de décider **ensemble**. La famille passe d'une organisation de « fratrie » à une organisation « parents et enfants ».\n\n#### Lien avec le cours\n\nLa lecture illustre la sécurité de base, les trois types de scripts et les deux motivations de l'improvisation. L'idée que la solution devient le problème rejoint les tentatives de solution de l'école de Palo Alto (C03, section 12) (explication ajoutée).",
+      "notions": [
+        "REL-C05-N21",
+        "REL-C05-N22",
+        "REL-C05-N19"
+      ],
+      "sources": [
+        "REL, LECTURE Byng-Hall (1995, trad. 2013), p. 21-35 et 41-42"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "titre": "18. Vue d'ensemble",
+      "texte": "#### Auteurs et idées\n\n| Auteur | À retenir |\n|---|---|\n| **Bowen** (section 2) | Masse indifférenciée du Moi familial, différenciation |\n| **Boszormenyi-Nagy** (section 2) | Loyautés invisibles, verticales et horizontales |\n| **Elkaïm** (1989 ; section 6) | Programme officiel, construction du monde |\n| **Ferreira** (1963 ; section 9) | Mythe familial : homéostasie |\n| **Andolfi et al.** (1990 ; section 9) | Mythe familial : identité |\n| **Onnis** (1995, 2015 ; sections 9 et 12) | Mythe familial : appartenance, dialectique ouverte |\n| **Byng-Hall** (1995 ; sections 13 à 17) | Scripts familiaux, sécurité de base |\n| **Satir** (section 16) | Premières sculptures familiales |\n\n#### À ne pas confondre : mythe et script\n\n| Mythe familial | Script familial |\n|---|---|\n| Des **croyances** partagées | Des **séquences** de comportements, guidées par des attentes |\n| Qui nous sommes | **Comment** et par qui les rôles sont joués |\n| Moins concret¹ | Plus concret : on observe les comportements¹ |\n| Risque : il se rigidifie | Risque : rigide ou chaotique |\n| Sain s'il peut évoluer | Sain s'il est actuel |\n\nEn dehors de la ligne marquée ¹, le cours ne compare pas lui-même les deux notions (explication ajoutée).\n\n#### Le fil du chapitre\n\n1. L'individu naît dans une histoire de plusieurs **générations**.\n2. Cette histoire lui transmet des valeurs, des croyances, des mythes : une **construction du monde**.\n3. Elle guide aussi ses comportements, par des **scripts**.\n4. Ces héritages sont **normaux** et utiles. Le risque vient quand ils ne peuvent plus **évoluer**.\n5. En clinique, on aide la famille à en prendre **conscience**, puis à les transformer sans perdre le lien.\n\nCe fil réunit des idées que le cours présente une par une (explication ajoutée).",
+      "notions": [
+        "REL-C05-N02",
+        "REL-C05-N09",
+        "REL-C05-N17"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 5-35",
+        "¹ Notes de cours, PDF 7, dia 31",
+        "LECTURE Onnis (2015), p. 13-21",
+        "LECTURE Byng-Hall (1995, trad. 2013), p. 21-35 et 41-42"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "REL-C05-R01",
+      "citation": "Andolfi (2018).",
+      "note": "Mention du cours seulement"
+    },
+    {
+      "id": "REL-C05-R02",
+      "citation": "Beavers et Hampson (2003).",
+      "note": "Mention du cours seulement"
+    },
+    {
+      "id": "REL-C05-R03",
+      "citation": "Bourgeois et Légaré (2008).",
+      "note": "Mention du cours seulement"
+    },
+    {
+      "id": "REL-C05-R04",
+      "citation": "Hopwood, C. J., Schade, N., Krueger, R. F., Wright, A. G. C. et Markon, K. E. (2013). Connecting DSM-5 personality traits and pathological beliefs: Toward a unifying model. *Journal of Psychopathology and Behavioral Assessment*, 35, 162-172.",
+      "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3833658",
+      "note": "Résumé consulté"
+    },
+    {
+      "id": "REL-C05-R05",
+      "citation": "Elkaïm, M. (1989). *Si tu m'aimes, ne m'aime pas*. Seuil.",
+      "note": "Livre non lu"
+    },
+    {
+      "id": "REL-C05-R06",
+      "citation": "Ferreira, A. J. (1963). Family myth and homeostasis. *Archives of General Psychiatry*, 9, 457-463.",
+      "note": "Non lu ; cité dans la lecture d'Onnis (2015)"
+    },
+    {
+      "id": "REL-C05-R07",
+      "citation": "Andolfi (1990) ; Andolfi et al. (1990).",
+      "note": "Mention du cours seulement"
+    },
+    {
+      "id": "REL-C05-R08",
+      "citation": "Onnis, L., Laurent, M., Benedetti, P., Cespa, G., Di Gennaro, A. et Dentale, R. C. (1995). Le mythe familial : concepts théoriques et implications thérapeutiques. *Thérapie familiale*, 16(4), 331-349.",
+      "note": "Citée par le cours, non lue"
+    },
+    {
+      "id": "REL-C05-R09",
+      "citation": "Onnis, L. (2015). Appartenance et identité à la lumière des mythes familiaux. *Thérapie familiale*, 36(1), 13-28.",
+      "note": "Lecture obligatoire, extrait fourni lu en entier (p. 13-21)"
+    },
+    {
+      "id": "REL-C05-R10",
+      "citation": "Byng-Hall, J. (2013). Suffisamment sécurisé pour improviser. Dans *Réinventer les relations familiales* (p. 21-42). De Boeck. (Ouvrage original publié en 1995)",
+      "note": "Lecture obligatoire, lue sauf le paragraphe 5.2, exclu"
+    },
+    {
+      "id": "REL-C05-R11",
+      "citation": "Onnis, L., Bernardini, M., Leonelli, A., Mulè, A. M., Vietri, A. et Romano, C. (2012). Les sculptures du temps familial. Une méthode de « narration analogique ». *Cahiers critiques de thérapie familiale et de pratiques de réseaux*, 48, 31-57.",
+      "note": "Référence probable pour « Onnis (2012) » ; résumé consulté"
+    },
+    {
+      "id": "REL-C05-R12",
+      "citation": "Caillé, P. (1991). *Un et un font trois : le couple révélé à lui-même*. ESF.",
+      "note": "Référence probable pour « Caillé (1991) » ; non lue"
+    }
+  ],
+  "notions": [
+    {
+      "id": "REL-C05-N01",
+      "titre": "Lecture multigénérationnelle",
+      "definition": "Les systèmes relationnels se construisent au croisement d'histoires individuelles, d'expériences partagées et de liens intergénérationnels.\nLe couple est le croisement de deux lignées.\nOn observe trois générations, car elles partagent une narration commune.",
+      "idee_cle": "Le « scénario familial » éclaire le présent. On peut le modifier, pas l'effacer.",
+      "auteurs": [
+        "Andolfi (2018)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 3-5"
+      ],
+      "liens": [
+        "REL-C05-N02",
+        "REL-C05-N03",
+        "REL-C05-N04"
+      ],
+      "refs": [
+        "REL-C05-R01"
+      ]
+    },
+    {
+      "id": "REL-C05-N02",
+      "titre": "Masse indifférenciée du Moi familial",
+      "definition": "État psychique caractérisé par une fusion émotionnelle totale.\nUn degré élevé de fusion entrave la capacité des membres à se percevoir comme des sujets autonomes en relation.\nLa différenciation est une séparation progressive, qui demande un effort constant de définition de soi et d'individuation.",
+      "idee_cle": "Plus la fusion est forte, plus il est difficile de se sentir soi-même.",
+      "auteurs": [
+        "Bowen"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 6"
+      ],
+      "liens": [
+        "REL-C05-N01",
+        "REL-C05-N03",
+        "REL-C05-N12"
+      ],
+      "pieges": "Se différencier n'est pas rompre : on devient un sujet autonome, mais toujours en relation."
+    },
+    {
+      "id": "REL-C05-N03",
+      "titre": "Loyautés invisibles",
+      "definition": "Théorie de Boszormenyi-Nagy (éthique relationnelle) : un système de dettes et de crédits, dans la balance de justice relationnelle de chacun.\nLoyautés verticales : envers les générations.\nLoyautés horizontales : dans le système conjugal.",
+      "idee_cle": "Le couple est le point de convergence entre l'héritage reçu et ce qui sera légué.",
+      "auteurs": [
+        "Boszormenyi-Nagy"
+      ],
+      "exemple": "Une femme passe tous ses dimanches chez ses parents (loyauté verticale), alors que son conjoint voudrait du temps à deux (loyauté horizontale) (explication ajoutée).",
+      "sources": [
+        "REL, Dimension épistémologique, dia 7"
+      ],
+      "liens": [
+        "REL-C05-N01",
+        "REL-C05-N02",
+        "REL-C05-N19"
+      ]
+    },
+    {
+      "id": "REL-C05-N04",
+      "titre": "Épistémologie d'un système",
+      "definition": "La posture cognitive, la construction du monde partagée par les membres d'un système : comment ils perçoivent, décrivent et interprètent la réalité.\nElle vient des valeurs et croyances partagées, et des mythes, nourris par le passé.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Une trame de fond, qui influence le climat relationnel, l'organisation et la flexibilité.",
+      "sources": [
+        "REL, Dimension épistémologique, dias 9, 11"
+      ],
+      "liens": [
+        "REL-C05-N01",
+        "REL-C05-N05",
+        "REL-C05-N06",
+        "REL-C05-N09"
+      ]
+    },
+    {
+      "id": "REL-C05-N05",
+      "titre": "Du pragmatique au sémantique",
+      "definition": "Niveau pragmatique : analyse des interactions et de leur effet sur le comportement.\nNiveau sémantique : analyse du sens attribué aux comportements.\nCe passage va avec la cybernétique de second ordre, le constructivisme et la dimension temporelle.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "De l'effet des comportements à leur sens.",
+      "sources": [
+        "REL, Dimension épistémologique, dia 10"
+      ],
+      "liens": [
+        "REL-C05-N04"
+      ],
+      "pieges": "Les interactions restent importantes : on ajoute leur sens et leur histoire."
+    },
+    {
+      "id": "REL-C05-N06",
+      "titre": "Valeurs et croyances",
+      "definition": "Valeurs : règles de conduite et repères intériorisés.\nCroyance : organisation durable des perceptions et des cognitions.\nElles répondent à deux besoins : l'appartenance, et donner un sens à l'expérience.\nElles se transmettent entre générations et peuvent évoluer.",
+      "idee_cle": "Une boussole interne, différente des normes de la société.",
+      "auteurs": [
+        "Beavers et Hampson (2003)",
+        "Bourgeois et Légaré (2008)"
+      ],
+      "exemple": "Valeur : la réussite scolaire. Croyance : « il faut tout réussir parfaitement pour être aimé ».",
+      "sources": [
+        "REL, Dimension épistémologique, dias 12-13"
+      ],
+      "liens": [
+        "REL-C05-N04",
+        "REL-C05-N07",
+        "REL-C05-N09"
+      ],
+      "refs": [
+        "REL-C05-R02",
+        "REL-C05-R03"
+      ]
+    },
+    {
+      "id": "REL-C05-N07",
+      "titre": "Croyances dysfonctionnelles",
+      "definition": "Croyances rigides et envahissantes, qui sous-tendent et maintiennent certains comportements pathologiques :\n① Auto-suffisance excessive\n② Méfiance récurrente\n③ Perfectionnisme\n④ Dépendance des autres",
+      "idee_cle": "Devenues conscientes, certaines peuvent être modifiées par un raisonnement réaliste et logique.",
+      "auteurs": [
+        "Hopwood et al. (2013)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 14"
+      ],
+      "liens": [
+        "REL-C05-N06",
+        "REL-C05-N08"
+      ],
+      "refs": [
+        "REL-C05-R04"
+      ]
+    },
+    {
+      "id": "REL-C05-N08",
+      "titre": "Programme officiel et construction du monde",
+      "definition": "Selon Elkaïm (1989) :\nProgramme officiel : demandes conscientes, telles que le patient les formule.\nConstruction du monde : croyances profondes construites depuis l'enfance.\nParadoxe intérieur : on souhaite une chose tout en étant certain qu'elle est irréalisable.",
+      "idee_cle": "« Si tu m'aimes, ne m'aime pas » : on est à la fois geôlier et prisonnier.",
+      "auteurs": [
+        "Elkaïm (1989)"
+      ],
+      "exemple": "Une personne demande de la tendresse, puis s'éloigne dès qu'on lui en donne, car elle craint l'abandon (explication ajoutée).",
+      "sources": [
+        "REL, Dimension épistémologique, dia 15"
+      ],
+      "liens": [
+        "REL-C05-N07"
+      ],
+      "pieges": "Le programme officiel est conscient et dit. La construction du monde est profonde et agit sans être dite.",
+      "refs": [
+        "REL-C05-R05"
+      ]
+    },
+    {
+      "id": "REL-C05-N09",
+      "titre": "Mythe familial",
+      "definition": "Série de croyances bien intégrées, partagées par toute la famille, sur chaque membre et leurs positions mutuelles (Ferreira, 1963).\nC'est une grille de lecture de la réalité, en partie héritée, en partie créée.\nIl donne à chacun un rôle et un destin, et définit ce qui est autorisé et interdit.",
+      "idee_cle": "Tous y contribuent, et tous s'efforcent de le préserver.",
+      "auteurs": [
+        "Ferreira (1963)"
+      ],
+      "exemple": "« Chez nous, on ne se dispute jamais. » (explication ajoutée)",
+      "sources": [
+        "REL, Dimension épistémologique, dias 18-19"
+      ],
+      "liens": [
+        "REL-C05-N04",
+        "REL-C05-N06",
+        "REL-C05-N10",
+        "REL-C05-N11",
+        "REL-C05-N12",
+        "REL-C05-N13",
+        "REL-C05-N16",
+        "REL-C05-N17"
+      ],
+      "refs": [
+        "REL-C05-R06"
+      ]
+    },
+    {
+      "id": "REL-C05-N10",
+      "titre": "Mythe familial et histoire familiale",
+      "definition": "Histoire familiale : une chronique, un récit (anecdotes, histoires de couverture, secrets, légendes).\nMythe familial : il comble par des stéréotypes le manque d'informations, les ambiguïtés, le non-dit. Sa dimension de tabou le rend incontestable.",
+      "idee_cle": "L'histoire se raconte ; le mythe comble les vides et ne se discute pas.",
+      "auteurs": [
+        "Andolfi (1990)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 20"
+      ],
+      "liens": [
+        "REL-C05-N09"
+      ],
+      "pieges": "Les secrets et les légendes familiales font partie de l'histoire familiale, pas du mythe.",
+      "refs": [
+        "REL-C05-R07"
+      ]
+    },
+    {
+      "id": "REL-C05-N11",
+      "titre": "Trois fonctions du mythe familial",
+      "definition": "① Maintenir l'homéostasie familiale (Ferreira, 1963)\n② Assurer l'identité de la famille en tant que groupe et de ses membres (Andolfi et al., 1990)\n③ Répondre au besoin d'appartenance (Onnis et al., 1995 ; Andolfi et al., 1990)",
+      "idee_cle": "Le mythe est à la relation ce que les mécanismes de défense sont à l'individu (Ferreira).",
+      "auteurs": [
+        "Ferreira (1963)",
+        "Andolfi et al. (1990)",
+        "Onnis et al. (1995)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 21-23"
+      ],
+      "liens": [
+        "REL-C05-N09",
+        "REL-C05-N12",
+        "REL-C05-N13"
+      ],
+      "refs": [
+        "REL-C05-R06",
+        "REL-C05-R07",
+        "REL-C05-R08"
+      ]
+    },
+    {
+      "id": "REL-C05-N12",
+      "titre": "Mythe normal ou pathologique",
+      "definition": "D'abord vu comme pathologique (Ferreira), il a une fonction normale et « fondatrice » :\n① Fonction organisatrice\n② Facteur d'union et de cohésion\n③ Mythe fondateur\nRisque, s'il se rigidifie :\n① Le sentiment d'appartenance et d'identité empêche la différenciation.\n② L'homéostasie est gardée à tout prix : le cycle de vie se bloque.",
+      "idee_cle": "Normal tant qu'il peut évoluer ; à risque quand il se rigidifie.",
+      "auteurs": [
+        "Ferreira"
+      ],
+      "exemple": "Le mythe d'union et d'amour inconditionnel à tout prix.",
+      "sources": [
+        "REL, Dimension épistémologique, dias 24, 29"
+      ],
+      "liens": [
+        "REL-C05-N02",
+        "REL-C05-N09",
+        "REL-C05-N11",
+        "REL-C05-N14",
+        "REL-C05-N15",
+        "REL-C05-N20"
+      ],
+      "refs": [
+        "REL-C05-R06"
+      ]
+    },
+    {
+      "id": "REL-C05-N13",
+      "titre": "Appartenance et identité",
+      "definition": "Appartenance : besoin affectif, qui s'exprime par la loyauté envers les règles du groupe.\nIdentité : construction qui évolue ; liberté, responsabilité, unicité.\nL'identité se fonde sur l'appartenance, mais ne devrait pas s'y réduire.\nLe mythe fonde l'identité familiale et le psychisme individuel.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Pas d'identité sans appartenance, mais pas seulement de l'appartenance.",
+      "auteurs": [
+        "Ferreira",
+        "Onnis (2015)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 26-27"
+      ],
+      "liens": [
+        "REL-C05-N09",
+        "REL-C05-N11",
+        "REL-C05-N14"
+      ],
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-N14",
+      "titre": "Dialectique ouverte",
+      "definition": "Au fil du cycle de vie, l'évolution des besoins personnels peut être associée à de nouvelles interprétations du mythe.\nDeux individuations (Stierlin, 1974) :\n① « Avec » : partage, héritage, similitude\n② « Contre » : opposition, différence\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Accepter la transformation sans perdre l'unité.",
+      "auteurs": [
+        "Onnis (2015)",
+        "Stierlin (1974)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 27-28",
+        "LECTURE Onnis (2015), p. 14 et 16"
+      ],
+      "liens": [
+        "REL-C05-N12",
+        "REL-C05-N13",
+        "REL-C05-N15"
+      ],
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-N15",
+      "titre": "Double sens du symptôme",
+      "definition": "Quand le mythe se rigidifie, l'appartenance s'oppose à l'identité, et un membre porte le symptôme.\nSelon Onnis (2015), ce symptôme a deux sens à la fois :\n① Il protège le mythe.\n② Il dit de façon implicite que le mythe est insupportable.",
+      "idee_cle": "Une tentative paradoxale de « concilier l'inconciliable ».",
+      "auteurs": [
+        "Onnis (2015)"
+      ],
+      "sources": [
+        "REL, LECTURE Onnis (2015), p. 17"
+      ],
+      "liens": [
+        "REL-C05-N12",
+        "REL-C05-N14",
+        "REL-C05-N16"
+      ],
+      "pieges": "Onnis refuse l'idée du sacrifice ou du bouc émissaire : c'est une logique linéaire.",
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-N16",
+      "titre": "Sculptures familiales",
+      "definition": "Un membre de la famille place les autres dans l'espace, sans mots. La narration analogique fait émerger les modèles qui guident la famille à son insu.\nPremières utilisations : Virginia Satir.\nSculptures du Temps Familial (Onnis) : présent, futur, passé.",
+      "idee_cle": "Montrer la famille au lieu de la décrire.",
+      "auteurs": [
+        "Satir",
+        "Onnis (2012)",
+        "Caillé (1990 ; 1991)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dia 35",
+        "LECTURE Onnis (2015), p. 20-21"
+      ],
+      "liens": [
+        "REL-C05-N09",
+        "REL-C05-N15"
+      ],
+      "refs": [
+        "REL-C05-R11",
+        "REL-C05-R12",
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-N17",
+      "titre": "Script familial",
+      "definition": "Séquences comportementales qui guident les actions des membres de la famille, intégrées dès l'enfance.\nElles suivent des attentes partagées : comment et par qui les rôles doivent être joués.\nAxe temporel : le « comment » des interactions et leur transmission.\nAxe émotionnel : le fonctionnement affectif et la sécurité de base.",
+      "idee_cle": "Un canevas : chacun sait quel rôle on attend de lui, selon la situation.",
+      "auteurs": [
+        "Byng-Hall (1995)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 31-32"
+      ],
+      "liens": [
+        "REL-C05-N09",
+        "REL-C05-N18",
+        "REL-C05-N19",
+        "REL-C05-N20"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-N18",
+      "titre": "Sécurité de base affective",
+      "definition": "Capacité d'une famille à maintenir un sentiment de sécurité dans les relations.\nAvec elle : on explore de nouvelles manières de faire.\nSous stress ou angoisse : on se réfugie dans des comportements répétitifs.\nLa possibilité de modifier un script en dépend.",
+      "idee_cle": "Il faut se sentir en sécurité pour changer.",
+      "auteurs": [
+        "Byng-Hall (1995)"
+      ],
+      "sources": [
+        "REL, Dimension épistémologique, dias 31-32"
+      ],
+      "liens": [
+        "REL-C05-N17",
+        "REL-C05-N21",
+        "REL-C05-N22"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-N19",
+      "titre": "Trois types de scripts",
+      "definition": "① Réplicatif : répéter des comportements hérités de l'enfance, souvent par loyauté implicite envers la famille d'origine\n② Correctif : choisir un comportement opposé à celui vécu dans l'enfance\n③ Improvisé : improviser ou observer d'autres familles face à une situation inédite, par nécessité ou par curiosité",
+      "idee_cle": "Répéter, faire l'inverse, inventer.",
+      "auteurs": [
+        "Byng-Hall (1995)"
+      ],
+      "exemple": "Éducation stricte reçue : la reproduire (réplicatif), devenir permissif (correctif), essayer la méthode d'amis (improvisé).",
+      "sources": [
+        "REL, Dimension épistémologique, dia 33"
+      ],
+      "liens": [
+        "REL-C05-N03",
+        "REL-C05-N17",
+        "REL-C05-N20",
+        "REL-C05-N21"
+      ],
+      "pieges": "Le script correctif dépend encore du passé : il en prend le contre-pied.",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-N20",
+      "titre": "Scripts dysfonctionnels et script idéal",
+      "definition": "Scripts rigides : tournés vers le passé ; la famille ne réussit pas à les adapter.\nFamilles « chaotiques » : tournées vers le futur ; elles réagissent seulement aux événements.\nScript idéal : actuel ; il s'appuie sur ceux du passé comme sur une rampe de lancement.",
+      "idee_cle": "L'idéal est ce qu'on a hérité et transformé.",
+      "sources": [
+        "REL, Dimension épistémologique, dia 34"
+      ],
+      "liens": [
+        "REL-C05-N12",
+        "REL-C05-N17",
+        "REL-C05-N19"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-N21",
+      "titre": "Nouveau ou étrange",
+      "definition": "Selon Byng-Hall (1995), devant l'inconnu, la réponse dépend du sentiment de sécurité :\nEn sécurité, l'inconnu est « nouveau » : il éveille la curiosité, on l'explore.\nEn insécurité, il est « étrange » : on l'évite.\nCela vaut aussi pour un comportement inattendu dans une relation.",
+      "idee_cle": "La sécurité d'abord, l'exploration ensuite.",
+      "auteurs": [
+        "Byng-Hall (1995)",
+        "Bowlby"
+      ],
+      "sources": [
+        "REL, LECTURE Byng-Hall (1995, trad. 2013), p. 33-35"
+      ],
+      "liens": [
+        "REL-C05-N18",
+        "REL-C05-N19",
+        "REL-C05-N22"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-N22",
+      "titre": "Thérapeute, base de sécurité provisoire",
+      "definition": "Selon Byng-Hall (1995), le thérapeute peut devenir une figure d'attachement temporaire pour la famille.\nÀ partir de cette base, les membres peuvent explorer leurs propres solutions.\nIl établit une relation à peu près symétrique avec chacun, bloque les solutions qui ont échoué et laisse la famille improviser.",
+      "idee_cle": "Il sécurise, il n'écrit pas le script à la place de la famille.",
+      "auteurs": [
+        "Byng-Hall (1995)"
+      ],
+      "sources": [
+        "REL, LECTURE Byng-Hall (1995, trad. 2013), p. 26-27, 33 et 42"
+      ],
+      "liens": [
+        "REL-C05-N18",
+        "REL-C05-N21"
+      ],
+      "refs": [
+        "REL-C05-R10"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "REL-C05-Q001",
+      "notion": "REL-C05-N12",
+      "type": "qcm",
+      "enonce": "D'après l'évolution du concept, comment considère-t-on aujourd'hui le mythe familial ?",
+      "choix": [
+        "Comme un phénomène généralement pathologique, à faire disparaître",
+        "Comme une croyance irréaliste, qui empêche toujours le changement",
+        "Comme une fonction normale et fondatrice de la famille",
+        "Comme un récit inventé, sans effet sur les membres"
+      ],
+      "bonne": 2,
+      "explication": "Il a une fonction normale et « fondatrice » : il organise, unit et donne ses origines à la famille.\nIl était vu comme pathologique dans les premières conceptualisations de Ferreira. Il ne devient un risque que s'il se rigidifie.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dias 24 et 29 ; BDQ janvier 2026, QCM 4",
+      "origine": "examen",
+      "refs": [
+        "REL-C05-R06"
+      ]
+    },
+    {
+      "id": "REL-C05-Q002",
+      "notion": "REL-C05-N13",
+      "type": "qcm",
+      "enonce": "Selon Ferreira, l'image que l'individu a de lui-même est le reflet de l'image que sa famille lui a attribuée. Que fonde donc le mythe ?",
+      "choix": [
+        "L'identité familiale seulement",
+        "Le psychisme individuel seulement",
+        "L'identité familiale et le psychisme individuel",
+        "Ni l'une ni l'autre : il décrit seulement le passé"
+      ],
+      "bonne": 2,
+      "explication": "C'est une double fonction fondatrice : l'identité familiale (ou institutionnelle) et le psychisme individuel (ou l'identité professionnelle).",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 26 ; BDQ août 2026, QCM 27",
+      "origine": "examen",
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-Q003",
+      "notion": "REL-C05-N17",
+      "type": "qcm",
+      "enonce": "À quoi sert le script familial, selon la théorie de Byng-Hall ?",
+      "choix": [
+        "À guider les rôles que chacun joue selon la situation",
+        "À combler les vides d'information sur le passé familial",
+        "À calculer les dettes et les crédits entre générations",
+        "À décrire la fusion émotionnelle entre les membres"
+      ],
+      "bonne": 0,
+      "explication": "Le script rend les interactions prévisibles. C'est un canevas : il guide comment et par qui les rôles doivent être joués (section 13).\nCombler les vides d'information est propre au mythe. Les dettes et les crédits viennent des loyautés invisibles.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dias 31-32 ; BDQ janvier 2026, QCM 18",
+      "origine": "examen",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q004",
+      "notion": "REL-C05-N19",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui peut motiver un script improvisé, d'après le cours ?",
+      "choix": [
+        "Une loyauté implicite envers la famille d'origine",
+        "Une réaction à des expériences négatives de l'enfance",
+        "La peur de perdre l'unité de la famille",
+        "La nécessité, ou la curiosité d'explorer"
+      ],
+      "bonne": 3,
+      "explication": "Nécessité : les anciens scripts sont inefficaces. Curiosité : on veut explorer de nouvelles façons d'agir (section 14).\nLa loyauté motive souvent le script réplicatif. La réaction à une expérience négative motive le script correctif.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 33 ; BDQ août 2026, QCM 26",
+      "origine": "examen",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q005",
+      "notion": "REL-C05-N19",
+      "type": "flash",
+      "enonce": "Quels sont les trois types de scripts familiaux (Byng-Hall) ? Définis chacun en quelques mots.",
+      "reponse": "① Réplicatif : répéter des comportements hérités de l'enfance\n② Correctif : choisir l'opposé de ce qu'on a vécu\n③ Improvisé : inventer, ou s'inspirer d'autres familles",
+      "explication": "Réplicatif : souvent par loyauté implicite envers la famille d'origine.\nImprovisé : par nécessité ou par curiosité.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dia 33",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q006",
+      "notion": "REL-C05-N09",
+      "type": "flash",
+      "enonce": "Qu'est-ce que le mythe familial (Ferreira, 1963) ?",
+      "reponse": "Une série de croyances bien intégrées, partagées par toute la famille.\nElles concernent chaque membre et leurs positions mutuelles dans la vie de la famille.",
+      "explication": "C'est aussi une grille de lecture de la réalité, en partie héritée, en partie créée dans la génération actuelle.\nTous les membres y contribuent et s'efforcent de le préserver.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dia 18",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R06"
+      ]
+    },
+    {
+      "id": "REL-C05-Q007",
+      "notion": "REL-C05-N11",
+      "type": "flash",
+      "enonce": "Quelles sont les trois fonctions du mythe familial ? Cite un auteur pour chacune.",
+      "reponse": "① Maintenir l'homéostasie familiale : Ferreira (1963)\n② Assurer l'identité : Andolfi et al. (1990)\n③ Répondre au besoin d'appartenance : Onnis et al. (1995)",
+      "explication": "Pour Ferreira, le mythe est à la relation ce que les mécanismes de défense sont à l'individu (section 9).\nL'identité est celle de la famille en tant que groupe et celle de ses membres.\nPour « Connu », les trois fonctions suffisent, avec au moins un auteur juste.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dias 21-23",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R06",
+        "REL-C05-R07",
+        "REL-C05-R08"
+      ]
+    },
+    {
+      "id": "REL-C05-Q008",
+      "notion": "REL-C05-N12",
+      "type": "flash",
+      "enonce": "Dans quels deux cas le mythe familial devient-il un risque psychopathologique ?",
+      "reponse": "Quand le sentiment d'appartenance et d'identité empêche la différenciation.\nQuand l'homéostasie est gardée à tout prix : le cycle de vie se bloque.",
+      "explication": "Le point commun est la rigidification des fonctions homéostatiques.\nExemple : le mythe d'union et d'amour inconditionnel à tout prix.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 29",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q009",
+      "notion": "REL-C05-N12",
+      "type": "flash",
+      "enonce": "Le mythe familial a une fonction normale et « fondatrice ». Quels sont ses trois aspects ?",
+      "reponse": "① Fonction organisatrice\n② Facteur d'union et de cohésion\n③ Mythe fondateur",
+      "explication": "① Il garantit l'unité, l'équilibre et l'identité du système.\n② Il rassemble les membres : c'est la narration de cette famille et d'aucune autre.\n③ Il incarne ses origines et devient sa raison d'être.",
+      "difficulte": 3,
+      "source": "REL, Dimension épistémologique, dia 24",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q010",
+      "notion": "REL-C05-N10",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui distingue le mythe familial de l'histoire familiale (Andolfi, 1990) ?",
+      "choix": [
+        "Le mythe se raconte pour divertir la famille.",
+        "Le mythe se développe sur le manque et le non-dit.",
+        "Le mythe est une chronique fidèle des événements.",
+        "Le mythe peut être discuté librement par chacun."
+      ],
+      "bonne": 1,
+      "explication": "L'histoire familiale est une chronique qui se raconte : anecdotes, histoires de couverture, secrets, légendes.\nLe mythe comble les vides par des stéréotypes, et sa dimension de tabou le rend incontestable.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 20",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R07"
+      ]
+    },
+    {
+      "id": "REL-C05-Q011",
+      "notion": "REL-C05-N13",
+      "type": "flash",
+      "enonce": "Dans la dimension mythique, en quoi l'appartenance et l'identité sont-elles différentes ?",
+      "reponse": "Appartenance : un besoin affectif, la loyauté envers le groupe.\nIdentité : une construction, la liberté et l'unicité de l'individu.",
+      "explication": "Elles sont interdépendantes : l'identité se fonde sur l'appartenance, mais ne devrait pas s'y réduire.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 27",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q012",
+      "notion": "REL-C05-N14",
+      "type": "qcm",
+      "enonce": "Une adolescente reprend la musique, comme sa grand-mère et sa mère. Elle est fière de continuer cette tradition à sa façon. Quel type d'individuation cela illustre-t-il ?",
+      "choix": [
+        "L'individuation « avec »",
+        "L'individuation « contre »"
+      ],
+      "bonne": 0,
+      "explication": "L'individuation « avec » valorise le partage, intègre les héritages et souligne la similitude.\nL'individuation « contre » passe par l'opposition et insiste sur la différence. Les deux sont nécessaires.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 27 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-Q013",
+      "notion": "REL-C05-N14",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la « dialectique ouverte » entre appartenance et identité ?",
+      "reponse": "Au fil du cycle de vie, les besoins personnels évoluent. Cette évolution peut être associée à de nouvelles interprétations du mythe.",
+      "explication": "L'expérience fondamentale pour l'individu est d'accepter la transformation sans perdre l'unité.\nQuand elle se bloque, le mythe se rigidifie.",
+      "difficulte": 3,
+      "source": "REL, Dimension épistémologique, dia 28",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-Q014",
+      "notion": "REL-C05-N04",
+      "type": "flash",
+      "enonce": "Qu'est-ce que l'épistémologie d'un système ?",
+      "reponse": "La posture cognitive, la construction du monde partagée par les membres d'un système.",
+      "explication": "C'est la manière dont ses membres perçoivent, décrivent et interprètent la réalité.\nElle vient des valeurs et croyances partagées, et des mythes.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dias 9 et 11",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q015",
+      "notion": "REL-C05-N05",
+      "type": "qcm",
+      "enonce": "En thérapie familiale, que veut dire passer du niveau pragmatique au niveau sémantique ?",
+      "choix": [
+        "Passer de l'étude du passé à celle de l'ici et maintenant",
+        "Passer du sens des comportements à leur effet",
+        "Passer de la famille entière à un seul individu",
+        "Passer de l'effet des comportements à leur sens"
+      ],
+      "bonne": 3,
+      "explication": "Pragmatique : les interactions et leur effet sur le comportement.\nSémantique : le sens attribué aux comportements, ce qui demande la dimension temporelle.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 10",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q016",
+      "notion": "REL-C05-N06",
+      "type": "flash",
+      "enonce": "Dans un système familial, quelle est la différence entre une valeur et une croyance ?",
+      "reponse": "Valeur : une règle de conduite, un repère intériorisé qui oriente les actions.\nCroyance : une organisation durable des perceptions et des cognitions sur le monde.",
+      "explication": "Exemple de valeur : la réussite scolaire.\nExemple de croyance : « il faut tout réussir parfaitement pour être aimé ».",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dias 12-13",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R02",
+        "REL-C05-R03"
+      ]
+    },
+    {
+      "id": "REL-C05-Q017",
+      "notion": "REL-C05-N06",
+      "type": "qcm",
+      "enonce": "À quels besoins fondamentaux répond le système de valeurs et de croyances partagé par une famille ?",
+      "choix": [
+        "Appartenir au groupe et garder l'homéostasie",
+        "Se différencier et se sentir en sécurité",
+        "Appartenir au groupe et donner un sens à l'expérience",
+        "Donner un sens à l'expérience et se différencier"
+      ],
+      "bonne": 2,
+      "explication": "Appartenance, et sens donné à l'expérience : ce sont les deux besoins du cours.\nLa sécurité affective concerne les scripts. L'homéostasie est une fonction du mythe selon Ferreira.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 12",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R02",
+        "REL-C05-R03"
+      ]
+    },
+    {
+      "id": "REL-C05-Q018",
+      "notion": "REL-C05-N07",
+      "type": "qcm",
+      "enonce": "« Se faire aider, c'est échouer. » À quel comportement potentiellement dysfonctionnel le cours rattache-t-il cette croyance ?",
+      "choix": [
+        "Le perfectionnisme",
+        "La méfiance récurrente",
+        "La dépendance des autres",
+        "L'auto-suffisance excessive"
+      ],
+      "bonne": 3,
+      "explication": "L'auto-suffisance excessive va aussi avec « je n'ai besoin de personne ».\nLe perfectionnisme va avec « il faut maintenir les plus hauts standards, sinon tout s'effondrera ».",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dia 14",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R04"
+      ]
+    },
+    {
+      "id": "REL-C05-Q019",
+      "notion": "REL-C05-N08",
+      "type": "flash",
+      "enonce": "Selon Elkaïm (1989), quelle est la différence entre le programme officiel et la construction du monde ?",
+      "reponse": "Programme officiel : les demandes conscientes, telles que le patient les formule.\nConstruction du monde : les croyances profondes, construites depuis l'enfance.",
+      "explication": "Paradoxe intérieur : on souhaite une chose tout en étant certain qu'elle est irréalisable.\nLa construction du monde crée une zone de sensibilité, que la personne cherche à protéger.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 15",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R05"
+      ]
+    },
+    {
+      "id": "REL-C05-Q020",
+      "notion": "REL-C05-N08",
+      "type": "qcm",
+      "enonce": "Marc demande plus de tendresse à sa compagne. Quand elle s'approche, il se ferme : enfant, il a été abandonné par ceux qui l'aimaient. Comment Elkaïm (1989) expliquerait-il son attitude ?",
+      "choix": [
+        "Son programme officiel contredit sa construction du monde.",
+        "Son script correctif contredit son script réplicatif.",
+        "Sa loyauté verticale contredit sa loyauté horizontale.",
+        "Son niveau de fusion l'empêche de formuler une demande."
+      ],
+      "bonne": 0,
+      "explication": "Demande verbale : « aime-moi » (programme officiel). Demande non verbale : « ne m'aime pas », car l'amour lui semble toujours suivi d'abandon (construction du monde).",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 15 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R05"
+      ]
+    },
+    {
+      "id": "REL-C05-Q021",
+      "notion": "REL-C05-N03",
+      "type": "flash",
+      "enonce": "Dans la théorie de Boszormenyi-Nagy, quelle est la différence entre loyautés verticales et loyautés horizontales ?",
+      "reponse": "Verticales : loyautés multigénérationnelles, entre les générations.\nHorizontales : loyautés du système conjugal.",
+      "explication": "Elles s'entrecroisent dans le couple, point de convergence entre l'héritage reçu et ce qui sera légué.\nElles viennent des dettes et des crédits de la balance de justice relationnelle.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 7",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q022",
+      "notion": "REL-C05-N02",
+      "type": "qcm",
+      "enonce": "Selon Bowen, quel est l'effet d'un degré élevé de fusion émotionnelle dans une famille ?",
+      "choix": [
+        "Les membres se différencient plus vite.",
+        "Les membres se perçoivent mal comme des sujets autonomes.",
+        "L'anxiété disparaît peu à peu du système familial.",
+        "Les conflits entre générations deviennent impossibles."
+      ],
+      "bonne": 1,
+      "explication": "La fusion entrave la capacité à se percevoir comme un sujet autonome en relation.\nLa différenciation est le mouvement inverse : une séparation progressive.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dia 6",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q023",
+      "notion": "REL-C05-N18",
+      "type": "flash",
+      "enonce": "Qu'est-ce que la sécurité de base affective d'une famille, et à quoi sert-elle ?",
+      "reponse": "La capacité d'une famille à maintenir un sentiment de sécurité dans les relations.\nElle facilite la créativité et l'improvisation.",
+      "explication": "Sous stress ou angoisse, on se réfugie dans des comportements répétitifs.\nLes possibilités de modifier un script dépendent de cette sécurité.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dias 31-32",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q024",
+      "notion": "REL-C05-N19",
+      "type": "qcm",
+      "enonce": "Petite, Sofia n'était jamais écoutée à table. Avec ses enfants, elle arrête ce qu'elle fait dès qu'ils parlent, pour les écouter. Quel type de script suit-elle ?",
+      "choix": [
+        "Un script réplicatif",
+        "Un script improvisé",
+        "Un script correctif",
+        "Aucune de ces réponses n'est correcte"
+      ],
+      "bonne": 2,
+      "fin_fixe": 1,
+      "explication": "Elle choisit l'opposé de ce qu'elle a vécu, en réaction à une expérience négative : script correctif.\nLe script réplicatif aurait répété le silence à table.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dia 33 (exemple inventé)",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q025",
+      "notion": "REL-C05-N20",
+      "type": "flash",
+      "enonce": "Selon le cours, vers quoi sont tournées les familles aux scripts rigides et les familles « chaotiques », et que font-elles de leurs scripts ?",
+      "reponse": "Rigides : vers le passé ; elles n'arrivent pas à adapter leurs scripts.\nChaotiques : vers le futur ; elles ne réécrivent jamais ceux du passé.",
+      "explication": "Rigides : impossible de réfléchir à des alternatives. Chaotiques : tout est un peu incohérent, on réagit seulement aux événements.\nLe script idéal évite les deux : il est actuel et s'appuie sur ceux du passé (section 15).",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 34",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q026",
+      "notion": "REL-C05-N20",
+      "type": "qcm",
+      "enonce": "Selon le cours, qu'est-ce qu'un script familial idéal ?",
+      "choix": [
+        "Un script tourné vers le futur, libéré du passé",
+        "Un script actuel, qui s'appuie sur ceux du passé",
+        "Un script hérité, répété sans changement",
+        "Un script improvisé à chaque nouvelle situation",
+        "Un script opposé à celui de la famille d'origine"
+      ],
+      "bonne": 1,
+      "explication": "C'est un script actuel : il utilise les scripts du passé comme une rampe de lancement, pour des solutions mieux adaptées.\nIgnorer le passé décrit la famille chaotique. Le répéter sans l'adapter décrit le script rigide.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 34",
+      "origine": "generee"
+    },
+    {
+      "id": "REL-C05-Q027",
+      "notion": "REL-C05-N16",
+      "type": "qcm",
+      "enonce": "Quel est le principe de base des sculpturations systémiques ?",
+      "choix": [
+        "Le raisonnement logique corrige peu à peu les croyances de la famille.",
+        "Le thérapeute montre à chacun la bonne façon de se placer en famille.",
+        "La narration analogique révèle les modèles suivis par la famille à son insu.",
+        "L'écriture de l'histoire familiale en fixe une version unique et partagée."
+      ],
+      "bonne": 2,
+      "explication": "La famille se représente dans l'espace, sans mots : c'est un langage analogique, au-delà du verbal (section 16).\nElles font partie des objets flottants. Virginia Satir en a proposé les premières utilisations.",
+      "difficulte": 2,
+      "source": "REL, Dimension épistémologique, dia 35",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R11",
+        "REL-C05-R12"
+      ]
+    },
+    {
+      "id": "REL-C05-Q028",
+      "notion": "REL-C05-N15",
+      "type": "flash",
+      "enonce": "Selon Onnis (2015), quel double sens a le symptôme quand le mythe familial est rigide ?",
+      "reponse": "Il protège le mythe et, en même temps, il montre que ce mythe est insupportable.",
+      "explication": "C'est une tentative paradoxale de « concilier l'inconciliable ».\nOnnis refuse l'idée du bouc émissaire, trop linéaire.",
+      "difficulte": 3,
+      "source": "REL, LECTURE Onnis (2015), p. 17",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-Q029",
+      "notion": "REL-C05-N16",
+      "type": "flash",
+      "enonce": "Quelles sont les trois sculptures de la méthode des Sculptures du Temps Familial (Onnis, 2015) ?",
+      "reponse": "① Le présent : la famille d'aujourd'hui\n② Le futur : par exemple dans dix ans\n③ Le passé : un épisode marquant",
+      "explication": "Chaque membre de la famille fait les trois.\nLe but : rendre la dimension du temps à un système qui semble l'avoir perdue.",
+      "difficulte": 2,
+      "source": "REL, LECTURE Onnis (2015), p. 21",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-Q030",
+      "notion": "REL-C05-N21",
+      "type": "qcm",
+      "enonce": "Selon Byng-Hall (1995), que fait une personne en insécurité devant un comportement inattendu de son conjoint ?",
+      "choix": [
+        "Elle le perçoit comme nouveau et l'explore.",
+        "Elle le perçoit comme étrange et l'évite.",
+        "Elle le perçoit comme nouveau et l'évite.",
+        "Elle le perçoit comme étrange et l'explore."
+      ],
+      "bonne": 1,
+      "explication": "En insécurité, l'inconnu est perçu comme « étrange », donc évité : on revient aux anciennes manières de faire.\nEn sécurité, il est « nouveau » : il éveille la curiosité et on l'explore.",
+      "difficulte": 2,
+      "source": "REL, LECTURE Byng-Hall (1995, trad. 2013), p. 33-34",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q031",
+      "notion": "REL-C05-N22",
+      "type": "flash",
+      "enonce": "Selon Byng-Hall (1995), comment le thérapeute aide-t-il une famille à oser improviser ?",
+      "reponse": "Il devient une figure d'attachement temporaire : il offre une base de sécurité provisoire, à partir de laquelle la famille explore ses propres solutions.",
+      "explication": "Il établit une relation à peu près symétrique avec chacun et bloque les solutions qui ont déjà échoué.\nS'il dirige trop, la famille joue son script à lui.",
+      "difficulte": 2,
+      "source": "REL, LECTURE Byng-Hall (1995, trad. 2013), p. 26-27, 33 et 42",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    },
+    {
+      "id": "REL-C05-Q032",
+      "notion": "REL-C05-N01",
+      "type": "flash",
+      "enonce": "Dans une lecture multigénérationnelle, pourquoi observe-t-on les dynamiques sur trois générations ?",
+      "reponse": "Parce qu'elles partagent une narration commune.\nLes éléments du passé familial aident à comprendre la réalité présente.",
+      "explication": "On peut modifier la trame familiale, mais pas en effacer les pages antérieures (Andolfi, 2018).\nCe « scénario familial » est un puissant facteur de cohésion.",
+      "difficulte": 1,
+      "source": "REL, Dimension épistémologique, dia 5",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R01"
+      ]
+    },
+    {
+      "id": "REL-C05-Q033",
+      "notion": "REL-C05-N12",
+      "type": "ouverte",
+      "enonce": "Qu'est-ce qu'un mythe familial et à quoi sert-il ? Expliquez à quelles conditions il devient pathologique, en vous appuyant sur les notions d'appartenance et d'identité.",
+      "reponse_modele": "① Définition (Ferreira, 1963).\nLe mythe familial est une série de croyances partagées par toute la famille, sur chaque membre et leurs positions mutuelles. C'est une grille de lecture de la réalité, en partie héritée, en partie créée dans la génération actuelle.\n\n② Fonctions.\nIl maintient l'homéostasie (Ferreira), assure l'identité de la famille et de ses membres (Andolfi et al.) et répond au besoin d'appartenance (Onnis et al.).\n\n③ Normal ou pathologique ?\nD'abord vu comme pathologique, il est aujourd'hui considéré comme normal et fondateur : il organise, unit et donne ses origines à la famille.\n\n④ Appartenance et identité.\nLe mythe fonde les deux. L'identité se fonde sur l'appartenance, mais ne devrait pas s'y réduire.\nTant que la dialectique est ouverte, l'évolution des besoins personnels peut être associée à de nouvelles interprétations du mythe.\n\n⑤ Quand il devient pathologique.\nIl se rigidifie : le sentiment d'appartenance et d'identité empêche la différenciation, ou l'homéostasie est gardée à tout prix et le cycle de vie se bloque.\nExemple : le mythe d'union à tout prix. Pour Onnis, le symptôme protège alors le mythe et montre qu'il est insupportable.",
+      "criteres": [
+        {
+          "texte": "Définition : croyances partagées sur les membres et leurs positions mutuelles",
+          "points": 2
+        },
+        {
+          "texte": "Au moins deux fonctions : homéostasie, identité, appartenance",
+          "points": 2
+        },
+        {
+          "texte": "Normal et fondateur, après avoir été vu comme pathologique",
+          "points": 2
+        },
+        {
+          "texte": "Lien entre appartenance et identité, dialectique ouverte",
+          "points": 2
+        },
+        {
+          "texte": "Rigidification : différenciation empêchée ou cycle de vie bloqué, avec un exemple",
+          "points": 2
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Repère : la réponse relie la définition (section 7), les fonctions (section 9), le normal et le pathologique (section 10) et l'identité (section 11). Le symptôme vient de la lecture d'Onnis (section 12).\nPour « Connu », deux fonctions sur trois suffisent.",
+      "difficulte": 3,
+      "source": "REL, Dimension épistémologique, dias 18-29 ; LECTURE Onnis (2015), p. 15-17",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R06",
+        "REL-C05-R08",
+        "REL-C05-R09"
+      ]
+    },
+    {
+      "id": "REL-C05-Q034",
+      "notion": "REL-C05-N17",
+      "type": "ouverte",
+      "enonce": "Expliquez la théorie des scripts familiaux de Byng-Hall : définition, trois types, rôle de la sécurité de base. Dites ensuite ce qui rend un script dysfonctionnel, d'après le cours.",
+      "reponse_modele": "① Définition.\nLe script familial décrit la prévisibilité des interactions familiales. Ce sont des séquences de comportements intégrées dès l'enfance, guidées par des attentes partagées : comment et par qui les rôles doivent être joués.\nEn routine, elles sont automatiques et libèrent de l'énergie.\n\n② Trois types.\nRéplicatif : on répète ce qu'on a vécu enfant, souvent par loyauté.\nCorrectif : on fait l'inverse de ce qu'on a vécu.\nImprovisé : on invente ou on s'inspire d'autres familles, par nécessité ou par curiosité.\n\n③ La sécurité de base affective.\nC'est la capacité de la famille à maintenir un sentiment de sécurité dans les relations. Avec elle, on explore. Sous stress, on se réfugie dans la répétition. La possibilité de modifier un script en dépend.\n\n④ Scripts dysfonctionnels.\nRigides : la famille est tournée vers le passé et n'adapte pas ses scripts.\nChaotiques : elle est tournée vers le futur et réagit seulement aux événements.\n\n⑤ Le script idéal.\nIl est actuel : il s'appuie sur les scripts du passé comme sur une rampe de lancement, pour créer des solutions mieux adaptées.",
+      "criteres": [
+        {
+          "texte": "Définition : séquences de comportements et attentes partagées sur les rôles",
+          "points": 2
+        },
+        {
+          "texte": "Les trois types, avec leur logique",
+          "points": 3
+        },
+        {
+          "texte": "Sécurité de base affective : explorer ou répéter",
+          "points": 2
+        },
+        {
+          "texte": "Rigide (passé) et chaotique (futur)",
+          "points": 2
+        },
+        {
+          "texte": "Script idéal : actuel, appuyé sur le passé",
+          "points": 1
+        }
+      ],
+      "longueur": "12 à 15 lignes",
+      "explication": "Les scripts rigides, les familles chaotiques et le script idéal viennent du cours (section 15), pas du chapitre de Byng-Hall.",
+      "difficulte": 3,
+      "source": "REL, Dimension épistémologique, dias 31-34",
+      "origine": "generee",
+      "refs": [
+        "REL-C05-R10"
+      ]
+    }
+  ]
+}
