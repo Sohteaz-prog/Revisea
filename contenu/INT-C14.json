@@ -4,40 +4,42 @@
   "chapitre": "INT-C14",
   "ordre": 14,
   "titre": "Addictions",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
-    "notion": 28,
-    "question": 28,
+    "notion": 29,
+    "question": 31,
     "reference": 6
   },
   "cours": [
     {
       "titre": "1. Définir l'addiction",
-      "texte": "Cette partie du cours est donnée par Etienne Quertemont. Elle applique l'approche processuelle aux addictions (ou assuétudes), avec deux idées : la **sensibilisation motivationnelle** et les **biais**.\n\n#### Quatre repères\n\n- L'addiction **ne se définit pas par la quantité** consommée.\n- C'est une **pathologie de la motivation** : une envie très forte et croissante.\n- C'est une **dépendance psychologique** : une « perte de liberté de consommer ».\n- C'est une **pathologie cérébrale chronique**.\n\n#### La définition à retenir\n\nUne **motivation excessive**, avec **dysfonctionnement et / ou souffrance**.\n\nLe **point de vue subjectif** compte : c'est la personne qui ressent la souffrance.\n\n#### Dépendance psychologique ou physique ?\n\n- **Dépendance psychologique** : perte de liberté, « besoin ». C'est en réalité une **envie irrésistible**.\n- **Dépendance physique** : le corps s'est adapté à la substance.² Elle se voit au **sevrage**, c'est-à-dire aux symptômes qui apparaissent à l'arrêt.\n\nIl ne faut **pas les confondre** : l'addiction se définit par la dépendance psychologique.",
+      "texte": "Cette partie du cours est donnée par Etienne Quertemont. Elle applique l'approche processuelle aux addictions (ou assuétudes), avec deux idées : la **sensibilisation motivationnelle** (section 6) et les **biais** (sections 9 et 10).\n\n#### Quatre repères\n\n1. L'addiction **ne se définit pas par la quantité** consommée. C'est la **relation** avec la substance qui compte.¹\n2. C'est une **pathologie de la motivation** : une envie très forte et croissante.\n3. C'est une **dépendance psychologique** : une « perte de liberté de consommer ». En général, cette perte n'est pas totale.¹\n4. C'est une **pathologie cérébrale chronique**. Les substances agissent sur certaines régions du cerveau, y produisent des changements et créent une motivation excessive **artificielle**.¹\n\nUne image pour le quatrième repère : la substance « **pirate** » le cerveau, comme un ordinateur.¹ ² Cette théorie est toujours débattue.¹\n\n#### La définition à retenir\n\nUne **motivation excessive**, avec **dysfonctionnement et / ou souffrance**.\n\n#### Attention au point de vue subjectif\n\nC'est une **mise en garde**.\n\n- Un dysfonctionnement ou une souffrance **doit être présent**. Il est souvent repéré par **une autre personne**.¹\n- Ce regard est subjectif : **ne pas être conforme n'est pas pathologique**.¹\n- Une motivation très forte et peu conventionnelle risque donc d'être classée à tort comme une maladie. C'est surtout difficile **sans substance** : jeux vidéo, smartphone.¹\n\n#### Dépendance psychologique ou physique ?\n\n- **Dépendance psychologique** : on parle de « besoin », mais c'est en réalité une **envie irrésistible**. Ce n'est pas un vrai besoin, comme l'eau ou l'oxygène : l'envie est si forte qu'on y succombe.¹\n- **Dépendance physique** : le corps s'est adapté à la substance.² Elle se voit au **sevrage**, c'est-à-dire aux symptômes qui apparaissent à l'arrêt.\n\nIl ne faut **pas les confondre**. La dépendance physique seule ne suffit pas pour parler d'addiction : elle peut apparaître avec certains médicaments.¹",
       "notions": [
         "INT-C14-N01",
         "INT-C14-N02"
       ],
       "sources": [
         "INT, Addictions, dias 1-2, 4",
+        "¹ Notes de cours, partie sur l'addiction (24 novembre)",
         "² Synthèse Mammano 2026-27, partie sur l'addiction"
       ]
     },
     {
       "titre": "2. Le problème du seuil",
-      "texte": "L'addiction se développe **progressivement**. La motivation à consommer augmente peu à peu.\n\n![La motivation croissante et le problème du seuil. Redessiné d'après le cours ; la question « où est le seuil ? » est ajoutée.](images/INT-C14-F01.svg)\n\n#### Le problème\n\n- Aux deux extrêmes, c'est clair : des personnes **clairement non dépendantes** et des personnes **clairement dépendantes**.\n- Entre les deux, il n'y a **pas de seuil évident** où la dépendance commence.\n\nC'est une logique **dimensionnelle**.² Ce problème ressemble à celui du seuil dans les autres approches dimensionnelles.\n\n#### Ce qui rend la progression plus ou moins rapide\n\n- Le **type de drogue**.\n- La **fréquence** et le **mode de consommation**.\n- Des **facteurs individuels** : génétiques, personnalité, histoire…",
+      "texte": "L'addiction se développe **progressivement**, de façon **insidieuse** : on ne la voit pas venir.¹ La motivation à consommer augmente peu à peu.\n\n![La motivation croissante et le problème du seuil. Redessiné d'après le cours ; la question « où est le seuil ? » est ajoutée.](images/INT-C14-F01.svg)\n\n#### Le problème\n\n- Aux deux extrêmes, c'est clair : des personnes **clairement non dépendantes** et des personnes **clairement dépendantes**.\n- Entre les deux, il n'y a **pas de seuil évident** où la dépendance commence.\n\nC'est une logique **dimensionnelle**.² Ce problème ressemble à celui du seuil dans les autres approches dimensionnelles.\n\n#### Ce qui rend la progression plus ou moins rapide\n\n- Le **type de drogue** : plutôt lent avec l'alcool, rapide avec les psychostimulants.¹\n- La **fréquence** : il n'y a pas de dépendance dès la première dose, il faut une certaine répétition.¹\n- Le **mode de consommation**, c'est-à-dire la manière de consommer : par exemple, l'injection pour les opioïdes.¹\n- Des **facteurs individuels** : génétiques, personnalité, histoire… Ils peuvent rendre plus vulnérable, ou protéger.¹",
       "notions": [
         "INT-C14-N03",
         "INT-C14-N04"
       ],
       "sources": [
         "INT, Addictions, dias 3, 8",
+        "¹ Notes de cours, partie sur l'addiction (24 novembre)",
         "² Synthèse Mammano 2026-27, partie sur l'addiction"
       ]
     },
     {
       "titre": "3. Les troubles liés à une substance (DSM-5)",
-      "texte": "Le DSM-5 a **aboli la distinction** entre abus et dépendance. Il la remplace par une seule catégorie : les **troubles liés à une substance**.\n\n#### La définition\n\nUn **usage problématique**, avec altération du fonctionnement ou souffrance clinique, et **au moins 2 des 11** manifestations.\n\n#### Les onze manifestations\n\n1. Substance souvent prise en **quantité ou durée plus grandes que prévu**.\n2. Désir persistant, ou **efforts infructueux**, pour réduire ou contrôler la consommation.\n3. **Temps considérable** passé à se procurer la substance, à la consommer ou à récupérer de ses effets.\n4. **Envie impérieuse** (*craving*) de consommer.\n5. Consommation répétée conduisant à l'incapacité de remplir des **obligations majeures**.\n6. Utilisation poursuivie malgré des **problèmes interpersonnels ou sociaux** persistants.\n7. **Activités importantes** abandonnées ou réduites.\n8. Consommation répétée dans des situations où c'est **physiquement dangereux**.\n9. Usage poursuivi malgré des **problèmes psychologiques ou physiques** persistants.\n10. **Tolérance**.\n11. **Sevrage** (dépendance physique).\n\n#### La sévérité\n\n- **Léger** : 2 ou 3 symptômes.\n- **Moyen** : 4 ou 5 symptômes.\n- **Grave** : 6 symptômes ou plus.\n\n#### Comment lire la liste\n\n- Les manifestations 1 à 9 montrent surtout une **motivation excessive**.²\n- Les manifestations 10 et 11 sont liées à la **dépendance physique**. Elles ne sont pas nécessaires au diagnostic.²\n- **Tolérance** : le corps s'habitue, la même dose fait moins d'effet.²\n\n> **Écart avec la source (Shmulewitz et al., 2015)** : le cours parle de onze symptômes « de gravité croissante ». Dans le DSM-5, c'est le **nombre** de symptômes, présents sur une période de 12 mois, qui donne la sévérité. La liste est rangée par groupes, et non du moins grave au plus grave.",
+      "texte": "Le DSM-5 est le manuel américain de classification des troubles mentaux. Il a **aboli la distinction** entre abus et dépendance. Il la remplace par une seule catégorie : les **troubles liés à une substance**.\n\n#### La définition\n\nUn **usage problématique**, avec altération du fonctionnement ou souffrance clinique, et **au moins 2 des 11** manifestations.\n\n#### Les onze manifestations\n\n1. Substance souvent prise en **quantité ou durée plus grandes que prévu**.\n2. Désir persistant, ou **efforts infructueux**, pour réduire ou contrôler la consommation.\n3. **Temps considérable** passé à se procurer la substance, à la consommer ou à récupérer de ses effets.\n4. **Envie impérieuse** (*craving*) de consommer.\n5. Consommation répétée conduisant à l'incapacité de remplir des **obligations majeures**.\n6. Utilisation poursuivie malgré des **problèmes interpersonnels ou sociaux** persistants.\n7. **Activités importantes** abandonnées ou réduites.\n8. Consommation répétée dans des situations où c'est **physiquement dangereux**.\n9. Usage poursuivi malgré des **problèmes psychologiques ou physiques** persistants.\n10. **Tolérance**.\n11. **Sevrage** (dépendance physique).\n\n#### La sévérité\n\n- **Léger** : 2 ou 3 symptômes.\n- **Moyen** : 4 ou 5 symptômes.\n- **Grave** : 6 symptômes ou plus.\n\n#### Comment lire la liste\n\n- Les manifestations 1 à 9 montrent surtout une **motivation excessive**.²\n- Les manifestations 10 et 11 sont liées à la **dépendance physique**. Elles ne sont pas nécessaires au diagnostic.²\n- **Tolérance** : le corps s'habitue, la même dose fait moins d'effet.²\n\n> **Écart avec la source (Shmulewitz et al., 2015)** : le cours parle de onze symptômes « de gravité croissante ». Dans le DSM-5, c'est le **nombre** de symptômes, présents sur une période de 12 mois, qui donne la sévérité. La liste est rangée par groupes, et non du moins grave au plus grave.",
       "notions": [
         "INT-C14-N05",
         "INT-C14-N21"
@@ -52,7 +54,7 @@
     },
     {
       "titre": "4. Le modèle dual : deux systèmes",
-      "texte": "**Question d'examen déjà posée** : « expliquer le modèle des addictions ». Le schéma joint à la question est celui du **modèle dual**, ou modèle du **double processus**.\n\n#### L'idée\n\nDeux systèmes guident le comportement :\n\n- **Système 1** : associatif / **impulsif** ;\n- **Système 2** : contrôlé / **réflexif**.\n\n#### Les comparer\n\n| Système 1 | Système 2 |\n|---|---|\n| Inconscient | Conscient |\n| Automatique | Réflexif (fonctions exécutives) |\n| Non verbal | Verbal |\n| Rapide, en parallèle | Lent, séquentiel |\n| Haute capacité | Faible capacité |\n| Indépendant de la mémoire de travail et du QI | Lié à la mémoire de travail et au QI |\n| Peu flexible | Flexible |\n\n#### La métaphore du cavalier\n\n- Le **cheval** est le système **impulsif** : il peut avancer seul.\n- Le **cavalier** est le système **réflexif** : il dirige et freine.\n\n#### Un exemple : conduire²\n\n- Sur un trajet connu, on conduit sans y penser : système 1.\n- Sur une route gelée, on se concentre sur chaque geste : système 2.",
+      "texte": "**Question d'examen déjà posée** : « expliquer le modèle des addictions ». Le schéma joint à la question est celui du **modèle dual**, ou modèle du **double processus**.\n\n#### L'idée\n\nLe modèle dual explique **pourquoi une personne consomme alors qu'elle voudrait se contrôler**. Deux systèmes guident son comportement :\n\n- **Système 1** : associatif / **impulsif** ;\n- **Système 2** : contrôlé / **réflexif**.\n\n#### Les comparer\n\n| Système 1 | Système 2 |\n|---|---|\n| Inconscient | Conscient |\n| Automatique | Réflexif (fonctions exécutives) |\n| Non verbal | Verbal |\n| Rapide, en parallèle | Lent, séquentiel |\n| Haute capacité | Faible capacité |\n| Indépendant de la mémoire de travail et du QI (quotient intellectuel) | Lié à la mémoire de travail et au QI |\n| Peu flexible | Flexible |\n\n#### La métaphore du cavalier\n\n- Le **cheval** est le système **impulsif** : il peut avancer seul.\n- Le **cavalier** est le système **réflexif** : il dirige et freine.\n\n#### Un exemple : conduire²\n\n- Sur un trajet connu, on conduit sans y penser : système 1.\n- Sur une route gelée, on se concentre sur chaque geste : système 2.",
       "notions": [
         "INT-C14-N06",
         "INT-C14-N07",
@@ -65,15 +67,18 @@
     },
     {
       "titre": "5. Le modèle dual : du stimulus à la drogue",
-      "texte": "![Modèle dual de l'addiction. Redessiné d'après le cours.](images/INT-C14-F02.svg)\n\n#### En bas, le système associatif / impulsif\n\n1. Un **stimulus lié à la drogue** apparaît : un verre de bière, par exemple.\n2. **Perception** : il est repéré.\n3. **Orientation motivationnelle** : la personne est attirée vers lui.\n4. **Impulsion** à consommer.\n5. **Consommation** de la drogue.\n\n#### En haut, le système contrôlé / réflexif\n\n- Les **fonctions exécutives** (capacité d'inhibition) et la **motivation** alimentent la **régulation des impulsions**.\n- Cette régulation agit sur l'**impulsion à consommer** : elle peut la freiner.\n\nLa « motivation » du haut est celle de se contrôler ou de changer. Cette précision vient de Kreusch et Quertemont (2011).\n\n#### La boucle qui renforce (le « + »)\n\nConsommer **renforce** le système impulsif, à deux endroits :\n\n- la perception, par le **biais attentionnel** ;\n- l'orientation motivationnelle, par le **biais d'approche**.\n\nLa fois suivante, le stimulus est repéré plus vite et attire davantage : c'est un **cercle vicieux**.\n\n#### Exemple (ajouté)\n\nJulie veut arrêter de boire. En passant devant un bar, elle voit tout de suite l'enseigne (perception), ralentit (orientation) et a envie d'entrer (impulsion). Reposée et motivée, elle continue sa route (régulation). Fatiguée, elle entre.\n\n> **Complément (Kreusch et Quertemont, 2011)** : l'addiction viendrait d'un **déséquilibre**. La consommation répétée rend le système appétitif trop actif. En même temps, elle affaiblit les fonctions exécutives qui devraient le contrôler. Cet article est aussi cité dans l'introduction de la partie transversale.",
+      "texte": "![Modèle dual de l'addiction. Redessiné d'après le cours.](images/INT-C14-F02.svg)\n\n#### En bas, le système associatif / impulsif\n\n1. Un **stimulus lié à la drogue** apparaît : un verre de bière, par exemple.\n2. **Perception** : il est repéré.\n3. **Orientation motivationnelle** : la personne est attirée vers lui.\n4. **Impulsion** à consommer.\n5. **Consommation** de la drogue.\n\n#### En haut, le système contrôlé / réflexif\n\n- Les **fonctions exécutives** (capacité d'inhibition) et la **motivation** alimentent la **régulation des impulsions**.\n- Cette régulation agit sur l'**impulsion à consommer** : elle peut la freiner.\n\nLa « motivation » du haut est celle de se contrôler ou de changer. Cette précision vient de Kreusch et Quertemont (2011).\n\n#### La boucle qui renforce (le « + »)\n\nConsommer **renforce** le système impulsif, à deux endroits :\n\n- la perception, par le **biais attentionnel** ;\n- l'orientation motivationnelle, par le **biais d'approche**.\n\nLa fois suivante, le stimulus est repéré plus vite et attire davantage : c'est un **cercle vicieux**.\n\n#### Exemple (explication ajoutée)\n\nJulie a promis à sa fille d'arrêter de boire. Vendredi, 18 h, elle rentre chez elle après une semaine épuisante.\n\n1. **Stimulus** : au coin de la rue, l'enseigne de « son » bar.\n2. **Perception** : il y a dix vitrines, elle ne voit que celle-là.\n3. **Orientation** : ses pas ralentissent, avant même qu'elle y pense.\n4. **Impulsion** : « Juste un verre. »\n5. **Régulation** : lundi, elle avait pensé à sa fille et continué sa route. Ce soir, trop fatiguée, elle n'arrive plus à freiner. Elle entre.\n\nVendredi prochain, l'enseigne lui sautera aux yeux encore plus vite : c'est la **boucle**.\n\n#### La critique du modèle dual\n\n- Il est **très utilisé**, mais ce n'est **pas une bonne théorie explicative** (avis du professeur).¹\n- Il considère la consommation de drogue comme un **processus automatique**.¹ ²\n- La sensibilisation motivationnelle parle plutôt d'un **conflit de motivations à arbitrer** (section 6).¹\n\nLes **biais**, eux, sont bien décrits comme automatiques (sections 9 et 10). La critique porte sur la **consommation**.\n\n> **Complément (Kreusch et Quertemont, 2011)** : l'addiction viendrait d'un **déséquilibre**. La consommation répétée rend le système appétitif trop actif. En même temps, elle affaiblit les fonctions exécutives qui devraient le contrôler. Cet article est aussi cité dans l'introduction de la partie transversale (chapitre 1, section 7).\n\n> **Complément (Kreusch et Quertemont, 2011)** : l'**entretien motivationnel** agit sur la case « motivation » du système réflexif. Il renforce la motivation à contrôler l'attirance pour l'alcool. Il est vu dans la partie transversale (chapitre 2, sections 6 à 12).",
       "notions": [
         "INT-C14-N06",
         "INT-C14-N09",
         "INT-C14-N16",
-        "INT-C14-N18"
+        "INT-C14-N18",
+        "INT-C14-N29"
       ],
       "sources": [
-        "INT, Addictions, dia 12"
+        "INT, Addictions, dia 12",
+        "¹ Notes de cours, partie sur l'addiction (24 novembre)",
+        "² Synthèse de Nicolas, 2024-2025, p. 59"
       ],
       "refs": [
         "INT-C14-R02"
@@ -81,14 +86,16 @@
     },
     {
       "titre": "6. La sensibilisation motivationnelle (Robinson et Berridge, 1993)",
-      "texte": "C'est la seconde théorie du cours. Elle explique **pourquoi** l'envie devient si forte (*incentive sensitization*).\n\n#### Le point de départ\n\nToutes les drogues addictives **stimulent l'activité dopaminergique** dans le **système cérébral de récompense**.\n\nElles ont donc un mécanisme commun, qui pourrait expliquer l'addiction.²\n\n#### À quoi sert ce système ?\n\nIl contrôle la mise en œuvre des **comportements motivés** :\n\n1. **Identifier** les cibles, c'est-à-dire l'objectif à atteindre.\n2. **Orienter** le comportement vers la cible.\n3. **« Énergiser »** le comportement pour l'atteindre.\n4. **Arbitrer** les conflits de motivation.\n5. **Encoder la gratification**, et sensibiliser le système.\n\n#### Où se trouve-t-il ?\n\nC'est le système dopaminergique (DA) **mésocorticolimbique**. Les neurones à dopamine partent de l'**aire tegmentale ventrale** et vont vers :\n\n- le **noyau accumbens** ;\n- le **cortex préfrontal**.\n\n#### Ce que la drogue change\n\nÀ force de répétitions, le système devient **de plus en plus réactif** à la drogue et à tout ce qui l'annonce. C'est la **sensibilisation**.\n\n> **Complément (Robinson et Berridge, 1993)** : ce système rend certains stimuli attirants et « voulus ». La sensibilisation transforme une envie ordinaire en envie excessive. Elle passe par l'apprentissage des liens entre la drogue et les indices qui l'entourent.",
+      "texte": "C'est la seconde théorie du cours (*incentive sensitization*). Elle explique **pourquoi l'envie devient si forte**.\n\n#### Le point de départ\n\nToutes les drogues addictives **stimulent l'activité dopaminergique** dans le **système cérébral de récompense**. La dopamine est un messager chimique du cerveau.\n\nElles ont donc un mécanisme commun, qui pourrait expliquer l'addiction.²\n\n#### À quoi sert ce système ?\n\nIl contrôle la mise en œuvre des **comportements motivés** :\n\n1. **Identifier** les cibles, c'est-à-dire l'objectif à atteindre.\n2. **Orienter** le comportement vers la cible.\n3. **« Énergiser »** le comportement pour l'atteindre.\n4. **Arbitrer** les conflits de motivation : choisir, par exemple, entre boire et tenir sa promesse.\n5. **Encoder la gratification**, et sensibiliser le système : ce qui a fait du bien est retenu, et le comportement a plus de chances de se reproduire.¹\n\n#### Où se trouve-t-il ?\n\nC'est le système dopaminergique (DA) **mésocorticolimbique**. Les neurones à dopamine partent de l'**aire tegmentale ventrale** et vont vers :\n\n- le **noyau accumbens** ;\n- le **cortex préfrontal**.\n\nL'idée compte plus que l'anatomie : c'est le circuit de la **motivation** (explication ajoutée).\n\n#### Ce que la drogue change\n\nÀ force de répétitions, le système devient **de plus en plus réactif** à la drogue et à tout ce qui l'annonce. C'est la **sensibilisation** : à la **même dose**, l'effet devient **de plus en plus fort**.² C'est l'inverse de la tolérance.\n\n#### Un conflit, pas un automatisme\n\nDans cette théorie, la personne n'est pas un robot : plusieurs motivations sont **en conflit**, et il faut les **arbitrer**.¹ Le système sensibilisé fait pencher la balance vers la drogue.²\n\n#### La limite de la théorie\n\n- **Chez la souris**, la sensibilisation aux effets stimulants de l'alcool est démontrée : la même dose la fait bouger de plus en plus.\n- **Chez l'humain**, il n'y a **aucune preuve empirique** pour l'alcool. La sensibilisation est généralement **postulée, mais pas mesurée**.\n\n> **Complément (Robinson et Berridge, 1993)** : ce système rend certains stimuli attirants et « voulus ». La sensibilisation transforme une envie ordinaire en envie excessive. Elle passe par l'apprentissage des liens entre la drogue et les indices qui l'entourent.",
       "notions": [
         "INT-C14-N10",
         "INT-C14-N11",
-        "INT-C14-N12"
+        "INT-C14-N12",
+        "INT-C14-N20"
       ],
       "sources": [
-        "INT, Addictions, dias 13-15",
+        "INT, Addictions, dias 13-15, 32-35",
+        "¹ Notes de cours, partie sur l'addiction (24 novembre)",
         "² Synthèse Mammano 2026-27, partie sur l'addiction"
       ],
       "refs": [
@@ -97,7 +104,7 @@
     },
     {
       "titre": "7. Les quatre manifestations de la sensibilisation",
-      "texte": "![Les quatre manifestations de la sensibilisation motivationnelle. Redessiné d'après le cours ; les deux lignes de légende sont ajoutées.](images/INT-C14-F03.svg)\n\nLa sensibilisation du système de récompense se voit à **quatre endroits** :\n\n- le **biais attentionnel** ;\n- le **biais d'approche** ;\n- la **stimulation** ;\n- la **motivation**, ou *craving*.\n\n#### Le lien avec les fonctions du système²\n\n| Fonction | Quand elle est trop active |\n|---|---|\n| Identifier les cibles | Biais attentionnel |\n| Orienter vers la cible | Biais d'approche |\n| Énergiser le comportement | Stimulation |\n| Arbitrer les motivations | Craving : la drogue l'emporte |\n\n#### Le lien avec le modèle dual\n\nLes deux biais sont les mêmes que dans le modèle dual. La sensibilisation explique **comment** le système impulsif se renforce. Ce lien est fait entre deux parties du cours.\n\nLes sections suivantes reprennent chaque manifestation.",
+      "texte": "![Les quatre manifestations de la sensibilisation motivationnelle. Redessiné d'après le cours ; les deux lignes de légende sont ajoutées.](images/INT-C14-F03.svg)\n\nLa sensibilisation du système de récompense se voit à **quatre endroits** :\n\n- le **biais attentionnel** (section 9) ;\n- le **biais d'approche** (section 10) ;\n- la **stimulation** (section 8) ;\n- la **motivation**, ou *craving* (section 11).\n\n#### Le lien avec les fonctions du système²\n\n| Fonction | Quand elle est trop active |\n|---|---|\n| Identifier les cibles | Biais attentionnel |\n| Orienter vers la cible | Biais d'approche |\n| Énergiser le comportement | Stimulation |\n| Arbitrer les motivations | Craving : la drogue l'emporte |\n\n#### Le lien avec le modèle dual\n\nLes deux biais sont les mêmes que dans le modèle dual. La sensibilisation explique **comment** le système impulsif se renforce (explication ajoutée).",
       "notions": [
         "INT-C14-N13",
         "INT-C14-N16",
@@ -113,7 +120,7 @@
     },
     {
       "titre": "8. La stimulation : des effets non spécifiques",
-      "texte": "**Toutes** les drogues addictives sont **stimulantes à certaines doses**.\n\n- **Stimulants classiques** : cocaïne, amphétamines, ecstasy, nicotine.\n- **Mais aussi** des drogues classées comme **tranquillisants** : opiacés, alcool, barbituriques…\n\n« Non spécifiques » veut dire que cet effet n'est pas propre à une sorte de drogue.\n\n#### L'exemple de l'alcool\n\n- Il stimule à doses **faibles à modérées**.\n- C'est **très bien démontré chez l'animal**, comme la souris.\n- Il y a **peu de démonstration empirique chez l'humain** : euphorie, augmentation du débit de parole, excitation.\n\n#### Un effet qui dépend de l'âge : Quoilin et al. (2010)\n\nChez la souris, de l'enfance à l'âge adulte :\n\n- à dose **modérée**, la **stimulation diminue** avec l'âge ;\n- à **forte** dose, la **sédation augmente** avec l'âge.\n\n**Ce qu'il faut en retenir** : le jeune est plutôt stimulé par l'alcool, l'adulte plutôt endormi. Chez l'humain, le cours reste prudent : les effets stimulants « seraient » dépendants de l'âge.",
+      "texte": "**Toutes** les drogues addictives sont **stimulantes à certaines doses**.\n\n- **Stimulants classiques** : cocaïne, amphétamines, ecstasy, nicotine.\n- **Mais aussi** des drogues classées comme **tranquillisants** : opiacés (comme la morphine ou l'héroïne), alcool, barbituriques (d'anciens somnifères)…\n\n« Non spécifiques » veut dire que cet effet n'est pas propre à une sorte de drogue.\n\n#### L'exemple de l'alcool\n\n- Il stimule à doses **faibles à modérées**.\n- C'est **très bien démontré chez l'animal**, comme la souris.\n- Il y a **peu de démonstration empirique chez l'humain** : euphorie, augmentation du débit de parole, excitation.\n\n#### Un effet qui dépend de l'âge : Quoilin et al. (2010)\n\n![Effets de l'alcool selon l'âge, chez la souris. Redessiné d'après le graphique du cours (Quoilin et al., 2010). P21 = 21 jours après la naissance ; la hauteur des barres est approximative.](images/INT-C14-F06.svg)\n\nChez la souris, de l'enfance à l'âge adulte :\n\n- à dose **modérée**, la **stimulation diminue** avec l'âge ;\n- à **forte** dose, la **sédation augmente** avec l'âge.\n\n**Ce qu'il faut en retenir** : le jeune est plutôt stimulé par l'alcool, l'adulte plutôt endormi. Chez l'humain, le cours reste prudent : les effets stimulants « seraient » dépendants de l'âge.",
       "notions": [
         "INT-C14-N14",
         "INT-C14-N15"
@@ -152,19 +159,8 @@
       ]
     },
     {
-      "titre": "11. Peut-on observer la sensibilisation ?",
-      "texte": "**Sensibilisation** : à la **même dose**, l'effet devient **de plus en plus fort**.² C'est l'inverse de la tolérance.\n\n#### Chez la souris\n\n- Un groupe reçoit de l'alcool à répétition (32 injections). L'autre reçoit une solution saline, sans alcool.\n- On mesure la distance parcourue.\n- Avec l'alcool, l'activité **augmente** de plus en plus : elle est bien plus forte à la 32e injection qu'à la première.\n- Avec la solution saline, elle **n'augmente pas**.\n\n#### Chez l'humain\n\nIl n'y a **aucune preuve empirique** de la sensibilisation aux effets de l'alcool. Elle est généralement **postulée, mais pas mesurée**.\n\n**Ce qu'il faut en retenir** : la théorie repose surtout, pour l'alcool, sur les effets stimulants observés **chez la souris**. C'est une limite importante.",
-      "notions": [
-        "INT-C14-N20"
-      ],
-      "sources": [
-        "INT, Addictions, dias 32-35",
-        "² Synthèse Mammano 2026-27, partie sur l'addiction"
-      ]
-    },
-    {
-      "titre": "12. Le craving : vouloir sans aimer (wanting et liking)",
-      "texte": "Robinson et Berridge distinguent deux parties de la **motivation incitative** (*incentive motivation*).\n\n![Wanting et liking. Redessiné d'après le cours ; l'évolution, en bas, met en schéma le texte du cours.](images/INT-C14-F04.svg)\n\n- **Liking** : le **plaisir subjectif**, ce que j'apprécie.\n- **Wanting** : la **motivation** et l'**effort**, ce que je veux. Il dépend de la **dopamine**.\n\n#### Dans le cerveau\n\nLe cours montre un cerveau de rat.²\n\n- **Wanting** : un **grand réseau**, à partir de l'aire tegmentale ventrale. Il comprend le cortex préfrontal, le noyau accumbens, le pallidum ventral, l'amygdale centrale et l'hypothalamus latéral.\n- **Liking** : de **petites zones**, dans le noyau accumbens et le pallidum ventral.\n\n#### Ce qui se passe dans l'addiction\n\n- Le **wanting se sensibilise** : l'envie augmente.\n- Le **liking n'augmente pas**, voire **diminue**.\n\n**Le paradoxe** : on « veut » de plus en plus quelque chose qu'on apprécie de moins en moins.\n\n#### Le craving\n\nTout ce qui **évoque les drogues** et leur **disponibilité** provoque du *craving* : une envie impérieuse de consommer.\n\n> **Complément (Robinson et Berridge, 1993)** : c'est pour cela que la recherche de drogue peut continuer alors que le plaisir a diminué, et malgré de lourdes pertes (travail, logement, famille).",
+      "titre": "11. Le craving : vouloir sans aimer (wanting et liking)",
+      "texte": "Robinson et Berridge distinguent deux parties de la **motivation incitative** (*incentive motivation*).\n\n![Wanting et liking. Redessiné d'après le cours ; l'évolution, en bas, met en schéma le texte du cours.](images/INT-C14-F04.svg)\n\n- **Liking** : le **plaisir subjectif**, ce que j'apprécie.\n- **Wanting** : la **motivation** et l'**effort**, ce que je veux. Il dépend de la **dopamine**.\n\n#### Dans le cerveau\n\nLe cours montre un cerveau de rat.²\n\n- **Wanting** : un **grand réseau**, à partir de l'aire tegmentale ventrale. Il comprend le cortex préfrontal, le noyau accumbens, le pallidum ventral, l'amygdale centrale et l'hypothalamus latéral.\n- **Liking** : de **petites zones**, dans le noyau accumbens et le pallidum ventral.\n\n#### Ce qui se passe dans l'addiction\n\n- Le **wanting se sensibilise** : l'envie augmente.\n- Le **liking n'augmente pas**, voire **diminue**.\n\n**Le paradoxe** : on « veut » de plus en plus quelque chose qu'on apprécie de moins en moins.\n\n#### Le craving\n\nTout ce qui **évoque les drogues** et leur **disponibilité** provoque du *craving* : une envie impérieuse de consommer.\n\nLe *craving* est une des quatre manifestations de la sensibilisation (section 7), et une des onze manifestations du DSM-5 (section 3).\n\n> **Complément (Robinson et Berridge, 1993)** : c'est pour cela que la recherche de drogue peut continuer alors que le plaisir a diminué, et malgré de lourdes pertes (travail, logement, famille).",
       "notions": [
         "INT-C14-N21",
         "INT-C14-N22"
@@ -178,8 +174,8 @@
       ]
     },
     {
-      "titre": "13. Les conséquences pour le traitement",
-      "texte": "#### Deux constats\n\n- Les **altérations cérébrales** ne peuvent pas s'effacer.\n- Agir sur les **motifs initiaux** (pourquoi la personne a commencé) a un **impact limité**.\n\nLe lien : l'addiction est maintenue par la sensibilisation, et non plus par les raisons du début. Ce lien est une interprétation.\n\n#### Quatre ingrédients des traitements actuels\n\n1. **Réduire la motivation** pour la substance.\n2. **Augmenter les motivations alternatives**.\n3. Agir sur certains **symptômes contributifs**, comme les biais.²\n4. **Renforcer les capacités d'inhibition**.\n\n#### Les traitements pharmacologiques\n\nIls agissent essentiellement sur la **motivation pour la substance**.\n\n- **Thérapie aversive** (disulfiram) : rendre la consommation désagréable.²\n- **Traitement de substitution** (méthadone) : remplacer la drogue par une autre, moins dangereuse.²\n- **Antagonisme des effets renforçants** (naltrexone, vaccins) : bloquer l'effet qui donne envie de recommencer.\n- **Prévention du craving** (acamprosate).\n\n#### Les traitements psychologiques\n\n- Ils sont **souvent centrés sur les motifs initiaux**, avec un impact limité.\n- Ils peuvent **diminuer la motivation** à consommer, par exemple en gérant les situations à risque.\n- Ils peuvent **renforcer les motivations alternatives** : relations, projets…²\n\n> **Complément (Kreusch et Quertemont, 2011)** : le modèle dual conseille d'agir sur les **deux systèmes** à la fois : corriger les biais et renforcer le contrôle. Avec l'abstinence, une partie des fonctions cognitives se récupère, mais les fonctions exécutives reviennent plus lentement.",
+      "titre": "12. Les conséquences pour le traitement",
+      "texte": "#### Deux constats\n\n- Les **altérations cérébrales** ne peuvent pas s'effacer.\n- Agir sur les **motifs initiaux** (pourquoi la personne a commencé) a un **impact limité**.\n\nPourquoi ? L'addiction est maintenue par la sensibilisation, et non plus par les raisons du début (explication ajoutée).\n\n#### Quatre ingrédients des traitements actuels\n\n1. **Réduire la motivation** pour la substance.\n2. **Augmenter les motivations alternatives**.\n3. Agir sur certains **symptômes contributifs**, comme les biais (explication ajoutée).\n4. **Renforcer les capacités d'inhibition**.\n\n#### Les traitements pharmacologiques\n\nIls agissent essentiellement sur la **motivation pour la substance**.\n\n- **Thérapie aversive** (disulfiram) : rendre la consommation désagréable.²\n- **Traitement de substitution** (méthadone) : remplacer la drogue par une autre, moins dangereuse.²\n- **Antagonisme des effets renforçants** (naltrexone, vaccins) : bloquer l'effet qui donne envie de recommencer.\n- **Prévention du craving** (acamprosate).\n\n#### Les traitements psychologiques\n\n- Ils sont **souvent centrés sur les motifs initiaux**, avec un impact limité.\n- Ils peuvent **diminuer la motivation** à consommer, par exemple en gérant les situations à risque.\n- Ils peuvent **renforcer les motivations alternatives** : relations, projets…²\n\n#### Le psychologue est-il inutile ?\n\nNon. L'« impact limité » concerne les **motifs initiaux**, pas tout le travail psychologique. Le psychologue peut agir sur les **quatre ingrédients** (rapprochement ajouté) :\n\n| Ingrédient | Ce qu'il peut faire |\n|---|---|\n| ① Moins de motivation pour la drogue | Gérer les situations à risque |\n| ② Plus de motivations alternatives | Relations, travail, projets |\n| ③ Symptômes contributifs | Réentraîner les biais (section 13) |\n| ④ Plus d'inhibition | Apprendre à freiner l'impulsion ; entretien motivationnel |\n\n> **Complément (Kreusch et Quertemont, 2011)** : le modèle dual conseille d'agir sur les **deux systèmes** à la fois : corriger les biais et renforcer le contrôle. Avec l'abstinence, une partie des fonctions cognitives se récupère, mais les fonctions exécutives reviennent plus lentement.\n\n> **Complément (Kreusch et Quertemont, 2011)** : l'article cite deux traitements psychologiques qui renforcent le contrôle. Les thérapies cognitivo-comportementales apprennent à faire face aux situations à risque. L'**entretien motivationnel** renforce la motivation à se contrôler (partie transversale, chapitre 2, sections 6 à 12).",
       "notions": [
         "INT-C14-N23",
         "INT-C14-N24",
@@ -194,7 +190,7 @@
       ]
     },
     {
-      "titre": "14. Le réentraînement des biais",
+      "titre": "13. Le réentraînement des biais",
       "texte": "#### Le principe\n\n- On reprend les **tâches qui mesurent les biais**.\n- La technique est **automatisée**, sur ordinateur.\n- On **récompense la réponse contraire** au biais.\n- Cela **devrait diminuer indirectement** la consommation de drogue.\n\nExemple : la personne doit **pousser** les images d'alcool et **tirer** les images de boissons sans alcool, un grand nombre de fois.\n\n#### Wiers et al. (2011)\n\nL'étude porte sur des **patients alcoolo-dépendants**.\n\n- **Avant** : les deux groupes ont un biais d'approche vers l'alcool.\n- **Après** : le groupe **entraîné** a un biais **inversé**, il évite l'alcool. Le groupe **contrôle garde son biais**.\n- **Un an après** : **46 %** de rechutes dans le groupe entraîné, contre **59 %** dans le groupe contrôle.\n\n> **Complément (Wiers et al., 2011)** : l'étude compte 214 patients et quatre séances d'environ 15 minutes, avant le traitement habituel. L'écart de rechute est à la limite du seuil statistique dans le test simple, et significatif dans l'analyse complète. Les auteurs n'ont pas pu montrer que c'est le changement de biais qui explique la baisse des rechutes.",
       "notions": [
         "INT-C14-N26",
@@ -208,7 +204,7 @@
       ]
     },
     {
-      "titre": "15. Le réentraînement : avantages, critiques, conclusion",
+      "titre": "14. Le réentraînement : avantages, critiques, conclusion",
       "texte": "#### Quatre avantages\n\n- **Facile à administrer**, automatisé.\n- Possible **à distance**, à la maison.\n- **Facile à modifier**, avec de nouveaux stimuli.\n- Un **complément** à d'autres techniques thérapeutiques.\n\n#### Trois critiques\n\n- Il traite les **symptômes, pas la cause**.\n- Le **transfert** du laboratoire (ou de l'ordinateur) vers le **monde réel** est difficile.\n- Il y a **peu de réplications** des résultats prometteurs.\n\n#### La conclusion du cours\n\n- On attend des techniques **plus performantes**, peut-être avec la **réalité virtuelle**.\n- Les effets **à long terme** sur la consommation **restent à démontrer**.\n- C'est essentiellement une approche **complémentaire** à d'autres traitements.\n\n> **Complément (Pan et al., 2026)** : une méta-analyse récente (23 études, 8 297 personnes) porte sur l'alcool. Elle trouve un petit effet sur les biais et sur la rechute, mais aucun sur la quantité consommée. Ces effets ne sont plus soutenus quand on tient compte des différences entre études.",
       "notions": [
         "INT-C14-N28"
@@ -221,17 +217,39 @@
       ]
     },
     {
-      "titre": "16. Vue d'ensemble : deux modèles, une même logique",
-      "texte": "| Modèle | Question à laquelle il répond |\n|---|---|\n| **Modèle dual** | Pourquoi la personne n'arrive-t-elle pas à se contrôler ? L'impulsif l'emporte sur le réflexif |\n| **Sensibilisation motivationnelle** (Robinson et Berridge, 1993) | Pourquoi l'envie devient-elle si forte ? Le système de récompense se sensibilise |\n\n#### Des mécanismes au traitement\n\n| Mécanisme | Ce que l'on peut faire |\n|---|---|\n| Biais attentionnel et d'approche | Réentraîner les biais |\n| Wanting, craving | Médicaments ; gérer les situations à risque |\n| Arbitrage en faveur de la drogue | Renforcer les motivations alternatives |\n| Inhibition trop faible | Renforcer les capacités d'inhibition |\n\n#### Trois limites à retenir\n\n- Pas de **seuil** clair entre usage et addiction.\n- Sensibilisation à l'alcool **non démontrée chez l'humain**.\n- Réentraînement des biais encore **peu répliqué**.\n\nCes tableaux rapprochent plusieurs parties du cours.",
+      "titre": "15. Vue d'ensemble : deux modèles, une même logique",
+      "texte": "#### Les deux modèles : à ne pas confondre\n\n| Modèle dual | Sensibilisation motivationnelle |\n|---|---|\n| Pourquoi le **contrôle** lâche-t-il ? | Pourquoi l'**envie** devient-elle si forte ? |\n| L'impulsif l'emporte sur le réflexif | Le système de récompense se sensibilise |\n| Consommer est un processus **automatique** | Consommer vient d'un **conflit** de motivations à arbitrer¹ |\n| Limite : très utilisé, mais explique mal¹ ² | Limite : pas démontrée chez l'humain pour l'alcool |\n| Sections 4 et 5 | Sections 6, 7 et 11 |\n\nLe point commun : les **deux biais**, attentionnel et d'approche.\n\n#### Des mécanismes au traitement\n\n| Mécanisme | Ce que l'on peut faire |\n|---|---|\n| Biais attentionnel et d'approche | Réentraîner les biais |\n| Wanting, craving | Médicaments ; gérer les situations à risque |\n| Arbitrage en faveur de la drogue | Renforcer les motivations alternatives |\n| Inhibition trop faible | Renforcer les capacités d'inhibition |\n\nCe tableau rapproche plusieurs parties du cours (explication ajoutée).\n\n#### Trois limites à retenir\n\n- Pas de **seuil** clair entre usage et addiction (section 2).\n- Sensibilisation à l'alcool **non démontrée chez l'humain** (section 6).\n- Réentraînement des biais encore **peu répliqué** (section 14).",
       "notions": [
         "INT-C14-N06",
         "INT-C14-N10",
+        "INT-C14-N23",
+        "INT-C14-N29"
+      ],
+      "sources": [
+        "INT, Addictions, dias 3, 12, 14, 16, 33, 41, 48",
+        "¹ Notes de cours, partie sur l'addiction (24 novembre)",
+        "² Synthèse de Nicolas, 2024-2025, p. 59"
+      ],
+      "refs": [
+        "INT-C14-R03"
+      ]
+    },
+    {
+      "titre": "16. En complément : un méta-modèle de l'addiction",
+      "texte": "Ce schéma **n'est pas dans le cours**. Il réunit ses deux modèles, les biais et les traitements (explication ajoutée). À l'examen, garde les modèles du cours : le modèle dual (section 5) et la sensibilisation (section 6).\n\n![Méta-modèle de l'addiction, ajouté : il n'est pas dans le cours. ① à ④ : les quatre ingrédients des traitements.](images/INT-C14-F07.svg)\n\n#### Le lire de haut en bas\n\n1. **Consommer à répétition** change deux choses.\n2. À gauche, l'**envie** grandit : le système de récompense se sensibilise (section 6).\n3. À droite, le **frein** s'affaiblit : les fonctions exécutives contrôlent moins bien (section 5, complément).\n4. Un **stimulus** lié à la drogue apparaît. Les **biais** le font repérer et approcher automatiquement (sections 9 et 10), et le *craving* monte (section 11).\n5. L'envie et le frein entrent en **conflit**. Il faut arbitrer.\n6. Si l'envie l'emporte, la personne **consomme**, et la boucle recommence.\n\n#### Ce que ce schéma ajoute\n\n- Le modèle dual explique le **frein** ; la sensibilisation explique l'**envie**.\n- Il tient compte de la critique du modèle dual : les **biais** sont automatiques, mais la **consommation** dépend d'un arbitrage.\n\n#### Où agir ?\n\n- **① Réduire la motivation pour la substance** : sur l'envie.\n- **② Augmenter les motivations alternatives** : sur le conflit, pour faire pencher la balance.\n- **③ Agir sur des symptômes contributifs** : sur les biais.\n- **④ Renforcer les capacités d'inhibition** : sur le frein.",
+      "notions": [
+        "INT-C14-N06",
+        "INT-C14-N10",
+        "INT-C14-N16",
+        "INT-C14-N18",
+        "INT-C14-N22",
         "INT-C14-N23"
       ],
       "sources": [
-        "INT, Addictions, dias 3, 12, 16, 33, 41, 48"
+        "INT, Addictions, dias 12, 14, 16, 39, 41 (rapprochement ajouté)"
       ],
       "refs": [
+        "INT-C14-R02",
         "INT-C14-R03"
       ]
     }
@@ -278,19 +296,21 @@
     {
       "id": "INT-C14-N01",
       "titre": "Addiction",
-      "definition": "Motivation excessive à consommer, avec dysfonctionnement et / ou souffrance.\n① Ne se définit pas par la quantité.\n② Pathologie de la motivation : envie très forte et croissante.\n③ Dépendance psychologique : perte de liberté de consommer.\n④ Pathologie cérébrale chronique.",
+      "definition": "Motivation excessive à consommer, avec dysfonctionnement et / ou souffrance.\n① Ne se définit pas par la quantité, mais par la relation avec la substance.\n② Pathologie de la motivation : envie très forte et croissante.\n③ Dépendance psychologique : perte de liberté de consommer.\n④ Pathologie cérébrale chronique.",
       "idee_cle": "Trop de motivation, pas trop de quantité.",
       "auteurs": [
         "Etienne Quertemont"
       ],
       "sources": [
-        "INT, Addictions, dias 2, 4"
+        "INT, Addictions, dias 2, 4",
+        "Notes de cours, partie sur l'addiction (24 novembre)"
       ],
       "liens": [
         "INT-C14-N02",
         "INT-C14-N03",
         "INT-C14-N05"
-      ]
+      ],
+      "pieges": "Attention au point de vue subjectif : ne pas être conforme n'est pas pathologique. Il faut un dysfonctionnement ou une souffrance."
     },
     {
       "id": "INT-C14-N02",
@@ -325,8 +345,10 @@
       "titre": "Facteurs de progression vers l'addiction",
       "definition": "① Type de drogue\n② Fréquence et mode de consommation\n③ Facteurs individuels : génétiques, personnalité, histoire…\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La drogue, la façon de consommer, la personne.",
+      "exemple": "Lent avec l'alcool, rapide avec les psychostimulants ; pas dès la première dose.",
       "sources": [
-        "INT, Addictions, dia 8"
+        "INT, Addictions, dia 8",
+        "Notes de cours, partie sur l'addiction (24 novembre)"
       ],
       "liens": [
         "INT-C14-N03"
@@ -364,7 +386,8 @@
         "INT-C14-N09",
         "INT-C14-N10",
         "INT-C14-N16",
-        "INT-C14-N18"
+        "INT-C14-N18",
+        "INT-C14-N29"
       ],
       "refs": [
         "INT-C14-R02"
@@ -434,7 +457,8 @@
         "INT-C14-N12",
         "INT-C14-N13",
         "INT-C14-N20",
-        "INT-C14-N22"
+        "INT-C14-N22",
+        "INT-C14-N29"
       ],
       "pieges": "Ce qui se sensibilise est l'envie (wanting), pas le plaisir (liking).",
       "refs": [
@@ -465,7 +489,8 @@
       "liens": [
         "INT-C14-N10",
         "INT-C14-N11",
-        "INT-C14-N13"
+        "INT-C14-N13",
+        "INT-C14-N29"
       ]
     },
     {
@@ -491,7 +516,7 @@
     {
       "id": "INT-C14-N14",
       "titre": "Effets stimulants non spécifiques",
-      "definition": "Toutes les drogues addictives sont stimulantes à certaines doses, même celles classées comme tranquillisants (opiacés, alcool, barbituriques).",
+      "definition": "Toutes les drogues addictives sont stimulantes à certaines doses, même celles classées comme tranquillisants (opiacés, alcool, barbituriques).\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Même un tranquillisant stimule, à certaines doses.",
       "sources": [
         "INT, Addictions, dias 17-19"
@@ -505,7 +530,7 @@
     {
       "id": "INT-C14-N15",
       "titre": "Effets de l'alcool et âge (Quoilin et al., 2010)",
-      "definition": "Chez la souris, avec l'âge :\n① la stimulation (dose modérée) diminue ;\n② la sédation (forte dose) augmente.",
+      "definition": "Chez la souris, avec l'âge :\n① la stimulation (dose modérée) diminue ;\n② la sédation (forte dose) augmente.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Jeune : stimulé. Adulte : endormi.",
       "auteurs": [
         "Caroline Quoilin",
@@ -595,7 +620,7 @@
     {
       "id": "INT-C14-N20",
       "titre": "Sensibilisation aux effets de l'alcool",
-      "definition": "À la même dose, l'effet devient de plus en plus fort.\n① Souris : l'activité augmente au fil de 32 injections.\n② Humain : aucune preuve empirique ; la sensibilisation est postulée, pas mesurée.",
+      "definition": "À la même dose, l'effet devient de plus en plus fort.\n① Souris : démontrée, l'activité augmente au fil des injections.\n② Humain : aucune preuve empirique ; la sensibilisation est postulée, pas mesurée.",
       "idee_cle": "Démontrée chez la souris, supposée chez l'humain.",
       "sources": [
         "INT, Addictions, dias 32-35"
@@ -735,6 +760,26 @@
       "refs": [
         "INT-C14-R06"
       ]
+    },
+    {
+      "id": "INT-C14-N29",
+      "titre": "Critique du modèle dual",
+      "definition": "Modèle très utilisé, mais pas une bonne théorie explicative.\nIl considère la consommation de drogue comme un processus automatique.\nLa sensibilisation motivationnelle parle plutôt d'un conflit de motivations à arbitrer.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Consommer n'est pas un réflexe : des motivations sont en conflit.",
+      "sources": [
+        "INT, Addictions, dias 9-14",
+        "Notes de cours, partie sur l'addiction (24 novembre)",
+        "Synthèse de Nicolas, 2024-2025, p. 59"
+      ],
+      "liens": [
+        "INT-C14-N06",
+        "INT-C14-N10",
+        "INT-C14-N12"
+      ],
+      "pieges": "Les biais, eux, sont bien automatiques. La critique porte sur la consommation.",
+      "refs": [
+        "INT-C14-R02"
+      ]
     }
   ],
   "questions": [
@@ -743,7 +788,7 @@
       "notion": "INT-C14-N06",
       "type": "ouverte",
       "enonce": "Expliquez le modèle dual de l'addiction, ou modèle du double processus.",
-      "reponse_modele": "Le modèle dual explique l'addiction par deux systèmes qui guident le comportement.\n\n① Le système associatif / impulsif (système 1).\nIl est automatique, rapide, inconscient et peu flexible. C'est le cheval dans la métaphore du cavalier.\n\n② Le système contrôlé / réflexif (système 2).\nIl est conscient, lent, flexible et lié aux fonctions exécutives. C'est le cavalier.\n\n③ Le chemin vers la consommation.\nUn stimulus lié à la drogue est perçu, il oriente la motivation, puis crée une impulsion à consommer.\n\n④ La régulation.\nLa capacité d'inhibition et la motivation permettent au système réflexif de réguler cette impulsion.\n\n⑤ La boucle de renforcement.\nConsommer renforce la perception (biais attentionnel) et l'orientation motivationnelle (biais d'approche). La fois suivante, le stimulus attire davantage.\n\n⑥ L'addiction.\nL'impulsion l'emporte quand le système impulsif est trop fort par rapport au contrôle.",
+      "reponse_modele": "Le modèle dual explique l'addiction par deux systèmes qui guident le comportement.\n\n① Le système associatif / impulsif (système 1).\nIl est automatique, rapide, inconscient et peu flexible. C'est le cheval dans la métaphore du cavalier.\n\n② Le système contrôlé / réflexif (système 2).\nIl est conscient, lent, flexible et lié aux fonctions exécutives. C'est le cavalier.\n\n③ Le chemin vers la consommation.\nUn stimulus lié à la drogue est perçu, il oriente la motivation, puis crée une impulsion à consommer.\n\n④ La régulation.\nLa capacité d'inhibition et la motivation permettent au système réflexif de réguler cette impulsion.\n\n⑤ La boucle de renforcement.\nConsommer renforce la perception (biais attentionnel) et l'orientation motivationnelle (biais d'approche). La fois suivante, le stimulus attire davantage.\n\n⑥ L'addiction.\nL'impulsion l'emporte quand le système impulsif est trop fort par rapport au contrôle.\n\n⑦ En plus : une critique.\nCe modèle est très utilisé, mais il considère la consommation comme un processus automatique. La sensibilisation motivationnelle parle plutôt d'un conflit de motivations à arbitrer.",
       "criteres": [
         {
           "texte": "Deux systèmes : associatif / impulsif et contrôlé / réflexif",
@@ -767,7 +812,7 @@
         }
       ],
       "longueur": "15 lignes",
-      "explication": "Pour « Connu » : les deux systèmes, leur rôle dans la consommation, et la boucle de renforcement avec les deux biais.\nLa métaphore du cavalier est un bon moyen de commencer.",
+      "explication": "Pour « Connu » : les deux systèmes, leur rôle dans la consommation, et la boucle de renforcement avec les deux biais.\nLa métaphore du cavalier est un bon moyen de commencer.\nLa critique (⑦) est un plus : elle n'est pas dans les critères.\nDétails : sections 4 et 5.",
       "difficulte": 3,
       "source": "BDQ intégrative (« expliquer le modèle des addictions », avec le schéma) ; INT, Addictions, dias 9-12",
       "origine": "examen",
@@ -779,9 +824,9 @@
       "id": "INT-C14-Q002",
       "notion": "INT-C14-N07",
       "type": "flash",
-      "enonce": "Dans le modèle dual, cite quatre différences entre le système 1 et le système 2.",
-      "reponse": "① Inconscient / conscient\n② Automatique / réflexif\n③ Rapide / lent\n④ Peu flexible / flexible\nPossible aussi : non verbal / verbal.",
-      "explication": "Autres différences : parallèle ou séquentiel, haute ou faible capacité, lien avec la mémoire de travail et le QI.",
+      "enonce": "Modèle dual : qu'est-ce qui oppose le système 1 au système 2 ? Cite au moins quatre différences.",
+      "reponse": "Système 1 / système 2 :\n① Inconscient / conscient\n② Automatique / réflexif\n③ Non verbal / verbal\n④ Rapide, en parallèle / lent, séquentiel\n⑤ Haute / faible capacité\n⑥ Indépendant / dépendant de la mémoire de travail et du QI\n⑦ Peu flexible / flexible",
+      "explication": "Le cours en donne sept ; quatre suffisent.\nRepère : la conscience (①②③), la vitesse et la place (④⑤), les ressources et la souplesse (⑥⑦).\nMémoire de travail : garder des informations en tête pendant qu'on s'en sert. QI : quotient intellectuel.\nDétails : section 4.",
       "difficulte": 1,
       "source": "INT, Addictions, dias 9-10",
       "origine": "generee"
@@ -790,9 +835,9 @@
       "id": "INT-C14-Q003",
       "notion": "INT-C14-N06",
       "type": "flash",
-      "enonce": "Dans le modèle dual, quelles étapes mènent d'un stimulus lié à la drogue à la consommation, et quel système les produit ?",
-      "reponse": "Le système associatif / impulsif :\n① Perception du stimulus\n② Orientation motivationnelle\n③ Impulsion à consommer",
-      "explication": "Le système contrôlé / réflexif peut freiner l'étape ③, l'impulsion.",
+      "enonce": "Modèle dual : par quelles étapes le système associatif / impulsif mène-t-il d'un stimulus lié à la drogue à la consommation ?",
+      "reponse": "① Perception du stimulus\n② Orientation motivationnelle\n③ Impulsion à consommer",
+      "explication": "Repère : je le vois, il m'attire, j'en veux.\nEnsuite, le système contrôlé / réflexif peut freiner l'étape ③, l'impulsion (section 5).",
       "difficulte": 2,
       "source": "INT, Addictions, dia 12",
       "origine": "generee",
@@ -804,9 +849,9 @@
       "id": "INT-C14-Q004",
       "notion": "INT-C14-N09",
       "type": "flash",
-      "enonce": "Dans le modèle dual, que renforce la consommation de la drogue ?",
+      "enonce": "Modèle dual : que renforce la consommation de la drogue, dans le système associatif / impulsif ?",
       "reponse": "① La perception du stimulus : biais attentionnel\n② L'orientation motivationnelle : biais d'approche",
-      "explication": "Sur le schéma, c'est la flèche « + » qui revient de la drogue vers le système impulsif.",
+      "explication": "C'est la boucle « + » du schéma (section 5).\nEt l'absence d'inhibition ? Dans le schéma du cours, la drogue ne renforce que ces deux biais.\nL'affaiblissement des fonctions exécutives par la consommation répétée vient de l'article de Kreusch et Quertemont (2011) : tu peux l'ajouter, en plus.",
       "difficulte": 2,
       "source": "INT, Addictions, dia 12",
       "origine": "generee",
@@ -826,7 +871,7 @@
         "Sur le biais attentionnel"
       ],
       "bonne": 0,
-      "explication": "La flèche du système réflexif arrive sur l'impulsion à consommer.\nLa perception et l'orientation motivationnelle sont influencées par les biais, eux-mêmes renforcés par la consommation.",
+      "explication": "La flèche du système réflexif arrive sur l'impulsion à consommer.\nLa perception et l'orientation motivationnelle sont influencées par les biais, eux-mêmes renforcés par la consommation (section 5).",
       "difficulte": 2,
       "source": "INT, Addictions, dia 12",
       "origine": "generee",
@@ -846,7 +891,7 @@
         "Son système réflexif régule moins bien l'impulsion"
       ],
       "bonne": 3,
-      "explication": "Le système réflexif demande des ressources (mémoire de travail, fonctions exécutives) : fatigué, il régule moins bien.\nLe système impulsif est automatique, il ne se fatigue pas de la même façon. Cet exemple est une application du modèle.",
+      "explication": "Le système réflexif demande des ressources (mémoire de travail, fonctions exécutives) : fatigué, il régule moins bien.\nLe système impulsif est automatique, il ne se fatigue pas de la même façon. C'est une application du modèle (section 5, explication ajoutée).",
       "difficulte": 2,
       "source": "INT, Addictions, dias 10-12",
       "origine": "generee",
@@ -859,7 +904,7 @@
       "notion": "INT-C14-N10",
       "type": "ouverte",
       "enonce": "Expliquez la théorie de la sensibilisation motivationnelle de Robinson et Berridge (1993), et ce que veut dire « vouloir sans aimer ».",
-      "reponse_modele": "① Le point de départ.\nToutes les drogues addictives stimulent l'activité dopaminergique dans le système cérébral de récompense.\n\n② Le rôle de ce système.\nIl contrôle les comportements motivés : identifier une cible, orienter le comportement vers elle, l'énergiser, arbitrer entre les motivations, encoder la gratification.\n\n③ La sensibilisation.\nÀ force de consommations, ce système devient de plus en plus réactif à la drogue et aux stimuli qui l'annoncent.\n\n④ Les quatre manifestations.\nBiais attentionnel, biais d'approche, stimulation et craving.\n\n⑤ Vouloir sans aimer.\nLe wanting est la motivation, liée à la dopamine ; le liking est le plaisir subjectif. Le wanting se sensibilise, alors que le liking n'augmente pas, voire diminue. La personne veut donc de plus en plus ce qu'elle apprécie de moins en moins.\n\n⑥ Une limite.\nPour l'alcool, la sensibilisation est surtout démontrée chez la souris ; chez l'humain, elle est postulée.",
+      "reponse_modele": "① Le point de départ.\nToutes les drogues addictives stimulent l'activité dopaminergique dans le système cérébral de récompense.\n\n② Le rôle de ce système.\nIl contrôle les comportements motivés : identifier une cible, orienter le comportement vers elle, l'énergiser, arbitrer les conflits de motivation, encoder la gratification.\n\n③ La sensibilisation.\nÀ force de consommations, ce système devient de plus en plus réactif à la drogue et aux stimuli qui l'annoncent.\n\n④ Les quatre manifestations.\nBiais attentionnel, biais d'approche, stimulation et craving.\n\n⑤ Vouloir sans aimer.\nLe wanting est la motivation, liée à la dopamine ; le liking est le plaisir subjectif. Le wanting se sensibilise, alors que le liking n'augmente pas, voire diminue. La personne veut donc de plus en plus ce qu'elle apprécie de moins en moins.\n\n⑥ Une limite.\nPour l'alcool, la sensibilisation est surtout démontrée chez la souris ; chez l'humain, elle est postulée.",
       "criteres": [
         {
           "texte": "Dopamine et système cérébral de récompense",
@@ -887,7 +932,7 @@
         }
       ],
       "longueur": "15 à 20 lignes",
-      "explication": "Pour « Connu » : dopamine et système de récompense, sensibilisation, distinction entre wanting et liking.\nLes quatre manifestations se retrouvent facilement : je le vois, j'y vais, ça me stimule, je le veux.",
+      "explication": "Pour « Connu » : dopamine et système de récompense, sensibilisation, distinction entre wanting et liking.\nLes quatre manifestations se retrouvent facilement : je le vois, j'y vais, ça me stimule, je le veux.\nDétails : sections 6, 7 et 11.",
       "difficulte": 3,
       "source": "INT, Addictions, dias 13-16, 33, 36-39",
       "origine": "generee",
@@ -901,7 +946,7 @@
       "type": "flash",
       "enonce": "Que veulent dire « wanting » et « liking », et que deviennent-ils dans l'addiction ?",
       "reponse": "① Wanting : motivation et effort, dopamine. Il se sensibilise : il augmente.\n② Liking : plaisir subjectif. Il n'augmente pas, voire diminue.",
-      "explication": "C'est le paradoxe de l'addiction : vouloir de plus en plus quelque chose qu'on apprécie de moins en moins.",
+      "explication": "C'est le paradoxe de l'addiction : vouloir de plus en plus quelque chose qu'on apprécie de moins en moins (section 11).",
       "difficulte": 1,
       "source": "INT, Addictions, dias 37-39",
       "origine": "generee",
@@ -921,7 +966,7 @@
         "Le sevrage, c'est-à-dire le manque"
       ],
       "bonne": 1,
-      "explication": "Dans le schéma du cours, la dopamine est placée sous le wanting : motivation et effort.\nLe liking, le plaisir subjectif, est à part.",
+      "explication": "Le wanting, c'est la motivation et l'effort : il dépend de la dopamine.\nLe liking, c'est le plaisir subjectif (section 11).",
       "difficulte": 2,
       "source": "INT, Addictions, dias 37-38",
       "origine": "generee",
@@ -935,7 +980,7 @@
       "type": "flash",
       "enonce": "Quelles sont les quatre manifestations de la sensibilisation motivationnelle ?",
       "reponse": "① Biais attentionnel\n② Biais d'approche\n③ Stimulation\n④ Motivation / craving",
-      "explication": "Repère : je le vois, j'y vais, ça me stimule, je le veux.",
+      "explication": "Repère : je le vois, j'y vais, ça me stimule, je le veux.\nCraving : envie impérieuse de consommer.\nDétails : section 7.",
       "difficulte": 2,
       "source": "INT, Addictions, dia 16",
       "origine": "generee",
@@ -947,9 +992,9 @@
       "id": "INT-C14-Q011",
       "notion": "INT-C14-N12",
       "type": "flash",
-      "enonce": "Que fait le système cérébral de récompense ? Donne au moins trois fonctions.",
+      "enonce": "Quelles sont les cinq fonctions du système cérébral de récompense ?",
       "reponse": "① Identifier les cibles\n② Orienter le comportement vers la cible\n③ « Énergiser » le comportement\n④ Arbitrer les conflits de motivation\n⑤ Encoder la gratification, sensibiliser le système",
-      "explication": "Quand le système se sensibilise, ces fonctions s'activent trop en présence de la drogue.",
+      "explication": "Repère : repérer, aller vers, mobiliser, choisir, retenir.\n⑤ Ce qui a fait du bien est retenu : le comportement a plus de chances de se reproduire.\nQuand le système se sensibilise, ces fonctions s'activent trop en présence de la drogue (sections 6 et 7).",
       "difficulte": 2,
       "source": "INT, Addictions, dia 14",
       "origine": "generee"
@@ -969,7 +1014,8 @@
       "explication": "Ils partent de l'aire tegmentale ventrale et vont vers le noyau accumbens et le cortex préfrontal.",
       "difficulte": 3,
       "source": "INT, Addictions, dia 15",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "INT-C14-Q013",
@@ -983,7 +1029,7 @@
         "Elle n'est démontrée dans aucune espèce"
       ],
       "bonne": 1,
-      "explication": "Chez la souris, l'activité augmente au fil des injections. Chez l'humain, la sensibilisation est généralement postulée, mais pas mesurée.",
+      "explication": "Sensibilisation : à la même dose, l'effet devient de plus en plus fort.\nChez la souris, l'activité augmente au fil des injections. Chez l'humain, la sensibilisation est généralement postulée, mais pas mesurée (section 6).",
       "difficulte": 2,
       "source": "INT, Addictions, dias 33-35",
       "origine": "generee"
@@ -994,7 +1040,7 @@
       "type": "flash",
       "enonce": "Comment le cours définit-il l'addiction ?",
       "reponse": "Une motivation excessive à consommer, avec dysfonctionnement et / ou souffrance.\nC'est une pathologie de la motivation et une dépendance psychologique.",
-      "explication": "Elle ne se définit pas par la quantité consommée.\nAutres repères : perte de liberté de consommer, pathologie cérébrale chronique.",
+      "explication": "Elle ne se définit pas par la quantité consommée, mais par la relation avec la substance.\nAutres repères : perte de liberté de consommer, pathologie cérébrale chronique.\nAttention au point de vue subjectif : ne pas être conforme n'est pas pathologique (section 1).",
       "difficulte": 1,
       "source": "INT, Addictions, dias 2, 4",
       "origine": "generee"
@@ -1011,7 +1057,7 @@
         "L'envie de consommer est irrésistible"
       ],
       "bonne": 3,
-      "explication": "La dépendance psychologique est une perte de liberté, une envie irrésistible.\nTolérance et sevrage viennent de l'adaptation du corps : ils vont avec la dépendance physique.",
+      "explication": "La dépendance psychologique est une perte de liberté, une envie irrésistible.\nTolérance et sevrage viennent de l'adaptation du corps : ils vont avec la dépendance physique (sections 1 et 3).",
       "difficulte": 1,
       "source": "INT, Addictions, dias 4, 7",
       "origine": "generee"
@@ -1022,7 +1068,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce que le « problème du seuil » dans la définition de l'addiction ?",
       "reponse": "On reconnaît les personnes clairement non dépendantes et clairement dépendantes.\nEntre les deux, la motivation augmente peu à peu, sans seuil évident où la dépendance commence.",
-      "explication": "C'est une logique dimensionnelle : la motivation augmente de façon progressive.",
+      "explication": "C'est une logique dimensionnelle : la motivation augmente de façon progressive (section 2).",
       "difficulte": 2,
       "source": "INT, Addictions, dia 3",
       "origine": "generee"
@@ -1039,7 +1085,7 @@
         "Au moins 5 ; grave à partir de 9"
       ],
       "bonne": 1,
-      "explication": "Au moins 2 des 11 manifestations. Léger : 2-3 ; moyen : 4-5 ; grave : 6 ou plus.",
+      "explication": "Au moins 2 des 11 manifestations. Léger : 2-3 ; moyen : 4-5 ; grave : 6 ou plus (section 3).",
       "difficulte": 1,
       "source": "INT, Addictions, dias 5-6",
       "origine": "generee",
@@ -1053,7 +1099,7 @@
       "type": "flash",
       "enonce": "Que change le DSM-5 pour l'abus et la dépendance ?",
       "reponse": "Il abolit la distinction entre abus et dépendance.\nElle est remplacée par les « troubles liés à une substance », avec 11 symptômes et un niveau de sévérité.",
-      "explication": "La sévérité se note : léger (2-3), moyen (4-5), grave (6 ou plus).",
+      "explication": "La sévérité se note : léger (2-3), moyen (4-5), grave (6 ou plus).\nDétails : section 3.",
       "difficulte": 1,
       "source": "INT, Addictions, dia 5",
       "origine": "generee",
@@ -1067,7 +1113,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce que le biais attentionnel dans l'addiction, et quel est son effet ?",
       "reponse": "L'attention est automatiquement captée par les stimuli associés à la consommation de drogue.\nEffet : il favorise la motivation à consommer.",
-      "explication": "Dans le modèle dual, il touche la perception du stimulus.",
+      "explication": "Dans le modèle dual, il touche la perception du stimulus (section 5).\nDétails : section 9.",
       "difficulte": 1,
       "source": "INT, Addictions, dia 23",
       "origine": "generee"
@@ -1087,7 +1133,8 @@
       "explication": "L'attention est déjà du côté de l'alcool : la réponse y est plus rapide.\nBiais = temps de réaction soda − temps de réaction alcool ; il est alors positif.",
       "difficulte": 2,
       "source": "INT, Addictions, dias 24-25",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "INT-C14-Q021",
@@ -1101,21 +1148,22 @@
       "origine": "generee",
       "refs": [
         "INT-C14-R02"
-      ]
+      ],
+      "retiree": true
     },
     {
       "id": "INT-C14-Q022",
       "notion": "INT-C14-N14",
       "type": "qcm",
-      "enonce": "Que veut dire « effets stimulants non spécifiques » des drogues addictives ?",
+      "enonce": "On dit que les drogues addictives ont des « effets stimulants non spécifiques ». Qu'est-ce que cela veut dire ?",
       "choix": [
-        "Seuls les stimulants classiques ont cet effet",
-        "Les drogues stimulent à toutes les doses",
-        "Toutes stimulent à certaines doses",
-        "Les tranquillisants n'ont jamais cet effet"
+        "Seuls les stimulants classiques, comme la cocaïne, stimulent",
+        "Toutes les drogues addictives stimulent, quelle que soit la dose",
+        "Toutes les drogues addictives stimulent, à certaines doses",
+        "Les tranquillisants, comme l'alcool, endorment à toutes les doses"
       ],
       "bonne": 2,
-      "explication": "Même l'alcool, les opiacés et les barbituriques, classés comme tranquillisants, stimulent à certaines doses.\nÀ forte dose, l'alcool a un effet de sédation.",
+      "explication": "« Non spécifiques » : l'effet n'est pas propre à une sorte de drogue (section 8).\nMême l'alcool, les opiacés et les barbituriques, classés comme tranquillisants, stimulent à certaines doses. À forte dose, l'alcool endort.",
       "difficulte": 2,
       "source": "INT, Addictions, dias 18-19",
       "origine": "generee"
@@ -1124,7 +1172,7 @@
       "id": "INT-C14-Q023",
       "notion": "INT-C14-N15",
       "type": "qcm",
-      "enonce": "Dans l'étude de Quoilin et al. (2010) chez la souris, comment les effets de l'alcool changent-ils avec l'âge ?",
+      "enonce": "Chez la souris, comment les effets de l'alcool changent-ils avec l'âge, de l'enfance à l'âge adulte ?",
       "choix": [
         "La stimulation et la sédation augmentent",
         "La stimulation et la sédation diminuent",
@@ -1132,7 +1180,7 @@
         "La stimulation diminue, la sédation augmente"
       ],
       "bonne": 3,
-      "explication": "Le jeune est plutôt stimulé (dose modérée), l'adulte plutôt endormi (forte dose).",
+      "explication": "Le jeune est plutôt stimulé (dose modérée), l'adulte plutôt endormi (forte dose). Le graphique est en section 8.\nSédation : effet qui calme, puis endort.\nÉtude : Quoilin et al. (2010).",
       "difficulte": 3,
       "source": "INT, Addictions, dia 21",
       "origine": "generee",
@@ -1146,7 +1194,7 @@
       "type": "flash",
       "enonce": "Quels sont les quatre ingrédients des traitements actuels de l'addiction ?",
       "reponse": "① Réduire la motivation pour la substance\n② Augmenter les motivations alternatives\n③ Agir sur certains symptômes contributifs\n④ Renforcer les capacités d'inhibition",
-      "explication": "Agir sur les motifs initiaux a, au contraire, un impact limité.",
+      "explication": "Repère : moins d'envie, d'autres envies, moins de symptômes, plus de contrôle.\nAgir sur les motifs initiaux a, au contraire, un impact limité (section 12).",
       "difficulte": 2,
       "source": "INT, Addictions, dia 41",
       "origine": "generee"
@@ -1163,7 +1211,7 @@
         "Les motivations alternatives"
       ],
       "bonne": 2,
-      "explication": "Aversion (disulfiram), substitution (méthadone), antagonisme (naltrexone, vaccins) et prévention du craving (acamprosate) visent la motivation pour la substance.\nLes motifs initiaux sont plutôt la cible des traitements psychologiques.",
+      "explication": "Aversion (disulfiram), substitution (méthadone), antagonisme (naltrexone, vaccins) et prévention du craving (acamprosate) visent la motivation pour la substance.\nLes motifs initiaux sont plutôt la cible des traitements psychologiques (section 12).",
       "difficulte": 1,
       "source": "INT, Addictions, dias 42-43",
       "origine": "generee"
@@ -1174,7 +1222,7 @@
       "type": "flash",
       "enonce": "En quoi consiste le réentraînement des biais ?",
       "reponse": "Reprendre les tâches qui mesurent les biais, sur ordinateur.\nOn récompense la réponse contraire au biais.\nCela devrait diminuer indirectement la consommation de drogue.",
-      "explication": "Exemple : pousser les images d'alcool et tirer les autres.\nL'effet attendu est indirect : moins de biais, donc moins de consommation.",
+      "explication": "Exemple : pousser les images d'alcool et tirer les autres.\nL'effet attendu est indirect : moins de biais, donc moins de consommation (section 13).",
       "difficulte": 1,
       "source": "INT, Addictions, dia 44",
       "origine": "generee"
@@ -1183,15 +1231,15 @@
       "id": "INT-C14-Q027",
       "notion": "INT-C14-N27",
       "type": "qcm",
-      "enonce": "Que montre l'étude de Wiers et al. (2011) sur des patients alcoolo-dépendants ?",
+      "enonce": "Wiers et al. (2011) entraînent des patients alcoolo-dépendants à repousser des images d'alcool, pour réduire leur biais d'approche. Que se passe-t-il, par rapport au groupe contrôle ?",
       "choix": [
-        "Le biais s'inverse et les rechutes disparaissent",
-        "Le biais s'inverse et les rechutes sont moins fréquentes",
-        "Le biais reste, mais les rechutes sont moins fréquentes",
-        "Le biais s'inverse, mais les rechutes sont aussi fréquentes"
+        "Leur biais s'inverse et les rechutes disparaissent",
+        "Leur biais s'inverse et les rechutes sont moins fréquentes",
+        "Leur biais reste, mais les rechutes sont moins fréquentes",
+        "Leur biais s'inverse, mais les rechutes sont aussi fréquentes"
       ],
       "bonne": 1,
-      "explication": "Après l'entraînement, le biais d'approche est inversé. À un an, 46 % de rechutes contre 59 % dans le groupe contrôle.\nLa rechute diminue, elle ne disparaît pas.",
+      "explication": "Groupe contrôle : des patients qui ne reçoivent pas cet entraînement.\nAprès l'entraînement, le biais d'approche est inversé. À un an, 46 % de rechutes contre 59 % dans le groupe contrôle.\nLa rechute diminue, elle ne disparaît pas (section 13).",
       "difficulte": 2,
       "source": "INT, Addictions, dias 31, 45-46",
       "origine": "generee",
@@ -1203,14 +1251,57 @@
       "id": "INT-C14-Q028",
       "notion": "INT-C14-N28",
       "type": "flash",
-      "enonce": "Donne deux avantages et trois critiques du réentraînement des biais.",
-      "reponse": "Avantages : ① facile et automatisé ② à distance ③ modifiable ④ complémentaire (deux suffisent)\nCritiques : ① traite les symptômes, pas la cause ② transfert difficile vers le monde réel ③ peu de réplications",
-      "explication": "Conclusion du cours : une approche complémentaire, dont les effets à long terme restent à démontrer.",
+      "enonce": "Réentraînement des biais : donne au moins deux avantages et les trois critiques.",
+      "reponse": "Avantages :\n① Facile à administrer, automatisé\n② Possible à distance, à la maison\n③ Facile à modifier\n④ Complément à d'autres techniques\nCritiques :\n⑤ Traite les symptômes, pas la cause\n⑥ Transfert difficile vers le monde réel\n⑦ Peu de réplications",
+      "explication": "Repère : pratique (①②③④), mais pas encore prouvé (⑤⑥⑦).\nTransfert : ce qui est appris sur ordinateur sert-il dans la vraie vie ?\nRéplication : refaire une étude pour voir si l'on retrouve le même résultat.\nConclusion du cours : une approche complémentaire, dont les effets à long terme restent à démontrer (section 14).",
       "difficulte": 2,
       "source": "INT, Addictions, dias 47-49",
       "origine": "generee",
       "refs": [
         "INT-C14-R06"
+      ]
+    },
+    {
+      "id": "INT-C14-Q029",
+      "notion": "INT-C14-N29",
+      "type": "flash",
+      "enonce": "Quelle critique peut-on faire au modèle dual de l'addiction ?",
+      "reponse": "Il considère la consommation de drogue comme un processus automatique.",
+      "explication": "Il est très utilisé, mais ce n'est pas une bonne théorie explicative (avis du professeur).\nLa sensibilisation motivationnelle parle plutôt d'un conflit de motivations à arbitrer.\nLes biais, eux, sont bien automatiques : la critique porte sur la consommation (section 5).",
+      "difficulte": 2,
+      "source": "INT, Addictions, dias 9-14 ; notes de cours ; synthèse de Nicolas, p. 59",
+      "origine": "generee",
+      "refs": [
+        "INT-C14-R02"
+      ]
+    },
+    {
+      "id": "INT-C14-Q030",
+      "notion": "INT-C14-N18",
+      "type": "flash",
+      "enonce": "Quelle est la différence entre le biais attentionnel et le biais d'approche ?",
+      "reponse": "① Biais attentionnel : l'attention est captée par les stimuli liés à la drogue\n② Biais d'approche : le comportement va vers ces stimuli\nLes deux sont automatiques.",
+      "explication": "Dans le modèle dual, le premier touche la perception, le second l'orientation motivationnelle (section 5).\nLes deux sont aussi des manifestations de la sensibilisation (section 7).\nIls sont présents chez les gros buveurs, pas ou moins chez les petits buveurs (sections 9 et 10).",
+      "difficulte": 2,
+      "source": "INT, Addictions, dias 12, 23, 27",
+      "origine": "generee",
+      "refs": [
+        "INT-C14-R02"
+      ]
+    },
+    {
+      "id": "INT-C14-Q031",
+      "notion": "INT-C14-N10",
+      "type": "flash",
+      "enonce": "Modèle dual et sensibilisation motivationnelle : à quelle question chacun répond-il ?",
+      "reponse": "① Modèle dual : pourquoi le contrôle lâche-t-il ?\n② Sensibilisation motivationnelle : pourquoi l'envie devient-elle si forte ?",
+      "explication": "Repère : le frein, puis l'envie (explication ajoutée).\nModèle dual : l'impulsif l'emporte sur le réflexif. Sensibilisation : le système de récompense devient trop réactif à la drogue.\nTableau complet : section 15.",
+      "difficulte": 2,
+      "source": "INT, Addictions, dias 9-16",
+      "origine": "generee",
+      "refs": [
+        "INT-C14-R02",
+        "INT-C14-R03"
       ]
     }
   ]
