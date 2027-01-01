@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Le cercle vicieux de l&#x27;évitement">
+<title>Le cercle vicieux de l&#x27;évitement</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="400" fill="#FFFFFF"/>
+<rect x="200" y="15" width="160" height="62" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="280.0" y="52.6" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété</text>
+<rect x="395" y="165" width="150" height="70" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="470.0" y="206.7" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Évitement</text>
+<rect x="170" y="320" width="220" height="66" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="280.0" y="348.8" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Soulagement</text>
+<text x="280.0" y="369.8" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">à court terme</text>
+<rect x="10" y="160" width="180" height="82" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="100.0" y="186.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">L&#x27;anxiété</text>
+<text x="100.0" y="207.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">augmente</text>
+<text x="100.0" y="228.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">à long terme</text>
+<path d="M364,46 Q470,70 470,161" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M470,239 Q470,340 394,353" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M166,353 Q90,340 90,246" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M90,156 Q90,70 196,46" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>

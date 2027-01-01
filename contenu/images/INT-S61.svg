@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 640" width="610" height="640" role="img" aria-label="Modèle de la phobie spécifique">
+<title>Modèle de la phobie spécifique</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="610" height="640" fill="#FFFFFF"/>
+<rect x="20" y="8" width="570" height="98" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="305.0" y="31.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Prédisposition biologique générale</text>
+<text x="305.0" y="52.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">tendance héréditaire à associer la peur à ce qui pourrait être</text>
+<text x="305.0" y="73.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dangereux pour l&#x27;espèce humaine (hauteurs, serpents, araignées) ;</text>
+<text x="305.0" y="94.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">seuil bas de réactions défensives (défaillir à la vue du sang)</text>
+<rect x="8" y="140" width="180" height="56" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="98.0" y="163.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Stress dû à des</text>
+<text x="98.0" y="184.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">événements de vie</text>
+<rect x="212" y="140" width="120" height="56" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="272.0" y="163.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Expérience</text>
+<text x="272.0" y="184.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">directe</text>
+<rect x="346" y="140" width="120" height="56" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="406.0" y="163.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Expérience</text>
+<text x="406.0" y="184.1" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">indirecte</text>
+<rect x="8" y="240" width="180" height="74" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="98.0" y="261.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fausse alerte</text>
+<text x="98.0" y="282.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">associée à un objet ou</text>
+<text x="98.0" y="303.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">à une situation</text>
+<rect x="262" y="240" width="150" height="42" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="337.0" y="266.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Alerte réelle</text>
+<rect x="262" y="340" width="150" height="42" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="337.0" y="366.6" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Alerte apprise</text>
+<rect x="430" y="218" width="176" height="112" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="518.0" y="237.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Vulnérabilité</text>
+<text x="518.0" y="258.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychologique</text>
+<text x="518.0" y="279.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">spécifique</text>
+<text x="518.0" y="300.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">un objet ou une</text>
+<text x="518.0" y="321.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">situation est dangereux</text>
+<rect x="372" y="418" width="234" height="116" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="489.0" y="439.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Vulnérabilité psychologique</text>
+<text x="489.0" y="460.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">généralisée</text>
+<text x="489.0" y="481.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">appréhension anxieuse</text>
+<text x="489.0" y="502.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de futurs contacts avec</text>
+<text x="489.0" y="523.2" font-size="15" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;objet phobique</text>
+<rect x="110" y="560" width="220" height="50" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="220.0" y="591.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phobie spécifique</text>
+<path d="M98,196 L98,236" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M280,196 L315,236" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M400,196 L360,236" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M337,282 L337,336" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M188,290 L258,352" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M412,362 L460,414" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M540,330 L540,414" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M310,382 L240,556" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M440,534 L334,580" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>

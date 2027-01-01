@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="Effets de l&#x27;alcool selon l&#x27;âge chez la souris : la stimulation diminue, la sédation augmente">
+<title>Effets de l&#x27;alcool selon l&#x27;âge chez la souris : la stimulation diminue, la sédation augmente</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="640" height="420" fill="#FFFFFF"/>
+<text x="159" y="28" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dose modérée</text>
+<text x="159" y="52" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">La stimulation diminue</text>
+<rect x="24" y="94" width="44" height="216" rx="4" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="46" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P21</text>
+<rect x="80" y="123" width="44" height="187" rx="4" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="102" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P28</text>
+<rect x="136" y="149" width="44" height="161" rx="4" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="158" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P35</text>
+<rect x="192" y="192" width="44" height="118" rx="4" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="214" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P42</text>
+<rect x="248" y="239" width="44" height="71" rx="4" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="270" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P60</text>
+<path d="M14,310 L304,310" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M24,356 L294,356" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="18" y="382" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Enfance</text>
+<text x="18" y="402" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(sevrage)</text>
+<text x="300" y="382" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Âge adulte</text>
+<text x="481" y="28" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Forte dose</text>
+<text x="481" y="52" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">La sédation augmente</text>
+<rect x="346" y="240" width="44" height="70" rx="4" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="368" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P22</text>
+<rect x="402" y="229" width="44" height="81" rx="4" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="424" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P29</text>
+<rect x="458" y="174" width="44" height="136" rx="4" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="480" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P36</text>
+<rect x="514" y="180" width="44" height="130" rx="4" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="536" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P43</text>
+<rect x="570" y="101" width="44" height="209" rx="4" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="592" y="334" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">P61</text>
+<path d="M336,310 L626,310" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M346,356 L616,356" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="340" y="382" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Enfance</text>
+<text x="340" y="402" font-size="16" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(sevrage)</text>
+<text x="622" y="382" font-size="16" fill="#1A1C20" text-anchor="end" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Âge adulte</text>
+</svg>

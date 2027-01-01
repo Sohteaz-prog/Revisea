@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img" aria-label="Wanting et liking, d&#x27;après Robinson et Berridge">
+<title>Wanting et liking, d&#x27;après Robinson et Berridge</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="640" height="430" fill="#FFFFFF"/>
+<rect x="170" y="10" width="300" height="64" rx="10" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="320.0" y="48.65" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Motivation incitative</text>
+<path d="M250,74 L180,126" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M390,74 L460,126" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="20" y="130" width="270" height="104" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="155.0" y="164.0" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Liking</text>
+<text x="155.0" y="189.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">plaisir subjectif</text>
+<text x="155.0" y="214.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« j&#x27;apprécie »</text>
+<rect x="350" y="130" width="270" height="104" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="485.0" y="164.0" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Wanting</text>
+<text x="485.0" y="189.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">motivation, effort ; dopamine</text>
+<text x="485.0" y="214.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« je veux »</text>
+<text x="320" y="274" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Avec la répétition des consommations</text>
+<path d="M155,234 L155,316" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M485,234 L485,316" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="20" y="320" width="270" height="84" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="155.0" y="356.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">N&#x27;augmente pas</text>
+<text x="155.0" y="380.3" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">voire diminue</text>
+<rect x="350" y="320" width="270" height="84" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="485.0" y="356.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Se sensibilise</text>
+<text x="485.0" y="380.3" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">augmente de plus en plus</text>
+</svg>
