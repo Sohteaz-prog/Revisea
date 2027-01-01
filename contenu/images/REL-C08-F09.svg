@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" width="520" height="350" role="img" aria-label="Parentification : la hiérarchie s&#x27;inverse">
+<title>Parentification : la hiérarchie s&#x27;inverse</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="520" height="350" fill="#FFFFFF"/>
+<rect x="10" y="8" width="240" height="334" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="130" y="42" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Hiérarchie habituelle</text>
+<rect x="50" y="66" width="160" height="62" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="130.0" y="105.4" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parent</text>
+<rect x="50" y="236" width="160" height="62" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="130.0" y="275.4" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Enfant</text>
+<path d="M70,134 L70,230" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="88" y="176" font-size="20" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">prend soin</text>
+<text x="88" y="201" font-size="20" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et protège</text>
+<text x="130" y="326" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;adulte porte l&#x27;enfant</text>
+<rect x="270" y="8" width="240" height="334" rx="10" fill="#FFFFFF" stroke="#5B9A2B" stroke-width="2"/>
+<text x="390" y="42" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parentification</text>
+<rect x="310" y="66" width="160" height="62" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="390.0" y="105.4" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Enfant</text>
+<rect x="310" y="236" width="160" height="62" rx="10" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<text x="390.0" y="275.4" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Parent</text>
+<path d="M330,134 L330,230" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<text x="348" y="176" font-size="20" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">prend soin</text>
+<text x="348" y="201" font-size="20" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et protège</text>
+<text x="390" y="326" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;enfant porte l&#x27;adulte</text>
+</svg>

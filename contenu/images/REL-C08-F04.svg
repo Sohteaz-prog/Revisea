@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" width="520" height="560" role="img" aria-label="Première et seconde cybernétique">
+<title>Première et seconde cybernétique</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="520" height="560" fill="#FFFFFF"/>
+<text x="260" y="34" font-size="25" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Première cybernétique</text>
+<rect x="20" y="54" width="230" height="200" rx="16" fill="none" stroke="#5B9A2B" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="135" y="84" font-size="21" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Famille (système)</text>
+<path d="M80,132 L190,132" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M80,132 L135,204" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M190,132 L135,204" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<circle cx="80" cy="132" r="24" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<circle cx="190" cy="132" r="24" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<circle cx="135" cy="204" r="24" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="346" y="120" width="156" height="64" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="424.0" y="159.7" font-size="22" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervenant</text>
+<path d="M342,152 L256,152" stroke="#1A1C20" stroke-width="2.6" stroke-dasharray="7 6" fill="none" marker-end="url(#f)"/>
+<text x="424" y="212" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">observe du dehors</text>
+<path d="M20,276 L500,276" stroke="#C9DEB9" stroke-width="2.6" fill="none"/>
+<text x="260" y="312" font-size="25" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Seconde cybernétique</text>
+<rect x="20" y="332" width="480" height="212" rx="16" fill="none" stroke="#5B9A2B" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="260" y="364" font-size="21" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Système : famille et intervenant</text>
+<path d="M80,410 L190,410" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M80,410 L135,482" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M190,410 L135,482" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<circle cx="80" cy="410" r="24" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<circle cx="190" cy="410" r="24" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<circle cx="135" cy="482" r="24" fill="#C9DEB9" stroke="#5B9A2B" stroke-width="2"/>
+<rect x="326" y="410" width="160" height="64" rx="10" fill="#EBF3E6" stroke="#5B9A2B" stroke-width="2"/>
+<text x="406.0" y="450.1" font-size="23" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Intervenant</text>
+<path d="M320,442 L224,442" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<text x="330" y="520" font-size="20" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">chacun influence l&#x27;autre</text>
+</svg>
