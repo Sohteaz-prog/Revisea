@@ -1,0 +1,705 @@
+{
+ "format": 1,
+ "approche": "INT",
+ "mise_a_jour": "2027-01-01",
+ "schemas": [
+  {
+   "id": "INT-S01",
+   "titre": "Système triangulaire",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C01",
+   "dias": "Introduction, dias 13-19",
+   "image": "images/INT-S01.svg",
+   "explication": "Trois composantes, reliées dans les **deux sens** (liens expliqués par les notes de cours et les synthèses).\n\n- **Recherche ↔ modèles** : la recherche les construit et les révise ; un modèle à compléter appelle de nouvelles recherches.\n- **Modèles ↔ interventions** : ils guident la prise en charge ; une intervention peut révéler leurs défauts.\n- **Recherche ↔ interventions** : la recherche teste leur efficacité ; une intervention peut faire naître une question.\n\n**À ne pas confondre** avec une suite d'étapes : le processus est **continu**.",
+   "notions": [
+    "INT-C01-N06",
+    "INT-C01-N04",
+    "INT-C01-N07"
+   ]
+  },
+  {
+   "id": "INT-S02",
+   "titre": "Modèle unifié de la dépression : l'origine (facultatif)",
+   "auteurs": "Beck et Bredemeier, 2016",
+   "chapitre": "INT-C01",
+   "dias": "Introduction, dia 24",
+   "image": "images/INT-S02.svg",
+   "explication": "**Facultatif.** De gauche à droite : l'origine des **croyances dépressogènes**, la triade cognitive négative.\n\n1. **Expériences précoces ou trauma** et **risque génétique** s'influencent.\n2. Chacun agit sur les **biais de traitement de l'information** et sur la **réactivité biologique au stress**.\n3. Ces deux éléments et les croyances s'influencent. Les expériences précoces agissent aussi **directement** sur les croyances.\n\n**À ne pas confondre** avec la seconde partie : le déclenchement et le maintien.",
+   "notions": [
+    "INT-C01-N08"
+   ]
+  },
+  {
+   "id": "INT-S03",
+   "titre": "Modèle unifié de la dépression : le maintien (facultatif)",
+   "auteurs": "Beck et Bredemeier, 2016",
+   "chapitre": "INT-C01",
+   "dias": "Introduction, dia 26",
+   "image": "images/INT-S03.svg",
+   "explication": "**Facultatif.** On part du **stresseur**.\n\n1. Il agit sur les **évaluations cognitives négatives**, liées aux **croyances dépressogènes** dans les deux sens.\n2. Deux branches s'influencent, toujours dans les deux sens : **pensées automatiques négatives** et symptômes cognitifs et émotionnels ; **réponses autonomes et immunitaires** et « comportements de maladie ».\n3. Des **facteurs clés** agissent sur ces symptômes et ces comportements : ils renversent la dépression ou la maintiennent.\n\nLe signe « – » marque deux flèches : croyances → facteurs clés → stresseur. Fonction d'ensemble : conserver l'énergie. **À ne pas confondre** avec la première partie : l'origine des croyances.",
+   "notions": [
+    "INT-C01-N08"
+   ]
+  },
+  {
+   "id": "INT-S04",
+   "titre": "Schizophrénie, vue d'ensemble (facultatif)",
+   "auteurs": "Tandon et al., 2024",
+   "chapitre": "INT-C01",
+   "dias": "Introduction, dias 28-29",
+   "image": "images/INT-S04.svg",
+   "explication": "**Facultatif.** À lire **de droite à gauche**.\n\n1. **Étiologie** : génétique et environnement interagissent.\n2. **Physiopathologie** : ils agissent ensemble sur l'**élagage synaptique** ; la génétique, aussi par l'inflammation. L'élagage est lié à la neurotransmission et au neurodéveloppement ; liés entre eux, ceux-ci agissent sur la **connectivité**.\n3. **Expression clinique** : la connectivité agit sur la cognition, la conation et la distorsion de la réalité.\n\n**À ne pas confondre** : ce modèle porte sur une **catégorie diagnostique**, pas sur un **symptôme unique**.",
+   "notions": [
+    "INT-C01-N09"
+   ]
+  },
+  {
+   "id": "INT-S05",
+   "titre": "Trajectoire d'un trouble",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C03",
+   "dias": "Staging clinique, dias 3-6",
+   "image": "images/INT-S05.svg",
+   "explication": "De gauche à droite, la **trajectoire** du trouble. Au centre, la **phase symptomatique** : le moment où le diagnostic est donné. Le staging clinique regarde aussi les **phases avant** et les **phases après**. Les cases vides n'ont pas de nom : le schéma donne l'idée, pas un modèle précis.\n\n**À ne pas confondre** avec la pratique conventionnelle, celle du DSM, centrée sur la phase symptomatique (notes de cours).",
+   "notions": [
+    "INT-C03-N01",
+    "INT-C03-N03"
+   ]
+  },
+  {
+   "id": "INT-S06",
+   "titre": "Cours naturel de la schizophrénie",
+   "auteurs": "Figure du cours",
+   "chapitre": "INT-C03",
+   "dias": "Staging clinique, dias 18-21",
+   "image": "images/INT-S06.jpg",
+   "explication": "En bas, l'âge. À gauche, les symptômes, **sévères en bas** : quand la ligne **descend**, l'état s'aggrave.\n\n1. **Prémorbide** : légères déficiences motrices, cognitives, sociales.\n2. **Prodromique** : comportements inhabituels de type psychotique.\n3. **Survenue / détérioration** : symptômes positifs, négatifs, cognitifs, thymiques ; la ligne varie fort.\n4. **Chronique / résiduelle** : symptômes positifs, négatifs, cognitifs ; assez stable.\n\n**À ne pas confondre** : les phases 1 et 2 viennent toutes deux **avant** le diagnostic.",
+   "notions": [
+    "INT-C03-N05"
+   ]
+  },
+  {
+   "id": "INT-S07",
+   "titre": "Modèle général de staging, en cinq stades",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C03",
+   "dias": "Staging clinique, dias 45-51",
+   "image": "images/INT-S07.svg",
+   "explication": "De gauche à droite, la maladie avance et l'intervention devient plus intensive.\n\n- **0** : risque élevé, sans symptômes évidents.\n- **1** : symptômes subcliniques, critères **incomplets**.\n- **2** : épisode complètement formé, critères **complets**.\n- **3** : récurrence ou persistance.\n- **4** : maladie chronique ou résistante au traitement.\n\nLes stades 0 et 1 sont avant le diagnostic, 3 et 4 après.\n\n**À ne pas confondre** avec le modèle de McGorry et al. (2006), plus détaillé (1a, 1b, 3a à 3c), sur les psychoses et les troubles de l'humeur sévères.",
+   "notions": [
+    "INT-C03-N12",
+    "INT-C03-N13"
+   ]
+  },
+  {
+   "id": "INT-S08",
+   "titre": "Des microphénotypes aux macrophénotypes",
+   "auteurs": "Eaton et al., 2023",
+   "chapitre": "INT-C03",
+   "dias": "Staging clinique, dias 53-54",
+   "image": "images/INT-S08.jpg",
+   "explication": "On part de la pointe, en haut : plus on s'éloigne, plus le stade est avancé.\n\n- **Stades** : 0, asymptomatique ; 1a et 1b, détresse ; 2, premier épisode traité ; 3, récurrence ou persistance ; 4, résistance au traitement.\n- **Secteurs** : substances, personnalité, dépression, trouble bipolaire, psychose.\n- **Sphères** : petites et mélangées, les **microphénotypes** ; grandes, les **macrophénotypes**.\n\nTrois éléments **augmentent** : sévérité, spécificité des symptômes, altération fonctionnelle. Sujet **déjà tombé**.\n\n**À ne pas confondre** : « spécificité basse » ne veut pas dire « vague ». Les manifestations sont précises, mais n'indiquent pas encore un trouble particulier.",
+   "notions": [
+    "INT-C03-N14",
+    "INT-C03-N15"
+   ]
+  },
+  {
+   "id": "INT-S09",
+   "titre": "Hiérarchie de la paranoïa",
+   "auteurs": "Freeman et al., 2005",
+   "chapitre": "INT-C04",
+   "dias": "Approche dimensionnelle, dia 6",
+   "image": "images/INT-S09.svg",
+   "explication": "À lire **de bas en haut**.\n\n1. **Préoccupations d'évaluation sociale** : peur du rejet, vulnérabilité.\n2. **Idées de référence** : on parle de moi, on me surveille.\n3. **Menace légère** : on cherche à m'irriter.\n4. **Menace modérée** : on fait tout pour m'atteindre.\n5. **Menace sévère** : on veut me nuire gravement, complots.\n\nEn bas, des formes innocentes, vécues par **beaucoup** ; en haut, sévères, vécues par **peu** (notes de cours).\n\n**À ne pas confondre** avec cinq catégories séparées : c'est un **continuum**.",
+   "notions": [
+    "INT-C04-N05",
+    "INT-C04-N04"
+   ]
+  },
+  {
+   "id": "INT-S10",
+   "titre": "Scores au PDI : deux groupes qui se recouvrent",
+   "auteurs": "Peters et al., 2004",
+   "chapitre": "INT-C04",
+   "dias": "Approche dimensionnelle, dias 19-22",
+   "image": "images/INT-S10.png",
+   "explication": "En bas, le score au PDI, qui mesure les idées délirantes ; en hauteur, sa fréquence. **Bleu** : personnes saines, surtout des scores bas, avec un pic à 3. **Rouge** : patients avec idées délirantes. Quelques sujets sains ont un score très haut, quelques patients un score bas : les groupes **se recouvrent**.\n\n**À ne pas confondre** : se recouvrir n'est pas être identiques. Le groupe clinique reste **plus haut** sur le continuum (notes de cours).",
+   "notions": [
+    "INT-C04-N09",
+    "INT-C04-N08",
+    "INT-C04-N11"
+   ]
+  },
+  {
+   "id": "INT-S11",
+   "titre": "Quand les groupes se recouvrent ou se séparent",
+   "auteurs": "Peters et al., 1999b",
+   "chapitre": "INT-C04",
+   "dias": "Approche dimensionnelle, dias 23-29",
+   "image": "images/INT-S11.svg",
+   "explication": "Trois dessins, de haut en bas.\n\n1. **Une dimension** : contrôles, groupes religieux et patients psychotiques se suivent sur un continuum.\n2. **Conviction** : les groupes **se recouvrent**.\n3. **Préoccupation, détresse** : ils **se séparent**. C'est ce qui distingue les patients.\n\n**À ne pas confondre** : le deuxième dessin place les non cliniques vers « pas du tout convaincu », mais il montre surtout le recouvrement. Les groupes religieux y croient **autant** que les patients.",
+   "notions": [
+    "INT-C04-N10",
+    "INT-C04-N07"
+   ]
+  },
+  {
+   "id": "INT-S12",
+   "titre": "Continuité ou discontinuité",
+   "auteurs": "Johns et Van Os, 2001",
+   "chapitre": "INT-C04",
+   "dias": "Approche dimensionnelle, dias 40-43",
+   "image": "images/INT-S12.svg",
+   "explication": "En bas, les symptômes psychotiques ; en hauteur, le **besoin de soins**, c'est-à-dire le trouble.\n\n- **A. Continuité** : les deux augmentent régulièrement ensemble. Modèle jugé trop simpliste.\n- **B. Discontinuité** : le besoin de soins augmente peu sous le **seuil**, puis brusquement au-delà. Modèle retenu : « **continuum-seuil** ».\n\nSujet **déjà tombé**. **À ne pas confondre** : « discontinuité » n'est **pas un retour aux catégories**. Les symptômes restent sur un continuum.",
+   "notions": [
+    "INT-C04-N13",
+    "INT-C04-N14",
+    "INT-C04-N12"
+   ]
+  },
+  {
+   "id": "INT-S13",
+   "titre": "Psychose le long d'un continuum",
+   "auteurs": "Van Os et al., 2009",
+   "chapitre": "INT-C04",
+   "dias": "Approche dimensionnelle, dias 38-39",
+   "image": "images/INT-S13.svg",
+   "explication": "Trois ensembles **emboîtés**, du plus large au plus petit : **expériences** de psychose (8 %), **symptômes** de psychose (4 %), **troubles psychotiques** (3 %). Les troubles sont une petite partie d'un phénomène plus large : on peut avoir des expériences de psychose **sans trouble**.\n\n**À ne pas confondre** avec trois groupes séparés : chaque ensemble contient le suivant, les pourcentages ne s'additionnent pas (explication ajoutée).",
+   "notions": [
+    "INT-C04-N15",
+    "INT-C04-N04"
+   ]
+  },
+  {
+   "id": "INT-S14",
+   "titre": "Approche médicale ou approche par réseau",
+   "auteurs": "Bortolon et Raffard, 2019",
+   "chapitre": "INT-C05",
+   "dias": "Approche par réseau, dias 4-5, 7",
+   "image": "images/INT-S14.svg",
+   "explication": "**En haut**, l'approche médicale : le trouble mental **cause** les symptômes (S1 à S4). **En bas**, l'approche par réseau : plus de trouble au-dessus. Les symptômes (S1 à S5) sont **la cause les uns des autres** ; le trouble, c'est l'**ensemble du réseau** (notes de cours). Un lien peut aussi être bidirectionnel.\n\n**À ne pas confondre** : l'approche **dimensionnelle** est en haut, avec la catégorielle. Elle garde un trouble derrière les symptômes.",
+   "notions": [
+    "INT-C05-N02",
+    "INT-C05-N01",
+    "INT-C05-N03"
+   ]
+  },
+  {
+   "id": "INT-S15",
+   "titre": "Lire un réseau : nœuds, liens, centralité",
+   "auteurs": "Bortolon et Raffard, 2019",
+   "chapitre": "INT-C05",
+   "dias": "Approche par réseau, dias 10-11",
+   "image": "images/INT-S15.svg",
+   "explication": "Les cercles sont les **nœuds**, les symptômes. Les traits sont les **liens** : plus **épais**, plus intense ; **vert**, corrélation positive (les deux augmentent) ; **rouge**, négative (l'un diminue, l'autre augmente). S2 est le symptôme **central** : cinq liens, souvent les plus épais. S1 et S5 ont aussi cinq liens, mais ils sont en général plus fins. Centralité : **déjà tombé**.\n\n**À ne pas confondre** : le symptôme **central** a le plus d'interconnexions dans **un** réseau ; le symptôme « **pont** » relie **deux** réseaux.",
+   "notions": [
+    "INT-C05-N05",
+    "INT-C05-N06"
+   ]
+  },
+  {
+   "id": "INT-S16",
+   "titre": "Réseau sans flèches ou avec des flèches",
+   "auteurs": "Blanchard et Heeren, 2020",
+   "chapitre": "INT-C05",
+   "dias": "Approche par réseau, dia 9",
+   "image": "images/INT-S16.svg",
+   "explication": "Les cinq mêmes nœuds, deux fois.\n\n- **A, sans flèches** : on voit seulement que deux nœuds sont liés.\n- **B, avec des flèches** : on voit aussi le sens. De B vers D, une flèche : lien **unidirectionnel**. Entre A et D, une dans chaque sens : lien **bidirectionnel**.\n\n**À ne pas confondre** : bidirectionnel ne veut pas dire plus intense. L'intensité se lit à l'**épaisseur**.",
+   "notions": [
+    "INT-C05-N05"
+   ]
+  },
+  {
+   "id": "INT-S17",
+   "titre": "Un réseau qui s'active dans le temps",
+   "auteurs": "Blanchard et Heeren, 2020",
+   "chapitre": "INT-C05",
+   "dias": "Approche par réseau, dias 13-14",
+   "image": "images/INT-S17.svg",
+   "explication": "De haut en bas.\n\n1. **Temps 1** : un seul symptôme est actif, en foncé.\n2. **Temps 2** : il en a activé deux autres.\n3. **Temps 3** : les cinq sont actifs. Le symptôme foncé est relié aux quatre autres : il est **central**.\n\nEn agissant sur lui, on espère agir sur ceux auxquels il est connecté (notes de cours).\n\n**À ne pas confondre** : il est aussi le **premier** actif, mais c'est le **nombre de liens** qui définit la centralité.",
+   "notions": [
+    "INT-C05-N07",
+    "INT-C05-N06"
+   ]
+  },
+  {
+   "id": "INT-S18",
+   "titre": "Réseau et champ externe",
+   "auteurs": "Bortolon et Raffard, 2019",
+   "chapitre": "INT-C05",
+   "dias": "Approche par réseau, dias 17, 27",
+   "image": "images/INT-S18.svg",
+   "explication": "Au centre, le **réseau** : seulement des symptômes. Autour, le **champ externe** : ses facteurs influencent le réseau **sans en faire partie** (événements négatifs de la vie, contexte culturel et historique, processus psychologiques).\n\n- **Facteur 1**, sur S3 et S4 : **trans-symptôme**.\n- **Facteurs 2 et 3**, chacun sur un seul symptôme : **symptôme-spécifique**.\n\nSujet **déjà tombé**. **À ne pas confondre** : externe au **réseau**, pas forcément à la personne (Borsboom, 2017).",
+   "notions": [
+    "INT-C05-N08",
+    "INT-C05-N09",
+    "INT-C05-N13"
+   ]
+  },
+  {
+   "id": "INT-S19",
+   "titre": "Comorbidité et symptômes « pont »",
+   "auteurs": "Borsboom, 2017",
+   "chapitre": "INT-C05",
+   "dias": "Approche par réseau, dias 20, 23, 29",
+   "image": "images/INT-S19.svg",
+   "explication": "À gauche, le réseau de la **dépression** ; à droite, celui de l'**anxiété généralisée**. Au milieu, deux symptômes **communs**, l'**insomnie** et la **fatigue** : les symptômes « **pont** ». Si la dépression active l'insomnie, celle-ci peut activer des symptômes d'anxiété. E1 à E4 : facteurs du champ externe. La comorbidité est donc une **règle**, pas une exception.\n\n**À ne pas confondre** : un pont relie **deux** réseaux ; un symptôme **central** a le plus de liens dans **un** réseau.",
+   "notions": [
+    "INT-C05-N11",
+    "INT-C05-N10",
+    "INT-C05-N15"
+   ]
+  },
+  {
+   "id": "INT-S20",
+   "titre": "Comparer des catégories ou isoler un symptôme",
+   "auteurs": "Schéma du cours ; Persons, 1986",
+   "chapitre": "INT-C06",
+   "dias": "Approche symptôme unique, dias 17-18",
+   "image": "images/INT-S20.svg",
+   "explication": "Chaque ligne compare deux groupes.\n\n- **En haut, par catégorie** : avec schizophrénie / sans schizophrénie, ou personnes saines. Beaucoup de différences : on ne sait pas laquelle explique l'écart de performance (synthèse d'Amel).\n- **En bas, symptôme unique** : schizophrénie **avec / sans hallucinations** ; **avec / sans propension** aux hallucinations. La différence tient très probablement à ce symptôme.\n\n**À ne pas confondre** : sur la troisième ligne, les **deux** groupes ont une schizophrénie.",
+   "notions": [
+    "INT-C06-N07"
+   ]
+  },
+  {
+   "id": "INT-S21",
+   "titre": "Troubles séparés ou troubles reliés",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C07",
+   "dias": "Transdiagnostique, cognitifs, dias 2-4",
+   "image": "images/INT-S21.svg",
+   "explication": "Chaque case est un trouble ; ce sont les quatre mêmes en haut et en bas.\n\n- **En haut**, tradition **néo-kraepelinienne** : des troubles **discrets**, séparés, chacun avec sa cause.\n- **En bas**, approche **transdiagnostique** : des troubles **reliés** par leurs points communs (processus, symptômes, gènes), réels et intéressants.\n\n**À ne pas confondre** : reliés ne veut pas dire identiques. Les cases restent distinctes.",
+   "notions": [
+    "INT-C07-N02",
+    "INT-C07-N03",
+    "INT-C07-N01"
+   ]
+  },
+  {
+   "id": "INT-S22",
+   "titre": "Mécanismes et symptômes : deux cas",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C07",
+   "dias": "Transdiagnostique, cognitifs, dias 11-12",
+   "image": "images/INT-S22.svg",
+   "explication": "Deux cas.\n\n1. **Un même mécanisme, des symptômes différents** : la mémoire de travail donne x dans le diagnostic A, y dans le B.\n2. **Des symptômes semblables, des mécanismes différents** : dans le même diagnostic A, x vient de la mémoire de travail, y de la mémoire épisodique. **Barré** : le mécanisme qui n'explique pas le symptôme.\n\nVoir le symptôme ne suffit donc pas pour connaître le mécanisme.\n\n**À ne pas confondre** : au cas 1, deux diagnostics ; au cas 2, un seul.",
+   "notions": [
+    "INT-C07-N05"
+   ]
+  },
+  {
+   "id": "INT-S23",
+   "titre": "Niveaux entre le clinique et le biologique",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C07",
+   "dias": "Transdiagnostique, cognitifs, dias 18, 21 ; affectifs, dias 3-7",
+   "image": "images/INT-S23.svg",
+   "explication": "En haut, le niveau **clinique** (symptômes) ; en bas, le **biologique** (neurotransmetteurs), très distant. La psychiatrie biologique projette l'un sur l'autre. L'approche **intégrative** place entre eux des niveaux intermédiaires, les barres : la **bleue** sert ensuite pour le **cognitif**, la **rouge** pour l'**émotionnel** ; les deux autres n'ont pas de nom.\n\n**À ne pas confondre** avec une hiérarchie : aucun niveau n'a **préséance** sur l'autre.",
+   "notions": [
+    "INT-C07-N07",
+    "INT-C07-N06",
+    "INT-C07-N10"
+   ]
+  },
+  {
+   "id": "INT-S24",
+   "titre": "Génération de l'émotion",
+   "auteurs": "Gross, 2015",
+   "chapitre": "INT-C07",
+   "dias": "Transdiagnostique, affectifs, dia 14",
+   "image": "images/INT-S24.svg",
+   "explication": "Deux versions de la même boucle. On part du haut.\n\n- **Simple** : situation → attention → évaluation (*appraisal*) → réponse.\n- **Plus complexe** : aspect du monde → perception → évaluation (*valuation*), positive ou négative → action, qui correspond à l'émotion (notes de cours).\n\nLa fin ramène au départ : une situation **psychologiquement pertinente**, externe ou interne.\n\n**À ne pas confondre** : ici, l'émotion naît (**génération**). La **régulation** est l'autre processus du modèle.",
+   "notions": [
+    "INT-C07-N21",
+    "INT-C07-N20"
+   ]
+  },
+  {
+   "id": "INT-S25",
+   "titre": "Quatre buts de la régulation émotionnelle",
+   "auteurs": "Gross, 2015",
+   "chapitre": "INT-C07",
+   "dias": "Transdiagnostique, affectifs, dia 22",
+   "image": "images/INT-S25.svg",
+   "explication": "On croise l'émotion (négative, positive) et le but (diminuer, augmenter).\n\n- **Cases blanches**, vision traditionnelle : diminuer le négatif, augmenter le positif.\n- **Cases grises**, à ajouter : **augmenter le négatif** (se gonfler à bloc avant un match), **diminuer le positif** (effacer un sourire à un enterrement).\n\n**À ne pas confondre** : **interne** / **externe** dit de qui on régule l'émotion, la sienne ou celle d'un autre. Ce n'est pas le but.",
+   "notions": [
+    "INT-C07-N24",
+    "INT-C07-N23",
+    "INT-C07-N22"
+   ]
+  },
+  {
+   "id": "INT-S26",
+   "titre": "Où agissent les cinq types de stratégies ?",
+   "auteurs": "Schéma ajouté, d'après Gross, 2015",
+   "chapitre": "INT-C07",
+   "dias": "Schéma ajouté, absent des dias ; texte : Transdiagnostique, affectifs, dias 14 et 32-43",
+   "image": "images/INT-S26.svg",
+   "explication": "**Schéma ajouté, absent des dias.** À gauche, la **génération** de l'émotion ; à droite, la **stratégie** qui agit à chaque étape.\n\n- **Situation** : 1. sélection ; 2. modification.\n- **Attention** : 3. orientation de l'attention.\n- **Évaluation** : 4. changement cognitif.\n- **Réponse** : 5. modulation de la réponse.\n\n**À ne pas confondre** : **sélection**, on choisit la situation avant d'y être ; **modification**, on y est et on la change. Manger après un stress : **modulation de la réponse**, pas distraction (**déjà tombé**).",
+   "notions": [
+    "INT-C07-N27",
+    "INT-C07-N28",
+    "INT-C07-N29",
+    "INT-C07-N30",
+    "INT-C07-N31",
+    "INT-C07-N32"
+   ]
+  },
+  {
+   "id": "INT-S27",
+   "titre": "Modèle biopsychosocial, tel que Kinderman le critique",
+   "auteurs": "Kinderman, 2005",
+   "chapitre": "INT-C08",
+   "dias": "Modèle de Kinderman, dia 2",
+   "image": "images/INT-S27.svg",
+   "explication": "Trois sortes de facteurs, **biologiques**, **sociaux** et **circonstanciels**, sont reliées entre elles et **directement** au trouble mental. Kinderman critique ce modèle : les relations entre facteurs ne sont **pas précisées**, on dit seulement de les prendre en compte et, en pratique, le biologique **domine**.\n\n**À ne pas confondre** avec le modèle **de** Kinderman : ici, rien entre les facteurs et le trouble. Le facteur « psycho » n'apparaît pas dans ce schéma.",
+   "notions": [
+    "INT-C08-N01",
+    "INT-C08-N02"
+   ]
+  },
+  {
+   "id": "INT-S28",
+   "titre": "Variable modératrice ou médiatrice",
+   "auteurs": "Kinderman, 2005",
+   "chapitre": "INT-C08",
+   "dias": "Modèle de Kinderman, dias 4-6",
+   "image": "images/INT-S28.svg",
+   "explication": "X agit sur Y ; quel est le rôle de Z ?\n\n- **Modératrice** : la flèche de Z arrive **sur la flèche** X → Y. Z change la **force** ou le **sens** de l'effet. Exemple critiqué par Kinderman : les variables psycho-sociales modulent l'effet du biologique.\n- **Médiatrice** : X → Z → Y. L'effet **passe par** Z, qui explique comment et pourquoi. Kinderman y place les variables psychologiques.\n\n**À ne pas confondre** : modératrice, « plus fort, plus faible, inversé ? » ; médiatrice, « par où ? ».",
+   "notions": [
+    "INT-C08-N03",
+    "INT-C08-N04"
+   ]
+  },
+  {
+   "id": "INT-S29",
+   "titre": "Modèle psychologique de Kinderman",
+   "auteurs": "Kinderman, 2005",
+   "chapitre": "INT-C08",
+   "dias": "Modèle de Kinderman, dias 7-17",
+   "image": "images/INT-S29.svg",
+   "explication": "De gauche à droite.\n\n1. Trois sortes de **facteurs**, reliées entre elles : biologiques, sociaux, circonstanciels.\n2. Ils perturbent les **processus psychologiques**, les **médiateurs**, au rôle central.\n3. Cette perturbation mène au **trouble mental** : les facteurs n'y mènent pas directement.\n\nSujet **déjà tombé**. **À ne pas confondre** : le **harcèlement**, événement vécu, est **circonstanciel** ; le **chômage**, situation plutôt stable, est **social** (notes de cours).",
+   "notions": [
+    "INT-C08-N05",
+    "INT-C08-N08",
+    "INT-C08-N07",
+    "INT-C08-N06",
+    "INT-C08-N09"
+   ]
+  },
+  {
+   "id": "INT-S30",
+   "titre": "Kinderman : approche intégrative et approche transversale",
+   "auteurs": "Kinderman, 2005 ; Kinderman et Tai, 2007",
+   "chapitre": "INT-C08",
+   "dias": "Modèle de Kinderman, dia 7 ; TRV, Introduction, dia 25",
+   "image": "images/INT-S30.svg",
+   "explication": "Une même couleur montre la même étape (couleurs et comparaison ajoutées).\n\n- **En haut**, approche intégrative : facteurs, processus psychologiques perturbés, trouble mental.\n- **En bas**, approche transversale : causes **distales**, puis causes **proximales** (processus **intra-individuels** et **interpersonnels**, en boucle), problèmes psychologiques, **problèmes secondaires**.\n\n**À ne pas confondre** : les deux ne se contredisent pas. À l'examen, réponds avec la présentation de l'approche interrogée.",
+   "notions": [
+    "INT-C08-N08",
+    "INT-C08-N05"
+   ]
+  },
+  {
+   "id": "INT-S31",
+   "titre": "Matrice du RDoC",
+   "auteurs": "Michelini et al., 2021",
+   "chapitre": "INT-C09",
+   "dias": "RDoC, dias 4-5",
+   "image": "images/INT-S31.svg",
+   "explication": "On croise une ligne et une colonne.\n\n- **Lignes** : six **domaines**, *ce que* l'on étudie : valence négative, valence positive, cognition, processus sociaux, éveil et régulation, sensoriel-moteur.\n- **Colonnes** : huit **unités d'analyse**, *comment* on le mesure. En foncé, les quatre à savoir expliquer : circuits, physiologie, comportement, auto-évaluations.\n\n**À ne pas confondre** : les **tâches neuropsychologiques** sont dans l'unité **comportement**, pas dans le domaine cognition ; l'**attachement** est dans les **processus sociaux**. Deux pièges **déjà tombés**.",
+   "notions": [
+    "INT-C09-N04",
+    "INT-C09-N05",
+    "INT-C09-N06"
+   ]
+  },
+  {
+   "id": "INT-S32",
+   "titre": "Niveaux de la HiTOP",
+   "auteurs": "Schéma simplifié, d'après Conway et al., 2021, et Gauld et al., 2022",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dias 4-6, 17 (schéma simplifié)",
+   "image": "images/INT-S32.svg",
+   "explication": "**Schéma simplifié, ajouté.** De bas en haut, du spécifique au général :\n\n1. signes et symptômes ;\n2. composantes et traits inadaptés ;\n3. syndromes / troubles ;\n4. sous-facteurs ;\n5. six **spectres** ;\n6. super-spectre, ou **facteur p**.\n\nPlus on monte, plus la dimension est **large**. Les flèches montrent la **construction**, **ascendante** : sujet **déjà tombé**.\n\n**À ne pas confondre** avec le DSM, **descendant** : des experts décident d'abord des catégories.",
+   "notions": [
+    "INT-C10-N04",
+    "INT-C10-N05",
+    "INT-C10-N06",
+    "INT-C10-N12"
+   ]
+  },
+  {
+   "id": "INT-S33",
+   "titre": "HiTOP, modèle complet",
+   "auteurs": "Gauld et al., 2022",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dias 5-6, 9, 19-21",
+   "image": "images/INT-S33.svg",
+   "explication": "Touche l'image pour l'agrandir. De haut en bas :\n\n1. dimensions d'ordre élevé ;\n2. **six spectres** : somatoforme, internalisation, troubles de la pensée, externalisation désinhibée, externalisation antagoniste, détachement ;\n3. sous-facteurs ;\n4. syndromes / troubles ;\n5. composantes et traits ;\n6. signes et symptômes.\n\nUne flèche se lit « **se divise en** ». En **pointillé**, le provisoire. Retenir les niveaux et les spectres, pas les troubles.\n\n**À ne pas confondre** : les flèches descendent, car la classification est terminée. Sa construction est **ascendante**.",
+   "notions": [
+    "INT-C10-N04",
+    "INT-C10-N07",
+    "INT-C10-N09",
+    "INT-C10-N18"
+   ]
+  },
+  {
+   "id": "INT-S34",
+   "titre": "Anxiété sociale : exemple de hiérarchie",
+   "auteurs": "Conway et al., 2021",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dias 9-10",
+   "image": "images/INT-S34.svg",
+   "explication": "**De bas en haut**, du spécifique au général.\n\n1. Des **expériences précises**, comme se produire devant un public ou rencontrer de nouvelles personnes.\n2. **Deux groupes** : anxiété de **performance**, anxiété liée aux **interactions sociales**.\n3. L'**anxiété sociale**. Au-dessus, hors du schéma : peur, internalisation, facteur p.\n\n**À ne pas confondre** avec le graphique sur l'anxiété sociale : ici, une **hiérarchie** ; là, une **dimension** de sévérité.",
+   "notions": [
+    "INT-C10-N10"
+   ]
+  },
+  {
+   "id": "INT-S35",
+   "titre": "Anxiété sociale : une intervention par niveau de sévérité",
+   "auteurs": "Conway et al., 2021",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dias 11-12",
+   "image": "images/INT-S35.jpg",
+   "explication": "De gauche à droite, l'anxiété sociale augmente ; en hauteur, sa fréquence. Aucune coupure naturelle.\n\n- **Vert** : aucune intervention.\n- **Violet** : psychoéducation, auto-assistance guidée.\n- **Orange** : thérapie cognitivo-comportementale **ou** antidépresseur.\n- **Rose** : les deux.\n\nL'intervention s'adapte à la **sévérité** (notes de cours).\n\n**À ne pas confondre** : les couleurs sont des niveaux d'intervention sur une même **dimension**, pas des catégories de malades.",
+   "notions": [
+    "INT-C10-N11"
+   ]
+  },
+  {
+   "id": "INT-S36",
+   "titre": "HiTOP et comorbidité",
+   "auteurs": "Gauld et al., 2022",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dias 18-21 (extrait simplifié)",
+   "image": "images/INT-S36.svg",
+   "explication": "**De bas en haut** : l'**épisode dépressif majeur** appartient au sous-facteur **détresse**, le **trouble panique** au sous-facteur **peur**. Les deux se rejoignent dans le spectre **internalisation**. Avec le DSM, c'est une comorbidité. Avec la HiTOP, le trouble panique ne serait **pas** « comorbide » : les deux feraient partie d'une même **dimension supérieure**.\n\n**À ne pas confondre** avec l'approche par **réseau**, qui répond à la comorbidité par des symptômes « **pont** ».",
+   "notions": [
+    "INT-C10-N13",
+    "INT-C10-N04"
+   ]
+  },
+  {
+   "id": "INT-S37",
+   "titre": "HiTOP et troubles du DSM",
+   "auteurs": "Conway et al., 2021",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dias 25-26",
+   "image": "images/INT-S37.jpg",
+   "explication": "Touche l'image pour l'agrandir. **En haut**, la hiérarchie de la HiTOP ; **en bas**, les troubles du **DSM**, un par un, de la couleur de leur **spectre**. Le DSM a beaucoup de cases proches (notes de cours) ; la HiTOP les **regroupe**.\n\n**À ne pas confondre** : DSM, des **catégories**, construction **descendante**, par consensus d'experts ; HiTOP, des **dimensions**, construction **ascendante**, par analyses statistiques.",
+   "notions": [
+    "INT-C10-N15",
+    "INT-C10-N12"
+   ]
+  },
+  {
+   "id": "INT-S38",
+   "titre": "Liens entre HiTOP et RDoC",
+   "auteurs": "Michelini et al., 2021",
+   "chapitre": "INT-C10",
+   "dias": "HiTOP, dia 28",
+   "image": "images/INT-S38.svg",
+   "explication": "À gauche, les **spectres** de la HiTOP ; à droite, les **domaines** du RDoC. **Rouge** : association positive (+). **Pointillé bleu** : négative (–).\n\n- **Internalisation** : + valence négative ; + et – éveil et régulation.\n- **Externalisation antagoniste**, **détachement** : – processus sociaux.\n- **Désorganisation de la pensée** : – processus sociaux, – cognition.\n- **Externalisation désinhibée** : – cognition ; + et – valence positive.\n- **Somatoforme**, **sensoriel-moteur** : aucun lien.\n\n**À ne pas confondre** : valence négative (peur, anxiété, perte) et association négative.",
+   "notions": [
+    "INT-C10-N17",
+    "INT-C10-N16"
+   ]
+  },
+  {
+   "id": "INT-S39",
+   "titre": "Modèle intégré des hallucinations auditives",
+   "auteurs": "Waters et al., 2012",
+   "chapitre": "INT-C11",
+   "dias": "Hallucinations, dias 4-9, 22, 60, 77, 87, 106",
+   "image": "images/INT-S39.svg",
+   "explication": "Les numéros sont les **cinq composantes** du cours.\n\n1. **Activation anormale** du réseau auditif, après un « premier choc » : signaux très saillants, verbaux ou non, intérieurs ou extérieurs.\n2. **Erreurs self / non-self** : le signal, mal détecté, est accepté comme réel.\n3. **Modulation émotionnelle** : elle agit sur chaque mécanisme.\n4. **Déficits d'inhibition**, d'où moins de contrôle ; **histoire et souvenirs**, d'où une expérience personnalisée.\n5. **Croyances** : elles donnent un sens ; une flèche revient au début de la chaîne.\n\nEn haut, les **mécanismes descendants** s'enchaînent ; en bas, ce que la personne vit. Fond gris : plus typique de la schizophrénie. Sujet **déjà tombé**. **À ne pas confondre** avec **Waters et al. (2006)** : deux déficits seulement, inhibition et mémoire du contexte.",
+   "notions": [
+    "INT-C11-N03",
+    "INT-C11-N04",
+    "INT-C11-N05",
+    "INT-C11-N06",
+    "INT-C11-N07"
+   ]
+  },
+  {
+   "id": "INT-S40",
+   "titre": "De l'événement interne à l'hallucination",
+   "auteurs": "Larøi et Woodward, 2007",
+   "chapitre": "INT-C11",
+   "dias": "Hallucinations, dias 24-27, 54-55, 57-58",
+   "image": "images/INT-S40.svg",
+   "explication": "Deux étapes, de haut en bas.\n\n1. Un événement cognitif **interne / auto-généré** (souvenir, pensée intrusive, discours interne) **n'est pas reconnu** comme venant de soi : son contour devient pointillé.\n2. Il est **attribué à une autre source** : externe, non-interne, non-self.\n\nC'est la **définition cognitive** de l'hallucination.\n\n**À ne pas confondre** : ne pas reconnaître ce qui vient de soi (1) n'est pas encore l'attribuer ailleurs (2). Le cours donne une méta-analyse pour chaque étape.",
+   "notions": [
+    "INT-C11-N09",
+    "INT-C11-N02",
+    "INT-C11-N14"
+   ]
+  },
+  {
+   "id": "INT-S41",
+   "titre": "Contrôle de la réalité et biais d'externalisation",
+   "auteurs": "Bentall, 1990",
+   "chapitre": "INT-C11",
+   "dias": "Hallucinations, dias 30-35",
+   "image": "images/INT-S41.svg",
+   "explication": "Le **contrôle de la réalité** demande si l'information est **interne** (imaginée) ou **externe** (perçue). La flèche horizontale montre l'erreur, le **biais d'externalisation** : l'interne est pris pour de l'externe. Pour Bentall, les hallucinations **seraient** le résultat de cette confusion.\n\n**À ne pas confondre** avec le **contrôle de la source** (Johnson et al., 1993), plus large : il distingue aussi deux sources externes, ou deux sources internes.",
+   "notions": [
+    "INT-C11-N11",
+    "INT-C11-N12",
+    "INT-C11-N10"
+   ]
+  },
+  {
+   "id": "INT-S42",
+   "titre": "Modèle ABC appliqué aux voix",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C11",
+   "dias": "Hallucinations, dias 69-72",
+   "image": "images/INT-S42.svg",
+   "explication": "Les deux colonnes se lisent ensemble, de haut en bas.\n\n- **A**, événement activateur : l'**expérience**.\n- **B**, croyances, évaluations : l'**évaluation / explication**.\n- **C**, conséquences : réactions **émotionnelles**, puis **comportementales**.\n\nDeux flèches **remontent** : l'émotion agit en retour sur l'expérience et sur l'évaluation.\n\n**À ne pas confondre** : ce n'est pas seulement la voix (A) qui provoque l'émotion, c'est la façon de l'évaluer (B).",
+   "notions": [
+    "INT-C11-N17",
+    "INT-C11-N15"
+   ]
+  },
+  {
+   "id": "INT-S43",
+   "titre": "Place des croyances concernant les voix",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C11",
+   "dias": "Hallucinations, dias 90-91",
+   "image": "images/INT-S43.svg",
+   "explication": "L'**expérience** est évaluée. L'**évaluation / explication** produit des **croyances concernant ses voix**, qui mènent aux réactions **émotionnelles**, puis **comportementales**. Éclat rouge : l'évaluation ne mène pas directement à l'émotion, elle passe **par les croyances** (lecture du schéma, non expliquée au cours).\n\n**À ne pas confondre** avec les croyances **métacognitives** : elles portent sur ses pensées (« je dois les contrôler »), pas sur la voix (« elle est toute-puissante »).",
+   "notions": [
+    "INT-C11-N23",
+    "INT-C11-N17"
+   ]
+  },
+  {
+   "id": "INT-S44",
+   "titre": "Comment une pensée devient une voix",
+   "auteurs": "Morrison et al., 1995",
+   "chapitre": "INT-C11",
+   "dias": "Hallucinations, dias 100-104",
+   "image": "images/INT-S44.svg",
+   "explication": "De haut en bas.\n\n1. Une **croyance métacognitive** (devenir fou si l'on ne contrôle pas ses pensées) rencontre une **pensée involontaire**.\n2. Elles se contredisent : **dissonance** à réduire.\n3. Deux solutions : **modifier la croyance**, ou **externaliser la pensée**.\n4. La seconde mène à l'**hallucination** (case tirée de la définition cognitive).\n\n**À ne pas confondre** avec les croyances concernant la voix : celle-ci porte sur ses **pensées**.",
+   "notions": [
+    "INT-C11-N27",
+    "INT-C11-N25",
+    "INT-C11-N02"
+   ]
+  },
+  {
+   "id": "INT-S45",
+   "titre": "Style attributionnel",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C12",
+   "dias": "Idées délirantes, dias 33-37",
+   "image": "images/INT-S45.svg",
+   "explication": "Attribuer, c'est donner une **cause**. Exemple : un échec à l'examen.\n\n- **Interne**, soi-même : pas bien préparé.\n- **Externe, situation** : pas assez dormi.\n- **Externe, personne(s)** : examinateur injuste. La plus proche de la persécution.\n\nD'habitude, positif → interne, négatif → externe : l'estime de soi est préservée.\n\n**À ne pas confondre** avec le **trauma** (Joseph et al., 1995), qui ajoute stable / temporaire et globale / spécifique (lien fait entre deux cours).",
+   "notions": [
+    "INT-C12-N12",
+    "INT-C12-N13"
+   ]
+  },
+  {
+   "id": "INT-S46",
+   "titre": "Cycle attribution / représentation de soi",
+   "auteurs": "Bentall et Kaney, 2001",
+   "chapitre": "INT-C12",
+   "dias": "Idées délirantes, dia 56",
+   "image": "images/INT-S46.svg",
+   "explication": "Modèle **défensif**. On part de l'**événement**.\n\n1. La personne lui donne une cause (**attributions**), selon les informations sur les **personnes** (accentuées par la menace) et sur la **situation**.\n2. L'attribution nourrit les **croyances sur autrui**, dont les croyances paranoïdes.\n3. Elle agit aussi sur les **connaissances sur soi**, puis sur la **représentation actuelle de soi**, qui influence l'attribution suivante : c'est le **cycle**.\n4. L'**humeur** dépend de cette représentation et des **standards personnels**.\n\n**À ne pas confondre** avec sa révision, dans **Murphy et al. (2018)**, qui sépare croyances sur soi **implicites** et **explicites**.",
+   "notions": [
+    "INT-C12-N22",
+    "INT-C12-N20",
+    "INT-C12-N12"
+   ]
+  },
+  {
+   "id": "INT-S47",
+   "titre": "Modèle défensif révisé",
+   "auteurs": "Murphy et al., 2018 (révision de 2001)",
+   "chapitre": "INT-C12",
+   "dias": "Introduction, dia 31 ; Symptôme unique, dia 12",
+   "image": "images/INT-S47.svg",
+   "explication": "Suis les chiffres, puis les lettres.\n\n1. Des **événements négatifs** menacent l'estime de soi.\n2. La personne accuse autrui : attribution **externe-personnelle**.\n3. Ses **croyances sur autrui** deviennent négatives.\n4. **Paranoïa**.\n\nLa boucle :\n\n- **A** : les croyances **implicites** sur soi ne sont qu'en partie empêchées.\n- **B** : les croyances **explicites** en dépendent. Si l'écart avec les implicites **se réduit**, **dépression** probable.\n- **C** : pour protéger l'estime explicite, le biais « c'est leur faute » s'active et ramène au point 2. Mal comprendre autrui, l'attention à la menace et peu de **ressources cognitives** y contribuent.\n\n**À ne pas confondre** avec le modèle **non défensif** du même article, où l'idée délirante **explique** sans protéger.",
+   "notions": [
+    "INT-C12-N23",
+    "INT-C12-N21",
+    "INT-C12-N20"
+   ]
+  },
+  {
+   "id": "INT-S48",
+   "titre": "Développement d'une idée délirante de persécution",
+   "auteurs": "Freeman et al., 2002 ; Freeman et Garety, 2004",
+   "chapitre": "INT-C12",
+   "dias": "Introduction, dia 33 ; Idées délirantes, dias 58-62",
+   "image": "images/INT-S48.svg",
+   "explication": "De haut en bas.\n\n1. **Facteur précipitant**, interne ou externe. Il agit aussi directement sur les **émotions** et sur les **biais cognitifs**.\n2. **Expérience anormale**.\n3. Elle interagit avec les **émotions** et croyances, et avec les **biais cognitifs**.\n4. **Recherche d'une signification**.\n5. **Sélection d'une explication** : émotions et biais y agissent, avec les croyances sur la maladie, les facteurs sociaux, la flexibilité des croyances.\n6. **Croyance menaçante**, avec soulagement.\n\nSujet **déjà tombé**. **À ne pas confondre** avec un modèle **défensif** : l'idée **explique**, elle ne protège pas l'estime de soi. Le **maintien** a son propre schéma.",
+   "notions": [
+    "INT-C12-N24",
+    "INT-C12-N25"
+   ]
+  },
+  {
+   "id": "INT-S49",
+   "titre": "Maintien d'une idée délirante de persécution",
+   "auteurs": "Freeman et al., 2002",
+   "chapitre": "INT-C12",
+   "dias": "Introduction, dia 34 ; Symptôme unique, dia 15 ; Transdiagnostique, dia 36",
+   "image": "images/INT-S49.svg",
+   "explication": "Trois mécanismes maintiennent la **croyance menaçante** (flèches épaisses).\n\n1. **Renforcement** : soulagement, accord avec les croyances antérieures.\n2. **Preuves qui confirment** : biais, expériences anormales, hostilité, isolement.\n3. **Rejet des preuves contraires** : comportements de sécurité, incorporation dans le système délirant.\n\nLa croyance provoque **dépression** et **anxiété**, directement et par une **nouvelle évaluation**. En retour, les deux favorisent les preuves qui confirment ; l'anxiété favorise aussi le rejet : **cercle vicieux**. Sujet **déjà tombé**.\n\n**À ne pas confondre** : la **détresse délirante** est un **résultat** de la nouvelle évaluation ; aucune flèche n'en repart.",
+   "notions": [
+    "INT-C12-N26",
+    "INT-C12-N27",
+    "INT-C12-N25"
+   ]
+  },
+  {
+   "id": "INT-S50",
+   "titre": "Développement et maintien réunis",
+   "auteurs": "Schéma ajouté, d'après Freeman et al., 2002",
+   "chapitre": "INT-C12",
+   "dias": "Schéma ajouté, absent des dias ; texte : Introduction, dias 33-34",
+   "image": "images/INT-S50.svg",
+   "explication": "**Schéma ajouté, absent des dias** : il réunit deux schémas du cours. La **croyance menaçante** est la fin du **développement** et le centre du **maintien**.\n\n- **En haut** : facteur précipitant, expérience anormale (avec émotions et biais), recherche d'une signification, sélection d'une explication.\n- **En bas** : renforcement, preuves qui confirment, rejet des preuves contraires. La croyance crée dépression et anxiété, qui alimentent les preuves ; l'anxiété alimente aussi le rejet.\n\n**À ne pas confondre** avec le schéma complet du maintien : la **nouvelle évaluation** et la **détresse délirante** manquent ici.",
+   "notions": [
+    "INT-C12-N24",
+    "INT-C12-N26",
+    "INT-C12-N25"
+   ]
+  },
+  {
+   "id": "INT-S51",
+   "titre": "Modèle cognitif non défensif",
+   "auteurs": "Murphy et al., 2018",
+   "chapitre": "INT-C12",
+   "dias": "Introduction, dia 32 ; Symptôme unique, dia 13",
+   "image": "images/INT-S51.svg",
+   "explication": "De haut en bas.\n\n1. **Déclencheur** : événements de vie, stress, troubles du sommeil, trauma, drogues.\n2. **Événements internes et externes**.\n3. **Recherche de sens**.\n4. **Croyance de persécution**.\n\nSur les côtés, l'**émotion** (anxiété, inquiétude, croyances) et le **raisonnement** (sauter aux conclusions, biais de confirmation, pas d'autre explication) agissent sur les étapes 2 **et** 3.\n\n**À ne pas confondre** avec le modèle **défensif** : ici, l'estime de soi basse a un lien **direct** avec la persécution, sans écart ni instabilité.",
+   "notions": [
+    "INT-C12-N28",
+    "INT-C12-N29"
+   ]
+  },
+  {
+   "id": "INT-S52",
+   "titre": "Style vigilance-évitement",
+   "auteurs": "Green et Phillips, 2004",
+   "chapitre": "INT-C12",
+   "dias": "Idées délirantes, dias 66-68",
+   "image": "images/INT-S52.svg",
+   "explication": "De gauche à droite, le temps qui suit l'apparition de la menace.\n\n1. **Stade précoce, automatique** : vigilance accentuée **vers** la menace ; l'anxiété **monte**.\n2. **Stade tardif, contrôlé** : **évitement actif** ; l'anxiété **baisse**.\n\nÉclat rouge : l'anxiété la plus forte. Normalement, il y a uniquement de la vigilance.\n\n**À ne pas confondre** : précoce et tardif ne sont pas des stades de la **maladie** (explication ajoutée).",
+   "notions": [
+    "INT-C12-N31",
+    "INT-C12-N30"
+   ]
+  }
+ ]
+}
