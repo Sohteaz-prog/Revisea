@@ -4,16 +4,16 @@
   "chapitre": "INT-C13",
   "ordre": 13,
   "titre": "Anxiété et dépression",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
-    "notion": 42,
+    "notion": 43,
     "question": 35,
     "reference": 10
   },
   "cours": [
     {
       "titre": "1. Avant de commencer",
-      "texte": "Cours de Mme Wagener, en cinq étapes : anxiété, dépression, pensées négatives répétitives, modèles étiologiques, ressources.\n\n#### Deux supports à ne pas oublier\n\n- **À visionner** : *The Truth about Depression* (BBC, 2013), une heure de témoignages de patients dépressifs et d'informations scientifiques.¹ Lien dans « Articles cités ».\n- **À lire** : l'article de Baeyens et al. (2012) sur les ruminations mentales. Il est résumé dans les sections 17 à 20.\n\nCoupure de lecture possible après la section 15.",
+      "texte": "Cours de Mme Wagener, en cinq étapes :\n\n1. **Anxiété** : sections 2 à 6.\n2. **Dépression** : sections 7 et 8. Les sections 9 à 15 comparent ensuite la **cognition** dans les deux troubles.\n3. **Pensées négatives répétitives** : sections 16 à 20.\n4. **Modèles étiologiques** (ils expliquent les causes) : sections 21 à 27.\n5. **Ressources** : section 28.\n\nLa section 29 est facultative : le modèle de Lewinsohn.\n\n#### Deux supports à ne pas oublier\n\n- **À visionner** : *The Truth about Depression* (BBC, 2013), une heure de témoignages de patients dépressifs et d'informations scientifiques.¹ Lien dans « Articles cités ».\n- **À lire** : l'article de Baeyens et al. (2012) sur les ruminations mentales, résumé dans les sections 17 à 20.\n\nCoupure de lecture possible après la section 15.",
       "notions": [
         "INT-C13-N01"
       ],
@@ -28,7 +28,7 @@
     },
     {
       "titre": "2. Deux troubles mentaux communs, souvent associés",
-      "texte": "L'Organisation mondiale de la santé (OMS) range l'anxiété et la dépression parmi les **troubles mentaux communs**. Ils peuvent toucher tout le monde.¹\n\n#### « 1 + 1 = 3 »\n\nIl ne suffit pas d'additionner les deux prévalences pour connaître le nombre total de personnes touchées. La **comorbidité** est très élevée : beaucoup de personnes ont les deux troubles.¹\n\n#### Trois points communs\n\n1. Une **intensité variable**, de légère à sévère.\n2. La **chronicité** du trouble.\n3. Une **prévalence supérieure chez les femmes**, en comparaison aux hommes.\n\n#### Les chiffres de l'OMS\n\n| Monde (environ, lu sur les graphiques) | Femmes / hommes |\n|---|---|\n| Troubles anxieux (3,6 %) | 4,6 % / 2,6 % |\n| Troubles dépressifs (4,4 %) | 5,1 % / 3,6 % |\n\n- **Régions** : l'écart entre les sexes est le plus grand pour l'anxiété, dans les Amériques.\n- **Âge** : l'anxiété varie peu, puis baisse chez les plus âgés. La dépression augmente jusqu'à 60-64 ans environ, puis diminue.\n- **Belgique** : 4,8 % de la population pour la dépression, 4,7 % pour l'anxiété. Ces troubles comptent pour 7,2 % et 3,8 % des années vécues avec un handicap.\n\n**Ce qu'il faut en retenir** : dans toutes les régions et à tous les âges, les femmes sont plus touchées.",
+      "texte": "L'Organisation mondiale de la santé (OMS) range l'anxiété et la dépression parmi les **troubles mentaux communs**. Ils peuvent toucher tout le monde.¹\n\n#### « 1 + 1 = 3 »\n\nIl ne suffit pas d'additionner les deux prévalences pour connaître le nombre total de personnes touchées. La **comorbidité** est très élevée : beaucoup de personnes ont les deux troubles.¹\n\n#### Trois points communs\n\n1. Une **intensité variable**, de légère à sévère.\n2. La **chronicité** du trouble.\n3. Une **prévalence supérieure chez les femmes**, en comparaison aux hommes.\n\n#### Les chiffres de l'OMS\n\n| Monde (environ) | Femmes / hommes |\n|---|---|\n| Troubles anxieux (3,6 %) | 4,6 % / 2,6 % |\n| Troubles dépressifs (4,4 %) | 5,1 % / 3,6 % |\n\n- **Régions** : l'écart entre les sexes est le plus grand pour l'anxiété, dans les Amériques.\n- **Âge** : l'anxiété varie peu, puis baisse chez les plus âgés. La dépression augmente jusqu'à 60-64 ans environ, puis diminue.\n- **Belgique** : 4,8 % de la population pour la dépression, 4,7 % pour l'anxiété. Ces troubles comptent pour 7,2 % et 3,8 % des années vécues avec un handicap.\n\n**Ce qu'il faut en retenir** : dans toutes les régions et à tous les âges, les femmes sont plus touchées.",
       "notions": [
         "INT-C13-N01",
         "INT-C13-N02"
@@ -43,7 +43,7 @@
     },
     {
       "titre": "3. Qu'est-ce que l'anxiété ?",
-      "texte": "Le cours présente le 21e siècle comme « l'ère de l'anxiété ». Sa prévalence augmente constamment.¹\n\n#### Plusieurs catégories diagnostiques\n\nPhobie spécifique, phobie sociale, trouble panique avec ou sans agoraphobie, TOC (trouble obsessionnel compulsif) et TAG (trouble d'anxiété généralisée).\n\n> **Écart avec la source (DSM-5)** : le cours place le TOC parmi les troubles anxieux. Depuis le DSM-5, il a son propre chapitre.\n\n#### Plusieurs facettes\n\nL'anxiété peut être vue comme :\n\n- un état affectif ;\n- un trait de personnalité ;\n- une réponse d'inhibition comportementale ;\n- un processus cognitif de traitement de l'incertitude ;\n- un biais d'hypervigilance, etc.\n\nC'est un **état émotionnel** qui joue un grand rôle dans **toutes les formes de psychopathologies**, par exemple dans la consommation de substances.¹\n\n#### Deux définitions\n\n- **Point de vue descriptif** : une humeur caractérisée par un **sentiment d'imminence d'une menace**. Elle est associée à un état psychophysiologique et motivationnel de **préparation à un évitement**.\n- **Point de vue fonctionnel** : une **réponse adaptative**, activée quand apparaît une zone d'**ignorance ou d'incertitude**. Elle induit une inhibition comportementale et un sentiment subjectif : « Quelque chose m'échappe ».",
+      "texte": "Le 21e siècle serait « l'ère de l'anxiété » : sa prévalence augmente constamment.¹\n\n#### Plusieurs catégories diagnostiques\n\nLe cours cite cinq **troubles anxieux** :\n\n1. Phobie spécifique\n2. Phobie sociale\n3. Trouble panique, avec ou sans agoraphobie\n4. TOC : trouble obsessionnel compulsif\n5. TAG : trouble d'anxiété généralisée\n\n> **Écart avec la source (DSM-5, manuel américain des troubles mentaux)** : le cours place le TOC parmi les troubles anxieux. Depuis le DSM-5, il a son propre chapitre.\n\n#### Plusieurs facettes\n\nL'anxiété peut être vue comme :\n\n- un **état affectif** ;\n- un **trait de personnalité** ;\n- une réponse d'**inhibition comportementale** ;\n- un processus cognitif de traitement de l'**incertitude** ;\n- un biais d'**hypervigilance**, etc.\n\nC'est un **état émotionnel** qui joue un grand rôle dans **toutes les formes de psychopathologies**, par exemple dans la consommation de substances.¹\n\n#### Deux définitions\n\n- **Point de vue descriptif** : une humeur caractérisée par un **sentiment d'imminence d'une menace**. Elle est associée à un état psychophysiologique et motivationnel de **préparation à un évitement**.\n- **Point de vue fonctionnel** : une **réponse adaptative**, activée quand apparaît une zone d'**ignorance ou d'incertitude**. Elle induit une inhibition comportementale et un sentiment subjectif : « Quelque chose m'échappe ».",
       "notions": [
         "INT-C13-N03"
       ],
@@ -54,13 +54,14 @@
     },
     {
       "titre": "4. Anxiété adaptative, anxiété pathologique et soucis",
-      "texte": "#### L'anxiété comme réponse adaptative\n\n- C'est un **signal de danger**, qui peut faciliter la détection de la menace.\n- C'est un état de **préparation à l'action**. Le niveau d'éveil augmente, ce qui donne de meilleures ressources internes pour faire face à la situation de façon optimale.\n\n#### L'anxiété pathologique\n\nC'est une catégorie diagnostique, principalement caractérisée par d'**importantes inquiétudes** associées à une **forte activation physiologique**.\n\nLa personne **sait** qu'il n'y a pas de raisons d'être soucieuse, mais elle **ne peut pas s'en empêcher**. Le signal d'alerte est déréglé.¹\n\n#### Les soucis\n\n- **Durée** : 55 minutes par jour sans TAG, 310 minutes par jour avec un TAG.\n- **Thèmes** : les proches, les compétences professionnelles, les confrontations sociales, se faire accepter, etc.\n\n| Type de souci | Contenu |\n|---|---|\n| **Type 1** | Un **problème réel**, actuel ou déjà vécu. La personne anticipe ses conséquences négatives. |\n| **Type 2**, ou « méta-soucis » | **Pas de problème réel**. La personne envisage des conséquences négatives très peu probables. |\n\nUn souci de type 1 est du côté de la résolution de problème. La fin du monde est un exemple de type 2.¹",
+      "texte": "#### L'anxiété comme réponse adaptative\n\n- C'est un **signal de danger**, qui peut faciliter la détection de la menace.\n- C'est un état de **préparation à l'action**. Le niveau d'éveil augmente, ce qui donne de meilleures ressources internes pour faire face à la situation de façon optimale.\n\n#### L'anxiété pathologique\n\nC'est une catégorie diagnostique, principalement caractérisée par d'**importantes inquiétudes** associées à une **forte activation physiologique**.\n\nLa personne **sait** qu'il n'y a pas de raisons d'être soucieuse, mais elle **ne peut pas s'en empêcher**. Le signal d'alerte est déréglé.¹\n\n#### Les soucis\n\n- **Durée** : 55 minutes par jour sans TAG, 310 minutes par jour avec un TAG.\n- **Thèmes** : les proches, les compétences professionnelles, les confrontations sociales, se faire accepter, etc.\n\n| Type de souci | Contenu |\n|---|---|\n| **Type 1** : normal¹ | Un **problème réel**, actuel ou déjà vécu. La personne anticipe ses conséquences négatives. |\n| **Type 2**, ou « méta-soucis » | **Pas de problème réel**. La personne envisage des conséquences négatives très peu probables. Elle s'inquiète « **au cas où** ».¹ |\n\nUn souci de type 1 est du côté de la résolution de problème. La fin du monde est un exemple de type 2.¹",
       "notions": [
         "INT-C13-N04",
         "INT-C13-N05"
       ],
       "sources": [
         "INT, Anxiété et dépression, dias 19-25",
+        "¹ Notes de cours, dia 25",
         "¹ Cours oral, commentaires audio, dias 43 et 89",
         "¹ Notes écrites par la professeure sous les diapositives, dia 25"
       ]
@@ -79,39 +80,42 @@
     },
     {
       "titre": "6. Anxiété-trait, anxiété-état et facteurs étiologiques",
-      "texte": "#### Trait ou état ?\n\n- **Anxiété-trait** : une caractéristique individuelle **relativement stable**. C'est la propension à montrer de l'inquiétude, de la peur, des craintes, des réponses de stress ou une difficulté à se détendre. Elle est proche du **neuroticisme** (r = 0,80).\n- **Anxiété-état** : une réponse d'anxiété **transitoire**, liée à une situation de danger ou de menace. Elle est proche du **stress**.\n\nChaque personne peut être décrite par ces deux scores.¹\n\n#### Point de vue étiologique\n\nDes facteurs **génétiques**, **psychologiques** et **socioculturels** contribuent à l'anxiété.",
+      "texte": "#### Trait ou état ?\n\n- **Anxiété-trait** : une caractéristique individuelle **relativement stable**, une **prédisposition** à l'anxiété.¹ C'est la propension à montrer de l'inquiétude, de la peur, des craintes, des réponses de stress ou une difficulté à se détendre. Elle est proche du **neuroticisme** (corrélation forte, r = 0,80).\n- **Anxiété-état** : une réponse d'anxiété **transitoire**, liée à une situation de danger ou de menace. Elle est proche du **stress**.\n\nLe **neuroticisme** est un trait de personnalité : la tendance à ressentir des émotions négatives (explication ajoutée ; aussi en PTR C05, section 18).\n\nChaque personne peut être décrite par un score de **trait** et un score d'**état**.¹\n\n#### Point de vue étiologique\n\nDes facteurs **génétiques**, **psychologiques** et **socioculturels** contribuent à l'anxiété. Les modèles des sections 21 à 26 développent ce point.¹",
       "notions": [
         "INT-C13-N08"
       ],
       "sources": [
         "INT, Anxiété et dépression, dias 29-30",
+        "¹ Notes de cours, dias 29 et 30",
         "¹ Notes écrites par la professeure sous les diapositives, dia 29"
       ]
     },
     {
       "titre": "7. La dépression : catégories et symptômes",
-      "texte": "#### Les troubles de l'humeur\n\nLe cours cite l'épisode dépressif caractérisé, l'épisode maniaque, le trouble dépressif caractérisé, la dysthymie, le trouble cyclothymique, etc.\n\nIls sont caractérisés par des **déviations significatives de l'humeur**, entre deux extrêmes : la dépression et l'épisode maniaque. Ces deux expériences peuvent apparaître de façon isolée ou combinée.\n\n> **Écart avec la source (DSM-5)** : ce manuel sépare les troubles dépressifs des troubles bipolaires. La dysthymie y devient le trouble dépressif persistant.\n\n#### Quatre familles de symptômes\n\n**1. Symptômes émotionnels**\n\n- Moins d'émotions positives, plus d'émotions négatives (tristesse, culpabilité, honte, désespoir) : c'est l'« humeur dépressive ».\n- Moins d'acceptation des états émotionnels négatifs.\n- Moins de réactivité aux stimuli émotionnels.\n- Un manque de différenciation des émotions.\n- Un évitement expérientiel.\n\n**2. Symptômes cognitifs**\n\n- Des croyances dysfonctionnelles : pensées automatiques négatives (triade négative), distorsions logiques, schéma dépressogène.\n- Une clarté de l'identité perturbée.\n- L'anhédonie (perte de plaisir ou d'intérêt).\n- Des biais cognitifs et des troubles cognitifs.\n- Un traitement de l'information dysfonctionnel : ruminations et évitement.\n- Des idées suicidaires.\n\n**3. Symptômes somatiques**\n\n- Un manque d'énergie et des troubles de la sexualité.\n- Des troubles du sommeil (85 % des patients) et de l'alimentation, en plus ou en moins.\n\n**4. Symptômes comportementaux**\n\n- Un faible niveau d'activités et un répertoire comportemental réduit.\n- Un ralentissement psychomoteur.\n- Une tendance à l'inhibition et un évitement comportemental.\n- Le suicide ou les tentatives de suicide (2,2 % aboutissent).",
+      "texte": "#### Les troubles de l'humeur\n\nIls sont caractérisés par des **déviations significatives de l'humeur**, entre deux extrêmes : la **dépression** et l'**épisode maniaque**. Ces deux expériences peuvent apparaître de façon isolée ou combinée.\n\nLe cours cite :\n\n- l'épisode dépressif caractérisé ;\n- l'épisode maniaque ;\n- le trouble dépressif caractérisé ;\n- la dysthymie ;\n- le trouble cyclothymique, etc.\n\nLeurs critères sont considérés comme acquis.¹ Ceux de l'épisode dépressif caractérisé sont en LIF C04, section 10.\n\n> **Écart avec la source (DSM-5)** : ce manuel sépare les troubles dépressifs des troubles bipolaires. La dysthymie y devient le trouble dépressif persistant.\n\n#### Quatre familles de symptômes\n\n**1. Symptômes émotionnels**\n\n- L'« **humeur dépressive** » : moins d'émotions positives, plus d'émotions négatives (tristesse, culpabilité, honte, désespoir).\n- **Moins d'acceptation** des états émotionnels négatifs. Ce conflit nourrit la culpabilité, et le problème se renforce.¹\n- **Moins de réactivité** aux stimuli émotionnels : une « anesthésie », même face à ce qui est joyeux d'ordinaire. La personne est « à plat » et souhaite retrouver la flamme.¹\n- Un **manque de différenciation** des émotions : tout est « triste ». On aide la personne à trouver d'autres mots.¹\n- Un **évitement expérientiel**, par exemple face à des situations compliquées.¹\n\n**2. Symptômes cognitifs**\n\n- Des **croyances dysfonctionnelles** : pensées automatiques négatives (triade négative, section 10), distorsions logiques, schéma dépressogène (qui favorise la dépression, C01, section 7).\n- Une **clarté de l'identité** perturbée : c'est « flou », la personne a du mal à expliquer qui elle est.¹\n- L'**anhédonie** (perte de plaisir ou d'intérêt).\n- Des **biais cognitifs** (sections 11 à 13) et des **troubles cognitifs** : la cognition ne fonctionne plus aussi bien.¹\n- Un **traitement de l'information** dysfonctionnel : ruminations (section 16) et évitement.\n- Des **idées suicidaires**.\n\n**3. Symptômes somatiques**\n\n- Un **manque d'énergie** et des troubles de la **sexualité**.\n- Des troubles du **sommeil** (85 % des patients) et de l'**alimentation**, en plus ou en moins.\n\n**4. Symptômes comportementaux**\n\n- Un faible niveau d'**activités** et un répertoire comportemental réduit.\n- Un **ralentissement** psychomoteur.\n- Une tendance à l'**inhibition** et un **évitement** comportemental.\n- Le **suicide** ou les tentatives de suicide (2,2 % aboutissent).",
       "notions": [
         "INT-C13-N09",
         "INT-C13-N10"
       ],
       "sources": [
-        "INT, Anxiété et dépression, dias 31-38"
+        "INT, Anxiété et dépression, dias 31-38",
+        "¹ Notes de cours, dias 32 à 38"
       ]
     },
     {
       "titre": "8. La dépression en chiffres",
-      "texte": "#### Prévalence et âge\n\n- **Sur 12 mois** : 6 % de la population a vécu un épisode dépressif caractérisé.\n- **Sur 6 mois** : 20 % a vécu des symptômes dépressifs.\n- **Sur la vie** : 10,8 % (Lim et al., 2018), avec 1,7 femme pour 1 homme (Albert, 2015).\n- **Âge moyen d'apparition** : deux pics, à 30 ans et après 55 ans.\n\n#### Durée\n\n- Un premier épisode **non traité** dure de 2 à 9 mois, avec environ 90 % de rémission.\n- Pour les épisodes de 5 ans ou plus, le taux de guérison reste de 38 %.\n\n#### Un trouble récurrent et chronique\n\n- De 30 à 85 % des patients ont au moins deux épisodes isolés.\n- Le risque de récidive est de 20 % la première année après un épisode, et de 40 % la deuxième.\n- On compte 5 à 7 épisodes par vie. Au fil des épisodes, l'état psychologique se détériore, le risque de rechute augmente et la durée entre les épisodes diminue.\n\n(Barlow et Durand, 2016 ; Burcusa et Iacono, 2007)\n\n#### Coût\n\nLa dépression a coûté 3,5 milliards d'euros à la Belgique en 2010. C'est la raison la plus souvent invoquée pour l'invalidité et les congés de maladie de longue durée.\n\n**Ce qu'il faut en retenir** : la rémission est fréquente, mais les rechutes aussi, et elles se rapprochent.",
+      "texte": "#### Prévalence et âge\n\n- **Sur 12 mois** : 6 % de la population a vécu un épisode dépressif caractérisé.\n- **Sur 6 mois** : 20 % a vécu des symptômes dépressifs, sans forcément développer le trouble.¹\n- **Sur la vie** : 10,8 % (Lim et al., 2018), avec 1,7 femme pour 1 homme (Albert, 2015).\n- **Âge moyen d'apparition** : deux pics, à 30 ans et après 55 ans.\n\n#### Durée\n\n- Un premier épisode **non traité** dure de **2 à 9 mois**, avec environ **90 % de rémission**.\n- Pour les épisodes de 5 ans ou plus, le taux de guérison reste de 38 %.\n\n#### Un trouble récurrent et chronique\n\n- **Récurrent** : de 30 à 85 % des patients ont au moins deux épisodes isolés. On compte **5 à 7 épisodes** par vie.\n- **Risque de récidive** : 20 % la première année après un épisode, 40 % la deuxième.\n\n#### Ce qui change au fil des épisodes\n\nTrois choses changent d'un épisode au suivant :\n\n1. L'**état psychologique** se **détériore**.\n2. Le **risque de rechute augmente**.\n3. La **durée entre les épisodes diminue** : ils se **rapprochent**.\n\n(Barlow et Durand, 2016 ; Burcusa et Iacono, 2007)\n\n#### Coût\n\nLa dépression a coûté 3,5 milliards d'euros à la Belgique en 2010. C'est la raison la plus souvent invoquée pour l'invalidité et les congés de maladie de longue durée.\n\n**Ce qu'il faut en retenir** : la rémission est fréquente, mais les rechutes aussi, et elles sont de plus en plus proches.",
       "notions": [
         "INT-C13-N11"
       ],
       "sources": [
-        "INT, Anxiété et dépression, dia 39"
+        "INT, Anxiété et dépression, dia 39",
+        "¹ Notes de cours, dia 39"
       ]
     },
     {
       "titre": "9. Rappel : déficits, biais et croyances",
-      "texte": "Détail : « Approche transdiagnostique », section 7.\n\n| Type | Définition |\n|---|---|\n| **Déficits** | Incapacités à réaliser certaines fonctions de base (mémoire, fonctions exécutives), **quel que soit le contenu** traité |\n| **Biais** | **Traitement préférentiel** de certaines informations : attention, mémoire, jugement |\n| **Croyances / schémas** | Ensemble complexe d'**associations entre concepts**, stockées en mémoire à long terme. Elles modulent le fonctionnement cognitif, affectif et relationnel |\n\n#### Pourquoi s'y intéresser ?\n\n- Ils semblent expliquer une part des perturbations occupationnelles et psychosociales, notamment chez les personnes dépressives (Godard et al., 2011).\n- Ce sont donc des **cibles thérapeutiques** potentielles.\n- L'attention, la mémoire et la fluence verbale s'améliorent souvent en parallèle de la rémission des symptômes dépressifs (Biringer et al., 2007).",
+      "texte": "Le détail est en C07, section 7.\n\n| Type | Définition |\n|---|---|\n| **Déficits** | Incapacités à réaliser certaines fonctions de base (mémoire, fonctions exécutives), **quel que soit le contenu** traité |\n| **Biais** | **Traitement préférentiel** de certaines informations : attention, mémoire, jugement |\n| **Croyances / schémas** | Ensemble complexe d'**associations entre concepts**, stockées en mémoire à long terme. Elles modulent le fonctionnement cognitif, affectif et relationnel |\n\n#### Pourquoi s'y intéresser ?\n\n- Ils semblent expliquer une part des **perturbations occupationnelles et psychosociales**, notamment chez les personnes dépressives (Godard et al., 2011).\n- Ce sont donc des **cibles thérapeutiques** potentielles.\n- L'**attention**, la **mémoire** et la **fluence verbale** (produire vite des mots, explication ajoutée) s'améliorent souvent en parallèle de la rémission des symptômes dépressifs (Biringer et al., 2007).",
       "notions": [
         "INT-C13-N12"
       ],
@@ -121,7 +125,7 @@
     },
     {
       "titre": "10. Croyances, schémas dysfonctionnels et triade cognitive de Beck",
-      "texte": "#### Dans l'anxiété : la menace\n\nUn réseau sémantique est organisé autour du concept de **menace et de danger**. Il détermine l'assimilation et le traitement préférentiel des informations qui sont en **congruence** avec lui.\n\nAu départ, ce réseau est adaptatif.¹ S'il est **suractivé ou surdéveloppé**, il devient dysfonctionnel. Il contribue alors à l'**émergence** et au **maintien** d'une anxiété pathologique.\n\n#### Dans la dépression : des schémas négatifs\n\nCes schémas sont **implicites**, non conscients. Ce sont des représentations mentales d'expériences passées. Elles contiennent des attitudes dysfonctionnelles à propos de soi, sur des thèmes de perte, d'échec, de rejet, d'absence de valeur, de désespoir, etc.\n\nIls influencent le traitement de l'information, interne ou externe. Ils guident l'**interprétation**, l'**attention** et la **mémoire** pour les expériences personnelles négatives.\n\n#### La triade cognitive de Beck (1967)\n\nFace à un événement stressant, en présence d'une humeur négative, ces schémas sont activés. Ils mènent à des **pensées négatives automatiques** sur trois objets.\n\n![Triade cognitive de Beck (1967). Redessiné d'après le cours, libellés traduits.](images/INT-C13-F03.svg)\n\n1. **Le monde et les autres** : « Tout le monde est contre moi parce que je ne vaux rien. »\n2. **Le futur** : « Je ne serai jamais bon à rien. »\n3. **Soi** : « Je suis sans valeur et inadéquat. »\n\nDans ce schéma, la vision du monde mène aux deux autres. La vision du futur et la vision de soi s'influencent dans les deux sens.\n\nEn prise en charge, on vient remettre en question ces erreurs de logique.¹",
+      "texte": "#### Dans l'anxiété : la menace\n\nUn réseau sémantique est organisé autour du concept de **menace et de danger**. Il détermine l'assimilation et le traitement préférentiel des informations qui sont en **congruence** avec lui.\n\nAu départ, ce réseau est adaptatif.¹ S'il est **suractivé ou surdéveloppé**, il devient dysfonctionnel. Il contribue alors à l'**émergence** et au **maintien** d'une anxiété pathologique.\n\n#### Dans la dépression : des schémas négatifs\n\nCes schémas sont **implicites**, non conscients. Ce sont des représentations mentales d'expériences passées. Elles contiennent des attitudes dysfonctionnelles à propos de soi, sur des thèmes de perte, d'échec, de rejet, d'absence de valeur, de désespoir, etc.\n\nIls influencent le traitement de l'information, interne ou externe. Ils guident l'**interprétation**, l'**attention** et la **mémoire** pour les expériences personnelles négatives.\n\n#### La triade cognitive de Beck (1967)\n\nC'est la même triade qu'en C01, section 7, où elle est appelée « triade cognitive négative ».\n\nFace à un **événement stressant**, en présence d'une **humeur négative**, ces schémas sont activés. Ils mènent à des **pensées négatives automatiques** sur trois objets.\n\n![Triade cognitive de Beck (1967). Redessiné d'après le cours, libellés traduits.](images/INT-C13-F03.svg)\n\n1. **Le monde et les autres** : « Tout le monde est contre moi parce que je ne vaux rien. »\n2. **Le futur** : « Je ne serai jamais bon à rien. »\n3. **Soi** : « Je suis sans valeur et inadéquat. »\n\nDans ce schéma, la vision du monde mène aux deux autres. La vision du futur et la vision de soi s'influencent dans les deux sens.\n\nEn prise en charge, on vient remettre en question ces **erreurs de logique**.¹",
       "notions": [
         "INT-C13-N13",
         "INT-C13-N14",
@@ -134,7 +138,7 @@
     },
     {
       "titre": "11. Les biais attentionnels",
-      "texte": "Trois biais cognitifs : attentionnels, d'interprétation et mnésiques.\n\nLe **biais attentionnel** est une allocation différente de l'attention envers des **stimuli liés aux préoccupations**, par rapport à des stimuli neutres (Cisler et Koster, 2010).\n\n#### Dans l'anxiété\n\nUne personne phobique des chiens ou des araignées les repère beaucoup plus vite que les autres.¹\n\nC'est l'hypothèse « **vigilance-évitement** » : les stratégies d'évitement de la menace contribuent au **maintien des peurs** des personnes fortement anxieuses. Plus elles veulent éviter la menace, plus elles la guettent.¹\n\n> **Complément (Cisler et Koster, 2010)** : cette hypothèse décrit un ordre. L'attention va d'abord vers la menace, puis s'en détourne.\n\n#### Dans la dépression\n\nLe biais attentionnel y est exacerbé (Baert et al., 2010). C'est un facteur de vulnérabilité au maintien du trouble (Krings et al., 2020).\n\nL'hypothèse de l'**attention sélective** vient du modèle cognitif de la dépression : les personnes ont du mal à se **désengager** des stimuli négatifs, en comparaison à d'autres stimuli (Williams et al., 1997).\n\nUne étude suit le regard face à un visage neutre et à un visage triste. Les personnes dépressives regardent surtout le visage triste, et y reviennent davantage.¹\n\nChez les personnes dépressives, cliniques et sous-cliniques, on observe donc :\n\n1. Une **difficulté de désengagement** de l'information négative ou triste : elles s'en désengagent plus tard que les sujets sains.\n2. Un **évitement des stimuli positifs**, ou biais anhédonique : c'est l'**absence de biais protecteur**. Les sujets sains regardent plus le positif, les patients dépressifs davantage les stimuli neutres.\n\n#### Un trait stable ?\n\nDeux études portent sur des patients **en rémission** :\n\n- Leur attention reste sélective envers les visages émotionnels (Joormann et Gotlib, 2007).\n- Ils manquent toujours de biais protecteur, quand on les place dans une situation « triste » plutôt que « neutre » (McCabe et al., 2000).\n\nD'où l'intérêt des tâches de **réentraînement attentionnel**.",
+      "texte": "Le cours détaille **trois biais cognitifs** :\n\n1. Les **biais attentionnels** : ici.\n2. Les **biais d'interprétation** : section 12.\n3. Les **biais mnésiques** (de mémoire) : section 13.\n\nLe **biais attentionnel** est une allocation différente de l'attention envers des **stimuli liés aux préoccupations**, par rapport à des stimuli neutres (Cisler et Koster, 2010).\n\n#### Dans l'anxiété\n\nUne personne phobique des chiens ou des araignées les repère beaucoup plus vite que les autres.¹\n\nC'est l'hypothèse « **vigilance-évitement** » : les stratégies d'évitement de la menace contribuent au **maintien des peurs** des personnes fortement anxieuses. Plus elles veulent éviter la menace, plus elles la guettent.¹\n\n> **Complément (Cisler et Koster, 2010)** : cette hypothèse décrit un ordre. L'attention va d'abord vers la menace, puis s'en détourne.\n\n#### Dans la dépression\n\nLe biais attentionnel y est exacerbé (Baert et al., 2010). C'est un **facteur de vulnérabilité** au maintien du trouble (Krings et al., 2020).\n\nL'hypothèse de l'**attention sélective** vient du modèle cognitif de la dépression : les personnes ont du mal à se **désengager** des stimuli négatifs, en comparaison à d'autres stimuli (Williams et al., 1997). Face à un visage neutre et à un visage triste, elles regardent surtout le visage triste, et y reviennent davantage.¹\n\nOn observe donc deux choses, chez les personnes cliniques et sous-cliniques (quelques symptômes, sans le trouble, explication ajoutée) :\n\n1. Une **difficulté de désengagement** de l'information négative ou triste : elles s'en désengagent plus tard que les sujets sains.\n2. Un **évitement des stimuli positifs**.\n\n#### Biais protecteur et biais anhédonique\n\n- **Biais protecteur**, chez les **sujets sains** : l'attention va plus vers le **positif**. Cela pourrait aider à rétablir l'humeur.¹\n- **Biais anhédonique**, ou **absence de biais protecteur**, chez les **patients dépressifs** : l'attention évite le positif et va davantage vers les stimuli neutres. Le nom vient de l'anhédonie, la perte de plaisir (explication ajoutée).\n\n#### Un trait stable ?\n\nDeux études portent sur des patients **en rémission**. Le biais reste présent :\n\n- Leur attention reste **sélective** envers les visages émotionnels (Joormann et Gotlib, 2007), surtout ceux qui expriment une émotion **négative**.¹\n- Ils **manquent toujours de biais protecteur**, quand on les place dans une situation « triste » plutôt que « neutre » (McCabe et al., 2000).\n\nD'où l'intérêt des tâches de **réentraînement attentionnel** : réentraîner l'attention vers des stimuli plus positifs.¹",
       "notions": [
         "INT-C13-N16",
         "INT-C13-N17",
@@ -142,7 +146,7 @@
       ],
       "sources": [
         "INT, Anxiété et dépression, dias 46-53",
-        "¹ Cours oral, commentaires audio, dias 48, 49 et 51",
+        "¹ Cours oral, commentaires audio, dias 48 à 53",
         "Études citées au cours sur les deux aspects du biais dans la dépression : Gotlib et al. (2004), Joormann et al. (2007), Leyman et al. (2007), Matthews et Antes (1992), Sanchez et al. (2017), Sears et al. (2010), Winer et al. (2017)"
       ],
       "refs": [
@@ -152,7 +156,7 @@
     },
     {
       "titre": "12. Les biais d'interprétation",
-      "texte": "Dans les deux troubles, la personne interprète des événements **ambigus** d'une manière **plus menaçante ou plus négative** que des sujets sains (Mathews, 1990).\n\n#### Dans l'anxiété\n\n- Mots, phrases, longs scénarios : les personnes anxieuses perçoivent le danger dans à peu près tous les stimuli qui présentent un certain degré d'ambiguïté.\n- Le cours parle d'une **relation causale** entre ce biais et l'anxiété.\n\n#### Dans la dépression\n\n- Le biais touche les personnes cliniques et sous-cliniques.\n- Beaucoup de stimuli sont ambigus : la performance à une tâche, les sensations physiques, les indices sociaux, etc.\n- La personne voit le verre à moitié vide. Dans le documentaire de la BBC, Cathy dit que la dépression change sa façon d'interpréter les événements, de se voir et de voir les autres.\n\n#### La différence\n\nLes personnes anxieuses voient la **menace** partout. Dans la même situation, les personnes dépressives voient plutôt leur **incapacité** et leur **dévalorisation**.¹",
+      "texte": "Dans les deux troubles, la personne interprète des événements **ambigus** d'une manière **plus menaçante ou plus négative** que des sujets sains (Mathews, 1990).\n\n#### Dans l'anxiété\n\n- Mots, phrases, longs scénarios : les personnes anxieuses perçoivent le danger dans à peu près tous les stimuli qui présentent un certain degré d'ambiguïté.\n- Le cours parle d'une **relation causale** entre ce biais et l'anxiété.\n\n#### Dans la dépression\n\n- Le biais touche les personnes cliniques et sous-cliniques.\n- Beaucoup de stimuli sont **ambigus** : la performance à une tâche, les sensations physiques, les indices sociaux, etc.\n- La personne voit le **verre à moitié vide**.¹ Dans le documentaire de la BBC, Cathy dit que la dépression change sa façon d'interpréter les événements, de se voir et de voir les autres.\n\n#### La différence\n\nLes personnes anxieuses voient la **menace** partout. Dans la même situation, les personnes dépressives voient plutôt leur **incapacité** et leur **dévalorisation**.¹",
       "notions": [
         "INT-C13-N19"
       ],
@@ -166,19 +170,19 @@
     },
     {
       "titre": "13. Les biais mnésiques",
-      "texte": "#### Dans l'anxiété : des données contradictoires\n\nCertaines études trouvent un biais mnésique en faveur de la menace, mais pas toutes. Il est surtout rapporté par les patients souffrant d'un **trouble panique** ou d'un **TAG**.\n\n#### Dans la dépression : la congruence à l'humeur\n\nLe **biais mnésique de congruence à l'humeur** est une meilleure performance mnésique pour les stimuli qui **correspondent à l'état d'humeur** de la personne.\n\nLes personnes dépressives rappellent donc **plus de stimuli négatifs que positifs** : mots, visages, souvenirs, etc.\n\n#### Une étude sur les souvenirs définissant le soi\n\nWagener, Boulanger et Blairy comparent 27 sujets dépressifs et 26 sujets sains. Ces souvenirs sont liés à l'identité personnelle.¹\n\n| Valence des souvenirs | Dépressifs / sains (valeurs approchées, lues sur le graphique) |\n|---|---|\n| Positive | 0,53 / 0,73 |\n| Neutre | 0,16 / 0,17 |\n| Négative | **0,30** / 0,10 |\n\n**Ce qu'il faut en retenir** : les souvenirs positifs dominent dans les deux groupes. Mais les sujets dépressifs rapportent moins de souvenirs positifs et plus de souvenirs négatifs.\n\n#### Les conséquences\n\nCe biais contribue au développement et au maintien de la dépression :\n\n1. La personne a du mal à **réparer son humeur** en récupérant des informations positives.\n2. Elle développe des **croyances dysfonctionnelles** sur la base de souvenirs négatifs.\n3. L'**humeur négative** est maintenue, voire renforcée.\n\nD'autres études donnent toutefois des résultats contradictoires (Mathews et MacLeod, 2005).",
+      "texte": "#### Dans l'anxiété : des données contradictoires\n\nCertaines études trouvent un biais mnésique en faveur de la **menace**, mais pas toutes. Il est surtout rapporté par les patients souffrant d'un **trouble panique** ou d'un **TAG**.\n\n#### Dans la dépression : la congruence à l'humeur\n\nLe **biais mnésique de congruence à l'humeur** est une meilleure performance mnésique pour les stimuli qui **correspondent à l'état d'humeur** de la personne.\n\nLes personnes dépressives rappellent donc **plus de stimuli négatifs que positifs** : mots, visages, souvenirs, etc.\n\n#### Une étude sur les souvenirs définissant le soi\n\nWagener, Boulanger et Blairy comparent 27 sujets dépressifs et 26 sujets sains. Ces souvenirs sont liés à l'**identité personnelle**.¹\n\n| Proportion de souvenirs | Dépressifs / sains (environ) |\n|---|---|\n| **Positifs** | 0,53 / **0,73** |\n| **Neutres** | 0,16 / 0,17 |\n| **Négatifs** | **0,30** / 0,10 |\n\n**Ce qu'il faut en retenir** : les souvenirs positifs dominent dans les deux groupes. Mais les sujets dépressifs rapportent **moins de souvenirs positifs** et **plus de souvenirs négatifs** que les sujets sains.\n\n#### Les conséquences\n\nLa congruence à l'humeur contribue au **développement** et au **maintien** de la dépression :\n\n1. La personne a du mal à **réparer son humeur** en récupérant des informations positives (**absence de biais protecteur**).¹\n2. Elle développe des **croyances dysfonctionnelles** sur la base de souvenirs négatifs seulement (**biais de congruence à l'humeur**).¹\n3. L'**humeur négative** est maintenue, voire renforcée (**résultat des points 1 et 2**).¹\n\nD'autres études donnent toutefois des résultats contradictoires (Mathews et MacLeod, 2005).",
       "notions": [
         "INT-C13-N20",
         "INT-C13-N21"
       ],
       "sources": [
         "INT, Anxiété et dépression, dias 57-60",
-        "¹ Cours oral, commentaires audio, dia 59"
+        "¹ Cours oral, commentaires audio, dias 59 et 60"
       ]
     },
     {
       "titre": "14. Les déficits cognitifs",
-      "texte": "#### Déficits attentionnels, dans l'anxiété\n\n- De hauts niveaux d'anxiété demandent d'importantes **ressources attentionnelles**.\n- Les capacités de **mémoire de travail** diminuent : elle est accaparée par les pensées intrusives et les soucis.\n- Il en résulte un état chronique de **surcharge mentale**. Les stratégies de **suppression de la pensée** limitent encore plus les ressources.\n- Le **focus attentionnel** diminue. L'attention se focalise sur la tâche principale, et la tâche secondaire devient difficile. Parfois, la tâche principale est de s'inquiéter.¹\n\n#### Déficits mnésiques, dans la dépression\n\nLa méta-analyse de Burt et al. (1995) réunit 147 études. Elle montre une **association significative** entre dépression et déficits de mémoire :\n\n- dans le **rappel libre**, par exemple les détails d'une histoire après 10 minutes (Gorwood et al., 2008) ;\n- dans la **reconnaissance**, par exemple une détection de signal : biais de réponse conservateur, « tendance à dire non ».\n\nCes déficits prédisent fortement des difficultés fonctionnelles (Martinez-Aran et al., 2007). Ils seraient plus saillants pour la **mémoire explicite** que pour la mémoire implicite. Quand la personne sait qu'on teste sa mémoire, elle pense qu'elle n'y arrivera pas.¹\n\n#### Mémoire autobiographique : un déficit de spécificité\n\nLes personnes dépressives rappellent **moins de souvenirs spécifiques** et **plus de souvenirs « catégoriels »** (Williams et Broadbent, 1986 ; Croll et Bryant, 2000). Un souvenir spécifique porte sur un événement précis, de moins de 24 heures.¹\n\nL'*Autobiographical Memory Task* (AMT) le montre. Avec le mot-indice « malheureux » :\n\n- une personne dépressive répond : « J'ai toujours tout raté » (description **catégorielle**) ;\n- une personne non dépressive répond : « Le jour où j'ai raté mon permis de conduire » (épisode **spécifique**).\n\n> **Écart avec la source (Williams et al., 2007)** : le cours écrit « catégoriels (> 24 h) ». Cette revue distingue deux souvenirs non spécifiques : les catégoriels, qui résument une classe d'événements, et les étendus, qui couvrent une longue période.\n\n#### Un trait stable ?\n\n- Des femmes **en rémission** récupèrent encore plus de souvenirs catégoriels que spécifiques (Mackinger et al., 2000).\n- Le caractère général des souvenirs prédit le **maintien** de la dépression après 7 mois (Brittlebank et al., 1993).",
+      "texte": "#### Déficits attentionnels, dans l'anxiété\n\n- De hauts niveaux d'anxiété demandent d'importantes **ressources attentionnelles**.\n- Les capacités de **mémoire de travail** diminuent : elle est accaparée par les pensées intrusives et les soucis.\n- Il en résulte un état chronique de **surcharge mentale**. Les stratégies de **suppression de la pensée** limitent encore plus les ressources.\n- Le **focus attentionnel** diminue. L'attention se focalise sur la tâche principale, et la tâche secondaire devient difficile. Parfois, la tâche principale est de s'inquiéter.¹\n\n#### Déficits mnésiques, dans la dépression\n\nLa méta-analyse de Burt et al. (1995) réunit 147 études. Elle montre une **association significative** entre dépression et déficits de mémoire :\n\n- dans le **rappel libre** : retrouver l'information sans aide (explication ajoutée), par exemple les détails d'une histoire après 10 minutes (Gorwood et al., 2008) ;\n- dans la **reconnaissance** : dire si on a déjà vu l'élément (explication ajoutée). C'est une détection de signal : le biais de réponse est conservateur, avec une « tendance à dire non ».\n\nCes déficits prédisent fortement des **difficultés fonctionnelles** (Martinez-Aran et al., 2007).\n\nIls seraient plus saillants pour la mémoire explicite que pour la mémoire implicite :\n\n- **Mémoire explicite** : la personne cherche volontairement l'information (explication ajoutée) et **sait** qu'on teste sa mémoire. Elle se dit qu'elle n'y arrivera pas, et sa performance baisse.¹\n- **Mémoire implicite** : la personne **ne se rend pas compte** qu'on teste sa mémoire. Sa performance se maintient globalement.¹\n\n#### Mémoire autobiographique : un déficit de spécificité\n\nLes personnes dépressives rappellent **moins de souvenirs spécifiques** et **plus de souvenirs « catégoriels »** (Williams et Broadbent, 1986 ; Croll et Bryant, 2000). Un souvenir spécifique porte sur un événement précis, de moins de 24 heures.¹\n\nL'*Autobiographical Memory Task* (AMT) le montre. Avec le mot-indice « malheureux » :\n\n- une personne dépressive répond : « J'ai toujours tout raté » (description **catégorielle**) ;\n- une personne non dépressive répond : « Le jour où j'ai raté mon permis de conduire » (épisode **spécifique**).\n\n> **Écart avec la source (Williams et al., 2007)** : le cours écrit « catégoriels (> 24 h) ». Cette revue distingue deux souvenirs non spécifiques : les catégoriels, qui résument une classe d'événements, et les étendus, qui couvrent une longue période.\n\n#### Un trait stable ?\n\n- Des femmes **en rémission** récupèrent encore plus de souvenirs catégoriels que spécifiques (Mackinger et al., 2000).\n- Le caractère général des souvenirs prédit le **maintien** de la dépression après 7 mois (Brittlebank et al., 1993).",
       "notions": [
         "INT-C13-N22",
         "INT-C13-N23",
@@ -209,7 +213,7 @@
     },
     {
       "titre": "16. Les pensées négatives répétitives : inquiétudes et ruminations",
-      "texte": "Ce processus **transdiagnostique** se rencontre dans l'anxiété et dans la dépression. C'est un point très important, à bien maîtriser.¹\n\n#### Quatre caractéristiques\n\nCes pensées sont **répétitives**, **passives**, **relativement incontrôlables** et **centrées sur des contenus négatifs**.\n\n![Les pensées négatives répétitives. Regroupement de plusieurs schémas du cours.](images/INT-C13-F04.svg)\n\n#### Deux formes\n\n- Les **ruminations**, ou ressassement¹, dans la **dépression**. Elles sont orientées vers le **passé**.\n- Les **inquiétudes**, ou anticipation anxieuse¹, dans l'**anxiété**. Elles sont orientées vers le **futur**.\n\nLe mécanisme est le même : un **mode de pensée abstrait, décontextualisé**. Les deux formes peuvent coexister chez une personne.¹\n\n#### Pourquoi elles comptent\n\n1. Ce sont des **facteurs de vulnérabilité et de maintien** de la dépression et de l'anxiété, et des indicateurs de la **sévérité** des troubles.\n2. Elles sont des facteurs explicatifs de la **comorbidité** entre les deux troubles, mais en partie seulement.¹\n\n#### Ce qui les explique et les maintient\n\n1. **Croyances ambivalentes** : la personne les voit comme une stratégie de *coping* efficace, et aussi comme dangereuses et incontrôlables.\n2. **Fonction d'évitement** : elles sont renforcées négativement, et dès lors maintenues. Pendant que je m'inquiète ou que je rumine, je ne me confronte pas à ce qui me fait peur ou à la réalité.¹\n3. **Théorie du traitement de l'information** : un **déficit de désengagement attentionnel** du matériel négatif les explique.\n\n#### Les ruminations dans la dépression\n\nRuminations et **humeur négative** se renforcent l'une l'autre : c'est un cercle vicieux.\n\nElles ont aussi trois conséquences :\n\n1. La **motivation** diminue.\n2. Le **soutien social** diminue : l'entourage s'use.¹\n3. La **résolution de problème** ne fonctionne plus.",
+      "texte": "Ce processus **transdiagnostique** se rencontre dans l'anxiété et dans la dépression. C'est un point très important, à bien maîtriser.¹\n\n#### Quatre caractéristiques\n\nCes pensées sont :\n\n1. **répétitives** : elles tournent en boucle ;¹\n2. **passives** : la personne les subit ;¹\n3. **relativement incontrôlables** ;\n4. **centrées sur des contenus négatifs**.\n\n![Les pensées négatives répétitives. Regroupement de plusieurs schémas du cours.](images/INT-C13-F04.svg)\n\n#### Deux formes\n\n- Les **ruminations**, ou ressassement¹, dans la **dépression**. Elles sont orientées vers le **passé**.\n- Les **inquiétudes**, ou anticipation anxieuse¹, dans l'**anxiété**. Elles sont orientées vers le **futur**.\n\nLe mécanisme est le même : un **mode de pensée abstrait, décontextualisé**. Les deux formes peuvent coexister chez une personne.¹\n\n#### Pourquoi elles comptent\n\n1. Ce sont des **facteurs de vulnérabilité et de maintien** de la dépression et de l'anxiété, et des indicateurs de la **sévérité** des troubles.\n2. Elles sont des facteurs explicatifs de la **comorbidité** entre les deux troubles, mais en partie seulement.¹\n\n#### Ce qui les explique et les maintient\n\n1. **Croyances ambivalentes** : la personne les voit comme une stratégie de *coping* (pour faire face) efficace, et aussi comme dangereuses et incontrôlables.\n2. **Fonction d'évitement** : elles sont **renforcées négativement**, et dès lors maintenues. Pendant que je m'inquiète ou que je rumine, je ne me confronte pas à ce qui me fait peur ou à la réalité.¹\n3. **Théorie du traitement de l'information** : un **déficit de désengagement attentionnel** du matériel négatif les explique.\n\n#### Les ruminations dans la dépression\n\nRuminations et **humeur négative** se renforcent l'une l'autre : c'est un cercle vicieux.\n\nElles ont aussi trois conséquences :\n\n1. La **motivation** diminue.\n2. Le **soutien social** diminue : l'entourage s'use.¹\n3. La **résolution de problème** ne fonctionne plus.",
       "notions": [
         "INT-C13-N25",
         "INT-C13-N26",
@@ -223,7 +227,7 @@
     },
     {
       "titre": "17. Article de Baeyens et al. (2012) : la théorie des styles de réponse",
-      "texte": "#### L'idée (Nolen-Hoeksema, 1991)\n\nLes ruminations sont des pensées répétitives et passives, centrées sur les symptômes dépressifs, leurs causes et leurs conséquences. C'est un **mode de réponse à la détresse**. La définition vise un **processus**, pas un contenu.\n\n- La tendance à ruminer est une caractéristique **stable**. On la mesure avec la *Ruminative Responses Scale* (RRS).\n- Les femmes seraient plus vulnérables à la dépression, notamment par leur tendance à **ruminer**. Les hommes auraient tendance à **se distraire**.\n\n#### Deux dimensions (Treynor et al., 2003)\n\n- Le **ressassement** (*brooding*), au sens étroit : comparer passivement sa situation à des standards non réalisés. Il est associé aux symptômes dépressifs.\n- La **réflexion** (*reflection*) : une introspection volontaire, pour résoudre un problème et soulager les symptômes. Son caractère adapté est moins bien démontré.\n\n#### Un rôle dans la dépression\n\nElles prédisent le **développement**, la **sévérité** et le **maintien** de la dépression. Souvent présentes après la rémission, elles seraient aussi un facteur de **rechute**.\n\n#### Quatre mécanismes d'action\n\n1. Elles augmentent l'**humeur dépressive** et les **cognitions négatives** sur le présent, le passé et le futur.\n2. Elles gênent la **résolution de problèmes**.\n3. Elles réduisent la **motivation** à agir, même pour des activités plaisantes.\n4. Elles réduisent le **soutien social**, moins sollicité et moins apprécié.\n\nOn retrouve les effets vus à la section 16.",
+      "texte": "#### L'article en quatre questions\n\n1. **Qu'est-ce que ruminer ?** Un style de réponse à la détresse : ici.\n2. **Quand est-ce nocif ?** Selon le mode de traitement, abstrait ou concret : section 18.\n3. **Dans quels troubles ?** Plusieurs : c'est un processus transdiagnostique, section 19.\n4. **Pourquoi cela persiste, et que faire ?** Section 20.\n\n#### L'idée (Nolen-Hoeksema, 1991)\n\nLes ruminations sont des pensées répétitives et passives, centrées sur les symptômes dépressifs, leurs causes et leurs conséquences. C'est un **mode de réponse à la détresse**. La définition vise un **processus**, pas un contenu.\n\n- La tendance à ruminer est une caractéristique **stable**. On la mesure avec la *Ruminative Responses Scale* (RRS).\n- Les femmes seraient plus vulnérables à la dépression, notamment par leur tendance à **ruminer**. Les hommes auraient tendance à **se distraire**.\n\n#### Deux dimensions (Treynor et al., 2003)\n\n- Le **ressassement** (*brooding*), au sens étroit : comparer passivement sa situation à des standards non réalisés. Il est associé aux symptômes dépressifs.\n- La **réflexion** (*reflection*) : une introspection volontaire, pour résoudre un problème et soulager les symptômes. Son caractère adapté est moins bien démontré.\n\n#### Un rôle dans la dépression\n\nElles prédisent le **développement**, la **sévérité** et le **maintien** de la dépression. Souvent présentes après la rémission, elles seraient aussi un facteur de **rechute**.\n\n#### Quatre mécanismes d'action\n\n1. Elles augmentent l'**humeur dépressive** et les **cognitions négatives** sur le présent, le passé et le futur.\n2. Elles gênent la **résolution de problèmes**.\n3. Elles réduisent la **motivation** à agir, même pour des activités plaisantes.\n4. Elles réduisent le **soutien social**, moins sollicité et moins apprécié.\n\nLes mécanismes 2 à 4 sont aussi les trois conséquences de la section 16.",
       "notions": [
         "INT-C13-N29",
         "INT-C13-N30",
@@ -239,7 +243,7 @@
     },
     {
       "titre": "18. Article de Baeyens et al. (2012) : la théorie des modes de traitement",
-      "texte": "#### L'idée (Watkins, 2004)\n\nCe n'est pas le **contenu** des ruminations qui les rend néfastes ou non, mais la **manière de traiter l'information**.\n\n| Style | Ce que fait la personne |\n|---|---|\n| **Abstrait-analytique** (« pourquoi ? ») | Elle analyse causes, conséquences et signification, vers le passé ou le futur. |\n| **Concret-expérientiel** (« comment ? ») | Elle observe, moment par moment, émotions, sensations et contexte précis. |\n\n#### Les effets du style abstrait-analytique\n\nComparé au style concret, il entraîne chez les personnes dépressives :\n\n- des souvenirs autobiographiques plus **généraux** ;\n- une moins bonne **résolution de problèmes** ;\n- une évaluation de soi plus **négative**.\n\nIl ralentit aussi la récupération émotionnelle après un échec, et rend plus vulnérable à un événement négatif.\n\n#### Trois appuis théoriques\n\n1. **Sous-systèmes cognitifs en interaction** (Teasdale et Barnard, 1993) : le niveau propositionnel pense « au sujet de soi », le niveau implicationnel suit l'expérience directe.\n2. **Théories socio-cognitives** : un but se représente de façon abstraite ou concrète. Dans la dépression, le niveau abstrait est utilisé trop souvent, quelles que soient les circonstances.\n3. **Réduction de la concrétude** (Borkovec, Stöber) : inquiétudes et ruminations sont trop générales.\n\n#### Une nuance\n\nLe style abstrait serait adapté aux situations familières et aux buts à long terme. Le style concret le serait aux situations inhabituelles ou difficiles.\n\nLe style abstrait ressemble au ressassement. Le style concret reflète certains aspects de la réflexion.",
+      "texte": "#### L'idée (Watkins, 2004)\n\nCe n'est pas le **contenu** des ruminations qui les rend néfastes ou non, mais la **manière de traiter l'information**.\n\n#### Les deux styles\n\n| Abstrait-analytique | Concret-expérientiel |\n|---|---|\n| Question : « **pourquoi ?** » | Question : « **comment ?** » |\n| Analyse les **causes**, les conséquences et la signification | Observe les **émotions**, les **sensations** et le contexte précis |\n| Tourné vers le **passé** ou le **futur** | Centré sur le **moment présent**, instant après instant |\n| Évalue l'**écart** avec le résultat voulu | **N'évalue pas** : suit l'expérience directe |\n| « Pourquoi je me lave les dents ? » | « Comment je me lave les dents ? » |\n| Adapté aux situations **familières** et aux buts à **long terme** | Adapté aux situations **inhabituelles** ou **difficiles** |\n| Ressemble au **ressassement** | Reflète certains aspects de la **réflexion** |\n\n#### Les effets du style abstrait-analytique\n\nIl est en général moins adapté. Comparé au style concret, il entraîne chez les personnes dépressives :\n\n- des souvenirs autobiographiques plus **généraux** ;\n- une moins bonne **résolution de problèmes** ;\n- une évaluation de soi plus **négative**.\n\nIl ralentit aussi la récupération émotionnelle après un échec, et rend plus vulnérable à un événement négatif.\n\n#### Facultatif · Trois appuis théoriques\n\n- **Sous-systèmes cognitifs en interaction** (Teasdale et Barnard, 1993) : penser « au sujet de soi » (niveau propositionnel) ou suivre l'expérience directe (niveau implicationnel).\n- **Théories socio-cognitives** : dans la dépression, le niveau abstrait est utilisé trop souvent.\n- **Réduction de la concrétude** (Borkovec, Stöber) : inquiétudes et ruminations sont trop générales.",
       "notions": [
         "INT-C13-N32"
       ],
@@ -267,7 +271,7 @@
     },
     {
       "titre": "20. Article de Baeyens et al. (2012) : pourquoi ruminer, et comment intervenir",
-      "texte": "#### Pourquoi les ruminations persistent\n\n1. **Apprentissage** : la personne a appris à ruminer par observation, par manque de stratégies adaptatives, ou par renforcement négatif.\n2. **Métacognitions** : des croyances **positives** (« ruminer m'aide à comprendre ») les lancent et les maintiennent. Des croyances **négatives** suivent : elles paraissent incontrôlables et nuisibles.\n3. **Fonction d'évitement** : en restant abstraite, la personne croit que son ressenti immédiat s'atténue. À long terme, c'est délétère.\n\n#### La thérapie centrée sur les ruminations (Watkins)\n\nLes interventions cognitives classiques visent le **contenu** des pensées. Celle-ci vise le **processus** : ses fonctions et ses conséquences. Elle combine activation comportementale et analyse fonctionnelle.\n\n1. **Psychoéducation** : normaliser les ruminations, distinguer les fonctionnelles des dysfonctionnelles, repérer les croyances.\n2. **Auto-observation** : noter le contexte, la durée et les conséquences de chaque épisode.\n3. **Analyse fonctionnelle** : trouver ce que la rumination permet d'éviter, son histoire, ses signaux d'alarme et les alternatives.\n4. **Modification** : remplacer l'évitement par un comportement d'**approche**, et passer du « pourquoi » au « **comment** ». La pleine conscience et les activités absorbantes y aident.\n\n**Exemple** : un étudiant rumine au moment d'écrire son mémoire. Il évite ainsi le travail et la peur de l'échec. On l'aide à se fixer un petit objectif : le plan et un premier paragraphe.\n\n#### L'efficacité\n\n- Sur 12 patients avec des symptômes résiduels, la moitié atteint une rémission complète (Watkins et al., 2007).\n- Ajoutée au traitement habituel, elle réduit ces symptômes (Watkins et al., 2011).\n- Ces résultats sont à répliquer. Son utilité hors de la dépression n'est pas encore prouvée.",
+      "texte": "#### Pourquoi les ruminations persistent\n\n1. **Apprentissage** : la personne a appris à ruminer par observation, par manque de stratégies adaptatives, ou par renforcement négatif.\n2. **Métacognitions** : des croyances **positives** (« ruminer m'aide à comprendre ») les lancent et les maintiennent. Des croyances **négatives** suivent : elles paraissent incontrôlables et nuisibles.\n3. **Fonction d'évitement** : en restant abstraite, la personne croit que son ressenti immédiat s'atténue. À long terme, c'est délétère.\n\n#### La thérapie centrée sur les ruminations (Watkins)\n\nElle ne cherche pas à changer le **contenu** des pensées, contrairement aux interventions cognitives classiques. Elle vise le **processus** :\n\n- le **style de pensée** : passer de l'abstrait au concret ;\n- la **fonction d'évitement**.\n\n**Exemple (explication ajoutée)** : « J'ai raté » est le contenu. Le style est la façon d'y penser : « Pourquoi moi ? » ou « Comment cela s'est-il passé ? ».\n\nElle combine activation comportementale et analyse fonctionnelle, en quatre étapes :\n\n1. **Psychoéducation** : normaliser les ruminations, distinguer les fonctionnelles des dysfonctionnelles, repérer les croyances.\n2. **Auto-observation** : noter le contexte, la durée et les conséquences de chaque épisode.\n3. **Analyse fonctionnelle** : trouver ce que la rumination permet d'éviter, son histoire, ses signaux d'alarme et les alternatives.\n4. **Modification** : remplacer l'évitement par un comportement d'**approche**, et passer du « pourquoi » au « **comment** ». La pleine conscience et les activités absorbantes y aident.\n\n**Exemple** : un étudiant rumine au moment d'écrire son mémoire. Il évite ainsi le travail et la peur de l'échec. On l'aide à se fixer un petit objectif : le plan et un premier paragraphe.\n\n#### L'efficacité\n\n- Sur 12 patients avec des symptômes résiduels, la moitié atteint une rémission complète (Watkins et al., 2007).\n- Ajoutée au traitement habituel, elle réduit ces symptômes (Watkins et al., 2011).\n- Ces résultats sont à répliquer. Son utilité hors de la dépression n'est pas encore prouvée.",
       "notions": [
         "INT-C13-N34",
         "INT-C13-N35"
@@ -282,7 +286,7 @@
     },
     {
       "titre": "21. Un premier modèle, transversal : Kinderman (rappel)",
-      "texte": "Détail : chapitre « Modèle de Kinderman ». Les facteurs **biologiques, sociaux et circonstanciels** agissent sur le trouble mental en **perturbant les processus psychologiques**.\n\nCette perturbation est responsable de la nature, de l'étendue et du type de trouble. Elle contribue aussi à son maintien.\n\n#### Que sont ces processus psychologiques ?\n\n1. Ils contrôlent et amplifient nos réponses aux facteurs prédisposants.\n2. Ils déterminent l'impact causal de ces facteurs.\n3. Ils déterminent la façon de traiter l'information et de percevoir le monde.\n4. Ils vont, sur un continuum, de « normal » à « perturbé ».\n5. Ils sont de nature (méta)cognitive, comportementale, motivationnelle, relationnelle ou affective.\n6. Ils sont mesurables, par des échelles validées et des procédures standardisées.\n\n#### Le modèle mis à l'épreuve\n\nUne grande étude anglaise soutient statistiquement le modèle.¹\n\n- **Facteurs** : antécédents familiaux, circonstances, inclusion sociale, situation relationnelle, revenus et éducation.\n- **Processus** : style de réponse, dont la rumination, et auto-accusation.\n- **Résultat** : sains, ces processus soutiennent le **bien-être** ; perturbés, ils favorisent les **symptômes anxieux et dépressifs**.¹\n\n> **Complément (Kinderman et al., 2013)** : 32 827 personnes ont répondu en ligne. La médiation n'est pas totale : des effets directs persistent.\n\n#### Illustration : la dépression\n\n![Modèle de Kinderman illustré avec la dépression. Redessiné d'après le cours ; comme dans l'original, les liens n'ont pas de flèche.](images/INT-C13-F05.svg)\n\n« Mémoire surgénérale » renvoie aux souvenirs peu spécifiques de la section 14. Exemples de stress élevé : un licenciement, un déménagement.¹",
+      "texte": "Le modèle de **Kinderman** (détail en C08) explique comment apparaît un **trouble mental**. Les facteurs **biologiques, sociaux et circonstanciels** agissent en **perturbant les processus psychologiques**.\n\nCette perturbation est responsable de la nature, de l'étendue et du type de trouble. Elle contribue aussi à son maintien.\n\n#### Que sont ces processus psychologiques ?\n\n- Ils **amplifient** ou contrôlent nos réponses aux facteurs prédisposants, et déterminent l'**impact causal** de ces facteurs.\n- Ils déterminent la façon de **traiter l'information** et de percevoir le monde.\n- Ils vont, sur un **continuum**, de « normal » à « perturbé ».\n- Ils sont (méta)cognitifs, comportementaux, motivationnels, relationnels ou affectifs.\n- Ils sont **mesurables**, par des échelles validées et des procédures standardisées.\n\n#### Le modèle mis à l'épreuve\n\nUne grande étude anglaise soutient statistiquement le modèle.¹ Les processus mesurés sont le style de réponse, dont la rumination, et l'auto-accusation. Sains, ils soutiennent le **bien-être** ; perturbés, ils favorisent les **symptômes anxieux et dépressifs**.¹\n\n> **Complément (Kinderman et al., 2013)** : 32 827 personnes ont répondu en ligne. La médiation n'est pas totale : des effets directs persistent.\n\n#### Illustration : la dépression\n\n![Modèle de Kinderman illustré avec la dépression. Redessiné d'après le cours ; comme dans l'original, les liens n'ont pas de flèche.](images/INT-C13-F05.svg)\n\n« Mémoire surgénérale » renvoie aux souvenirs peu spécifiques de la section 14. Exemples de stress élevé : un licenciement, un déménagement.¹",
       "notions": [
         "INT-C13-N36"
       ],
@@ -296,13 +300,13 @@
     },
     {
       "titre": "22. Triple vulnérabilité de Barlow (2002)",
-      "texte": "#### L'idée\n\nLes troubles anxieux viennent de l'**interaction de trois vulnérabilités**.¹ Si une personne présente **les trois**, la probabilité qu'elle développe un trouble anxieux **après une expérience stressante** est considérablement augmentée.\n\n![Triple vulnérabilité de Barlow (2002). Redessiné d'après le cours ; la dernière case reprend la légende.](images/INT-C13-F06.svg)\n\n#### Les trois vulnérabilités\n\n1. **Biologique** : une contribution héréditaire à des affects négatifs. La personne voit le verre à moitié vide, est irritable, passionnée. Un climat familial anxiogène se transmet aussi, par l'éducation.¹\n2. **Psychologique spécifique** : une croyance précise, par exemple « les sensations physiques sont dangereuses ». Elle explique **quel** type d'anxiété se développe.¹\n3. **Psychologique généralisée** : le sentiment que les événements sont incontrôlables ou imprévisibles. La personne manque de confiance en soi, a une faible estime de soi et se sent incapable de faire face.\n\nLes quatre modèles suivants reprennent, à peu de choses près, ces mêmes ingrédients.¹",
+      "texte": "#### Ce que le modèle explique\n\nLe modèle de **Barlow (2002)** explique le développement des **troubles anxieux**. Ils viennent de l'**interaction de trois vulnérabilités**.¹ Si une personne présente **les trois**, la probabilité qu'elle développe un trouble anxieux **après une expérience stressante** est considérablement augmentée.\n\n![Triple vulnérabilité de Barlow (2002). Redessiné d'après le cours ; la dernière case reprend la légende.](images/INT-C13-F06.svg)\n\n#### Les trois vulnérabilités\n\n1. **Biologique** : une contribution héréditaire à des affects négatifs. La personne voit le verre à moitié vide, est irritable, passionnée. Un climat familial anxiogène se transmet aussi, par l'éducation.¹\n2. **Psychologique spécifique** : une croyance précise, par exemple « les sensations physiques sont dangereuses ». Elle explique **quel** type d'anxiété se développe.¹\n3. **Psychologique généralisée** : le sentiment que les événements sont incontrôlables ou imprévisibles. La personne manque de confiance en soi, a une faible estime de soi et se sent incapable de faire face.\n\n**À ne pas confondre** : Le Rouzo (2008) décrit aussi trois vulnérabilités, mais **selon l'âge** : biologique, psychologique et **sociale** (LIF C05, section 12).\n\n#### Quatre modèles, un même principe\n\nLes sections 23 à 26 reprennent, à peu de choses près, les **mêmes ingrédients**¹ : des vulnérabilités, un stress, une **appréhension anxieuse**. Chaque modèle a sa particularité :\n\n| Trouble | Ce qui le distingue |\n|---|---|\n| **TAG** (section 23) | L'**inquiétude** ; une menace **diffuse** |\n| **Trouble panique** (section 24) | Les **sensations du corps** |\n| **Phobie spécifique** (section 25) | Un **objet** ou une **situation** ; trois portes d'entrée |\n| **Anxiété sociale** (section 26) | L'**évaluation sociale** ; la centration sur soi |",
       "notions": [
         "INT-C13-N37"
       ],
       "sources": [
-        "INT, Anxiété et dépression, dias 87-88",
-        "¹ Cours oral, commentaires audio, dia 88"
+        "INT, Anxiété et dépression, dias 87-92",
+        "¹ Cours oral, commentaires audio, dias 88 et 92"
       ],
       "refs": [
         "INT-C13-R08"
@@ -310,7 +314,7 @@
     },
     {
       "titre": "23. Modèle du trouble d'anxiété généralisée (TAG)",
-      "texte": "![Modèle intégré du trouble d'anxiété généralisée. Redessiné d'après le cours.](images/INT-C13-F07.svg)\n\n1. Les deux vulnérabilités **généralisées** et de possibles fausses alarmes agissent sur le **stress** dû aux circonstances négatives de la vie.\n2. Il s'ensuit une **appréhension anxieuse** : la tension musculaire et la vigilance augmentent.\n3. Le **processus d'inquiétude** commence. C'est une **tentative manquée** de gérer et de solutionner une difficulté.\n4. **Première voie** : un traitement cognitif intense, puis des compétences inadéquates de résolution de problèmes.\n5. **Seconde voie** : un évitement de la formation d'images, puis une réaction autonome limitée.\n\nLes deux voies mènent au TAG.\n\n**Sa particularité** : la menace est **diffuse**. Elle s'active dans tous les domaines de la vie, sans thème plus anxiogène qu'un autre.¹",
+      "texte": "Ce modèle, présenté par **Barlow et Durand**, explique comment une inquiétude devient un **trouble d'anxiété généralisée**.\n\n![Modèle intégré du trouble d'anxiété généralisée. Redessiné d'après le cours.](images/INT-C13-F07.svg)\n\n1. Les deux vulnérabilités **généralisées** et de possibles fausses alarmes agissent sur le **stress** dû aux circonstances négatives de la vie.\n2. Il s'ensuit une **appréhension anxieuse** : la tension musculaire et la vigilance augmentent.\n3. Le **processus d'inquiétude** commence. C'est une **tentative manquée** de gérer et de solutionner une difficulté.\n4. **Première voie** : un traitement cognitif intense, puis des compétences inadéquates de résolution de problèmes.\n5. **Seconde voie** : un évitement de la formation d'images, puis une réaction autonome (du corps, explication ajoutée) limitée.\n\nLes deux voies mènent au TAG.\n\n**Sa particularité** : la menace est **diffuse**. Elle s'active dans tous les domaines de la vie, sans thème plus anxiogène qu'un autre.¹",
       "notions": [
         "INT-C13-N38"
       ],
@@ -324,13 +328,14 @@
     },
     {
       "titre": "24. Modèle du trouble panique, avec ou sans agoraphobie",
-      "texte": "![Modèle du trouble panique, avec ou sans agoraphobie. Redessiné d'après le cours.](images/INT-C13-F08.svg)\n\n1. Les vulnérabilités généralisées et le stress mènent à une **fausse alerte**.\n2. Elle est associée à des **sensations somatiques** (indices intéroceptifs, venus du corps) : battements cardiaques, nausées. Elle devient une **alerte apprise**.\n3. La vulnérabilité **spécifique** intervient : « les sensations physiques inexpliquées sont dangereuses ».\n4. L'appréhension anxieuse se centre sur ces sensations. C'est le **trouble panique**.\n5. Une **agoraphobie** peut s'y ajouter. Elle dépend de variables culturelles, sociales et pragmatiques, et de la présence ou de l'absence de **signaux de sécurité**. La personne n'ose plus aller au magasin.¹\n\n(White et Barlow, 2002)",
+      "texte": "Ce modèle de **White et Barlow (2002)** explique comment la peur des **sensations du corps** mène au trouble panique, avec ou sans agoraphobie.\n\n![Modèle du trouble panique, avec ou sans agoraphobie. Redessiné d'après le cours.](images/INT-C13-F08.svg)\n\n1. Les vulnérabilités généralisées et le stress mènent à une **fausse alerte**.\n2. Elle est associée à des **sensations somatiques** (indices intéroceptifs, venus du corps) : battements cardiaques, nausées. Elle devient une **alerte apprise**.\n3. La vulnérabilité **spécifique** intervient : « les sensations physiques inexpliquées sont dangereuses ».\n4. L'**appréhension anxieuse** se centre sur ces sensations. Elle mène à l'une des deux issues.\n\n#### Deux issues\n\n- **Trouble panique**, sans agoraphobie.\n- **Trouble panique et agoraphobie** : la personne craint une attaque de panique hors de sa zone sécurisée, et n'ose plus aller au magasin.¹ L'agoraphobie dépend de variables culturelles, sociales et pragmatiques, et de la présence ou de l'absence de **signaux de sécurité** (ce qui rassure, explication ajoutée).\n\n#### À ne pas confondre\n\nL'**attaque de panique** n'est pas le trouble panique. Dans ce modèle, elle correspond à la **fausse alerte**.²",
       "notions": [
         "INT-C13-N39"
       ],
       "sources": [
         "INT, Anxiété et dépression, dia 90",
-        "¹ Cours oral, commentaires audio, dia 90"
+        "¹ Cours oral, commentaires audio, dia 90",
+        "² Synthèse d'Amel, 2025-2026, p. 292 à 294"
       ],
       "refs": [
         "INT-C13-R08"
@@ -338,7 +343,7 @@
     },
     {
       "titre": "25. Modèle de la phobie spécifique",
-      "texte": "![Modèle de la phobie spécifique. Redessiné d'après le cours ; la prédisposition biologique n'y est reliée par aucune flèche.](images/INT-C13-F09.svg)\n\n#### Au départ : une prédisposition biologique\n\n- Une tendance héréditaire à être « préparé » à associer la peur à ce qui pourrait être dangereux pour l'espèce humaine : hauteurs, serpents, araignées.\n- Un seuil bas de réactions défensives, comme défaillir à la vue du sang (malaise vagal).\n\n#### Trois portes d'entrée\n\n1. L'**expérience directe** : être bloqué dans un ascenseur.¹\n2. L'**expérience indirecte** : connaître quelqu'un qui l'a vécu.¹\n3. La **fausse alerte** : un stress, sans événement déclencheur lié à l'objet. C'est souvent le cas de la peur des araignées.¹\n\nLes deux premières passent par une **alerte réelle**. Les trois mènent à une **alerte apprise**.\n\n#### Jusqu'à la phobie\n\nL'alerte apprise y mène directement, ou par l'appréhension anxieuse de **futurs contacts** avec l'objet. La vulnérabilité spécifique (« cet objet ou cette situation est dangereux ») la nourrit.",
+      "texte": "Ce modèle de **Barlow (2002)** explique les **différentes façons** de développer une phobie spécifique.\n\n![Modèle de la phobie spécifique. Redessiné d'après le cours ; la prédisposition biologique n'y est reliée par aucune flèche.](images/INT-C13-F09.svg)\n\n#### Au départ : une prédisposition biologique\n\n- Une tendance héréditaire à être « préparé » à associer la peur à ce qui pourrait être dangereux pour l'espèce humaine : hauteurs, serpents, araignées.\n- Un seuil bas de réactions défensives, comme défaillir à la vue du sang (malaise vagal).\n\n#### Trois portes d'entrée\n\n1. L'**expérience directe** : être bloqué dans un ascenseur.¹\n2. L'**expérience indirecte** : connaître quelqu'un qui l'a vécu.¹\n3. La **fausse alerte** : un stress, sans événement déclencheur lié à l'objet. C'est souvent le cas de la peur des araignées.¹\n\nLes deux premières passent par une **alerte réelle**. Les trois mènent à une **alerte apprise**.\n\n#### De l'alerte apprise à la phobie\n\nDeux chemins sont possibles :\n\n1. **Direct** : l'alerte apprise mène à la phobie.\n2. **Par l'appréhension** : l'alerte apprise agit sur la **vulnérabilité psychologique généralisée**. Dans cette figure, c'est la tendance à développer une **appréhension anxieuse** de **futurs contacts** possibles avec l'objet ou la situation.\n\n**Ne pas confondre** avec la définition générale de Barlow (section 22) : le sentiment que les événements sont **incontrôlables** ou **imprévisibles**.\n\nLa **vulnérabilité psychologique spécifique** agit aussi sur ce second chemin. C'est la croyance qu'un objet ou une situation précise est dangereux.\n\n**Exemple** : la personne ne va plus dans son garage, de peur d'y voir une araignée.¹",
       "notions": [
         "INT-C13-N40"
       ],
@@ -352,7 +357,7 @@
     },
     {
       "titre": "26. Modèle du trouble d'anxiété sociale",
-      "texte": "![Modèle du trouble d'anxiété sociale. Redessiné d'après le cours.](images/INT-C13-F10.svg)\n\n1. Les deux vulnérabilités généralisées agissent sur les **facteurs de stress**. La vulnérabilité biologique comprend une composante héréditaire d'inhibition comportementale.\n2. Trois voies sont possibles : **pas d'alerte**, mais de faibles aptitudes sociales perçues ; une **fausse alerte**, associée à des situations d'évaluation sociale ; une **vraie alerte**, liée par exemple à une expérience directe.\n3. Les deux alertes deviennent une **alerte apprise**.\n4. Les trois voies mènent à l'**appréhension anxieuse**, avec une **centration sur soi** élevée. Elle relance les facteurs de stress : c'est une **boucle**.\n5. La vulnérabilité spécifique est la croyance que « l'évaluation sociale est dangereuse ». Elle précède le trouble.",
+      "texte": "Ce modèle de **Barlow (2002)** explique les **différentes façons** de développer un trouble d'anxiété sociale.\n\n![Modèle du trouble d'anxiété sociale. Redessiné d'après le cours.](images/INT-C13-F10.svg)\n\n1. Les deux vulnérabilités généralisées agissent sur les **facteurs de stress**. La vulnérabilité biologique comprend une composante héréditaire d'inhibition comportementale.\n2. Trois voies sont possibles : **pas d'alerte**, mais de faibles aptitudes sociales perçues ; une **fausse alerte**, associée à des situations d'évaluation sociale ; une **vraie alerte**, liée par exemple à une expérience directe.\n3. Les deux alertes deviennent une **alerte apprise**.\n4. Les trois voies mènent à l'**appréhension anxieuse**, avec une **centration sur soi** élevée. Elle relance les facteurs de stress : c'est une **boucle**.\n5. La vulnérabilité spécifique est la croyance que « l'évaluation sociale est dangereuse ». Elle précède le trouble.",
       "notions": [
         "INT-C13-N41"
       ],
@@ -365,7 +370,7 @@
     },
     {
       "titre": "27. Dépression : modèle révisé de Manos et al. (2010)",
-      "texte": "Blairy, Baeyens et Wagener (2020) ont révisé ce modèle **intégratif**. Il explique l'**émergence des symptômes** de dépression.\n\n![Version révisée du modèle de Manos et al. (2010). Redessiné d'après le cours.](images/INT-C13-F11.svg)\n\n#### 1. Phénomènes comportementaux et traitement de l'information\n\nL'**humeur dépressive** apparaît. En parallèle, des **événements négatifs de la vie** s'accompagnent de :\n\n- **punitions négatives** pour les comportements sains : ils ne sont plus récompensés ;\n- **renforcements positifs et négatifs** pour les comportements dépressogènes ;\n- une **attention sélective** envers l'information négative et une altération des **processus de récompense** ;\n- une altération du **contrôle cognitif**.\n\n#### 2. Comportements\n\n- L'**activation diminue** : moins d'activités plaisantes, moins d'activités dirigées vers un but.\n- Les **évitements augmentent** : comportementaux et cognitifs (**ruminations**).\n\n#### 3. Dépression\n\nLes symptômes émergent.\n\n#### Exemple du cours¹\n\nUne personne fait du sport avec d'autres. Peu à peu, elles ne viennent plus : l'activité n'est plus renforcée. La personne rumine. Au début, on l'écoute, ce qui renforce la rumination. Elle remarque surtout les annulations, arrête le sport, et sa tristesse grandit.",
+      "texte": "Ce modèle **intégratif** explique l'**émergence des symptômes** de dépression. Blairy, Baeyens et Wagener (2020) ont révisé celui de Manos et al. (2010).\n\n![Version révisée du modèle de Manos et al. (2010). Redessiné d'après le cours ; ici de haut en bas, dans le cours de gauche à droite.](images/INT-C13-F11.svg)\n\n#### 1. Phénomènes comportementaux et traitement de l'information\n\nL'**humeur dépressive** apparaît. En parallèle, des **événements négatifs de la vie** s'accompagnent de :\n\n- **punitions négatives** pour les comportements sains : ils ne sont plus récompensés ;¹\n- **renforcements positifs et négatifs** pour les comportements dépressogènes (qui favorisent la dépression) ;\n- une **attention sélective** envers l'information négative ;\n- une altération des **processus de récompense** ;\n- une altération du **contrôle cognitif**.\n\n#### 2. Comportements\n\n- **Diminution de l'activation** : moins d'engagement dans des activités **plaisantes** et dans des activités **dirigées vers un but**.\n- **Augmentation des évitements** : **comportementaux** et **cognitifs** (les ruminations, section 16).\n\n#### 3. Dépression\n\nLes **symptômes** émergent.\n\n#### Exemple du cours¹\n\n1. Des partenaires de sport ne viennent plus : l'activité n'est **plus renforcée**.\n2. La personne rumine. Au début, on l'écoute, ce qui **renforce la rumination**.\n3. Elle remarque surtout les annulations : c'est l'**attention sélective**.\n4. Elle **arrête le sport** et rumine plus. Les **symptômes** émergent.",
       "notions": [
         "INT-C13-N42"
       ],
@@ -389,6 +394,17 @@
       ],
       "refs": [
         "INT-C13-R01"
+      ]
+    },
+    {
+      "titre": "29. Facultatif · Modèle intégratif de la dépression de Lewinsohn",
+      "texte": "**Cette section est facultative.** La diapositive de ce modèle est masquée cette année, et les commentaires audio n'en parlent pas. Il est déjà tombé une autre année. Le modèle intégratif du cours de cette année est celui de la section 27.\n\n#### Ce que le modèle explique\n\nLe modèle de **Lewinsohn (1985)** explique comment un événement peut mener à la **dépression**, puis comment elle **s'entretient**, en boucle.\n\n![Modèle intégratif de la dépression de Lewinsohn (1985). Redessiné d'après la diapositive masquée ; ici de haut en bas. Traits pleins : la chaîne principale ; pointillés : les autres influences.](images/INT-C13-F12.svg)\n\n#### Les étapes\n\n1. **A. Antécédents** : des événements qui prédisposent à la dépression.\n2. **B. Perturbations** de patterns (habitudes) de comportements **automatiques** et/ou de réponses émotionnelles immédiates.\n3. **C. Renforcement positif** en baisse, et/ou taux élevé d'**expériences aversives** (désagréables).\n4. **D. Conscience de soi** en hausse : focus sur soi-même, autocritique, attentes négatives.\n5. **E. Sentiments dysphoriques** (tristes, pénibles) ou dépressifs en hausse.\n6. **F. Conséquences** : comportementales, cognitives, émotionnelles, somatiques et interpersonnelles.\n\n#### Ce qui agit sur la chaîne\n\n- **G. Facteurs prédisposants** (vulnérabilité ou immunité) : ils agissent sur les étapes A à E.\n- **La boucle** : les conséquences (F) agissent en retour sur A, B, D et G.\n\n#### Exemple²\n\nUne personne perd son travail (A). Sa routine est perturbée (B). Elle n'a plus les satisfactions du travail et reçoit des critiques (C). Elle se critique elle-même (D), se sent triste (E), dort mal et se replie (F).\n\n#### À ne pas confondre\n\n- **Lewinsohn (1985)** : une **boucle**, de A à F.\n- **Manos et al. (2010), révisé** : **trois temps**, sans boucle (section 27).",
+      "notions": [
+        "INT-C13-N43"
+      ],
+      "sources": [
+        "INT, Anxiété et dépression, diapositive masquée du diaporama commenté",
+        "² Synthèse d'Amel, 2025-2026, p. 296"
       ]
     }
   ],
@@ -427,7 +443,7 @@
       "id": "INT-C13-R07",
       "citation": "Kinderman, P., Schwannauer, M., Pontin, E. et Tai, S. (2013). Psychological processes mediate the impact of familial risk, social circumstances and life events on mental health. *PLoS ONE*, 8(10), e76564.",
       "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797803/",
-      "note": "En accès libre ; figure montrée au cours"
+      "note": "En accès libre ; figure montrée au cours. Facteurs étudiés : antécédents familiaux, circonstances, inclusion sociale, situation relationnelle, revenus et éducation"
     },
     {
       "id": "INT-C13-R08",
@@ -510,7 +526,7 @@
     {
       "id": "INT-C13-N05",
       "titre": "Soucis de type 1 et de type 2",
-      "definition": "Type 1 : problème réel, actuel ou déjà vécu, dont la personne anticipe les conséquences négatives.\nType 2, ou « méta-soucis » : pas de problème réel ; conséquences négatives envisagées, très peu probables.\nDurée : 55 minutes par jour sans TAG, 310 avec un TAG.",
+      "definition": "Type 1 : problème réel, actuel ou déjà vécu, dont la personne anticipe les conséquences négatives.\nType 2, ou « méta-soucis » : pas de problème réel ; conséquences négatives envisagées, très peu probables. On s'inquiète « au cas où ».\nDurée : 55 minutes par jour sans TAG, 310 avec un TAG.",
       "idee_cle": "La question à se poser : y a-t-il un problème réel ?",
       "exemple": "Type 1 : une facture impayée. Type 2 : la fin du monde.",
       "sources": [
@@ -550,7 +566,7 @@
     {
       "id": "INT-C13-N08",
       "titre": "Anxiété-trait et anxiété-état",
-      "definition": "Trait : caractéristique individuelle relativement stable, propension à montrer de l'inquiétude, de la peur, des craintes, des réponses de stress ou une difficulté à se détendre ; proche du neuroticisme.\nÉtat : réponse d'anxiété transitoire, liée à une situation de danger ou de menace ; proche du stress.",
+      "definition": "Trait : caractéristique individuelle relativement stable, prédisposition à l'anxiété ; propension à montrer de l'inquiétude, de la peur, des craintes, des réponses de stress ou une difficulté à se détendre. Proche du neuroticisme (tendance à ressentir des émotions négatives, explication ajoutée).\nÉtat : réponse d'anxiété transitoire, liée à une situation de danger ou de menace ; proche du stress.",
       "idee_cle": "Le trait dure, l'état passe.",
       "sources": [
         "INT, Anxiété et dépression, dia 29"
@@ -591,7 +607,7 @@
     {
       "id": "INT-C13-N11",
       "titre": "Dépression : un trouble récurrent et chronique",
-      "definition": "De 30 à 85 % des patients ont au moins deux épisodes ; en moyenne, 5 à 7 par vie.\nAu fil des épisodes :\n① l'état psychologique se détériore\n② le risque de rechute augmente\n③ la durée entre les épisodes diminue",
+      "definition": "De 30 à 85 % des patients ont au moins deux épisodes ; en moyenne, 5 à 7 par vie.\nAu fil des épisodes :\n① l'état psychologique se détériore\n② le risque de rechute augmente\n③ la durée entre les épisodes diminue : ils se rapprochent",
       "idee_cle": "Les rechutes sont fréquentes et se rapprochent.",
       "auteurs": [
         "Barlow et Durand (2016)",
@@ -690,7 +706,7 @@
     {
       "id": "INT-C13-N17",
       "titre": "Biais attentionnels dans la dépression",
-      "definition": "① Difficulté à se désengager de l'information négative ou triste\n② Évitement des stimuli positifs, ou biais anhédonique : absence de biais protecteur",
+      "definition": "① Difficulté à se désengager de l'information négative ou triste\n② Évitement des stimuli positifs : c'est le biais anhédonique, ou absence de biais protecteur\nBiais protecteur : l'attention va vers le positif, comme chez les sujets sains.",
       "idee_cle": "Rester accroché au négatif, passer à côté du positif.",
       "auteurs": [
         "Williams et al. (1997)"
@@ -709,7 +725,7 @@
     {
       "id": "INT-C13-N18",
       "titre": "Biais attentionnel : un trait stable ?",
-      "definition": "Chez des patients en rémission :\n① l'attention reste sélective envers les visages émotionnels (Joormann et Gotlib, 2007)\n② le biais protecteur manque toujours en situation « triste » (McCabe et al., 2000)\nD'où l'intérêt des tâches de réentraînement attentionnel.",
+      "definition": "Chez des patients en rémission :\n① l'attention reste sélective envers les visages émotionnels, surtout négatifs (Joormann et Gotlib, 2007)\n② le biais protecteur manque toujours en situation « triste » (McCabe et al., 2000)\nD'où l'intérêt des tâches de réentraînement attentionnel.",
       "idee_cle": "Le biais persiste après la rémission.",
       "auteurs": [
         "Joormann et Gotlib (2007)",
@@ -759,7 +775,7 @@
     {
       "id": "INT-C13-N21",
       "titre": "Biais mnésique de congruence à l'humeur",
-      "definition": "Meilleure performance mnésique pour les stimuli qui correspondent à l'état d'humeur. Dans la dépression, les stimuli négatifs sont mieux rappelés que les positifs.\nConséquences :\n① difficulté à réparer l'humeur avec des informations positives\n② croyances dysfonctionnelles fondées sur des souvenirs négatifs\n③ maintien, voire renforcement, de l'humeur négative",
+      "definition": "Meilleure performance mnésique pour les stimuli qui correspondent à l'état d'humeur. Dans la dépression, les stimuli négatifs sont mieux rappelés que les positifs.\nConséquences :\n① difficulté à réparer l'humeur avec des informations positives (absence de biais protecteur)\n② croyances dysfonctionnelles fondées sur des souvenirs négatifs (biais de congruence)\n③ maintien, voire renforcement, de l'humeur négative (résultat de ① et ②)",
       "idee_cle": "On retient ce qui ressemble à son humeur.",
       "auteurs": [
         "Wagener, Boulanger et Blairy",
@@ -789,7 +805,7 @@
     {
       "id": "INT-C13-N23",
       "titre": "Déficits mnésiques dans la dépression",
-      "definition": "Association significative entre dépression et déficits de mémoire, en rappel libre et en reconnaissance (147 études).\nIls prédisent des difficultés fonctionnelles.\nIls seraient plus saillants pour la mémoire explicite que pour la mémoire implicite.",
+      "definition": "Association significative entre dépression et déficits de mémoire, en rappel libre et en reconnaissance (147 études).\nIls prédisent des difficultés fonctionnelles.\nIls seraient plus saillants pour la mémoire explicite que pour la mémoire implicite.\nExplicite : la personne cherche volontairement l'information (explication ajoutée) et sait qu'on teste sa mémoire.\nImplicite : elle ne se rend pas compte qu'on teste sa mémoire.",
       "idee_cle": "Surtout quand la personne sait que sa mémoire est testée.",
       "auteurs": [
         "Burt et al. (1995)"
@@ -947,7 +963,7 @@
     {
       "id": "INT-C13-N32",
       "titre": "Deux modes de traitement des ruminations",
-      "definition": "Abstrait-analytique (« pourquoi ? ») : causes, conséquences et signification ; passé ou futur. En général moins adapté.\nConcret-expérientiel (« comment ? ») : moment présent, émotions, sensations, contexte précis. En général plus adapté.",
+      "definition": "Abstrait-analytique (« pourquoi ? ») : causes, conséquences et signification ; passé ou futur. En général moins adapté.\nConcret-expérientiel (« comment ? ») : moment présent, instant après instant ; émotions, sensations, contexte précis ; sans évaluer. En général plus adapté.",
       "idee_cle": "La manière de ruminer compte plus que le contenu.",
       "auteurs": [
         "Watkins (2004)"
@@ -1012,7 +1028,7 @@
     {
       "id": "INT-C13-N35",
       "titre": "Thérapie centrée sur les ruminations",
-      "definition": "Elle vise le processus des ruminations, pas le contenu des pensées.\n① Psychoéducation\n② Auto-observation\n③ Analyse fonctionnelle et contextuelle\n④ Modification : comportement d'approche au lieu de l'évitement, « comment » au lieu de « pourquoi »",
+      "definition": "Elle vise le processus des ruminations (style de pensée, fonction d'évitement), pas le contenu des pensées.\n① Psychoéducation\n② Auto-observation\n③ Analyse fonctionnelle et contextuelle\n④ Modification : comportement d'approche au lieu de l'évitement, « comment » au lieu de « pourquoi »",
       "idee_cle": "Changer la façon de penser et la fonction, pas seulement le contenu.",
       "auteurs": [
         "Watkins et al. (2007, 2011)"
@@ -1095,7 +1111,7 @@
     {
       "id": "INT-C13-N39",
       "titre": "Modèle du trouble panique et de l'agoraphobie",
-      "definition": "Vulnérabilités généralisées + stress → fausse alerte, associée à des sensations somatiques → alerte apprise → « les sensations physiques inexpliquées sont dangereuses » → appréhension anxieuse centrée sur ces sensations → trouble panique.\nUne agoraphobie peut s'y ajouter, selon des variables culturelles, sociales et pragmatiques, et les signaux de sécurité.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Vulnérabilités généralisées + stress → fausse alerte, associée à des sensations somatiques → alerte apprise → « les sensations physiques inexpliquées sont dangereuses » → appréhension anxieuse centrée sur ces sensations.\nDeux issues : trouble panique, ou trouble panique et agoraphobie. L'agoraphobie se développe selon des variables culturelles, sociales et pragmatiques, et les signaux de sécurité.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Le corps devient le signal de danger.",
       "auteurs": [
         "White et Barlow (2002)"
@@ -1113,7 +1129,7 @@
     {
       "id": "INT-C13-N40",
       "titre": "Modèle de la phobie spécifique",
-      "definition": "Prédisposition biologique : être « préparé » à craindre certains objets.\nTrois portes d'entrée :\n① expérience directe → alerte réelle\n② expérience indirecte → alerte réelle\n③ stress → fausse alerte\nToutes mènent à une alerte apprise, puis à la phobie, directement ou par l'appréhension de futurs contacts.\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Prédisposition biologique : être « préparé » à craindre certains objets.\nTrois portes d'entrée :\n① expérience directe → alerte réelle\n② expérience indirecte → alerte réelle\n③ stress → fausse alerte\nToutes mènent à une alerte apprise, puis à la phobie :\n– directement ;\n– ou par la vulnérabilité psychologique généralisée. Dans cette figure, c'est la tendance à développer une appréhension anxieuse de futurs contacts possibles avec l'objet ou la situation.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Il n'est pas nécessaire d'avoir vécu l'événement.",
       "auteurs": [
         "Barlow (2002)"
@@ -1124,6 +1140,7 @@
       "liens": [
         "INT-C13-N37"
       ],
+      "pieges": "Ne pas confondre avec la définition générale de Barlow (section 22) : le sentiment que les événements sont incontrôlables ou imprévisibles.",
       "refs": [
         "INT-C13-R08"
       ]
@@ -1150,7 +1167,7 @@
     {
       "id": "INT-C13-N42",
       "titre": "Modèle révisé de Manos et al.",
-      "definition": "Modèle intégratif de l'émergence des symptômes de dépression.\n① Phénomènes comportementaux et traitement de l'information : humeur dépressive, événements négatifs, punitions négatives et renforcements, attention sélective, altération de la récompense et du contrôle cognitif\n② Comportements : l'activation diminue, les évitements augmentent, dont les ruminations\n③ Émergence des symptômes\nSchéma : bouton « Voir dans le cours ».",
+      "definition": "Modèle intégratif de l'émergence des symptômes de dépression.\n① Phénomènes comportementaux et traitement de l'information : humeur dépressive, événements négatifs, punitions négatives et renforcements, attention sélective, altération de la récompense et du contrôle cognitif\n② Comportements : diminution de l'activation ; augmentation des évitements, comportementaux et cognitifs (ruminations)\n③ Émergence des symptômes\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Moins d'activation et plus d'évitements mènent aux symptômes.",
       "auteurs": [
         "Manos et al. (2010)",
@@ -1162,12 +1179,29 @@
       "liens": [
         "INT-C13-N10",
         "INT-C13-N17",
-        "INT-C13-N28"
+        "INT-C13-N28",
+        "INT-C13-N43"
       ],
       "refs": [
         "INT-C13-R09",
         "INT-C13-R10"
       ]
+    },
+    {
+      "id": "INT-C13-N43",
+      "titre": "Facultatif · Modèle de Lewinsohn",
+      "definition": "Modèle intégratif de la dépression, en boucle :\nA. Antécédents\nB. Perturbations des comportements automatiques et/ou des réponses émotionnelles immédiates\nC. Baisse du renforcement positif et/ou taux élevé d'expériences aversives\nD. Hausse de la conscience de soi\nE. Hausse des sentiments dysphoriques ou dépressifs\nF. Conséquences, qui agissent en retour sur A, B, D et G\nG. Facteurs prédisposants : vulnérabilité ou immunité\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Un événement casse les habitudes, le positif diminue, et la dépression s'entretient.",
+      "auteurs": [
+        "Lewinsohn (1985)"
+      ],
+      "sources": [
+        "INT, Anxiété et dépression, diapositive masquée du diaporama commenté"
+      ],
+      "liens": [
+        "INT-C13-N42"
+      ],
+      "pieges": "Le modèle intégratif de cette année est celui de Manos et al., révisé, sans boucle."
     }
   ],
   "questions": [
@@ -1175,9 +1209,9 @@
       "id": "INT-C13-Q001",
       "notion": "INT-C13-N15",
       "type": "flash",
-      "enonce": "Qu'est-ce que la triade cognitive de Beck ? Cite ses trois visions, et dis ce qui la déclenche.",
+      "enonce": "Qu'est-ce que la triade cognitive de Beck (1967) ? Cite ses trois visions négatives et ce qui les déclenche.",
       "reponse": "Des pensées négatives automatiques :\n① sur le monde et les autres\n② sur le futur\n③ sur soi\nDéclencheur : un événement stressant, avec une humeur négative",
-      "explication": "Les schémas négatifs de la dépression sont implicites, non conscients. Une fois activés, ils mènent à ces pensées automatiques.",
+      "explication": "Les schémas négatifs de la dépression sont implicites, non conscients. Une fois activés, ils mènent à ces pensées automatiques (section 10).\nLa même triade est présentée en C01, section 7.",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dias 44-45",
       "origine": "generee"
@@ -1186,9 +1220,9 @@
       "id": "INT-C13-Q002",
       "notion": "INT-C13-N26",
       "type": "flash",
-      "enonce": "Quelle est la différence entre inquiétudes et ruminations ? Donne le trouble et l'orientation dans le temps.",
-      "reponse": "Ruminations : dépression, orientées vers le passé\nInquiétudes : anxiété, orientées vers le futur",
-      "explication": "C'est le même mécanisme : un mode de pensée abstrait, décontextualisé.\nLes deux peuvent coexister chez une personne.",
+      "enonce": "Quelle est la différence entre ruminations et inquiétudes ? Donne le trouble et l'orientation dans le temps.",
+      "reponse": "① Ruminations : dépression, vers le passé\n② Inquiétudes : anxiété, vers le futur",
+      "explication": "C'est le même mécanisme : un mode de pensée abstrait, décontextualisé. Les deux peuvent coexister chez une personne (section 16).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dias 69-71",
       "origine": "generee"
@@ -1199,7 +1233,7 @@
       "type": "flash",
       "enonce": "Cite les quatre caractéristiques des pensées négatives répétitives.",
       "reponse": "① Répétitives\n② Passives\n③ Relativement incontrôlables\n④ Centrées sur des contenus négatifs",
-      "explication": "Elles forment un processus transdiagnostique, rencontré dans l'anxiété et dans la dépression.",
+      "explication": "Repère : leur rythme (①), ce que la personne vit face à elles (②③), leur contenu (④).\nElles forment un processus transdiagnostique, rencontré dans l'anxiété et dans la dépression (section 16).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dia 68",
       "origine": "generee"
@@ -1209,8 +1243,8 @@
       "notion": "INT-C13-N27",
       "type": "flash",
       "enonce": "Qu'est-ce qui explique et maintient les pensées négatives répétitives ? Trois éléments du cours.",
-      "reponse": "① Des croyances ambivalentes : utiles pour faire face, mais dangereuses et incontrôlables\n② Une fonction d'évitement, donc un renforcement négatif\n③ Un déficit de désengagement attentionnel du matériel négatif",
-      "explication": "Pendant que la personne rumine ou s'inquiète, elle ne se confronte pas à ce qui lui fait peur : c'est le renforcement négatif.",
+      "reponse": "① Des croyances ambivalentes\n② Une fonction d'évitement\n③ Un déficit de désengagement attentionnel",
+      "explication": "① La personne les croit utiles pour faire face, et aussi dangereuses et incontrôlables.\n② Pendant qu'elle rumine ou s'inquiète, elle ne se confronte pas à ce qui lui fait peur : c'est un renforcement négatif.\n③ Elle n'arrive pas à retirer son attention du matériel négatif (section 16).",
       "difficulte": 3,
       "source": "INT, Anxiété et dépression, dias 72-74",
       "origine": "generee"
@@ -1219,9 +1253,9 @@
       "id": "INT-C13-Q005",
       "notion": "INT-C13-N37",
       "type": "flash",
-      "enonce": "Quelles sont les trois vulnérabilités de Barlow (2002), et que se passe-t-il quand une personne les présente toutes ?",
+      "enonce": "Quelles sont les trois vulnérabilités du modèle de Barlow (2002), et que se passe-t-il quand une personne les présente toutes ?",
       "reponse": "① Biologique\n② Psychologique spécifique\n③ Psychologique généralisée\nAvec les trois, un trouble anxieux est beaucoup plus probable après une expérience stressante",
-      "explication": "La vulnérabilité spécifique oriente vers un type d'anxiété (exemple du trouble panique : « les sensations physiques sont dangereuses »).\nLa généralisée touche le fonctionnement général : manque de confiance en soi, faible estime de soi.",
+      "explication": "① Une contribution héréditaire à des affects négatifs.\n② Une croyance précise, qui oriente vers un type d'anxiété : « les sensations physiques sont dangereuses ».\n③ Le sentiment que les événements sont incontrôlables ou imprévisibles (section 22).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 88",
       "origine": "generee",
@@ -1234,8 +1268,8 @@
       "notion": "INT-C13-N42",
       "type": "flash",
       "enonce": "Dépression : quels sont les trois temps du modèle révisé de Manos et al. (2010) ?",
-      "reponse": "① Humeur dépressive, événements négatifs et traitement de l'information perturbé\n② L'activation diminue, les évitements augmentent\n③ Les symptômes de dépression émergent",
-      "explication": "Premier temps, en détail : attention sélective envers le négatif, altération des processus de récompense et du contrôle cognitif, comportements sains qui ne sont plus récompensés et comportements dépressogènes renforcés.\nLes ruminations sont des évitements cognitifs.",
+      "reponse": "① Phénomènes comportementaux et traitement de l'information\n② Comportements : moins d'activation, plus d'évitements\n③ Dépression : émergence des symptômes",
+      "explication": "① Humeur dépressive et événements négatifs de la vie. Les comportements sains ne sont plus récompensés, les comportements dépressogènes sont renforcés. L'attention va vers le négatif ; les processus de récompense et le contrôle cognitif sont altérés.\n② L'activation diminue, les évitements augmentent. Les ruminations sont des évitements cognitifs.\n③ Les symptômes émergent (section 27).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 93",
       "origine": "generee",
@@ -1249,8 +1283,8 @@
       "notion": "INT-C13-N17",
       "type": "flash",
       "enonce": "Quels sont les deux aspects du biais attentionnel dans la dépression ?",
-      "reponse": "① Une difficulté à se désengager de l'information négative ou triste\n② Un évitement des stimuli positifs (biais anhédonique, absence de biais protecteur)",
-      "explication": "Les sujets sains regardent plus le positif. Les patients dépressifs regardent davantage les stimuli neutres : c'est l'absence de biais protecteur.",
+      "reponse": "① Une difficulté à se désengager de l'information négative ou triste\n② Un évitement des stimuli positifs",
+      "explication": "② est le biais anhédonique, ou absence de biais protecteur. Les sujets sains ont ce biais protecteur : ils regardent plus le positif. Les patients dépressifs regardent davantage les stimuli neutres (section 11).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 52",
       "origine": "generee"
@@ -1260,8 +1294,8 @@
       "notion": "INT-C13-N21",
       "type": "flash",
       "enonce": "Qu'est-ce que le biais mnésique de congruence à l'humeur ? Donne son effet dans la dépression.",
-      "reponse": "Une meilleure mémoire pour les stimuli qui correspondent à l'humeur du moment.\nDans la dépression : les stimuli négatifs sont mieux rappelés que les positifs",
-      "explication": "Selon une étude du cours, les souvenirs positifs restent majoritaires chez les personnes dépressives. Mais elles en rapportent moins que les sujets sains, et plus de négatifs.",
+      "reponse": "Une meilleure mémoire pour les stimuli qui correspondent à l'humeur du moment\nDans la dépression : le négatif est mieux rappelé que le positif",
+      "explication": "Les souvenirs positifs peuvent rester majoritaires. Mais les personnes dépressives en rapportent moins que les sujets sains, et plus de négatifs (section 13).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dias 58-59",
       "origine": "generee"
@@ -1270,9 +1304,9 @@
       "id": "INT-C13-Q009",
       "notion": "INT-C13-N32",
       "type": "flash",
-      "enonce": "Ruminations, théorie de Watkins (2004) : quels sont les deux modes de traitement, et quelle question résume chacun ?",
+      "enonce": "Ruminations, théorie des modes de traitement de Watkins (2004) (lecture : Baeyens et al., 2012) : quels sont les deux styles, et quelle question résume chacun ?",
       "reponse": "① Abstrait-analytique : « pourquoi ? »\n② Concret-expérientiel : « comment ? »",
-      "explication": "Le style abstrait-analytique est en général moins adapté : souvenirs plus généraux, moins bonne résolution de problèmes, évaluation de soi plus négative.\nIl conviendrait toutefois aux situations familières et aux buts à long terme.",
+      "explication": "① Il analyse causes, conséquences et signification. Il est en général moins adapté, sauf dans les situations familières et pour les buts à long terme.\n② Il observe le moment présent : émotions, sensations, contexte précis. Il est adapté aux situations inhabituelles ou difficiles (section 18).",
       "difficulte": 2,
       "source": "LECTURE Baeyens et al. (2012), p. 69-71",
       "origine": "generee",
@@ -1284,9 +1318,9 @@
       "id": "INT-C13-Q010",
       "notion": "INT-C13-N30",
       "type": "flash",
-      "enonce": "Quelle est la différence entre ressassement et réflexion, les deux dimensions de la rumination (Treynor et al., 2003) ?",
-      "reponse": "Ressassement : comparer passivement sa situation à des standards non réalisés\nRéflexion : se tourner volontairement vers soi pour résoudre un problème",
-      "explication": "Le ressassement (brooding) est associé aux symptômes dépressifs.\nPour la réflexion (reflection), les résultats sont moins consensuels.",
+      "enonce": "Ressassement et réflexion, les deux dimensions de la rumination (Treynor et al., 2003) (lecture : Baeyens et al., 2012) : quelle est la différence ?",
+      "reponse": "① Ressassement : comparer passivement sa situation à des standards non réalisés\n② Réflexion : se tourner volontairement vers soi pour résoudre un problème",
+      "explication": "Le ressassement (brooding) est associé aux symptômes dépressifs.\nPour la réflexion (reflection), le caractère adapté est moins bien démontré (section 17).",
       "difficulte": 2,
       "source": "LECTURE Baeyens et al. (2012), p. 68",
       "origine": "generee",
@@ -1298,9 +1332,9 @@
       "id": "INT-C13-Q011",
       "notion": "INT-C13-N31",
       "type": "flash",
-      "enonce": "Selon la théorie des styles de réponse (Nolen-Hoeksema), par quels quatre mécanismes les ruminations maintiennent-elles l'humeur dépressive ?",
+      "enonce": "Théorie des styles de réponse de Nolen-Hoeksema (1991) (lecture : Baeyens et al., 2012) : par quels quatre mécanismes les ruminations maintiennent-elles l'humeur dépressive ?",
       "reponse": "① Plus d'humeur dépressive et de cognitions négatives\n② Moins bonne résolution de problèmes\n③ Moins de motivation à agir\n④ Moins de soutien social",
-      "explication": "Trois d'entre eux sont aussi dans les diapositives : motivation, soutien social et résolution de problème. Le premier correspond au cercle vicieux entre ruminations et humeur négative.",
+      "explication": "Repère : ce que je ressens et pense (①), ce que je n'arrive plus à faire (②③), les autres (④).\n②, ③ et ④ sont aussi les trois conséquences données par le cours. ① correspond au cercle vicieux entre ruminations et humeur négative (sections 16 et 17).",
       "difficulte": 3,
       "source": "LECTURE Baeyens et al. (2012), p. 68-69 ; INT, Anxiété et dépression, dias 76-77",
       "origine": "generee",
@@ -1313,8 +1347,8 @@
       "notion": "INT-C13-N34",
       "type": "flash",
       "enonce": "Selon Baeyens et al. (2012), pourquoi les ruminations persistent-elles malgré leurs conséquences négatives ? Trois raisons.",
-      "reponse": "① Elles sont apprises\n② La personne les croit utiles (métacognitions positives)\n③ Elles ont une fonction d'évitement",
-      "explication": "Le cours donne deux de ces raisons : les croyances ambivalentes et la fonction d'évitement. L'article y ajoute l'apprentissage.",
+      "reponse": "① Elles sont apprises\n② La personne les croit utiles\n③ Elles ont une fonction d'évitement",
+      "explication": "① Par observation, par manque de stratégies adaptatives ou par renforcement négatif.\n② Ce sont des métacognitions positives, c'est-à-dire des croyances sur ses propres pensées : « ruminer m'aide à comprendre ».\n③ En restant abstraite, la personne croit que son ressenti s'atténue.\nLe cours donne aussi ② et ③ (sections 16 et 20).",
       "difficulte": 2,
       "source": "LECTURE Baeyens et al. (2012), p. 75-76",
       "origine": "generee",
@@ -1327,8 +1361,8 @@
       "notion": "INT-C13-N05",
       "type": "flash",
       "enonce": "Quelle est la différence entre les soucis de type 1 et de type 2 (« méta-soucis ») ?",
-      "reponse": "Type 1 : un problème réel, actuel ou déjà vécu, dont on anticipe les conséquences négatives\nType 2 : pas de problème réel, des conséquences négatives très peu probables",
-      "explication": "Le type 1 est du côté de la résolution de problème.\nAvec un TAG, on se fait du souci 310 minutes par jour, contre 55 sans TAG.",
+      "reponse": "① Type 1 : un problème réel\n② Type 2 : pas de problème réel, on s'inquiète « au cas où »",
+      "explication": "Type 1 : un problème actuel ou déjà vécu, du côté de la résolution de problème.\nType 2 : des conséquences négatives très peu probables, comme la fin du monde (section 4).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dias 23-25",
       "origine": "generee"
@@ -1338,8 +1372,8 @@
       "notion": "INT-C13-N06",
       "type": "flash",
       "enonce": "Décris le cercle vicieux de l'évitement dans l'anxiété pathologique, en quatre étapes.",
-      "reponse": "① Anxiété\n② Évitement\n③ Soulagement à court terme\n④ Augmentation de l'anxiété à long terme, et on recommence",
-      "explication": "D'un évitement à l'autre, le pic d'anxiété est plus haut.",
+      "reponse": "① Anxiété\n② Évitement\n③ Soulagement à court terme\n④ Augmentation de l'anxiété à long terme",
+      "explication": "Repère : un avant (①②), un effet immédiat agréable (③), un effet plus tard qui relance tout (④).\nD'un évitement à l'autre, le pic d'anxiété est plus haut (section 5).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dias 26-27",
       "origine": "generee"
@@ -1349,8 +1383,8 @@
       "notion": "INT-C13-N08",
       "type": "flash",
       "enonce": "Quelle est la différence entre anxiété-trait et anxiété-état ? De quoi le cours rapproche-t-il chacune ?",
-      "reponse": "Trait : caractéristique relativement stable, proche du neuroticisme\nÉtat : réponse transitoire à un danger ou à une menace, proche du stress",
-      "explication": "La corrélation entre anxiété-trait et neuroticisme est forte (r = 0,80).",
+      "reponse": "① Trait : relativement stable, proche du neuroticisme\n② État : transitoire, proche du stress",
+      "explication": "L'anxiété-trait est une prédisposition à l'anxiété. Le neuroticisme est la tendance à ressentir des émotions négatives (explication ajoutée).\nL'anxiété-état répond à une situation de danger ou de menace (section 6).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dia 29",
       "origine": "generee"
@@ -1360,8 +1394,8 @@
       "notion": "INT-C13-N10",
       "type": "flash",
       "enonce": "Quelles sont les quatre familles de symptômes de la dépression ? Donne un exemple pour chacune.",
-      "reponse": "① Émotionnels : tristesse, honte\n② Cognitifs : ruminations, anhédonie\n③ Somatiques : troubles du sommeil, manque d'énergie\n④ Comportementaux : faible niveau d'activités, évitement",
-      "explication": "Un seul exemple juste par famille suffit pour « Connu ».\nPiège : le cours classe l'anhédonie dans les symptômes cognitifs.",
+      "reponse": "① Émotionnels : tristesse, honte\n② Cognitifs : ruminations, anhédonie\n③ Somatiques : troubles du sommeil\n④ Comportementaux : faible niveau d'activités",
+      "explication": "Repère : ce que je ressens, ce que je pense, mon corps, ce que je fais.\nUn seul exemple juste par famille suffit. Piège : le cours classe l'anhédonie (perte de plaisir ou d'intérêt) dans les symptômes cognitifs (section 7).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 34-38",
       "origine": "generee"
@@ -1370,9 +1404,9 @@
       "id": "INT-C13-Q017",
       "notion": "INT-C13-N39",
       "type": "flash",
-      "enonce": "Modèle du trouble panique (White et Barlow, 2002) : cite les étapes, de la fausse alerte au trouble panique.",
-      "reponse": "① Fausse alerte, associée à des sensations somatiques\n② Alerte apprise\n③ Croyance : les sensations inexpliquées sont dangereuses\n④ Appréhension anxieuse centrée sur ces sensations",
-      "explication": "Avant la fausse alerte : les vulnérabilités généralisées et un stress.\nUne agoraphobie peut s'y ajouter, selon des variables culturelles, sociales et pragmatiques, et selon la présence ou l'absence de signaux de sécurité.",
+      "enonce": "Modèle du trouble panique (White et Barlow, 2002) : cite les quatre étapes, de la fausse alerte à l'appréhension anxieuse.",
+      "reponse": "① Fausse alerte\n② Alerte apprise\n③ Vulnérabilité psychologique spécifique\n④ Appréhension anxieuse",
+      "explication": "Repère : le corps s'emballe (①), j'apprends à en avoir peur (②), je le crois dangereux (③), je le surveille (④).\n① est associée à des sensations somatiques. ③ est la croyance que « les sensations physiques inexpliquées sont dangereuses ». ④ est centrée sur ces sensations.\nL'issue : un trouble panique, avec ou sans agoraphobie (section 24).",
       "difficulte": 3,
       "source": "INT, Anxiété et dépression, dia 90",
       "origine": "generee",
@@ -1395,7 +1429,7 @@
       ],
       "bonne": 4,
       "fin_fixe": 2,
-      "explication": "Chaque proposition est dans le cours.\nElles contribuent à l'apparition et au maintien des deux troubles, indiquent leur sévérité et expliquent en partie leur comorbidité.",
+      "explication": "Les quatre propositions sont au cours (section 16).\nElles contribuent à l'apparition et au maintien des deux troubles, et indiquent leur sévérité.\nElles n'expliquent qu'une partie de la comorbidité.\nElles évitent à la personne de se confronter à ce qui lui fait peur.",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 71-75",
       "origine": "generee"
@@ -1412,7 +1446,7 @@
         "Une absence de biais protecteur"
       ],
       "bonne": 0,
-      "explication": "Elle donne une généralité, une description catégorielle, au lieu d'un épisode précis comme « Le jour où j'ai raté mon permis de conduire ».\nUn biais mnésique concernerait le contenu négatif d'un souvenir. Ici, c'est le manque de précision qui compte.",
+      "explication": "Elle donne une généralité, une description catégorielle, au lieu d'un épisode précis comme « Le jour où j'ai raté mon permis de conduire » (section 14).\nUn biais attentionnel concernerait ce qu'elle regarde, pas la précision de ses souvenirs (section 11).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 66",
       "origine": "generee"
@@ -1421,14 +1455,14 @@
       "id": "INT-C13-Q020",
       "notion": "INT-C13-N18",
       "type": "qcm",
-      "enonce": "Que devient le biais attentionnel chez des patients dépressifs en rémission, selon Joormann et Gotlib (2007) et McCabe et al. (2000) ?",
+      "enonce": "Dans la dépression, que devient le biais attentionnel quand la personne est en rémission ?",
       "choix": [
         "Il disparaît avec les symptômes",
         "Il persiste malgré la rémission",
         "Il s'inverse au profit des stimuli positifs"
       ],
       "bonne": 1,
-      "explication": "L'attention reste sélective envers les visages émotionnels, et le biais protecteur manque toujours en situation « triste ». Le cours pose donc la question d'un trait stable.\nD'où l'intérêt des tâches de réentraînement attentionnel.",
+      "explication": "L'attention reste sélective envers les visages émotionnels, surtout négatifs (Joormann et Gotlib, 2007). Le biais protecteur, l'attention vers le positif, manque toujours en situation « triste » (McCabe et al., 2000).\nLe cours se demande donc si c'est un trait stable. D'où l'intérêt du réentraînement attentionnel (section 11).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 53",
       "origine": "generee",
@@ -1448,7 +1482,7 @@
         "Leur attention reste bloquée sur les informations tristes"
       ],
       "bonne": 2,
-      "explication": "Plus elles veulent éviter la menace, plus elles la guettent, et la peur se maintient.\nLa difficulté à se désengager du négatif est l'hypothèse de l'attention sélective, donnée pour la dépression.",
+      "explication": "Plus elles veulent éviter la menace, plus elles la guettent, et la peur se maintient.\nLa difficulté à quitter les informations tristes concerne la dépression : c'est l'hypothèse de l'attention sélective (section 11).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 49-50",
       "origine": "generee",
@@ -1468,7 +1502,7 @@
         "« Il ne m'a pas vu à cause de la foule. »"
       ],
       "bonne": 1,
-      "explication": "Dans la dépression, l'ambigu devient le reflet de l'incapacité et de la dévalorisation.\n« Un danger se prépare » voit une menace : c'est plutôt l'anxiété. Cette vignette applique le commentaire oral du cours.",
+      "explication": "Dans la dépression, l'ambigu devient le reflet de l'incapacité et de la dévalorisation (section 12).\n« Un danger se prépare » voit une menace : c'est plutôt l'anxiété.\nL'exemple du collègue est ajouté.",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 54-56, commentaire oral",
       "origine": "generee"
@@ -1485,7 +1519,7 @@
         "Données claires ; aucun biais en faveur de la menace dans les troubles anxieux"
       ],
       "bonne": 0,
-      "explication": "Certaines études trouvent un biais en faveur de la menace, d'autres non. Il est surtout rapporté dans le trouble panique et le TAG.\nLa congruence à l'humeur est décrite pour la dépression.",
+      "explication": "Certaines études trouvent un biais en faveur de la menace, d'autres non (section 13).\nLes données sont plus nettes dans la dépression, avec la congruence à l'humeur.",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 57-58",
       "origine": "generee"
@@ -1502,7 +1536,7 @@
         "Sa mémoire de travail est accaparée par les soucis"
       ],
       "bonne": 3,
-      "explication": "L'anxiété demande beaucoup de ressources attentionnelles, et l'attention se focalise sur la tâche principale. Essayer de supprimer ses pensées aggrave la surcharge.",
+      "explication": "L'anxiété demande beaucoup de ressources attentionnelles, et l'attention se focalise sur la tâche principale. Essayer de supprimer ses pensées aggrave la surcharge (section 14).\nLe déficit de mémoire explicite, lui, est décrit dans la dépression.",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 63-64",
       "origine": "generee"
@@ -1522,9 +1556,9 @@
       ],
       "bonne": 2,
       "fin_fixe": 2,
-      "explication": "Les déficits seraient plus saillants pour la mémoire explicite, quand la personne sait que sa mémoire est testée.\nIls touchent le rappel libre et la reconnaissance (Burt et al., 1995), et prédisent des difficultés fonctionnelles.",
+      "explication": "Mémoire explicite : la personne cherche volontairement l'information (explication ajoutée) et sait qu'on teste sa mémoire. Elle se dit qu'elle n'y arrivera pas.\nMémoire implicite : elle ne se rend pas compte qu'on teste sa mémoire, et sa performance se maintient globalement.\nLes déficits touchent le rappel libre et la reconnaissance. Ils prédisent des difficultés fonctionnelles (section 14).",
       "difficulte": 3,
-      "source": "INT, Anxiété et dépression, dia 65",
+      "source": "INT, Anxiété et dépression, dia 65, avec le commentaire oral",
       "origine": "generee",
       "refs": [
         "INT-C13-R06"
@@ -1542,7 +1576,7 @@
         "Le risque de rechute augmente et les épisodes se rapprochent"
       ],
       "bonne": 3,
-      "explication": "L'état psychologique se détériore, le risque de rechute augmente et le temps entre deux épisodes raccourcit. La dépression a un aspect récurrent et chronique.",
+      "explication": "Trois choses changent : l'état psychologique se détériore, le risque de rechute augmente et la durée entre deux épisodes diminue. La dépression est récurrente et chronique (section 8).",
       "difficulte": 1,
       "source": "INT, Anxiété et dépression, dia 39",
       "origine": "generee"
@@ -1559,7 +1593,7 @@
         "La fausse alerte"
       ],
       "bonne": 1,
-      "explication": "L'événement est jugé inacceptable quelle que soit sa probabilité : c'est l'intolérance à l'incertitude.\nLa personne connaît la probabilité. Ce n'est donc pas une erreur d'estimation du danger.",
+      "explication": "L'événement est jugé inacceptable quelle que soit sa probabilité : c'est l'intolérance à l'incertitude (section 5).\nUne fausse alerte est une alerte sans danger réel, comme dans le modèle du trouble panique (section 24).\nL'exemple de l'avion est ajouté.",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 28",
       "origine": "generee"
@@ -1576,7 +1610,7 @@
         "L'obsession, dans le trouble obsessionnel compulsif"
       ],
       "bonne": 1,
-      "explication": "C'est l'inspection mentale détaillée de sa performance après une situation sociale. Elle serait un facteur important de maintien de l'anxiété sociale.\nLa rumination centrée sur le trauma concerne le stress post-traumatique, et ses intrusions.",
+      "explication": "C'est l'inspection détaillée de sa performance après une situation sociale. Elle maintiendrait l'anxiété (section 19).\nLa rumination centrée sur le trauma maintient les intrusions du stress post-traumatique.\nL'exemple de Paul est ajouté.",
       "difficulte": 2,
       "source": "LECTURE Baeyens et al. (2012), p. 71-72",
       "origine": "generee",
@@ -1588,7 +1622,7 @@
       "id": "INT-C13-Q029",
       "notion": "INT-C13-N35",
       "type": "qcm",
-      "enonce": "Que cherche à modifier la thérapie centrée sur les ruminations (Watkins) ?",
+      "enonce": "Que cherche à modifier la thérapie centrée sur les ruminations de Watkins (lecture : Baeyens et al., 2012) ?",
       "choix": [
         "Le contenu des pensées automatiques négatives",
         "Les souvenirs à l'origine des schémas négatifs",
@@ -1596,7 +1630,7 @@
         "La fréquence des événements négatifs de la vie"
       ],
       "bonne": 2,
-      "explication": "Elle vise le processus : remplacer l'évitement par un comportement d'approche, et le style abstrait par un style concret.\nModifier le contenu des pensées automatiques est l'objectif des interventions cognitives classiques.",
+      "explication": "Elle vise le processus, pas le contenu des pensées (section 20).\nLe style de pensée : passer de l'abstrait (« pourquoi ? ») au concret (« comment ? »).\nLa fonction d'évitement : la remplacer par un comportement d'approche.\nModifier le contenu des pensées automatiques est l'objectif des interventions cognitives classiques.",
       "difficulte": 2,
       "source": "LECTURE Baeyens et al. (2012), p. 76-78",
       "origine": "generee",
@@ -1608,7 +1642,7 @@
       "id": "INT-C13-Q030",
       "notion": "INT-C13-N38",
       "type": "qcm",
-      "enonce": "Dans le modèle du trouble d'anxiété généralisée (Barlow), qu'est-ce que le processus d'inquiétude ?",
+      "enonce": "Dans le modèle du trouble d'anxiété généralisée (Barlow et Durand), qu'est-ce que le processus d'inquiétude ?",
       "choix": [
         "Une tentative manquée de gérer et de solutionner une difficulté",
         "Une association entre une fausse alerte et des sensations du corps",
@@ -1616,7 +1650,7 @@
         "Une prédisposition héréditaire à craindre certains objets"
       ],
       "bonne": 0,
-      "explication": "L'inquiétude est une tentative manquée de gérer et de solutionner une difficulté. Elle mène à un traitement cognitif intense et à un évitement de la formation d'images.\nL'association aux sensations du corps appartient au modèle du trouble panique.",
+      "explication": "Il mène à un traitement cognitif intense et à un évitement de la formation d'images (section 23).\nL'association aux sensations du corps appartient au modèle du trouble panique (section 24).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dias 89-90",
       "origine": "generee",
@@ -1636,7 +1670,7 @@
         "C'est possible : par une expérience indirecte ou une fausse alerte"
       ],
       "bonne": 3,
-      "explication": "L'expérience directe n'est qu'une des portes d'entrée. L'expérience indirecte passe aussi par une alerte réelle, et un stress peut provoquer une fausse alerte. Toutes mènent à une alerte apprise.",
+      "explication": "L'expérience directe n'est qu'une des trois portes d'entrée. L'expérience indirecte passe aussi par une alerte réelle, et un stress peut provoquer une fausse alerte. Toutes mènent à une alerte apprise (section 25).\nL'exemple de Nadia est ajouté.",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 91",
       "origine": "generee",
@@ -1648,15 +1682,15 @@
       "id": "INT-C13-Q032",
       "notion": "INT-C13-N41",
       "type": "qcm",
-      "enonce": "Modèle du trouble d'anxiété sociale (Barlow) : entre le stress et l'appréhension anxieuse, quelles voies sont possibles ?",
+      "enonce": "Modèle du trouble d'anxiété sociale (Barlow, 2002) : entre le stress et l'appréhension anxieuse, quelles voies sont possibles ?",
       "choix": [
         "Seulement une vraie alerte, après une expérience directe",
         "Une fausse ou une vraie alerte, mais toujours une alerte",
         "Une fausse alerte, une vraie alerte ou pas d'alerte du tout",
-        "Seulement une fausse alerte, centrée sur les sensations du corps"
+        "Seulement une fausse alerte, associée aux sensations du corps"
       ],
       "bonne": 2,
-      "explication": "« Pas d'alerte » est aussi une voie, quand la personne perçoit ses aptitudes sociales comme faibles. Toutes mènent à une appréhension anxieuse, avec une centration sur soi élevée.\nUne fausse alerte centrée sur les sensations du corps appartient au modèle du trouble panique.",
+      "explication": "« Pas d'alerte » est aussi une voie, quand la personne perçoit ses aptitudes sociales comme faibles. Toutes mènent à une appréhension anxieuse, avec une centration sur soi élevée (section 26).\nUne fausse alerte associée aux sensations du corps appartient au modèle du trouble panique (section 24).",
       "difficulte": 2,
       "source": "INT, Anxiété et dépression, dia 92",
       "origine": "generee",
@@ -1669,7 +1703,7 @@
       "notion": "INT-C13-N42",
       "type": "ouverte",
       "enonce": "Expliquez le modèle révisé de Manos et al. (2010) sur la dépression, puis illustrez-le avec un exemple.",
-      "reponse_modele": "① Le but du modèle.\nC'est un modèle intégratif, révisé par Blairy, Baeyens et Wagener (2020). Il explique l'émergence des symptômes de dépression.\n\n② Phénomènes comportementaux et traitement de l'information.\nUne humeur dépressive apparaît. En parallèle, des événements négatifs de la vie s'accompagnent de punitions négatives pour les comportements sains, et de renforcements pour les comportements dépressogènes. L'attention se porte sur l'information négative. Les processus de récompense et le contrôle cognitif sont altérés.\n\n③ Comportements.\nL'activation diminue : la personne s'engage moins dans des activités plaisantes ou dirigées vers un but. Les évitements augmentent : ils sont comportementaux et cognitifs, comme les ruminations.\n\n④ Dépression.\nCes comportements mènent à l'émergence des symptômes.\n\n⑤ Exemple.\nLes partenaires de sport d'une personne ne viennent plus : l'activité n'est plus renforcée. La personne remarque surtout les annulations, rumine et arrête le sport. Sa tristesse grandit.",
+      "reponse_modele": "① Le but du modèle.\nC'est un modèle intégratif, révisé par Blairy, Baeyens et Wagener (2020). Il explique l'émergence des symptômes de dépression.\n\n② Phénomènes comportementaux et traitement de l'information.\nUne humeur dépressive apparaît. En parallèle, des événements négatifs de la vie s'accompagnent de punitions négatives pour les comportements sains, et de renforcements pour les comportements dépressogènes. L'attention se porte sur l'information négative. Les processus de récompense et le contrôle cognitif sont altérés.\n\n③ Comportements.\nL'activation diminue : la personne s'engage moins dans des activités plaisantes et dans des activités dirigées vers un but. Les évitements augmentent : ils sont comportementaux et cognitifs (ruminations).\n\n④ Dépression.\nCes comportements mènent à l'émergence des symptômes.\n\n⑤ Exemple.\nLes partenaires de sport d'une personne ne viennent plus : l'activité n'est plus renforcée. La personne remarque surtout les annulations, rumine et arrête le sport. Sa tristesse grandit.",
       "criteres": [
         {
           "texte": "But : expliquer l'émergence des symptômes, avec humeur dépressive ou événements négatifs au départ",
@@ -1693,7 +1727,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Tout exemple convient s'il montre les trois temps du modèle.",
+      "explication": "Repère : ce qui arrive et comment je le traite, ce que je fais (ou ne fais plus), les symptômes.\nTout exemple convient s'il montre ces trois temps (section 27).",
       "difficulte": 3,
       "source": "INT, Anxiété et dépression, dia 93, avec le commentaire oral",
       "origine": "generee",
@@ -1731,7 +1765,7 @@
         }
       ],
       "longueur": "15 lignes",
-      "explication": "Les ruminations sont le point que la professeure demande de bien maîtriser, avec l'article à lire.\nPour les modes de traitement, les deux noms et leur effet suffisent.",
+      "explication": "La professeure demande de bien maîtriser ce point, avec l'article à lire.\nLe cours est en section 16, l'article en sections 17 à 20. Pour les modes de traitement, les deux noms et leur effet suffisent.",
       "difficulte": 3,
       "source": "INT, Anxiété et dépression, dias 68-78 ; LECTURE Baeyens et al. (2012), p. 69-76",
       "origine": "generee",
@@ -1768,7 +1802,7 @@
         }
       ],
       "longueur": "12 à 15 lignes",
-      "explication": "Le même raisonnement vaut pour le TAG, la phobie spécifique et l'anxiété sociale : ce sont surtout la vulnérabilité spécifique et le type d'alerte qui changent.",
+      "explication": "La triple vulnérabilité est en section 22, le trouble panique en section 24.\nLe même principe vaut pour les autres troubles anxieux. Ce qui distingue chacun est dans le tableau de la section 22.",
       "difficulte": 3,
       "source": "INT, Anxiété et dépression, dias 88, 90",
       "origine": "generee",
