@@ -4,7 +4,7 @@
   "chapitre": "PTR-C05",
   "ordre": 5,
   "titre": "Facteurs de risque et de protection",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 35,
     "question": 31,
@@ -68,7 +68,7 @@
     },
     {
       "titre": "5. Événement intentionnel ou non : l'évolution du PTSD (Santiago et al., 2013)",
-      "texte": "Des études **longitudinales** ont mesuré la **prévalence** du PTSD (DSM-5) pendant l'année qui suit l'événement. Le tableau donne les prévalences **médianes**.\n\n| Mois | Intentionnel | Non intentionnel |\n|---|---|---|\n| **1** | 12 % | 30 % |\n| **3** | 17 % | 18 % |\n| **6** | 19 % | 13 % |\n| **12** | 23 % | 14 % |\n\n**Ce qu'il faut en retenir** :\n\n- Après un événement **non intentionnel**, le PTSD est fréquent au début, puis il **diminue**. La personne se dit qu'elle était « **au mauvais endroit au mauvais moment** ».³\n- Après un événement **intentionnel**, il **augmente** avec le temps.\n- Les courbes se croisent vers **trois mois**.\n\n#### Deux limites\n\n1. **Des événements très différents** sont comparés, par exemple un viol et un accident.¹ Or la prévalence change beaucoup selon l'événement : la **violence sexuelle** entraîne le plus de PTSD.¹ ³\n2. **La méthode** change le résultat : une personne qui répond elle-même déclare plus de symptômes que ce qu'un évaluateur externe relève.¹ ³\n\n> **Complément (Santiago et al., 2013)** : les auteurs restent prudents. L'écart peut aussi venir des populations comparées et de la gravité de l'exposition.\n\n> **Complément (Schincariol et al., 2024)**, citée au cours¹ : la prévalence varie fortement d'un événement à l'autre. La plus haute suit les **violences sexuelles**.\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages. La tendance suffit.",
+      "texte": "Des études **longitudinales** ont mesuré la **prévalence** du PTSD (DSM-5) pendant l'année qui suit l'événement. Le tableau donne les prévalences **médianes**.\n\n| Mois | Intentionnel | Non intentionnel |\n|---|---|---|\n| **1** | 12 % | 30 % |\n| **3** | 17 % | 18 % |\n| **6** | 19 % | 13 % |\n| **12** | 23 % | 14 % |\n\n**Ce qu'il faut en retenir** :\n\n- Après un événement **non intentionnel**, le PTSD est fréquent au début, puis il **diminue**. La personne se dit qu'elle était « **au mauvais endroit au mauvais moment** ».³\n- Après un événement **intentionnel**, il **augmente** avec le temps.\n- Les courbes se croisent vers **trois mois**.\n\n#### Deux limites\n\n1. **Des événements très différents** sont comparés, par exemple un viol et un accident.¹ Or la prévalence change beaucoup selon l'événement : la **violence sexuelle** entraîne le plus de PTSD.¹ ³\n2. **La méthode** change le résultat : une personne qui répond elle-même déclare plus de symptômes que ce qu'un évaluateur externe relève.¹ ³\n\n> **Complément (Santiago et al., 2013)** : tous événements réunis, la prévalence diminue entre un mois et un an. Seuls les événements intentionnels suivent la tendance inverse. Les auteurs restent prudents. L'écart peut aussi venir des populations comparées et de la gravité de l'exposition.\n\n> **Complément (Schincariol et al., 2024)**, citée au cours¹ : la prévalence varie fortement d'un événement à l'autre. La plus haute suit les **violences sexuelles**.\n\n> **Hors examen (réponse de la titulaire)** : les pourcentages. La tendance suffit.",
       "notions": [
         "PTR-C05-N06"
       ],
@@ -163,7 +163,7 @@
     },
     {
       "titre": "12. Hypothèse 4 : la neuropsychobiologie et la génétique",
-      "texte": "#### Une part d'hérédité\n\nDes différences **génétiques** expliqueraient une partie de la vulnérabilité au PTSD (30 à 40 %, taux hors examen).\n\n**Attention** : cela porte sur les différences **dans une population**. Un enfant n'a pas 30 à 40 % de risque parce que son parent a un PTSD.³\n\n#### Trois systèmes en jeu\n\n| Système | Rôle |\n|---|---|\n| **Sérotoninergique** | Régulation des **émotions** |\n| **Catécholaminergique**, surtout la **dopamine** | **Attention**, vigilance, éveil, sommeil |\n| **Cortisol** | Régulation du **stress** |\n\nIls ne fonctionneraient pas de la même façon chez les hommes et chez les femmes. Exemple : après l'événement, le **cortisol** serait plus élevé chez les femmes.¹",
+      "texte": "#### Une part d'hérédité\n\nDes différences **génétiques** expliqueraient une partie de la vulnérabilité au PTSD (30 à 40 %, taux hors examen).\n\n**Attention** : cela porte sur les différences **dans une population**. Un enfant n'a pas 30 à 40 % de risque parce que son parent a un PTSD.³\n\n#### Hypothèses neurobiologiques\n\n| Élément | Rôle |\n|---|---|\n| Système **sérotoninergique** | Régulation des **émotions** |\n| Système **catécholaminergique**, surtout la **dopamine** | **Attention**, vigilance, éveil, sommeil |\n| **Cortisol**, une hormone (explication ajoutée) | Régulation du **stress** |\n\nIls ne fonctionneraient pas de la même façon chez les hommes et chez les femmes. Exemple : après l'événement, le **cortisol** serait plus élevé chez les femmes.¹",
       "notions": [
         "PTR-C05-N13"
       ],
@@ -680,7 +680,7 @@
     {
       "id": "PTR-C05-N13",
       "titre": "Hypothèse neuropsychobiologique",
-      "definition": "Une part d'hérédité, et trois systèmes :\n① Sérotoninergique : émotions\n② Catécholaminergique (dopamine) : attention, vigilance, éveil, sommeil\n③ Cortisol : stress",
+      "definition": "Une part d'hérédité, et trois éléments :\n① Système sérotoninergique : émotions\n② Système catécholaminergique (surtout la dopamine) : attention, vigilance, éveil, sommeil\n③ Cortisol : stress",
       "idee_cle": "Émotions, vigilance, stress.",
       "sources": [
         "Facteurs dias 16-17"
@@ -739,7 +739,7 @@
     {
       "id": "PTR-C05-N17",
       "titre": "Construction sociale des réactions émotionnelles",
-      "definition": "Dans l'armée et la police, pas de différence de PTSD entre hommes et femmes.\nLes femmes y pratiquent la suppression émotionnelle.\nLe coût : des troubles psychosomatiques.",
+      "definition": "Dans l'armée et la police :\n① Pas de différence de PTSD entre hommes et femmes\n② Moins de PTSD que chez les femmes civiles\n③ Suppression émotionnelle, comme les hommes\nLe coût : des troubles psychosomatiques.",
       "idee_cle": "La différence n'est pas uniquement biologique.",
       "auteurs": [
         "Lilly et al. (2009)"
@@ -885,7 +885,7 @@
     {
       "id": "PTR-C05-N26",
       "titre": "Résilience : une interaction",
-      "definition": "① Environnement\n② Individu : ressources internes et externes\n③ Famille : affection, attachement sécure, soins\n④ Support social",
+      "definition": "① Environnement\n② Individu (ressources internes et externes)\n③ Famille : affection, attachement sécure, soins\n④ Support social",
       "idee_cle": "On n'est pas résilient tout seul.",
       "sources": [
         "Facteurs dias 41-42"
@@ -957,7 +957,7 @@
     {
       "id": "PTR-C05-N31",
       "titre": "Construction de sens",
-      "definition": "Stratégie de coping qui réconcilie :\n① le sens global : croyances sur un monde sûr et prévisible\n② le sens situationnel : l'épreuve d'un monde menaçant et incontrôlable",
+      "definition": "Stratégie de coping qui réconcilie :\n① le sens global : croyances sur un monde sécurisant et prévisible\n② le sens situationnel : l'épreuve d'un monde menaçant et incontrôlable",
       "idee_cle": "Réconcilier ce que l'on croyait et ce que l'on a vécu.",
       "sources": [
         "Facteurs dia 47"
@@ -1229,7 +1229,7 @@
       "id": "PTR-C05-Q009",
       "notion": "PTR-C05-N06",
       "type": "qcm",
-      "enonce": "Comment évolue la prévalence du PTSD dans l'année qui suit un événement intentionnel (Santiago et al., 2013) ?",
+      "enonce": "Après un événement intentionnel, comment évolue la prévalence du PTSD pendant la première année (Santiago et al., 2013) ?",
       "choix": [
         "Elle augmente avec le temps",
         "Elle diminue, puis se stabilise",
@@ -1237,7 +1237,7 @@
         "Elle augmente, puis diminue après trois mois"
       ],
       "bonne": 0,
-      "explication": "Elle augmente pendant toute l'année : douze mois après, elle est la plus haute.\nAprès un événement non intentionnel, elle est haute au début, puis elle diminue.",
+      "explication": "Intentionnel : elle augmente, et elle est la plus haute après douze mois.\nNon intentionnel, par exemple un accident : elle est haute au début, puis elle diminue.\nCes deux tendances sont celles du cours (section 5).\nL'article ajoute que, tous événements réunis, la prévalence diminue dans l'année. Ce n'est pas dans les dias.",
       "difficulte": 2,
       "source": "Facteurs dia 6",
       "origine": "generee",
@@ -1320,8 +1320,8 @@
       "notion": "PTR-C05-N11",
       "type": "flash",
       "enonce": "Quelle est la différence entre support social réel et support social perçu ?",
-      "reponse": "Réel : l'aide effectivement apportée par les proches.\nPerçu : le sentiment de pouvoir compter sur quelqu'un.",
-      "explication": "Attendre du soutien et ne pas le recevoir aggrave la détresse.",
+      "reponse": "Support réel :\nl'aide effectivement apportée par les proches\n\nSupport perçu :\nle sentiment de pouvoir compter sur quelqu'un",
+      "explication": "Une troisième notion compte : les attentes. Attendre du soutien et ne pas le recevoir aggrave la détresse (section 10).",
       "difficulte": 2,
       "source": "Notes d'une étudiante, p. 41 ; Facteurs dia 14",
       "origine": "generee"
@@ -1330,14 +1330,14 @@
       "id": "PTR-C05-Q016",
       "notion": "PTR-C05-N13",
       "type": "qcm",
-      "enonce": "Quel système est surtout impliqué dans l'attention, la vigilance, l'éveil et le sommeil ?",
+      "enonce": "Parmi les hypothèses neurobiologiques du cours, quel élément est surtout impliqué dans l'attention, la vigilance, l'éveil et le sommeil ?",
       "choix": [
         "Le système catécholaminergique",
         "Le système sérotoninergique",
         "Le cortisol"
       ],
       "bonne": 0,
-      "explication": "C'est le système catécholaminergique, surtout la dopamine.\nLa sérotonine régule les émotions, le cortisol régule le stress.",
+      "explication": "C'est le système catécholaminergique, surtout la dopamine (section 12).\nLe système sérotoninergique régule les émotions.\nLe cortisol régule le stress. Le cours ne l'appelle pas « système » : c'est une hormone (explication ajoutée).",
       "difficulte": 2,
       "source": "Facteurs dia 17",
       "origine": "generee"
@@ -1380,9 +1380,9 @@
       "id": "PTR-C05-Q019",
       "notion": "PTR-C05-N17",
       "type": "flash",
-      "enonce": "Dans l'armée et la police, qu'observe-t-on sur le PTSD des femmes, qui suggère que l'écart avec les hommes n'est pas uniquement biologique ?",
-      "reponse": "① Pas de différence de PTSD avec les hommes\n② Moins de PTSD que les femmes civiles",
-      "explication": "Le raisonnement : si tout venait de la biologie, ces femmes auraient autant de PTSD que les femmes civiles. Or elles en ont moins : l'apprentissage et le métier comptent.\nElles pratiquent la suppression émotionnelle, comme les hommes. Le coût : plus de troubles psychosomatiques.\nAutres explications non biologiques : type d'événement, support social, erreurs de diagnostic.",
+      "enonce": "Dans l'armée et la police, quels trois constats suggèrent que la différence de PTSD entre hommes et femmes n'est pas uniquement biologique ?",
+      "reponse": "① Pas de différence de PTSD avec les hommes\n② Moins de PTSD que les femmes civiles\n③ La même stratégie que les hommes : la suppression émotionnelle",
+      "explication": "Le raisonnement : si tout venait de la biologie, ces femmes auraient autant de PTSD que les femmes civiles. Or elles en ont moins : l'apprentissage et le métier comptent (section 15).\nLa suppression émotionnelle a un coût : plus de troubles psychosomatiques.\nAutres explications non biologiques : type d'événement, support social, erreurs de diagnostic.",
       "difficulte": 2,
       "source": "Facteurs dias 22-23",
       "origine": "generee",
@@ -1394,15 +1394,15 @@
       "id": "PTR-C05-Q020",
       "notion": "PTR-C05-N18",
       "type": "qcm",
-      "enonce": "Les femmes ressentent le même événement comme plus menaçant. Si l'on compare des hommes et des femmes qui ont ressenti la même menace, que devient l'écart de PTSD ?",
+      "enonce": "Selon la conclusion du cours, que devient la différence de PTSD entre hommes et femmes quand on tient compte de la menace ressentie ?",
       "choix": [
-        "Il augmente",
-        "Il s'inverse",
-        "Il disparaît",
-        "Il reste le même"
+        "Elle augmente",
+        "Elle s'inverse",
+        "Elle disparaît",
+        "Elle reste la même"
       ],
       "bonne": 2,
-      "explication": "Le cours le dit dans sa conclusion (section 16) : la différence disparaît quand on tient compte du ressenti, plus menaçant chez les femmes.\nÀ ne pas confondre : à événement de même type, l'écart demeure (section 13).",
+      "explication": "Les femmes ressentent le même événement comme plus menaçant. À menace ressentie égale, hommes et femmes ont autant de PTSD (section 16).\nÀ ne pas confondre : à événement de même type, la différence demeure (section 13).",
       "difficulte": 3,
       "source": "Facteurs dia 24",
       "origine": "generee"
@@ -1457,8 +1457,8 @@
       "notion": "PTR-C05-N26",
       "type": "flash",
       "enonce": "La résilience résulte d'une interaction entre quatre éléments : lesquels ?",
-      "reponse": "① L'environnement\n② L'individu, avec ses ressources internes et externes\n③ La famille\n④ Le support social",
-      "explication": "C'est la liste du cours : « Résilience : interaction entre… ».\nLa famille apporte le support émotionnel, l'affection et l'attachement sécure.",
+      "reponse": "① L'environnement\n② L'individu (ressources internes et externes)\n③ La famille\n④ Le support social",
+      "explication": "Repère : l'individu, et ce qui l'entoure (environnement, famille, support social).\nIndividu : sa capacité à utiliser les ressources internes et externes disponibles.\nLa famille apporte le support émotionnel, l'affection et l'attachement sécure.\nDétail en section 20.",
       "difficulte": 2,
       "source": "Facteurs dia 42",
       "origine": "generee"
@@ -1472,10 +1472,10 @@
         "Un processus automatique et inconscient",
         "Un processus conscient et volontaire",
         "Un trait de personnalité présent dès la naissance",
-        "Un symptôme du PTSD"
+        "Une capacité à s'adapter aux changements de la vie"
       ],
       "bonne": 1,
-      "explication": "Le coping est conscient et volontaire.\nIl sert à maîtriser, tolérer ou diminuer l'impact d'un événement menaçant.\nLa dissociation, elle, est automatique.",
+      "explication": "Le coping est un processus conscient et volontaire, pour maîtriser, tolérer ou diminuer l'impact d'un événement menaçant (section 21).\nAutomatique : c'est la dissociation.\nS'adapter aux changements de la vie : c'est la définition de la résilience (section 19).",
       "difficulte": 2,
       "source": "Facteurs dia 43",
       "origine": "generee"
@@ -1515,7 +1515,7 @@
       "type": "flash",
       "enonce": "La construction de sens est une stratégie de coping. Quels sont les deux sens qu'elle réconcilie ?",
       "reponse": "① Sens global : croire à un monde sécurisant et prévisible\n② Sens situationnel : l'épreuve d'un monde menaçant et incontrôlable",
-      "explication": "Avant, la personne croyait à un monde sûr. Le trauma lui montre l'inverse et déstructure ses croyances : elle doit réconcilier les deux.",
+      "explication": "Avant, la personne croyait à un monde sécurisant. Le trauma lui montre l'inverse et déstructure ses croyances : elle doit réconcilier les deux (section 23).\n« Sécurisant » est le mot du cours : un monde qui donne un sentiment de sécurité.",
       "difficulte": 2,
       "source": "Facteurs dia 47",
       "origine": "generee"
@@ -1526,7 +1526,7 @@
       "type": "flash",
       "enonce": "Quelles sont les trois stratégies de coping inefficaces, voire dangereuses ?",
       "reponse": "① Évitement\n② Addictions\n③ Isolement social",
-      "explication": "Elles soulagent à court terme et entretiennent les difficultés à long terme.",
+      "explication": "Elles soulagent à court terme et entretiennent les difficultés à long terme.\n« Addictions » est le mot du cours (section 23). Repère : consommer une substance n'est pas forcément une addiction, et une addiction peut exister sans substance (jeux d'argent, jeux vidéo).",
       "difficulte": 1,
       "source": "Facteurs dia 48",
       "origine": "generee"

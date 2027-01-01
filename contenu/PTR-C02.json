@@ -4,7 +4,7 @@
   "chapitre": "PTR-C02",
   "ordre": 2,
   "titre": "Définitions et diagnostic du trauma",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 40,
     "question": 38,
@@ -1225,26 +1225,26 @@
       "notion": "PTR-C02-N33",
       "type": "ouverte",
       "enonce": "Définissez le trauma de type I, le trauma de type II et le trauma complexe. Donnez un exemple pour chacun.",
-      "reponse_modele": "① Type I (Terr, 1991).\nUn événement isolé, imprévu et limité dans le temps.\nIl laisse des souvenirs détaillés et des peurs spécifiques, proches du tableau du DSM.\nExemple : un accident de voiture.\n\n② Type II (Terr, 1991).\nUne exposition répétée, prolongée et multiple à des événements extrêmes, le plus souvent interpersonnels.\nAux symptômes du type I s'ajoutent des mécanismes de défense : déni, refoulement, dissociation, rage détournée vers soi.\nLa personnalité change.\nExemple : des violences conjugales répétées.\n\n③ Trauma complexe (Cook, 2005 ; Courtois et Ford, 2013).\nUne double réalité : une exposition prolongée à des situations envahissantes, et des effets multiples et durables.\nIl est interpersonnel, implique souvent la trahison et survient à des périodes-clés du développement.\nExemple : un enfant maltraité pendant des années par le parent qui devait le protéger.",
+      "reponse_modele": "① Type I (Terr, 1991).\nUn événement isolé, imprévu et limité dans le temps.\nIl laisse des souvenirs détaillés et des peurs spécifiques, proches du tableau du DSM.\nExemple : un accident de voiture.\n\n② Type II (Terr, 1991).\nUne exposition répétée, prolongée et multiple à des événements extrêmes, le plus souvent interpersonnels.\nAux symptômes du type I s'ajoutent des mécanismes de défense : déni, refoulement, dissociation, rage détournée vers soi.\nLa personnalité change.\nExemple : des violences conjugales répétées.\n\n③ Trauma complexe (Cook et al., 2005 ; Courtois et Ford, 2013).\nUne double réalité : une exposition prolongée à des situations envahissantes, et des effets multiples et durables.\nIl est interpersonnel, implique souvent la trahison et survient à des périodes-clés du développement.\nExemple : un enfant maltraité pendant des années par le parent qui devait le protéger.",
       "criteres": [
         {
-          "texte": "Type I : isolé, imprévu, limité dans le temps",
+          "texte": "Type I : isolé, imprévu, limité dans le temps",
           "points": 2
         },
         {
-          "texte": "Type II : répété, prolongé, le plus souvent interpersonnel",
+          "texte": "Type II : répété, prolongé, le plus souvent interpersonnel",
           "points": 2
         },
         {
-          "texte": "Type II : mécanismes de défense et personnalité",
+          "texte": "Type II : mécanismes de défense et personnalité",
           "points": 1
         },
         {
-          "texte": "Complexe : exposition prolongée et effets durables",
+          "texte": "Complexe : exposition prolongée et effets durables",
           "points": 2
         },
         {
-          "texte": "Complexe : développement, trahison",
+          "texte": "Complexe : développement, trahison",
           "points": 1.5
         },
         {
@@ -1255,7 +1255,7 @@
       "longueur": "12 lignes environ",
       "explication": "Pour ne pas confondre type II et trauma complexe, ajoutez la période du développement, la trahison et l'effet durable.",
       "difficulte": 2,
-      "source": "BDQ janvier 2024, question 8 ; BDQ janvier 2025, question 7",
+      "source": "BDQ janvier 2024, question 8 ; BDQ janvier 2025, question 7",
       "origine": "examen",
       "refs": [
         "PTR-C02-R09",

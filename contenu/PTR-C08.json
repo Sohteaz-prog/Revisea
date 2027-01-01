@@ -4,7 +4,7 @@
   "chapitre": "PTR-C08",
   "ordre": 8,
   "titre": "Évaluation et aspects médico-légaux",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 19,
     "question": 21,
@@ -429,7 +429,7 @@
     {
       "id": "PTR-C08-N10",
       "titre": "Effets négatifs de l'implication",
-      "definition": "① Victimisation secondaire\n② Insatisfaction ou désaccord avec la décision\n③ Souffrances ravivées\n④ Participation perçue comme un acharnement, une vengeance ou la preuve que la victime n'est pas « guérie »",
+      "definition": "① Victimisation secondaire\n② Insatisfaction ou désaccord avec la décision\n③ Souffrances et émotions pénibles ravivées\n④ Participation mal perçue par l'entourage et le monde judiciaire : acharnement inutile, vengeance personnelle ou preuve que la victime n'est pas « guérie »",
       "idee_cle": "Chaque étape peut rouvrir la blessure.",
       "exemple": "Affaire Dutroux : la libération de Michelle Martin ravive la douleur des parents.",
       "sources": [
@@ -735,7 +735,7 @@
         "Un deuxième événement traumatique, causé par le même agresseur"
       ],
       "bonne": 1,
-      "explication": "La personne est victime de l'agresseur, puis de l'institution qui ne répond pas à ses attentes.\nCe n'est pas un second événement traumatique, ni une revictimisation, où la personne subit une nouvelle violence.\nLe traumatisme secondaire, lui, touche l'entourage ou les intervenants.\nCorrigé officiel inconnu : la réponse suit le cours et les votes.",
+      "explication": "Définition complète : la personne est d'abord victime de son agresseur, puis de l'institution judiciaire, qui n'est pas en mesure de répondre à ses attentes (section 3).\nCauses : absence d'information et manque de considération. Effet : son état s'aggrave.\nCe n'est pas un second événement traumatique, ni une revictimisation, où la personne subit une nouvelle violence (section 4).\nLe traumatisme secondaire, lui, touche l'entourage ou les intervenants (chapitre Trauma vicariant, section 2).\nCorrigé officiel inconnu : la réponse suit le cours et les votes.",
       "difficulte": 1,
       "source": "BDQ janvier 2026, QCM 22 ; Évaluation dia 6",
       "origine": "examen"
@@ -756,8 +756,8 @@
       "notion": "PTR-C08-N19",
       "type": "flash",
       "enonce": "Quelle est la différence entre revictimisation et victimisation secondaire ?",
-      "reponse": "Revictimisation : une personne déjà victime subit une nouvelle victimisation.\nVictimisation secondaire : l'institution répond mal à la victime, après le même événement.",
-      "explication": "Le cours relie la revictimisation à la dimension d'impuissance (Finkelhor et Browne, 1985), sans la définir ; la définition vient de l'INSPQ.",
+      "reponse": "Revictimisation :\nune nouvelle victimisation, donc un autre fait de violence\n\nVictimisation secondaire :\nle même événement, auquel l'institution répond mal",
+      "explication": "Revictimisation : elle touche une personne déjà victime. Exemple : un abus dans l'enfance, puis des violences conjugales à l'âge adulte.\nVictimisation secondaire : la victime manque d'information et de considération. Exemple : au commissariat, on doute de sa parole.\nLe cours relie la revictimisation à la dimension d'impuissance (Finkelhor et Browne, 1985), sans la définir ; la définition vient de l'INSPQ (Institut national de santé publique du Québec).\nDétail en section 4. Exemples ajoutés.",
       "difficulte": 2,
       "source": "Modèles dia 31 ; Évaluation dia 6",
       "origine": "generee",
@@ -821,8 +821,8 @@
       "notion": "PTR-C08-N18",
       "type": "flash",
       "enonce": "Pourquoi le psychologue ne doit-il ni pousser une victime à participer à la procédure judiciaire, ni l'en décourager ?",
-      "reponse": "① Participer peut l'aider : effet cathartique, être écoutée, aller au bout du processus\n② Participer peut lui nuire : symptômes accentués, victimisation secondaire, déceptions\n③ L'effet dépend de la victime et des conditions : les victimes sont très hétérogènes\n④ Le choix lui revient : cela renforce son autonomie",
-      "explication": "Le cours ne donne pas cette règle telle quelle : c'est un regroupement de ses idées, fait par Claude.\nEn classe, la question était posée : y a-t-il un sens à pousser une victime à porter plainte ? Ira-t-elle mieux après ?\nLe psy n'est pas l'avocat : il vise la souffrance, pas le procès. On décide au cas par cas, avec la personne.",
+      "reponse": "① Participer peut aider ou nuire\n② L'effet dépend de la victime et des conditions\n③ Le choix lui revient : cela renforce son autonomie",
+      "explication": "Aider ou nuire : ce sont les deux théories opposées sur la participation active (section 10).\nL'effet dépend de la victime : les victimes sont très hétérogènes. On décide au cas par cas, avec la personne.\nLe psychologue n'est pas l'avocat : il vise la souffrance, pas le procès (section 15).\nEn classe, la question était posée : y a-t-il un sens à pousser une victime à porter plainte ? Ira-t-elle mieux après ?\nLe cours ne donne pas cette règle telle quelle : c'est un regroupement de ses idées, fait par Claude.",
       "difficulte": 2,
       "source": "Évaluation dias 26-28, 32 ; Notes d'une étudiante, p. 16-17",
       "origine": "generee",
@@ -985,9 +985,9 @@
       "id": "PTR-C08-Q021",
       "notion": "PTR-C08-N10",
       "type": "flash",
-      "enonce": "Avant la libération d'un condamné, on peut demander l'avis de la victime (TAP). Quels sont les quatre effets négatifs possibles de cette implication ?",
-      "reponse": "① Une victimisation secondaire\n② Une insatisfaction, ou un désaccord avec la décision rendue\n③ Des souffrances et des émotions pénibles ravivées\n④ Une participation mal perçue : acharnement inutile, vengeance personnelle ou preuve qu'elle n'est pas « guérie »",
-      "explication": "TAP : tribunal de l'application des peines.\nLa victime est replongée dans l'affaire, pour un avis qui ne sera peut-être pas suivi. Exemple du cours : la libération de Michelle Martin.\nCes effets valent pour toute implication de la victime dans les décisions judiciaires.",
+      "enonce": "Quels sont les quatre effets négatifs possibles quand on implique une victime dans les décisions judiciaires ?",
+      "reponse": "① Victimisation secondaire\n② Insatisfaction ou désaccord avec la décision\n③ Souffrances et émotions pénibles ravivées\n④ Participation mal perçue par l'entourage et le monde judiciaire",
+      "explication": "Repère : les trois premiers touchent ce que la victime vit ; le dernier vient du regard des autres.\nMal perçue : on y voit un acharnement inutile, une vengeance personnelle ou la preuve qu'elle n'est pas « guérie ».\nExemple : avant de libérer un condamné, le TAP (tribunal de l'application des peines) peut demander l'avis de la victime. Elle est replongée dans l'affaire, pour un avis qui ne sera peut-être pas suivi. C'est le cas de la libération de Michelle Martin (section 9).",
       "difficulte": 2,
       "source": "Évaluation dias 21-23 ; Notes d'une étudiante, p. 79-80",
       "origine": "generee"
