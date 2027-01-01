@@ -4,26 +4,28 @@
   "chapitre": "REL-C08",
   "ordre": 8,
   "titre": "Rappels de psychologie systémique",
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
-    "notion": 14,
+    "notion": 15,
     "question": 10,
     "reference": 8
   },
   "cours": [
     {
       "titre": "1. À quoi sert ce chapitre, et les bases communes",
-      "texte": "Ce chapitre rappelle les notions de Bac 2 dont le cours de cette année se sert. Il se lit avant C01.\n\nIl vient des textes du dossier de Bac 2. Ce qui vient du cours de cette année est annoncé par « cette année ».\n\nLe cours de cette année propose **cinq lectures du symptôme** (C01, section 3). Chacune a ici sa section.\n\n#### Système et causalité circulaire\n\nUn système est un ensemble d'éléments en interaction dynamique. Ses quatre principes sont expliqués dans C01, section 2.\n\nDans une chaîne **linéaire**, A entraîne B, puis B entraîne C. Si le dernier élément renvoie au premier, le système devient **circulaire** : chacun agit sur l'autre et réagit à l'autre (C01, section 7).\n\n#### Rétroaction négative et rétroaction positive\n\nLa **rétroaction** (*feedback*) est une information sur ce que le système vient de produire, qui revient dans le système.\n\n- **Rétroaction négative** : elle **réduit l'écart** par rapport à une norme. Elle maintient l'état stable, ou homéostasie.\n- **Rétroaction positive** : elle **amplifie l'écart**. Elle conduit au changement, donc à une perte de stabilité.\n\n« Négative » ne veut pas dire mauvaise, et « positive » ne veut pas dire bonne. La vie demande à la fois de la stabilité et du changement.\n\n**Exemple** : un adolescent rentre trop tard. Ses parents le rappellent à l'ordre, et il rentre de nouveau à l'heure : la rétroaction est négative. Si chaque rappel le fait rentrer encore plus tard, l'écart grandit : la rétroaction est positive.\n\n#### Première et seconde cybernétique\n\nLa cybernétique étudie les systèmes qui se règlent par la rétroaction.\n\n- **Première cybernétique** : l'intervenant se voit comme un observateur neutre, extérieur à la famille. Les approches de Haley et de Minuchin en font partie.\n- **Seconde cybernétique**, ou cybernétique de second ordre : l'observateur fait partie de ce qu'il observe (C05, section 3).\n\n#### Où ça sert cette année\n\n- **C01, section 14** : la neutralité du thérapeute sert aussi à provoquer des rétroactions.\n- **C03, section 12** : on repère les boucles de rétroaction négative qui entretiennent un problème.\n- **C05, section 3** : on y étudie la cybernétique de second ordre.",
+      "texte": "Ce chapitre rappelle les notions de Bac 2 dont le cours de cette année se sert. Il se lit avant C01.\n\nIl vient des textes du dossier de Bac 2. Ce qui vient du cours de cette année est annoncé par « cette année ».\n\nLe cours de cette année propose **cinq lectures du symptôme** (C01, section 3). Chacune a ici sa section :\n\n1. la **théorie de la communication** : section 2\n2. l'**approche stratégique** : section 3\n3. l'**approche structurale** : section 4\n4. l'**approche contextuelle** : section 5\n5. l'**approche intergénérationnelle** de Bowen : section 6\n\nLa section 7 les compare, puis résume les notions de chacune dans un tableau.\n\n#### Système et causalité circulaire\n\nUn système est un ensemble d'éléments en interaction dynamique. Ses quatre principes sont expliqués dans C01, section 2.\n\nDans une chaîne **linéaire**, A entraîne B, puis B entraîne C. Si le dernier élément renvoie au premier, le système devient **circulaire** : chacun agit sur l'autre et réagit à l'autre (C01, section 7).\n\n![Schéma ajouté : une chaîne de A à C, puis un cercle où C renvoie à A](images/REL-C08-F02.svg)\n\n**Exemple** : plus une mère surveille son fils, plus il se cache. Plus il se cache, plus elle le surveille. Chacun est à la fois la cause et l'effet (explication ajoutée).\n\n#### Rétroaction négative et rétroaction positive\n\nLa **rétroaction** (*feedback*) est ce qui ferme le cercle : une information sur ce que le système vient de produire **revient dans le système**.\n\n- **Rétroaction négative** : elle **réduit l'écart** par rapport à une norme. Elle maintient l'état stable, ou homéostasie.\n- **Rétroaction positive** : elle **amplifie l'écart**. Elle conduit au changement, donc à une perte de stabilité.\n\n« Négative » ne veut pas dire mauvaise, et « positive » ne veut pas dire bonne. La vie demande à la fois de la stabilité et du changement.\n\n![Schéma ajouté : deux boucles. Dans la première, l'écart à la norme diminue ; dans la seconde, il grandit](images/REL-C08-F03.svg)\n\n**Comment lire le schéma** : la norme est l'heure prévue, et l'écart est le retard.\n\n**Exemple** : un adolescent rentre trop tard. Ses parents le rappellent à l'ordre, et il rentre de nouveau à l'heure : la rétroaction est négative. Si chaque rappel le fait rentrer encore plus tard, l'écart grandit : la rétroaction est positive (explication ajoutée).\n\n#### Première et seconde cybernétique\n\nLa **cybernétique** étudie les systèmes qui se règlent par la rétroaction. Un thermostat en est un exemple simple : s'il fait trop froid, le chauffage démarre ; à la bonne température, il s'arrête (explication ajoutée).\n\n- **Première cybernétique** : l'intervenant se voit comme un observateur neutre, extérieur à la famille. Les approches de Haley et de Minuchin en font partie.\n- **Seconde cybernétique**, ou cybernétique de second ordre : l'intervenant fait partie du **système qu'il observe**. Dès qu'il rencontre la famille, il l'influence, et elle l'influence (C05, section 3).²\n\n![Schéma ajouté : l'intervenant est hors du système, puis dans le système](images/REL-C08-F04.svg)\n\n#### Relier les trois idées\n\n- La **circularité** est la forme du système : un cercle.\n- La **rétroaction** est l'information qui circule dans ce cercle.\n- La **cybernétique** est l'étude de ces cercles. La seconde y place aussi l'intervenant.\n\nCe résumé ne vient pas des textes (explication ajoutée).\n\n#### Où ça sert cette année\n\n- **C01, section 14** : la neutralité du thérapeute sert aussi à provoquer des rétroactions.\n- **C03, section 12** : on repère les boucles de rétroaction négative qui entretiennent un problème.\n- **C05, section 3** : on y étudie la cybernétique de second ordre.",
       "notions": [
-        "REL-C08-N01"
+        "REL-C08-N01",
+        "REL-C08-N15"
       ],
       "sources": [
         "REL, Rappel des fondamentaux, dias 10-12",
         "REL, Approche systémique, dia 26",
         "REL, Dimension épistémologique, dia 10",
         "REL, Tentatives de solution, dia 5",
-        "Bac 2, Watzlawick, Beavin et Jackson, Une logique de la communication, p. 25-26",
-        "Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 218 et 229"
+        "Bac 2, Watzlawick, Beavin et Jackson, Une logique de la communication, p. 24-26",
+        "Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 218 et 229",
+        "² Synthèse de Mammano, 2026-2027, chapitre 5"
       ],
       "refs": [
         "REL-C08-R01",
@@ -32,7 +34,7 @@
     },
     {
       "titre": "2. Théorie de la communication (Watzlawick, Bateson)",
-      "texte": "#### L'idée centrale\n\nOn étudie ce qui est **observable** : les messages échangés entre les personnes, ici et maintenant. Tout comportement a valeur de message, même le silence : « on ne peut pas ne pas communiquer » (Watzlawick et al., 1967).\n\n#### Contenu, relation et métacommunication\n\nTout message a deux aspects :\n\n1. le **contenu** : l'information transmise\n2. la **relation** : la façon dont il faut comprendre cette information\n\n« Ceci est un ordre » ou « je plaisantais » portent sur la relation. C'est de la **métacommunication** : on communique sur la communication. C'est une condition d'une bonne communication.\n\n#### Digital, analogique et « traduction »\n\n| Digital | Analogique |\n|---|---|\n| Il passe par les **mots**. | Il passe par presque tout le **non-verbal** : posture, gestes, mimique, ton de la voix. |\n| Il transmet surtout le **contenu**. | Il transmet surtout la **relation**. |\n| Il est précis, mais pauvre pour parler de la relation. | Il parle bien de la relation, mais il est **ambigu** : des larmes peuvent dire la tristesse ou la joie. |\n\nNous devons sans cesse **traduire** l'un dans l'autre, et c'est difficile dans les deux sens. Cela aide à comprendre les erreurs de « traduction » citées cette année parmi les communications pathologiques.\n\n#### Ponctuation\n\nLa **ponctuation** est la façon dont chacun découpe la suite des échanges, en décidant où elle commence.\n\n**Exemple** : un mari dit qu'il se replie parce que sa femme le critique. Sa femme dit qu'elle le critique parce qu'il se replie. Chacun voit son comportement comme une simple réponse.\n\nL'erreur est de croire que la suite a un commencement. Le conflit dure tant que le couple n'arrive pas à métacommuniquer.\n\n#### Double contrainte\n\nOn dit aussi **double lien** (*double bind* ; Bateson, Jackson, Haley et Weakland, 1956). Elle réunit cinq caractéristiques :\n\n1. Elle lie **au moins deux personnes**, dans une relation importante.\n2. L'expérience **se répète**.\n3. Un **premier message**, en général verbal, demande quelque chose.\n4. Un **second message** le contredit, à un autre niveau, par exemple non verbal.\n5. Il est **impossible d'échapper** à la situation.\n\n**Exemple** : une mère gronde son enfant en lui souriant avec affection. L'enfant ne sait pas à quel message se fier, et il ne peut pas en parler.\n\n**Double contrainte ou dilemme ?** Dans un dilemme, deux désirs opposés sont **sur le même plan** : le choix est très difficile. Dans la double contrainte, les deux messages sont sur des **plans différents** : aucun choix n'est adéquat.\n\nLa double contrainte ne suffit pas à expliquer un trouble. Relier un problème de communication à un type de pathologie est une vision réductrice.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : ce sont la double contrainte et les erreurs de « traduction ».\n- **C03, section 12** : le patient est pris dans la « cage du double lien », entre le problème et la solution tentée.\n- **C03, section 16** : le couple se bloque sur l'origine du cercle vicieux, ce qui rappelle la ponctuation.\n- **C04, section 3** : la métacommunication fait partie de la résolution de problèmes dans le couple.\n- **C04, sections 13 et 15** : la séduction et l'imbroglio passent par l'analogique.\n- **C05, section 6** : Elkaïm décrit la double contrainte réciproque dans le couple.\n- **C06, section 12** : la personne déprimée vit un dilemme. Le cours n'y parle pas de double contrainte.",
+      "texte": "#### L'idée centrale\n\nOn étudie ce qui est **observable** : les messages échangés entre les personnes, ici et maintenant. Tout comportement a valeur de message, même le silence : « on ne peut pas ne pas communiquer » (Watzlawick et al., 1967).\n\n#### Contenu, relation et métacommunication\n\nTout message a deux aspects :\n\n1. le **contenu** : l'information transmise\n2. la **relation** : la façon dont il faut comprendre cette information\n\n« Ceci est un ordre » ou « je plaisantais » portent sur la relation. C'est de la **métacommunication** : on communique sur la communication. C'est une condition d'une bonne communication.\n\n#### Digital, analogique et « traduction »\n\n| Digital | Analogique |\n|---|---|\n| Il passe par les **mots**. | Il passe par presque tout le **non-verbal** : posture, gestes, mimique, ton de la voix. |\n| Il transmet surtout le **contenu**. | Il transmet surtout la **relation**. |\n| Il est précis, mais pauvre pour parler de la relation. | Il parle bien de la relation, mais il est **ambigu** : des larmes peuvent dire la tristesse ou la joie. |\n\nNous devons sans cesse **traduire** l'un dans l'autre, et c'est difficile dans les deux sens. Cela aide à comprendre les erreurs de « traduction » citées cette année parmi les communications pathologiques (explication ajoutée).\n\n#### Ponctuation\n\nLa **ponctuation** est la façon dont chacun découpe la suite des échanges, en décidant où elle commence.\n\n**Exemple** : un mari dit qu'il se replie parce que sa femme le critique. Sa femme dit qu'elle le critique parce qu'il se replie. Chacun voit son comportement comme une simple réponse.\n\n![Schéma ajouté : un cercle entre « il se replie » et « elle le critique »](images/REL-C08-F05.svg)\n\nL'erreur est de croire que la suite a un commencement. Le conflit dure tant que le couple n'arrive pas à métacommuniquer.\n\n#### Double contrainte\n\nOn dit aussi **double lien** (*double bind* ; Bateson, Jackson, Haley et Weakland, 1956). Elle réunit cinq caractéristiques :\n\n1. Elle lie **au moins deux personnes**, dans une relation importante.\n2. L'expérience **se répète**.\n3. Un **premier message**, en général verbal, demande quelque chose.\n4. Un **second message** le contredit, à un autre niveau, par exemple non verbal.\n5. Il est **impossible d'échapper** à la situation.\n\nRepère : 1 et 2 donnent le cadre, 3 et 4 sont les deux messages, et 5 ferme la sortie (explication ajoutée).\n\n**Exemple** : une mère gronde son enfant en lui souriant avec affection. L'enfant ne sait pas à quel message se fier, et il ne peut pas en parler.\n\n![Schéma ajouté : deux messages contradictoires de la mère arrivent à l'enfant, dans un cadre fermé](images/REL-C08-F06.svg)\n\n**Double contrainte ou dilemme ?** Dans un dilemme, deux désirs opposés sont **sur le même plan** : le choix est très difficile. Dans la double contrainte, les deux messages sont sur des **plans différents** : aucun choix n'est adéquat.\n\nLa double contrainte ne suffit pas à expliquer un trouble. Relier un problème de communication à un type de pathologie est une vision réductrice.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : ce sont la double contrainte et les erreurs de « traduction ».\n- **C01, section 14** : les questions sur un tiers invitent à méta-communiquer.\n- **C03, section 12** : le patient est pris dans la « cage du double lien », entre le problème et la solution tentée.\n- **C03, section 16** : le couple se bloque sur l'origine du cercle vicieux, ce qui rappelle la ponctuation (explication ajoutée).\n- **C04, section 3** : la métacommunication fait partie de la résolution de problèmes dans le couple.\n- **C04, sections 13 et 15** : la séduction et l'imbroglio passent par l'analogique.\n- **C05, section 6** : Elkaïm décrit la double contrainte réciproque dans le couple.\n- **C05, section 16** : les sculpturations utilisent le langage analogique.\n- **C06, section 12** : la personne déprimée vit un dilemme, et non une double contrainte.",
       "notions": [
         "REL-C08-N02",
         "REL-C08-N03",
@@ -43,7 +45,8 @@
         "REL, Rappel des fondamentaux, dia 12",
         "REL, Axe interactionnel, dias 6, 25 et 31",
         "REL, Dimension épistémologique, dia 15",
-        "REL, Dépression, dia 26",
+        "REL, Dépression et systèmes, dia 26",
+        "REL, Dimension épistémologique, dia 35",
         "REL, Tentatives de solution, dias 5, 17 et 18",
         "Bac 2, Watzlawick, Beavin et Jackson, Une logique de la communication, p. 46-57 et 60-65",
         "Bac 2, Albernhe et Albernhe (2014), p. 69-73"
@@ -56,17 +59,18 @@
     },
     {
       "titre": "3. Approche stratégique (Palo Alto, Haley)",
-      "texte": "#### L'idée centrale\n\nLe patient est **bloqué dans une seule façon de voir** les choses. Il répète donc la même solution inadéquate, et cette répétition crée la souffrance.\n\nSes réactions et celles de son entourage entretiennent le problème. Cette année, ce sont les **tentatives de solution** : C03 les explique en détail (sections 11 à 17).\n\n**Exemple** : l'entourage secoue une personne déprimée pour qu'elle réagisse. Cela n'apporte que rarement une guérison. Si un thérapeute la secoue à son tour, il répète une solution qui a déjà échoué.\n\n#### Faire autrement, plutôt que faire davantage\n\n- **Faire davantage** : on augmente ses efforts, au même niveau.\n- **Faire autrement** : on change de niveau.\n\nL'image du texte est celle d'une voiture. Pour rouler plus vite, on passe les vitesses une à une. Une fois en cinquième, il faut changer de moteur ou de voiture.\n\n« Faire autrement » se rapproche du changement de type 2, expliqué dans C03, section 17.\n\n#### Deux outils du thérapeute\n\n1. **La prescription** : c'est une tâche à faire entre les séances, pour produire un changement.\n2. **Le recadrage** : le thérapeute propose une autre façon de voir le problème, qui permet d'entrevoir des solutions.\n\n> **Complément (Albernhe et Albernhe, 2014)** : cette année, le thérapeute est directif et influence directement le patient. Le texte de Bac 2 ajoute une « position basse » : le thérapeute montre que le patient détient lui-même la clé de la solution. Il garde pourtant la maîtrise du cadre. Les deux idées sont compatibles ; pour l'examen, retenir la directivité.\n\n#### Le symptôme selon Haley\n\nPour Haley, le symptôme est une **communication**. Il apparaît quand la famille a eu du mal à gérer un changement exigé par une **transition du cycle de vie**.\n\n#### Où ça sert cette année\n\n- **C02, sections 8 et 10** : on y étudie les transitions de la vie familiale et le symptôme.\n- **C03, sections 11 à 17** : c'est le modèle de Palo Alto. Le recadrage est à la section 16.\n- **C04, section 9** : Haley décrit le triangle pervers. Le dossier de Bac 2 n'en parle pas.",
+      "texte": "#### L'idée centrale\n\nLe patient est **bloqué dans une seule façon de voir** les choses. Il répète donc la même solution inadéquate, et cette répétition crée la souffrance.\n\nSes réactions et celles de son entourage entretiennent le problème. Cette année, ce sont les **tentatives de solution** : C03 les explique en détail (sections 11 à 17).\n\n**Exemple** : l'entourage secoue une personne déprimée pour qu'elle réagisse. Cela n'apporte que rarement une guérison. Si un thérapeute la secoue à son tour, il répète une solution qui a déjà échoué.\n\n#### Faire autrement, plutôt que faire davantage\n\n- **Faire davantage** : on augmente ses efforts, au même niveau.\n- **Faire autrement** : on change de niveau.\n\nL'image du texte est celle d'une voiture. Pour rouler plus vite, on passe les vitesses une à une. Une fois en cinquième, il faut changer de moteur ou de voiture.\n\n#### Changement de type 1 et changement de type 2\n\nUne lecture de cette année, Vitry et al. (2024), parle de changement de type 2. Voici les deux types :\n\n- **Changement de type 1** : on change quelque chose **dans** le système, mais ses règles restent les mêmes. C'est « plus de la même chose ».²\n- **Changement de type 2** : on change les **règles** du système. C'est lui que vise surtout la thérapie (C03, section 17).\n\n« Faire davantage » correspond donc au type 1, et « faire autrement » au type 2 (explication ajoutée).\n\n![Schéma ajouté : la même solution avec plus d'efforts ramène au problème ; faire autrement fait sortir du cercle](images/REL-C08-F07.svg)\n\n**Exemple** : un adolescent rentre toujours trop tard. Type 1 : ses parents le punissent plus fort. Type 2 : ils décident avec lui d'une nouvelle règle pour les sorties (explication ajoutée).\n\n#### Deux outils du thérapeute\n\n1. **La prescription** : c'est une tâche à faire entre les séances, pour produire un changement.\n2. **Le recadrage** : le thérapeute propose une autre façon de voir le problème, qui permet d'entrevoir des solutions.\n\n> **Complément (Albernhe et Albernhe, 2014)** : cette année, le thérapeute est directif et influence directement le patient. Le texte de Bac 2 ajoute une « position basse » : le thérapeute montre que le patient détient lui-même la clé de la solution. Il garde pourtant la maîtrise du cadre. Les deux idées sont compatibles ; pour l'examen, retenir la directivité.\n\n#### Le symptôme selon Haley\n\nPour Haley, le symptôme est une **communication**. Il apparaît quand la famille a eu du mal à gérer un changement exigé par une **transition du cycle de vie**.\n\n#### Où ça sert cette année\n\n- **C02, sections 8 et 10** : on y étudie les transitions de la vie familiale et le symptôme.\n- **C03, sections 11 à 17** : c'est le modèle de Palo Alto. Le recadrage est à la section 16.\n- **C04, section 9** : Haley décrit le triangle pervers. Le dossier de Bac 2 n'en parle pas.",
       "notions": [
         "REL-C08-N06"
       ],
       "sources": [
         "REL, Rappel des fondamentaux, dia 12",
         "REL, Tentatives de solution, dias 3-6 et 18",
-        "REL, Cycle de vie, dias 17-22",
+        "REL, Dimension développementale, dias 17-22",
         "REL, Axe interactionnel, dia 18",
         "Bac 2, Albernhe et Albernhe (2014), p. 74-77",
-        "Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 218-219"
+        "Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 218-219",
+        "² Synthèse de Mammano, 2026-2027, lecture de Vitry et al. (2024)"
       ],
       "refs": [
         "REL-C08-R02",
@@ -75,7 +79,7 @@
     },
     {
       "titre": "4. Approche structurale (Minuchin)",
-      "texte": "#### L'idée centrale\n\nUne famille a une **structure**. Le symptôme est **maintenu par cette structure**, et il en fait partie. Pour le comprendre, on regarde comment la famille est organisée.\n\n#### Quatre concepts de base (Minuchin, 1974)\n\n1. **Structure** : c'est le canevas qui organise les interactions. Leurs séquences sont prévisibles, et souvent implicites.\n2. **Règles** : certaines sont générales, comme la hiérarchie entre parents et enfants. D'autres sont propres à la famille.\n3. **Sous-systèmes** : ce sont l'individu, le couple conjugal, le couple parental et la fratrie.\n4. **Frontières** : ce sont les règles qui disent **qui participe** à un sous-système, et comment.\n\nLa **hiérarchie** correspond aux niveaux de responsabilité. Les parents ont la responsabilité de protéger les enfants et de décider.\n\n#### Trois types de frontières\n\n![Trois types de frontières selon Minuchin : rigide, claire, diffuse](images/REL-C08-F01.svg)\n\n- **Frontière claire** : chacun a sa place, sans être coupé des autres. C'est la zone de normalité.\n- **Frontière diffuse** : la famille est **enchevêtrée**. L'appartenance est forte, l'autonomie est faible. La tension de l'un gagne très vite les autres.\n- **Frontière rigide** : la famille est **désengagée**. Chacun peut être autonome, mais l'appartenance est fragile. On ne demande pas d'aide, et la famille tend à ne pas réagir.\n\n#### Alliance et coalition\n\nUne **alliance** rapproche des membres de la famille. Elle devient une **coalition** quand elle est dirigée **contre** un autre membre.\n\n#### Exemple : la famille Robin\n\nPierre, 18 ans, accumule les échecs scolaires. La mère et les enfants forment une coalition contre le père.\n\nL'inquiétude commune pour Pierre **dévie** le conflit du couple. Ses difficultés sont donc maintenues par la structure. La famille paraît incapable de s'adapter à l'adolescence des enfants.\n\n> **Complément (Goldbeter-Merinfeld, 1995)** : le « patient désigné » est la personne qui porte le symptôme de la famille. Dans la triade déviation / soutien (C04, section 10), c'est l'enfant que ses parents présentent comme malade.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : c'est la « confusion dans les relations et les frontières ».\n- **C01, section 14** : le thérapeute neutre observe les alliances et les coalitions.\n- **C02, section 6** : les frontières deviennent plus flexibles à l'adolescence.\n- **C03, section 14** : l'alcool rend les frontières externes très rigides, et les frontières internes dispersées.\n- **C04, section 10** : Minuchin décrit la déviation du conflit conjugal.\n- **C07, section 3** : avec des frontières diffuses, l'enfant devient le confident d'un parent.",
+      "texte": "#### L'idée centrale\n\nUne famille a une **structure**. Le symptôme est **maintenu par cette structure**, et il en fait partie. Pour le comprendre, on regarde comment la famille est organisée.\n\n#### Quatre concepts de base (Minuchin, 1974)\n\n1. **Structure** : c'est le canevas qui organise les interactions. Leurs séquences sont prévisibles, et souvent implicites.\n2. **Règles** : certaines sont générales, comme la hiérarchie entre parents et enfants. D'autres sont propres à la famille.\n3. **Sous-systèmes** : ce sont l'individu, le couple conjugal, le couple parental et la fratrie.\n4. **Frontières** : ce sont les règles qui disent **qui participe** à un sous-système, et comment.\n\nRepère : la structure est l'ensemble, les règles la font tenir, les sous-systèmes sont ses parties, et les frontières délimitent ces parties (explication ajoutée).\n\nLa **hiérarchie** correspond aux niveaux de responsabilité. Les parents ont la responsabilité de protéger les enfants et de décider.\n\n#### Trois types de frontières\n\n![Trois types de frontières selon Minuchin : rigide, claire, diffuse](images/REL-C08-F01.svg)\n\n- **Frontière claire** : chacun a sa place, sans être coupé des autres. C'est la zone de normalité.\n- **Frontière diffuse** : la famille est **enchevêtrée**. L'appartenance est forte, l'autonomie est faible. La tension de l'un gagne très vite les autres.\n- **Frontière rigide** : la famille est **désengagée**. Chacun peut être autonome, mais l'appartenance est fragile. On ne demande pas d'aide, et la famille tend à ne pas réagir.\n\n#### Alliance et coalition\n\nUne **alliance** rapproche des membres de la famille. Elle devient une **coalition** quand elle est dirigée **contre** un autre membre.\n\n#### Exemple : la famille Robin\n\nPierre, 18 ans, accumule les échecs scolaires. La mère et les enfants forment une coalition contre le père.\n\nL'inquiétude commune pour Pierre **dévie** le conflit du couple. Ses difficultés sont donc maintenues par la structure. La famille paraît incapable de s'adapter à l'adolescence des enfants.\n\n> **Complément (Goldbeter-Merinfeld, 1995)** : le « patient désigné » est la personne qui porte le symptôme de la famille. Dans la triade déviation / soutien (C04, section 10), c'est l'enfant que ses parents présentent comme malade.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : c'est la « confusion dans les relations et les frontières ».\n- **C01, section 14** : le thérapeute neutre observe les alliances et les coalitions.\n- **C02, section 6** : les frontières deviennent plus flexibles à l'adolescence.\n- **C03, section 14** : l'alcool rend les frontières externes très rigides, et les frontières internes dispersées.\n- **C04, section 10** : Minuchin décrit la déviation du conflit conjugal.\n- **C07, section 3** : avec des frontières diffuses, l'enfant devient le confident d'un parent.",
       "notions": [
         "REL-C08-N07",
         "REL-C08-N08"
@@ -83,7 +87,7 @@
       "sources": [
         "REL, Rappel des fondamentaux, dia 12",
         "REL, Approche systémique, dia 26",
-        "REL, Cycle de vie, dia 12",
+        "REL, Dimension développementale, dia 12",
         "REL, Axe interactionnel, dias 19 et 40",
         "REL, Tentatives de solution, dia 10",
         "Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 219-225 et 230-232"
@@ -95,7 +99,7 @@
     },
     {
       "titre": "5. Approche contextuelle (Boszormenyi-Nagy)",
-      "texte": "#### L'idée centrale\n\nLes relations proches tiennent par la **confiance** et la **justice**. Chacun tient compte de ce qu'il a donné et de ce qu'il a reçu. C'est l'**éthique relationnelle**, qu'on entend dans « C'est injuste » ou « Tu me le dois bien ».\n\n#### Balance et « injustice »\n\nCe que je reçois me donne une **dette**. Ce que je donne me donne un **mérite**. Cette année, on parle de dettes et de crédits, dans la « balance de justice » de chacun.\n\nIl y a **injustice** quand une personne est lésée entre ce qu'elle a donné et ce qu'elle a reçu. Elle est en droit d'attendre une compensation. Si elle la cherche auprès de **tiers innocents**, comme son conjoint ou ses enfants, elle crée une nouvelle injustice. Le texte parle de **légitimité destructrice**, qui peut se transmettre d'une génération à l'autre.\n\n**Exemple** : un père a lutté toute sa vie contre un lourd handicap. Il reproche à sa fille de renoncer à avoir un enfant. Il attend d'elle une compensation pour l'injustice qu'il a subie.\n\n#### Loyautés\n\n- **Loyauté verticale** : elle lie parents et enfants. Même déniée, elle ne se rompt pas.\n- **Loyauté horizontale** : cette année, c'est celle du système conjugal.\n- **Loyauté invisible** : quand une personne ne peut pas être ouvertement loyale à ses origines, sa loyauté agit **à son insu** sur ses autres relations.\n- **Conflit de loyauté** : la personne est prise entre deux loyautés.\n- **Loyauté clivée** : c'est une forme grave de ce conflit. Être loyal à un parent, c'est trahir l'autre.\n\n**Exemple de loyauté invisible** : Stefano a rompu avec sa famille, qui voulait tout contrôler. Son contrôle sur sa femme **peut** être lu comme une loyauté à cette famille.\n\n**Exemple de loyauté clivée** : Laura, 6 ans, a des parents séparés en guerre. Tout ce qu'elle a aimé chez l'un déplaît à l'autre. Elle choisit de ne plus rien dire.\n\n#### Parentification\n\nUne personne en investit une autre comme parent. Quand c'est un adulte et un enfant, la hiérarchie des générations **s'inverse** : l'enfant devient le parent de son parent.\n\n> **Écart avec la source (Meynckens-Fourez et Henriquet-Duhamel, 2005)** : cette année, la parentification est citée parmi ce qui perturbe les frontières et transmet des façons pathogènes de gérer les émotions. Le texte de Bac 2 la voit dans toute relation parent-enfant. Elle devient destructrice quand elle est excessive et que personne ne reconnaît les efforts de l'enfant. Pour l'examen, retenir l'effet pathogène.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : c'est l'« injustice » au niveau de l'éthique relationnelle.\n- **C04, section 7** : la parentification fait partie des frontières familiales perturbées.\n- **C05, section 2** : c'est la théorie des loyautés invisibles.\n- **C05, section 14** : une loyauté implicite peut faire répéter un script familial.\n- **C06, section 5** : les attentes des parents créent des liens de loyauté.\n- **C07, sections 3 et 8** : on y trouve le conflit de loyauté et la parentification après une séparation.",
+      "texte": "#### L'idée centrale\n\nLes relations proches tiennent par la **confiance** et la **justice**. Chacun tient compte de ce qu'il a donné et de ce qu'il a reçu. C'est l'**éthique relationnelle**, qu'on entend dans « C'est injuste » ou « Tu me le dois bien ».\n\n#### Balance et « injustice »\n\nCe que je reçois me donne une **dette**. Ce que je donne me donne un **mérite**. Cette année, on parle de dettes et de crédits, dans la « balance de justice » de chacun.\n\nIl y a **injustice** quand une personne est lésée entre ce qu'elle a donné et ce qu'elle a reçu. Elle est en droit d'attendre une compensation. Si elle la cherche auprès de **tiers innocents**, comme son conjoint ou ses enfants, elle crée une nouvelle injustice. Le texte parle de **légitimité destructrice**, qui peut se transmettre d'une génération à l'autre.\n\n**Exemple** : un père a lutté toute sa vie contre un lourd handicap. Il reproche à sa fille de renoncer à avoir un enfant. Il attend d'elle une compensation pour l'injustice qu'il a subie.\n\n#### Loyautés\n\n- **Loyauté verticale** : elle lie parents et enfants. Même déniée, elle ne se rompt pas.\n- **Loyauté horizontale** : cette année, c'est celle du **système conjugal**, donc du couple.\n- **Loyauté invisible** : quand une personne ne peut pas être ouvertement loyale à ses origines, sa loyauté agit **à son insu** sur ses autres relations.\n- **Conflit de loyauté** : la personne est prise entre deux loyautés.\n- **Loyauté clivée** : c'est une forme grave de ce conflit. Être loyal à un parent, c'est trahir l'autre.\n\nRepère : les deux premières disent **envers qui** on est loyal, les trois suivantes disent ce qui peut **mal tourner** (explication ajoutée).\n\n![Schéma ajouté : loyauté verticale entre parents et enfant, loyauté horizontale dans le couple](images/REL-C08-F08.svg)\n\n**Et la fratrie ?** Le cours et les textes de Bac 2 n'en parlent pas. Hors du cours, la loyauté horizontale s'étend aux personnes auxquelles on s'attache : un frère ou une sœur peut donc en faire partie (explication ajoutée). À l'examen, écris « système conjugal ».\n\n**Exemple de loyauté invisible** : Stefano a rompu avec sa famille, qui voulait tout contrôler. Son contrôle sur sa femme **peut** être lu comme une loyauté à cette famille.\n\n**Exemple de loyauté clivée** : Laura, 6 ans, a des parents séparés en guerre. Tout ce qu'elle a aimé chez l'un déplaît à l'autre. Elle choisit de ne plus rien dire.\n\n#### Parentification\n\n**Parentifier** quelqu'un, c'est lui donner la place d'un parent : on attend de lui des soins et de la protection.\n\nD'habitude, l'adulte prend soin de l'enfant. Quand un adulte parentifie un enfant, la hiérarchie des générations **s'inverse** : l'enfant devient le parent de son parent.\n\n![Schéma ajouté : le parent prend soin de l'enfant, puis l'enfant prend soin du parent](images/REL-C08-F09.svg)\n\n**Exemple** : Frédéric, 15 ans, a été pendant des années le confident et le défenseur de sa mère.\n\n> **Écart avec la source (Meynckens-Fourez et Henriquet-Duhamel, 2005)** : cette année, la parentification est citée parmi ce qui perturbe les frontières et transmet des façons pathogènes de gérer les émotions. Le texte de Bac 2 la voit dans toute relation parent-enfant. Elle devient destructrice quand elle est excessive et que personne ne reconnaît les efforts de l'enfant. Pour l'examen, retenir l'effet pathogène.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : c'est l'« injustice » au niveau de l'éthique relationnelle.\n- **C04, section 7** : la parentification fait partie des frontières familiales perturbées.\n- **C05, section 2** : c'est la théorie des loyautés invisibles.\n- **C05, section 14** : une loyauté implicite peut faire répéter un script familial.\n- **C06, section 5** : les attentes des parents créent des liens de loyauté.\n- **C07, sections 3 et 8** : on y trouve le conflit de loyauté et la parentification après une séparation.",
       "notions": [
         "REL-C08-N09",
         "REL-C08-N10",
@@ -105,7 +109,7 @@
         "REL, Rappel des fondamentaux, dia 12",
         "REL, Dimension épistémologique, dias 7 et 33",
         "REL, Axe interactionnel, dias 14, 40 et 48",
-        "REL, Dépression, dia 16",
+        "REL, Dépression et systèmes, dia 16",
         "Bac 2, Ducommun-Nagy (1995), La thérapie contextuelle, p. 102-104 et 109-111",
         "Bac 2, Meynckens-Fourez et Henriquet-Duhamel (2005), p. 153-156"
       ],
@@ -116,7 +120,7 @@
     },
     {
       "titre": "6. Approche intergénérationnelle (Bowen)",
-      "texte": "#### L'idée centrale\n\nLa famille est une **unité émotionnelle**. Deux variables influencent le plus son fonctionnement : la **différenciation de soi** et l'**angoisse**.\n\n#### Différenciation et fusion\n\nLa **différenciation de soi** est la capacité de rester soi-même dans une relation proche. Elle va de pair avec la capacité de **distinguer** ce qui vient de l'émotion et ce qui vient de la réflexion.\n\nCette année, le cours décrit un processus : une **séparation progressive**, qui demande un effort constant de définition de soi.\n\nSon contraire est la **fusion** : les personnes se mélangent pour former un soi commun. Quand cela concerne la famille, Bowen parle de **masse indifférenciée du Moi familial**.\n\nBowen place chaque personne sur une échelle de 0 à 100 :\n\n- **Différenciation faible** : la personne peut fonctionner assez bien tant que tout va bien. Quand l'angoisse monte, ses réactions sont surtout émotionnelles et automatiques.\n- **Différenciation élevée** : ses réactions sont plus réfléchies, et elle retrouve vite son équilibre.\n\n> **Écart avec la source (Papero, 1995)** : cette année, la masse indifférenciée est une fusion émotionnelle « totale ». Chez Bowen, un certain degré de fusion existe dans presque toutes les familles. Pour l'examen, garder la définition du cours, qui parle aussi d'un « degré élevé » de fusion.\n\n#### Angoisse et transmission\n\n- **Angoisse aiguë** : elle répond à une menace réelle, et sa durée est limitée.\n- **Angoisse chronique** : elle existe sans déclencheur particulier. Elle peut se transmettre d'une génération à l'autre.\n\nL'angoisse chronique des parents et leur manque de différenciation peuvent freiner l'autonomie de l'enfant.\n\nQuand l'angoisse monte entre deux personnes, elles tendent à inclure un tiers : c'est la **triangulation** (C04, section 8).\n\n> **Complément (Papero, 1995)** : le cours de cette année et le texte de Bac 2 disent tous les deux que la triangulation sert à réduire l'angoisse. Le cours ajoute ses conséquences : le conflit entre les deux personnes a moins de chances d'être résolu, et c'est un obstacle à l'autonomie de l'enfant.\n\n#### Exemple : le jeune mari\n\nAprès son mariage, un homme renonce à ses idées. Il se laisse guider par ce qu'il **croit** que sa femme attend. Plus il essaie de la satisfaire, plus elle le critique, et il devient dépressif. Quand il recommence à penser par lui-même, le couple va mieux.\n\n> **Écart avec la source (Papero, 1995)** : cette année, le symptôme exprime une faible différenciation, qui génère trop d'angoisse. Le texte de Bac 2 précise que le symptôme dépend de la différenciation **et** de la quantité d'angoisse : une personne très différenciée peut aussi avoir des symptômes sous tension. Pour l'examen, garder la formule du cours.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : c'est le « faible niveau de différenciation ».\n- **C02, sections 6 et 13** : se différencier est une tâche du jeune adulte. Une individuation déficitaire augmente le risque de relation fusionnelle.\n- **C04, section 8** : on y explique le triangle et la triangulation.\n- **C05, section 2** : c'est la masse indifférenciée du Moi familial.\n- **C06, sections 5 et 13** : la personne accepte les attentes du groupe pour être reconnue ; on y trouve aussi l'amour fusionnel.",
+      "texte": "#### L'idée centrale\n\nLa famille est une **unité émotionnelle**. Deux variables influencent le plus son fonctionnement : la **différenciation de soi** et l'**angoisse**.\n\n#### Différenciation et fusion\n\nLa **différenciation de soi** est la capacité de rester soi-même dans une relation proche. Elle va de pair avec la capacité de **distinguer** ce qui vient de l'émotion et ce qui vient de la réflexion.\n\nCette année, le cours décrit un processus : une **séparation progressive**, qui demande un effort constant de définition de soi.\n\nSon contraire est la **fusion** : les personnes se mélangent pour former un soi commun. Quand cela concerne la famille, Bowen parle de **masse indifférenciée du Moi familial**.\n\n#### Pourquoi les réactions deviennent-elles automatiques ?\n\nBowen distingue deux systèmes :\n\n- le **système émotionnel** : il produit les comportements automatiques, proches de l'instinct\n- le **système intellectuel** : il permet de réfléchir avant d'agir\n\nVoici ce qui se passe quand la différenciation est faible :\n\n1. Les deux systèmes sont **fusionnés** : la personne distingue mal ce qu'elle ressent et ce qu'elle pense.\n2. Elle a donc du mal à **choisir** sa réaction, et le système émotionnel l'emporte.\n3. Tant que l'angoisse reste basse, cela se voit peu. Quand elle monte, l'émotion prend le dessus sur la réflexion.\n\n![Schéma ajouté : émotion et réflexion mélangées ou distinctes, et leur effet sur la réaction](images/REL-C08-F10.svg)\n\n**Exemple** : un conjoint rentre de mauvaise humeur. Une personne peu différenciée s'angoisse et se fâche aussitôt. Une personne plus différenciée peut se dire : « c'est son humeur, pas la mienne » (explication ajoutée).\n\nBowen place chaque personne sur une échelle de 0 à 100 :\n\n- **Différenciation faible** : la personne peut fonctionner assez bien tant que tout va bien. Quand l'angoisse monte, ses réactions sont surtout émotionnelles et automatiques.\n- **Différenciation élevée** : ses réactions sont plus réfléchies, et elle retrouve vite son équilibre.\n\n> **Écart avec la source (Papero, 1995)** : cette année, la masse indifférenciée est une fusion émotionnelle « totale ». Chez Bowen, un certain degré de fusion existe dans presque toutes les familles. Pour l'examen, garder la définition du cours, qui parle aussi d'un « degré élevé » de fusion.\n\n#### Angoisse et transmission\n\n- **Angoisse aiguë** : elle répond à une menace réelle, et sa durée est limitée.\n- **Angoisse chronique** : elle existe sans déclencheur particulier. Elle peut se transmettre d'une génération à l'autre.\n\nL'angoisse chronique des parents et leur manque de différenciation peuvent freiner l'autonomie de l'enfant.\n\nQuand l'angoisse monte entre deux personnes, elles tendent à inclure un tiers : c'est la **triangulation** (C04, section 8).\n\n> **Complément (Papero, 1995)** : le cours de cette année et le texte de Bac 2 disent tous les deux que la triangulation sert à réduire l'angoisse. Le cours ajoute ses conséquences : le conflit entre les deux personnes a moins de chances d'être résolu, et c'est un obstacle à l'autonomie de l'enfant.\n\n#### Exemple : le jeune mari\n\nAprès son mariage, un homme renonce à ses idées. Il se laisse guider par ce qu'il **croit** que sa femme attend. Plus il essaie de la satisfaire, plus elle le critique, et il devient dépressif. Quand il recommence à penser par lui-même, le couple va mieux.\n\n**Ce que l'exemple montre** : le niveau de différenciation peut baisser dans une relation. Le mari ne se guide plus sur ses propres idées, mais sur les attentes qu'il prête à sa femme. Ce niveau remonte quand la réflexion reprend sa place.\n\n> **Écart avec la source (Papero, 1995)** : cette année, le symptôme exprime une faible différenciation, qui génère trop d'angoisse. Le texte de Bac 2 précise que le symptôme dépend de la différenciation **et** de la quantité d'angoisse : une personne très différenciée peut aussi avoir des symptômes sous tension. Pour l'examen, garder la formule du cours.\n\n#### Où ça sert cette année\n\n- **C01, section 3** : c'est le « faible niveau de différenciation ».\n- **C02, sections 6 et 13** : se différencier est une tâche du jeune adulte. Une individuation déficitaire augmente le risque de relation fusionnelle.\n- **C04, section 8** : on y explique le triangle et la triangulation.\n- **C05, section 2** : c'est la masse indifférenciée du Moi familial.\n- **C06, sections 5 et 13** : la personne accepte les attentes du groupe pour être reconnue ; on y trouve aussi l'amour fusionnel.",
       "notions": [
         "REL-C08-N12",
         "REL-C08-N13"
@@ -124,9 +128,9 @@
       "sources": [
         "REL, Rappel des fondamentaux, dia 12",
         "REL, Dimension épistémologique, dia 6",
-        "REL, Cycle de vie, dias 11 et 25",
+        "REL, Dimension développementale, dias 11 et 25",
         "REL, Axe interactionnel, dia 17",
-        "REL, Dépression, dias 16 et 27",
+        "REL, Dépression et systèmes, dias 16 et 27",
         "Bac 2, Papero (1995), La théorie bowenienne, p. 68-81 et 89"
       ],
       "refs": [
@@ -135,7 +139,7 @@
     },
     {
       "titre": "7. Vue d'ensemble : comparer les cinq approches",
-      "texte": "#### Comparer les cinq approches\n\nSelon l'approche, le symptôme **peut** être l'expression de :\n\n| Approche | Le symptôme et la question à se poser |\n|---|---|\n| **Communication** (Watzlawick, Bateson) | Une **communication pathologique**. Quels messages se contredisent ? |\n| **Stratégique** (Palo Alto, Haley) | Un **blocage dans des solutions inadéquates**. Qu'a-t-on déjà essayé ? |\n| **Structurale** (Minuchin) | Une **confusion dans les relations et les frontières**. Qui est avec qui, et contre qui ? |\n| **Contextuelle** (Boszormenyi-Nagy) | Une **« injustice »** dans l'éthique relationnelle. Qui se sent lésé, et par qui ? |\n| **Approche de Bowen** | Un **faible niveau de différenciation**, qui génère trop d'angoisse. Chacun peut-il rester soi-même ? |\n\nLes deux premières regardent surtout l'ici et maintenant. La structurale regarde l'organisation de la famille. Les deux dernières regardent plusieurs générations.\n\n#### Un même symptôme, cinq hypothèses\n\n**Exemple** : Inès, 16 ans, ne va plus à l'école. Ses parents ne s'entendent plus.\n\n1. **Communication** : ses parents lui disent d'y aller, mais leur visage inquiet lui demande de rester. Elle ne peut pas en parler.\n2. **Stratégique** : plus ses parents insistent, plus elle se ferme, et plus ils insistent.\n3. **Structurale** : les frontières sont diffuses. L'inquiétude pour Inès dévie le conflit du couple.\n4. **Contextuelle** : sa mère a été privée de soutien autrefois. Elle attend d'Inès une compensation, et Inès reste près d'elle par loyauté.\n5. **Bowen** : l'angoisse de la famille augmente. Inès, peu différenciée, réagit à la peur de sa mère comme si c'était la sienne.\n\nCe sont des **hypothèses** : elles peuvent être vraies ensemble.\n\n#### Ne pas confondre\n\n- **Fusion ou enchevêtrement** : la fusion (Bowen) parle du **soi** de chaque personne. L'enchevêtrement (Minuchin) parle des **frontières** de la famille.\n- **Double contrainte ou conflit de loyauté** : la double contrainte oppose deux **messages**. Le conflit de loyauté oppose deux **personnes** auxquelles on est attaché.\n- **Alliance ou coalition** : la coalition est dirigée **contre** quelqu'un.",
+      "texte": "#### Comparer les cinq approches\n\nSelon l'approche, le symptôme **peut** être l'expression de :\n\n| Approche | Le symptôme, et la question à se poser |\n|---|---|\n| **Communication** (Watzlawick, Bateson), section 2 | Une **communication pathologique**. Quels messages se contredisent ? |\n| **Stratégique** (Palo Alto, Haley), section 3 | Un **blocage dans des solutions inadéquates**. Qu'a-t-on déjà essayé ? |\n| **Structurale** (Minuchin), section 4 | Une **confusion dans les relations et les frontières**. Qui est avec qui, et contre qui ? |\n| **Contextuelle** (Boszormenyi-Nagy), section 5 | Une **« injustice »** dans l'éthique relationnelle. Qui se sent lésé, et par qui ? |\n| **Approche de Bowen**, section 6 | Un **faible niveau de différenciation**, qui génère trop d'angoisse. Chacun peut-il rester soi-même ? |\n\nLes deux premières regardent surtout l'ici et maintenant. La structurale regarde l'organisation de la famille. Les deux dernières regardent plusieurs générations.\n\n#### Les notions de chaque approche\n\nUn tableau par approche, dans l'ordre des sections.\n\n#### Bases communes (section 1)\n\n| Notion | À retenir |\n|---|---|\n| **Causalité circulaire** | Chacun agit sur l'autre et réagit à l'autre. |\n| **Rétroaction négative** | Elle réduit l'écart : le système reste stable. |\n| **Rétroaction positive** | Elle amplifie l'écart : le système change. |\n| **Première cybernétique** | L'intervenant observe le système du dehors. |\n| **Seconde cybernétique** | L'intervenant fait partie du système qu'il observe. |\n\n#### Théorie de la communication (section 2)\n\n| Notion | À retenir |\n|---|---|\n| **Contenu** | C'est l'information transmise. |\n| **Relation** | C'est la façon de comprendre cette information. |\n| **Méta-communication** | On communique sur la communication. |\n| **Digital** | Il passe par les mots, et dit surtout le contenu. |\n| **Analogique** | Il passe par le non-verbal, et dit surtout la relation. |\n| **Ponctuation** | Chacun décide où la suite des échanges commence. |\n| **Double contrainte** | Deux messages se contredisent à deux niveaux, sans issue. |\n\n#### Approche stratégique (section 3)\n\n| Notion | À retenir |\n|---|---|\n| **Solution inadéquate** | On la répète, et elle entretient le problème. |\n| **Faire davantage** | On fait plus d'efforts au même niveau : type 1. |\n| **Faire autrement** | On change de niveau, donc de règles : type 2. |\n| **Prescription** | C'est une tâche à faire entre les séances. |\n| **Recadrage** | On propose une autre façon de voir le problème. |\n| **Symptôme (Haley)** | C'est une communication, liée à une transition difficile. |\n\n#### Approche structurale (section 4)\n\n| Notion | À retenir |\n|---|---|\n| **Structure** | C'est le canevas qui organise les interactions. |\n| **Règles** | Elles sont générales ou propres à la famille. |\n| **Sous-systèmes** | Ce sont l'individu, le couple, les parents et la fratrie. |\n| **Frontière claire** | Chacun a sa place, sans être coupé des autres. |\n| **Frontière diffuse** | La famille est enchevêtrée : peu d'autonomie. |\n| **Frontière rigide** | La famille est désengagée : appartenance fragile. |\n| **Alliance** | Des membres se rapprochent. |\n| **Coalition** | Ils se rapprochent contre un autre membre. |\n\n#### Approche contextuelle (section 5)\n\n| Notion | À retenir |\n|---|---|\n| **Éthique relationnelle** | C'est la justice entre ce qu'on donne et ce qu'on reçoit. |\n| **Dette, mérite** | Recevoir crée une dette, donner crée un mérite. |\n| **Injustice** | Une personne est lésée, et attend une compensation. |\n| **Légitimité destructrice** | La personne lésée se compense auprès de tiers innocents. |\n| **Loyauté verticale** | Elle lie parents et enfants. |\n| **Loyauté horizontale** | Elle lie les membres du couple. |\n| **Loyauté invisible** | Elle ne peut pas se dire, et agit à l'insu de la personne. |\n| **Conflit de loyauté** | La personne est prise entre deux loyautés. |\n| **Loyauté clivée** | Être loyal à un parent, c'est trahir l'autre. |\n| **Parentification** | L'enfant devient le parent de son parent. |\n\n#### Approche de Bowen (section 6)\n\n| Notion | À retenir |\n|---|---|\n| **Différenciation de soi** | On reste soi-même dans une relation proche. |\n| **Fusion** | Les personnes se mélangent en un soi commun. |\n| **Masse indifférenciée** | C'est la fusion à l'échelle de la famille. |\n| **Angoisse aiguë** | Elle répond à une menace réelle. |\n| **Angoisse chronique** | Elle est sans déclencheur, et peut se transmettre. |\n| **Triangulation** | Deux personnes incluent un tiers pour réduire l'angoisse. |\n\n#### Un même symptôme, cinq hypothèses\n\n**Exemple** : Inès, 16 ans, ne va plus à l'école. Ses parents ne s'entendent plus (explication ajoutée).\n\n1. **Communication** : ses parents lui disent d'y aller, mais leur visage inquiet lui demande de rester. Elle ne peut pas en parler.\n2. **Stratégique** : plus ses parents insistent, plus elle se ferme, et plus ils insistent.\n3. **Structurale** : les frontières sont diffuses. L'inquiétude pour Inès dévie le conflit du couple.\n4. **Contextuelle** : sa mère a été privée de soutien autrefois. Elle attend d'Inès une compensation, et Inès reste près d'elle par loyauté.\n5. **Bowen** : l'angoisse de la famille augmente. Inès, peu différenciée, réagit à la peur de sa mère comme si c'était la sienne.\n\nCe sont des **hypothèses** : elles peuvent être vraies ensemble.\n\n#### À ne pas confondre\n\nCes trois comparaisons ne viennent pas des textes (explication ajoutée).\n\n- **Fusion ou enchevêtrement** : la fusion (Bowen) parle du **soi** de chaque personne. L'enchevêtrement (Minuchin) parle des **frontières** de la famille.\n- **Double contrainte ou conflit de loyauté** : la double contrainte oppose deux **messages**. Le conflit de loyauté oppose deux **personnes** auxquelles on est attaché.\n- **Alliance ou coalition** : la coalition est dirigée **contre** quelqu'un.",
       "notions": [
         "REL-C08-N14",
         "REL-C08-N03",
@@ -146,7 +150,7 @@
       ],
       "sources": [
         "REL, Rappel des fondamentaux, dia 12",
-        "Exemple d'Inès, questions à se poser et « Ne pas confondre » : construits pour ce rappel"
+        "Exemple d'Inès, questions à se poser et « À ne pas confondre » : construits pour ce rappel"
       ]
     }
   ],
@@ -196,7 +200,7 @@
     {
       "id": "REL-C08-N01",
       "titre": "Rétroaction négative et positive",
-      "definition": "La rétroaction (feedback) est une information sur ce que le système vient de produire, qui revient dans le système.\nNégative : elle réduit l'écart par rapport à une norme, et maintient l'état stable (homéostasie).\nPositive : elle amplifie l'écart, et conduit au changement.",
+      "definition": "Rétroaction (feedback) : une information sur ce que le système vient de produire revient dans le système.\nNégative : elle réduit l'écart par rapport à une norme, et maintient l'état stable (homéostasie).\nPositive : elle amplifie l'écart, et conduit au changement.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La négative stabilise, la positive fait changer.",
       "auteurs": [
         "Watzlawick, Beavin et Jackson (1967)"
@@ -209,7 +213,8 @@
       ],
       "liens": [
         "REL-C08-N05",
-        "REL-C08-N06"
+        "REL-C08-N06",
+        "REL-C08-N15"
       ],
       "pieges": "« Négative » ne veut pas dire mauvaise, et « positive » ne veut pas dire bonne.",
       "refs": [
@@ -219,7 +224,7 @@
     {
       "id": "REL-C08-N02",
       "titre": "Contenu, relation et métacommunication",
-      "definition": "Tout message a deux aspects : le contenu (l'information transmise) et la relation (la façon dont il faut comprendre cette information).\nMétacommuniquer, c'est communiquer sur la communication.",
+      "definition": "Tout message a deux aspects : le contenu (l'information transmise) et la relation (la façon dont il faut comprendre cette information).\nMétacommuniquer, c'est communiquer sur la communication.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La relation dit comment comprendre le contenu.",
       "auteurs": [
         "Watzlawick, Beavin et Jackson (1967)"
@@ -242,7 +247,7 @@
     {
       "id": "REL-C08-N03",
       "titre": "Digital, analogique et « traduction »",
-      "definition": "Digital : il passe par les mots, et transmet surtout le contenu.\nAnalogique : il passe par presque tout le non-verbal, et transmet surtout la relation.\nIl faut sans cesse traduire l'un dans l'autre, ce qui est difficile dans les deux sens.",
+      "definition": "Digital : il passe par les mots, et transmet surtout le contenu.\nAnalogique : il passe par presque tout le non-verbal, et transmet surtout la relation.\nIl faut sans cesse traduire l'un dans l'autre, ce qui est difficile dans les deux sens.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Les mots disent surtout le contenu, le non-verbal dit surtout la relation.",
       "auteurs": [
         "Watzlawick, Beavin et Jackson (1967)"
@@ -265,7 +270,7 @@
     {
       "id": "REL-C08-N04",
       "titre": "Ponctuation",
-      "definition": "C'est la façon dont chacun découpe la suite des échanges, en décidant où elle commence.\nChacun voit alors son comportement comme une simple réponse à celui de l'autre.",
+      "definition": "C'est la façon dont chacun découpe la suite des échanges, en décidant où elle commence.\nChacun voit alors son comportement comme une simple réponse à celui de l'autre.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'erreur est de croire que la suite des échanges a un commencement.",
       "auteurs": [
         "Watzlawick, Beavin et Jackson (1967)"
@@ -287,7 +292,7 @@
     {
       "id": "REL-C08-N05",
       "titre": "Double contrainte, ou double lien",
-      "definition": "① Elle lie au moins deux personnes, dans une relation importante.\n② L'expérience se répète.\n③ Un premier message, en général verbal, demande quelque chose.\n④ Un second message le contredit, à un autre niveau, par exemple non verbal.\n⑤ Il est impossible d'échapper à la situation.",
+      "definition": "① Elle lie au moins deux personnes, dans une relation importante.\n② L'expérience se répète.\n③ Un premier message, en général verbal, demande quelque chose.\n④ Un second message le contredit, à un autre niveau, par exemple non verbal.\n⑤ Il est impossible d'échapper à la situation.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Deux messages se contredisent à deux niveaux, sans issue possible.",
       "auteurs": [
         "Bateson, Jackson, Haley et Weakland (1956)"
@@ -315,7 +320,7 @@
     {
       "id": "REL-C08-N06",
       "titre": "Approche stratégique",
-      "definition": "Le patient est bloqué dans une seule façon de voir, et répète la même solution inadéquate. Ses réactions et celles de son entourage entretiennent le problème.\nLe thérapeute aide à faire autrement, plutôt qu'à faire davantage, par exemple avec une prescription (une tâche à faire entre les séances) ou un recadrage (une autre façon de voir le problème).",
+      "definition": "① Problème : le patient et son entourage répètent la même solution inadéquate, ce qui l'entretient.\n② Faire davantage : plus d'efforts au même niveau (changement de type 1).\n③ Faire autrement : changer de niveau, donc les règles du système (changement de type 2).\n④ Deux outils : la prescription (une tâche entre les séances) et le recadrage (une autre façon de voir).\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "La solution répétée entretient le problème.",
       "auteurs": [
         "Palo Alto",
@@ -391,7 +396,7 @@
     {
       "id": "REL-C08-N09",
       "titre": "Éthique relationnelle et « injustice »",
-      "definition": "L'éthique relationnelle porte sur la confiance et la justice dans les relations proches. Ce qu'on reçoit donne une dette, ce qu'on donne donne un mérite.\nIl y a injustice quand une personne est lésée entre ce qu'elle a donné et ce qu'elle a reçu. Elle est en droit d'attendre une compensation.\nSi elle la cherche auprès de tiers innocents, elle crée une nouvelle injustice : c'est la légitimité destructrice.",
+      "definition": "① Éthique relationnelle : confiance et justice dans les relations proches.\n② Dette : ce qu'on a reçu. Mérite : ce qu'on a donné.\n③ Injustice : une personne est lésée entre ce qu'elle a donné et ce qu'elle a reçu.\n④ Légitimité destructrice : elle cherche une compensation auprès de tiers innocents.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Une injustice non réparée peut se transmettre à la génération suivante.",
       "auteurs": [
         "Boszormenyi-Nagy"
@@ -414,7 +419,7 @@
     {
       "id": "REL-C08-N10",
       "titre": "Loyautés",
-      "definition": "① Verticale : entre parents et enfants. Même déniée, elle ne se rompt pas.\n② Horizontale : dans le système conjugal.\n③ Invisible : la personne ne peut pas être ouvertement loyale à ses origines, et sa loyauté agit à son insu sur ses autres relations.\n④ Conflit de loyauté : la personne est prise entre deux loyautés.\n⑤ Clivée : forme grave de ce conflit. Être loyal à un parent, c'est trahir l'autre.",
+      "definition": "① Verticale : entre parents et enfants. Même déniée, elle ne se rompt pas.\n② Horizontale : dans le système conjugal.\n③ Invisible : elle ne peut pas se dire, et agit à l'insu de la personne sur ses autres relations.\n④ Conflit de loyauté : la personne est prise entre deux loyautés.\n⑤ Clivée : forme grave de ce conflit. Être loyal à un parent, c'est trahir l'autre.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "Une loyauté qui ne peut pas se dire agit quand même.",
       "auteurs": [
         "Boszormenyi-Nagy"
@@ -438,12 +443,12 @@
     {
       "id": "REL-C08-N11",
       "titre": "Parentification",
-      "definition": "Une personne en investit une autre comme parent.\nEntre un adulte et un enfant, la hiérarchie des générations s'inverse : l'enfant devient le parent de son parent.",
+      "definition": "Donner à quelqu'un la place d'un parent, et attendre de lui des soins et de la protection.\nEntre un adulte et un enfant, la hiérarchie des générations s'inverse : l'enfant devient le parent de son parent.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'enfant prend la place d'un parent auprès de son parent.",
       "auteurs": [
         "Boszormenyi-Nagy"
       ],
-      "exemple": "Un enfant protège et console un parent vulnérable.",
+      "exemple": "Frédéric, 15 ans, a été pendant des années le confident et le défenseur de sa mère.",
       "sources": [
         "REL, Axe interactionnel, dias 14, 40 et 48",
         "Bac 2, Meynckens-Fourez et Henriquet-Duhamel (2005), p. 155-156"
@@ -460,8 +465,8 @@
     {
       "id": "REL-C08-N12",
       "titre": "Différenciation de soi et fusion",
-      "definition": "Différenciation de soi : capacité de rester soi-même dans une relation proche, et de distinguer ce qui vient de l'émotion et ce qui vient de la réflexion. C'est une séparation progressive, qui demande un effort constant de définition de soi.\nFusion, son contraire : les personnes se mélangent pour former un soi commun. À l'échelle de la famille, c'est la masse indifférenciée du Moi familial.",
-      "idee_cle": "Peu différencié, on réagit de façon automatique quand l'angoisse monte.",
+      "definition": "① Différenciation de soi : rester soi-même dans une relation proche, et distinguer l'émotion de la réflexion. C'est une séparation progressive, qui demande un effort constant de définition de soi.\n② Fusion, son contraire : les personnes se mélangent pour former un soi commun.\n③ Masse indifférenciée du Moi familial : la fusion à l'échelle de la famille.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Peu différencié, on distingue mal émotion et réflexion : la réaction devient automatique quand l'angoisse monte.",
       "auteurs": [
         "Bowen"
       ],
@@ -469,7 +474,7 @@
       "sources": [
         "REL, Rappel des fondamentaux, dia 12",
         "REL, Dimension épistémologique, dia 6",
-        "REL, Cycle de vie, dias 11 et 25",
+        "REL, Dimension développementale, dias 11 et 25",
         "Bac 2, Papero (1995), La théorie bowenienne, p. 72-78"
       ],
       "liens": [
@@ -485,7 +490,7 @@
     {
       "id": "REL-C08-N13",
       "titre": "Angoisse aiguë et chronique",
-      "definition": "Aiguë : elle répond à une menace réelle, et sa durée est limitée.\nChronique : elle existe sans déclencheur particulier, et peut se transmettre d'une génération à l'autre.",
+      "definition": "Aiguë : elle répond à une menace réelle, et sa durée est limitée.\nChronique : elle existe sans déclencheur particulier, et peut se transmettre d'une génération à l'autre.\nSchéma : bouton « Voir dans le cours ».",
       "idee_cle": "L'angoisse chronique des parents peut freiner l'autonomie de l'enfant.",
       "auteurs": [
         "Bowen"
@@ -527,6 +532,24 @@
         "REL-C08-N09",
         "REL-C08-N12"
       ]
+    },
+    {
+      "id": "REL-C08-N15",
+      "titre": "Première et seconde cybernétique",
+      "definition": "Cybernétique : étude des systèmes qui se règlent par la rétroaction.\nPremière : l'intervenant se voit comme un observateur neutre, extérieur à la famille.\nSeconde, ou de second ordre : l'intervenant fait partie du système qu'il observe.\nSchéma : bouton « Voir dans le cours ».",
+      "idee_cle": "Dehors, puis dedans.",
+      "exemple": "Dès qu'il rencontre la famille, le thérapeute l'influence, et elle l'influence.",
+      "sources": [
+        "REL, Dimension épistémologique, dia 10",
+        "Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 218 et 229",
+        "Bac 2, Watzlawick, Beavin et Jackson, Une logique de la communication, p. 24-26"
+      ],
+      "liens": [
+        "REL-C08-N01"
+      ],
+      "refs": [
+        "REL-C08-R03"
+      ]
     }
   ],
   "questions": [
@@ -536,7 +559,7 @@
       "type": "flash",
       "enonce": "Quelle est la différence entre une rétroaction négative et une rétroaction positive ?",
       "reponse": "Négative : elle réduit l'écart par rapport à une norme, et maintient l'état stable (homéostasie).\nPositive : elle amplifie l'écart, et conduit au changement.",
-      "explication": "Le mot « négatif » parle de l'écart, qui diminue. Il ne juge pas le système : une rétroaction négative peut aussi maintenir un problème. Voir la section 1.",
+      "explication": "Le mot « négatif » parle de l'écart, qui diminue.\nIl ne juge pas le système : une rétroaction négative peut aussi maintenir un problème.\nVoir la section 1.",
       "difficulte": 1,
       "source": "REL, Tentatives de solution, dia 5 ; Bac 2, Watzlawick, Beavin et Jackson, Une logique de la communication, p. 25-26",
       "origine": "generee",
@@ -550,7 +573,7 @@
       "type": "flash",
       "enonce": "Quelles sont les cinq caractéristiques d'une double contrainte (Bateson, Jackson, Haley et Weakland, 1956) ?",
       "reponse": "① Au moins deux personnes, dans une relation importante.\n② Une expérience qui se répète.\n③ Un premier message, en général verbal.\n④ Un second message, qui le contredit à un autre niveau.\n⑤ L'impossibilité d'échapper à la situation.",
-      "explication": "Les deux messages ne sont pas au même niveau : aucun choix n'est adéquat. C'est la différence avec un dilemme, où deux désirs opposés sont sur le même plan. Voir la section 2.",
+      "explication": "Repère : ① et ② donnent le cadre, ③ et ④ sont les deux messages, ⑤ ferme la sortie.\nLes deux messages ne sont pas au même niveau : aucun choix n'est adéquat.\nC'est la différence avec un dilemme, où deux désirs opposés sont sur le même plan.\nVoir la section 2.",
       "difficulte": 3,
       "source": "REL, Rappel des fondamentaux, dia 12 ; Bac 2, Albernhe et Albernhe (2014), p. 69-72",
       "origine": "generee",
@@ -607,7 +630,7 @@
       "type": "flash",
       "enonce": "Quels sont les trois types de frontières selon Minuchin (1974), et à quel fonctionnement familial chacun correspond-il ?",
       "reponse": "① Claire : zone de normalité.\n② Diffuse : famille enchevêtrée (appartenance forte, autonomie faible).\n③ Rigide : famille désengagée (autonomie possible, appartenance fragile).",
-      "explication": "Les frontières disent qui participe à un sous-système (couple, parents, fratrie), et comment. Trop diffuses, elles mêlent les places. Trop rigides, elles coupent les membres les uns des autres. Voir la section 4.",
+      "explication": "Les frontières disent qui participe à un sous-système (couple, parents, fratrie), et comment.\nTrop diffuses, elles mêlent les places.\nTrop rigides, elles coupent les membres les uns des autres.\nVoir la section 4.",
       "difficulte": 2,
       "source": "REL, Rappel des fondamentaux, dia 12 ; Bac 2, Goldbeter-Merinfeld (1995), L'approche structurale, p. 224-225",
       "origine": "generee",
@@ -642,7 +665,7 @@
       "type": "flash",
       "enonce": "Qu'est-ce qu'une loyauté invisible (Boszormenyi-Nagy) ?",
       "reponse": "Une loyauté à la famille d'origine, que la personne ne peut pas exprimer ouvertement.\nElle agit à son insu sur ses autres relations.",
-      "explication": "La loyauté entre parents et enfants ne se rompt pas, même quand on la nie ou que l'on coupe les ponts. Si elle ne peut pas s'exprimer, elle passe ailleurs, par exemple dans le couple. Voir la section 5.",
+      "explication": "La loyauté entre parents et enfants ne se rompt pas, même quand on la nie ou que l'on coupe les ponts.\nSi elle ne peut pas s'exprimer, elle passe ailleurs, par exemple dans le couple.\nVoir la section 5.",
       "difficulte": 2,
       "source": "REL, Dimension épistémologique, dia 7 ; Bac 2, Meynckens-Fourez et Henriquet-Duhamel (2005), p. 153-154",
       "origine": "generee",
@@ -656,7 +679,7 @@
       "type": "flash",
       "enonce": "Selon Bowen, qu'est-ce que la différenciation de soi, et quel est son contraire ?",
       "reponse": "La capacité de rester soi-même dans une relation proche, et de distinguer l'émotion de la réflexion.\nSon contraire est la fusion : les personnes se mélangent pour former un soi commun.",
-      "explication": "Le cours décrit une séparation progressive, qui demande un effort constant de définition de soi.\nUne personne peu différenciée réagit surtout de façon émotionnelle et automatique quand l'angoisse monte. Une personne plus différenciée réagit de façon plus réfléchie. Voir la section 6.",
+      "explication": "Le cours décrit une séparation progressive, qui demande un effort constant de définition de soi.\nUne personne peu différenciée distingue mal l'émotion et la réflexion. Quand l'angoisse monte, sa réaction est donc surtout automatique.\nUne personne plus différenciée peut choisir une réaction plus réfléchie.\nVoir la section 6.",
       "difficulte": 2,
       "source": "REL, Rappel des fondamentaux, dia 12 ; Bac 2, Papero (1995), La théorie bowenienne, p. 72-76",
       "origine": "generee",
@@ -679,7 +702,7 @@
       "bonne": 4,
       "explication": "Elle ne se guide plus sur ses propres idées, mais sur les attentes supposées de l'autre : elle va vers la fusion.\nIl n'y a pas de triangulation, car aucun tiers n'est inclus dans la tension du couple.\nLa loyauté invisible (Boszormenyi-Nagy), la frontière rigide (Minuchin) et les messages contradictoires (théorie de la communication) viennent d'autres approches.\nVoir la section 6.",
       "difficulte": 3,
-      "source": "REL, Dépression, dia 16 ; Bac 2, Papero (1995), La théorie bowenienne, p. 77-78",
+      "source": "REL, Dépression et systèmes, dia 16 ; Bac 2, Papero (1995), La théorie bowenienne, p. 77-78",
       "origine": "generee",
       "refs": [
         "REL-C08-R04"
@@ -714,7 +737,7 @@
         }
       ],
       "longueur": "15 à 20 lignes",
-      "explication": "Il n'y a pas une seule bonne réponse. Chaque hypothèse doit partir de l'idée centrale de l'approche, et s'appliquer à Hugo. Les cinq hypothèses peuvent être vraies ensemble. Voir la section 7.",
+      "explication": "Il n'y a pas une seule bonne réponse : chaque hypothèse part de l'idée centrale de l'approche, et s'applique à Hugo.\nRepère : les deux premières regardent l'ici et maintenant, la troisième l'organisation de la famille, les deux dernières plusieurs générations.\nLes cinq hypothèses peuvent être vraies ensemble.\nVoir la section 7.",
       "difficulte": 3,
       "source": "REL, Rappel des fondamentaux, dia 12 ; vignette construite pour ce rappel",
       "origine": "generee"
