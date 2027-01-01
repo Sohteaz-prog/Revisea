@@ -4,10 +4,10 @@
   "chapitre": "INT-C04",
   "ordre": 4,
   "titre": "Approche dimensionnelle",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 15,
-    "question": 17,
+    "question": 18,
     "reference": 7
   },
   "cours": [
@@ -535,9 +535,9 @@
       "id": "INT-C04-Q003",
       "notion": "INT-C04-N04",
       "type": "flash",
-      "enonce": "Que dit l'hypothèse de continuum des idées délirantes ?",
-      "reponse": "Entre les idées délirantes cliniques et non cliniques, il n'y a pas de différences qualitatives, mais plutôt des différences quantitatives.",
-      "explication": "Qualitatif : différence de nature. Quantitatif : différence de degré, comme l'intensité, la fréquence ou la détresse.\nL'hypothèse vaut aussi pour d'autres états : hallucinations, expériences dissociatives, dépression, phobie sociale (section 8).",
+      "enonce": "Hypothèse de continuum : quel type de différence y a-t-il entre les idées délirantes cliniques et non cliniques, et quel type n'y a-t-il pas ?",
+      "reponse": "Il y a des différences quantitatives (de degré).\nIl n'y a pas de différences qualitatives (de nature).",
+      "explication": "Quantitatif : plus ou moins d'intensité, de fréquence ou de détresse. Qualitatif : deux états séparés, comme deux boîtes.\nL'hypothèse vaut aussi pour d'autres états : hallucinations, expériences dissociatives, dépression, phobie sociale (section 8).",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 32",
       "origine": "generee"
@@ -625,7 +625,7 @@
         "Le score total et la préoccupation"
       ],
       "bonne": 1,
-      "explication": "Les patients psychotiques ont plus de détresse et de préoccupation (section 7).\nLe score total et la conviction ne diffèrent pas : les membres de mouvements religieux ont autant d'idées, et y croient autant.\nPDI : questionnaire sur les idées délirantes (section 5). Préoccupation : combien de fois la personne y pense.",
+      "explication": "Les patients psychotiques ont plus de détresse et de préoccupation (section 7).\nLe score total et la conviction ne diffèrent pas : les membres de mouvements religieux ont autant d'idées, et y croient autant.\nPDI : questionnaire sur les idées délirantes. Pour chaque idée, il mesure la détresse, la préoccupation et la conviction (section 5). Préoccupation : combien de fois la personne y pense.",
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 25",
       "origine": "generee",
@@ -656,7 +656,8 @@
       "origine": "generee",
       "refs": [
         "INT-C04-R03"
-      ]
+      ],
+      "retiree": true
     },
     {
       "id": "INT-C04-Q009",
@@ -817,6 +818,20 @@
       "difficulte": 2,
       "source": "INT, Approche dimensionnelle, dia 12",
       "origine": "generee"
+    },
+    {
+      "id": "INT-C04-Q018",
+      "notion": "INT-C04-N10",
+      "type": "flash",
+      "enonce": "Des membres de mouvements religieux nouveaux et des patients psychotiques ont autant d'idées délirantes, et y croient autant. Qu'est-ce qui les distingue ?",
+      "reponse": "① La détresse\n② La préoccupation",
+      "explication": "Les deux sont plus fortes chez les patients psychotiques. Préoccupation : combien de fois la personne y pense.\nÀ retenir : la présence de l'idée ne suffit pas pour distinguer les groupes. Ce qui compte, c'est la souffrance qu'elle provoque et la place qu'elle prend (section 7).\nÉtude : Peters et al. (1999b).",
+      "difficulte": 2,
+      "source": "INT, Approche dimensionnelle, dias 25-29",
+      "origine": "generee",
+      "refs": [
+        "INT-C04-R05"
+      ]
     }
   ]
 }

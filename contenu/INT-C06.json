@@ -4,7 +4,7 @@
   "chapitre": "INT-C06",
   "ordre": 6,
   "titre": "Approche symptôme unique",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 12,
     "question": 15,
@@ -388,13 +388,14 @@
       "choix": [
         "Elle peut améliorer les classifications diagnostiques",
         "Elle reconnaît une approche dimensionnelle entre normalité et pathologie",
+        "Elle facilite un développement théorique",
         "Toutes ces réponses sont correctes"
       ],
-      "bonne": 2,
+      "bonne": 3,
       "fin_fixe": 1,
-      "explication": "Les deux premières propositions font partie des cinq avantages du cours (section 3).\nLes trois autres : étudier des phénomènes ignorés par une approche de catégorie, faciliter un développement théorique, isoler certains éléments.\nApproche dimensionnelle : le normal et le pathologique sont sur un même continuum.",
+      "explication": "Les trois premières propositions font partie des cinq avantages du cours (section 3).\nLes deux autres : étudier des phénomènes ignorés par une approche de catégorie, isoler certains éléments.\nApproche dimensionnelle : le normal et le pathologique sont sur un même continuum.",
       "difficulte": 2,
-      "source": "BDQ août 2026, QCM 46 ; INT, Approche symptôme unique, dia 7",
+      "source": "BDQ août 2026, QCM 46, une proposition ajoutée d'après le cours ; INT, Approche symptôme unique, dia 7",
       "origine": "examen",
       "refs": [
         "INT-C06-R01"

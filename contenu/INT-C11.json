@@ -4,10 +4,10 @@
   "chapitre": "INT-C11",
   "ordre": 11,
   "titre": "Hallucinations",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 29,
-    "question": 39,
+    "question": 40,
     "reference": 19
   },
   "cours": [
@@ -1469,7 +1469,8 @@
       "explication": "Que peut la voix ? Qui est-elle ? Que veut-elle ?\nCes croyances sont le « B » du modèle ABC (sections 10 et 14). Elles mènent aux réactions émotionnelles, comme la détresse.",
       "difficulte": 2,
       "source": "INT, Hallucinations, dias 92-93",
-      "origine": "generee"
+      "origine": "generee",
+      "retiree": true
     },
     {
       "id": "INT-C11-Q030",
@@ -1642,6 +1643,17 @@
       "refs": [
         "INT-C11-R15"
       ]
+    },
+    {
+      "id": "INT-C11-Q040",
+      "notion": "INT-C11-N23",
+      "type": "flash",
+      "enonce": "Que dit le modèle cognitif des voix pénibles ? Décris A, B et C.",
+      "reponse": "A : l'activité des voix (événement activateur)\nB : les croyances sur les voix : leur pouvoir, leur identité, leur intention\nC : les conséquences émotionnelles et les réponses comportementales",
+      "explication": "C'est le modèle ABC (section 10), appliqué aux voix pénibles (section 14).\nL'idée centrale est en B : que peut la voix, qui est-elle, que veut-elle ?\nCe sont ces croyances qui mènent aux réactions émotionnelles, comme la détresse. Une voix jugée toute-puissante va avec plus de détresse.",
+      "difficulte": 2,
+      "source": "INT, Hallucinations, dias 90-93",
+      "origine": "generee"
     }
   ]
 }

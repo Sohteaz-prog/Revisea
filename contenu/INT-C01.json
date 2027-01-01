@@ -4,7 +4,7 @@
   "chapitre": "INT-C01",
   "ordre": 1,
   "titre": "Introduction",
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 14,
     "question": 21,
@@ -523,7 +523,7 @@
         "Le biologique et le psychologique doivent être expliqués séparément"
       ],
       "bonne": 2,
-      "explication": "C'est l'argument 4.\nLes autres propositions disent l'inverse du manifeste : aucune perspective n'a préséance, il n'y a pas de maladies mentales distinctes, on commence par décrire les plaintes, et le biologique et le psychologique doivent être reliés.",
+      "explication": "C'est l'argument 4.\nPiège : « les maladies mentales sont des entités distinctes ». Bentall dit le contraire : il n'y a pas de maladies mentales distinctes (argument 5).\n« Distinctes » est le mot du cours. Il veut dire séparées les unes des autres, comme « discrètes » dans le chapitre 4 (section 1).\nLes autres propositions disent aussi l'inverse du manifeste : aucune perspective n'a préséance, on commence par décrire les plaintes, et le biologique et le psychologique doivent être reliés.",
       "difficulte": 1,
       "source": "BDQ janvier 2026, QCM 31 ; INT, Introduction, dia 44",
       "origine": "examen",

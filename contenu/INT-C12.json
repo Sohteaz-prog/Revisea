@@ -4,7 +4,7 @@
   "chapitre": "INT-C12",
   "ordre": 12,
   "titre": "Idées délirantes",
-  "mise_a_jour": "2026-12-31",
+  "mise_a_jour": "2027-01-01",
   "dernier_id": {
     "notion": 31,
     "question": 33,
@@ -766,7 +766,7 @@
         "Richard Bentall"
       ],
       "sources": [
-        "INT, Idées délirantes, dia 31"
+        "INT, Introduction, dia 31"
       ],
       "liens": [
         "INT-C12-N13",
@@ -838,7 +838,7 @@
         "Philippa Garety"
       ],
       "sources": [
-        "INT, Idées délirantes, dia 34"
+        "INT, Introduction, dia 34"
       ],
       "liens": [
         "INT-C12-N24",
@@ -859,7 +859,7 @@
       ],
       "exemple": "« Rien n'est arrivé parce que j'ai fait attention » ; « S'il est gentil, c'est qu'il cache son jeu ».",
       "sources": [
-        "INT, Idées délirantes, dia 34"
+        "INT, Introduction, dia 34"
       ],
       "liens": [
         "INT-C12-N26"
@@ -879,7 +879,7 @@
         "Daniel Freeman"
       ],
       "sources": [
-        "INT, Idées délirantes, dia 32"
+        "INT, Introduction, dia 32"
       ],
       "liens": [
         "INT-C12-N14",
@@ -1027,10 +1027,10 @@
       "notion": "INT-C12-N24",
       "type": "flash",
       "enonce": "Quelles sont les six étapes du développement d'une idée délirante de persécution (Freeman et al., 2002 ; Freeman et Garety, 2004) ?",
-      "reponse": "① Facteur précipitant, interne ou externe\n② Expérience anormale\n③ Interaction avec croyances et / ou biais cognitifs\n④ Recherche d'une signification\n⑤ Sélection d'une explication\n⑥ Croyance menaçante",
-      "explication": "Repère : quelque chose arrive (①②③), je cherche à comprendre (④⑤), j'ai une réponse (⑥).\nDétails et exemple : section 12.",
+      "reponse": "① Facteur précipitant, interne ou externe\n② Expérience anormale\n③ Interaction avec croyances et / ou biais cognitifs\n④ Recherche d'une signification\n⑤ Sélection d'une explication\n⑥ Croyance menaçante et soulagement",
+      "explication": "Repère : quelque chose arrive (①②③), je cherche à comprendre (④⑤), j'ai une réponse (⑥).\n⑥ L'explication fait peur, mais elle explique : l'anxiété baisse, c'est le soulagement.\nDétails et exemple : section 12.",
       "difficulte": 2,
-      "source": "INT, Idées délirantes, dias 60-61",
+      "source": "INT, Idées délirantes, dias 60-62",
       "origine": "generee",
       "refs": [
         "INT-C12-R11",
