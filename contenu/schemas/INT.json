@@ -700,6 +700,257 @@
     "INT-C12-N31",
     "INT-C12-N30"
    ]
+  },
+  {
+   "id": "INT-S53",
+   "titre": "Cercle vicieux de l'évitement",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dias 26-27",
+   "image": "images/INT-S53.svg",
+   "explication": "Un cercle, à partir du haut.\n\n1. **Anxiété**.\n2. **Évitement** : la personne évite ce qui lui fait peur.\n3. **Soulagement**, à **court terme**.\n4. **L'anxiété augmente**, à **long terme**. Et le cercle recommence.\n\n**À ne pas confondre** : l'évitement marche tout de suite, c'est pour cela qu'il se répète (explication ajoutée). Mais ce qui soulage à court terme **entretient** l'anxiété à long terme.",
+   "notions": [
+    "INT-C13-N06"
+   ]
+  },
+  {
+   "id": "INT-S54",
+   "titre": "L'anxiété au fil des évitements",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dias 26-27",
+   "image": "images/INT-S54.svg",
+   "explication": "En bas, le temps ; en hauteur, l'anxiété. Le trait vertical est le **moment de l'évitement** : l'anxiété retombe aussitôt. Trois courbes : premier évitement (rouge), deuxième (bleu), troisième (vert). À chaque fois, le **pic est plus haut** : il devient de plus en plus difficile d'affronter ce qui fait peur (cours oral).\n\n**À ne pas confondre** avec le **cercle vicieux** : il montre les étapes ; ce graphique montre que le pic monte à chaque tour.",
+   "notions": [
+    "INT-C13-N06"
+   ]
+  },
+  {
+   "id": "INT-S55",
+   "titre": "Triade cognitive",
+   "auteurs": "Beck, 1967",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dias 44-45",
+   "image": "images/INT-S55.svg",
+   "explication": "Trois visions négatives : ce sont des **pensées négatives automatiques**, face à un événement stressant et avec une humeur négative. C'est la même triade qu'en C01.\n\n- **Monde et autres**, en haut : « Tout le monde est contre moi parce que je ne vaux rien ». Elle mène aux deux autres.\n- **Futur** : « Je ne serai jamais bon à rien ».\n- **Soi** : « Je suis sans valeur et inadéquat ».\n\nFutur et soi s'influencent dans les deux sens.\n\n**À ne pas confondre** avec le **réseau de menace** de l'anxiété : là, le thème est le danger ; ici, la perte, l'échec, l'absence de valeur.",
+   "notions": [
+    "INT-C13-N15",
+    "INT-C13-N14",
+    "INT-C13-N13"
+   ]
+  },
+  {
+   "id": "INT-S56",
+   "titre": "Pensées négatives répétitives",
+   "auteurs": "Regroupement de plusieurs schémas du cours",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dias 71-75 (schémas regroupés)",
+   "image": "images/INT-S56.svg",
+   "explication": "Un même processus, un mode de pensée **abstrait et décontextualisé**, prend **deux formes**.\n\n- **Ruminations** : dépression, tournées vers le **passé** (« Qu'ai-je fait pour mériter ça ? »).\n- **Inquiétudes** : anxiété, tournées vers le **futur** (« Que va-t-il arriver ? »).\n\nEn bas, leur rôle commun : facteurs de **vulnérabilité** et de **maintien**, indicateurs de **sévérité**, et une explication de la **comorbidité**, en partie seulement (cours oral).\n\n**À ne pas confondre** : ce qui change, c'est le trouble et le temps visé, pas le mécanisme.",
+   "notions": [
+    "INT-C13-N25",
+    "INT-C13-N26"
+   ]
+  },
+  {
+   "id": "INT-S57",
+   "titre": "Kinderman, illustré avec la dépression",
+   "auteurs": "Kinderman",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dias 79-86",
+   "image": "images/INT-S57.svg",
+   "explication": "De gauche à droite, comme dans le modèle général. Ici, les liens n'ont pas de flèche.\n\n1. **Facteurs**, reliés entre eux : biologiques (sérotonine), sociaux (pauvreté, réseau social déficitaire), circonstanciels (stress élevé).\n2. **Processus psychologiques perturbés** : biais attentionnel, biais d'interprétation, estime de soi, croyances d'auto-efficacité, mémoire surgénérale.\n3. **Trouble mental** : la dépression.\n\n**À ne pas confondre** : un biais d'interprétation est un **processus**, au milieu ; la pauvreté est un **facteur**, à gauche. Les facteurs passent par les processus.",
+   "notions": [
+    "INT-C13-N36"
+   ]
+  },
+  {
+   "id": "INT-S58",
+   "titre": "Triple vulnérabilité",
+   "auteurs": "Barlow, 2002",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dias 87-88",
+   "image": "images/INT-S58.svg",
+   "explication": "Trois colonnes, avec un exemple sous chacune, puis le résultat.\n\n- **Biologique** : contribution héréditaire à des affects négatifs (voir le verre à moitié vide).\n- **Psychologique spécifique** : une croyance précise, comme « les sensations physiques sont dangereuses ».\n- **Psychologique généralisée** : les événements semblent incontrôlables ou imprévisibles (faible estime de soi, incapacité à faire face).\n\n**Les trois**, puis une **expérience stressante** : la probabilité d'un trouble anxieux augmente beaucoup.\n\n**À ne pas confondre** : la **généralisée** est un sentiment global de ne pas contrôler ; la **spécifique** explique **quel** type d'anxiété se développe (cours oral). Le Rouzo (2008) décrit aussi trois vulnérabilités, mais **selon l'âge**.",
+   "notions": [
+    "INT-C13-N37"
+   ]
+  },
+  {
+   "id": "INT-S59",
+   "titre": "Trouble d'anxiété généralisée",
+   "auteurs": "Modèle présenté par Barlow et Durand",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dia 89",
+   "image": "images/INT-S59.svg",
+   "explication": "De haut en bas.\n\n1. Deux vulnérabilités **généralisées** et de possibles fausses alarmes agissent sur le **stress**.\n2. **Appréhension anxieuse** : tension musculaire et vigilance en hausse.\n3. **Processus d'inquiétude** : tentative manquée de gérer une difficulté.\n4. Deux voies : **traitement cognitif intense**, puis résolution de problèmes inadéquate ; **évitement des images**, puis réaction autonome limitée.\n5. Les deux mènent au **TAG**.\n\n**À ne pas confondre** avec les trois autres modèles : ici, pas de vulnérabilité **spécifique**. La menace est **diffuse** (cours oral).",
+   "notions": [
+    "INT-C13-N38",
+    "INT-C13-N37"
+   ]
+  },
+  {
+   "id": "INT-S60",
+   "titre": "Trouble panique, avec ou sans agoraphobie",
+   "auteurs": "White et Barlow, 2002",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dia 90",
+   "image": "images/INT-S60.svg",
+   "explication": "De haut en bas.\n\n1. Vulnérabilités **généralisées** et **stress** mènent à une **fausse alerte**.\n2. Associée à des **sensations somatiques**, elle devient une **alerte apprise**.\n3. Vulnérabilité **spécifique** : « les sensations physiques inexpliquées sont dangereuses ».\n4. **Appréhension anxieuse** centrée sur ces sensations.\n5. **Deux issues** : **trouble panique** ; ou, à droite, **trouble panique et agoraphobie**, selon des variables culturelles, sociales et pragmatiques, et les signaux de sécurité.\n\n**À ne pas confondre** : l'**attaque de panique** n'est pas le trouble panique. Ici, elle correspond à la **fausse alerte** (synthèse d'Amel).",
+   "notions": [
+    "INT-C13-N39",
+    "INT-C13-N37"
+   ]
+  },
+  {
+   "id": "INT-S61",
+   "titre": "Phobie spécifique",
+   "auteurs": "Barlow, 2002",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dia 91",
+   "image": "images/INT-S61.svg",
+   "explication": "En haut, une **prédisposition biologique** : être « préparé » à craindre ce qui pourrait être dangereux pour l'espèce humaine, avec un seuil bas de réactions défensives. Aucune flèche n'en part. Puis **trois portes d'entrée** :\n\n- **expérience directe** et **expérience indirecte**, par une **alerte réelle** ;\n- **stress**, sans événement lié à l'objet, par une **fausse alerte**.\n\nToutes mènent à l'**alerte apprise**, puis à la **phobie** : directement, ou par la vulnérabilité psychologique **généralisée**. La vulnérabilité **spécifique** (« cet objet est dangereux ») agit aussi sur ce second chemin.\n\n**À ne pas confondre** : dans cette figure, la vulnérabilité généralisée est l'**appréhension anxieuse de futurs contacts**. Pour Barlow en général, c'est le sentiment que les événements sont incontrôlables ou imprévisibles.",
+   "notions": [
+    "INT-C13-N40",
+    "INT-C13-N37"
+   ]
+  },
+  {
+   "id": "INT-S62",
+   "titre": "Trouble d'anxiété sociale",
+   "auteurs": "Barlow, 2002",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dia 92",
+   "image": "images/INT-S62.svg",
+   "explication": "De haut en bas.\n\n1. Les vulnérabilités **généralisées** agissent sur les **facteurs de stress**, liés à l'expérience directe dans les deux sens.\n2. **Trois voies** : **pas d'alerte**, mais de faibles aptitudes sociales perçues ; **fausse alerte** ; **vraie alerte**.\n3. Les deux alertes deviennent une **alerte apprise**.\n4. Les trois voies mènent à l'**appréhension anxieuse**, avec centration sur soi. Elle relance le stress : c'est une **boucle**.\n5. Vulnérabilité **spécifique** (« l'évaluation sociale est dangereuse »), puis le trouble.\n\n**À ne pas confondre** avec le trouble panique et la phobie : ici, on peut y arriver **sans alerte**.",
+   "notions": [
+    "INT-C13-N41",
+    "INT-C13-N37"
+   ]
+  },
+  {
+   "id": "INT-S63",
+   "titre": "Modèle révisé de la dépression",
+   "auteurs": "Manos et al., 2010 ; révisé par Blairy, Baeyens et Wagener, 2020",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dia 93",
+   "image": "images/INT-S63.svg",
+   "explication": "De haut en bas (de gauche à droite dans le cours).\n\n1. **Phénomènes comportementaux et traitement de l'information** : l'humeur dépressive apparaît. Avec les **événements négatifs** : punitions négatives pour les comportements sains, renforcements positifs et négatifs pour les dépressogènes, attention sélective au négatif, récompense et contrôle cognitif altérés.\n2. **Comportements** : moins d'**activation** (activités plaisantes, activités dirigées vers un but) ; plus d'**évitements**, comportementaux et cognitifs (ruminations).\n3. **Dépression** : les symptômes émergent.\n\n**À ne pas confondre** : une punition **négative**, ici, veut dire que le comportement sain **n'est plus récompensé** (cours oral).",
+   "notions": [
+    "INT-C13-N42"
+   ]
+  },
+  {
+   "id": "INT-S64",
+   "titre": "Modèle de Lewinsohn (facultatif)",
+   "auteurs": "Lewinsohn, 1985",
+   "chapitre": "INT-C13",
+   "dias": "Anxiété et dépression, dia masquée du diaporama commenté",
+   "image": "images/INT-S64.svg",
+   "explication": "**Facultatif** : la dia est masquée cette année, mais le sujet est **déjà tombé** une autre année. De haut en bas, en traits pleins :\n\n- **A.** Antécédents : des événements prédisposent à la dépression.\n- **B.** Perturbations des comportements automatiques et/ou des réponses émotionnelles immédiates.\n- **C.** Moins de renforcement positif, et/ou taux élevé d'expériences aversives.\n- **D.** Conscience de soi en hausse : autocritique, attentes négatives.\n- **E.** Sentiments dysphoriques ou dépressifs en hausse.\n- **F.** Conséquences : comportementales, cognitives, émotionnelles, somatiques, interpersonnelles.\n\nEn pointillés : les facteurs prédisposants (**G**, vulnérabilité ou immunité) agissent sur A à E ; **F** agit en retour sur A, B, D et G. C'est une **boucle**.\n\n**À ne pas confondre** avec **Manos et al.**, révisé, le modèle intégratif de cette année : trois temps, sans boucle.",
+   "notions": [
+    "INT-C13-N43"
+   ]
+  },
+  {
+   "id": "INT-S65",
+   "titre": "Motivation croissante et problème du seuil",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C14",
+   "dias": "Addictions, dias 3, 8",
+   "image": "images/INT-S65.svg",
+   "explication": "De gauche à droite, la motivation à consommer **augmente** : de l'absence de motivation à une motivation excessive, la dépendance psychologique. Aux extrêmes, c'est clair : personnes **clairement non dépendantes** (vert), **clairement dépendantes** (orange). Entre les deux, **aucun seuil évident** (question ajoutée sur le schéma).\n\n**À ne pas confondre** avec une catégorie « oui / non » : l'addiction se développe **progressivement**, dans une logique **dimensionnelle** (synthèse de Mammano).",
+   "notions": [
+    "INT-C14-N03",
+    "INT-C14-N04"
+   ]
+  },
+  {
+   "id": "INT-S66",
+   "titre": "Modèle dual de l'addiction",
+   "auteurs": "Kreusch et Quertemont, 2011",
+   "chapitre": "INT-C14",
+   "dias": "Addictions, dia 12",
+   "image": "images/INT-S66.svg",
+   "explication": "**En bas, le système associatif / impulsif** : stimulus drogue → perception → orientation motivationnelle → **impulsion à consommer** → drogue.\n\n**En haut, le système contrôlé / réflexif** : fonctions exécutives (inhibition) et motivation alimentent la **régulation des impulsions**, qui peut freiner l'impulsion.\n\n**Le « + »** : consommer renforce la perception (**biais attentionnel**) et l'orientation (**biais d'approche**). C'est un **cercle vicieux**. Sujet **déjà tombé**.\n\n**Critique** : il est très utilisé, mais il considère la consommation comme un **processus automatique** (notes de cours, synthèse de Nicolas).\n\n**À ne pas confondre** : la « motivation » du haut est celle de **se contrôler**, pas celle de consommer.",
+   "notions": [
+    "INT-C14-N06",
+    "INT-C14-N07",
+    "INT-C14-N08",
+    "INT-C14-N09",
+    "INT-C14-N29"
+   ]
+  },
+  {
+   "id": "INT-S67",
+   "titre": "Quatre manifestations de la sensibilisation",
+   "auteurs": "Robinson et Berridge, 1993",
+   "chapitre": "INT-C14",
+   "dias": "Addictions, dia 16",
+   "image": "images/INT-S67.svg",
+   "explication": "En haut, l'activité **dopaminergique** du système de récompense se sensibilise : c'est la **sensibilisation motivationnelle**, au centre. Elle se voit à quatre endroits :\n\n- **biais attentionnel** : les cibles sont repérées ;\n- **biais d'approche** : on s'oriente vers elles ;\n- **stimulation** : le comportement est énergisé ;\n- **motivation**, ou **craving** : la drogue l'emporte.\n\n**À ne pas confondre** avec le **modèle dual** : les deux biais y sont aussi, mais la sensibilisation explique **comment** le système impulsif se renforce (explication ajoutée).",
+   "notions": [
+    "INT-C14-N13",
+    "INT-C14-N10",
+    "INT-C14-N16",
+    "INT-C14-N18"
+   ]
+  },
+  {
+   "id": "INT-S68",
+   "titre": "Effets de l'alcool selon l'âge, chez la souris",
+   "auteurs": "Quoilin et al., 2010",
+   "chapitre": "INT-C14",
+   "dias": "Addictions, dia 21",
+   "image": "images/INT-S68.svg",
+   "explication": "Sous les barres, l'âge, de l'enfance à l'âge adulte : P21 = 21 jours après la naissance. La hauteur des barres, approximative, montre la force de l'effet.\n\n- **À gauche, dose modérée** : la **stimulation diminue** avec l'âge.\n- **À droite, forte dose** : la **sédation augmente** avec l'âge.\n\nLe jeune est donc plutôt stimulé par l'alcool, l'adulte plutôt endormi.\n\n**À ne pas confondre** avec une preuve chez l'humain : là, le cours dit seulement que les effets stimulants « seraient » dépendants de l'âge. Et « sevrage », ici, est la fin de l'allaitement, pas l'arrêt d'une drogue (explication ajoutée).",
+   "notions": [
+    "INT-C14-N15",
+    "INT-C14-N14"
+   ]
+  },
+  {
+   "id": "INT-S69",
+   "titre": "Tâche de détection de cible (dot-probe)",
+   "auteurs": "Schéma du cours",
+   "chapitre": "INT-C14",
+   "dias": "Addictions, dias 24-25",
+   "image": "images/INT-S69.svg",
+   "explication": "De gauche à droite.\n\n1. **Deux images** pendant quelques millisecondes : alcool et soda.\n2. Une **cible** remplace l'une d'elles. La personne dit le plus vite possible si elle est à gauche ou à droite.\n\nSi elle répond plus vite derrière l'image d'alcool, son attention y était déjà : c'est un **biais attentionnel**. **Biais = temps soda − temps alcool** ; positif, il va vers l'alcool.\n\n**À ne pas confondre** : on mesure l'**attention**, pas l'approche. Le biais d'approche se mesure avec la tâche d'**approche-évitement**.",
+   "notions": [
+    "INT-C14-N17",
+    "INT-C14-N16"
+   ]
+  },
+  {
+   "id": "INT-S70",
+   "titre": "Wanting et liking",
+   "auteurs": "Robinson et Berridge, 1993",
+   "chapitre": "INT-C14",
+   "dias": "Addictions, dias 36-39",
+   "image": "images/INT-S70.svg",
+   "explication": "La **motivation incitative** a deux parties.\n\n- **Liking**, à gauche : le **plaisir**, « j'apprécie ».\n- **Wanting**, à droite : la **motivation** et l'effort, « je veux » ; il dépend de la **dopamine**.\n\nEn bas, avec la répétition des consommations : le liking **n'augmente pas**, voire diminue ; le wanting **se sensibilise** et augmente.\n\n**À ne pas confondre** : dans l'addiction, vouloir plus ne veut pas dire aimer plus. On **veut** de plus en plus ce qu'on **apprécie** de moins en moins.",
+   "notions": [
+    "INT-C14-N22",
+    "INT-C14-N21"
+   ]
+  },
+  {
+   "id": "INT-S71",
+   "titre": "Méta-modèle de l'addiction (hors cours)",
+   "auteurs": "Schéma ajouté, hors cours",
+   "chapitre": "INT-C14",
+   "dias": "Schéma ajouté, hors cours ; il rapproche Addictions, dias 12, 14, 16, 39, 41",
+   "image": "images/INT-S71.svg",
+   "explication": "**Schéma ajouté, hors cours.** À l'examen, ce sont les **deux modèles du cours** qui comptent : le modèle dual et la sensibilisation motivationnelle. De haut en bas :\n\n1. **Consommer à répétition** fait grandir l'**envie**, à gauche, et affaiblit le **frein**, à droite.\n2. Un **stimulus** apparaît. L'envie renforce les **biais automatiques**, puis vient le **craving**.\n3. Envie et frein entrent en **conflit** : il faut arbitrer.\n4. Si l'envie l'emporte, **consommation**, et la boucle recommence. Si le frein l'emporte, pas de consommation.\n\nRonds verts : les quatre ingrédients des traitements, là où ils agissent.\n\n**À ne pas confondre** : les **biais** sont automatiques ; la **consommation** dépend d'un arbitrage.",
+   "notions": [
+    "INT-C14-N06",
+    "INT-C14-N10",
+    "INT-C14-N16",
+    "INT-C14-N18",
+    "INT-C14-N22",
+    "INT-C14-N23"
+   ]
   }
  ]
 }
