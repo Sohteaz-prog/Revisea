@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 350" width="620" height="350" role="img" aria-label="Style attributionnel : interne ou externe">
+<title>Style attributionnel : interne ou externe</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="620" height="350" fill="#FFFFFF"/>
+<rect x="10" y="120" width="180" height="84" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="100.0" y="168.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Événement</text>
+<rect x="240" y="14" width="190" height="84" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="335.0" y="52.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Interne</text>
+<text x="335.0" y="72.3" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(soi-même)</text>
+<rect x="240" y="220" width="190" height="84" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="335.0" y="268.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Externe</text>
+<rect x="470" y="136" width="140" height="72" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="540.0" y="178.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Situation</text>
+<rect x="470" y="264" width="140" height="72" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="540.0" y="306.3" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Personne(s)</text>
+<path d="M150,120 L236,72" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M150,204 L236,250" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M420,220 L466,184" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M430,280 L466,292" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>

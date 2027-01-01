@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 214" width="600" height="214" role="img" aria-label="Modèle psychologique de la maladie mentale (Kinderman, 2005)">
+<title>Modèle psychologique de la maladie mentale (Kinderman, 2005)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="214" fill="#FFFFFF"/>
+<rect x="15" y="15" width="232" height="52" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="131" y="47" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs biologiques</text>
+<rect x="15" y="81" width="232" height="52" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="131" y="113" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs sociaux</text>
+<rect x="15" y="147" width="232" height="52" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="131" y="179" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Facteurs circonstanciels</text>
+<path d="M247,25 L282,81" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M247,107 L282,107" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M247,189 L282,133" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M131,67 L131,81" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M131,133 L131,147" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="282" y="51" width="172" height="112" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="368" y="87" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Processus</text>
+<text x="368" y="111" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychologiques</text>
+<text x="368" y="135" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">perturbés</text>
+<path d="M454,107 L482,107" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<rect x="482" y="73" width="103" height="68" rx="10" fill="#FCE3C5" stroke="#7A4CCF" stroke-width="2"/>
+<text x="533" y="101" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble</text>
+<text x="533" y="122" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mental</text>
+</svg>

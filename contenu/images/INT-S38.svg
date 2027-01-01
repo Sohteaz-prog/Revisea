@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" width="620" height="560" role="img" aria-label="Associations principales entre les spectres de la HiTOP et les domaines du RDoC">
+<title>Associations principales entre les spectres de la HiTOP et les domaines du RDoC</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="620" height="560" fill="#FFFFFF"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B3261E"/></marker></defs>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F6FB5"/></marker></defs>
+<text x="110" y="26" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">HiTOP : spectres</text>
+<text x="510" y="26" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">RDoC : domaines</text>
+<rect x="10" y="44" width="200" height="54" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="110" y="77" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Internalisation</text>
+<rect x="10" y="116" width="200" height="54" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="110" y="139" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Externalisation</text>
+<text x="110" y="160" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">antagoniste</text>
+<rect x="10" y="188" width="200" height="54" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="110" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Détachement</text>
+<rect x="10" y="260" width="200" height="54" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="110" y="283" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Désorganisation</text>
+<text x="110" y="304" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la pensée</text>
+<rect x="10" y="332" width="200" height="54" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="110" y="355" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Externalisation</text>
+<text x="110" y="376" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">désinhibée</text>
+<rect x="10" y="404" width="200" height="54" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="110" y="437" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Somatoforme</text>
+<rect x="410" y="44" width="200" height="54" rx="10" fill="#E3F0D8" stroke="#7A4CCF" stroke-width="2"/>
+<text x="510" y="77" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Valence négative</text>
+<rect x="410" y="116" width="200" height="54" rx="10" fill="#E3F0D8" stroke="#7A4CCF" stroke-width="2"/>
+<text x="510" y="149" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Éveil et régulation</text>
+<rect x="410" y="188" width="200" height="54" rx="10" fill="#E3F0D8" stroke="#7A4CCF" stroke-width="2"/>
+<text x="510" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Processus sociaux</text>
+<rect x="410" y="260" width="200" height="54" rx="10" fill="#E3F0D8" stroke="#7A4CCF" stroke-width="2"/>
+<text x="510" y="293" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cognition</text>
+<rect x="410" y="332" width="200" height="54" rx="10" fill="#E3F0D8" stroke="#7A4CCF" stroke-width="2"/>
+<text x="510" y="365" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Valence positive</text>
+<rect x="410" y="404" width="200" height="54" rx="10" fill="#E3F0D8" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="510" y="437" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sensoriel-moteur</text>
+<path d="M214,65 L406,65" stroke="#B3261E" stroke-width="3" fill="none" marker-end="url(#r)" marker-start="url(#r)"/>
+<path d="M214,77 L406,135" stroke="#B3261E" stroke-width="3" fill="none" marker-end="url(#r)" marker-start="url(#r)"/>
+<path d="M214,89 L406,151" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,143 L406,201" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,215 L406,215" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,277 L406,229" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,293 L406,287" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,345 L406,301" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,357 L406,357" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<path d="M214,373 L406,373" stroke="#B3261E" stroke-width="3" fill="none" marker-end="url(#r)" marker-start="url(#r)"/>
+<path d="M20,500 L70,500" stroke="#B3261E" stroke-width="3" fill="none" marker-end="url(#r)" marker-start="url(#r)"/>
+<text x="84" y="506" font-size="17" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trait plein rouge : association positive</text>
+<path d="M20,534 L70,534" stroke="#1F6FB5" stroke-width="3" fill="none" marker-end="url(#b)" marker-start="url(#b)" stroke-dasharray="9 5"/>
+<text x="84" y="540" font-size="17" fill="#1A1C20" text-anchor="start" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trait pointillé bleu : association négative</text>
+</svg>

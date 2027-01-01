@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 616" width="560" height="616" role="img" aria-label="Approche médicale et approche par réseau">
+<title>Approche médicale et approche par réseau</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="560" height="616" fill="#FFFFFF"/>
+<text x="280" y="26" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche médicale</text>
+<text x="280" y="50" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">catégorielle ou dimensionnelle</text>
+<circle cx="280" cy="120" r="56" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="280" y="115" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble</text>
+<text x="280" y="136" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mental</text>
+<path d="M227.2,143.9 L103.7,199.7" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="70" cy="215" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="70" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S1</text>
+<path d="M251.7,170.6 L228.1,212.7" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="210" cy="245" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="210" y="251" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S2</text>
+<path d="M308.3,170.6 L331.9,212.7" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="350" cy="245" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="350" y="251" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S3</text>
+<path d="M332.8,143.9 L456.3,199.7" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="490" cy="215" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="490" y="221" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S4</text>
+<path d="M20,300 L540,300" stroke="#7A4CCF" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+<text x="280" y="334" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche par réseau</text>
+<path d="M160.5,456.9 L248.6,401.6" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M399.5,456.9 L311.4,401.6" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M280.0,418.0 L280.0,439.0" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M166.0,476.0 L243.0,476.0" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M394.0,476.0 L317.0,476.0" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M280.0,512.0 L280.0,533.0" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M160.5,495.1 L248.6,550.4" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<path d="M399.5,495.1 L311.4,550.4" stroke="#1A1C20" stroke-width="2.4" fill="none" marker-end="url(#f)"/>
+<circle cx="280" cy="476" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="482" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S1</text>
+<circle cx="280" cy="382" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="388" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S2</text>
+<circle cx="130" cy="476" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="130" y="482" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S3</text>
+<circle cx="430" cy="476" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="430" y="482" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S5</text>
+<circle cx="280" cy="570" r="34" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/><text x="280" y="576" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">S4</text>
+</svg>

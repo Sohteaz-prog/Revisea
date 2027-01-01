@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="600" height="430" role="img" aria-label="Des niveaux entre le clinique et le biologique">
+<title>Des niveaux entre le clinique et le biologique</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="430" fill="#FFFFFF"/>
+<rect x="170" y="12" width="260" height="72" rx="10" fill="#C7DBFA" stroke="#7A4CCF" stroke-width="2"/>
+<text x="300" y="44" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">CLINIQUE</text>
+<text x="300" y="68" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(symptômes)</text>
+<rect x="130" y="108" width="456" height="38" fill="#C0504D" stroke="#1A1C20" stroke-width="2"/>
+<rect x="54" y="164" width="176" height="38" fill="#FFFF00" stroke="#1A1C20" stroke-width="2"/>
+<rect x="72" y="220" width="456" height="38" fill="#0066FF" stroke="#1A1C20" stroke-width="2"/>
+<rect x="410" y="276" width="176" height="38" fill="#FFC000" stroke="#1A1C20" stroke-width="2"/>
+<rect x="170" y="346" width="260" height="72" rx="10" fill="#DDEFC8" stroke="#7A4CCF" stroke-width="2"/>
+<text x="300" y="378" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">BIOLOGIQUE</text>
+<text x="300" y="402" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(neurotransmetteurs)</text>
+</svg>

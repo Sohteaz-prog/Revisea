@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Troubles discrets, ou troubles qui partagent des points communs">
+<title>Troubles discrets, ou troubles qui partagent des points communs</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="420" fill="#FFFFFF"/>
+<text x="300" y="30" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Tradition néo-kraepelinienne</text>
+<text x="300" y="56" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Des troubles discrets, séparés</text>
+<rect x="75" y="78" width="60" height="60" fill="#F79646" stroke="#1A1C20" stroke-width="2"/>
+<rect x="205" y="78" width="60" height="60" fill="#4BACC6" stroke="#1A1C20" stroke-width="2"/>
+<rect x="335" y="78" width="60" height="60" fill="#9BBB59" stroke="#1A1C20" stroke-width="2"/>
+<rect x="465" y="78" width="60" height="60" fill="#C0504D" stroke="#1A1C20" stroke-width="2"/>
+<path d="M20,172 L580,172" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<text x="300" y="208" font-size="20" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Approche transdiagnostique</text>
+<text x="300" y="234" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Des troubles différents, reliés par leurs points communs</text>
+<rect x="75" y="256" width="60" height="60" fill="#F79646" stroke="#1A1C20" stroke-width="2"/>
+<rect x="205" y="256" width="60" height="60" fill="#4BACC6" stroke="#1A1C20" stroke-width="2"/>
+<rect x="335" y="256" width="60" height="60" fill="#9BBB59" stroke="#1A1C20" stroke-width="2"/>
+<rect x="465" y="256" width="60" height="60" fill="#C0504D" stroke="#1A1C20" stroke-width="2"/>
+<path d="M110,322 L170,366 L230,322" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M370,322 L430,366 L490,322" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M242,322 L242,358 L358,358 L358,322" stroke="#1A1C20" stroke-width="5" fill="none"/>
+<text x="300" y="402" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mêmes processus, mêmes symptômes, mêmes gènes, etc.</text>
+</svg>

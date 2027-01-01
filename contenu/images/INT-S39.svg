@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 660" width="1056" height="660" role="img" aria-label="Modèle intégré de Waters et al. (2012)">
+<title>Modèle intégré de Waters et al. (2012)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="1056" height="660" fill="#FFFFFF"/>
+<text x="103" y="70" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Mécanismes</text>
+<text x="103" y="93" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">descendants</text>
+<text x="103" y="116" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">(top-down)</text>
+<rect x="222" y="30" width="186" height="106" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="315" y="56.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Déficits de détection</text>
+<text x="315" y="77.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">du signal : le signal</text>
+<text x="315" y="98.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">est accepté</text>
+<text x="315" y="119.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">comme réel</text>
+<rect x="434" y="30" width="186" height="106" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="527" y="77.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Déficits d&#x27;inhibition</text>
+<text x="527" y="98.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">intentionnelle</text>
+<rect x="646" y="30" width="186" height="106" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text x="739" y="56.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Histoire personnelle,</text>
+<text x="739" y="77.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">imagerie mentale,</text>
+<text x="739" y="98.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">imagination,</text>
+<text x="739" y="119.5" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">souvenirs</text>
+<rect x="858" y="30" width="186" height="106" rx="10" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="951" y="67.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Insight et croyances</text>
+<text x="951" y="88.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">délirantes : attentes,</text>
+<text x="951" y="109.0" font-size="17" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hypervigilance</text>
+<path d="M408,83 L432,83" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M620,83 L644,83" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M834,83 L856,83" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<rect x="10" y="172" width="1034" height="92" rx="10" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2"/>
+<text x="103" y="197" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Premier choc »</text>
+<text x="103" y="217" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">traumatique</text>
+<text x="103" y="237" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+ modulation</text>
+<text x="103" y="257" font-size="16" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">émotionnelle</text>
+<text x="315" y="213" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">= hypervigilance</text>
+<text x="315" y="233" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et biais</text>
+<text x="527" y="203" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">surtout pour</text>
+<text x="527" y="223" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;information</text>
+<text x="527" y="243" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">négative</text>
+<text x="739" y="203" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">trauma, dépression,</text>
+<text x="739" y="223" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anxiété, souvenirs</text>
+<text x="739" y="243" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">négatifs</text>
+<text x="951" y="203" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">dépression,</text>
+<text x="951" y="223" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anxiété, paranoïa,</text>
+<text x="951" y="243" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">peur</text>
+<path d="M402,248 L440,248" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M614,248 L652,248" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M826,248 L864,248" stroke="#1A1C20" stroke-width="1.8" fill="none" marker-end="url(#f)" marker-start="url(#f)"/>
+<path d="M315,136 L315,172" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M315,264 L315,362" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M527,136 L527,172" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M527,264 L527,362" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M739,136 L739,172" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M739,264 L739,362" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M951,136 L951,172" stroke="#1A1C20" stroke-width="2.6" fill="none"/>
+<path d="M951,264 L951,362" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M103,264 L103,332" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M951,300 L318,300" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<rect x="10" y="336" width="186" height="100" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<text font-weight="700" x="103" y="362" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Activation anormale</text>
+<text font-weight="700" x="103" y="383" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">du réseau auditif</text>
+<text x="103" y="404" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">signaux auditifs</text>
+<text x="103" y="425" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">très saillants</text>
+<path d="M200,386 L1046,386" stroke="#1A1C20" stroke-width="5" stroke-dasharray="22 13" fill="none"/><path d="M1034,372 L1054,386 L1034,400 z" fill="#1A1C20"/>
+<circle cx="315" cy="386" r="25" fill="#FFFFFF"/>
+<path d="M300,379 h9 l11,-10 v34 l-11,-10 h-9 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2"/>
+<path d="M325,378 q7,8 0,16 M331,373 q11,13 0,26" fill="none" stroke="#1A1C20" stroke-width="2"/>
+<circle cx="527" cy="386" r="25" fill="#FFFFFF"/>
+<path d="M512,379 h9 l11,-10 v34 l-11,-10 h-9 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2"/>
+<path d="M537,378 q7,8 0,16 M543,373 q11,13 0,26" fill="none" stroke="#1A1C20" stroke-width="2"/>
+<circle cx="739" cy="386" r="25" fill="#FFFFFF"/>
+<path d="M724,379 h9 l11,-10 v34 l-11,-10 h-9 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2"/>
+<path d="M749,378 q7,8 0,16 M755,373 q11,13 0,26" fill="none" stroke="#1A1C20" stroke-width="2"/>
+<circle cx="951" cy="386" r="25" fill="#FFFFFF"/>
+<path d="M936,379 h9 l11,-10 v34 l-11,-10 h-9 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="2"/>
+<path d="M961,378 q7,8 0,16 M967,373 q11,13 0,26" fill="none" stroke="#1A1C20" stroke-width="2"/>
+<path d="M96,442 V478 h-7 L103,494 L117,478 h-7 V442 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.8"/>
+<rect x="10" y="498" width="186" height="116" rx="8" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="103" y="519.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Verbal / non verbal,</text>
+<text x="103" y="540.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">intérieur / extérieur :</text>
+<text x="103" y="561.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">voies « quoi »,</text>
+<text x="103" y="582.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ventrale, et</text>
+<text x="103" y="603.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« où », dorsale</text>
+<path d="M308,416 V478 h-7 L315,494 L329,478 h-7 V416 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.8"/>
+<rect x="222" y="498" width="186" height="116" rx="8" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="315" y="529.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Erreurs dans le</text>
+<text x="315" y="550.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">traitement des infor-</text>
+<text x="315" y="571.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mations self</text>
+<text x="315" y="592.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">et non-self</text>
+<path d="M520,416 V478 h-7 L527,494 L541,478 h-7 V416 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.8"/>
+<rect x="434" y="498" width="186" height="116" rx="8" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="527" y="529.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Moins de contrôle</text>
+<text x="527" y="550.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sur la survenue et</text>
+<text x="527" y="571.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">la fréquence de</text>
+<text x="527" y="592.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;expérience</text>
+<path d="M732,416 V478 h-7 L739,494 L753,478 h-7 V416 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.8"/>
+<rect x="646" y="498" width="186" height="116" rx="8" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="739" y="540.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Expérience auditive</text>
+<text x="739" y="561.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">très personnalisée,</text>
+<text x="739" y="582.0" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">perçue comme réelle</text>
+<path d="M944,416 V478 h-7 L951,494 L965,478 h-7 V416 z" fill="#FFFFFF" stroke="#1A1C20" stroke-width="1.8"/>
+<rect x="858" y="498" width="186" height="116" rx="8" fill="#DAD7E0" stroke="#7A4CCF" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="951" y="550.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Croyances au sujet</text>
+<text x="951" y="571.5" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">des hallucinations</text>
+<text x="528.0" y="646" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Caractéristiques phénoménologiques</text>
+<circle cx="194" cy="340" r="15" fill="#7A4CCF"/>
+<text x="194" y="346" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1</text>
+<circle cx="236" cy="502" r="15" fill="#7A4CCF"/>
+<text x="236" y="508" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2</text>
+<circle cx="196" cy="176" r="15" fill="#7A4CCF"/>
+<text x="196" y="182" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">3</text>
+<circle cx="633" cy="34" r="15" fill="#7A4CCF"/>
+<text x="633" y="40" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">4</text>
+<circle cx="872" cy="502" r="15" fill="#7A4CCF"/>
+<text x="872" y="508" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">5</text>
+</svg>

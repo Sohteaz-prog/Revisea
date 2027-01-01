@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" width="620" height="560" role="img" aria-label="Matrice du RDoC : six domaines et huit unités d&#x27;analyse">
+<title>Matrice du RDoC : six domaines et huit unités d&#x27;analyse</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="620" height="560" fill="#FFFFFF"/>
+<text x="420" y="24" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Colonnes : unités d&#x27;analyse</text>
+<text x="105" y="176" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Lignes :</text>
+<text x="105" y="198" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">domaines</text>
+<rect x="8" y="212" width="604" height="44" rx="8" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="240" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Valence négative</text>
+<rect x="8" y="268" width="604" height="44" rx="8" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="296" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Valence positive</text>
+<rect x="8" y="324" width="604" height="44" rx="8" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="352" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cognition</text>
+<rect x="8" y="380" width="604" height="44" rx="8" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="408" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Processus sociaux</text>
+<rect x="8" y="436" width="604" height="44" rx="8" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="464" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Éveil et régulation</text>
+<rect x="8" y="492" width="604" height="44" rx="8" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<text x="105" y="520" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sensoriel-moteur</text>
+<rect x="214" y="38" width="40" height="512" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="1.5"/>
+<text transform="translate(240,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Gènes</text>
+<rect x="264" y="38" width="40" height="512" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="1.5"/>
+<text transform="translate(290,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Molécules</text>
+<rect x="314" y="38" width="40" height="512" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="1.5"/>
+<text transform="translate(340,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Cellules</text>
+<rect x="364" y="38" width="40" height="512" rx="8" fill="#D3C2F3" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="3"/>
+<text transform="translate(390,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Circuits</text>
+<rect x="414" y="38" width="40" height="512" rx="8" fill="#D3C2F3" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="3"/>
+<text transform="translate(440,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Physiologie</text>
+<rect x="464" y="38" width="40" height="512" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="1.5"/>
+<text transform="translate(490,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Paradigmes</text>
+<rect x="514" y="38" width="40" height="512" rx="8" fill="#D3C2F3" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="3"/>
+<text transform="translate(540,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Comportement</text>
+<rect x="564" y="38" width="40" height="512" rx="8" fill="#D3C2F3" fill-opacity="0.92" stroke="#7A4CCF" stroke-width="3"/>
+<text transform="translate(590,294) rotate(-90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Auto-évaluations</text>
+</svg>

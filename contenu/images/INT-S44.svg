@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="600" height="430" role="img" aria-label="Morrison et al. (1995) : de la dissonance à l&#x27;externalisation">
+<title>Morrison et al. (1995) : de la dissonance à l&#x27;externalisation</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="600" height="430" fill="#FFFFFF"/>
+<rect x="10" y="14" width="275" height="90" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="315" y="14" width="275" height="90" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="170" y="160" width="260" height="60" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="10" y="280" width="275" height="64" rx="10" fill="#FFFFFF" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="315" y="280" width="275" height="64" rx="10" fill="#F0EAFB" stroke="#7A4CCF" stroke-width="2"/>
+<rect x="315" y="372" width="275" height="48" rx="10" fill="#D3C2F3" stroke="#7A4CCF" stroke-width="2"/>
+<text x="147" y="48" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">« Si je ne parvenais pas à contrôler</text>
+<text x="147" y="69" font-size="16" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mes pensées, je deviendrais fou »</text>
+<text x="452" y="65" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Une pensée involontaire</text>
+<text x="300" y="66" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">+</text>
+<text x="300" y="196" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dissonance à réduire</text>
+<text x="147" y="307" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">1) modifier la croyance</text>
+<text x="147" y="328" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">métacognitive</text>
+<text x="452" y="307" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">2) externaliser la pensée</text>
+<text x="452" y="328" font-size="17" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">intrusive</text>
+<text x="452" y="402" font-size="18" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Hallucination</text>
+<path d="M147,104 L240,157" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M452,104 L360,157" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M240,220 L150,277" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M360,220 L450,277" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+<path d="M452,344 L452,369" stroke="#1A1C20" stroke-width="2.6" fill="none" marker-end="url(#f)"/>
+</svg>

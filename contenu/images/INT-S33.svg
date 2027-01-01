@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 940" width="1900" height="940" role="img" aria-label="Modèle de la HiTOP, d&#x27;après Gauld et al. (2022)">
+<title>Modèle de la HiTOP, d&#x27;après Gauld et al. (2022)</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1C20"/></marker></defs>
+<rect width="1900" height="940" fill="#FFFFFF"/>
+<rect x="12" y="12" width="1876" height="180" fill="#D3918D"/>
+<rect x="12" y="192" width="1876" height="128" fill="#E2B2AE"/>
+<rect x="12" y="320" width="1876" height="118" fill="#F1DBD6"/>
+<rect x="12" y="438" width="1876" height="232" fill="#B0CADC"/>
+<rect x="12" y="670" width="1876" height="136" fill="#90AACB"/>
+<rect x="12" y="806" width="1876" height="122" fill="#39598A"/>
+<text transform="translate(38,102) rotate(90)" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Super-spectres</text>
+<text transform="translate(38,256) rotate(90)" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Spectres</text>
+<text transform="translate(50,379) rotate(90)" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Sous-</text>
+<text transform="translate(26,379) rotate(90)" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">facteurs</text>
+<text transform="translate(38,554) rotate(90)" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Syndromes / Troubles</text>
+<text transform="translate(38,738) rotate(90)" font-size="19" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Composantes</text>
+<text transform="translate(38,867) rotate(90)" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Symptômes</text>
+<rect x="80" y="62" width="1796" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="978.0" y="112.16" font-size="31" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dimensions d&#x27;ordre élevé</text>
+<rect x="80" y="216" width="170" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3" stroke-dasharray="13 8"/>
+<text x="165.0" y="262.92" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Somatoforme</text>
+<rect x="292" y="216" width="558" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="571.0" y="263.64" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Internalisation</text>
+<rect x="1052" y="216" width="170" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1137.0" y="250.14" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Troubles</text>
+<text x="1137.0" y="277.14" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la pensée</text>
+<rect x="1236" y="216" width="226" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1349.0" y="250.14" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Externalisation</text>
+<text x="1349.0" y="277.14" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">désinhibée</text>
+<rect x="1476" y="216" width="226" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1589.0" y="250.14" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Externalisation</text>
+<text x="1589.0" y="277.14" font-size="24" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">antagoniste</text>
+<rect x="1714" y="216" width="162" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1795.0" y="262.92" font-size="22" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Détachement</text>
+<path d="M165,140 L165,213" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M571,140 L571,213" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1137,140 L1137,213" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1349,140 L1349,213" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1589,140 L1589,213" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1795,140 L1795,213" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="258" y="332" width="156" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="336.0" y="365.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Troubles</text>
+<text x="336.0" y="391.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">sexuels</text>
+<rect x="420" y="332" width="156" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="498.0" y="365.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Troubles</text>
+<text x="498.0" y="391.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">alimentaires</text>
+<rect x="582" y="332" width="150" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="657.0" y="378.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Peur</text>
+<rect x="738" y="332" width="150" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="813.0" y="378.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Détresse</text>
+<rect x="894" y="332" width="150" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="969.0" y="378.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Manie</text>
+<rect x="1230" y="332" width="156" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1308.0" y="365.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Abus de</text>
+<text x="1308.0" y="391.28" font-size="23" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">substance</text>
+<rect x="1392" y="332" width="164" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1474.0" y="364.56" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Comportement</text>
+<text x="1474.0" y="390.56" font-size="21" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">antisocial</text>
+<path d="M336,294 L336,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M498,294 L498,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M657,294 L657,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M800,294 L800,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M815,294 L945,329" stroke="#1A1C20" stroke-width="3" fill="none" stroke-dasharray="12 8" marker-end="url(#f)"/>
+<path d="M1095,294 L985,329" stroke="#1A1C20" stroke-width="3" fill="none" stroke-dasharray="12 8" marker-end="url(#f)"/>
+<path d="M1308,294 L1308,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1360,294 L1450,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1590,294 L1500,329" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="80" y="446" width="170" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3" stroke-dasharray="13 8"/>
+<text x="165.0" y="504.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble à</text>
+<text x="165.0" y="529.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">symptomatologie</text>
+<text x="165.0" y="554.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">somatique</text>
+<text x="165.0" y="592.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble</text>
+<text x="165.0" y="617.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">anxieux</text>
+<path d="M165.0,662 L165.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="258" y="446" width="156" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="336.0" y="473.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Diminution</text>
+<text x="336.0" y="498.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">du désir</text>
+<text x="336.0" y="523.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Troubles de</text>
+<text x="336.0" y="548.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;intérêt pour</text>
+<text x="336.0" y="573.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;activité sexuelle</text>
+<text x="336.0" y="598.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Fonction</text>
+<text x="336.0" y="623.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">orgasmique</text>
+<text x="336.0" y="648.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Douleur sexuelle</text>
+<path d="M336.0,662 L336.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="420" y="446" width="156" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="498.0" y="497.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anorexie</text>
+<text x="498.0" y="522.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">mentale</text>
+<text x="498.0" y="560.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Boulimie</text>
+<text x="498.0" y="598.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Accès</text>
+<text x="498.0" y="623.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">hyperphagiques</text>
+<path d="M498.0,662 L498.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="582" y="446" width="150" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="657.0" y="473.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phobie sociale</text>
+<text x="657.0" y="498.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Agoraphobie</text>
+<text x="657.0" y="523.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Phobie</text>
+<text x="657.0" y="548.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">spécifique</text>
+<text x="657.0" y="573.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Anxiété de</text>
+<text x="657.0" y="598.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">séparation</text>
+<text x="657.0" y="623.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble panique</text>
+<text x="657.0" y="648.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TOC</text>
+<path d="M657.0,662 L657.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="738" y="446" width="150" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="813.0" y="484.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">EDM</text>
+<text x="813.0" y="522.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Dysthymie</text>
+<text x="813.0" y="560.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TAG</text>
+<text x="813.0" y="598.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">ESPT</text>
+<text x="813.0" y="636.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP état-limite</text>
+<path d="M813.0,662 L813.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="894" y="446" width="150" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="969.0" y="523.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble</text>
+<text x="969.0" y="548.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">bipolaire</text>
+<text x="969.0" y="573.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de type</text>
+<text x="969.0" y="598.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">I et II</text>
+<path d="M969.0,662 L969.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="1050" y="446" width="174" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1137.0" y="473.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble du spectre</text>
+<text x="1137.0" y="498.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">de la schizophrénie</text>
+<text x="1137.0" y="523.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble de</text>
+<text x="1137.0" y="548.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;humeur avec</text>
+<text x="1137.0" y="573.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">psychose</text>
+<text x="1137.0" y="598.0" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP schizotypique</text>
+<text x="1137.0" y="623.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP schizoïde</text>
+<text x="1137.0" y="648.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP paranoïde</text>
+<path d="M1137.0,662 L1137.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="1230" y="446" width="156" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1308.0" y="523.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble de</text>
+<text x="1308.0" y="548.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">l&#x27;usage</text>
+<text x="1308.0" y="573.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">d&#x27;une</text>
+<text x="1308.0" y="598.0" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">substance</text>
+<path d="M1308.0,662 L1308.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="1392" y="446" width="164" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1474.0" y="485.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP antisocial</text>
+<text x="1474.0" y="510.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Troubles des</text>
+<text x="1474.0" y="535.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">conduites</text>
+<text x="1474.0" y="560.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TOP</text>
+<text x="1474.0" y="585.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TDAH</text>
+<text x="1474.0" y="610.5" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Trouble explosif</text>
+<text x="1474.0" y="635.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">intermittent</text>
+<path d="M1474.0,662 L1474.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="1562" y="446" width="144" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1634.0" y="503.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP narcissique</text>
+<text x="1634.0" y="541.5" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP histrionique</text>
+<text x="1634.0" y="579.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP paranoïde</text>
+<text x="1634.0" y="617.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP état-limite</text>
+<path d="M1634.0,662 L1634.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="1714" y="446" width="162" height="216" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="1795.0" y="522.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP schizoïde</text>
+<text x="1795.0" y="560.5" font-size="19.5" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">TP évitant</text>
+<text x="1795.0" y="598.5" font-size="18" fill="#1A1C20" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">- TP histrionique</text>
+<path d="M1795.0,662 L1795.0,694" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M336.0,408 L336.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M498.0,408 L498.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M657.0,408 L657.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M813.0,408 L813.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M969.0,408 L969.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1308.0,408 L1308.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1474.0,408 L1474.0,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M165,294 L165,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1137,294 L1137,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1634,294 L1634,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M1795,294 L1795,443" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="80" y="698" width="1796" height="78" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="978.0" y="747.8" font-size="30" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Composantes Symptomatiques et Traits Inadaptés</text>
+<path d="M970,776 L970,820" stroke="#1A1C20" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<rect x="80" y="824" width="1796" height="76" fill="#FFFFFF" stroke="#1A1C20" stroke-width="3"/>
+<text x="978.0" y="872.8" font-size="30" fill="#1A1C20" text-anchor="middle" font-weight="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">Signes et Symptômes</text>
+</svg>
